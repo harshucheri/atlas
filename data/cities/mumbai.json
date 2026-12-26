@@ -104,8 +104,8 @@
   "city": "Mumbai",
   "country": "India",
   "area": "Andheri East",
-  "kind": "activity",
-  "category": "Sightseeing",
+  "kind": "sight",
+  "category": "Landmark",
   "rating": 4.1,
   "review_count": 6896,
   "veg": "",
@@ -544,8 +544,8 @@
   "city": "Mumbai",
   "country": "India",
   "area": "Goregaon",
-  "kind": "activity",
-  "category": "Sightseeing",
+  "kind": "sight",
+  "category": "Landmark",
   "rating": 4.2,
   "review_count": 3874,
   "veg": "",
@@ -237441,7 +237441,8 @@
   "area": "Andheri West",
   "category": "Bowling",
   "description": "Bowling alley in Andheri West",
-  "city": "Mumbai"
+  "city": "Mumbai",
+  "kind": "activity"
  },
  {
   "file": "mumbai.json",
@@ -237450,7 +237451,8 @@
   "area": "Ghatkopar West",
   "category": "Kids activity",
   "description": "Kids play zone in Ghatkopar West",
-  "city": "Mumbai"
+  "city": "Mumbai",
+  "kind": "activity"
  },
  {
   "name": "Champions Shooting Range | Chembur West",
