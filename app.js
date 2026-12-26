@@ -2772,54 +2772,35 @@ async function renderCity(slug, tab, area) {
   const bar = h('div', { class: 'filterbar' }, chip, reset, match);
   const list = h('div', { id: 'list' });
 
-  /* The neighbourhoods, as a way in rather than a label: ordered by how much
-     is in each, one tap to that area's own page. */
-  const rail = h('div', { class: 'arearail areagrid' });
-  (function () {
+  /* The neighbourhoods, as a way in rather than a label: one row that scrolls
+     sideways, ordered by how much is in each, one tap to that area's own page.
+     The count comes from the same groups the headings below are built from, so
+     the chip and the heading can never disagree: both say how many of the
+     current tab's places are in that area. */
+  const rail = h('div', { class: 'arearail cityareas' });
+  const drawRail = groups => {
     if (area) return;
-    const counts = new Map();
-    for (const r of all) {
-      const k = areaKey(r);
-      if (!k || !plausibleArea(k)) continue;
-      counts.set(k, (counts.get(k) || 0) + 1);
-    }
-    const areas = [...counts.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])).slice(0, 24);
-    /* Two is the floor: a city with one neighbourhood, or none, gets no chip
-       row at all. Blank is honest data in a single-town city - Sitges and
-       Jerez are all blank - and an empty row of chips reads as broken. */
-    if (areas.length < 2) return;
-    /* Eight at a time. Twenty-three chips push the first card off the screen,
-       and the cards are what he came for. A small city shows every area and no
-       toggle at all. */
-    const CAP = 8;
-    let expanded = false;
-    const draw = () => {
-      rail.innerHTML = '';
-      const shown = expanded ? areas : areas.slice(0, CAP);
-      /* A tile, not a pill. A row of pills in eleven different widths read as a
-         table sitting next to the cards; tiles of one size sit in the same grid
-         as the places and look like part of the same page. */
-      const tile = (name, n) => h('a', {
-        class: 'areatile', href: `#/area/${entry.slug}/${encodeURIComponent(name)}`
+    const items = groups.filter(g => g.name).map(g => [g.name, g.list.length])
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    /* Two is the floor: a city with one neighbourhood, or none, gets no rail at
+       all. Blank is honest data in a single-town city, and a row of one reads as
+       broken. */
+    if (items.length < 2) { rail.innerHTML = ''; rail.hidden = true; return; }
+    rail.hidden = false;
+    rail.innerHTML = '';
+    for (const [name, n] of items) {
+      const href = `#/area/${entry.slug}/${encodeURIComponent(name)}`;
+      rail.append(h('a', {
+        class: 'areachip', href,
+        /* The hash is set here as well as by the anchor. A tap that lands on
+           this row must move the page, whatever the browser does with the
+           link. */
+        onclick: () => { if (location.hash !== href) location.hash = href; }
       },
-        h('span', { class: 'areatile-ic' }, icon('pin')),
-        h('span', { class: 'areatile-tx' },
-          h('span', { class: 'areatile-name' }, name),
-          h('span', { class: 'areatile-n' }, `${num(n)} place${n === 1 ? '' : 's'}`)));
-      for (const [name, n] of shown) rail.append(tile(name, n));
-      if (areas.length > CAP) {
-        rail.append(h('button', {
-          class: 'areatile moreareas', type: 'button', 'aria-expanded': String(expanded),
-          onclick: () => { expanded = !expanded; draw(); }
-        },
-          h('span', { class: 'areatile-ic' }, icon(expanded ? 'back' : 'plus')),
-          h('span', { class: 'areatile-tx' },
-            h('span', { class: 'areatile-name' }, expanded ? 'Fewer areas' : 'More areas'),
-            h('span', { class: 'areatile-n' }, expanded ? 'Show the first eight' : `${num(areas.length - CAP)} more`))));
-      }
-    };
-    draw();
-  })();
+        h('span', { class: 'areachip-name' }, name),
+        h('span', { class: 'areachip-n' }, `${num(n)} place${n === 1 ? '' : 's'}`)));
+    }
+  };
 
   view.append(h('div', { class: 'stickybar' }, tabs, bar), rail, list);
 
@@ -2845,12 +2826,14 @@ async function renderCity(slug, tab, area) {
 
     if (!tabRows.length) {
       const label = kindMeta(kind).plural;
+      rail.innerHTML = ''; rail.hidden = true;
       list.append(h('div', { class: 'empty' },
         h('h2', null, `No ${label} here yet`),
         h('p', null, `Nothing in ${entry.city} has cleared the bar for ${label} yet.`)));
       return;
     }
     if (!shown.length) {
+      rail.innerHTML = ''; rail.hidden = true;
       list.append(h('div', { class: 'empty' },
         h('h2', null, 'Nothing matches'),
         h('p', null, 'Loosen a filter and the list fills back up.'),
@@ -2858,6 +2841,7 @@ async function renderCity(slug, tab, area) {
       return;
     }
     const groups = groupRows(entry, shown, { area: !!area });
+    drawRail(groups);
     const single = groups.length === 1;
     /* The cards arrive in chunks as the reader scrolls. A tab can hold three
        hundred places, and building every card at once means every photograph

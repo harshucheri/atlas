@@ -473,6 +473,7 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
   margin-top: 3px; font-size: 12px; color: var(--ink3);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+
 .place-meta {
   margin-top: 5px; font-size: 12.5px; color: var(--ink2);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
@@ -1019,51 +1020,22 @@ body[data-screen="home"] .topbar .brand { display: none; }
 .countrychip.more { color: var(--ink2); border-style: dashed; }
 .areachip.moreareas { color: var(--ink2); border-style: dashed; cursor: pointer; font-family: inherit; }
 
-/* The neighbourhoods on a city page, as tiles. They sit in the same two, three
-   and four column rhythm as the place cards below them, so the page reads as
-   one grid rather than a gallery with a table bolted under it. The count is
-   kept, the order is by count, and every tile is still one tap to that area. */
-.arearail.areagrid {
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px 12px; padding: 2px 18px 16px; flex-wrap: nowrap;
+/* The neighbourhoods on a city page: one row that scrolls sideways, so the
+   first photograph is never pushed off the screen by a wall of chips, and the
+   cards below stay grouped under their own headings. Each chip carries the same
+   count as its heading, and says what it is counting. */
+.arearail.cityareas {
+  display: flex; flex-wrap: nowrap; gap: 8px;
+  padding: 2px 18px 14px; max-width: 100%;
+  overflow-x: auto; overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  scrollbar-width: none;
 }
-.areatile {
-  display: flex; align-items: center; gap: 10px; min-width: 0;
-  padding: 10px 11px; border-radius: 13px;
-  background: var(--card); border: 1px solid var(--line);
-  color: var(--ink); text-decoration: none; text-align: left;
-  transition: transform 160ms var(--ease), background 160ms var(--ease);
-}
-.areatile:active { transform: scale(.985); background: var(--accent-soft); }
-.areatile-ic {
-  flex: 0 0 auto; width: 30px; height: 30px; border-radius: 9px;
-  display: grid; place-items: center;
-  background: var(--accent-soft); color: var(--accent);
-}
-.areatile-ic .ic { width: 16px; height: 16px; }
-.areatile-tx { min-width: 0; display: block; }
-.areatile-name {
-  display: block; font-size: 13.5px; font-weight: 600; line-height: 1.25;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.areatile-n {
-  display: block; margin-top: 2px; font-size: 11.5px; color: var(--ink3);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.areatile.moreareas {
-  cursor: pointer; font-family: inherit; border-style: dashed;
-  background: transparent; color: var(--ink2);
-}
-.areatile.moreareas .areatile-ic { background: transparent; color: var(--ink3); }
-@media (min-width: 760px) {
-  .arearail.areagrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; }
-}
+.arearail.cityareas::-webkit-scrollbar { display: none; }
+.arearail.cityareas .areachip { height: 36px; align-items: center; }
+.areachip-name { max-width: 46vw; overflow: hidden; text-overflow: ellipsis; }
 @media (min-width: 900px) {
-  .arearail.areagrid { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 18px; }
-}
-@media (min-width: 1280px) {
-  .arearail.areagrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 20px; }
+  .arearail.cityareas { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 16px; }
 }
 @media (min-width: 900px) {
   .arearail { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 14px; flex-wrap: wrap; overflow: visible; }
