@@ -1,4 +1,4 @@
-const VERSION = 'gp-v89';
+const VERSION = 'gp-v90';
 const SHELL = [
   './',
   './index.html',
@@ -44,6 +44,21 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+
+  /* The two indexes that say what exists where - the city list and the hotels
+     list - are asked for fresh first, because a data push can add a city or
+     move a hotel and a stale answer makes a tab disappear until the next
+     visit. Everything else under /data/ is served from the saved copy at once
+     and refreshed behind the scenes. */
+  if (/\/data\/(hotels|cities)\/index\.json$/.test(url.pathname)) {
+    event.respondWith(
+      fetch(req).then(res => {
+        if (res && res.ok) caches.open(VERSION).then(cache => cache.put(req, res.clone()));
+        return res;
+      }).catch(() => caches.match(req).then(hit => hit || new Response('', { status: 504, statusText: 'offline and not saved' })))
+    );
+    return;
+  }
 
   // City and search data: serve the saved copy at once, refresh it in the background.
   if (url.pathname.includes('/data/')) {
