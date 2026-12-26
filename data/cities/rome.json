@@ -832,12 +832,42 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri 12pm-3:30pm, 7pm-11pm; Sat 12pm-3:30pm, 7pm-11pm; Sun closed",
   "link": "https://www.google.com/maps/place/Rione+XIV+Bistrot/data=!4m7!3m6!1s0x132f60676df93375:0x6094410df133e8ce!8m2!3d41.9036051!4d12.4622368!16s%2Fg%2F11g7_qghr1!19sChIJdTP5bWdgLxMRzugz8Q1BlGA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Bistro.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5655978221",
+  "price_source": ""
  },
  {
   "name": "Alfredo e Ada",
@@ -916,12 +946,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:45am-9pm; Tue 11:45am-9pm; Wed 11:45am-9:30pm; Thu 11:45am-9:30pm; Fri 11:45am-9:30pm; Sat 11:45am-10pm; Sun closed",
   "link": "https://www.google.com/maps/place/Borghiciana+Pastificio+Artigianale/data=!4m7!3m6!1s0x132f60562a1309bd:0x4a833fb9a81d817f!8m2!3d41.9037256!4d12.46222!16s%2Fg%2F11gczz6_ny!19sChIJvQkTKlZgLxMRf4EdqLk_g0o",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:45",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:45",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:45",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:45",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:45",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:45",
+     "22:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4227895391",
+  "price_source": ""
  },
  {
   "name": "Poldo e Gianna Osteria",
@@ -937,12 +1009,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30pm-10pm; Tue 7:30pm-10pm; Wed 7:30pm-10pm; Thu 7:30pm-10pm; Fri 7:30pm-10pm; Sat 7:30pm-10pm; Sun 7:30pm-10pm",
   "link": "https://www.google.com/maps/place/Poldo+e+Gianna+Osteria/data=!4m7!3m6!1s0x132f605168d9292d:0x7d61a494202117d3!8m2!3d41.9022157!4d12.477229!16s%2Fg%2F11cn92jvs0!19sChIJLSnZaFFgLxMR0xchIJSkYX0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "19:30",
+     "22:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4444083193",
+  "price_source": ""
  },
  {
   "name": "Life Ristorante",
@@ -1021,12 +1140,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-12am; Tue 11am-12am; Wed 11am-12am; Thu 11am-12am; Fri 11am-12am; Sat 11am-12am; Sun 11am-12am",
   "link": "https://www.google.com/maps/place/That%27s+Amore+Restaurant/data=!4m7!3m6!1s0x132f61ac909a0a33:0x3d899952a4d90ca5!8m2!3d41.9021184!4d12.4857746!16s%2Fg%2F12hkn_4cf!19sChIJMwqakKxhLxMRpQzZpFKZiT0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4411686590",
+  "price_source": ""
  },
  {
   "name": "Rione 13 Ristorante",
@@ -1063,12 +1229,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-2am; Tue 10am-2am; Wed 10am-2am; Thu 10am-2am; Fri 10am-2am; Sat 10am-2am; Sun 10am-2am",
   "link": "https://www.google.com/maps/place/Tonnarello+Calisto/data=!4m7!3m6!1s0x132f60383ef7798f:0x4e8c3e9c5a0b23cc!8m2!3d41.8888039!4d12.4709092!16s%2Fg%2F1q5bk666j!19sChIJj3n3PjhgLxMRzCMLWpw-jE4",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "02:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4703878790",
+  "price_source": ""
  },
  {
   "name": "Supplì Roma i supplì di Giacomo",
@@ -1084,12 +1297,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-10pm; Tue 10am-10pm; Wed 10am-10pm; Thu 10am-10pm; Fri 10am-10pm; Sat 10am-10pm; Sun closed",
   "link": "https://www.google.com/maps/place/Suppl%C3%AC+Roma+i+suppl%C3%AC+di+Giacomo/data=!4m7!3m6!1s0x132f6039d2a05089:0x2e6db3fc819f52fc!8m2!3d41.8871466!4d12.4717456!16s%2Fg%2F1tdtyms1!19sChIJiVCg0jlgLxMR_FKfgfyzbS4",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4665498889",
+  "price_source": ""
  },
  {
   "name": "Alle Fratte di Trastevere",
@@ -1168,12 +1423,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 7:30pm-9:30pm; Wed 7:30pm-9:30pm; Thu 7:30pm-9:30pm; Fri 12:30pm-2:30pm, 7:30pm-9:30pm; Sat 12:30pm-2:30pm, 7:30pm-9:30pm; Sun closed",
   "link": "https://www.google.com/maps/place/Zia+Restaurant/data=!4m7!3m6!1s0x132f6161907ca699:0x1a6e681d2d688e2!8m2!3d41.8870004!4d12.4681516!16s%2Fg%2F11g0gdt31_!19sChIJmaZ8kGFhLxMR4ojW0oHmpgE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Fine dining restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "19:30",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "19:30",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "19:30",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "21:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/11048087507",
+  "price_source": ""
  },
  {
   "name": "ViMi Ristorante",
@@ -1189,12 +1489,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-12am; Tue 9am-12am; Wed 9am-12am; Thu 9am-12am; Fri 9am-12am; Sat 9am-12am; Sun 9am-12am",
   "link": "https://www.google.com/maps/place/ViMi+Ristorante/data=!4m7!3m6!1s0x132f61bffa094db5:0xaa7676756a1177e8!8m2!3d41.8834021!4d12.487394!16s%2Fg%2F11ffnpx_85!19sChIJtU0J-r9hLxMR6HcRanV2dqo",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/11915663318",
+  "price_source": ""
  },
  {
   "name": "Trapizzino | Testaccio",
@@ -1210,12 +1557,49 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12pm-12am; Wed 12pm-12am; Thu 12pm-12am; Fri 12pm-1am; Sat 12pm-1am; Sun closed",
   "link": "https://www.google.com/maps/place/Trapizzino+%7C+Testaccio/data=!4m7!3m6!1s0x132f602fe0475baf:0xe0c76f9bbcb1aecc!8m2!3d41.8796102!4d12.4736352!16s%2Fg%2F1tdbn3pv!19sChIJr1tH4C9gLxMRzK6xvJtvx-A",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4665431291",
+  "price_source": ""
  },
  {
   "name": "Ristorante Pizzeria Ai Cocci",
@@ -1231,12 +1615,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11:30pm; Tue 12pm-11:30pm; Wed 12pm-11:30pm; Thu 12pm-11:30pm; Fri 12pm-11:30pm; Sat 12pm-11:30pm; Sun 12pm-11:30pm",
   "link": "https://www.google.com/maps/place/Ristorante+Pizzeria+Ai+Cocci/data=!4m7!3m6!1s0x132f602e005dcdaf:0x227c7296cf47f030!8m2!3d41.8790598!4d12.4779384!16s%2Fg%2F11cmrvc8l8!19sChIJr81dAC5gLxMRMPBHz5ZyfCI",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/14323674401",
+  "price_source": ""
  },
  {
   "name": "Contrario. Vineria con Cucina.",
@@ -1504,12 +1935,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:30am-1am; Tue 11:30am-1am; Wed 11:30am-1am; Thu 11:30am-1am; Fri 11:30am-1am; Sat 11:30am-1am; Sun 11:30am-1am",
   "link": "https://www.google.com/maps/place/Mama+Eat+Roma/data=!4m7!3m6!1s0x132f60384377173f:0x53709c3f3beb1fb9!8m2!3d41.888408!4d12.4705764!16s%2Fg%2F1hc37tc6s!19sChIJPxd3QzhgLxMRuR_rOz-ccFM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Gluten-free restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2138694561",
+  "price_source": ""
  },
  {
   "name": "Da Bucatino",
@@ -1525,12 +2003,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12pm-3pm, 7pm-11:55pm; Wed 12pm-3pm, 7pm-11:55pm; Thu 12pm-3pm, 7pm-11:55pm; Fri 12pm-3pm, 7pm-11:55pm; Sat 12pm-3pm, 7pm-11:55pm; Sun 12pm-3pm, 7pm-11:55pm",
   "link": "https://www.google.com/maps/place/Da+Bucatino/data=!4m7!3m6!1s0x132f6031ea676f2f:0xd30227262e49306f!8m2!3d41.8804399!4d12.4768098!16s%2Fg%2F1v3z_y8z!19sChIJL29n6jFgLxMRbzBJLiYnAtM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:55"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:55"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:55"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:55"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:55"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:55"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/1535130844",
+  "price_source": ""
  },
  {
   "name": "Lo Scopettaro",
@@ -1546,12 +2090,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-2:30pm, 7:30pm-10:30pm; Tue 12:30pm-2:30pm, 7:30pm-10:30pm; Wed 12:30pm-2:30pm, 7:30pm-10:30pm; Thu 12:30pm-2:30pm, 7:30pm-10:30pm; Fri 12:30pm-2:30pm, 7:30pm-10:30pm; Sat 12:30pm-2:30pm, 7:30pm-10:30pm; Sun 12:30pm-2:30pm, 7:30pm-10:30pm",
   "link": "https://www.google.com/maps/place/Lo+Scopettaro/data=!4m7!3m6!1s0x132f6030fce0af9b:0xcff321657115e3e1!8m2!3d41.8823262!4d12.4751492!16s%2Fg%2F1tdty06l!19sChIJm6_g_DBgLxMR4eMVcWUh888",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5739601048",
+  "price_source": ""
  },
  {
   "name": "Cave Canem trattoria - pizzeria a Trastevere",
@@ -1588,12 +2207,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-12am; Tue 12pm-12am; Wed 12pm-12am; Thu 12pm-12am; Fri 12pm-12am; Sat 12pm-12am; Sun 12pm-12am",
   "link": "https://www.google.com/maps/place/Ristorante+Sette+Oche+in+Altalena/data=!4m7!3m6!1s0x132f60363d2b6921:0x5a0c0ce32cb457d0!8m2!3d41.8886149!4d12.4764729!16s%2Fg%2F1td5brnj!19sChIJIWkrPTZgLxMR0Fe0LOMMDFo",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/515806801",
+  "price_source": ""
  },
  {
   "name": "Osteria Circo",
@@ -1630,12 +2296,59 @@
   "veg_flag": "veg_available",
   "veg_source": "listing veg tag",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-9pm; Tue 8am-9pm; Wed 8am-9pm; Thu 8am-11pm; Fri 8am-11pm; Sat 8am-11pm; Sun 8am-4pm",
   "link": "https://www.google.com/maps/place/100%25+BIO/data=!4m7!3m6!1s0x132f602d16d907dd:0x37ad6d1a46589854!8m2!3d41.8770547!4d12.4821465!16s%2Fg%2F11c1tt47j9!19sChIJ3QfZFi1gLxMRVJhYRhptrTc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Vegan restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5896767886",
+  "price_source": ""
  },
  {
   "name": "Trattoria Dal Cordaro (Roma) - Vino e Cucina romana dal 1922",
@@ -1714,12 +2427,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11pm; Tue 12pm-11pm; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12pm-11pm; Sat 12pm-11pm; Sun 12pm-11pm",
   "link": "https://www.google.com/maps/place/Ristorante+Puntarella/data=!4m7!3m6!1s0x132f61d5ede7cead:0xd50a9bc5581eb8e!8m2!3d41.8892572!4d12.4750974!16s%2Fg%2F11sgkgzxbd!19sChIJrc7n7dVhLxMRjuuBVbypUA0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6365025992",
+  "price_source": ""
  },
  {
   "name": "Osteria degli Amici",
@@ -1756,12 +2516,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-3:30pm, 7pm-11:30pm; Tue 12:30pm-3:30pm, 7pm-11:30pm; Wed 12:30pm-3:30pm, 7pm-11:30pm; Thu 12:30pm-3:30pm, 7pm-11:30pm; Fri 12:30pm-3:30pm, 7pm-11:30pm; Sat 12:30pm-3:30pm, 7pm-11:30pm; Sun 12:30pm-3:30pm, 7pm-11:30pm",
   "link": "https://www.google.com/maps/place/Felice+a+Testaccio+%7C+ROMA/data=!4m7!3m6!1s0x132f602e1030f0d7:0x6d469348f8fc572c!8m2!3d41.8785544!4d12.4774541!16s%2Fg%2F11bydl3sq8!19sChIJ1_AwEC5gLxMRLFf8-EiTRm0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Aventino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/1572825942",
+  "price_source": ""
  },
  {
   "name": "Flavio al Velavevodetto",
@@ -2071,12 +2906,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5:30pm-11pm; Tue 5:30pm-11pm; Wed 5:30pm-11pm; Thu 5:30pm-11pm; Fri 5:30pm-11pm; Sat 5:30pm-11pm; Sun 5:30pm-11pm",
   "link": "https://www.google.com/maps/place/CiPASSO/data=!4m7!3m6!1s0x132f614297416091:0x31aeccf34c0e27fa!8m2!3d41.9020219!4d12.4758908!16s%2Fg%2F11f5v0sdk2!19sChIJkWBBl0JhLxMR-icOTPPMrjE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "17:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/7008814795",
+  "price_source": ""
  },
  {
   "name": "Tonnarello Pantheon",
@@ -2113,12 +2995,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-1am; Tue 11am-1am; Wed 11am-1am; Thu 11am-1am; Fri 11am-1am; Sat 11am-1am; Sun 11am-1am",
   "link": "https://www.google.com/maps/place/ZI+ROSETTA+-+RISTORANTE+%26+OSTERIA+ROMANA/data=!4m7!3m6!1s0x132f6155494e91f7:0x9953ec6000f1fc09!8m2!3d41.8997344!4d12.4764884!16s%2Fg%2F11xv1m6hm8!19sChIJ95FOSVVhLxMRCfzxAGDsU5k",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6805831485",
+  "price_source": ""
  },
  {
   "name": "Ristorante Pizzeria Mercede",
@@ -2197,12 +3126,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-1am; Tue 8am-1am; Wed 8am-1am; Thu 8am-1am; Fri 8am-1am; Sat 8am-1am; Sun 8am-1am",
   "link": "https://www.google.com/maps/place/Tonnarello/data=!4m7!3m6!1s0x132f603881103955:0x40ce99886a2ccd58!8m2!3d41.889804!4d12.4693004!16s%2Fg%2F11bzt49h25!19sChIJVTkQgThgLxMRWM0saoiZzkA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5834021814",
+  "price_source": ""
  },
  {
   "name": "Benso 215",
@@ -2260,12 +3236,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-12am; Tue 12pm-12am; Wed 12pm-12am; Thu 12pm-12am; Fri 12pm-12am; Sat 12pm-12am; Sun 12pm-12am",
   "link": "https://www.google.com/maps/place/Iari+The+Vino/data=!4m7!3m6!1s0x132f61b6acdedc41:0xd69afa20af0e3d50!8m2!3d41.8929667!4d12.489398!16s%2Fg%2F11bxjfdm5g!19sChIJQdzerLZhLxMRUD0OryD6mtY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4417002391",
+  "price_source": ""
  },
  {
   "name": "Hostaria de' Pastini",
@@ -2281,12 +3304,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-1am; Tue 10am-1am; Wed 10am-1am; Thu 10am-1am; Fri 10am-1am; Sat 10am-1am; Sun 10am-1am",
   "link": "https://www.google.com/maps/place/Hostaria+de%27+Pastini/data=!4m7!3m6!1s0x132f6051f062c7ed:0x384624aff2d5596e!8m2!3d41.8993895!4d12.4776837!16s%2Fg%2F1yh9ncl3l!19sChIJ7cdi8FFgLxMRblnV8q8kRjg",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6124042671",
+  "price_source": ""
  },
  {
   "name": "Ce Stamo a Pensà",
@@ -2302,12 +3372,24 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/Ce+Stamo+a+Pens%C3%A0/data=!4m7!3m6!1s0x132f61b10900cc39:0x6c2de843e6f4a081!8m2!3d41.8946693!4d12.4914575!16s%2Fg%2F11cmmxhtqz!19sChIJOcwACbFhLxMRgaD05kPoLWw",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/11824587251",
+  "price_source": ""
  },
  {
   "name": "Osteria Bacco",
@@ -2449,12 +3531,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-11:30pm; Tue 11am-11:30pm; Wed 11am-11:30pm; Thu 11am-11:30pm; Fri 11am-11:30pm; Sat 11am-11:30pm; Sun 11am-11:30pm",
   "link": "https://www.google.com/maps/place/Osteria+Navona/data=!4m7!3m6!1s0x132f61a4b96f3f45:0x5a52ec94bf3f161e!8m2!3d41.8992551!4d12.472345!16s%2Fg%2F11t_g_74w4!19sChIJRT9vuaRhLxMRHhY_v5TsUlo",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13798899384",
+  "price_source": ""
  },
  {
   "name": "Osteria del Grillo",
@@ -2491,12 +3620,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6:30am-10:15pm; Tue 6:30am-10:15pm; Wed 6:30am-10:15pm; Thu 6:30am-10:15pm; Fri 6:30am-10:15pm; Sat 6:30am-10:15pm; Sun 6:30am-10:15pm",
   "link": "https://www.google.com/maps/place/Est+Artigiani+del+Gusto/data=!4m7!3m6!1s0x132f604572493a45:0x419eb5999e09093b!8m2!3d41.8975071!4d12.4713921!16s%2Fg%2F12hm3np8n!19sChIJRTpJckVgLxMROwkJnpm1nkE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ],
+   "thu": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ],
+   "fri": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ],
+   "sat": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ],
+   "sun": [
+    [
+     "06:30",
+     "22:15"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4194678090",
+  "price_source": ""
  },
  {
   "name": "Hosteria Mario De’ Fiori 1926",
@@ -2554,12 +3730,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-1am; Tue 11am-1am; Wed 11am-1am; Thu 11am-1am; Fri 11am-1am; Sat 11am-1am; Sun 11am-1am",
   "link": "https://www.google.com/maps/place/Cantina+e+Cucina/data=!4m7!3m6!1s0x132f604568d4a29f:0x536cf83571d46791!8m2!3d41.8979478!4d12.4716378!16s%2Fg%2F1tfcqh0c!19sChIJn6LUaEVgLxMRkWfUcTX4bFM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4260252591",
+  "price_source": ""
  },
  {
   "name": "Alla Rampa",
@@ -2869,12 +4092,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 1pm-3pm, 8pm-11pm; Tue 1pm-3pm, 8pm-11pm; Wed 1pm-3pm, 8pm-11pm; Thu 1pm-3pm, 8pm-11pm; Fri 1pm-3pm, 8pm-11pm; Sat 1pm-3pm, 8pm-11pm; Sun closed",
   "link": "https://www.google.com/maps/place/Da+Gino+al+Parlamento/data=!4m7!3m6!1s0x132f605168c5cadd:0x3a5471c34d561f55!8m2!3d41.902242!4d12.477446!16s%2Fg%2F1td80trl!19sChIJ3crFaFFgLxMRVR9WTcNxVDo",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/1703104111",
+  "price_source": ""
  },
  {
   "name": "Osteria da Fortunata",
@@ -2890,12 +4179,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-1am; Tue 12pm-1am; Wed 12pm-1am; Thu 12pm-1am; Fri 12pm-1am; Sat 12pm-1am; Sun 12pm-1am",
   "link": "https://www.google.com/maps/place/Osteria+da+Fortunata/data=!4m7!3m6!1s0x132f60458de1f227:0xe393531b25d31389!8m2!3d41.8961166!4d12.4716707!16s%2Fg%2F11b6dgd4__!19sChIJJ_LhjUVgLxMRiRPTJRtTk-M",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/3639494371",
+  "price_source": ""
  },
  {
   "name": "Coso Ristorante",
@@ -2911,12 +4247,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3pm, 7pm-11pm; Tue 12pm-3pm, 7pm-11pm; Wed 12pm-3pm, 7pm-11pm; Thu 12pm-3pm, 7pm-11pm; Fri 12pm-3pm, 7pm-11pm; Sat 12pm-3pm, 7pm-11pm; Sun 12pm-3pm, 7pm-11pm",
   "link": "https://www.google.com/maps/place/Coso+Ristorante/data=!4m7!3m6!1s0x132f6053e228ded7:0xf4e2acb87e4c1e60!8m2!3d41.9029776!4d12.4791248!16s%2Fg%2F12mkvpf4m!19sChIJ194o4lNgLxMRYB5Mfris4vQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13960065502",
+  "price_source": ""
  },
  {
   "name": "Pietro al Pantheon",
@@ -2953,12 +4364,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12pm-11pm; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12pm-11pm; Sat 12pm-11pm; Sun 12pm-11pm",
   "link": "https://www.google.com/maps/place/Osteria+Del+Gusto/data=!4m7!3m6!1s0x132f615edbac12fd:0x7c77853fae057210!8m2!3d41.9023164!4d12.4869001!16s%2Fg%2F11qn61pm2f!19sChIJ_RKs215hLxMREHIFrj-Fd3w",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5492025321",
+  "price_source": ""
  },
  {
   "name": "Taverna del Seminario",
@@ -2974,12 +4427,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11:15pm; Tue 12pm-11:15pm; Wed 12pm-11:15pm; Thu 12pm-11:15pm; Fri 12pm-11:15pm; Sat 12pm-11:15pm; Sun 12pm-11:15pm",
   "link": "https://www.google.com/maps/place/Taverna+del+Seminario/data=!4m7!3m6!1s0x132f6051fc64d839:0x1f3cd46eea637d2d!8m2!3d41.8990699!4d12.4777859!16s%2Fg%2F1yh9ncj43!19sChIJOdhk_FFgLxMRLX1j6m7UPB8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:15"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/7757282085",
+  "price_source": ""
  },
  {
   "name": "Ristorante il Buco Roma",
@@ -2995,12 +4495,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12pm-11pm; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12pm-11pm; Sat 12pm-11pm; Sun 12pm-11pm",
   "link": "https://www.google.com/maps/place/Ristorante+il+Buco+Roma/data=!4m7!3m6!1s0x132f604ded4ccecd:0x5c7828b4a0f6094!8m2!3d41.897878!4d12.479604!16s%2Fg%2F1w0h4s6c!19sChIJzc5M7U1gLxMRlGAPSouCxwU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13706717601",
+  "price_source": ""
  },
  {
   "name": "Hosteria del Mercato",
@@ -3016,12 +4558,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-11pm; Tue 9am-11pm; Wed 9am-11pm; Thu 9am-11pm; Fri 9am-11pm; Sat 9am-11pm; Sun 9am-11pm",
   "link": "https://www.google.com/maps/place/Hosteria+del+Mercato/data=!4m7!3m6!1s0x132f6055b903e277:0x45a195a74c012bd6!8m2!3d41.906666!4d12.479819!16s%2Fg%2F1tdrb9v0!19sChIJd-IDuVVgLxMR1isBTKeVoUU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/7884824685",
+  "price_source": ""
  },
  {
   "name": "Trattoria Manzoni",
@@ -3058,12 +4647,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-3pm, 5pm-10pm; Tue 11am-3pm, 5pm-10pm; Wed 11am-3pm, 5pm-10pm; Thu 11am-3pm, 5pm-10pm; Fri 11am-3pm, 5pm-10pm; Sat 11am-3pm, 5pm-10pm; Sun closed",
   "link": "https://www.google.com/maps/place/RADICI+Pizzicheria+Salentina/data=!4m7!3m6!1s0x132f61bd90dc3c61:0xb7aa9d1f8bb3ada3!8m2!3d41.8924718!4d12.5058344!16s%2Fg%2F11cmpbs5pc!19sChIJYTzckL1hLxMRo62zix-dqrc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Southern Italian restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5545488421",
+  "price_source": ""
  },
  {
   "name": "Feelsgood",
@@ -3142,12 +4797,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 4:30pm-10:30pm; Tue 4:30pm-10:30pm; Wed 4:30pm-10:30pm; Thu 4:30pm-10:30pm; Fri 4:30pm-10:30pm; Sat 4:30pm-10:30pm; Sun closed",
   "link": "https://www.google.com/maps/place/Nerone/data=!4m7!3m6!1s0x132f61a5dd6d121b:0xe1cec88c833f72f8!8m2!3d41.9010851!4d12.4968924!16s%2Fg%2F11c6cd09s7!19sChIJGxJt3aVhLxMR-HI_g4zIzuE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "16:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "16:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "16:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "16:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "16:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "16:30",
+     "22:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5337292621",
+  "price_source": ""
  },
  {
   "name": "Taverna Urbana",
@@ -3247,12 +4944,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11pm; Tue closed; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12pm-11pm; Sat 12pm-11pm; Sun 12pm-11pm",
   "link": "https://www.google.com/maps/place/Marco+G+Osteria/data=!4m7!3m6!1s0x132f6040b2c3922b:0xa49842274ddeb7cf!8m2!3d41.8890547!4d12.5081276!16s%2Fg%2F1tw_qcd_!19sChIJK5LDskBgLxMRz7feTSdCmKQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/9595591817",
+  "price_source": ""
  },
  {
   "name": "La Pecora Pazza",
@@ -3268,12 +5007,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6pm-11:30pm; Tue 6pm-11:30pm; Wed 6pm-11:30pm; Thu 6pm-11:30pm; Fri 6pm-11:30pm; Sat 6pm-11:30pm; Sun 6pm-11:30pm",
   "link": "https://www.google.com/maps/place/La+Pecora+Pazza/data=!4m7!3m6!1s0x132f619140a4ba6f:0x49676bd35e63bacb!8m2!3d41.891173!4d12.5136663!16s%2Fg%2F1v273xmn!19sChIJb7qkQJFhLxMRy7pjXtNrZ0k",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5576824521",
+  "price_source": ""
  },
  {
   "name": "Osteria Emasi",
@@ -3373,12 +5159,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3:30pm, 6:30pm-11pm; Tue 12pm-3:30pm, 6:30pm-11pm; Wed 12pm-3:30pm, 6:30pm-11pm; Thu 12pm-3:30pm, 6:30pm-11pm; Fri 12pm-3:30pm, 6:30pm-11pm; Sat 12pm-3pm, 6:30pm-11pm; Sun 12pm-3:30pm, 6:30pm-11pm",
   "link": "https://www.google.com/maps/place/Ristorante+Le+Caveau/data=!4m7!3m6!1s0x132f61bd71bb7bc9:0xff78dd3a6339e208!8m2!3d41.8936906!4d12.5062168!16s%2Fg%2F1tfhw6_y!19sChIJyXu7cb1hLxMRCOI5YzrdeP8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13240416654",
+  "price_source": ""
  },
  {
   "name": "Restaurant Chinese Huaweiju",
@@ -3457,12 +5318,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3pm, 7pm-11pm; Tue 12pm-3pm, 7pm-11pm; Wed 12pm-3pm, 7pm-11pm; Thu 12pm-3pm, 7pm-11pm; Fri 12pm-3pm, 7pm-11pm; Sat 12pm-3pm, 7pm-11pm; Sun closed",
   "link": "https://www.google.com/maps/place/Trattoria+Vecchia+Roma/data=!4m7!3m6!1s0x132f61bc8af49cfd:0xdb173fd38c57770a!8m2!3d41.8936997!4d12.502435!16s%2Fg%2F1tf8qbtt!19sChIJ_Zz0irxhLxMRCndXjNM_F9s",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2161146588",
+  "price_source": ""
  },
  {
   "name": "Angelino \"ai Fori\" dal 1947",
@@ -3541,12 +5468,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11pm; Tue 12pm-11pm; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12pm-11pm; Sat 12pm-11pm; Sun 12pm-11pm",
   "link": "https://www.google.com/maps/place/Ristorante+Amedeo/data=!4m7!3m6!1s0x132f61a446c91b91:0x23e84a1859b89b4e!8m2!3d41.9000484!4d12.4984768!16s%2Fg%2F11b64l13m5!19sChIJkRvJRqRhLxMRTpu4WRhK6CM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4534591291",
+  "price_source": ""
  },
  {
   "name": "Trattoria Cecio",
@@ -3709,12 +5683,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-11pm; Tue 7:30am-11pm; Wed 7:30am-11pm; Thu 7:30am-11pm; Fri 7:30am-12am; Sat 7:30am-12am; Sun 7:30am-11pm",
   "link": "https://www.google.com/maps/place/Mercato+Centrale/data=!4m7!3m6!1s0x132f61a3aebdd395:0xc6574c1d49c0664d!8m2!3d41.8988083!4d12.5034472!16s%2Fg%2F11c1tr6ydp!19sChIJldO9rqNhLxMRTWbASR1MV8Y",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4578962983",
+  "price_source": ""
  },
  {
   "name": "Ristorante Alessio",
@@ -3793,12 +5814,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11pm; Tue 12pm-11pm; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12pm-11pm; Sat 12pm-11pm; Sun closed",
   "link": "https://www.google.com/maps/place/Nuova+Stella/data=!4m7!3m6!1s0x132f61bc1ec6f27d:0x10fbdef4c45576f7!8m2!3d41.8990046!4d12.4993186!16s%2Fg%2F11h47z2w43!19sChIJffLGHrxhLxMR93ZVxPTe-xA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5398459721",
+  "price_source": ""
  },
  {
   "name": "Osteria Cavour",
@@ -3877,12 +5940,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:30am-2:45pm, 6pm-10:30pm; Tue 11:30am-2:45pm, 6pm-10:30pm; Wed 11:30am-2:45pm, 6pm-10:30pm; Thu 11:30am-2:45pm, 6pm-10:30pm; Fri 11:30am-2:45pm, 6pm-10:30pm; Sat 11:30am-2:45pm, 6pm-10:30pm; Sun 11:30am-2:45pm, 6pm-10:30pm",
   "link": "https://www.google.com/maps/place/Ristorante+%22Al+Viminale%22/data=!4m7!3m6!1s0x132f61c1b9a9ea25:0x661279fc6df2d7ce!8m2!3d41.8999563!4d12.4934666!16s%2Fg%2F1vqt28nx!19sChIJJeqpucFhLxMRztfybfx5EmY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "14:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/10741305461",
+  "price_source": ""
  },
  {
   "name": "Seoul Restaurant",
@@ -3982,12 +6120,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3pm, 7pm-11pm; Tue 12pm-3pm, 7pm-11pm; Wed 12pm-3pm, 7pm-11pm; Thu 12pm-3pm, 7pm-11pm; Fri 12pm-3pm, 7pm-11pm; Sat closed; Sun 12pm-3pm, 7pm-11pm",
   "link": "https://www.google.com/maps/place/La+Matriciana+dal+1870/data=!4m7!3m6!1s0x132f61a58c2be77f:0x9b5988dfa0a8fb66!8m2!3d41.900263!4d12.4959937!16s%2Fg%2F1vbbct71!19sChIJf-crjKVhLxMRZvuooN-IWZs",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5837599685",
+  "price_source": ""
  },
  {
   "name": "Spaccio Pasta",
@@ -4087,12 +6291,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-5am; Tue 12pm-5am; Wed 12pm-5am; Thu 12pm-5am; Fri 12pm-5am; Sat 12pm-5am; Sun 12pm-5am",
   "link": "https://www.google.com/maps/place/La+Base+Ristorante/data=!4m7!3m6!1s0x132f61b15e47ed95:0xd8e38b1e5db01c14!8m2!3d41.8936767!4d12.4899975!16s%2Fg%2F1tcwbyl3!19sChIJle1HXrFhLxMRFBywXR6L49g",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Esquilino.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "05:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/3809848207",
+  "price_source": ""
  },
  {
   "name": "Ristorante Pizzeria La Cucina Nazionale",
@@ -4192,12 +6443,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3pm, 7:30pm-11pm; Tue 12pm-3pm, 7:30pm-11pm; Wed 12pm-3pm, 7:30pm-11pm; Thu 12pm-3pm, 7:30pm-11pm; Fri 12pm-3pm, 7:30pm-11pm; Sat 12pm-3pm, 7:30pm-11pm; Sun closed",
   "link": "https://www.google.com/maps/place/La+Fraschetta+di+Grottaperfetta/data=!4m7!3m6!1s0x13258b16a906ec6f:0xe07cbde99e48fe83!8m2!3d41.8427071!4d12.4912058!16s%2Fg%2F11g0sq0ntl!19sChIJb-wGqRaLJRMRg_5Inum9fOA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in EUR.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6563573590",
+  "price_source": ""
  },
  {
   "name": "Birreria Sam Beer Shop Roma",
@@ -4339,12 +6656,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-10pm; Tue 11am-10pm; Wed 11am-10pm; Thu 11am-10pm; Fri 11am-10pm; Sat 11am-10pm; Sun 11am-10pm",
   "link": "https://www.google.com/maps/place/Pastasciutta/data=!4m7!3m6!1s0x132f60f907d0b051:0xe07e7f5d9be47aa6!8m2!3d41.9120253!4d12.4753354!16s%2Fg%2F11ghfq3mb3!19sChIJUbDQB_lgLxMRpnrkm11_fuA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Flaminio.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6285679951",
+  "price_source": ""
  },
  {
   "name": "Siciliainbocca in Prati",
@@ -4444,12 +6808,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7am-8:30pm; Tue 7am-8:30pm; Wed 7am-8:30pm; Thu 7am-8:30pm; Fri 7am-1:30am; Sat 7am-1:30am; Sun 7am-1:30am",
   "link": "https://www.google.com/maps/place/Ristorante+Pizzeria+Popolo+Caff%C3%A8/data=!4m7!3m6!1s0x132f60f90bfb2f13:0x8b8c058bd8bfa078!8m2!3d41.912213!4d12.4755606!16s%2Fg%2F11bxdwn4vq!19sChIJEy_7C_lgLxMReKC_2IsFjIs",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Flaminio.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "01:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "01:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "01:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4888443027",
+  "price_source": ""
  },
  {
   "name": "Baja",
@@ -4507,12 +6918,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 1pm-3pm, 5:30pm-1am; Tue 1pm-3pm, 5:30pm-1am; Wed 1pm-3pm, 5:30pm-1am; Thu 1pm-3pm, 5:30pm-1am; Fri 1pm-3pm, 5:30pm-1am; Sat 1pm-3pm, 5:30pm-1am; Sun 1pm-3pm, 5:30pm-12am",
   "link": "https://www.google.com/maps/place/Tiepolo+-+Bistrot+Bottiglieria+%28Via+G+Battista+Tiepolo%29/data=!4m7!3m6!1s0x132f60eed4496cd1:0x91e117e0167ff4e!8m2!3d41.924325!4d12.4693039!16s%2Fg%2F1tfd__62!19sChIJ0WxJ1O5gLxMRTv9nAX4RHgk",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Bistro in Flaminio.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "13:00",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6341768881",
+  "price_source": ""
  },
  {
   "name": "Siciliainbocca al Flaminio",
@@ -4633,12 +7119,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-9pm; Tue 10am-9pm; Wed 10am-9pm; Thu 10am-9pm; Fri 10am-9pm; Sat 10am-9pm; Sun closed",
   "link": "https://www.google.com/maps/place/Pomodorum/data=!4m7!3m6!1s0x132f613d0f47f05b:0xbed22437a01fd687!8m2!3d41.8963193!4d12.4947581!16s%2Fg%2F11j795b4_6!19sChIJW_BHDz1hLxMRh9YfoDck0r4",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pasta shop in Monti.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/12981728913",
+  "price_source": ""
  },
  {
   "name": "T. & C. Burger Lab",
@@ -4738,12 +7266,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10:30am-11pm; Tue 10:30am-11pm; Wed 10:30am-11pm; Thu 10:30am-11pm; Fri 10:30am-11pm; Sat 10:30am-11pm; Sun 10:30am-11pm",
   "link": "https://www.google.com/maps/place/Trieste+Pizza/data=!4m7!3m6!1s0x132f61b017bcc5b7:0x25ff17e55880a210!8m2!3d41.896299!4d12.4940417!16s%2Fg%2F11cjtkpw20!19sChIJt8W8F7BhLxMREKKAWOUX_yU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Monti.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4720638492",
+  "price_source": ""
  },
  {
   "name": "Pizzeria della Madonna dei Monti",
@@ -4927,12 +7502,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-10pm; Tue closed; Wed 12:30pm-10pm; Thu 12:30pm-10pm; Fri 12:30pm-10pm; Sat 12:30pm-10pm; Sun 12:30pm-10pm",
   "link": "https://www.google.com/maps/place/Sapori+e+Delizie/data=!4m7!3m6!1s0x132f61bb16568c17:0x9a5441d58f7d0637!8m2!3d41.8948982!4d12.4989921!16s%2Fg%2F119t7fxcq!19sChIJF4xWFrthLxMRNwZ9j9VBVJo",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Monti.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/3809845157",
+  "price_source": ""
  },
  {
   "name": "Cimarra 4 Pizzeria & Cocktail Bar (anche Senza Glutine)",
@@ -5158,12 +7775,58 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12pm-3:30pm, 6pm-11:30pm; Wed 12pm-11:30pm; Thu 12pm-11:30pm; Fri 12pm-11:30pm; Sat 6pm-11:30pm; Sun 6pm-11:30pm",
   "link": "https://www.google.com/maps/place/Il+Brigantino/data=!4m7!3m6!1s0x132f61bb20ece689:0xad73912dabf08dd1!8m2!3d41.8953977!4d12.4984334!16s%2Fg%2F1td8nbsz!19sChIJiebsILthLxMR0Y3wqy2Rc60",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Monti.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4398568389",
+  "price_source": ""
  },
  {
   "name": "Trattoria Valentino",
@@ -5305,12 +7968,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-10:30pm; Tue 12pm-10:30pm; Wed 12pm-10:30pm; Thu 12pm-10:30pm; Fri 12pm-10:30pm; Sat 12pm-10:30pm; Sun 12pm-10:30pm",
   "link": "https://www.google.com/maps/place/Osteria+Oliva/data=!4m7!3m6!1s0x132f61b1f11e72b3:0xb0db2488720f342f!8m2!3d41.8966477!4d12.4901232!16s%2Fg%2F11g7nnnf25!19sChIJs3Ie8bFhLxMRLzQPcogk27A",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Monti.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13505933601",
+  "price_source": ""
  },
  {
   "name": "Ristorante Broccoletti",
@@ -5347,12 +8057,115 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm; Tue 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm; Wed 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm; Thu 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm; Fri 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm; Sat 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm; Sun 12:30pm-2:30pm, 7pm-8pm, 10pm-11pm",
   "link": "https://www.google.com/maps/place/La+Carbonara+%28Monti%29/data=!4m7!3m6!1s0x132f61b1d21b09e5:0xa7b8bcd7be3563b7!8m2!3d41.8965804!4d12.4920574!16s%2Fg%2F1v70yshb!19sChIJ5Qkb0rFhLxMRt2M1vte8uKc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Monti.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "22:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4225145890",
+  "price_source": ""
  },
  {
   "name": "La Vecchia Roma",
@@ -5557,12 +8370,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7pm-12am; Tue 7pm-12am; Wed 7pm-12am; Thu 7pm-12am; Fri 7pm-12am; Sat 7pm-12am; Sun 7pm-12am",
   "link": "https://www.google.com/maps/place/Il+Pangocciolaio+-+Ostiense/data=!4m7!3m6!1s0x132f602bcd8672cd:0x4f51cb63f1683263!8m2!3d41.8719036!4d12.4793415!16s%2Fg%2F1pp2vcgmx!19sChIJzXKGzStgLxMRYzJo8WPLUU8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pastry shop in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5697195439",
+  "price_source": ""
  },
  {
   "name": "Pizzeria Ostiense",
@@ -5578,12 +8438,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6:30pm-1am; Tue closed; Wed 6:30pm-1am; Thu 6:30pm-1am; Fri 6:30pm-1am; Sat 6:30pm-1am; Sun 6:30pm-1am",
   "link": "https://www.google.com/maps/place/Pizzeria+Ostiense/data=!4m7!3m6!1s0x132f602a4afd6e93:0x52881d85fd2962a9!8m2!3d41.8715432!4d12.4797708!16s%2Fg%2F1q62m1h5m!19sChIJk279SipgLxMRqWIp_YUdiFI",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5384767307",
+  "price_source": ""
  },
  {
   "name": "Ilios - Street Food Greco",
@@ -5620,12 +8522,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-3pm, 7:30pm-12am; Tue 12:30pm-3pm, 7:30pm-12am; Wed 12:30pm-3pm, 7:30pm-12am; Thu 12:30pm-3pm, 7:30pm-12am; Fri 12:30pm-3pm, 7:30pm-12am; Sat 12:30pm-3pm, 7:30pm-12am; Sun 12:30pm-3pm, 7:30pm-12am",
   "link": "https://www.google.com/maps/place/Bull+Steak/data=!4m7!3m6!1s0x132f61d2e4b650ad:0xb1f673248c014780!8m2!3d41.8761091!4d12.4861589!16s%2Fg%2F12q4sf2kl!19sChIJrVC25NJhLxMRgEcBjCRz9rE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Steak house in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5297903150",
+  "price_source": ""
  },
  {
   "name": "Ristorante Il Girasole dal 1981",
@@ -5662,12 +8639,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-1am; Tue 12pm-1am; Wed 12pm-1am; Thu 12pm-1am; Fri 12pm-1am; Sat 6pm-2am; Sun 6pm-2am",
   "link": "https://www.google.com/maps/place/Il+Ponticello/data=!4m7!3m6!1s0x13258a8cedcd86cb:0x1a15138f0376878e!8m2!3d41.8517379!4d12.4764487!16s%2Fg%2F1v1m93f4!19sChIJy4bN7YyKJRMRjod2A48TFRo",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5439955720",
+  "price_source": ""
  },
  {
   "name": "Mama-ya Ramen",
@@ -5725,12 +8749,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 2:45pm-1pm, 2pm-7:30pm; Tue 2:45pm-1pm, 2pm-7:30pm; Wed 2:45pm-1pm, 2pm-7:30pm; Thu 2:45pm-1pm, 2pm-7:30pm; Fri 2:45pm-1pm, 2pm-7:30pm; Sat 2:45pm-1pm, 2pm-7:30pm; Sun closed",
   "link": "https://www.google.com/maps/place/Hostaria+da+Enzo+Roma/data=!4m7!3m6!1s0x132f602c70b04a7f:0x2184a1e6f2e8003f!8m2!3d41.8739816!4d12.4801669!16s%2Fg%2F1wdkzd2g!19sChIJf0qwcCxgLxMRPwDo8uahhCE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "14:45",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "19:30"
+    ]
+   ],
+   "tue": [
+    [
+     "14:45",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "19:30"
+    ]
+   ],
+   "wed": [
+    [
+     "14:45",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "19:30"
+    ]
+   ],
+   "thu": [
+    [
+     "14:45",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "19:30"
+    ]
+   ],
+   "fri": [
+    [
+     "14:45",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "19:30"
+    ]
+   ],
+   "sat": [
+    [
+     "14:45",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "19:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/11050696305",
+  "price_source": ""
  },
  {
   "name": "Sakana Sushi",
@@ -5746,12 +8836,83 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-2:30pm, 7:30pm-11pm; Tue 12:30pm-2:30pm, 7:30pm-11pm; Wed 7:30pm-11pm; Thu 12:30pm-2:30pm, 7:30pm-11pm; Fri 12:30pm-2:30pm, 7:30pm-11pm; Sat 12:30pm-2:30pm, 7:30pm-11pm; Sun 12:30pm-2:30pm, 7:30pm-11pm",
   "link": "https://www.google.com/maps/place/Sakana+Sushi/data=!4m7!3m6!1s0x132f602bd280d6ed:0xb8451a19500a5391!8m2!3d41.8718712!4d12.4790895!16s%2Fg%2F1hhj8lzlm!19sChIJ7daA0itgLxMRkVMKUBkaRbg",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Sushi restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5384767298",
+  "price_source": ""
  },
  {
   "name": "Nonna Cira - ostiense",
@@ -5788,12 +8949,102 @@
   "veg_flag": "veg_available",
   "veg_source": "listing veg tag",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 10am-12:30pm, 1pm-7:30pm, 8pm-11pm; Wed 10am-12:30pm, 1pm-7:30pm, 8pm-11pm; Thu 10am-12:30pm, 1pm-7:30pm, 8pm-11pm; Fri 10am-12:30pm, 1pm-7:30pm, 8pm-11pm; Sat 10am-12:30pm, 1pm-7:30pm, 8pm-11pm; Sun 10am-12:30pm, 1pm-7:30pm, 8pm-11pm",
   "link": "https://www.google.com/maps/place/Romeow+Cat+Bistrot/data=!4m7!3m6!1s0x132f602af3c26555:0xbf3982f97673ad6b!8m2!3d41.8705738!4d12.4815532!16s%2Fg%2F11b6h_xvty!19sChIJVWXC8ypgLxMRa61zdvmCOb8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Vegan restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:00",
+     "19:30"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:00",
+     "19:30"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:00",
+     "19:30"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:00",
+     "19:30"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:00",
+     "19:30"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "13:00",
+     "19:30"
+    ],
+    [
+     "20:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours relation/13007814",
+  "price_source": ""
  },
  {
   "name": "Osteria Fratelli Mori",
@@ -5830,12 +9081,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6:30pm-1am; Tue closed; Wed 6:30pm-1am; Thu 6:30pm-1am; Fri 6:30pm-1am; Sat 6:30pm-1am; Sun 6:30pm-1am",
   "link": "https://www.google.com/maps/place/Polpetta+Ostiense/data=!4m7!3m6!1s0x132f602a3a0037e9:0x25aae17ec3b36a38!8m2!3d41.8708303!4d12.4796793!16s%2Fg%2F11clh0kkl_!19sChIJ6TcAOipgLxMROGqzw37hqiU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "18:30",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5384767307",
+  "price_source": ""
  },
  {
   "name": "La Valle del Sacco",
@@ -5872,12 +9165,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7pm-12am; Tue 7pm-12am; Wed 7pm-12am; Thu 7pm-12am; Fri 7pm-12am; Sat 7pm-12am; Sun 7pm-12am",
   "link": "https://www.google.com/maps/place/Il+Secchio+e+l%27Olivaro+Porto+Fluviale/data=!4m7!3m6!1s0x132f602bc88717eb:0x58a255f2a93fddc1!8m2!3d41.8722737!4d12.4795195!16s%2Fg%2F1pp2x02z5!19sChIJ6xeHyCtgLxMRwd0_qfJVolg",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5697195439",
+  "price_source": ""
  },
  {
   "name": "Hopside",
@@ -5893,12 +9233,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6pm-1am; Tue 6pm-2am; Wed 6pm-2am; Thu 6pm-2am; Fri 6pm-2am; Sat 6pm-2am; Sun 6pm-1am",
   "link": "https://www.google.com/maps/place/Hopside/data=!4m7!3m6!1s0x132f602aebdc4857:0xde004ad8b386468b!8m2!3d41.8704579!4d12.482142!16s%2Fg%2F1pp2x8lqv!19sChIJV0jc6ypgLxMRi0aGs9hKAN4",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Gastropub in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "18:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "thu": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "fri": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "18:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/11964573970",
+  "price_source": ""
  },
  {
   "name": "Trattoria Zampagna",
@@ -5935,12 +9322,74 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12:30pm-3pm, 7:30pm-11pm; Wed 12:30pm-3pm, 7:30pm-11pm; Thu 12:30pm-3pm, 7:30pm-11pm; Fri 12:30pm-3pm, 7:30pm-11pm; Sat 12:30pm-3pm, 7:30pm-11pm; Sun 12:30pm-3pm",
   "link": "https://www.google.com/maps/place/Osteria+I+Maccheroncini/data=!4m7!3m6!1s0x13258a6205c71217:0x285e87dd14dd2344!8m2!3d41.8546096!4d12.4844787!16s%2Fg%2F1vp5_3yh!19sChIJFxLHBWKKJRMRRCPdFN2HXig",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "15:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/12608582029",
+  "price_source": ""
  },
  {
   "name": "Ramen Bar Akira",
@@ -5956,12 +9405,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-2:30pm, 7:30pm-10:30pm; Tue 12:30pm-2:30pm, 7:30pm-10:30pm; Wed 12:30pm-2:30pm, 7:30pm-10:30pm; Thu 12:30pm-2:30pm, 7:30pm-10:30pm; Fri 12:30pm-2:30pm, 7:30pm-10:30pm; Sat 12:30pm-2:30pm, 7:30pm-10:30pm; Sun 12:30pm-2:30pm, 7:30pm-10:30pm",
   "link": "https://www.google.com/maps/place/Ramen+Bar+Akira/data=!4m7!3m6!1s0x132f602ba3a5508b:0x79e089aadfa92170!8m2!3d41.8725273!4d12.4804686!16s%2Fg%2F11bz_xf8vv!19sChIJi1CloytgLxMRcCGp36qJ4Hk",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Japanese restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "22:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4517214278",
+  "price_source": ""
  },
  {
   "name": "Stellina Garbatella",
@@ -6082,12 +9606,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Open 24 hours",
   "link": "https://www.google.com/maps/place/Angeli+Rock/data=!4m7!3m6!1s0x132f602aebe71bc5:0x53890b086f250fc7!8m2!3d41.8603714!4d12.4787025!16s%2Fg%2F1tgs87x3!19sChIJxRvn6ypgLxMRxw8lbwgLiVM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Small plates restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2231704614",
+  "price_source": ""
  },
  {
   "name": "Al Peperoncino",
@@ -6103,12 +9674,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3:30pm, 7pm-12:30am; Tue 12pm-3:30pm, 7pm-12:30am; Wed 12pm-3:30pm, 7pm-12:30am; Thu 12pm-3:30pm, 7pm-12:30am; Fri 12pm-3:30pm, 7pm-12:30am; Sat 12pm-3:30pm, 7pm-12:30am; Sun closed",
   "link": "https://www.google.com/maps/place/Al+Peperoncino/data=!4m7!3m6!1s0x13258a8ebb51a0af:0xee432cd01eb324df!8m2!3d41.8534569!4d12.4770334!16s%2Fg%2F1tstmrkz!19sChIJr6BRu46KJRMR3ySzHtAsQ-4",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Ostiense.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/259122899",
+  "price_source": ""
  },
  {
   "name": "Tanto pè Magnà",
@@ -6292,12 +9929,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-12am; Tue 9am-12am; Wed 9am-12am; Thu 9am-12am; Fri 9am-12am; Sat 9am-12am; Sun closed",
   "link": "https://www.google.com/maps/place/Carrots+Caf%C3%A8/data=!4m7!3m6!1s0x132f60e0640972b9:0xdb527392136bea55!8m2!3d41.9265365!4d12.4806833!16s%2Fg%2F1tggd2tg!19sChIJuXIJZOBgLxMRVeprE5JzUts",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Parioli.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4952618121",
+  "price_source": ""
  },
  {
   "name": "Duke's",
@@ -6376,12 +10055,70 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7pm-10:30pm; Tue 7pm-10:30pm; Wed closed; Thu 12:30pm-3pm, 7pm-10:30pm; Fri 12:30pm-3pm, 7pm-10:30pm; Sat 12:30pm-3pm, 7pm-10:30pm; Sun 12:30pm-3pm, 7pm-10:30pm",
   "link": "https://www.google.com/maps/place/Koreamor+Ristorante+Coreano+Roma/data=!4m7!3m6!1s0x132f615e37375c45:0x717b70f1ea3b1163!8m2!3d41.8871096!4d12.5297756!16s%2Fg%2F11v9j_9ggf!19sChIJRVw3N15hLxMRYxE76vFwe3E",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Korean restaurant in Pigneto.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "wed": [],
+   "thu": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13326105001",
+  "price_source": ""
  },
  {
   "name": "Tira e Molla Roma",
@@ -6418,12 +10155,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 4:30pm-12am; Wed 4:30pm-12am; Thu 4:30pm-12am; Fri 4:30pm-12am; Sat 4:30pm-12am; Sun 4:30pm-12am",
   "link": "https://www.google.com/maps/place/Pinseria+romana+pigneto/data=!4m7!3m6!1s0x132f6189ff31d1b9:0xc145a4855efa959b!8m2!3d41.8882618!4d12.5296625!16s%2Fg%2F11g8fzk_8x!19sChIJudEx_4lhLxMRm5X6XoWkRcE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Pigneto.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/8971563615",
+  "price_source": ""
  },
  {
   "name": "MANGIO la cucina come a casa",
@@ -6481,12 +10260,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-1am; Tue 7:30am-1am; Wed 7:30am-1am; Thu 7:30am-1am; Fri 7:30am-1am; Sat 7:30am-1am; Sun 7:30am-1am",
   "link": "https://www.google.com/maps/place/Dar+Ciriola/data=!4m7!3m6!1s0x132f622141647d99:0xd55e781ec9ea5479!8m2!3d41.8869287!4d12.5346867!16s%2Fg%2F12hk_gvjl!19sChIJmX1kQSFiLxMReVTqyR54XtU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Sandwich shop in Pigneto.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4659895872",
+  "price_source": ""
  },
  {
   "name": "Osteria Degli Ubertini",
@@ -6523,12 +10349,67 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7pm-11pm; Tue 7pm-11pm; Wed 7pm-11pm; Thu 7pm-11pm; Fri 7pm-11pm; Sat 12pm-3pm, 7pm-11pm; Sun 12pm-3pm, 7pm-11pm",
   "link": "https://www.google.com/maps/place/Hokusai+Ramen/data=!4m7!3m6!1s0x132f6226263eaef9:0x946a26c65b4bf438!8m2!3d41.8924541!4d12.5334524!16s%2Fg%2F11f5dfxnpw!19sChIJ-a4-JiZiLxMROPRLW8YmapQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Ramen restaurant in Pigneto.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/10575306541",
+  "price_source": ""
  },
  {
   "name": "Mr Manzo Griglieria",
@@ -6649,12 +10530,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-1am; Tue 8am-1am; Wed 8am-1am; Thu 8am-1am; Fri 8am-2am; Sat 8am-2am; Sun 8am-1am",
   "link": "https://www.google.com/maps/place/Necci+dal+1924/data=!4m7!3m6!1s0x132f62275db3d117:0x15456c56e2742d40!8m2!3d41.889073!4d12.5302305!16s%2Fg%2F1tf8qbv2!19sChIJF9GzXSdiLxMRQC104lZsRRU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Pigneto.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/3964113658",
+  "price_source": ""
  },
  {
   "name": "Cargo",
@@ -6691,12 +10619,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-1:30am; Tue 8am-1:30am; Wed 8am-1:30am; Thu 8am-1:30am; Fri 8am-1:30am; Sat 8am-1:30am; Sun 8am-1:30am",
   "link": "https://www.google.com/maps/place/Bottiglieria+Pigneto/data=!4m7!3m6!1s0x132f618a00654a4b:0xab6c35a397711db5!8m2!3d41.8879204!4d12.5298986!16s%2Fg%2F1pp2vfldb!19sChIJS0plAIphLxMRtR1xl6M1bKs",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Pigneto.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "01:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2459494684",
+  "price_source": ""
  },
  {
   "name": "Da Domenico al Pigneto",
@@ -6880,12 +10855,24 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/Panino+Divino/data=!4m7!3m6!1s0x132f6066de509c2b:0x7382a4df63f825d1!8m2!3d41.9069202!4d12.4583953!16s%2Fg%2F1ptwwgd3q!19sChIJK5xQ3mZgLxMR0SX4Y9-kgnM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Deli in Prati restaurant.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6488092285",
+  "price_source": ""
  },
  {
   "name": "Vuliò",
@@ -7048,12 +11035,49 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6am-6pm; Tue 6am-6pm; Wed 6am-6pm; Thu 6am-6pm; Fri closed; Sat closed; Sun 7am-3:30pm",
   "link": "https://www.google.com/maps/place/Trecaff%C3%A8+-+Vaticano/data=!4m7!3m6!1s0x132f61413bc9aafd:0x797fdd87b91dd31c!8m2!3d41.9082158!4d12.4552257!16s%2Fg%2F11frjp2y25!19sChIJ_arJO0FhLxMRHNMduYfdf3k",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "fri": [],
+   "sat": [],
+   "sun": [
+    [
+     "07:00",
+     "15:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/9897480785",
+  "price_source": ""
  },
  {
   "name": "Café Mémé bistrot",
@@ -7069,12 +11093,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-3pm; Tue 8am-3pm; Wed 8am-3pm; Thu 8am-3pm; Fri 8am-3pm; Sat 8am-3pm; Sun closed",
   "link": "https://www.google.com/maps/place/Caf%C3%A9+M%C3%A9m%C3%A9+bistrot/data=!4m7!3m6!1s0x132f611b3f1206dd:0x572407e99c265c99!8m2!3d41.908836!4d12.4588147!16s%2Fg%2F11crz_gfzt!19sChIJ3QYSPxthLxMRmVwmnOkHJFc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Coffee shop in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/9779572710",
+  "price_source": ""
  },
  {
   "name": "Torcinello - Country Food & Drinks",
@@ -7174,12 +11240,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12am-3:30pm, 6pm-11pm; Tue 12am-3:30pm, 6pm-11pm; Wed 12am-3:30pm, 6pm-11pm; Thu 12am-3:30pm, 6pm-11pm; Fri 12am-3:30pm, 6pm-11pm; Sat 12am-4pm, 6pm-11pm; Sun 12am-4pm, 6pm-11pm",
   "link": "https://www.google.com/maps/place/Grekos/data=!4m7!3m6!1s0x132f6131ec858caf:0x25cee75aecafe64b!8m2!3d41.9092597!4d12.4671639!16s%2Fg%2F11f66gxsnq!19sChIJr4yF7DFhLxMRS-av7FrnziU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Greek restaurant in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "15:30"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "15:30"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "15:30"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "15:30"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "15:30"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4230122570",
+  "price_source": ""
  },
  {
   "name": "L'Archetto",
@@ -7195,12 +11336,49 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-12am; Tue 12pm-12am; Wed 12pm-12am; Thu 12pm-12am; Fri 12pm-12am; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/L%27Archetto/data=!4m7!3m6!1s0x132f605fd7da3037:0x7f0dff08d20226d0!8m2!3d41.9084601!4d12.4612194!16s%2Fg%2F1tg4hmwp!19sChIJNzDa119gLxMR0CYC0gj_DX8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4228365977",
+  "price_source": ""
  },
  {
   "name": "Hostaria Ago e Lillo",
@@ -7321,12 +11499,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 12pm-10pm; Wed 12pm-10pm; Thu 12pm-10pm; Fri 12pm-10pm; Sat 12pm-10pm; Sun 12pm-10pm",
   "link": "https://www.google.com/maps/place/Alla+Rampa+dei+Gracchi/data=!4m7!3m6!1s0x132f605fccfb5b17:0xd614a75e2b9ce6ba!8m2!3d41.908124!4d12.46201!16s%2Fg%2F11g8xd885f!19sChIJF1v7zF9gLxMRuuacK16nFNY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/8813890418",
+  "price_source": ""
  },
  {
   "name": "Tacito",
@@ -7342,12 +11562,37 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3pm, 6pm-11pm, 6pm-2am; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/Tacito/data=!4m7!3m6!1s0x132f6058cd7541e3:0x2d090e1b47f20c52!8m2!3d41.9079855!4d12.4670738!16s%2Fg%2F11g_yrjtv!19sChIJ40F1zVhgLxMRUgzyRxsOCS0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ],
+    [
+     "18:00",
+     "02:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4610449091",
+  "price_source": ""
  },
  {
   "name": "MiVà",
@@ -7405,12 +11650,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7pm-12am; Tue 7pm-12am; Wed 7pm-12am; Thu 7pm-12am; Fri 7pm-12am; Sat 7pm-12am; Sun closed",
   "link": "https://www.google.com/maps/place/La+Pratolina/data=!4m7!3m6!1s0x132f6108ead26227:0x9b208554378c8a9a!8m2!3d41.9098357!4d12.4636522!16s%2Fg%2F11nnvx71dm!19sChIJJ2LS6ghhLxMRmoqMN1SFIJs",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5435413218",
+  "price_source": ""
  },
  {
   "name": "Fratelli de Luca - Salad&Juice BAR (Prati)",
@@ -7678,12 +11965,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7am-2am; Tue 7am-2am; Wed 7am-2am; Thu 7am-2am; Fri 7am-2am; Sat 7am-2am; Sun 3:30pm-2am",
   "link": "https://www.google.com/maps/place/Lumiere/data=!4m7!3m6!1s0x132f605905e995cd:0xef75c90d9f1e0be5!8m2!3d41.906514!4d12.4691664!16s%2Fg%2F11b6jghcsl!19sChIJzZXpBVlgLxMR5Qsenw3Jde8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Bistro in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "02:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "02:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "15:30",
+     "02:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4739547145",
+  "price_source": ""
  },
  {
   "name": "Trattoria della Barchetta dal 1924",
@@ -7783,12 +12117,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-12am; Tue 11am-12am; Wed 11am-12am; Thu 11am-12am; Fri 11am-12am; Sat 11am-12am; Sun 11am-12am",
   "link": "https://www.google.com/maps/place/Saltimbocca+San+Lorenzo/data=!4m7!3m6!1s0x132f6184ce9e6c07:0x333c370dac203778!8m2!3d41.8972131!4d12.5128316!16s%2Fg%2F11kcncckfy!19sChIJB2yezoRhLxMReDcgrA03PDM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5557470322",
+  "price_source": ""
  },
  {
   "name": "Sanlollo - Pizza & Cucina",
@@ -7825,12 +12206,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6pm-11:30pm; Tue 6pm-11:30pm; Wed 6pm-11:30pm; Thu 6pm-11:30pm; Fri 6pm-11:30pm; Sat 6pm-11:30pm; Sun 6pm-11:30pm",
   "link": "https://www.google.com/maps/place/Pizzeria+Il+Grano/data=!4m7!3m6!1s0x132f619a235cedcd:0x911a193caa5149bd!8m2!3d41.8963393!4d12.5133044!16s%2Fg%2F1ptyc2rg2!19sChIJze1cI5phLxMRvUlRqjwZGpE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "18:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/3836415157",
+  "price_source": ""
  },
  {
   "name": "Trattoria Sapori Di Casa",
@@ -7846,12 +12274,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3:30pm, 7pm-12am; Tue 12pm-3:30pm, 7pm-12am; Wed 12pm-3:30pm, 7pm-12am; Thu 12pm-3:30pm, 7pm-12am; Fri 12pm-3:30pm, 7pm-12am; Sat 12pm-3:30pm, 7pm-12am; Sun 12pm-3:30pm, 7pm-12am",
   "link": "https://www.google.com/maps/place/Trattoria+Sapori+Di+Casa/data=!4m7!3m6!1s0x132f619fbd2abe27:0xe931fcb29ce65d49!8m2!3d41.9033791!4d12.5083245!16s%2Fg%2F1tfply_p!19sChIJJ74qvZ9hLxMRSV3mnLL8Mek",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5435192244",
+  "price_source": ""
  },
  {
   "name": "I Fratelli, Restaurant Pizzería",
@@ -7930,12 +12433,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3pm; Tue 12pm-3pm; Wed 12pm-3pm; Thu 12pm-3pm; Fri 12pm-3pm; Sat 12pm-3pm; Sun 12pm-3pm",
   "link": "https://www.google.com/maps/place/La+Trattoriola+di+Luca/data=!4m7!3m6!1s0x132f619984d4e28b:0x7d2822c0a9be183!8m2!3d41.8968234!4d12.5125245!16s%2Fg%2F11bvvzsqmz!19sChIJi-LUhJlhLxMRg-GbCiyC0gc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5188453292",
+  "price_source": ""
  },
  {
   "name": "Gelato San Lorenzo 100 % Naturale",
@@ -7951,12 +12501,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-12am; Tue 11am-12am; Wed 11am-12am; Thu 11am-12am; Fri 11am-12am; Sat 11am-12am; Sun 11am-12am",
   "link": "https://www.google.com/maps/place/Gelato+San+Lorenzo+100+%25+Naturale/data=!4m7!3m6!1s0x132f61999affb0ad:0x3e65153789268676!8m2!3d41.8969151!4d12.5118203!16s%2Fg%2F11c6_cp9v2!19sChIJrbD_mplhLxMRdoYmiTcVZT4",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Ice cream shop in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5557470322",
+  "price_source": ""
  },
  {
   "name": "Yes Food · San Lorenzo",
@@ -8035,12 +12632,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30pm-12:30am; Tue 7:30pm-12:30am; Wed 7:30pm-12:30am; Thu 7:30pm-12:30am; Fri 7:30pm-12:30am; Sat 7:30pm-12:30am; Sun 7:30pm-12:30am",
   "link": "https://www.google.com/maps/place/Pizzeria+Formula+1/data=!4m7!3m6!1s0x132f6199876690bb:0xd2fa71cc1d351eff!8m2!3d41.8969736!4d12.5126714!16s%2Fg%2F1tgv8zd4!19sChIJu5Bmh5lhLxMR_x41Hcxx-tI",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ],
+   "tue": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ],
+   "wed": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ],
+   "thu": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ],
+   "fri": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ],
+   "sat": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ],
+   "sun": [
+    [
+     "19:30",
+     "00:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/300578573",
+  "price_source": ""
  },
  {
   "name": "Pizzeria la Casetta",
@@ -8056,12 +12700,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-3pm, 7pm-11:30pm; Tue 12:30pm-3pm, 7pm-11:30pm; Wed 12:30pm-3pm, 7pm-11:30pm; Thu 12:30pm-3pm, 7pm-11:30pm; Fri 12:30pm-3pm, 7pm-11:30pm; Sat 12:30pm-3pm, 7pm-11:30pm; Sun closed",
   "link": "https://www.google.com/maps/place/Pizzeria+la+Casetta/data=!4m7!3m6!1s0x132f619c117d54e5:0x3cff881331553e30!8m2!3d41.9005571!4d12.5136943!16s%2Fg%2F1v3z_ybw!19sChIJ5VR9EZxhLxMRMD5VMROI_zw",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5921575315",
+  "price_source": ""
  },
  {
   "name": "Alice Pizza San Lorenzo",
@@ -8077,12 +12787,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-12am; Tue 10am-12am; Wed 10am-12am; Thu 10am-12am; Fri 10am-12am; Sat 10am-12am; Sun 10am-12am",
   "link": "https://www.google.com/maps/place/Alice+Pizza+San+Lorenzo/data=!4m7!3m6!1s0x132f619b785e514f:0x214455a1d4688ebe!8m2!3d41.8989751!4d12.5156636!16s%2Fg%2F11g6m0vwrk!19sChIJT1FeeJthLxMRvo5o1KFVRCE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in San Lorenzo.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5429107000",
+  "price_source": ""
  },
  {
   "name": "La Pantera Rosa",
@@ -8329,12 +13086,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7pm-1am; Tue 7pm-1am; Wed 7pm-1am; Thu 7pm-1am; Fri 7pm-1am; Sat 7pm-1am; Sun closed",
   "link": "https://www.google.com/maps/place/Pizzeria+Remo+A+Testaccio/data=!4m7!3m6!1s0x132f6031b53ece2d:0xa45ed4df81daa052!8m2!3d41.8809047!4d12.4754643!16s%2Fg%2F1th547kr!19sChIJLc4-tTFgLxMRUqDagd_UXqQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Testaccio.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "19:00",
+     "01:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/303538545",
+  "price_source": ""
  },
  {
   "name": "Nuovo Mondo",
@@ -8392,12 +13191,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-3pm, 7:30pm-11:30pm; Tue 12:30pm-3pm, 7:30pm-11:30pm; Wed 12:30pm-3pm, 7:30pm-11:30pm; Thu 12:30pm-3pm, 7:30pm-11:30pm; Fri 12:30pm-3pm, 7:30pm-11:30pm; Sat 12:30pm-3pm, 7:30pm-11:30pm; Sun closed",
   "link": "https://www.google.com/maps/place/Agustarello+A+Testaccio/data=!4m7!3m6!1s0x132f602fe1775465:0x548233c18b59bd5e!8m2!3d41.879551!4d12.4735801!16s%2Fg%2F1tmcv7hh!19sChIJZVR34S9gLxMRXr1Zi8EzglQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Testaccio.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4890074524",
+  "price_source": ""
  },
  {
   "name": "Checchino Dal 1887",
@@ -8434,12 +13299,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:45pm-2:45pm, 7pm-12am; Tue 12:45pm-2:45pm, 7pm-12am, closed; Wed 12:45pm-2:45pm, 7pm-12am; Thu 12:45pm-2:45pm, 7pm-12am; Fri 12:45pm-2:45pm, 7pm-12:15am; Sat 12:45pm-2:45pm, 7pm-12:15am; Sun 12:45pm-2:45pm, 7pm-12:15am",
   "link": "https://www.google.com/maps/place/Antico+Forno+a+Testaccio/data=!4m7!3m6!1s0x132f60304082425d:0x10208645ac0b5b18!8m2!3d41.8809271!4d12.4741085!16s%2Fg%2F1tht3lhk!19sChIJXUKCQDBgLxMRGFsLrEWGIBA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Testaccio.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:15"
+    ]
+   ],
+   "sat": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:15"
+    ]
+   ],
+   "sun": [
+    [
+     "12:45",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "00:15"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/7175498574",
+  "price_source": ""
  },
  {
   "name": "Tonnarello Scala",
@@ -8497,12 +13437,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:30am-11:30pm; Tue 11:30am-11:30pm; Wed 11:30am-11:30pm; Thu 11:30am-11:30pm; Fri 11:30am-11:30pm; Sat 11:30am-11:30pm; Sun 11:30am-11:30pm",
   "link": "https://www.google.com/maps/place/Nannarella+-+Trilussa/data=!4m7!3m6!1s0x132f6141e2d76a1d:0x375ee672081a0c8c!8m2!3d41.8913591!4d12.470248!16s%2Fg%2F11n4pwyvcy!19sChIJHWrX4kFhLxMRjAwaCHLmXjc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/6355881485",
+  "price_source": ""
  },
  {
   "name": "Tonnarello PoP",
@@ -8539,12 +13526,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5:30am-8pm; Tue 5:30am-8pm; Wed 5:30am-8pm; Thu 5:30am-8pm; Fri 5:30am-8pm; Sat 5:30am-8pm; Sun 6am-8pm",
   "link": "https://www.google.com/maps/place/Sesamo+Trastevere/data=!4m7!3m6!1s0x132f61613cabe581:0xc8bd6b40185f278c!8m2!3d41.887754!4d12.473321!16s%2Fg%2F11gnrlbvnl!19sChIJgeWrPGFhLxMRjCdfGEBrvcg",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Pizza restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "05:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:30",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "05:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:30",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2132925442",
+  "price_source": ""
  },
  {
   "name": "Gusteria Al 17 Roma",
@@ -8644,12 +13678,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Open 24 hours",
   "link": "https://www.google.com/maps/place/Bacco+In+Trastevere/data=!4m7!3m6!1s0x132f604704a5711b:0xc43434b42278c0ca!8m2!3d41.8920491!4d12.4688397!16s%2Fg%2F11b75h9f81!19sChIJG3GlBEdgLxMRysB4IrQ0NMQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "23:59"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5821375446",
+  "price_source": ""
  },
  {
   "name": "Come 'na Vorta Pasta e Vino - Santa Dorotea",
@@ -8707,12 +13788,39 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-12am; Tue closed; Wed closed; Thu closed; Fri 12pm-2am; Sat 12pm-2am; Sun closed",
   "link": "https://www.google.com/maps/place/Trapizzino+%7C+Trastevere/data=!4m7!3m6!1s0x132f6047a4202f85:0x764672d7a398ae61!8m2!3d41.8914551!4d12.4698954!16s%2Fg%2F11d_z0cfn_!19sChIJhS8gpEdgLxMRYa6Yo9dyRnY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Italian restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/1987147392",
+  "price_source": ""
  },
  {
   "name": "Ristorante Pinseria Da Massi",
@@ -8728,12 +13836,63 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11:30pm; Tue 12:45pm-11:30pm; Wed 12:45pm-11:30pm; Thu 12pm-11:30pm; Fri 12pm-11:30pm; Sat 12pm-11:30pm, 12pm-12am; Sun 12pm-11:30pm",
   "link": "https://www.google.com/maps/place/Ristorante+Pinseria+Da+Massi/data=!4m7!3m6!1s0x132f60473cec9b09:0xa014ee50f0bc9916!8m2!3d41.8917746!4d12.4678883!16s%2Fg%2F1tftt6pr!19sChIJCZvsPEdgLxMRFpm88FDuFKA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:45",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:45",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ],
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/7216808795",
+  "price_source": ""
  },
  {
   "name": "Prosciutteria Cantina dei Papi - Trastevere",
@@ -8749,12 +13908,71 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10:30am-11:30pm; Tue 10:30am-11:30pm; Wed 10:30am-11:30pm; Thu 10:30am-11:30pm; Fri 10:30am-11:30pm, 12am-1am, 10:30am-1am; Sat 10:30am-11:30pm, 10:30am-12am; Sun 10:30am-11:30pm",
   "link": "https://www.google.com/maps/place/Prosciutteria+Cantina+dei+Papi+-+Trastevere/data=!4m7!3m6!1s0x132f60476f457735:0x851746c7cdf44c16!8m2!3d41.8906684!4d12.4686514!16s%2Fg%2F11b6xjg8rz!19sChIJNXdFb0dgLxMRFkz0zcdGF4U",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:30",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "10:30",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:30",
+     "23:30"
+    ],
+    [
+     "00:00",
+     "01:00"
+    ],
+    [
+     "10:30",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:30",
+     "23:30"
+    ],
+    [
+     "10:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:30",
+     "23:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/11964591570",
+  "price_source": ""
  },
  {
   "name": "Osteria Galeassi 1907 | Trastevere",
@@ -8896,12 +14114,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:45pm-12am; Tue 12:45pm-12am; Wed 12:45pm-12am; Thu 12:45pm-12am; Fri 12:45pm-12am; Sat 12:45pm-12am; Sun 12:45pm-12am",
   "link": "https://www.google.com/maps/place/Hostaria+Del+Moro/data=!4m7!3m6!1s0x132f6047a1f13343:0x5ee7525a13110974!8m2!3d41.891043!4d12.46984!16s%2Fg%2F1tfdgx6p!19sChIJQzPxoUdgLxMRdAkRE1pS514",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:45",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4359093491",
+  "price_source": ""
  },
  {
   "name": "Ombre Rosse",
@@ -9064,12 +14329,63 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11pm; Tue 12pm-11pm; Wed 12pm-11pm; Thu 12pm-11pm; Fri 12am-12:15am, 12pm-12:15am; Sat 12pm-12:15am; Sun 12pm-12am",
   "link": "https://www.google.com/maps/place/Come+%27na+Vorta+Pasta+e+Vino+Osteria+-+Pelliccia/data=!4m7!3m6!1s0x132f61d3e005446b:0xaa511d5d98fd543f!8m2!3d41.890467!4d12.469789!16s%2Fg%2F11g0hbglhl!19sChIJa0QF4NNhLxMRP1T9mF0dUao",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "00:15"
+    ],
+    [
+     "12:00",
+     "00:15"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:15"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/9791083050",
+  "price_source": ""
  },
  {
   "name": "Papa Re - Trastevere",
@@ -9211,12 +14527,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-11:45pm; Tue 12pm-11:45pm; Wed 12pm-11:45pm; Thu 12pm-11:45pm; Fri 12pm-11:45pm; Sat 12pm-11:45pm; Sun 12pm-11:45pm",
   "link": "https://www.google.com/maps/place/Da+Vittorio+a+Trastevere/data=!4m7!3m6!1s0x132f6038450e85d1:0x4929fe56e27c3bb2!8m2!3d41.8881589!4d12.4704689!16s%2Fg%2F1v2dh2y6!19sChIJ0YUORThgLxMRsjt84lb-KUk",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:45"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2925063150",
+  "price_source": ""
  },
  {
   "name": "Il Duca in Trastevere",
@@ -9232,12 +14595,44 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 6:30pm-12am; Wed 6:30pm-12am; Thu 6:30pm-12am; Fri 6:30pm-12am; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/Il+Duca+in+Trastevere/data=!4m7!3m6!1s0x132f6047774793c1:0xc36b94dd719a60de!8m2!3d41.8906284!4d12.4693029!16s%2Fg%2F1tgcv9lc!19sChIJwZNHd0dgLxMR3mCacd2Ua8M",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "18:30",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "18:30",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "18:30",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "18:30",
+     "00:00"
+    ]
+   ],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4455036155",
+  "price_source": ""
  },
  {
   "name": "Osteria da Zi Umberto",
@@ -9379,12 +14774,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12:30pm-3pm, 7:30pm-11pm; Tue 12:30pm-3pm, 7:30pm-11pm; Wed 12:30pm-3pm, 7:30pm-11pm; Thu 12:30pm-3pm, 7:30pm-11pm; Fri 12:30pm-3pm, 7:30pm-11pm; Sat 12:30pm-3pm, 7:30pm-11pm; Sun closed",
   "link": "https://www.google.com/maps/place/Trattoria+Da+Enzo/data=!4m7!3m6!1s0x132f6038ddb52e7f:0xb5824e3488f5aaf8!8m2!3d41.8880847!4d12.4778554!16s%2Fg%2F1hg4xpgmj!19sChIJfy613ThgLxMR-Kr1iDROgrU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/1833917665",
+  "price_source": ""
  },
  {
   "name": "Taverna 51",
@@ -9400,12 +14861,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-12am; Tue 12pm-12am; Wed 12pm-12am; Thu 12pm-12am; Fri 12pm-12am; Sat 12pm-12am; Sun 12pm-12am",
   "link": "https://www.google.com/maps/place/Taverna+51/data=!4m7!3m6!1s0x132f603809ca649b:0x26ebcca0295a10c6!8m2!3d41.8896202!4d12.4715528!16s%2Fg%2F1tdhw1lg!19sChIJm2TKCThgLxMRxhBaKaDM6yY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5656461921",
+  "price_source": ""
  },
  {
   "name": "Miraggio Trastevere",
@@ -9463,12 +14971,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-1am; Tue 12pm-1am; Wed 12pm-1am; Thu 12pm-1am; Fri 12pm-1am; Sat 12pm-1am; Sun 12pm-1am",
   "link": "https://www.google.com/maps/place/Vecchia+Trastevere/data=!4m7!3m6!1s0x132f604793c5a73d:0xbdc315aa9167055f!8m2!3d41.8906908!4d12.4707364!16s%2Fg%2F1q5bmd0bk!19sChIJPafFk0dgLxMRXwVnkaoVw70",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trastevere.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/7116210310",
+  "price_source": ""
  },
  {
   "name": "Trentaquattro Roma - Largo Argentina",
@@ -9489,7 +15044,10 @@
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trionfale.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "price": "Ticketed (price not stated)",
+  "hours_source": "",
+  "price_source": "OSM fee=yes way/23955329"
  },
  {
   "name": "Tonnarello San Pietro",
@@ -9505,12 +15063,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-11pm; Tue 9am-11pm; Wed 9am-11pm; Thu 9am-11pm; Fri 9am-11pm; Sat 9am-11pm; Sun 9am-11pm",
   "link": "https://www.google.com/maps/place/Tonnarello+San+Pietro/data=!4m7!3m6!1s0x132f61490bffd693:0x249262512c349555!8m2!3d41.9048543!4d12.4589588!16s%2Fg%2F11vpmsvp74!19sChIJk9b_C0lhLxMRVZU0LFFikiQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trionfale.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/13108510803",
+  "price_source": ""
  },
  {
   "name": "Trentaquattro Roma • Navona",
@@ -9589,12 +15194,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-10pm; Tue 12pm-10pm; Wed 12pm-10pm; Thu 12pm-10pm; Fri 12pm-10pm; Sat 12pm-10pm; Sun closed",
   "link": "https://www.google.com/maps/place/El+Ma%C3%ADz+-+Roma+Prati/data=!4m7!3m6!1s0x132f6062338d7613:0x1aee2336a6835819!8m2!3d41.9089176!4d12.4542201!16s%2Fg%2F11c34jqmx9!19sChIJE3aNM2JgLxMRGViDpjYj7ho",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Venezuelan restaurant in Trionfale.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/10568688246",
+  "price_source": ""
  },
  {
   "name": "L'altra Guancia",
@@ -9862,12 +15509,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-4pm, 7pm-11pm; Tue 12pm-4pm, 7pm-11pm; Wed 12pm-4pm, 7pm-11pm; Thu 12pm-4pm, 7pm-11pm; Fri 12pm-4pm, 7pm-11pm; Sat 12pm-4pm, 7pm-11pm; Sun 12pm-4pm, 7pm-11pm",
   "link": "https://www.google.com/maps/place/Osteria+Nuvolari/data=!4m7!3m6!1s0x132f605d8aeb6ad7:0xecb1602b8aa67187!8m2!3d41.9042015!4d12.4609201!16s%2Fg%2F12hlc3gcm!19sChIJ12rril1gLxMRh3Gmiitgsew",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trionfale.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/10010516962",
+  "price_source": ""
  },
  {
   "name": "Osteria delle Commari",
@@ -9904,12 +15626,44 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-12:30am; Tue 8am-12:30am; Wed 8am-12:30am; Thu 8am-12:30am; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/F%C3%A1brica/data=!4m7!3m6!1s0x132f6062f245d9c7:0x9dfd0965cc0e9c87!8m2!3d41.9101418!4d12.4519715!16s%2Fg%2F1vnnfmnb!19sChIJx9lF8mJgLxMRh5wOzGUJ_Z0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Trionfale.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "00:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "00:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "00:30"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "00:30"
+    ]
+   ],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/2590485571",
+  "price_source": ""
  },
  {
   "name": "Da Gabriele",
@@ -10009,12 +15763,78 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 12pm-3:30pm, 7pm-12am; Tue closed; Wed 12pm-3:30pm, 7pm-12am; Thu 12pm-3:30pm, 7pm-12am; Fri 12pm-3:30pm, 7pm-12am; Sat 12pm-3:30pm, 7pm-12am; Sun 12pm-3:30pm, 7pm-12am",
   "link": "https://www.google.com/maps/place/Ristorante+La+Fornace/data=!4m7!3m6!1s0x132f607b0189312b:0xbf2ae8321282b524!8m2!3d41.9046211!4d12.4470526!16s%2Fg%2F1tpmd8pb!19sChIJKzGJAXtgLxMRJLWCEjLoKr8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Roman restaurant in Trionfale.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4815851742",
+  "price_source": ""
  },
  {
   "name": "Ristorante Capperi!",
@@ -10051,12 +15871,29 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat 9am-1:15pm; Sun closed",
   "link": "https://www.google.com/maps/place/Colonna+Gallery/data=!4m7!3m6!1s0x132f604d4f5994a1:0x57bf866804482dd0!8m2!3d41.8975648!4d12.4847388!16s%2Fm%2F027kh23!19sChIJoZRZT01gLxMR0C1IBGiGv1c",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Art museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [
+    [
+     "09:00",
+     "13:15"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/1649776329",
+  "price_source": ""
  },
  {
   "name": "ICCR (International Christian Church Rome)",
@@ -10116,14 +15953,61 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7am-6:30pm; Tue 7am-6:30pm; Wed 7am-6:30pm; Thu 7am-6:30pm; Fri 7am-6:30pm; Sat 7am-6:30pm; Sun 7am-6:30pm",
   "link": "https://www.google.com/maps/place/Basilica+of+San+Giovanni+in+Laterano/data=!4m7!3m6!1s0x132f61bf7fcaab73:0x130be9f915490f8!8m2!3d41.8858811!4d12.505673!16zL20vMDFkXzJz!19sChIJc6vKf79hLxMR-JBUkZ--MAE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Basilica.",
   "state": "Lazio",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/San_Giovanni_in_Laterano_2021.jpg/1280px-San_Giovanni_in_Laterano_2021.jpg",
-  "img_credit": "NikonZ7II · CC BY-SA 4.0"
+  "img_credit": "NikonZ7II · CC BY-SA 4.0",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "18:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours relation/36444",
+  "price_source": ""
  },
  {
   "name": "Church of St Ignatius of Loyola",
@@ -10302,7 +16186,7 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 9am-1pm, 3pm-7pm; Wed 9am-1pm, 3pm-7pm; Thu 9am-1pm, 3pm-7pm; Fri 9am-1pm, 3pm-7pm; Sat 3pm-8pm; Sun closed",
   "link": "https://www.google.com/maps/place/Chiesa+di+Sant%27Agnese+in+Agone/data=!4m7!3m6!1s0x132f604557adc5f3:0x896b94c3332ab951!8m2!3d41.8988438!4d12.4725523!16zL20vMDg2aG04!19sChIJ88WtV0VgLxMRUbkqM8OUa4k",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
@@ -10310,7 +16194,60 @@
   "state": "Lazio",
   "alias": "Sant'Agnese in Agone",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Fa%C3%A7ade_of_Sant%27Agnese_in_Agone%2C_Piazza_Navona%2C_Rome.jpg/1280px-Fa%C3%A7ade_of_Sant%27Agnese_in_Agone%2C_Piazza_Navona%2C_Rome.jpg",
-  "img_credit": "Wilfredo Rodríguez (Wilfredor) · CC0"
+  "img_credit": "Wilfredo Rodríguez (Wilfredor) · CC0",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/52333460",
+  "price_source": ""
  },
  {
   "name": "Santa Prassede",
@@ -10502,12 +16439,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9:30am-7:30pm; Tue 9:30am-7:30pm; Wed 9:30am-7:30pm; Thu 9:30am-7:30pm; Fri 9:30am-7:30pm; Sat 9:30am-7:30pm; Sun 9:30am-7:30pm",
   "link": "https://www.google.com/maps/place/Mercati+di+Traiano+Museo+dei+Fori+Imperiali/data=!4m7!3m6!1s0x132f61b2f1ddeb61:0xb1a89a4d8db4a6bd!8m2!3d41.8956413!4d12.4862481!16zL20vMDk0YjFu!19sChIJYevd8bJhLxMRvaa0jU2aqLE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours relation/2051641",
+  "price_source": ""
  },
  {
   "name": "Basilica of Saint Mary of the Angels and Martyrs",
@@ -10544,14 +16528,61 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-7pm; Tue 9am-7pm; Wed 9am-7pm; Thu 9am-7pm; Fri 10am-8pm; Sat 10am-8pm; Sun 10am-8pm",
   "link": "https://www.google.com/maps/place/Galleria+Doria+Pamphilj/data=!4m7!3m6!1s0x132f604d7b1b4a17:0xc690f450b64792d0!8m2!3d41.8979782!4d12.4815742!16zL20vMDVzOG5y!19sChIJF0obe01gLxMR0JJHtlD0kMY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Art gallery.",
   "state": "Lazio",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Palazzo_Doria_Pamphilj.jpg/1280px-Palazzo_Doria_Pamphilj.jpg",
-  "img_credit": "Fiat 500e · CC BY 4.0"
+  "img_credit": "Fiat 500e · CC BY 4.0",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/706793341",
+  "price_source": "OSM fee=yes node/706793341"
  },
  {
   "name": "Centrale Montemartini",
@@ -10567,12 +16598,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 9am-7pm; Wed 9am-7pm; Thu 9am-7pm; Fri 9am-7pm; Sat 9am-7pm; Sun 9am-7pm",
   "link": "https://www.google.com/maps/place/Centrale+Montemartini/data=!4m7!3m6!1s0x13258a819ce5c3a5:0x64275bf95e6cdd78!8m2!3d41.8668184!4d12.4780544!16s%2Fg%2F1225qfps!19sChIJpcPlnIGKJRMReN1sXvlbJ2Q",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours way/130039228",
+  "price_source": "OSM fee=yes way/130039228"
  },
  {
   "name": "Basilica di Santa Croce in Gerusalemme",
@@ -10588,14 +16661,61 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-7pm; Tue 7:30am-7pm; Wed 7:30am-7pm; Thu 7:30am-7pm; Fri 7:30am-7pm; Sat 7:30am-7pm; Sun 7:30am-7pm",
   "link": "https://www.google.com/maps/place/Basilica+di+Santa+Croce+in+Gerusalemme/data=!4m7!3m6!1s0x132f6193c1402521:0x10ff2e36bbfd3440!8m2!3d41.8883893!4d12.515542!16zL20vMDhzZzNr!19sChIJISVAwZNhLxMRQDT9uzYu_xA",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Basilica.",
   "state": "Lazio",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Santa_croce_di_gerusalemme_at_Night.jpg/1280px-Santa_croce_di_gerusalemme_at_Night.jpg",
-  "img_credit": "Livioandronico2013 · CC BY-SA 4.0"
+  "img_credit": "Livioandronico2013 · CC BY-SA 4.0",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/998191514",
+  "price_source": ""
  },
  {
   "name": "National Etruscan Museum of Villa Giulia",
@@ -10702,14 +16822,85 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-12:30pm, 4pm-7pm; Tue 7:30am-12:30pm, 4pm-7pm; Wed 7:30am-12:30pm, 4pm-7pm; Thu 7:30am-12:30pm, 4pm-7pm; Fri 7:30am-12:30pm, 4pm-7pm; Sat 7:30am-7pm; Sun 7:30am-1:30pm, 4:30pm-7pm",
   "link": "https://www.google.com/maps/place/Parish+Basilica+of+Santa+Maria+del+Popolo/data=!4m7!3m6!1s0x132f60f8c2edcf9f:0xb8093116ed4429ad!8m2!3d41.9114632!4d12.4762433!16zL20vMDg3eDE5!19sChIJn8_twvhgLxMRrSlE7RYxCbg",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Basilica.",
   "state": "Lazio",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Roma_-_Basilica_di_Santa_Maria_del_Popolo_-_2024-09-24_14-54-11_001.JPG/1280px-Roma_-_Basilica_di_Santa_Maria_del_Popolo_-_2024-09-24_14-54-11_001.JPG",
-  "img_credit": "BeshevI · CC BY-SA 4.0"
+  "img_credit": "BeshevI · CC BY-SA 4.0",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "12:30"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "12:30"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "12:30"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "12:30"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "12:30"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "13:30"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/52430153",
+  "price_source": ""
  },
  {
   "name": "Fontana della Barcaccia",
@@ -10817,12 +17008,24 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/Basilica+di+Santo+Stefano+Rotondo+al+Celio/data=!4m7!3m6!1s0x132f61c7cae3e9fb:0xbd7d43e12d2fbcc2!8m2!3d41.8846895!4d12.4966777!16zL20vMGJfcm55!19sChIJ--njysdhLxMRwrwvLeFDfb0",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Catholic church.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours relation/1576101",
+  "price_source": ""
  },
  {
   "name": "Basilica of St Lawrence Outside the Walls",
@@ -10880,14 +17083,26 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/place/Church+of+Domine+Quo+Vadis/data=!4m7!3m6!1s0x13258a7581d00583:0x7c8e49a70850eddc!8m2!3d41.8664692!4d12.503729!16zL20vMGN0amQ!19sChIJgwXQgXWKJRMR3O1QCKdJjnw",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Catholic church.",
   "state": "Lazio",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Domine_quo_vadis_%28Santa_Maria_in_Palmis%29_-_esterno.jpg/1280px-Domine_quo_vadis_%28Santa_Maria_in_Palmis%29_-_esterno.jpg",
-  "img_credit": "SonyGM · CC BY 4.0"
+  "img_credit": "SonyGM · CC BY 4.0",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/50773070",
+  "price_source": ""
  },
  {
   "name": "Basilica of Saint Sylvester the First",
@@ -11139,12 +17354,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 9am-7pm; Wed 9am-7pm; Thu 9am-7pm; Fri 9am-7pm; Sat 9am-7pm; Sun 9am-7pm",
   "link": "https://www.google.com/maps/place/Galleria+Borghese/data=!4m7!3m6!1s0x132f610456d7e6ab:0x1bb4a47639e07bbf!8m2!3d41.9142103!4d12.4921442!16zL20vMDM2XzJm!19sChIJq-bXVgRhLxMRv3vgOXaktBs",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Art museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/1440405490",
+  "price_source": "OSM fee=yes node/1440405490"
  },
  {
   "name": "National Gallery of Modern and Contemporary Art",
@@ -11244,12 +17501,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9:30am-12:30pm, 2:30pm-5:30pm; Tue 9:30am-12:30pm, 2:30pm-5:30pm; Wed 9:30am-12:30pm, 2:30pm-5:30pm; Thu 9:30am-12:30pm, 2:30pm-5:30pm; Fri 9:30am-12:30pm, 2:30pm-5:30pm; Sat 9:30am-12:30pm, 2:30pm-5:30pm; Sun 9:30am-12:30pm, 2:30pm-5:30pm",
   "link": "https://www.google.com/maps/place/Museo+e+Cripta+dei+Cappuccini/data=!4m7!3m6!1s0x132f61abcaf9456f:0xd39a2a2fb5bc0a0d!8m2!3d41.9049618!4d12.4885354!16s%2Fm%2F026k14c!19sChIJb0X5yqthLxMRDQq8tS8qmtM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "12:30"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/6563065029",
+  "price_source": "OSM fee=yes node/6563065029"
  },
  {
   "name": "Palazzo della Civiltà Italiana",
@@ -11287,12 +17619,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 9am-7:45pm; Wed 9am-7:45pm; Thu 9am-7:45pm; Fri 9am-7:45pm; Sat 9am-7:45pm; Sun 9am-7:45pm",
   "link": "https://www.google.com/maps/place/Museo+Nazionale+Romano,+Palazzo+Altemps/data=!4m7!3m6!1s0x132f60506e18183d:0x6e3ed3cfdaaef07!8m2!3d41.9010945!4d12.47315!16s%2Fg%2F120hzfvq!19sChIJPRgYblBgLxMRB--q_Tzt4wY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Archaeological museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "09:00",
+     "19:45"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:45"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "19:45"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "19:45"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "19:45"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "19:45"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/677476578",
+  "price_source": "OSM fee=yes node/677476578"
  },
  {
   "name": "Jewish Museum",
@@ -11560,12 +17934,54 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 10am-7pm; Wed 10am-7pm; Thu 10am-7pm; Fri 10am-7pm; Sat 10am-7pm; Sun 10am-7pm",
   "link": "https://www.google.com/maps/place/Museo+di+Roma+-+Palazzo+Braschi/data=!4m7!3m6!1s0x132f604f815ae76d:0x43dcb90989920f77!8m2!3d41.897551!4d12.4727241!16s%2Fg%2F121dpmsf!19sChIJbedagU9gLxMRdw-SiQm53EM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/656829698",
+  "price_source": "OSM fee=yes node/656829698"
  },
  {
   "name": "National Roman Museum, Baths of Diocletian",
@@ -11602,12 +18018,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9:30am-7pm; Tue 9:30am-7pm; Wed 9:30am-7pm; Thu 9:30am-7pm; Fri 9:30am-7pm; Sat 9:30am-7:30pm; Sun 9:30am-7:30pm",
   "link": "https://www.google.com/maps/place/Museo+Leonardo+da+Vinci/data=!4m7!3m6!1s0x132f60458427e5d7:0x34d2d828e5c6bd40!8m2!3d41.896447!4d12.471899!16s%2Fg%2F11cn93bs6z!19sChIJ1-UnhEVgLxMRQL3G5SjY0jQ",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "09:30",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/4473463243",
+  "price_source": "OSM fee=yes node/4473463243"
  },
  {
   "name": "Santa Maria della Concezione dei Cappuccini",
@@ -11794,13 +18257,60 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8:30am-7:15pm; Tue 8:30am-7:15pm; Wed 8:30am-7:15pm; Thu 8:30am-7:15pm; Fri 8:30am-7:15pm; Sat 8:30am-7:15pm; Sun 9am-5:45pm",
   "link": "https://www.google.com/maps/place/Pantheon/data=!4m7!3m6!1s0x132f604f678640a9:0xcad165fa2036ce2c!8m2!3d41.8986108!4d12.4768729!16zL20vMDF4emR6!19sChIJqUCGZ09gLxMRLM42IPpl0co",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: source: Pantheon"
+  "category_source": "attraction-split: source: Pantheon",
+  "hours_week": {
+   "mon": [
+    [
+     "08:30",
+     "19:15"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "19:15"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "19:15"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "19:15"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "19:15"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "19:15"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "17:45"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours relation/3374342",
+  "price_source": "OSM fee=yes relation/3374342"
  },
  {
   "name": "Roman Forum",
@@ -11822,7 +18332,10 @@
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: source: Roman Forum"
+  "category_source": "attraction-split: source: Roman Forum",
+  "price": "Ticketed (price not stated)",
+  "hours_source": "",
+  "price_source": "OSM fee=yes relation/1841080"
  },
  {
   "name": "Monument to Victor Emmanuel II",
@@ -12057,12 +18570,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-10:45pm; Tue 10am-10:45pm; Wed 10am-10:45pm; Thu 10am-10:45pm; Fri 10am-10:45pm; Sat 10am-10:45pm; Sun 10am-10:45pm",
   "link": "https://www.google.com/maps/place/Campo+de%27+Fiori/data=!4m7!3m6!1s0x132f6055a903cf7d:0x1808fc7ca708f2c4!8m2!3d41.8956045!4d12.4721757!16zL20vMDdjMHF5!19sChIJfc8DqVVgLxMRxPIIp3z8CBg",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Plaza in Centro Storico.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "22:45"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/4703883291",
+  "price_source": ""
  },
  {
   "name": "Pyramid of Caius Cestius",
@@ -12122,13 +18682,88 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-12:30pm, 3pm-6pm; Tue 8am-12:30pm, 3pm-6pm; Wed 8am-12:30pm, 3pm-6pm; Thu 8am-12:30pm, 3pm-6pm; Fri 8am-12:30pm, 3pm-6pm; Sat 8am-12:30pm, 3pm-6pm; Sun 8am-12:30pm, 3pm-6pm",
   "link": "https://www.google.com/maps/place/Basilica+of+San+Pietro+in+Vincoli./data=!4m7!3m6!1s0x132f61b11e2931f5:0x323bdc76e4abd430!8m2!3d41.8937984!4d12.4931498!16zL20vMDN0MjQy!19sChIJ9TEpHrFhLxMRMNSr5HbcOzI",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "18:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/201882369",
+  "price_source": ""
  },
  {
   "name": "Basilica of San Clemente",
@@ -12144,13 +18779,84 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-12pm, 2pm-5:30pm; Tue 9am-12pm, 2pm-5:30pm; Wed 9am-12pm, 2pm-5:30pm; Thu 9am-12pm, 2pm-5:30pm; Fri 9am-12pm, 2pm-5:30pm; Sat 9am-12pm, 2pm-5:30pm; Sun 12pm-5:30pm",
   "link": "https://www.google.com/maps/place/Basilica+of+San+Clemente/data=!4m7!3m6!1s0x132f61b84d7e5de9:0x97e138e66d21b151!8m2!3d41.8893347!4d12.4975757!16zL20vMDJ6MGp6!19sChIJ6V1-TbhhLxMRUbEhbeY44Zc",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "12:00"
+    ],
+    [
+     "14:00",
+     "17:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "12:00"
+    ],
+    [
+     "14:00",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "12:00"
+    ],
+    [
+     "14:00",
+     "17:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "12:00"
+    ],
+    [
+     "14:00",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "12:00"
+    ],
+    [
+     "14:00",
+     "17:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "12:00"
+    ],
+    [
+     "14:00",
+     "17:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "17:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours relation/326080",
+  "price_source": ""
  },
  {
   "name": "Basilica dei Santi Silvestro e Martino ai Monti",
@@ -12430,12 +19136,59 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-2am; Tue 11am-2am; Wed 11am-2am; Thu 11am-2am; Fri 11am-2am; Sat 11am-2am; Sun 11am-2am",
   "link": "https://www.google.com/maps/place/Piazza+Risorgimento/data=!4m7!3m6!1s0x132f610003f5ce51:0xb2a48ee18e581718!8m2!3d41.9063574!4d12.4577978!16s%2Fg%2F11wxtykzhz!19sChIJUc71AwBhLxMRGBdYjuGOpLI",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "Historical landmark in Prati.",
-  "state": "Lazio"
+  "state": "Lazio",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours node/5552446180",
+  "price_source": ""
  },
  {
   "name": "Fountain of the Caryatids",
@@ -12561,13 +19314,60 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-8:30pm; Tue 7:30am-8:30pm; Wed 7:30am-8:30pm; Thu 7:30am-8:30pm; Fri 7:30am-8:30pm; Sat 7:30am-8:30pm; Sun 7:30am-8:30pm",
   "link": "https://www.google.com/maps/place/Basilica+of+Santa+Maria+in+Trastevere/data=!4m7!3m6!1s0x132f60387a58f4b3:0x366752f3f04c4022!8m2!3d41.889493!4d12.4698361!16zL20vMDVzbjRy!19sChIJs_RYejhgLxMRIkBM8PNSZzY",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/51368975",
+  "price_source": ""
  },
  {
   "name": "Church of Saint Benedict 'in Piscinula'",
@@ -12649,13 +19449,84 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-12:30pm, 4:30pm-6pm; Tue 10am-12:30pm, 4:30pm-6pm; Wed 10am-12:30pm, 4:30pm-6pm; Thu 10am-12:30pm, 4:30pm-6pm; Fri 10am-12:30pm, 4:30pm-6pm; Sat 10am-12:30pm, 4:30pm-6pm; Sun 11:30am-12:30pm",
   "link": "https://www.google.com/maps/place/Santa+Cecilia+in+Trastevere/data=!4m7!3m6!1s0x1325f67fa1e4ca39:0x51712c6212f628af!8m2!3d41.8875482!4d12.4759469!16zL20vMDhfa3N0!19sChIJOcrkoX_2JRMRryj2EmIscVE",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: source: Santa Cecilia in Trastevere"
+  "category_source": "attraction-split: source: Santa Cecilia in Trastevere",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "16:30",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "16:30",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "16:30",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "16:30",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "16:30",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "16:30",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "12:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/86250354",
+  "price_source": ""
  },
  {
   "name": "Portico of Octavia",
@@ -12737,13 +19608,60 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-8:30pm; Tue 7:30am-8:30pm; Wed 7:30am-8:30pm; Thu 7:30am-8:30pm; Fri 7:30am-8:30pm; Sat 7:30am-8:30pm; Sun 7:30am-8:30pm",
   "link": "https://www.google.com/maps/place/Chiesa+di+Santa+Maria+della+Scala/data=!4m7!3m6!1s0x132f60476a7b3925:0x5d2bd3465eea060b!8m2!3d41.8912139!4d12.4680059!16s%2Fm%2F026q7gr!19sChIJJTl7akdgLxMRCwbqXkbTK10",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/51368975",
+  "price_source": ""
  },
  {
   "name": "Chiesa di Santa Maria dell'Orto",
@@ -12826,13 +19744,55 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-2pm; Tue 9am-2pm; Wed 9am-2pm; Thu 9am-2pm; Fri 9am-2pm; Sat 9am-2pm; Sun closed",
   "link": "https://www.google.com/maps/place/Villa+Farnesina/data=!4m7!3m6!1s0x132f6046ce064599:0x8acb2ce457a03ef9!8m2!3d41.8936309!4d12.4673112!16zL20vMDZzdmd5!19sChIJmUUGzkZgLxMR-T6gV-Qsy4o",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/86249135",
+  "price_source": ""
  },
  {
   "name": "Ponte Fabricio",
@@ -12870,13 +19830,60 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-8:30pm; Tue 7:30am-8:30pm; Wed 7:30am-8:30pm; Thu 7:30am-8:30pm; Fri 7:30am-8:30pm; Sat 7:30am-8:30pm; Sun 7:30am-8:30pm",
   "link": "https://www.google.com/maps/place/Fontana+di+Santa+Maria+in+Trastevere/data=!4m7!3m6!1s0x132f603879ff1f4d:0x330d04d4b0eaae12!8m2!3d41.8895232!4d12.4702871!16s%2Fm%2F09v28h0!19sChIJTR__eThgLxMREq7qsNQEDTM",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "20:30"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/51368975",
+  "price_source": ""
  },
  {
   "name": "Ponte Cestio",
@@ -13070,13 +20077,55 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 10am-7pm; Wed 10am-7pm; Thu 10am-7pm; Fri 10am-7pm; Sat 10am-7pm; Sun 10am-7pm",
   "link": "https://www.google.com/maps/place/Galleria+Corsini+-+Gallerie+Nazionali+di+Arte+Antica/data=!4m7!3m6!1s0x132f6046cd81a655:0x5f7d250fbfbe6834!8m2!3d41.8932221!4d12.4668405!16s%2Fg%2F11b6jd0y2v!19sChIJVaaBzUZgLxMRNGi-vw8lfV8",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)",
+  "hours_source": "OSM opening_hours node/5070171858",
+  "price_source": "OSM fee=yes node/5070171858"
  },
  {
   "name": "Il muro della Costituzione Romana🧱",
@@ -13114,13 +20163,55 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 10am-8pm; Wed 10am-8pm; Thu 10am-8pm; Fri 10am-8pm; Sat 10am-8pm; Sun 10am-8pm",
   "link": "https://www.google.com/maps/place/Museo+di+Roma+in+Trastevere/data=!4m7!3m6!1s0x132f602f6e8683f1:0x254f569a93cf5011!8m2!3d41.8900178!4d12.4689658!16s%2Fg%2F121dcz7m!19sChIJ8YOGbi9gLxMREVDPk5pWTyU",
   "source": "Google Maps",
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lazio",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": "",
+  "hours_source": "OSM opening_hours way/203295310",
+  "price_source": ""
  },
  {
   "name": "Scalea del Tamburino",
