@@ -6,6 +6,7 @@ const COVER_INDEX = 'data/covers/index.json';
 const LS_ADDED = 'gp.added.v1';
 const LS_SAVED = 'gp.saved.v1';
 const LS_RECENT = 'gp.recent.v1';
+const LS_LAST = 'gp.last.v1';
 /* Four tabs, fixed. Anything a row calls nightlife or a day trip is folded into
    the tab it belongs to, and nothing else ever adds a fifth. */
 const KIND_META = {
@@ -94,6 +95,8 @@ function screenKey() {
   const parts = (location.hash.replace(/^#/, '') || '/').split('/').filter(Boolean);
   if (parts[0] === 'city' && parts[1]) return 'city:' + parts[1] + ':' + (parts[2] || '');
   if (parts[0] === 'p') return 'place:' + (parts[1] || '') + ':' + (parts[2] || '');
+  if (parts[0] === 'h') return 'hotel:' + (parts[1] || '') + ':' + (parts[2] || '');
+  if (parts[0] === 'near') return 'near:' + (parts[1] || '');
   if (parts[0] === 's') return 'search:' + decodeURIComponent(parts.slice(1).join('/') || '').toLowerCase();
   if (parts[0] === 'saved') return 'saved';
   if (parts[0] === 'add') return 'add';
@@ -187,6 +190,7 @@ const ICON = {
   go: '<path d="M9 5.5l6.5 6.5L9 18.5"/>',
   star: '<path d="M12 3.4l2.7 5.5 6.05.88-4.38 4.27 1.04 6.02L12 17.22l-5.41 2.85 1.04-6.02L3.25 9.78l6.05-.88z"/>',
   share: '<path d="M12 15.2V3.8M8.6 7.2L12 3.8l3.4 3.4"/><path d="M5 13.4v5.4a1.4 1.4 0 0 0 1.4 1.4h11.2a1.4 1.4 0 0 0 1.4-1.4v-5.4"/>',
+  near: '<circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="8"/><path d="M12 1v2.4M12 20.6V23M1 12h2.4M20.6 12H23"/>',
   pin: '<path d="M12 20.6c3.9-4.1 6.4-7.4 6.4-10.4a6.4 6.4 0 1 0-12.8 0c0 3 2.5 6.3 6.4 10.4z"/><circle cx="12" cy="10" r="2.3"/>',
   out: '<path d="M14.6 4.2h5.2v5.2M19.8 4.2l-7.9 7.9"/><path d="M18 13.7v5a1.3 1.3 0 0 1-1.3 1.3H5.3A1.3 1.3 0 0 1 4 18.7V7.3A1.3 1.3 0 0 1 5.3 6h5"/>',
   close: '<path d="M6.6 6.6l10.8 10.8M17.4 6.6L6.6 17.4"/>',
@@ -658,9 +662,14 @@ function route() {
   screen = screenKey();
   lastRoute = raw;
   document.body.dataset.screen = parts[0] || 'home';
+  if (parts[0] === 'city' || parts[0] === 'p' || parts[0] === 'h') {
+    writeJSON(LS_LAST, { hash: raw, slug: parts[1] || '', at: Date.now() });
+  }
 
   if (parts[0] === 'city' && parts[1]) return renderCity(decodeURIComponent(parts[1]), parts[2] || null);
   if (parts[0] === 'p' && parts[1] && parts[2] != null) return renderPlace(decodeURIComponent(parts[1]), parts[2]);
+  if (parts[0] === 'h' && parts[1] && parts[2] != null) return renderHotel(decodeURIComponent(parts[1]), parts[2]);
+  if (parts[0] === 'near' && parts[1]) return renderNear(parts[1]);
   if (parts[0] === 'add') return renderAdd();
   if (parts[0] === 'saved') return renderSaved();
   if (parts[0] === 's') return renderHome(decodeURIComponent(parts.slice(1).join('/') || ''));
@@ -753,7 +762,7 @@ function hotelCard(entry, row) {
   const metaKids = [];
   bits.forEach((b, n) => { if (n) metaKids.push(h('span', { class: 'sep' }, '·')); metaKids.push(b); });
 
-  const href = (row.link || '').trim();
+  const href = `#/h/${entry.slug}/${row._i}`;
   const inner = [
     h('div', { class: 'hotel-art' }, art),
     h('div', { class: 'hotel-body' },
@@ -762,10 +771,7 @@ function hotelCard(entry, row) {
       meta,
       (row.price_note || '').trim() ? h('p', { class: 'hotel-price' }, priceText(row.price_note)) : null)
   ];
-  const card = href
-    ? h('a', { class: 'hotelcard', href, target: '_blank', rel: 'noopener noreferrer' }, inner)
-    : h('div', { class: 'hotelcard' }, inner);
-  return card;
+  return h('a', { class: 'hotelcard', href }, inner);
 }
 
 function skeletonCards(n) {
@@ -817,6 +823,7 @@ function renderHome(prefill) {
       h('div', { class: 'sugrow', id: 'suggest', hidden: true })),
     h('div', { class: 'findrow' },
       h('button', { class: 'findbtn', type: 'button', onclick: e => locateMe(e.currentTarget) }, icon('pin'), 'Find my city'),
+      h('button', { class: 'findbtn', type: 'button', onclick: e => nearMe(e.currentTarget) }, icon('near'), 'Near me now'),
       h('button', { class: 'findbtn', type: 'button', onclick: () => openCityPicker() }, icon('go'), 'Pick a city')),
     results,
     browse
@@ -1447,6 +1454,179 @@ function resetCategoriesFor(tab) {
     state.filters.cats = new Set();
     state.lastTab = tab;
   }
+}
+
+
+/* ---------- near me now ---------- */
+
+function citiesNear(lat, lon, limitKm) {
+  if (!state.geo) return [];
+  const out = [];
+  for (const slug in state.geo) {
+    const p = state.geo[slug];
+    if (!p) continue;
+    const dLat = (p[0] - lat) * 111.32;
+    const dLon = (p[1] - lon) * 111.32 * Math.cos(lat * Math.PI / 180);
+    const km = Math.sqrt(dLat * dLat + dLon * dLon);
+    if (km <= limitKm) out.push({ slug, km });
+  }
+  out.sort((a, b) => a.km - b.km);
+  return out;
+}
+
+function nearMe(btn) {
+  if (!navigator.geolocation) { toast('This browser cannot share a location'); return; }
+  if (!state.geo) { toast('Still loading city positions. Try again in a moment.'); return; }
+  const label = btn.lastChild;
+  const original = label.nodeValue;
+  btn.disabled = true;
+  label.nodeValue = 'Finding you…';
+  navigator.geolocation.getCurrentPosition(
+    pos => {
+      btn.disabled = false;
+      label.nodeValue = original;
+      go(`#/near/${pos.coords.latitude.toFixed(4)},${pos.coords.longitude.toFixed(4)}`);
+    },
+    () => { btn.disabled = false; label.nodeValue = original; toast('Location is off. Pick a city instead.'); },
+    { timeout: 9000, maximumAge: 600000, enableHighAccuracy: false }
+  );
+}
+
+async function renderNear(arg) {
+  const [lat, lon] = String(arg).split(',').map(Number);
+  const token = ++routeToken;
+  closeSheet(true);
+  state.repaint = null;
+  state.current = null;
+  const view = $('#view');
+  view.innerHTML = '';
+  view.classList.remove('is-entering');
+  void view.offsetWidth;
+  view.classList.add('is-entering');
+
+  const near = citiesNear(lat, lon, 120).filter(c => findEntry(c.slug)).slice(0, 8);
+  if (!near.length) {
+    view.append(h('div', { class: 'pad' },
+      h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+      h('div', { class: 'empty' },
+        h('h2', null, 'No city in the guide near you'),
+        h('p', null, 'The nearest cities in this guide are further than 120 km away. Search for one instead.'),
+        h('p', null, h('a', { class: 'morelink', href: '#/' }, 'Back to the cities', icon('go'))))));
+    restoreScroll(screen);
+    return;
+  }
+
+  view.append(h('div', { class: 'pagehead' },
+    h('a', { class: 'backbtn', href: '#/', style: 'margin-left:0' }, icon('back'), 'Cities'),
+    h('h1', { style: 'margin-top:14px' }, 'Near you'),
+    h('p', null, `${near.length === 1 ? 'One city' : near.length + ' cities'} within ${Math.ceil(near[near.length - 1].km)} km, nearest first.`)));
+
+  for (const c of near) {
+    const entry = findEntry(c.slug);
+    if (!entry) continue;
+    let rows;
+    try { rows = await loadCity(entry.file); } catch (e) { continue; }
+    if (token !== routeToken) return;
+    rows = rows.filter(r => !r.hidden);
+    if (!rows.length) continue;
+    const sec = h('section', { class: 'area' });
+    sec.append(h('div', { class: 'areahead' },
+      h('span', { class: 'areaname' }, entry.city),
+      h('span', { class: 'areacount' }, `${c.km < 1 ? 'here' : Math.round(c.km) + ' km'} · ${rows.length}`)));
+    const list = h('div', { class: 'cards' });
+    const shown = rows.slice().sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 6);
+    shown.forEach(r => list.append(placeCard(entry, r, r._i)));
+    sec.append(list);
+    sec.append(h('p', { class: 'addlink-row' },
+      h('a', { class: 'addlink', href: `#/city/${entry.slug}` }, `All ${rows.length} in ${entry.city}`, icon('go'))));
+    view.append(sec);
+  }
+  restoreScroll(screen);
+}
+
+/* ---------- one hotel ---------- */
+
+async function renderHotel(slug, idx) {
+  const entry = findEntry(slug);
+  if (!entry) { go('#/'); return; }
+  const token = ++routeToken;
+  closeSheet(true);
+  state.repaint = null;
+  state.current = { slug, hotel: idx };
+  const view = $('#view');
+  view.innerHTML = '';
+  view.classList.remove('is-entering');
+  void view.offsetWidth;
+  view.classList.add('is-entering');
+
+  view.append(h('div', { class: 'pad' },
+    h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city),
+    h('div', { style: 'margin-top:20px' }, skeletonCards(3))));
+
+  const hotels = await loadHotels(slug);
+  if (token !== routeToken) return;
+  const key = String(idx).replace(/^h/, '');
+  const row = hotels.find((r, i) => String(r._i) === key || String(i) === key);
+  if (!row) { go(`#/city/${slug}/hotels`); return; }
+
+  /* photo strip: the property photo, then any extra rooms we hold */
+  const shots = [];
+  if ((row.photo || '').trim()) shots.push(row.photo.trim());
+  for (const p of (row.photos || [])) if (p && shots.indexOf(p) < 0) shots.push(p);
+  const strip = h('div', { class: shots.length > 1 ? 'detail-strip multi' : 'detail-strip' });
+  if (shots.length) {
+    for (const src of shots.slice(0, 6)) {
+      const img = h('img', { class: 'strip-img', src, alt: row.name, referrerpolicy: 'no-referrer', loading: 'lazy', decoding: 'async' });
+      img.addEventListener('error', () => { if (img.parentNode) img.parentNode.remove(); });
+      strip.append(img);
+    }
+  } else {
+    strip.append(h('div', { class: 'detail-art-none' }, h('span', null, 'No photo')));
+  }
+
+  const score = row.rating == null ? null : Number(row.rating);
+  const scale = row.rating_scale || 10;
+  const sub = row.scores || {};
+  const bars = ['Cleanliness', 'Staff', 'Comfort']
+    .filter(k => sub[k] != null)
+    .map(k => h('div', { class: 'barrow' },
+      h('span', { class: 'barlabel' }, k),
+      h('span', { class: 'bartrack' }, h('span', { class: 'barfill', style: `width:${Math.max(4, Math.min(100, Number(sub[k]) / 10 * 100))}%` })),
+      h('span', { class: 'barval' }, Number(sub[k]).toFixed(1))));
+
+  const book = (row.link || '').trim()
+    ? h('a', { class: 'bookbtn', href: row.link, target: '_blank', rel: 'noopener noreferrer' },
+        'Open on Booking.com', h('span', { class: 'booknote' }, 'leaves the app'))
+    : null;
+
+  /* The source writes the price as one long parenthetical. Lead with the number
+     and keep the conditions as a quiet line under it. */
+  const pn = (row.price_note || '').trim();
+  const pm = pn.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+  const priceHead = pm ? pm[1] : pn;
+  const priceSub = pm ? pm[2] : '';
+  /* and drop the price sentence from the blurb so it is not said twice */
+  const blurb = (row.description || '').replace(/\s*From\s*[\u20b9$\u20ac\u00a3][^.]*\.?\s*$/i, '').trim();
+
+  view.innerHTML = '';
+  view.append(
+    h('section', { class: 'detail hotel-detail' },
+      h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city),
+      strip,
+      h('div', { class: 'detail-body' },
+        h('h1', { class: 'detail-name' }, row.name),
+        h('p', { class: 'hotel-sub' }, [row.area, entry.city].filter(Boolean).join(' · ')),
+        priceHead ? h('p', { class: 'hotel-headline' }, priceText(priceHead)) : null,
+        priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
+        score == null ? null : h('div', { class: 'hotel-scorebig' },
+          h('span', { class: 'hsb-n' }, score.toFixed(1)),
+          h('span', { class: 'hsb-of' }, '/' + scale),
+          row.review_count != null ? h('span', { class: 'hsb-r' }, `${num(row.review_count)} reviews${row.review_count_source ? ' · ' + row.review_count_source : ''}`) : null),
+        bars.length ? h('div', { class: 'barbox' }, ...bars) : null,
+        blurb ? h('p', { class: 'note detail-desc' }, blurb) : null,
+        row.address ? h('p', { class: 'hotel-addr' }, row.address) : null,
+        book)));
+  restoreScroll(screen);
 }
 
 /* ---------- one place ---------- */
@@ -2144,6 +2324,13 @@ async function boot() {
   });
   window.addEventListener('scroll', onScroll, { passive: true });
   paintNav();
+  /* Opening the app again should cost nothing: pick up where the reader left. */
+  if (!location.hash || location.hash === '#' || location.hash === '#/') {
+    const last = readJSON(LS_LAST, null);
+    if (last && last.hash && last.slug && findEntry(last.slug)) {
+      history.replaceState(null, '', '#' + last.hash);
+    }
+  }
   route();
   onScroll();
   maybePrefetchSearch();
