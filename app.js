@@ -1015,7 +1015,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=100', srcset: './hero-sm.jpg?v=100 700w, ./hero.jpg?v=100 1000w', sizes: '100vw',
+    src: './hero.jpg?v=101', srcset: './hero-sm.jpg?v=101 700w, ./hero.jpg?v=101 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
