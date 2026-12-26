@@ -295,6 +295,16 @@ function money(amount, code) {
 
 /* Rewrite a price string into the reader's currency, keeping the rest of the
    text ("for two", "a night, taxes in") exactly as the data said it. */
+
+/* Every price on a detail screen carries the text it was built from, so a
+   currency change repaints it in place instead of waiting for a navigation. */
+function repaintPrices() {
+  document.querySelectorAll('[data-price]').forEach(el => {
+    const src = el.getAttribute('data-price');
+    if (src) el.textContent = priceText(src);
+  });
+}
+
 function priceText(text) {
   const s = (text || '').trim();
   if (!s) return s;
@@ -1631,7 +1641,7 @@ function compareBlock(rows) {
   rows.forEach(r => {
     list.append(h('a', { class: 'compare-row', href: r.href, target: '_blank', rel: 'noopener noreferrer' },
       h('span', { class: 'cr-app' }, r.app),
-      h('span', { class: 'cr-price' }, r.price || ''),
+      h('span', { class: 'cr-price', 'data-price': r.price || '' }, r.price || ''),
       h('span', { class: 'cr-note' }, r.note),
       h('span', { class: 'cr-go' }, icon('out'))));
   });
@@ -1737,6 +1747,7 @@ async function renderHotel(slug, idx) {
 
   const stay = hotelStay(row);
   const compare = compareBlock(compareRows(row, entry, stay));
+  state.repaint = repaintPrices;
 
   /* The source writes the price as one long parenthetical. Lead with the number
      and keep the conditions as a quiet line under it. */
@@ -1755,7 +1766,7 @@ async function renderHotel(slug, idx) {
       h('div', { class: 'detail-body' },
         shots.length ? h('h1', { class: 'detail-name' }, row.name) : null,
         h('p', { class: 'hotel-sub' }, shots.length ? [row.area, entry.city].filter(Boolean).join(' · ') : (row.category || '')),
-        priceHead ? h('p', { class: 'hotel-headline' }, priceText(priceHead)) : null,
+        priceHead ? h('p', { class: 'hotel-headline', 'data-price': priceHead }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         score == null ? null : h('div', { class: 'hotel-scorebig' },
           h('span', { class: 'hsb-n' }, score.toFixed(1)),
@@ -1887,6 +1898,7 @@ async function renderPlace(slug, rawIdx) {
   const priceSub = pm ? pm[2] : '';
   const hours = (row.hours || '').trim();
   const isEat = canonKind(row.kind) === 'eat';
+  state.repaint = repaintPrices;
   /* the hero already says the name and the area, so the line under it only
      carries what is new */
   const metaNoPhoto = [];
@@ -1904,7 +1916,7 @@ async function renderPlace(slug, rawIdx) {
       h('div', { class: 'detail-body' },
         stripShots.length ? h('h1', null, row.name) : null,
         h('p', { class: 'detail-meta' }, stripShots.length ? meta : metaNoPhoto),
-        priceHead ? h('p', { class: 'hotel-headline' }, priceText(priceHead)) : null,
+        priceHead ? h('p', { class: 'hotel-headline', 'data-price': priceHead }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null,
         h('div', { class: 'detail-rating' },
@@ -1914,7 +1926,7 @@ async function renderPlace(slug, rawIdx) {
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
         shots && shots.length > 1 ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
-        usefulDesc(row) ? h('p', { class: 'desc' }, usefulDesc(row)) : null,
+        usefulDesc(row) ? h('p', { class: 'desc', 'data-price': usefulDesc(row) }, priceText(usefulDesc(row))) : null,
         facts,
         isEat ? menuBlock(row) : null,
         h('p', { class: 'detail-note' },
