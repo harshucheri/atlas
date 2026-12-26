@@ -728,12 +728,36 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 .menu-none { margin-top: 12px; font-size: 13px; color: var(--ink2); line-height: 1.5; }
 
 /* ---------- no-photo art ---------- */
-.nophoto { position: relative; flex: 0 0 100%; height: 132px; overflow: hidden; background: var(--field); display: grid; align-items: end; pointer-events: none; border-bottom: 1px solid var(--line); }
-.nophoto-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.02); opacity: .92; }
-.nophoto-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,18,15,.12) 0%, rgba(20,18,15,.66) 100%); }
-.nophoto-copy { position: relative; padding: 16px 18px 18px; display: grid; gap: 5px; }
-.nophoto-name { font-family: var(--serif); font-size: 24px; line-height: 1.05; letter-spacing: -.024em; color: var(--ink); }
-.nophoto-area { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink3); }
+/* No photograph is a plate, not a gap: the place's own name set on a fine
+   woven ground, at the height of a photograph so the page keeps its rhythm.
+   No image request, nothing that reads as a loading state. */
+.nophoto { position: relative; flex: 0 0 100%; height: 250px; overflow: hidden;
+  background: var(--field); display: grid; place-items: center; text-align: center;
+  pointer-events: none; border-bottom: 1px solid var(--line); }
+.nophoto::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 10px, var(--line) 10px 11px),
+    repeating-linear-gradient(45deg, transparent 0 10px, var(--line) 10px 11px);
+  opacity: .5;
+}
+.nophoto::after {
+  content: ""; position: absolute; inset: 14px; pointer-events: none;
+  border: 1px solid var(--line); border-radius: 2px;
+}
+.nophoto-bg { display: none; }
+.nophoto-scrim { display: none; }
+.nophoto-copy { position: relative; padding: 28px 30px; display: grid; gap: 12px;
+  justify-items: center; max-width: 26ch; }
+.nophoto-name { font-family: var(--serif); font-size: clamp(26px, 7.2vw, 36px); line-height: 1.04;
+  letter-spacing: -.022em; color: var(--ink); text-wrap: balance; }
+.nophoto-area { font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink3); }
+@media (min-width: 900px) {
+  .nophoto { height: 420px; }
+  .nophoto-copy { padding: 40px 46px; max-width: 24ch; gap: 14px; }
+  .nophoto-name { font-size: clamp(32px, 3vw, 50px); }
+  .nophoto::after { inset: 22px; }
+}
 
 /* ---------- home tagline ---------- */
 .hero-tagline { margin-top: 8px; font-family: var(--serif); font-size: 17px; line-height: 1.35;

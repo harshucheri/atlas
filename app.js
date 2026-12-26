@@ -3046,7 +3046,12 @@ async function renderPlace(slug, rawIdx) {
             : null,
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
-        shots && shots.length > 1 ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
+        /* One photograph, one credit, one line: the image and the words cannot
+           disagree. With several photographs the credit belongs in the viewer,
+           where it follows the picture he is actually looking at. */
+        stripShots.length === 1 && (viewerCredit(stripShots[0], row) || (shots && shots[0] ? viewerCredit(shots[0], row) : ''))
+          ? h('p', { class: 'credit' }, viewerCredit(stripShots[0], row) || viewerCredit(shots[0], row))
+          : null,
         usefulDesc(row) ? h('p', { class: 'desc', 'data-price': usefulDesc(row) }, priceText(usefulDesc(row))) : null,
         facts,
         isEat ? menuBlock(row) : null,
