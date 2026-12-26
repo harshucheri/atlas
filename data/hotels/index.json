@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 29,
- "rows": 206,
+ "cities": 35,
+ "rows": 264,
  "index": [
   {
    "city": "Delhi",
@@ -267,6 +267,66 @@
    "rows": 11,
    "kind": "hotel",
    "areas": 6,
+   "depth": "full"
+  },
+  {
+   "city": "Naples",
+   "state": "Campania",
+   "country": "Italy",
+   "file": "naples.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "full"
+  },
+  {
+   "city": "Budapest",
+   "state": "Central Hungary",
+   "country": "Hungary",
+   "file": "budapest.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "full"
+  },
+  {
+   "city": "Berlin",
+   "state": "Berlin",
+   "country": "Germany",
+   "file": "berlin.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full"
+  },
+  {
+   "city": "Prague",
+   "state": "Prague",
+   "country": "Czechia",
+   "file": "prague.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full"
+  },
+  {
+   "city": "Athens",
+   "state": "Attica",
+   "country": "Greece",
+   "file": "athens.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full"
+  },
+  {
+   "city": "Vienna",
+   "state": "Vienna",
+   "country": "Austria",
+   "file": "vienna.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 4,
    "depth": "full"
   }
  ]
