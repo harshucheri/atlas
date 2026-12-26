@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 53,
- "rows": 428,
+ "cities": 56,
+ "rows": 446,
  "index": [
   {
    "city": "Delhi",
@@ -519,6 +519,36 @@
    "areas": 3,
    "depth": "full",
    "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Bologna",
+   "state": "Emilia-Romagna",
+   "country": "Italy",
+   "file": "bologna.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full"
+  },
+  {
+   "city": "Hamburg",
+   "state": "Hamburg",
+   "country": "Germany",
+   "file": "hamburg.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "full"
+  },
+  {
+   "city": "Turin",
+   "state": "Piedmont",
+   "country": "Italy",
+   "file": "turin.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "full"
   }
  ],
  "skipped_overlap": [
@@ -527,7 +557,9 @@
  ],
  "notes": {
   "lisbon": "No sub-Rs 10,000 row on purpose: the cheap guesthouses that clear the score bar fail the photo check (logo-only, facade-only, plain balcony), so the cheapest clean room is LR Guest House at Rs 10,115.",
-  "cologne": "Thin for its size (213 places): a widening pass over Altstadt, Deutz, Belgisches Viertel and Ehrenfeld is still owed.",
-  "thessaloniki": "Small inventory above the bar; ON Residence and Ifos were cut on photos (facade only)."
+  "cologne": "Widened over Altstadt, Belgisches Viertel, Ehrenfeld and Deutz. The independents either score under 8.3 with 500+ reviews or have no room photo on Booking (Legend is exterior-only, Stadtpalais shows its restaurant), so the file stays at 4 with the Hyatt Regency as the top end. Not a search failure: the pool is chains, country estates outside the city, and photo-less boutiques.",
+  "thessaloniki": "Small inventory above the bar; ON Residence and Ifos were cut on photos (facade only).",
+  "bologna": "Thin for 300 places: the city's top-scoring properties on Booking are guesthouses and B&Bs, and the 4-star centre hotels (Majestic, Commercianti, Corona d'Oro) did not appear in the score or price pools. A star-class pass is still owed.",
+  "hamburg": "No row under Rs 14,000: everything cheaper was a Motel One, Moxy, Holiday Inn or an airport/suburb property. Top end is the Atlantic at Rs 32,926."
  }
 }
