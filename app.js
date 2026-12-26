@@ -1217,6 +1217,47 @@ function paintBrowse(browse) {
 
 /* ---------- search ---------- */
 
+/* The index has shipped in two shapes: the older flat rows
+   [name, area, citySlug, kind, rating, reviews] and the newer one that also
+   carries the city table and each row's index inside its city file. Both are
+   read into one shape here, and every row leaves with the identity its place
+   page needs: the city slug and the row id. A row with no id is dropped rather
+   than offered as something that cannot open. */
+function normalizeIndex(d) {
+  const flat = Array.isArray(d);
+  const rows = flat ? d : (d && d.rows) || [];
+  const cities = flat ? null : (d.cities || null);
+  const cats = flat ? null : (d.cats || null);
+  const names = flat ? null : (d.names || null);
+  const seen = new Map();
+  const out = [];
+  for (let i = 0; i < rows.length; i++) {
+    const r = rows[i];
+    if (!Array.isArray(r)) continue;
+    let slug;
+    let id;
+    if (cities) {
+      slug = cities[r[2]] || '';
+      id = r[6];
+    } else {
+      /* the flat index lists each city's rows in file order, so a row's
+         position among its city's rows is its index in the city file */
+      slug = String(r[2] || '');
+      const n = seen.get(slug) || 0;
+      seen.set(slug, n + 1);
+      id = n;
+    }
+    if (!slug || id == null || id === '') continue;
+    out.push({
+      i, name: String(r[0] || ''), area: String(r[1] || ''), slug, id,
+      kind: r[3] || '', rating: r[4], reviews: r[5],
+      cat: cats ? (cats[r[7]] || '') : '',
+      cityName: names ? (names[r[8]] || '') : ''
+    });
+  }
+  return out;
+}
+
 async function ensureSearchIndex() {
   if (state.search.started) return;
   state.search.started = true;
@@ -1224,18 +1265,10 @@ async function ensureSearchIndex() {
     const res = await fetch(DATA_DIR + 'search.json', { cache: 'default' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const d = await res.json();
-    if (Array.isArray(d)) {
-      state.search.data = d;
-      state.search.cities = null;
-      state.search.cats = null;
-      state.search.names = null;
-    } else {
-      state.search.data = d.rows || [];
-      state.search.cities = d.cities || null;
-      state.search.cats = d.cats || null;
-      state.search.names = d.names || null;
-    }
+    state.search.rows = normalizeIndex(d);
+    state.search.data = state.search.rows;
   } catch (e) {
+    state.search.rows = [];
     state.search.data = [];
     state.search.error = e.message;
   }
@@ -1295,16 +1328,13 @@ function attrCandidates(q) {
    then the places themselves, then cities. */
 
 function buildAreaIndex() {
-  if (state.search.areaIndex || !state.search.data) return;
+  if (state.search.areaIndex || !state.search.rows) return;
   const m = new Map();
-  for (const row of state.search.data) {
-    const area = String(row[1] || '').trim();
+  for (const row of state.search.rows) {
+    const area = String(row.area || '').trim();
     if (!area) continue;
-    const slug = citySlugOf(row);
-    const key = slug + '|' + area.toLowerCase();
-    if (!m.has(key)) {
-      m.set(key, { name: area, slug, city: state.search.names ? (state.search.names[row[8]] || slug) : slug, n: 0 });
-    }
+    const key = row.slug + '|' + area.toLowerCase();
+    if (!m.has(key)) m.set(key, { name: area, slug: row.slug, city: row.cityName || row.slug, n: 0 });
     m.get(key).n++;
   }
   state.search.areaIndex = [...m.values()];
@@ -1337,7 +1367,7 @@ function paintSugPanel(raw) {
   const q = String(raw == null ? (state.search.q || '') : raw).trim().toLowerCase();
   state.sugItems = [];
   state.sugSel = -1;
-  if (q.length < 2 || !state.search.data || !state.search.data.length) { hideSugPanel(); return; }
+  if (q.length < 2 || !state.search.rows || !state.search.rows.length) { hideSugPanel(); return; }
   buildAreaIndex();
 
   /* A name he is part-way through typing should reach the city he is most
@@ -1355,16 +1385,16 @@ function paintSugPanel(raw) {
 
   const seen = new Set();
   const places = [];
-  for (const row of state.search.data) {
-    if (cityScore(row[0], q) < 40) continue;
-    const slug = citySlugOf(row);
-    const sig = slug + '|' + row[0] + '|' + row[6];
+  for (const row of state.search.rows) {
+    if (cityScore(row.name, q) < 40) continue;
+    if (row.id == null) continue;
+    const sig = row.slug + '|' + row.name + '|' + row.id;
     if (seen.has(sig)) continue;
     seen.add(sig);
-    places.push({ row, slug });
+    places.push(row);
     if (places.length >= 40) break;
   }
-  places.sort((x, y) => (y.row[4] || 0) - (x.row[4] || 0) || (y.row[5] || 0) - (x.row[5] || 0));
+  places.sort((x, y) => (y.rating || 0) - (x.rating || 0) || (y.reviews || 0) - (x.reviews || 0));
   const topPlaces = places.slice(0, 5);
 
   if (!areas.length && !topPlaces.length && !cities.length) { hideSugPanel(); return; }
@@ -1389,9 +1419,9 @@ function paintSugPanel(raw) {
     href: `#/area/${x.slug}/${encodeURIComponent(x.name)}`
   })));
   addGroup('Places', topPlaces.map(p => ({
-    label: p.row[0],
-    sub: [state.search.names ? (state.search.names[p.row[8]] || '') : '', kindMeta(p.row[3]).label].filter(Boolean).join(' · '),
-    href: (canonKind(p.row[3]) === 'hotel' ? `#/h/${p.slug}/` : `#/p/${p.slug}/`) + p.row[6]
+    label: p.name,
+    sub: [p.cityName || p.slug, kindMeta(p.kind).label].filter(Boolean).join(' · '),
+    href: (canonKind(p.kind) === 'hotel' ? `#/h/${p.slug}/` : `#/p/${p.slug}/`) + p.id
   })));
   addGroup('Cities', cities.map(e => ({
     label: e.city,
@@ -1602,7 +1632,7 @@ function paintResults(q) {
   box.innerHTML = '';
   box.append(h('div', { class: 'results' }, h('p', { class: 'note' }, 'Searching every city…'), skeletonCards(4)));
 
-  if (!state.search.data) return;
+  if (!state.search.rows) return;
   box.innerHTML = '';
 
   const wrap = h('div', { class: 'results' });
@@ -1626,26 +1656,25 @@ function paintResults(q) {
   };
 
   const attrSet = attr ? state.search.attrSet : null;
-  for (let ri = 0; ri < state.search.data.length; ri++) {
-    if (attrSet && !attrSet.has(ri)) continue;
-    const row = state.search.data[ri];
-    const cityName = state.search.names ? (state.search.names[row[8]] || '') : '';
+  for (const row of state.search.rows) {
+    if (attrSet && !attrSet.has(row.i)) continue;
+    const cityName = row.cityName;
     if (!attrSet) {
-      const name = String(row[0] || '').toLowerCase();
-      const area = String(row[1] || '').toLowerCase();
+      const name = row.name.toLowerCase();
+      const area = row.area.toLowerCase();
       if (!name.includes(needle) && !area.includes(needle) && !cityName.toLowerCase().includes(needle)) continue;
     }
-    const slug = citySlugOf(row);
-    const entry = findEntry(slug) || { city: slug, slug };
-    const key = entry.group === 'other' ? slug + '#' + cityName : slug;
+    if (row.id == null) continue;
+    const entry = findEntry(row.slug) || { city: row.slug, slug: row.slug };
+    const key = entry.group === 'other' ? row.slug + '#' + cityName : row.slug;
     hits.push({
       key, entry, label: entry.group === 'other' ? cityName || entry.city : entry.city,
       item: {
-        idx: row[6] == null ? null : row[6],
-        kind: row[3],
+        idx: row.id,
+        kind: row.kind,
         row: {
-          name: row[0], area: row[1], kind: row[3], rating: row[4], review_count: row[5],
-          category: state.search.cats ? (state.search.cats[row[7]] || '') : ''
+          name: row.name, area: row.area, kind: row.kind, rating: row.rating,
+          review_count: row.reviews, category: row.cat
         }
       }
     });
@@ -3174,6 +3203,27 @@ function maybePrefetchSearch() {
   idle(() => ensureSearchIndex());
 }
 
+async function resumePlace(last) {
+  const entry = findEntry(last.slug);
+  if (!entry) { writeJSON(LS_LAST, null); return; }
+  const seg = String(last.hash).split('/').filter(Boolean);
+  const id = seg[2];
+  let ok = false;
+  try {
+    if (/^h\d+$/.test(id)) {
+      const hotels = await loadHotels(entry.slug);
+      ok = !!hotels[Number(id.slice(1))];
+    } else if (/^a\d+$/.test(id)) {
+      ok = !!addedFor(entry.slug)[Number(id.slice(1))];
+    } else if (/^\d+$/.test(id)) {
+      await loadCity(entry.file);
+      ok = !!allRows(entry)[Number(id)];
+    }
+  } catch (e) { ok = false; }
+  if (ok) location.hash = last.hash;
+  else writeJSON(LS_LAST, null);
+}
+
 async function boot() {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   try {
@@ -3228,7 +3278,11 @@ async function boot() {
   if (!location.hash || location.hash === '#' || location.hash === '#/') {
     const last = readJSON(LS_LAST, null);
     if (last && last.hash && last.slug && findEntry(last.slug)) {
-      history.replaceState(null, '', '#' + last.hash);
+      const seg = String(last.hash).split('/').filter(Boolean);
+      /* A place has to still exist before it is reopened: a stored id that no
+         longer resolves is dropped, not restored into a dead end. */
+      if ((seg[0] === 'p' || seg[0] === 'h') && seg[2] != null) resumePlace(last);
+      else history.replaceState(null, '', '#' + last.hash);
     }
   }
   route();
