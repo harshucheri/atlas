@@ -454,12 +454,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-8pm; Tue 8am-8pm; Wed 8am-8pm; Thu 8am-8pm; Fri 8am-8pm; Sat 8am-8pm; Sun 8am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=RISE+COFFEE+-+One+Bangkok&query_place_id=ChIJ931sDQCf4jARTtgGPfel9-8",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Cafe in ชั้น บี1.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": "$"
  },
  {
   "name": "EAT ME RESTAURANT",
@@ -481,7 +526,7 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
-  "price": "",
+  "price": "$$$",
   "hours_week": {
    "mon": [
     [
@@ -546,7 +591,8 @@
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in 6 Prachathipatai Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "price": "$$"
  },
  {
   "name": "Sühring",
@@ -647,12 +693,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-10:30pm; Tue 11am-10:30pm; Wed closed; Thu 11am-10:30pm; Fri 11am-10:30pm; Sat 11am-10:30pm; Sun 11am-10:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Sit+and+Wonder&query_place_id=ChIJK2vw16if4jARNY3pRc4cfFw",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Soi Ban Kluai Nuea.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "wed": [],
+   "thu": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ]
+  },
+  "price": "$"
  },
  {
   "name": "Mercy Republic",
@@ -674,7 +760,7 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant in /17 ถนน สุขุมวิท Khwaeng Khlong Toei Nuea.",
   "state": "Bangkok",
-  "price": "",
+  "price": "$$",
   "hours_week": {
    "mon": [
     [
