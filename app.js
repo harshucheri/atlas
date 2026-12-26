@@ -4,13 +4,17 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '116';
+const GEO_V = '121';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
    Set by stampdata.sh at build time. */
 let DATA_V = '20261226-1605-88705';   /* replaced at boot from the live index */
 const PHOTO_DIR = 'data/photos/';
+/* Two cover files, one job each. The slim map is slug to file, which is all a
+   card needs; the full index also carries the photographer, the licence and the
+   source page, and is only fetched by a page that prints a credit. */
+const COVER_SLIM = 'data/covers/slim.json';
 const COVER_INDEX = 'data/covers/index.json';
 const LS_ADDED = 'gp.added.v1';
 const LS_SAVED = 'gp.saved.v1';
@@ -66,6 +70,10 @@ const state = {
   saved: readSaved(),
   recent: readRecent(),
   covers: {},
+  coversReady: false,
+  coversFull: false,
+  coverWaiters: [],
+  credits: null,
   hotels: new Map(),
   geo: null,
   photoCache: new Map(),
@@ -138,9 +146,10 @@ function jumpTo(y) {
 function applyScroll(y, tries) {
   if (restoreCancel) { restoring = false; return; }
   let guard = 0;
-  while (document.documentElement.scrollHeight < y + window.innerHeight &&
-         typeof state.growBrowse === 'function' && guard++ < 140) {
-    state.growBrowse();
+  while (document.documentElement.scrollHeight < y + window.innerHeight && guard++ < 140) {
+    if (typeof state.growList === 'function') state.growList();
+    else if (typeof state.growBrowse === 'function') state.growBrowse();
+    else break;
   }
   jumpTo(y);
   if (Math.abs(window.scrollY - y) <= 1) { pendingRestore = 0; restoring = false; return; }
@@ -229,6 +238,72 @@ function icon(name, cls) {
   el.innerHTML = ICON[name] || '';
   return el;
 }
+
+/* ---------- the stall recorder ----------
+   If the page ever stops responding, this is what it was doing when it
+   stopped. It is cheap: a step name, a clock, and how many images are in
+   flight. #/diag shows it, and window.atlasDiag() returns it, so a phone that
+   freezes can be asked a question instead of guessed at. */
+const DIAG = { step: 'boot', since: Date.now(), steps: [], images: 0, peak: 0, errors: [] };
+function diagStep(name) {
+  DIAG.step = name;
+  DIAG.since = Date.now();
+  DIAG.steps.push(name + ' @' + new Date().toISOString().slice(11, 19));
+  if (DIAG.steps.length > 40) DIAG.steps.shift();
+}
+function diagImage(delta) {
+  DIAG.images = Math.max(0, DIAG.images + delta);
+  if (DIAG.images > DIAG.peak) DIAG.peak = DIAG.images;
+}
+function diagReport() {
+  const build = document.getElementById('build');
+  return {
+    build: build ? build.textContent.trim() : '?',
+    step: DIAG.step,
+    forMs: Date.now() - DIAG.since,
+    imagesInFlight: DIAG.images,
+    imagesPeak: DIAG.peak,
+    cards: document.querySelectorAll('.place, .hotelcard').length,
+    scrollY: window.scrollY,
+    docHeight: document.documentElement.scrollHeight,
+    viewport: window.innerWidth + 'x' + window.innerHeight,
+    steps: DIAG.steps.slice(-12),
+    errors: DIAG.errors.slice(-5)
+  };
+}
+window.atlasDiag = diagReport;
+
+/* "It paints but it will not move" has only a few possible causes, and these
+   two rows tell them apart without asking anyone to guess: whether the page is
+   allowed to scroll at all, and whether a scroll this page performs itself
+   actually moves it. */
+function diagScroll() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  if (max < 4) return 'nothing below the fold (page is one screen)';
+  const before = window.scrollY;
+  try { window.scrollTo({ top: Math.min(max, before + 300), behavior: 'instant' }); } catch (e) { window.scrollTo(0, Math.min(max, before + 300)); }
+  const after = window.scrollY;
+  if (before !== after) { try { window.scrollTo({ top: before, behavior: 'instant' }); } catch (e) { window.scrollTo(0, before); } }
+  return after > before ? 'moved to ' + after + ' (of ' + max + ')' : 'did not move (max ' + max + ')';
+}
+function diagBox() {
+  const cs = getComputedStyle(document.documentElement);
+  const bs = getComputedStyle(document.body);
+  const se = document.scrollingElement || document.documentElement;
+  return {
+    htmlOverflow: cs.overflowX + ' / ' + cs.overflowY,
+    bodyOverflow: bs.overflowX + ' / ' + bs.overflowY,
+    htmlHeight: cs.height,
+    bodyHeight: bs.height,
+    bodyPosition: bs.position,
+    touchAction: bs.touchAction,
+    scroller: (se.tagName || '?').toLowerCase(),
+    scrollerHeight: se.scrollHeight + ' of ' + window.innerHeight
+  };
+}
+window.addEventListener('error', e => {
+  if (DIAG.errors.length < 20) DIAG.errors.push(String(e.message || 'error') + ' @' + DIAG.step);
+});
 
 /* ---------- money ----------
    Prices are stored as text in the currency the source quoted (rupees for the
@@ -662,17 +737,98 @@ function photoFor(slug, i, row) {
   const list = m.byPos.get(String(i));
   return list && list.length ? list : null;
 }
+/* The cover list is a separate file from the city list, and it is big enough
+   that a card must never wait for it. So a card is drawn at once with the drawn
+   art, and the photograph takes its place when the list arrives. Nothing is
+   rebuilt and no list is repainted: one node is swapped for another. */
 function cityCover(entry) {
-  const c = state.covers[entry.slug];
-  if (!c || !c.f) return coverArt(entry.city);
-  const img = h('img', { class: 'cover-img', src: c.f, alt: entry.city, loading: 'lazy', decoding: 'async' });
-  /* Covers ship as their own bundle, so a card can be drawn before its file
-     lands. Swap to the drawn art rather than showing a broken image. */
-  img.addEventListener('error', () => {
-    const art = coverArt(entry.city);
-    if (img.parentNode) img.parentNode.replaceChild(art, img);
+  const art = coverArt(entry.city);
+  onCovers(() => {
+    const c = state.covers[entry.slug];
+    if (!c || !c.f || !art.parentNode) return;
+    const img = h('img', { class: 'cover-img', src: c.f, alt: entry.city, loading: 'lazy', decoding: 'async' });
+    /* A file that will not load leaves the drawn art rather than a hole. */
+    img.addEventListener('error', () => {
+      if (img.parentNode) img.parentNode.replaceChild(coverArt(entry.city), img);
+    });
+    if (art.parentNode) art.parentNode.replaceChild(img, art);
   });
-  return img;
+  return art;
+}
+
+/* Runs now when the covers are already in hand, later when they are not. */
+function onCovers(fn) {
+  if (state.coversReady) { fn(); return; }
+  state.coverWaiters.push(fn);
+}
+
+function coverEntry(v) {
+  /* The slim map is slug to file name; the full index is slug to an object.
+     Both spellings are read the same way so either file can be served. */
+  return typeof v === 'string' ? { f: v } : (v || null);
+}
+
+function setCovers(map, full) {
+  const out = Object.create(null);
+  for (const k in map) {
+    const c = coverEntry(map[k]);
+    if (c && c.f) out[k] = c;
+  }
+  state.covers = out;
+  state.coversFull = !!full;
+  if (full) state.credits = map;
+}
+
+function releaseCovers() {
+  state.coversReady = true;
+  diagStep('covers:' + Object.keys(state.covers).length);
+  const list = state.coverWaiters;
+  state.coverWaiters = [];
+  for (const fn of list) { try { fn(); } catch (e) { /* one bad card is not the page */ } }
+}
+
+let coversPromise = null;
+function loadCovers() {
+  if (coversPromise) return coversPromise;
+  coversPromise = fetch(dq(COVER_SLIM))
+    .then(r => (r.ok ? r.json() : null))
+    .then(d => {
+      if (d && typeof d === 'object') { setCovers(d, false); return null; }
+      /* No slim map on the host yet: the full index answers instead, and it
+         already carries the credits, so nothing is asked for twice. */
+      return fetch(dq(COVER_INDEX))
+        .then(r => (r.ok ? r.json() : null))
+        .then(full => { if (full) setCovers(full, true); });
+    })
+    .catch(() => { /* cards keep their drawn art */ })
+    .then(() => releaseCovers());
+  return coversPromise;
+}
+
+/* Only a page that prints a credit asks for this, and only once. */
+let creditsPromise = null;
+function loadCoverCredits() {
+  if (state.coversFull) return Promise.resolve(state.credits || {});
+  if (creditsPromise) return creditsPromise;
+  creditsPromise = fetch(dq(COVER_INDEX))
+    .then(r => (r.ok ? r.json() : null))
+    .then(d => { state.credits = d || {}; return state.credits; })
+    .catch(() => ({}));
+  return creditsPromise;
+}
+
+/* The credit line fills in on its own. A city page paints its photograph from
+   the slim map and names the photographer a moment later. */
+function fillCredit(node, entry, c) {
+  const put = src => {
+    const who = ((src && src.c) || '').trim();
+    const lic = ((src && src.l) || '').trim();
+    if (!who && !lic) { node.hidden = true; return; }
+    node.textContent = [who ? 'Cover photo ' + who : 'Cover photo', lic].filter(Boolean).join(' · ');
+    node.hidden = false;
+  };
+  if (state.coversFull || (c && (c.c || c.l))) { put(c); return; }
+  loadCoverCredits().then(d => put((d && d[entry.slug]) || c));
 }
 
 /* ---------- data ---------- */
@@ -1088,6 +1244,67 @@ function resetFilters() {
   state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set() };
 }
 
+/* The page a stalled phone can be asked to open: what the app was doing, how
+   many images were in flight, and the last twelve steps it reached. */
+function renderDiag() {
+  const view = $('#view');
+  view.innerHTML = '';
+  const d = diagReport();
+  const cells = {};
+  const row = (k, v) => {
+    const val = h('span', null, String(v));
+    cells[k] = val;
+    return h('div', { class: 'diagrow' }, h('span', null, k), val);
+  };
+  view.append(h('div', { class: 'pad' },
+    h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+    h('h1', { style: 'margin-top:14px' }, 'What the app is doing'),
+    h('div', { class: 'diaglist' },
+      row('build', d.build), row('last step', d.step), row('for', d.forMs + ' ms'),
+      row('images in flight', d.imagesInFlight), row('images peak', d.imagesPeak),
+      row('cards on page', d.cards), row('scroll', d.scrollY + ' of ' + d.docHeight),
+      row('scroll test', 'measuring'), row('element at centre', 'measuring'),
+      row('viewport', d.viewport),
+      row('page overflow', ''), row('body overflow', ''),
+      row('page height', ''), row('body height', ''),
+      row('body position', ''), row('touch action', ''),
+      row('scrolling element', '')),
+    h('p', { class: 'fnote' }, 'Recent steps: ' + (d.steps.join(' \u00b7 ') || 'none')),
+    d.errors.length ? h('p', { class: 'fnote' }, 'Errors: ' + d.errors.join(' \u00b7 ')) : null,
+    /* The page has to be taller than the screen for the scroll test to mean
+       anything, so the measurements below run after this spacer is in. */
+    h('div', { style: 'height:340px' })));
+
+  requestAnimationFrame(() => {
+    const box = diagBox();
+    cells['page overflow'].textContent = box.htmlOverflow;
+    cells['body overflow'].textContent = box.bodyOverflow;
+    cells['page height'].textContent = box.htmlHeight;
+    cells['body height'].textContent = box.bodyHeight;
+    cells['body position'].textContent = box.bodyPosition;
+    cells['touch action'].textContent = box.touchAction;
+    cells['scrolling element'].textContent = box.scroller + ', ' + box.scrollerHeight;
+    cells['element at centre'].textContent = diagUnder();
+    cells['scroll test'].textContent = diagScroll();
+    cells['scroll'].textContent = window.scrollY + ' of ' + document.documentElement.scrollHeight;
+  });
+}
+
+/* What is actually on top at the middle of the screen. An invisible overlay
+   lying over the page would paint fine and eat every gesture, and this names it
+   without anybody having to guess. */
+function diagUnder() {
+  const x = Math.round(window.innerWidth / 2);
+  const y = Math.round(window.innerHeight / 2);
+  const el = document.elementFromPoint(x, y);
+  if (!el) return 'nothing';
+  const cls = el.className && el.className.toString ? el.className.toString().split(' ')[0] : '';
+  const chain = [];
+  let n = el;
+  for (let i = 0; i < 3 && n; i++) { chain.push(n.tagName.toLowerCase() + (n.className && n.className.toString ? '.' + n.className.toString().split(' ')[0] : '')); n = n.parentElement; }
+  return chain.join(' < ');
+}
+
 /* ---------- routing ---------- */
 
 function route() {
@@ -1110,6 +1327,7 @@ function route() {
   }
   if (parts[0] === 'p' && parts[1] && parts[2] != null) return renderPlace(decodeURIComponent(parts[1]), parts[2]);
   if (parts[0] === 'h' && parts[1] && parts[2] != null) return renderHotel(decodeURIComponent(parts[1]), parts[2]);
+  if (parts[0] === 'diag') return renderDiag();
   if (parts[0] === 'near' && parts[1]) return renderNear(parts[1]);
   if (parts[0] === 'add') return renderAdd();
   if (parts[0] === 'saved') return renderSaved();
@@ -1157,11 +1375,25 @@ function rowImages(row) {
   if (Array.isArray(row.imgs)) row.imgs.forEach(push);
   push(row.img);
   push(row.photo);
+  /* A file we hold ourselves, written relative to data/. It comes last, so a
+     gallery image from the listing still wins, but it is the one that is
+     actually there when nothing else is. */
+  const own = String(row.photo_file || '').trim().replace(/^\/+/, '');
+  if (own) push(dq('data/' + own));
   return out;
+}
+
+/* The drawn mark a card carries when it has no photograph at all. */
+function glyphNode(row) {
+  return h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic'));
 }
 
 function thumbWithFallback(url, alt, href) {
   const img = h('img', { class: 'place-thumb', src: url, alt: alt || '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+  diagImage(1);
+  const done = () => diagImage(-1);
+  img.addEventListener('load', done, { once: true });
+  img.addEventListener('error', done, { once: true });
   /* the photo is part of the card's target: a tap on it opens the place */
   if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
   img.addEventListener('error', () => {
@@ -1205,8 +1437,14 @@ function placeCard(entry, row, i, opts) {
   const shot = opts.photo || photoFor(entry.slug, i, row);
   const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
   const art = h('div', { class: 'place-art' });
-  if (url) art.append(thumbWithFallback(url, '', href));
-  else art.append(h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic')));
+  if (url) {
+    const img = thumbWithFallback(url, '', href);
+    /* A file that is missing falls back to the mark, never to a broken image. */
+    img.addEventListener('error', () => { art.innerHTML = ''; art.append(glyphNode(row)); });
+    art.append(img);
+  } else {
+    art.append(glyphNode(row));
+  }
 
   const link = h('a', { class: 'place', href },
     art,
@@ -1272,7 +1510,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=116', srcset: './hero-sm.jpg?v=116 700w, ./hero.jpg?v=116 1000w', sizes: '100vw',
+    src: './hero.jpg?v=121', srcset: './hero-sm.jpg?v=121 700w, ./hero.jpg?v=121 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2409,6 +2647,19 @@ function cityHero(entry, all, area) {
   const back = h('a', { class: 'backbtn', href: area ? `#/city/${entry.slug}` : '#/' }, icon('back'), area ? entry.city : 'Cities');
   const c = state.covers[entry.slug];
 
+  /* The covers can still be in flight when a city opens, so the page paints as
+     a typographic block at once. If a photograph turns up for this city, the
+     hero is drawn again with it: one page, one swap, nothing waited for. */
+  if (!area && !state.coversReady) {
+    onCovers(() => {
+      const cur = state.current;
+      const host = document.querySelector('#view .cityhero.typeonly');
+      if (!host || !cur || cur.slug !== entry.slug) return;
+      const fresh = cityHero(entry, all, area);
+      if (fresh && fresh.parentNode == null) host.replaceWith(fresh);
+    });
+  }
+
   if (area || !c || !c.f) {
     return h('section', { class: 'cityhero typeonly' },
       back,
@@ -2417,17 +2668,15 @@ function cityHero(entry, all, area) {
         sub ? h('p', { class: 'citytype-sub' }, sub) : null));
   }
 
-  const who = (c.c || '').trim();
-  const lic = (c.l || '').trim();
+  const credit = h('p', { class: 'cover-credit', hidden: 'hidden' });
+  fillCredit(credit, entry, c);
   return h('section', { class: 'cityhero' },
     h('div', { class: 'cityart' }, cityCover(entry)),
     back,
     h('div', { class: 'cityhero-in' },
       h('h1', null, title),
       sub ? h('p', { class: 'cityhero-sub' }, sub) : null),
-    who || lic
-      ? h('p', { class: 'cover-credit' }, [who ? 'Cover photo ' + who : 'Cover photo', lic].filter(Boolean).join(' · '))
-      : null);
+    credit);
 }
 
 async function renderCity(slug, tab, area) {
@@ -2584,6 +2833,11 @@ async function renderCity(slug, tab, area) {
     }
     const groups = groupRows(entry, shown, { area: !!area });
     const single = groups.length === 1;
+    /* The cards arrive in chunks as the reader scrolls. A tab can hold three
+       hundred places, and building every card at once means every photograph
+       on the tab is asked for at the same moment: on a phone that is hundreds
+       of images at once, which is enough to stall the page. */
+    const slots = [];
     for (const g of groups) {
       const box = h('section', { class: 'area' });
       if (!single && g.name) {
@@ -2593,18 +2847,50 @@ async function renderCity(slug, tab, area) {
           h('span', { class: 'areacount' }, `${g.list.length} ${noun}${g.list.length === 1 ? '' : 's'}`)));
       }
       const cards = h('div', { class: kind === 'hotel' ? 'cards hotelcards' : 'cards' });
-      for (const r of g.list) {
-        cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, area ? { noLine: true } : {}));
-      }
       box.append(cards);
       list.append(box);
+      slots.push({ cards, rows: g.list, at: 0 });
+    }
+    const sentinel = h('div', { class: 'sentinel' });
+    list.append(sentinel);
+    let si = 0;
+    let io = null;
+    const addChunk = () => {
+      let budget = 24;
+      while (si < slots.length && budget > 0) {
+        const slot = slots[si];
+        const end = Math.min(slot.at + budget, slot.rows.length);
+        for (; slot.at < end; slot.at++) {
+          const r = slot.rows[slot.at];
+          slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, area ? { noLine: true } : {}));
+          budget--;
+        }
+        if (slot.at >= slot.rows.length) si++;
+        else break;
+      }
+      if (si >= slots.length) {
+        if (io) { io.disconnect(); io = null; }
+        if (sentinel.parentNode) sentinel.remove();
+      }
+    };
+    state.growList = addChunk;
+    diagStep('city:cards');
+    addChunk();
+    diagStep('city:cards:' + document.querySelectorAll('.place, .hotelcard').length);
+    if (si < slots.length && 'IntersectionObserver' in window) {
+      io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '1200px' });
+      io.observe(sentinel);
+    } else {
+      while (si < slots.length) addChunk();
     }
   }
 
   state.repaint = paint;
+  diagStep('city:paint');
   paint();
   restoreScroll(screen);
-  loadPhotos(entry.slug).then(() => { if (token === routeToken) paint(); });
+  diagStep('city:restored');
+  loadPhotos(entry.slug).then(() => { if (token === routeToken) { diagStep('city:photos'); paint(); diagStep('city:ready'); } });
 }
 
 function resetCategoriesFor(tab) {
@@ -3392,6 +3678,7 @@ async function sharePlace(entry, row, i) {
 
 async function renderPlace(slug, rawIdx) {
   state.growBrowse = null;
+  diagStep('place:start');
   const entry = findEntry(slug);
   if (!entry) { go('#/'); return; }
   const token = ++routeToken;
@@ -3903,7 +4190,15 @@ let sheetOpen = false;
 
 function closeSheet(immediate) {
   const root = $('#sheet-root');
-  if (!root || !root.firstChild) { sheetOpen = false; return; }
+  /* The body is unfrozen even when there is nothing to close: a frozen body is
+     a page that paints and will not scroll, and that must not survive a route
+     change because a sheet was already gone. */
+  if (!root || !root.firstChild) {
+    document.body.style.overflow = '';
+    document.body.dataset.sheet = '0';
+    sheetOpen = false;
+    return;
+  }
   const back = $('.sheet-backdrop', root);
   const sheet = $('.sheet', root);
   if (back) back.dataset.open = '0';
@@ -4117,7 +4412,10 @@ function cutStamp(idx) {
 async function boot() {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   try {
-    const res = await fetch(DATA_DIR + 'index.json', { cache: 'no-store' });
+    /* Asked for fresh, but allowed to answer from the copy on the phone when it
+       has not changed: no-cache revalidates, so a push is never missed and an
+       unchanged 328 KB is not downloaded again on every open. */
+    const res = await fetch(DATA_DIR + 'index.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const idx = await res.json();
     const stamp = cutStamp(idx);
@@ -4126,27 +4424,16 @@ async function boot() {
     state.entries = (idx.index || []).map(e => Object.assign({}, e, { slug: String(e.file).replace(/\.json$/, '') }));
     state.countries = [...new Set(state.entries.map(e => e.country))];
     if (!state.entries.length) throw new Error('the index is empty');
+    diagStep('index:' + state.entries.length);
   } catch (e) {
     renderError(`Could not load the city index (${e.message}). If you opened this file directly, serve the folder instead.`);
     return;
   }
   loadGeo();
 
-  fetch(dq(COVER_INDEX))
-    .then(r => (r.ok ? r.json() : null))
-    .then(d => {
-      if (!d) return;
-      state.covers = d;
-      /* the hero is a set of covers, so it fills in when they arrive */
-      const art = document.querySelector('.hero-art');
-      if (art && !art.querySelector('.hero-grid')) {
-        art.innerHTML = '';
-        art.append(heroTiles());
-      }
-      const browse = $('#browse');
-      if (browse) paintBrowse(browse);
-    })
-    .catch(() => {});
+  /* Not awaited, and it never repaints anything: the cards that are already on
+     screen take their photographs in place as the list arrives. */
+  loadCovers();
 
   loadBundledRates();
   refreshRates();
@@ -4176,7 +4463,90 @@ async function boot() {
   } catch (e) { /* private mode: nothing to remember */ }
   try { localStorage.removeItem(LS_LAST); } catch (e) {}
   route();
+  diagStep('routed');
   onScroll();
+}
+
+/* A phone that already holds an old shell must never need its owner to clear
+   anything. Three things do the work between them: the worker asks for its own
+   script past the HTTP cache and takes over as soon as it installs, the page
+   reloads once when a new worker claims it, and if a stale copy still answers,
+   the page compares the stamp it is running with the one the host serves and
+   drops the old worker and its caches itself. */
+const REL_KEY = 'gp.reload.v1';
+const BUILD_STAMP = (($('#build') || {}).textContent || '').trim();
+
+function servedStamp() {
+  /* A query the precache has never seen, so the answer comes from the host and
+     not from the shell saved on the phone. */
+  return fetch('./index.html?stamp=' + Date.now(), { cache: 'no-store' })
+    .then(r => (r.ok ? r.text() : ''))
+    .then(t => { const m = /id="build">v([0-9]+)/.exec(t || ''); return m ? 'v' + m[1] : ''; })
+    .catch(() => '');
+}
+
+function dropOldWorker() {
+  const regs = navigator.serviceWorker && navigator.serviceWorker.getRegistrations
+    ? navigator.serviceWorker.getRegistrations()
+    : Promise.resolve([]);
+  return regs
+    .then(rs => Promise.all((rs || []).map(r => r.unregister().catch(() => null))))
+    .then(() => (window.caches ? caches.keys() : []))
+    .then(keys => Promise.all((keys || []).map(k => caches.delete(k).catch(() => null))));
+}
+
+/* Asks the worker holding this page which build it is. A worker from before
+   this build has no way to answer, so silence is the answer: it is old. */
+function workerVersion() {
+  return new Promise(resolve => {
+    const ctrl = navigator.serviceWorker && navigator.serviceWorker.controller;
+    if (!ctrl) return resolve('');
+    let settled = false;
+    const done = v => {
+      if (settled) return;
+      settled = true;
+      try { navigator.serviceWorker.removeEventListener('message', onMsg); } catch (e) {}
+      resolve(v);
+    };
+    const onMsg = e => { if (e.data && e.data.version) done(String(e.data.version)); };
+    navigator.serviceWorker.addEventListener('message', onMsg);
+    try { ctrl.postMessage('version'); } catch (e) { done('none'); }
+    setTimeout(() => done('none'), 1200);
+  });
+}
+
+const stampDigits = v => String(v || '').replace(/[^0-9]/g, '');
+
+function checkBuild() {
+  if (!BUILD_STAMP) return;
+  const stage = () => { try { return Number(sessionStorage.getItem(REL_KEY) || 0) || 0; } catch (e) { return 0; } };
+  const bump = () => { try { sessionStorage.setItem(REL_KEY, String(stage() + 1)); } catch (e) {} };
+  const clearIt = () => {
+    if (stage() >= 2) return;
+    bump();
+    dropOldWorker().then(() => location.reload()).catch(() => {});
+  };
+  servedStamp().then(served => {
+    if (served && stampDigits(served) && stampDigits(served) !== stampDigits(BUILD_STAMP)) {
+      /* The host serves another build than the one running. One reload to pick
+         it up; if that did not change what is served, clear the worker out. */
+      if (stage() >= 2) return;
+      if (stage() === 0) { bump(); location.reload(); return; }
+      clearIt();
+      return;
+    }
+    /* Same build served, but an old worker may still be holding this page on a
+       shell it saved long ago. A worker from before this build cannot answer,
+       and one that answers with another build is just as stale. Either goes. */
+    workerVersion().then(v => {
+      if (!v) return;                                  /* nothing in control */
+      if (v !== 'none' && stampDigits(v) === stampDigits(BUILD_STAMP)) {
+        try { sessionStorage.removeItem(REL_KEY); } catch (e) {}
+        return;
+      }
+      clearIt();
+    });
+  });
 }
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
@@ -4191,8 +4561,16 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     reloading = true;
     location.reload();
   });
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  /* Registered at once, not on load, and past the HTTP cache for its own
+     script: a phone coming back to the app should learn about a new build
+     before it settles on the old one. */
+  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+    .then(reg => { if (reg && reg.update) reg.update().catch(() => {}); })
+    .catch(() => {});
+  checkBuild();
+  window.addEventListener('load', checkBuild);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') checkBuild();
   });
 }
 

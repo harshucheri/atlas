@@ -1,18 +1,26 @@
-const VERSION = 'gp-v116';
+const VERSION = 'gp-v121';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=116',
-  './app.js?v=116',
+  './styles.css?v=121',
+  './app.js?v=121',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
-  './hero.jpg?v=116',
-  './hero-sm.jpg?v=116'
+  './hero.jpg?v=121',
+  './hero-sm.jpg?v=121'
 ];
+
+self.addEventListener('message', event => {
+  /* The page asks which build this worker is. A worker from before this build
+     has no handler, and the silence is how a stuck phone is recognised. */
+  if (event.data === 'version' && event.source) {
+    event.source.postMessage({ version: VERSION });
+  }
+});
 
 self.addEventListener('install', event => {
   /* Precache one file at a time and keep going if one is missing. A single 404
@@ -39,6 +47,34 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+
+  /* The page asks for its own stamp through a made-up query. That answer has to
+     come from the host every time, and it must not be saved. */
+  if (url.searchParams.has('stamp')) {
+    event.respondWith(fetch(req, { cache: 'no-store' })
+      .catch(() => new Response('', { status: 504, statusText: 'offline' })));
+    return;
+  }
+
+  /* The shell itself is asked for fresh first. This is the one rule that makes
+     a rollback or a fix reach a phone that already holds the old build: a
+     cached shell was the reason a new version could sit on the host and never
+     arrive. The saved copy is the fallback, not the answer. */
+  const isShell = req.mode === 'navigate'
+    || url.pathname.endsWith('/')
+    || url.pathname.endsWith('/index.html');
+  if (isShell) {
+    event.respondWith(
+      fetch(req).then(res => {
+        if (res && res.ok) caches.open(VERSION).then(cache => cache.put(req, res.clone())).catch(() => null);
+        return res;
+      }).catch(() => caches.match(req)
+        .then(hit => hit || caches.match('./index.html'))
+        .then(hit => hit || caches.match('./'))
+        .then(hit => hit || new Response('', { status: 504, statusText: 'offline and not saved' })))
+    );
+    return;
+  }
 
   /* The two indexes that say what exists where - the city list and the hotels
      list - are asked for fresh first, because a data push can add a city or

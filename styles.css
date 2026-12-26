@@ -1116,7 +1116,19 @@ body[data-screen="home"] .topbar .brand { display: none; }
    Nothing in this app may be wider than the screen. A page that scrolls
    sideways feels broken on a phone even when every card on it is right, so
    every container is capped and every row of chips wraps. */
-html, body { max-width: 100%; overflow-x: hidden; }
+/* No overflow property on html or body. `overflow-x: hidden` there turns the
+   page into a scroll container and the page stops scrolling on a phone, which
+   is a far worse defect than a few stray pixels. The real overflows are fixed
+   where they happen: grid tracks that can shrink, cards that cannot exceed
+   their column, and chip rows that wrap. */
+html, body { max-width: 100%; }
 img, svg, video, canvas { max-width: 100%; }
 .stickybar, .filterbar, .searchwrap, .cards, .citygrid, .detail-strip, .menulist { max-width: 100%; min-width: 0; }
 .filterbar { flex-wrap: wrap; row-gap: 8px; }
+
+/* ---------- the stall recorder's page ---------- */
+.diaglist { margin: 14px 0 8px; border-top: 1px solid var(--line2); }
+.diagrow { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0;
+  border-bottom: 1px solid var(--line2); font-size: 13.5px; }
+.diagrow span:first-child { color: var(--ink3); }
+.diagrow span:last-child { color: var(--ink); font-variant-numeric: tabular-nums; }
