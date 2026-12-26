@@ -572,12 +572,53 @@ async function loadCity(file) {
   return p;
 }
 const HOTELS = 'data/hotels/';
+/* A city's hotels can live in a file named after a wider place: Goa's two rows
+   sit in goa.json, filed under the cities Calangute and Panaji. The hotels index
+   says which file a city's rows are in, so the city still opens them, and only
+   the rows that name that city are kept. */
+let hotelIndex = null;
+function loadHotelIndex() {
+  if (!hotelIndex) {
+    hotelIndex = fetch(HOTELS + 'index.json', { cache: 'default' })
+      .then(res => (res.ok ? res.json() : null))
+      .then(d => (d && d.index) || [])
+      .catch(() => []);
+  }
+  return hotelIndex;
+}
+
+function slugOfName(s) {
+  return String(s || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+async function hotelsViaIndex(slug) {
+  const list = await loadHotelIndex();
+  const entry = (list || []).find(e => slugOfName(e.city) === slug);
+  if (!entry || !entry.file) return [];
+  const rows = await fetch(HOTELS + entry.file, { cache: 'default' })
+    .then(res => (res.ok ? res.json() : []))
+    .catch(() => []);
+  const want = slugOfName(entry.city);
+  const out = [];
+  (Array.isArray(rows) ? rows : []).forEach((r, i) => {
+    const city = slugOfName(r && r.city);
+    if (city && city !== want) return;
+    const row = normalizeRow(r);
+    row._i = 'h' + i;          /* the id is the row's place in its own file */
+    out.push(row);
+  });
+  return out;
+}
+
 function loadHotels(slug) {
   if (!state.hotels.has(slug)) {
     const p = fetch(HOTELS + slug + '.json', { cache: 'default' })
-      .then(res => (res.ok ? res.json() : []))
-      .then(rows => (Array.isArray(rows) ? rows : []).map(normalizeRow))
-      .catch(() => []);
+      .then(res => (res.ok ? res.json() : null))
+      .then(rows => {
+        if (Array.isArray(rows)) return rows.map(normalizeRow);
+        return hotelsViaIndex(slug);
+      })
+      .catch(() => hotelsViaIndex(slug));
     state.hotels.set(slug, p);
   }
   return state.hotels.get(slug);
@@ -2050,7 +2091,7 @@ async function renderCity(slug, tab, area) {
   if (token !== routeToken) return;
 
   let all = allRows(entry);
-  for (let j = 0; j < hotels.length; j++) { hotels[j]._i = 'h' + j; all.push(hotels[j]); }
+  for (let j = 0; j < hotels.length; j++) { if (!hotels[j]._i) hotels[j]._i = 'h' + j; all.push(hotels[j]); }
   /* An area is the same screen with the list narrowed to one neighbourhood. */
   if (area) all = all.filter(r => areaKey(r).toLowerCase() === area.toLowerCase());
   const kinds = cityKinds(all);
@@ -2723,7 +2764,7 @@ async function renderHotel(slug, idx) {
   const hotels = await loadHotels(slug);
   if (token !== routeToken) return;
   const key = String(idx).replace(/^h/, '');
-  const row = hotels.find((r, i) => String(r._i) === key || String(i) === key);
+  const row = hotels.find((r, i) => String(r._i == null ? '' : r._i).replace(/^h/, '') === key || String(i) === key);
   if (!row) { go(`#/city/${slug}/hotels`); return; }
 
   /* photo strip: the property photo, then any extra rooms we hold */
