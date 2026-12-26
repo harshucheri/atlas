@@ -803,6 +803,24 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 .vegtoggle[data-active="1"] { border-color: var(--ink); color: var(--ink); }
 .vegtoggle[data-active="1"] .veg-mark { background: #2f7d32; }
 
+/* Veg or non-veg: three choices on their own line, because the bar is already
+   carrying Filters, Reset and the count. */
+.dietrow { display: grid; gap: 6px; justify-items: start; padding: 8px 18px 0; }
+.dietseg {
+  display: inline-flex; align-items: center; height: 32px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  overflow: hidden; flex: 0 0 auto;
+}
+.dietseg-b {
+  height: 100%; padding: 0 13px; border: 0; background: transparent;
+  font: inherit; font-size: 13px; color: var(--ink2); cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.dietseg-b + .dietseg-b { border-left: 1px solid var(--line2); }
+.dietseg-b[aria-pressed="true"] { background: var(--ink); color: var(--paper); font-weight: 550; }
+.dietnote { margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--ink3); }
+.dietnote[hidden] { display: none; }
+
 /* ---------- menu list ---------- */
 .menulist { margin-top: 6px; }
 .fnote { margin: 6px 0 0; font-size: 11.5px; line-height: 1.4; color: var(--ink3); }
