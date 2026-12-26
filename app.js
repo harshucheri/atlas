@@ -1629,7 +1629,7 @@ function compareRows(row, entry, stay) {
       out.push({
         app: APP_LABEL.booking,
         href: booking,
-        price: (row.price_note || '').trim() ? priceText((row.price_note || '').replace(/\s*\(.*$/, '').trim()) : '',
+        price: (row.price_note || '').trim() ? (row.price_note || '').replace(/\s*\(.*$/, '').trim() : '',
         note: "Booking's price, for the stated night",
         anchor: true
       });
@@ -1663,7 +1663,7 @@ function compareBlock(rows) {
   rows.forEach(r => {
     list.append(h('a', { class: 'compare-row', href: r.href, target: '_blank', rel: 'noopener noreferrer' },
       h('span', { class: 'cr-app' }, r.app),
-      h('span', { class: 'cr-price', 'data-price': r.price || '' }, r.price || ''),
+      h('span', { class: 'cr-price', 'data-price': r.price || '' }, r.price ? priceText(r.price) : ''),
       h('span', { class: 'cr-note' }, r.note),
       h('span', { class: 'cr-go' }, icon('out'))));
   });
