@@ -974,22 +974,73 @@ function openCityPicker() {
   const input = h('input', { type: 'search', placeholder: 'City name', autocomplete: 'off', 'aria-label': 'Search cities' });
 
   const all = state.entries.slice().sort((a, b) => (b.rows || 0) - (a.rows || 0) || a.city.localeCompare(b.city));
+  const rowFor = e => h('a', {
+    class: 'pickerrow', href: `#/city/${e.slug}`,
+    'aria-label': `${e.city}${e.state ? ', ' + e.state : ''}, ${e.country} \u2014 ${num(e.rows)} places`,
+    onclick: () => closeSheet(true)
+  },
+    h('span', { class: 'pickername' }, e.city, e.state ? h('span', { class: 'city-state' }, e.state) : null),
+    h('span', { class: 'pickercountry' }, `${[e.state, e.country].filter(Boolean).join(', ')} · ${num(e.rows)}`));
+
   function paint() {
     const q = input.value.trim().toLowerCase();
     list.innerHTML = '';
-    let n = 0;
-    for (const e of all) {
-      if (q && !e.city.toLowerCase().includes(q) && !String(e.country).toLowerCase().includes(q)) continue;
-      if (n++ > 60) break;
-      list.append(h('a', {
-        class: 'pickerrow', href: `#/city/${e.slug}`,
-        'aria-label': `${e.city}${e.state ? ', ' + e.state : ''}, ${e.country} \u2014 ${num(e.rows)} places`,
-        onclick: () => closeSheet(true)
-      },
-        h('span', { class: 'pickername' }, e.city, e.state ? h('span', { class: 'city-state' }, e.state) : null),
-        h('span', { class: 'pickercountry' }, `${[e.state, e.country].filter(Boolean).join(', ')} · ${num(e.rows)}`)));
+    if (!q) {
+      all.slice(0, 60).forEach(e => list.append(rowFor(e)));
+      return;
     }
-    if (!n) list.append(h('p', { class: 'fhint' }, 'No city by that name in the guide.'));
+    const g = groupIndex();
+    const seen = new Set();
+
+    /* a short form we know about goes straight to its city */
+    const aliasSlug = CITY_ALIASES[q];
+    if (aliasSlug) {
+      const hit = all.find(e => e.slug === aliasSlug || String(e.city).toLowerCase() === aliasSlug);
+      if (hit) { seen.add(hit.slug); list.append(rowFor(hit)); }
+    }
+
+    /* 1. a city whose name is the query, or starts with it */
+    const named = [];
+    for (const e of all) {
+      if (seen.has(e.slug)) continue;
+      const sc = cityScore(e.city, q);
+      if (sc >= 80) named.push([sc, e]);
+    }
+    named.sort((a, b) => b[0] - a[0] || (b[1].rows || 0) - (a[1].rows || 0));
+    named.slice(0, 8).forEach(([, e]) => { seen.add(e.slug); list.append(rowFor(e)); });
+
+    /* 2. a state, region or country that matches, with its cities */
+    const groups = [];
+    for (const grp of g.byState.values()) {
+      const sc = groupScore(grp.name, q);
+      if (sc) groups.push([sc + 10, grp, 'state']);
+    }
+    for (const grp of g.byCountry.values()) {
+      const sc = groupScore(grp.name, q);
+      if (sc) groups.push([sc, grp, 'country']);
+    }
+    groups.sort((a, b) => b[0] - a[0] || b[1].cities.length - a[1].cities.length);
+    for (const [, grp, kind] of groups.slice(0, 3)) {
+      const rows = grp.cities.filter(e => !seen.has(e.slug));
+      if (!rows.length) continue;
+      const label = kind === 'country' ? grp.name : `${grp.name}${grp.country ? ' · ' + grp.country : ''}`;
+      list.append(h('p', { class: 'pickergroup' }, `${label} · ${rows.length} ${rows.length === 1 ? 'city' : 'cities'}`));
+      rows.slice(0, 40).forEach(e => { seen.add(e.slug); list.append(rowFor(e)); });
+    }
+
+    /* 3. anything else that contains the query */
+    const rest = [];
+    for (const e of all) {
+      if (seen.has(e.slug)) continue;
+      const sc = cityScore(e.city, q);
+      if (sc > 0) rest.push([sc, e]);
+    }
+    rest.sort((a, b) => b[0] - a[0] || (b[1].rows || 0) - (a[1].rows || 0));
+    if (rest.length) {
+      if (list.childElementCount) list.append(h('p', { class: 'pickergroup' }, 'Also matches'));
+      rest.slice(0, 40).forEach(([, e]) => list.append(rowFor(e)));
+    }
+    if (!list.childElementCount) list.append(h('p', { class: 'fhint' }, 'No city by that name in the guide.'));
   }
   input.addEventListener('input', paint);
   paint();
@@ -1532,6 +1583,63 @@ function resetCategoriesFor(tab) {
   }
 }
 
+
+
+/* ---------- finding a city ----------
+   The index carries each city's state or region and its country, so a query can
+   answer with a whole group: "goa" offers Goa's towns, "japan" offers Japan's
+   cities, and a plain city name still comes first. */
+
+
+/* What people actually type, when it is not the name we hold. */
+const CITY_ALIASES = {
+  bang: 'bengaluru', blr: 'bengaluru', bengalooru: 'bengaluru',
+  mum: 'mumbai', bombay: 'mumbai', del: 'delhi', ncr: 'delhi'
+};
+
+function cityScore(city, q) {
+  const c = String(city || '').toLowerCase();
+  const s = String(q || '').toLowerCase().trim();
+  if (!s || !c) return 0;
+  if (c === s) return 100;
+  if (c.startsWith(s)) return 80;
+  const at = c.indexOf(s);
+  if (at > 0 && /[\s\-(]/.test(c.charAt(at - 1))) return 60;
+  if (at > 0) return 30;
+  return 0;
+}
+
+function groupScore(name, q) {
+  const n = String(name || '').toLowerCase().trim();
+  const s = String(q || '').toLowerCase().trim();
+  if (!s || !n) return 0;
+  if (n === s) return 100;
+  if (n.startsWith(s)) return 70;
+  return n.includes(s) ? 20 : 0;
+}
+
+/* every state, region and country in the index, with the cities we hold */
+function groupIndex() {
+  if (state.groupCache) return state.groupCache;
+  const byState = new Map();
+  const byCountry = new Map();
+  for (const e of state.entries) {
+    const st = String(e.state || '').trim();
+    if (st) {
+      if (!byState.has(st)) byState.set(st, { name: st, country: e.country, cities: [] });
+      byState.get(st).cities.push(e);
+    }
+    const co = String(e.country || '').trim();
+    if (co) {
+      if (!byCountry.has(co)) byCountry.set(co, { name: co, cities: [] });
+      byCountry.get(co).cities.push(e);
+    }
+  }
+  for (const g of byState.values()) g.cities.sort((a, b) => (b.rows || 0) - (a.rows || 0));
+  for (const g of byCountry.values()) g.cities.sort((a, b) => (b.rows || 0) - (a.rows || 0));
+  state.groupCache = { byState, byCountry };
+  return state.groupCache;
+}
 
 /* ---------- near me now ---------- */
 
