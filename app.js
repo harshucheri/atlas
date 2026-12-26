@@ -716,6 +716,28 @@ function saveButton(entry, row, i) {
 }
 
 /* One card, used on city pages, search results and the saved list. */
+
+/* Photos that come with the data: a single image, or up to five for the strip.
+   Anything that fails to load falls back to the cover block, never a broken
+   image and never a shifted layout. */
+function rowImages(row) {
+  const out = [];
+  const push = u => { u = (u || '').trim(); if (u && out.indexOf(u) < 0) out.push(u); };
+  if (Array.isArray(row.imgs)) row.imgs.forEach(push);
+  push(row.img);
+  push(row.photo);
+  return out;
+}
+
+function thumbWithFallback(url, alt) {
+  const img = h('img', { class: 'place-thumb', src: url, alt: alt || '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+  img.addEventListener('error', () => {
+    const none = h('span', { class: 'place-thumb none', 'aria-hidden': 'true' });
+    if (img.parentNode) img.parentNode.replaceChild(none, img);
+  });
+  return img;
+}
+
 function placeCard(entry, row, i, opts) {
   opts = opts || {};
   const bits = [];
@@ -738,11 +760,10 @@ function placeCard(entry, row, i, opts) {
 
   const href = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
   const shot = opts.photo || photoFor(entry.slug, i);
-  const thumb = shot
-    ? h('img', { class: 'place-thumb', src: shot[0].u, alt: '', loading: 'lazy', decoding: 'async' })
-    : ((row.photo || '').trim()
-      ? h('img', { class: 'place-thumb', src: row.photo.trim(), alt: '', loading: 'lazy', decoding: 'async' })
-      : null);
+  const rowShots = rowImages(row);
+  const thumb = rowShots.length
+    ? thumbWithFallback(rowShots[0])
+    : (shot ? thumbWithFallback(shot[0].u) : null);
   const link = h('a', { class: 'place', href }, thumb, main, ratingBadge(row));
   const wrap = h('div', { class: 'place-wrap' }, link);
   if (i != null) wrap.append(saveButton(entry, row, i));
@@ -918,6 +939,7 @@ function openCityPicker() {
       if (n++ > 60) break;
       list.append(h('a', {
         class: 'pickerrow', href: `#/city/${e.slug}`,
+        'aria-label': `${e.city}${e.state ? ', ' + e.state : ''}, ${e.country} \u2014 ${num(e.rows)} places`,
         onclick: () => closeSheet(true)
       },
         h('span', { class: 'pickername' }, e.city, e.state ? h('span', { class: 'city-state' }, e.state) : null),
@@ -1875,12 +1897,17 @@ async function renderPlace(slug, rawIdx) {
   const facts = h('dl', { class: 'facts' });
   const addFact = (label, value) => { if (value) facts.append(h('div', { class: 'fact' }, h('dt', null, label), h('dd', null, value))); };
   /* only what is not already said above the fold */
+  const cuisines = Array.isArray(row.cuisines) ? row.cuisines.join(', ') : (row.cuisines || '');
+  addFact('Cuisines', cuisines);
+  addFact('Address', (row.address || '').trim());
+  addFact('Phone', (row.phone || '').trim());
   addFact('Vegetarian', veg === 'veg' ? 'Stated vegetarian' : veg === 'options' ? 'Vegetarian options' : '');
 
   /* Photo strip first, the same shape as the hotel page: swipe when there is
      more than one, a single clean frame when there is one, and the drawn card
      only when we hold nothing real. */
-  const stripShots = (shots && shots.length) ? shots.slice(0, 5) : (((row.photo || '').trim()) ? [{ u: row.photo.trim(), k: 'own' }] : []);
+  const dataShots = rowImages(row).map(u => ({ u, k: 'own' }));
+  const stripShots = (dataShots.length ? dataShots : (shots || [])).slice(0, 5);
   const strip = h('div', { class: 'detail-strip' + (stripShots.length > 1 ? ' multi' : '') });
   if (stripShots.length) {
     stripShots.forEach(sh => {
@@ -1922,7 +1949,9 @@ async function renderPlace(slug, rawIdx) {
         h('div', { class: 'detail-rating' },
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
-          row.review_count != null ? h('span', { class: 'of' }, `${num(row.review_count)} reviews`) : null,
+          row.review_count != null
+            ? h('span', { class: 'of' }, row.rating_source ? `${num(row.review_count)} ratings on ${row.rating_source}` : `${num(row.review_count)} reviews`)
+            : null,
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
         shots && shots.length > 1 ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
