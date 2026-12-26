@@ -1024,3 +1024,11 @@ body[data-screen="home"] .topbar .brand { display: none; }
 .wh-list { margin-top: 10px; display: grid; gap: 6px; }
 .wh-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; font-size: 13px; color: var(--ink2); }
 .wh-d { color: var(--ink3); }
+
+@media (min-width: 900px) {
+  /* a hotel reads exactly like a place: photograph across the page, one measure under it */
+  .detail { max-width: none; }
+  .detail-hero { width: 100%; }
+  .detail-strip .strip-frame .strip-img { height: 460px; }
+  .detail-body { max-width: 780px; margin: 0 auto; padding: 30px 8px 0; }
+}

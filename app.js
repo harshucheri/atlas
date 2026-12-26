@@ -7,6 +7,7 @@ const LS_ADDED = 'gp.added.v1';
 const LS_SAVED = 'gp.saved.v1';
 const LS_RECENT = 'gp.recent.v1';
 const LS_LAST = 'gp.last.v1';
+const SESSION_KEY = 'gp.session.v1';
 /* Four tabs, fixed. Anything a row calls nightlife or a day trip is folded into
    the tab it belongs to, and nothing else ever adds a fifth. */
 const KIND_META = {
@@ -59,8 +60,8 @@ const state = {
   photoCache: new Map(),
   photoLoading: new Map(),
   filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: readVegOnly(), cats: new Set() },
-  search: { q: '', data: null, cities: null, cats: null, names: null, started: false, error: null,
-            attr: null, attrId: null, attrSet: null, attrLoading: null },
+  search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
+            attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
   currency: readCurrency(),
   rates: null,
@@ -710,10 +711,6 @@ function route() {
   screen = screenKey();
   lastRoute = raw;
   document.body.dataset.screen = parts[0] || 'home';
-  if (parts[0] === 'city' || parts[0] === 'p' || parts[0] === 'h') {
-    writeJSON(LS_LAST, { hash: raw, slug: parts[1] || '', at: Date.now() });
-  }
-
   if (parts[0] === 'city' && parts[1]) return renderCity(decodeURIComponent(parts[1]), parts[2] || null);
   if (parts[0] === 'area' && parts[1] && parts[2]) {
     return renderCity(decodeURIComponent(parts[1]), parts[3] || null, decodeURIComponent(parts[2]));
@@ -1006,7 +1003,7 @@ function renderHome(prefill) {
       if (pick) { e.preventDefault(); hideSugPanel(); go(pick.href); }
     } else if (e.key === 'Escape') { e.preventDefault(); hideSugPanel(); }
   });
-  input.addEventListener('focus', () => { ensureSearchIndex(); ensureSuggest(); paintSuggest(); });
+  input.addEventListener('focus', () => { ensureSuggest(); paintSuggest(); });
   /* A tap on a chip blurs the box first, so give the tap time to land before
      the row is put away. */
   input.addEventListener('blur', () => { setTimeout(paintSuggest, 180); setTimeout(hideSugPanel, 180); });
@@ -1217,62 +1214,166 @@ function paintBrowse(browse) {
 
 /* ---------- search ---------- */
 
-/* The index has shipped in two shapes: the older flat rows
-   [name, area, citySlug, kind, rating, reviews] and the newer one that also
-   carries the city table and each row's index inside its city file. Both are
-   read into one shape here, and every row leaves with the identity its place
-   page needs: the city slug and the row id. A row with no id is dropped rather
-   than offered as something that cannot open. */
-function normalizeIndex(d) {
-  const flat = Array.isArray(d);
-  const rows = flat ? d : (d && d.rows) || [];
-  const cities = flat ? null : (d.cities || null);
-  const cats = flat ? null : (d.cats || null);
-  const names = flat ? null : (d.names || null);
-  const seen = new Map();
+/* ---------- the index ----------
+   The search index is not one file any more. A 5.8 MB download before the
+   first keystroke is a wait on a phone, and a stranger on a street pays it
+   standing up. It ships as small pieces instead:
+
+     idx/areas/<letter>.json   the neighbourhoods worth offering, one letter at a time
+     idx/q/<key>.json          place names by the first three letters of their first word
+     idx/places/<slug>.json    one city's places, pulled when a query names that city
+     idx/attr/<id>.json        the shortlist behind one suggestion chip
+     idx/cats.json             the category vocabulary the cards print
+
+   A query fetches the pieces it needs and nothing else, so a name-to-city
+   search costs a few tens of kilobytes. Ids are the row's position in its
+   city file, which is what the place page opens with. */
+
+const IDX_DIR = DATA_DIR + 'idx/';
+const IDX_STOP = new Set(['the', 'a', 'an', 'le', 'la', 'les', 'el', 'il', 'los', 'las',
+  'de', 'der', 'die', 'das', 'al', 'un', 'une', 'of', 'and']);
+const idxCache = { areas: new Map(), q: new Map(), cities: new Map(), attr: new Map() };
+let searchSeq = 0;
+
+function cityNameOf(slug) {
+  const e = findEntry(slug);
+  return (e && e.city) || slug;
+}
+
+function shardLetter(s) {
+  const c = String(s || '').trim().toLowerCase().charAt(0);
+  return /[a-z]/.test(c) ? c : '_';
+}
+
+/* The same key the builder used: the first three letters of the first word
+   that is not an article, so 'The Bukhara' answers a search for 'buk'. */
+function shardKey(s) {
+  const words = String(s || '').trim().toLowerCase().match(/[a-z0-9]+/g) || [];
+  for (const w of words) {
+    if (IDX_STOP.has(w)) continue;
+    return w.length >= 3 ? w.slice(0, 3) : null;
+  }
+  return null;
+}
+
+function idxFetch(path) {
+  return fetch(IDX_DIR + path, { cache: 'default' })
+    .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); });
+}
+
+/* Every shard row is [name, area, id, kind, rating, reviews, cat]; the city a
+   row belongs to comes from the file it was read out of. */
+function idxRow(r, slug, cityName) {
+  return {
+    name: String(r[0] || ''), area: String(r[1] || ''), slug, id: r[2],
+    kind: r[3] || '', rating: r[4], reviews: r[5], cat: r[6] || '',
+    cityName: cityName || ''
+  };
+}
+
+function idxRowsByCity(byCity) {
   const out = [];
-  for (let i = 0; i < rows.length; i++) {
-    const r = rows[i];
-    if (!Array.isArray(r)) continue;
-    let slug;
-    let id;
-    if (cities) {
-      slug = cities[r[2]] || '';
-      id = r[6];
-    } else {
-      /* the flat index lists each city's rows in file order, so a row's
-         position among its city's rows is its index in the city file */
-      slug = String(r[2] || '');
-      const n = seen.get(slug) || 0;
-      seen.set(slug, n + 1);
-      id = n;
-    }
-    if (!slug || id == null || id === '') continue;
-    out.push({
-      i, name: String(r[0] || ''), area: String(r[1] || ''), slug, id,
-      kind: r[3] || '', rating: r[4], reviews: r[5],
-      cat: cats ? (cats[r[7]] || '') : '',
-      cityName: names ? (names[r[8]] || '') : ''
-    });
+  for (const slug in byCity || {}) {
+    for (const r of byCity[slug]) out.push(idxRow(r, slug, cityNameOf(slug)));
   }
   return out;
 }
 
-async function ensureSearchIndex() {
-  if (state.search.started) return;
-  state.search.started = true;
-  try {
-    const res = await fetch(DATA_DIR + 'search.json', { cache: 'default' });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const d = await res.json();
-    state.search.rows = normalizeIndex(d);
-    state.search.data = state.search.rows;
-  } catch (e) {
-    state.search.rows = [];
-    state.search.data = [];
-    state.search.error = e.message;
+/* The areas the query could mean, out of the letter shard already in hand. */
+function areaCandidates(needle) {
+  const list = idxCache.areas.get(shardLetter(needle)) || [];
+  const out = [];
+  for (const a of list) {
+    const name = a[0];
+    if (areaScore(name, needle) >= 40) out.push({ name, slug: a[1], n: a[2], city: cityNameOf(a[1]) });
   }
-  if (state.search.q.length > 1) { paintResults(state.search.q); paintSugPanel(state.search.q); }
+  return out;
+}
+
+/* The cities a query names, either by their own name or through an area. */
+function citiesForQuery(needle) {
+  const words = foldWords(needle);
+  const out = [];
+  const seen = new Set();
+  const add = slug => { if (slug && !seen.has(slug)) { seen.add(slug); out.push(slug); } };
+  if (words.length) {
+    const hit = [];
+    for (const e of state.entries || []) {
+      const s = entryScore(e, words);
+      if (s >= 40) hit.push({ e, s });
+    }
+    /* the closest name first, then the city with the most to show */
+    hit.sort((a, b) => b.s - a.s || (b.e.rows || 0) - (a.e.rows || 0));
+    for (const h of hit) add(h.e.slug);
+  }
+  for (const a of areaCandidates(needle)) add(a.slug);
+  return out;
+}
+
+function mergeSearchRows(needle) {
+  const seen = new Set();
+  const out = [];
+  const add = rows => {
+    for (const r of rows) {
+      const k = r.slug + '|' + r.id;
+      if (seen.has(k)) continue;
+      seen.add(k);
+      out.push(r);
+    }
+  };
+  const key = shardKey(needle);
+  if (key) add(idxRowsByCity(idxCache.q.get(key)));
+  for (const slug of citiesForQuery(needle)) add(idxCache.cities.get(slug) || []);
+  state.search.rows = out;
+}
+
+function repaintSearch() {
+  if (state.search.q.length < 2) return;
+  mergeSearchRows(state.search.q);
+  paintResults(state.search.q);
+  paintSugPanel(state.search.q);
+}
+
+/* Load what this query needs, in the order that gets a result on screen
+   soonest: names first, then the places whose names start with what he has
+   typed, then the city files behind the areas and cities he named. */
+async function requestSearchData(q) {
+  const needle = String(q || '').trim().toLowerCase();
+  if (needle.length < 2) return;
+  const seq = ++searchSeq;
+  state.search.loading = true;
+
+  const L = shardLetter(needle);
+  const K = shardKey(needle);
+  const jobs = [];
+  if (!idxCache.areas.has(L)) {
+    jobs.push(idxFetch('areas/' + L + '.json')
+      .then(d => idxCache.areas.set(L, (d && d.a) || []))
+      .catch(() => idxCache.areas.set(L, []))
+      .then(() => { if (seq === searchSeq) repaintSearch(); }));
+  }
+  if (K && !idxCache.q.has(K)) {
+    jobs.push(idxFetch('q/' + K + '.json')
+      .then(d => idxCache.q.set(K, (d && d.s) || {}))
+      .catch(() => idxCache.q.set(K, {}))
+      .then(() => { if (seq === searchSeq) repaintSearch(); }));
+  }
+  try {
+    await Promise.all(jobs);
+    if (seq !== searchSeq) return;
+    const want = citiesForQuery(needle).filter(s => !idxCache.cities.has(s)).slice(0, 3);
+    if (want.length) {
+      await Promise.all(want.map(slug => idxFetch('places/' + slug + '.json')
+        .then(d => idxCache.cities.set(slug, (d.r || []).map(r => idxRow(r, slug, d.c))))
+        .catch(() => idxCache.cities.set(slug, []))));
+      if (seq !== searchSeq) return;
+    }
+  } finally {
+    if (seq === searchSeq) {
+      state.search.loading = false;
+      repaintSearch();
+    }
+  }
 }
 
 /* ---------- suggestions ---------- */
@@ -1328,16 +1429,11 @@ function attrCandidates(q) {
    then the places themselves, then cities. */
 
 function buildAreaIndex() {
-  if (state.search.areaIndex || !state.search.rows) return;
-  const m = new Map();
-  for (const row of state.search.rows) {
-    const area = String(row.area || '').trim();
-    if (!area) continue;
-    const key = row.slug + '|' + area.toLowerCase();
-    if (!m.has(key)) m.set(key, { name: area, slug: row.slug, city: row.cityName || row.slug, n: 0 });
-    m.get(key).n++;
+  const out = [];
+  for (const list of idxCache.areas.values()) {
+    for (const a of list) out.push({ name: a[0], slug: a[1], city: cityNameOf(a[1]), n: a[2] });
   }
-  state.search.areaIndex = [...m.values()];
+  state.search.areaIndex = out;
 }
 
 function panelOpen() {
@@ -1367,7 +1463,7 @@ function paintSugPanel(raw) {
   const q = String(raw == null ? (state.search.q || '') : raw).trim().toLowerCase();
   state.sugItems = [];
   state.sugSel = -1;
-  if (q.length < 2 || !state.search.rows || !state.search.rows.length) { hideSugPanel(); return; }
+  if (q.length < 2 || (!state.search.rows && !idxCache.areas.size)) { hideSugPanel(); return; }
   buildAreaIndex();
 
   /* A name he is part-way through typing should reach the city he is most
@@ -1385,7 +1481,7 @@ function paintSugPanel(raw) {
 
   const seen = new Set();
   const places = [];
-  for (const row of state.search.rows) {
+  for (const row of state.search.rows || []) {
     if (cityScore(row.name, q) < 40) continue;
     if (row.id == null) continue;
     const sig = row.slug + '|' + row.name + '|' + row.id;
@@ -1458,16 +1554,11 @@ function paintSuggest() {
 /* Which rows answer an attribute is decided at build time from the full rows
    (name, category, description, hours), so the match is exact and instant. */
 async function ensureAttrRows(id) {
-  if (!state.suggest.rows) {
-    if (!state.suggest.rowsLoading) {
-      state.suggest.rowsLoading = fetch(DATA_DIR + 'attrrows.json', { cache: 'default' })
-        .then(res => (res.ok ? res.json() : {}))
-        .then(d => { state.suggest.rows = d || {}; })
-        .catch(() => { state.suggest.rows = {}; });
-    }
-    await state.suggest.rowsLoading;
-  }
-  return new Set((state.suggest.rows || {})[id] || []);
+  if (idxCache.attr.has(id)) return idxCache.attr.get(id);
+  const d = await idxFetch('attr/' + id + '.json').catch(() => null);
+  const rows = idxRowsByCity((d && d.s) || {});
+  idxCache.attr.set(id, rows);
+  return rows;
 }
 
 function syncSearchUrl(q) {
@@ -1505,8 +1596,8 @@ function runSearch(q, results, browse) {
   }
   paintSuggest();
   if (browse) browse.hidden = true;
-  ensureSearchIndex();
   paintResults(state.search.q);
+  requestSearchData(state.search.q);
 }
 
 /* The neighbourhood a place sits in. The source hands us street addresses as
@@ -1584,6 +1675,32 @@ function prettyWindow(pair) {
 
 function areaKey(r) { return String((r && (r.area_clean || r.area)) || '').trim(); }
 
+/* The source gives some hotels a district that is only the city again (Sofia,
+   Catania), so the page can end up saying it twice. Say it once. */
+function placeArea(row, entry) {
+  const a = areaKey(row);
+  if (!a) return '';
+  const c = (entry && entry.city) || '';
+  if (c && fold(a) === fold(c)) return '';
+  return a;
+}
+
+/* 'Sofia · Sofia' and '3-star hotel in Sofia, Sofia' both become one Sofia. */
+function onceList(s) {
+  const parts = String(s || '').split(/\s*[,\u00b7]\s*/);
+  const out = [];
+  for (const p of parts) {
+    const k = fold(p);
+    if (!k) continue;
+    if (out.length) {
+      const prev = fold(out[out.length - 1]);
+      if (prev === k || prev.endsWith(' ' + k)) continue;
+    }
+    out.push(p.trim());
+  }
+  return out.join(', ');
+}
+
 function citySlugOf(row) {
   return state.search.cities ? state.search.cities[row[2]] : row[2];
 }
@@ -1596,6 +1713,15 @@ function noResultSuggestion(q) {
   const words = (q || '').toLowerCase().split(/\s+/).filter(w => w.length > 2);
   let best = null;
   let bestScore = -1;
+  /* A city one keystroke away is a better answer than a chip that happens to
+     share a word, so it is weighed first. */
+  const wordsQ = foldWords(q);
+  let bestCity = null;
+  let bestCityScore = 0;
+  for (const e of state.entries || []) {
+    const s = entryScore(e, wordsQ);
+    if (s >= 55 && s > bestCityScore) { bestCityScore = s; bestCity = { label: e.city, q: e.city, n: e.rows || 0 }; }
+  }
   for (const a of list) {
     const hay = (a.label + ' ' + a.q + ' ' + (a.syn || '')).toLowerCase();
     let score = 0;
@@ -1605,6 +1731,7 @@ function noResultSuggestion(q) {
     score += Math.min(a.n, 5000) / 100000;
     if (score > bestScore) { bestScore = score; best = a; }
   }
+  if (bestCity && (!best || bestScore < 4)) return bestCity;
   return best;
 }
 
@@ -1617,22 +1744,24 @@ function paintResults(q) {
   /* An attribute search needs its row list, which is fetched once and kept. */
   if (attr && state.search.attrId !== attr.id) {
     state.search.attrId = attr.id;
-    state.search.attrSet = null;
+    state.search.attrRows = null;
     box.innerHTML = '';
     box.append(h('div', { class: 'results' }, h('p', { class: 'note' }, 'Searching every city…'), skeletonCards(4)));
-    ensureAttrRows(attr.id).then(set => {
+    ensureAttrRows(attr.id).then(rows => {
       if (state.search.attrId !== attr.id) return;
-      state.search.attrSet = set;
+      state.search.attrRows = rows;
       paintResults(state.search.q);
     });
     return;
   }
-  if (!attr) { state.search.attrId = null; state.search.attrSet = null; }
+  if (!attr) { state.search.attrId = null; state.search.attrRows = null; }
 
   box.innerHTML = '';
   box.append(h('div', { class: 'results' }, h('p', { class: 'note' }, 'Searching every city…'), skeletonCards(4)));
 
   if (!state.search.rows) return;
+  /* still fetching, and nothing to show yet: the skeleton stays up */
+  if (!state.search.rows.length && state.search.loading) return;
   box.innerHTML = '';
 
   const wrap = h('div', { class: 'results' });
@@ -1655,15 +1784,11 @@ function paintResults(q) {
     g.items.push(item);
   };
 
-  const attrSet = attr ? state.search.attrSet : null;
-  for (const row of state.search.rows) {
-    if (attrSet && !attrSet.has(row.i)) continue;
+  const words = foldWords(q);
+  const rows = attr ? (state.search.attrRows || []) : state.search.rows;
+  for (const row of rows) {
     const cityName = row.cityName;
-    if (!attrSet) {
-      const name = row.name.toLowerCase();
-      const area = row.area.toLowerCase();
-      if (!name.includes(needle) && !area.includes(needle) && !cityName.toLowerCase().includes(needle)) continue;
-    }
+    if (!attr && words.length && !wordsScore(foldWords(row.name + ' ' + row.area + ' ' + cityName), words)) continue;
     if (row.id == null) continue;
     const entry = findEntry(row.slug) || { city: row.slug, slug: row.slug };
     const key = entry.group === 'other' ? row.slug + '#' + cityName : row.slug;
@@ -1697,7 +1822,7 @@ function paintResults(q) {
   const areas = new Map();
   for (const hit of hits) {
     const name = String(hit.item.row.area || '').trim();
-    if (!name || areaScore(name, needle) < 40) { addTo(hit.key, hit.label, hit.entry, hit.item); continue; }
+    if (!name || !plausibleArea(name) || areaScore(name, needle) < 40) { addTo(hit.key, hit.label, hit.entry, hit.item); continue; }
     const akey = hit.entry.slug + '|' + name.toLowerCase();
     if (!areas.has(akey)) areas.set(akey, { name, entry: hit.entry, items: [], seen: new Set() });
     const g = areas.get(akey);
@@ -1707,6 +1832,33 @@ function paintResults(q) {
     g.items.push(hit.item);
   }
   const areaList = [...areas.values()].sort((x, y) => y.items.length - x.items.length || x.name.localeCompare(y.name)).slice(0, 3);
+
+  /* A city that matches belongs at the top as its own header, even when the
+     query was misspelt and none of its places answer to it by name. This is
+     what makes 'san fransico' land on San Francisco rather than on nothing. */
+  if (!attr) {
+    for (const slug of citiesForQuery(needle).slice(0, 6)) {
+      const entry = findEntry(slug);
+      /* a header with nothing under it is worse than no header: only a city
+         whose places are already in hand gets one */
+      if (!entry || !idxCache.cities.has(slug)) continue;
+      const key = entry.group === 'other' ? slug + '#' + entry.city : slug;
+      let g = groups.get(key);
+      if (!g) { g = { label: entry.city, entry, items: [], seen: new Set() }; groups.set(key, g); }
+      g.head = true;
+      if (g.items.length) continue;
+      for (const row of idxCache.cities.get(slug) || []) {
+        if (row.id == null) continue;
+        const sig = [row.name, row.area, row.kind].join('|');
+        if (g.seen.has(sig)) continue;
+        g.seen.add(sig);
+        g.items.push({
+          idx: row.id, kind: row.kind,
+          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat }
+        });
+      }
+    }
+  }
 
   if (!groups.size && !areaList.length) {
     const fallback = noResultSuggestion(q);
@@ -1724,15 +1876,23 @@ function paintResults(q) {
     return;
   }
 
-  const list = [...groups.values()].sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
-  const total = list.reduce((n, g) => n + g.items.length, 0) + areaList.reduce((n, g) => n + g.items.length, 0);
+  const all = [...groups.values()];
+  const heads = all.filter(g => g.head).sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
+  const rest = all.filter(g => !g.head).sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
+  const strongAreas = areaList.filter(g => areaScore(g.name, needle) >= 80);
+  const weakAreas = areaList.filter(g => areaScore(g.name, needle) < 80)
+    .sort((a, b) => areaScore(b.name, needle) - areaScore(a.name, needle) || b.items.length - a.items.length);
+  const lists = all.length + areaList.length;
+  const total = all.reduce((n, g) => n + g.items.length, 0) + areaList.reduce((n, g) => n + g.items.length, 0);
 
   wrap.append(h('div', { class: 'results-head' },
-    h('h2', null, attr ? attr.label : areaList.length && !list.length ? 'Areas' : 'Results'),
-    h('span', { class: 'n' }, `${num(total)} places${list.length + areaList.length > 1 ? ' in ' + num(list.length + areaList.length) + ' lists' : ''}`)));
+    h('h2', null, attr ? attr.label : areaList.length && !all.length ? 'Areas' : 'Results'),
+    h('span', { class: 'n' }, `${num(total)} places${lists > 1 ? ' in ' + num(lists) + ' lists' : ''}`)));
 
-  /* the area itself first, as a heading you can open */
-  for (const g of areaList) {
+  let shown = 0;
+
+  /* the area he typed, as a heading you can open */
+  const renderArea = g => {
     const href = `#/area/${g.entry.slug}/${encodeURIComponent(g.name)}`;
     g.items.sort((x, y) => (y.row.rating || 0) - (x.row.rating || 0) || (y.row.review_count || 0) - (x.row.review_count || 0));
     const sec = h('section', { class: 'resultarea' },
@@ -1746,18 +1906,18 @@ function paintResults(q) {
       sec.append(h('a', { class: 'morelink', href }, `All ${num(g.items.length)} in ${g.name}`, icon('go')));
     }
     wrap.append(sec);
-  }
+  };
 
-  let shown = 0;
-  for (const g of list) {
-    if (shown >= LIMIT) break;
+  const renderCity = g => {
     g.items.sort((a, b) => (b.row.rating || 0) - (a.row.rating || 0) || (b.row.review_count || 0) - (a.row.review_count || 0));
     const take = g.items.slice(0, Math.min(6, LIMIT - shown));
     const sec = h('section', { class: 'resultcity' });
     sec.append(h('div', { class: 'resultcity-head' },
       h('span', { class: 'resultcity-name' }, h('a', { href: `#/city/${g.entry.slug}` }, g.label),
         g.entry.state ? h('span', { class: 'city-state' }, g.entry.state) : null),
-      h('span', { class: 'resultcity-name' }, `${g.items.length} match${g.items.length === 1 ? '' : 'es'}`)));
+      h('span', { class: 'resultcity-name' }, g.head
+        ? `${num(g.entry.rows || g.items.length)} places`
+        : `${g.items.length} match${g.items.length === 1 ? '' : 'es'}`)));
     const cards = h('div', { class: 'cards' });
     for (const it of take) {
       const isHotel = canonKind(it.kind) === 'hotel';
@@ -1766,10 +1926,18 @@ function paintResults(q) {
     }
     sec.append(cards);
     if (g.items.length > take.length) {
-      sec.append(h('a', { class: 'morelink', href: `#/city/${g.entry.slug}/${kindTab(g.items[0].kind)}` },
+      sec.append(h('a', { class: 'morelink', href: g.head ? `#/city/${g.entry.slug}` : `#/city/${g.entry.slug}/${kindTab(g.items[0].kind)}` },
         g.entry.group === 'other' ? 'See the full list' : `Open ${g.label}`, icon('go')));
     }
     wrap.append(sec);
+  };
+
+  for (const g of strongAreas) renderArea(g);
+  for (const g of heads) renderCity(g);
+  for (const g of weakAreas) renderArea(g);
+  for (const g of rest) {
+    if (shown >= LIMIT) break;
+    renderCity(g);
   }
   settleRestore();
 }
@@ -1905,7 +2073,7 @@ async function renderCity(slug, tab, area) {
     const counts = new Map();
     for (const r of all) {
       const k = areaKey(r);
-      if (!k) continue;
+      if (!k || !plausibleArea(k)) continue;
       counts.set(k, (counts.get(k) || 0) + 1);
     }
     const areas = [...counts.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])).slice(0, 24);
@@ -1997,28 +2165,127 @@ const CITY_ALIASES = {
   mum: 'mumbai', bombay: 'mumbai', del: 'delhi', ncr: 'delhi'
 };
 
+/* ---------- matching ----------
+   People type on a phone, in a hurry, with one thumb. One wrong letter must
+   not lose the city they mean, so a word of four letters gets one edit and a
+   word of eight gets two, and every word of the query has to land somewhere
+   in the name, in any order. */
+
+let FOLD_RX;
+try { FOLD_RX = new RegExp('[^\\p{L}\\p{N}\\s]+', 'gu'); }
+catch (e) { FOLD_RX = /[^a-z0-9\s]+/g; }
+
+/* Lowercase, no accents, no punctuation: one spelling to compare. */
+function fold(s) {
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(FOLD_RX, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function foldWords(s) {
+  const f = fold(s);
+  return f ? f.split(' ') : [];
+}
+
+function editBudget(w) { return w.length >= 8 ? 2 : w.length >= 4 ? 1 : 0; }
+
+/* Levenshtein with a ceiling and adjacent swaps counted as one, which is the
+   mistake a thumb actually makes. Returns the distance, or -1 when it is over
+   the ceiling. */
+function editDist(a, b, max) {
+  const la = a.length, lb = b.length;
+  if (a === b) return 0;
+  if (Math.abs(la - lb) > max) return -1;
+  if (!max) return -1;
+  let prev2 = null;
+  let prev = new Array(lb + 1);
+  let cur = new Array(lb + 1);
+  for (let j = 0; j <= lb; j++) prev[j] = j;
+  for (let i = 1; i <= la; i++) {
+    cur[0] = i;
+    let best = i;
+    for (let j = 1; j <= lb; j++) {
+      const cost = a.charCodeAt(i - 1) === b.charCodeAt(j - 1) ? 0 : 1;
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      if (prev2 && i > 1 && j > 1 && a.charCodeAt(i - 1) === b.charCodeAt(j - 2) && a.charCodeAt(i - 2) === b.charCodeAt(j - 1)) {
+        v = Math.min(v, prev2[j - 2] + 1);
+      }
+      cur[j] = v;
+      if (v < best) best = v;
+    }
+    if (best > max) return -1;
+    const t = prev2; prev2 = prev; prev = cur; cur = t || new Array(lb + 1);
+  }
+  return prev[lb] <= max ? prev[lb] : -1;
+}
+
+/* How far two words share a beginning. 'bangaluru' and 'bengaluru' start
+   alike, which is what separates the city he means from the one next door. */
+function sharedStart(a, b) {
+  let i = 0;
+  while (i < a.length && i < b.length && a.charAt(i) === b.charAt(i)) i++;
+  return i;
+}
+
+function tokenScore(token, word) {
+  if (!token || !word) return 0;
+  if (token === word) return 100;
+  if (token.startsWith(word)) return 85;
+  const b = editBudget(word);
+  if (!b || token.length < 3) return 0;
+  const d = editDist(token, word, b);
+  if (d < 0) return 0;
+  return 70 - 5 * d + Math.min(6, sharedStart(token, word));
+}
+
+function wordsScore(tokens, words) {
+  if (!tokens.length || !words.length) return 0;
+  let total = 0;
+  for (const w of words) {
+    let best = 0;
+    for (const t of tokens) {
+      const s = tokenScore(t, w);
+      if (s > best) best = s;
+      if (best === 100) break;
+    }
+    if (!best) return 0;
+    total += best;
+  }
+  return total / words.length;
+}
+
+function nameScore(name, q) {
+  const words = typeof q === 'string' ? foldWords(q) : q;
+  return wordsScore(foldWords(name), words);
+}
+
+/* A city answers to its own name, its state and its country, so 'italy' and
+   'japan' find the places inside them. */
+function entryScore(e, words) {
+  if (!e._t) e._t = foldWords([e.city, e.state, e.country].filter(Boolean).join(' '));
+  return wordsScore(e._t, words);
+}
+
 function cityScore(city, q) {
-  const c = String(city || '').toLowerCase();
-  const s = String(q || '').toLowerCase().trim();
-  if (!s || !c) return 0;
-  if (c === s) return 100;
-  if (c.startsWith(s)) return 80;
-  const at = c.indexOf(s);
-  if (at > 0 && /[\s\-(]/.test(c.charAt(at - 1))) return 60;
-  if (at > 0) return 30;
-  return 0;
+  return nameScore(city, q);
+}
+
+/* A neighbourhood is a short name, not a street address. The old index has
+   shop addresses sitting in its area field, and offering one as a place you can
+   open is worse than offering nothing. */
+const AREA_WORDS = /\b(shop|shoppe|plot|floor|no\.?|nos\.?|rd|road|marg|street|st|lane|block|sector|opp\.?|near|above|below|building|bldg|complex|mall|tower|arcade|plaza)\b/i;
+function plausibleArea(name) {
+  const s = String(name || '').trim();
+  if (!s) return false;
+  if (s.length > 30) return false;
+  if (/\d/.test(s)) return false;
+  if (s.indexOf(',') >= 0) return false;
+  if (AREA_WORDS.test(s)) return false;
+  return true;
 }
 
 /* An area matches the way a city does: the query has to start a word. */
 function areaScore(name, q) {
-  const n = String(name || '').toLowerCase().trim();
-  const s = String(q || '').toLowerCase().trim();
-  if (!s || !n) return 0;
-  if (n === s) return 100;
-  if (n.startsWith(s)) return 80;
-  const at = n.indexOf(s);
-  if (at > 0 && /[\s\-(,]/.test(n.charAt(at - 1))) return 60;
-  return 0;
+  return nameScore(name, q);
 }
 
 function groupScore(name, q) {
@@ -2275,7 +2542,7 @@ function noPhotoArt(row, entry, compact) {
   return h('div', { class: 'nophoto' + (compact ? ' compact' : '') },
     h('div', { class: 'nophoto-copy' },
       h('h1', { class: 'nophoto-name' }, row.name || ''),
-      h('span', { class: 'nophoto-area' }, [areaKey(row), entry.city].filter(Boolean).join(' \u00b7 '))));
+      h('span', { class: 'nophoto-area' }, [placeArea(row, entry) || entry.city].filter(Boolean).join(' \u00b7 '))));
 }
 
 
@@ -2463,31 +2730,42 @@ async function renderHotel(slug, idx) {
 
   /* The source writes the price as one long parenthetical. Lead with the number
      and keep the conditions as a quiet line under it. */
-  const pn = (row.price_note || '').trim();
-  const pm = pn.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
-  const priceHead = pm ? pm[1] : pn;
-  const priceSub = pm ? pm[2] : '';
+  const split = splitPriceNote(row.price_note);
+  const priceHead = split.head;
+  const priceSub = split.sub;
   /* and drop the price sentence from the blurb so it is not said twice */
-  const blurb = (row.description || '').replace(/\s*From\s*[\u20b9$\u20ac\u00a3][^.]*\.?\s*$/i, '').trim();
+  const blurb = onceList((row.description || '').replace(/\s*From\s*[\u20b9$\u20ac\u00a3][^.]*\.?\s*$/i, '').trim());
 
   view.innerHTML = '';
   view.append(
-    h('section', { class: 'detail hotel-detail' },
-      h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city),
-      strip,
+    h('div', { class: 'detail' },
+      h('div', { class: 'detail-hero' },
+        strip,
+        h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city)),
       h('div', { class: 'detail-body' },
-        shots.length ? h('h1', { class: 'detail-name' }, row.name) : null,
-        h('p', { class: 'hotel-sub' }, shots.length ? [row.area, entry.city].filter(Boolean).join(' · ') : (row.category || '')),
+        shots.length ? h('h1', null, row.name) : null,
+        h('p', { class: 'detail-meta' }, (function () {
+          const bits = [];
+          for (const v of [row.category, shots.length ? (placeArea(row, entry) || entry.city) : '']) {
+            if (!v) continue;
+            if (bits.length) bits.push(h('span', { class: 'sep' }, '\u00b7'));
+            bits.push(h('span', null, v));
+          }
+          return bits;
+        })()),
         priceHead ? h('p', { class: 'hotel-headline', 'data-price': priceHead }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
-        score == null ? null : h('div', { class: 'hotel-scorebig' },
-          h('span', { class: 'hsb-n' }, score.toFixed(1)),
-          h('span', { class: 'hsb-of' }, '/' + scale),
-          row.review_count != null ? h('span', { class: 'hsb-r' }, `${num(row.review_count)} reviews${row.review_count_source ? ' · ' + row.review_count_source : ''}`) : null),
+        score == null ? null : h('div', { class: 'detail-rating' },
+          h('span', { class: 'big' }, score.toFixed(1)),
+          icon('star', 'fill'),
+          h('span', { class: 'of' }, '/' + scale),
+          row.review_count != null
+            ? h('span', { class: 'of' }, `${num(row.review_count)} reviews${row.review_count_source ? ' on ' + row.review_count_source : ''}`) : null),
         bars.length ? h('div', { class: 'barbox' }, ...bars) : null,
-        blurb ? h('p', { class: 'note detail-desc' }, blurb) : null,
+        blurb ? h('p', { class: 'desc' }, blurb) : null,
         row.address ? h('p', { class: 'hotel-addr' }, row.address) : null,
-        compare)));
+        compare,
+        h('p', { class: 'detail-note' }, 'A guide, not a booking. Worth a call before you go.'))));
   restoreScroll(screen);
 }
 
@@ -2500,7 +2778,7 @@ function mapsURL(entry, row) {
 
 async function sharePlace(entry, row, i) {
   const url = location.origin + location.pathname + `#/p/${entry.slug}/${i}`;
-  const text = [row.name, row.area || entry.city, entry.city].filter(Boolean).join(' · ');
+  const text = [row.name, placeArea(row, entry) || entry.city].filter(Boolean).join(' · ');
   if (navigator.share) {
     try { await navigator.share({ title: row.name, text, url }); return; }
     catch (e) { if (e && e.name === 'AbortError') return; }
@@ -2616,10 +2894,9 @@ async function renderPlace(slug, rawIdx) {
     strip.append(noPhotoArt(row, entry, true));
   }
 
-  const pn = (row.price_note || '').trim();
-  const pm = pn.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
-  const priceHead = pm ? pm[1] : pn;
-  const priceSub = pm ? pm[2] : '';
+  const splitPrice = splitPriceNote(row.price_note);
+  const priceHead = splitPrice.head;
+  const priceSub = splitPrice.sub;
   const hours = (row.hours || '').trim();
   const room = String(row.room || '').trim();
   const week = hoursWeek(row);
@@ -2712,6 +2989,32 @@ function niceDate(s) {
 
 /* The data carries a description on about one row in twenty, and many of those
    just restate the category and the area. Show the ones that say something. */
+/* The source writes the price as one sentence with the conditions trailing it,
+   sometimes in brackets and sometimes after a full stop. The number leads; the
+   rest is a footnote. */
+function splitPriceNote(note) {
+  let head = String(note || '').trim();
+  let sub = '';
+  const m = head.match(/^(.*?)\s*\(([^)]*)\)\s*(.*)$/);
+  if (m) {
+    head = m[1];
+    sub = [m[2], m[3]]
+      .filter(Boolean)
+      .map(x => String(x).replace(/^[.,;\s]+/, '').trim())
+      .filter(Boolean)
+      .join(' \u00b7 ');
+  }
+  const dot = head.search(/\.\s/);
+  if (dot > 0) {
+    sub = [head.slice(dot + 1).trim(), sub].filter(Boolean).join(' \u00b7 ');
+    head = head.slice(0, dot).trim();
+  }
+  return {
+    head: head.replace(/[.,;]\s*$/, '').trim(),
+    sub: sub.replace(/\s+/g, ' ').replace(/^[.,;\s]+/, '').trim()
+  };
+}
+
 function usefulDesc(row) {
   const d = (row.description || '').trim();
   if (!d) return '';
@@ -3195,35 +3498,6 @@ function onScroll() {
   requestAnimationFrame(() => { scrollTick = false; rememberScroll(); });
 }
 
-function maybePrefetchSearch() {
-  const c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
-  if (c && c.saveData) return;
-  if (c && c.effectiveType && !/4g/.test(c.effectiveType)) return;
-  const idle = window.requestIdleCallback || (fn => setTimeout(fn, 1400));
-  idle(() => ensureSearchIndex());
-}
-
-async function resumePlace(last) {
-  const entry = findEntry(last.slug);
-  if (!entry) { writeJSON(LS_LAST, null); return; }
-  const seg = String(last.hash).split('/').filter(Boolean);
-  const id = seg[2];
-  let ok = false;
-  try {
-    if (/^h\d+$/.test(id)) {
-      const hotels = await loadHotels(entry.slug);
-      ok = !!hotels[Number(id.slice(1))];
-    } else if (/^a\d+$/.test(id)) {
-      ok = !!addedFor(entry.slug)[Number(id.slice(1))];
-    } else if (/^\d+$/.test(id)) {
-      await loadCity(entry.file);
-      ok = !!allRows(entry)[Number(id)];
-    }
-  } catch (e) { ok = false; }
-  if (ok) location.hash = last.hash;
-  else writeJSON(LS_LAST, null);
-}
-
 async function boot() {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   try {
@@ -3275,19 +3549,18 @@ async function boot() {
   window.addEventListener('scroll', onScroll, { passive: true });
   paintNav();
   /* Opening the app again should cost nothing: pick up where the reader left. */
-  if (!location.hash || location.hash === '#' || location.hash === '#/') {
-    const last = readJSON(LS_LAST, null);
-    if (last && last.hash && last.slug && findEntry(last.slug)) {
-      const seg = String(last.hash).split('/').filter(Boolean);
-      /* A place has to still exist before it is reopened: a stored id that no
-         longer resolves is dropped, not restored into a dead end. */
-      if ((seg[0] === 'p' || seg[0] === 'h') && seg[2] != null) resumePlace(last);
-      else history.replaceState(null, '', '#' + last.hash);
+  /* A guide opens at its cover. A link somebody opened or shared still opens
+     what it points at; reopening the app does not. The session marker is what
+     tells the two apart. */
+  try {
+    if (!sessionStorage.getItem(SESSION_KEY)) sessionStorage.setItem(SESSION_KEY, '1');
+    else if (location.hash && location.hash !== '#' && location.hash !== '#/') {
+      history.replaceState(null, '', location.pathname + location.search);
     }
-  }
+  } catch (e) { /* private mode: nothing to remember */ }
+  try { localStorage.removeItem(LS_LAST); } catch (e) {}
   route();
   onScroll();
-  maybePrefetchSearch();
 }
 
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
