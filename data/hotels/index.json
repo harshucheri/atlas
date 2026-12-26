@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 24,
- "rows": 151,
+ "cities": 29,
+ "rows": 203,
  "index": [
   {
    "city": "Delhi",
@@ -218,6 +218,56 @@
    "rows": 56,
    "kind": "hotel",
    "areas": 10
+  },
+  {
+   "city": "Rome",
+   "state": "Lazio",
+   "country": "Italy",
+   "file": "rome.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "full"
+  },
+  {
+   "city": "Milan",
+   "state": "Lombardy",
+   "country": "Italy",
+   "file": "milan.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "full"
+  },
+  {
+   "city": "Venice",
+   "state": "Veneto",
+   "country": "Italy",
+   "file": "venice.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "full"
+  },
+  {
+   "city": "Paris",
+   "state": "Île-de-France",
+   "country": "France",
+   "file": "paris.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 7,
+   "depth": "full"
+  },
+  {
+   "city": "Florence",
+   "state": "Tuscany",
+   "country": "Italy",
+   "file": "florence.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "full"
   }
  ]
 }
