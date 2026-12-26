@@ -3521,6 +3521,13 @@ function renderError(text) {
       h('p', null, text))));
 }
 
+function isReload() {
+  try {
+    const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    return !!(nav && nav.type === 'reload');
+  } catch (e) { return false; }
+}
+
 let scrollTick = false;
 function onScroll() {
   const bar = $('#topbar');
@@ -3586,7 +3593,10 @@ async function boot() {
      tells the two apart. */
   try {
     if (!sessionStorage.getItem(SESSION_KEY)) sessionStorage.setItem(SESSION_KEY, '1');
-    else if (location.hash && location.hash !== '#' && location.hash !== '#/') {
+    else if (location.hash && location.hash !== '#' && location.hash !== '#/' && isReload()) {
+      /* Only a reload is the app being opened again on the page it left. A
+         link somebody opened - a shared place, a city's hotels - is a
+         navigation, and it opens what it points at. */
       history.replaceState(null, '', location.pathname + location.search);
     }
   } catch (e) { /* private mode: nothing to remember */ }
