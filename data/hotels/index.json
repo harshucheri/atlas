@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 93,
- "rows": 683,
+ "cities": 100,
+ "rows": 731,
  "index": [
   {
    "city": "Delhi",
@@ -658,7 +658,7 @@
    "region": "Nouvelle-Aquitaine",
    "country": "France",
    "file": "bordeaux.json",
-   "rows": 9,
+   "rows": 10,
    "kind": "hotel",
    "areas": 6,
    "depth": "full",
@@ -966,6 +966,83 @@
    "kind": "hotel",
    "areas": 1,
    "depth": "quick"
+  },
+  {
+   "city": "Genoa",
+   "state": "Liguria",
+   "country": "Italy",
+   "file": "genoa.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Singapore",
+   "state": "Singapore",
+   "country": "Singapore",
+   "file": "singapore.json",
+   "rows": 7,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Nuremberg",
+   "state": "Bavaria",
+   "country": "Germany",
+   "file": "nuremberg.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Kyiv",
+   "state": "Kyiv",
+   "country": "Ukraine",
+   "file": "kyiv.json",
+   "rows": 7,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Birmingham",
+   "state": "",
+   "country": "United Kingdom",
+   "file": "birmingham.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Taipei",
+   "state": "Taipei",
+   "country": "Taiwan",
+   "file": "taipei.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Corfu",
+   "state": "Ionian Islands",
+   "country": "Greece",
+   "file": "corfu.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
   }
  ],
  "skipped_overlap": [
