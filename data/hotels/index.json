@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 42,
- "rows": 352,
+ "cities": 46,
+ "rows": 367,
  "index": [
   {
    "city": "Delhi",
@@ -367,7 +367,8 @@
    "rows": 4,
    "kind": "hotel",
    "areas": 1,
-   "depth": "quick"
+   "depth": "quick",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
   },
   {
    "city": "Istanbul",
@@ -404,6 +405,50 @@
    "areas": 10,
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Copenhagen",
+   "state": "Capital Region",
+   "country": "Denmark",
+   "file": "copenhagen.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "note": "Only 3 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Nice",
+   "state": "Provence-Alpes-Côte d'Azur",
+   "country": "France",
+   "file": "nice.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Verona",
+   "state": "Veneto",
+   "country": "Italy",
+   "file": "verona.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Zagreb",
+   "state": "Zagreb",
+   "country": "Croatia",
+   "file": "zagreb.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
   }
  ]
 }
