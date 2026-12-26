@@ -668,13 +668,22 @@ function sortRows(list) {
 function groupRows(entry, rows) {
   const byTown = entry.group === 'other';
   const withArea = rows.filter(r => areaKey(r)).length;
+  /* Activities now carry a real category - Escape rooms, Turf and nets - rather
+     than the word Activity, so that tab reads as sections. Where they do not,
+     the list stays flat, which is what it was. */
+  const isActivity = rows.length > 0 && rows.every(r => canonKind(r.kind) === 'activity');
+  const actCats = new Set();
+  for (const r of rows) {
+    const c = catLabel(catKey(r));
+    if (c && !/^activit(y|ies)$/i.test(c.trim())) actCats.add(c);
+  }
   /* When a town has no real localities in the data, fall back to a few broad
      brackets by category instead of one long ungrouped list. */
-  const useCat = !byTown && withArea < rows.length * 0.4;
+  const useCat = (!byTown && withArea < rows.length * 0.4) || (isActivity && actCats.size >= 2);
   const map = new Map();
   for (const r of rows) {
     const key = useCat
-      ? (catLabel(catKey(r)) || 'Other')
+      ? (catLabel(catKey(r)) || (isActivity ? '' : 'Other'))
       : (byTown ? (r.city || '') : areaKey(r));
     if (!map.has(key)) map.set(key, []);
     map.get(key).push(r);
@@ -958,7 +967,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg', srcset: './hero-sm.jpg 700w, ./hero.jpg 1000w', sizes: '100vw',
+    src: './hero.jpg?v=96', srcset: './hero-sm.jpg?v=96 700w, ./hero.jpg?v=96 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });

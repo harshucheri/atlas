@@ -1,9 +1,9 @@
-const VERSION = 'gp-v94';
+const VERSION = 'gp-v96';
 const SHELL = [
   './',
   './index.html',
-  './styles.css',
-  './app.js',
+  './styles.css?v=96',
+  './app.js?v=96',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',
@@ -13,8 +13,8 @@ const SHELL = [
   './data/cities/index.json',
   './data/cities/geo.json',
   './data/covers/index.json',
-  './hero.jpg',
-  './hero-sm.jpg',
+  './hero.jpg?v=96',
+  './hero-sm.jpg?v=96',
   './data/rates.json',
   './data/cities/suggest.json'
 ];
