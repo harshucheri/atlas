@@ -2623,7 +2623,19 @@ function noPhotoArt(row, entry, compact) {
    A photo is a thing you tap. It opens full screen at the one you touched,
    swipes sideways through the rest, and closes with the button or Escape. */
 
-function openViewer(urls, start) {
+/* A photograph from a free library asks to be credited, and the honest place is
+   beside the photograph itself, not behind another tap. The credit comes from
+   the photograph when the bundle carries one, otherwise from the row. No
+   credit in the data means no line: nothing is invented. */
+function viewerCredit(shot, row) {
+  const who = String((shot && shot.credit) || (row && row.credit) || '').trim();
+  if (!who) return '';
+  const src = String((row && row.image_source) || '').trim().toLowerCase();
+  const where = src === 'wikimedia-commons' ? 'Wikimedia Commons' : String((shot && shot.license) || '').trim();
+  return 'Photo: ' + [who, where].filter(Boolean).join(' \u00b7 ');
+}
+
+function openViewer(urls, start, credit) {
   if (!urls || !urls.length) return;
   const idx = Math.max(0, Math.min(urls.length - 1, start || 0));
   const root = h('div', { class: 'viewer', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo' });
@@ -2652,9 +2664,14 @@ function openViewer(urls, start) {
   track.addEventListener('scroll', () => {
     const n = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
     count.textContent = `${Math.min(urls.length, n + 1)} / ${urls.length}`;
+    if (creditEl && Array.isArray(credit)) creditEl.textContent = creditAt(n);
   }, { passive: true });
 
-  root.append(track, h('div', { class: 'viewer-bar' }, count, close));
+  /* credits may be one line for the whole row or one per image */
+  const creditAt = n => (Array.isArray(credit) ? (credit[n] || '') : (credit || ''));
+  const creditEl = creditAt(idx) ? h('p', { class: 'viewer-credit' }, creditAt(idx)) : null;
+  if (creditEl) root.append(track, creditEl, h('div', { class: 'viewer-bar' }, count, close));
+  else root.append(track, h('div', { class: 'viewer-bar' }, count, close));
   document.body.append(root);
   document.body.style.overflow = 'hidden';
   document.addEventListener('keydown', onKey);
@@ -2967,7 +2984,7 @@ async function renderPlace(slug, rawIdx) {
       const frame = h('button', {
         class: 'strip-frame', type: 'button',
         'aria-label': `Open photo ${n + 1} of ${urls.length}`,
-        onclick: () => openViewer(urls, n)
+        onclick: () => openViewer(urls, n, stripShots.map(sh => viewerCredit(sh, row)))
       }, img);
       strip.append(frame);
     });
