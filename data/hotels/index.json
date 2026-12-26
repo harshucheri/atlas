@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 100,
- "rows": 789,
+ "cities": 103,
+ "rows": 797,
  "index": [
   {
    "city": "Delhi",
@@ -1058,6 +1058,39 @@
    "rows": 4,
    "kind": "hotel",
    "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "country": "India",
+   "file": "thiruvananthapuram.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Guwahati",
+   "state": "Assam",
+   "country": "India",
+   "file": "guwahati.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "country": "India",
+   "file": "indore.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
    "depth": "quick",
    "wide_pass": true
   }
