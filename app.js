@@ -61,6 +61,8 @@ const state = {
   search: { q: '', data: null, cities: null, cats: null, names: null, started: false, error: null,
             attr: null, attrId: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
+  currency: readCurrency(),
+  rates: null,
   current: null,
   lastTab: null,
   repaint: null
@@ -198,6 +200,150 @@ function icon(name, cls) {
   el.setAttribute('aria-hidden', 'true');
   el.innerHTML = ICON[name] || '';
   return el;
+}
+
+/* ---------- money ----------
+   Prices are stored as text in the currency the source quoted (rupees for the
+   Indian data, the local currency elsewhere). The reader can switch the display
+   currency; conversion uses one rate set, fetched daily from a keyless feed and
+   cached, with the bundled file as the fallback. Converted prices are marked
+   approximate and the rate date is always shown. */
+
+const CURRENCIES = [
+  ['INR', '₹', 'Indian rupee'], ['USD', '$', 'US dollar'], ['GBP', '£', 'Pound sterling'],
+  ['EUR', '€', 'Euro'], ['AED', 'AED', 'UAE dirham'], ['SGD', 'S$', 'Singapore dollar'],
+  ['THB', '฿', 'Thai baht'], ['IDR', 'Rp', 'Indonesian rupiah']
+];
+const SYMBOL_TO_CODE = { '₹': 'INR', '$': 'USD', '£': 'GBP', '€': 'EUR', '฿': 'THB', 'Rp': 'IDR' };
+const RATES_URL = 'https://open.er-api.com/v6/latest/INR';
+const RATES_TTL = 24 * 60 * 60 * 1000;
+
+function readCurrency() {
+  try { return localStorage.getItem('gp.currency') || 'INR'; } catch (e) { return 'INR'; }
+}
+function writeCurrency(code) {
+  try { localStorage.setItem('gp.currency', code); } catch (e) { }
+}
+function ratesUsable(r) {
+  return r && r.rates && r.rates.INR && r.base === 'INR';
+}
+function loadBundledRates() {
+  fetch('./data/rates.json', { cache: 'default' })
+    .then(res => (res.ok ? res.json() : null))
+    .then(d => { if (ratesUsable(d) && !state.rates) { state.rates = d; paintCurrency(); } })
+    .catch(() => { });
+}
+function refreshRates() {
+  let cached = null;
+  try { cached = JSON.parse(localStorage.getItem('gp.rates') || 'null'); } catch (e) { }
+  if (ratesUsable(cached)) {
+    state.rates = cached;
+    if (Date.now() - (cached.savedAt || 0) < RATES_TTL) return;
+  }
+  fetch(RATES_URL)
+    .then(res => (res.ok ? res.json() : null))
+    .then(d => {
+      if (!d || d.result !== 'success' || !d.rates) return;
+      const slim = {
+        base: 'INR', date: String(d.time_last_update_utc || '').slice(0, 16),
+        source: 'open.er-api.com', savedAt: Date.now(),
+        rates: {}
+      };
+      for (const [code] of CURRENCIES) if (d.rates[code]) slim.rates[code] = d.rates[code];
+      if (!ratesUsable(slim)) return;
+      state.rates = slim;
+      try { localStorage.setItem('gp.rates', JSON.stringify(slim)); } catch (e) { }
+      paintCurrency();
+      if (state.repaint) state.repaint();
+    })
+    .catch(() => { });
+}
+
+/* Pull an amount and its currency out of the price text the data carries. */
+function parsePrice(text) {
+  const s = (text || '').trim();
+  if (!s) return null;
+  const m = s.match(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?([\d,]+(?:\.\d+)?)/i);
+  if (!m) return null;
+  const amount = parseFloat(m[2].replace(/,/g, ''));
+  if (!isFinite(amount) || amount <= 0) return null;
+  const raw = m[1].toUpperCase().replace('.', '');
+  let code = SYMBOL_TO_CODE[m[1]] || null;
+  if (!code) {
+    if (raw === 'RS') code = 'INR';
+    else if (raw === 'AED') code = 'AED';
+    else if (raw === 'S$') code = 'SGD';
+  }
+  if (!code) return null;
+  return { amount, code };
+}
+
+function money(amount, code) {
+  const n = code === 'IDR' ? Math.round(amount) : Math.round(amount * 100) / 100;
+  const opts = (code === 'IDR' || code === 'INR') ? { maximumFractionDigits: 0 } : { maximumFractionDigits: 0 };
+  try {
+    return new Intl.NumberFormat(undefined, Object.assign({ style: 'currency', currency: code }, opts)).format(n);
+  } catch (e) {
+    const sym = (CURRENCIES.find(c => c[0] === code) || ['', code])[1];
+    return sym + n;
+  }
+}
+
+/* Rewrite a price string into the reader's currency, keeping the rest of the
+   text ("for two", "a night, taxes in") exactly as the data said it. */
+function priceText(text) {
+  const s = (text || '').trim();
+  if (!s) return s;
+  const target = state.currency;
+  const p = parsePrice(s);
+  if (!p || !state.rates || !state.rates.rates) return s;
+  if (p.code === target) return s;
+  const from = state.rates.rates[p.code];
+  const to = state.rates.rates[target];
+  if (!from || !to) return s;
+  const converted = p.amount / from * to;
+  const shown = money(converted, target);
+  /* Replace just the amount and keep the words around it. The replacement goes
+     through a function: a plain string would read "$1" inside the formatted
+     money as a capture reference and print the wrong number. */
+  return s.replace(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?[\d,]+(?:\.\d+)?/i, () => shown + ' approx');
+}
+
+function currencyLabel() {
+  const c = CURRENCIES.find(x => x[0] === state.currency);
+  return c ? c[1] : state.currency;
+}
+
+function paintCurrency() {
+  const btn = $('#curbtn');
+  if (btn) btn.textContent = state.currency;
+  const note = $('#ratenote');
+  if (note) {
+    const d = state.rates && state.rates.date;
+    note.textContent = d ? `Rates ${d}` : 'Rates unavailable';
+  }
+  for (const el of document.querySelectorAll('[data-currency-pick]')) {
+    el.setAttribute('aria-pressed', String(el.dataset.currencyPick === state.currency));
+  }
+}
+
+function openCurrencySheet() {
+  const rows = CURRENCIES.map(([code, sym, name]) =>
+    h('button', {
+      class: 'currow', type: 'button', 'data-currency-pick': code,
+      'aria-pressed': String(state.currency === code),
+      onclick: () => { state.currency = code; writeCurrency(code); closeSheet(true); paintCurrency(); if (state.repaint) state.repaint(); }
+    }, h('span', { class: 'curcode' }, code), h('span', { class: 'curname' }, name), h('span', { class: 'cursym' }, sym)));
+  const backdrop = h('div', { class: 'sheet-backdrop', onclick: () => closeSheet() });
+  const sheet = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Currency' },
+    h('div', { class: 'sheet-head' }, h('h2', null, 'Currency')),
+    h('div', { class: 'sheet-body' }, ...rows,
+      h('p', { class: 'fhint', id: 'ratenote' }, '')),
+    h('button', { class: 'sheet-close', type: 'button', onclick: () => closeSheet() }, 'Done'));
+  $('#sheet-root').append(backdrop, sheet);
+  document.body.dataset.sheet = '1';
+  requestAnimationFrame(() => { backdrop.dataset.open = '1'; sheet.dataset.open = '1'; });
+  paintCurrency();
 }
 
 /* ---------- storage ---------- */
@@ -558,7 +704,7 @@ function placeCard(entry, row, i, opts) {
   const areaText = opts.showCity ? entry.city : (row.area || '').trim();
   if (areaText) bits.push(h('span', { class: 'area-name' }, areaText));
   if (opts.kindLabel && !row.category) bits.push(h('span', { class: 'area-name' }, opts.kindLabel));
-  if ((row.price_note || '').trim()) bits.push(h('span', { class: 'price' }, row.price_note.trim()));
+  if ((row.price_note || '').trim()) bits.push(h('span', { class: 'price' }, priceText(row.price_note)));
   if (vegState(row) === 'veg') bits.push(h('span', { class: 'vegdot' }, 'Veg'));
 
   const metaKids = [];
@@ -574,7 +720,7 @@ function placeCard(entry, row, i, opts) {
   const href = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
   const shot = opts.photo || photoFor(entry.slug, i);
   const thumb = shot
-    ? h('img', { class: 'place-thumb', src: shot[0].file, alt: '', loading: 'lazy', decoding: 'async' })
+    ? h('img', { class: 'place-thumb', src: shot[0].u, alt: '', loading: 'lazy', decoding: 'async' })
     : ((row.photo || '').trim()
       ? h('img', { class: 'place-thumb', src: row.photo.trim(), alt: '', loading: 'lazy', decoding: 'async' })
       : null);
@@ -614,7 +760,7 @@ function hotelCard(entry, row) {
       h('h3', { class: 'hotel-name' }, row.name),
       metaKids.length ? h('p', { class: 'hotel-line' }, metaKids) : null,
       meta,
-      (row.price_note || '').trim() ? h('p', { class: 'hotel-price' }, row.price_note.trim()) : null)
+      (row.price_note || '').trim() ? h('p', { class: 'hotel-price' }, priceText(row.price_note)) : null)
   ];
   const card = href
     ? h('a', { class: 'hotelcard', href, target: '_blank', rel: 'noopener noreferrer' }, inner)
@@ -1401,7 +1547,7 @@ async function renderPlace(slug, rawIdx) {
   addFact('Category', row.category ? catLabel(catKey(row)) : '');
   addFact('Area', row.area || '');
   addFact('City', `${entry.city}, ${entry.country}`);
-  addFact('Price', (row.price_note || '').trim());
+  addFact('Price', priceText(row.price_note));
   addFact('Hours', (row.hours || '').trim());
   addFact('Vegetarian', veg === 'veg' ? 'Stated vegetarian' : veg === 'options' ? 'Vegetarian options' : '');
   addFact('Checked', niceDate(row.last_checked));
@@ -1412,7 +1558,7 @@ async function renderPlace(slug, rawIdx) {
       h('div', { class: 'detail-hero' },
         h('div', { class: 'detail-art' + (shots ? ' has-photo' : '') },
           shots
-            ? h('img', { class: 'detail-img', src: shots[0].file, alt: row.name })
+            ? h('img', { class: 'detail-img', src: shots[0].u, alt: row.name })
             : ((row.photo || '').trim()
               ? h('img', { class: 'detail-img', src: row.photo.trim(), alt: row.name })
               : coverArt(row.name))),
@@ -1428,7 +1574,7 @@ async function renderPlace(slug, rawIdx) {
         actions,
         shots && shots.length > 1
           ? h('div', { class: 'gallery' },
-            ...shots.slice(1, 5).map(sh => h('img', { class: 'gallery-img', src: sh.file, alt: '', loading: 'lazy', decoding: 'async' })))
+            ...shots.slice(1, 5).map(sh => h('img', { class: 'gallery-img', src: sh.u, alt: '', loading: 'lazy', decoding: 'async' })))
           : null,
         shots ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
         usefulDesc(row) ? h('p', { class: 'desc' }, usefulDesc(row)) : null,
@@ -1983,6 +2129,9 @@ async function boot() {
     })
     .catch(() => {});
 
+  loadBundledRates();
+  refreshRates();
+  paintCurrency();
   window.addEventListener('hashchange', route);
   /* Coming back from the back/forward cache, an installed app can be shown
      again with the scroll reset and no hashchange at all. */

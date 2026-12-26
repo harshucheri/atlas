@@ -28,6 +28,7 @@
     <span class="brand-name">Atlas</span>
   </a>
   <div class="topnav">
+    <button class="navpill curbtn" id="curbtn" type="button" aria-label="Currency" onclick="openCurrencySheet()">INR</button>
     <a class="navpill" href="#/saved" aria-label="Saved places">
       <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C9.4 18.2 4.4 14.4 4.4 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.6 3c0 4-5 7.8-7.6 9.9z"/></svg>
       <span class="navpill-label">Saved</span>
@@ -36,7 +37,7 @@
   </div>
 </header>
 <main id="view" class="view" aria-live="polite"></main>
-<div class="build" id="build">v28</div>
+<div class="build" id="build">v30</div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <div id="sheet-root"></div>
 <script src="./app.js"></script>

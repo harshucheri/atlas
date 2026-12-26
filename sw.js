@@ -1,4 +1,4 @@
-const VERSION = 'gp-v28';
+const VERSION = 'gp-v30';
 const SHELL = [
   './',
   './index.html',
@@ -14,6 +14,7 @@ const SHELL = [
   './data/cities/geo.json',
   './data/covers/index.json',
   './hero.jpg',
+  './data/rates.json',
   './data/cities/suggest.json'
 ];
 

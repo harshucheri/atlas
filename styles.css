@@ -101,6 +101,22 @@ svg.ic.fill { fill: currentColor; stroke: none; }
 .navpill .ic { width: 17px; height: 17px; }
 .navpill[aria-current="page"] { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 34%, var(--line)); background: var(--accent-soft); }
 .navcount { font-size: 12px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--accent); }
+.curbtn {
+  font: inherit; font-size: 12.5px; font-weight: 650; letter-spacing: .04em;
+  padding: 0 10px; cursor: pointer; color: var(--ink2);
+}
+.currow {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 12px 4px; border: 0; border-bottom: 1px solid var(--line2);
+  background: none; font: inherit; text-align: left; color: var(--ink);
+}
+.currow:last-of-type { border-bottom: 0; }
+.curcode { font-weight: 650; width: 46px; letter-spacing: .04em; }
+.curname { flex: 1 1 auto; color: var(--ink2); font-size: 13.5px; }
+.cursym { color: var(--ink3); font-variant-numeric: tabular-nums; }
+.currow[aria-pressed="true"] { color: var(--accent); }
+.currow[aria-pressed="true"] .curname { color: var(--accent); }
+
 .navplus {
   display: inline-flex; align-items: center; justify-content: center;
   width: 34px; height: 34px; border-radius: 999px;
