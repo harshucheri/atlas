@@ -693,3 +693,32 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
   font-size: 15px; color: var(--ink); text-decoration: none; }
 .booknote { font-size: 12px; color: var(--ink2); letter-spacing: .02em; }
 .hotel-pricenote { margin-top: 6px; font-size: 12.5px; color: var(--ink2); letter-spacing: .01em; }
+
+/* ---------- compare ---------- */
+.compare { margin: 30px 0 44px; }
+.compare-head { font-size: 15px; letter-spacing: .01em; }
+.compare-sub { margin-top: 5px; font-size: 12.5px; color: var(--ink2); line-height: 1.45; }
+.compare-list { margin-top: 14px; border-top: 1px solid var(--line); }
+.compare-row { display: grid; grid-template-columns: 1fr auto 20px; grid-template-areas: "app price go" "note note go";
+  align-items: center; gap: 2px 10px; padding: 13px 2px; border-bottom: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; }
+.cr-app { grid-area: app; font-size: 15px; }
+.cr-price { grid-area: price; font-size: 15px; font-variant-numeric: tabular-nums; }
+.cr-note { grid-area: note; font-size: 11.5px; color: var(--ink2); }
+.cr-go { grid-area: go; display: grid; place-items: center; color: var(--ink2); }
+.cr-go .ic { width: 15px; height: 15px; }
+
+/* ---------- hours + menu ---------- */
+.detail-hours { display: flex; gap: 10px; margin-top: 10px; font-size: 13.5px; color: var(--ink2); }
+.hrs-k { text-transform: uppercase; letter-spacing: .06em; font-size: 11px; padding-top: 2px; }
+.menu { margin: 28px 0 8px; }
+.menu-head { font-size: 15px; letter-spacing: .01em; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.menu-none { margin-top: 12px; font-size: 13px; color: var(--ink2); line-height: 1.5; }
+
+/* ---------- no-photo art ---------- */
+.nophoto { position: relative; flex: 0 0 100%; height: 250px; overflow: hidden; background: var(--line); display: grid; align-items: end; }
+.nophoto-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.02); opacity: .92; }
+.nophoto-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,18,15,.12) 0%, rgba(20,18,15,.66) 100%); }
+.nophoto-copy { position: relative; padding: 20px 18px; display: grid; gap: 5px; }
+.nophoto-name { font-family: var(--serif); font-size: 26px; line-height: 1.08; letter-spacing: -.02em; color: #fff; }
+.nophoto-area { font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: rgba(255,255,255,.78); }

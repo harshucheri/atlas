@@ -1544,6 +1544,147 @@ async function renderNear(arg) {
   restoreScroll(screen);
 }
 
+
+/* ---------- price comparison ----------
+   Only links we have verified are shown, and a number only where we actually
+   read one. A source without a number is never a claim that it is dearer. */
+
+
+/* Which trusted apps to show, by the hotel's country. A row renders only when we
+   hold a link we opened and saw this hotel on, so a country without one gets no
+   row rather than a dead link. */
+const COMPARE_BY_COUNTRY = {
+  India: ['booking', 'mmt', 'agoda', 'google'],
+  europe: ['booking', 'agoda', 'expedia', 'hotels'],
+  north_america: ['booking', 'expedia', 'hotels', 'kayak'],
+  asia_pacific: ['booking', 'agoda', 'trip', 'expedia']
+};
+const EUROPE = new Set(['United Kingdom', 'Ireland', 'France', 'Germany', 'Italy', 'Spain', 'Portugal', 'Netherlands', 'Belgium', 'Austria', 'Switzerland', 'Greece', 'Turkey', 'Sweden', 'Norway', 'Denmark', 'Finland', 'Poland', 'Czechia', 'Czech Republic', 'Hungary', 'Croatia', 'Iceland']);
+const NORTH_AMERICA = new Set(['United States', 'Canada', 'Mexico']);
+const ASIA_PACIFIC = new Set(['Japan', 'Singapore', 'Thailand', 'Indonesia', 'Malaysia', 'Vietnam', 'Philippines', 'South Korea', 'Australia', 'New Zealand', 'Sri Lanka', 'Nepal', 'United Arab Emirates', 'Qatar', 'Saudi Arabia', 'Hong Kong', 'Taiwan']);
+function compareAppsFor(country) {
+  const c = (country || '').trim();
+  if (c === 'India') return COMPARE_BY_COUNTRY.India;
+  if (EUROPE.has(c)) return COMPARE_BY_COUNTRY.europe;
+  if (NORTH_AMERICA.has(c)) return COMPARE_BY_COUNTRY.north_america;
+  if (ASIA_PACIFIC.has(c)) return COMPARE_BY_COUNTRY.asia_pacific;
+  return ['booking'];
+}
+const APP_LABEL = { booking: 'Booking.com', mmt: 'MakeMyTrip', agoda: 'Agoda', google: 'Google Hotels',
+                    expedia: 'Expedia', hotels: 'Hotels.com', kayak: 'Kayak', trip: 'Trip.com' };
+
+const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+
+function hotelStay(row) {
+  const m = (row.price_note || '').match(/(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d{4})/);
+  if (!m) return null;
+  const mo = MONTHS[m[2].slice(0, 3).toLowerCase()];
+  if (!mo) return null;
+  const d = new Date(Date.UTC(+m[3], mo - 1, +m[1]));
+  if (isNaN(d)) return null;
+  const iso = x => x.toISOString().slice(0, 10);
+  return { in: iso(d), out: iso(new Date(d.getTime() + 86400000)) };
+}
+
+function compareRows(row, entry, stay) {
+  const out = [];
+  const cmp = row.compare || {};
+  const order = compareAppsFor(row.country || entry.country);
+  const booking = (row.link || '').trim();
+  for (const app of order) {
+    if (app === 'booking') {
+      if (!booking) continue;
+      out.push({
+        app: APP_LABEL.booking,
+        href: booking,
+        price: (row.price_note || '').trim() ? priceText((row.price_note || '').replace(/\s*\(.*$/, '').trim()) : '',
+        note: "Booking's price, for the stated night",
+        anchor: true
+      });
+    } else if (app === 'google') {
+      if (!stay) continue;
+      const nm = row.name || '';
+      const q = encodeURIComponent(nm.toLowerCase().includes((entry.city || '').toLowerCase()) ? nm : `${nm} ${entry.city}`);
+      out.push({
+        app: APP_LABEL.google,
+        href: `https://www.google.com/travel/search?q=${q}&checkin=${stay.in}&checkout=${stay.out}&adults=2&hl=en&gl=in`,
+        price: '', note: 'no price shown \u00b7 opens the app'
+      });
+    } else if (cmp[app]) {
+      out.push({
+        app: APP_LABEL[app] || app,
+        href: cmp[app],
+        price: cmp[app + '_price'] || '',
+        note: cmp[app + '_price'] ? 'read ' + (cmp[app + '_read'] || '') : 'no price read yet \u00b7 opens the app'
+      });
+    }
+  }
+  return out;
+}
+
+function compareBlock(rows) {
+  if (!rows.length) return null;
+  const box = h('div', { class: 'compare' },
+    h('p', { class: 'compare-head' }, 'Compare this room'),
+    h('p', { class: 'compare-sub' }, 'Same hotel, same night, same two adults. Each opens the app and leaves Atlas.'));
+  const list = h('div', { class: 'compare-list' });
+  rows.forEach(r => {
+    list.append(h('a', { class: 'compare-row', href: r.href, target: '_blank', rel: 'noopener noreferrer' },
+      h('span', { class: 'cr-app' }, r.app),
+      h('span', { class: 'cr-price' }, r.price || ''),
+      h('span', { class: 'cr-note' }, r.note),
+      h('span', { class: 'cr-go' }, icon('out'))));
+  });
+  box.append(list);
+  return box;
+}
+
+
+
+/* No photo is not a hole in the page: the city's own cover sits behind the
+   place's name, quietly, so the page still reads as finished. */
+function noPhotoArt(row, entry, compact) {
+  const c = state.covers && state.covers[entry.slug];
+  const box = h('div', { class: 'nophoto' + (compact ? ' compact' : '') });
+  if (c && c.f) {
+    box.append(h('img', { class: 'nophoto-bg', src: c.f, alt: '', loading: 'lazy', decoding: 'async' }));
+    box.append(h('div', { class: 'nophoto-scrim' }));
+  }
+  box.append(h('div', { class: 'nophoto-copy' },
+    h('span', { class: 'nophoto-name' }, row.name || ''),
+    h('span', { class: 'nophoto-area' }, [row.area, entry.city].filter(Boolean).join(' \u00b7 '))));
+  return box;
+}
+
+/* ---------- the menu ----------
+   A menu is shown only where we hold one. Otherwise the place gets a single
+   button to the app that carries its menu, and where we know of no such app,
+   one plain line. Nothing is ever guessed. */
+
+function menuFor(row) {
+  const m = row.menu;
+  if (m && m.url) return { app: m.app || 'their site', href: m.url, note: m.note || 'menu on their own site \u00b7 leaves the app' };
+  const link = (row.link || '').trim();
+  if (/zomato\.com/i.test(link)) return { app: 'Zomato', href: link, note: 'menu on Zomato \u00b7 leaves the app' };
+  if (/swiggy\.com/i.test(link)) return { app: 'Swiggy', href: link, note: 'menu on Swiggy \u00b7 leaves the app' };
+  return null;
+}
+
+function menuBlock(row) {
+  const m = menuFor(row);
+  const box = h('div', { class: 'menu' }, h('p', { class: 'menu-head' }, 'Menu'));
+  if (m) {
+    box.append(h('a', { class: 'compare-row', href: m.href, target: '_blank', rel: 'noopener noreferrer' },
+      h('span', { class: 'cr-app' }, 'Menu on ' + m.app),
+      h('span', { class: 'cr-price' }, ''),
+      h('span', { class: 'cr-note' }, m.note),
+      h('span', { class: 'cr-go' }, icon('out'))));
+  } else {
+    box.append(h('p', { class: 'menu-none' }, 'No menu published for this place. The dishes and prices we could not read are left out rather than guessed.'));
+  }
+  return box;
+}
+
 /* ---------- one hotel ---------- */
 
 async function renderHotel(slug, idx) {
@@ -1581,7 +1722,7 @@ async function renderHotel(slug, idx) {
       strip.append(img);
     }
   } else {
-    strip.append(h('div', { class: 'detail-art-none' }, h('span', null, 'No photo')));
+    strip.append(noPhotoArt(row, entry, true));
   }
 
   const score = row.rating == null ? null : Number(row.rating);
@@ -1594,10 +1735,8 @@ async function renderHotel(slug, idx) {
       h('span', { class: 'bartrack' }, h('span', { class: 'barfill', style: `width:${Math.max(4, Math.min(100, Number(sub[k]) / 10 * 100))}%` })),
       h('span', { class: 'barval' }, Number(sub[k]).toFixed(1))));
 
-  const book = (row.link || '').trim()
-    ? h('a', { class: 'bookbtn', href: row.link, target: '_blank', rel: 'noopener noreferrer' },
-        'Open on Booking.com', h('span', { class: 'booknote' }, 'leaves the app'))
-    : null;
+  const stay = hotelStay(row);
+  const compare = compareBlock(compareRows(row, entry, stay));
 
   /* The source writes the price as one long parenthetical. Lead with the number
      and keep the conditions as a quiet line under it. */
@@ -1614,8 +1753,8 @@ async function renderHotel(slug, idx) {
       h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city),
       strip,
       h('div', { class: 'detail-body' },
-        h('h1', { class: 'detail-name' }, row.name),
-        h('p', { class: 'hotel-sub' }, [row.area, entry.city].filter(Boolean).join(' · ')),
+        shots.length ? h('h1', { class: 'detail-name' }, row.name) : null,
+        h('p', { class: 'hotel-sub' }, shots.length ? [row.area, entry.city].filter(Boolean).join(' · ') : (row.category || '')),
         priceHead ? h('p', { class: 'hotel-headline' }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         score == null ? null : h('div', { class: 'hotel-scorebig' },
@@ -1625,7 +1764,7 @@ async function renderHotel(slug, idx) {
         bars.length ? h('div', { class: 'barbox' }, ...bars) : null,
         blurb ? h('p', { class: 'note detail-desc' }, blurb) : null,
         row.address ? h('p', { class: 'hotel-addr' }, row.address) : null,
-        book)));
+        compare)));
   restoreScroll(screen);
 }
 
@@ -1724,41 +1863,60 @@ async function renderPlace(slug, rawIdx) {
 
   const facts = h('dl', { class: 'facts' });
   const addFact = (label, value) => { if (value) facts.append(h('div', { class: 'fact' }, h('dt', null, label), h('dd', null, value))); };
-  addFact('Category', row.category ? catLabel(catKey(row)) : '');
-  addFact('Area', row.area || '');
-  addFact('City', `${entry.city}, ${entry.country}`);
-  addFact('Price', priceText(row.price_note));
-  addFact('Hours', (row.hours || '').trim());
+  /* only what is not already said above the fold */
   addFact('Vegetarian', veg === 'veg' ? 'Stated vegetarian' : veg === 'options' ? 'Vegetarian options' : '');
-  addFact('Checked', niceDate(row.last_checked));
+
+  /* Photo strip first, the same shape as the hotel page: swipe when there is
+     more than one, a single clean frame when there is one, and the drawn card
+     only when we hold nothing real. */
+  const stripShots = (shots && shots.length) ? shots.slice(0, 5) : (((row.photo || '').trim()) ? [{ u: row.photo.trim(), k: 'own' }] : []);
+  const strip = h('div', { class: 'detail-strip' + (stripShots.length > 1 ? ' multi' : '') });
+  if (stripShots.length) {
+    stripShots.forEach(sh => {
+      const img = h('img', { class: 'strip-img', src: sh.u, alt: row.name, referrerpolicy: 'no-referrer', decoding: 'async' });
+      img.addEventListener('error', () => { if (img.parentNode) img.parentNode.remove(); });
+      strip.append(img);
+    });
+  } else {
+    strip.append(noPhotoArt(row, entry, true));
+  }
+
+  const pn = (row.price_note || '').trim();
+  const pm = pn.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+  const priceHead = pm ? pm[1] : pn;
+  const priceSub = pm ? pm[2] : '';
+  const hours = (row.hours || '').trim();
+  const isEat = canonKind(row.kind) === 'eat';
+  /* the hero already says the name and the area, so the line under it only
+     carries what is new */
+  const metaNoPhoto = [];
+  if (row.category) metaNoPhoto.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
+  metaNoPhoto.push(h('span', { class: 'sep' }, '·'));
+  metaNoPhoto.push(h('span', null, entry.city));
+  if (veg === 'veg') metaNoPhoto.push(h('span', { class: 'vegdot' }, 'Veg'));
 
   view.innerHTML = '';
   view.append(
     h('div', { class: 'detail' },
       h('div', { class: 'detail-hero' },
-        h('div', { class: 'detail-art' + (shots ? ' has-photo' : '') },
-          shots
-            ? h('img', { class: 'detail-img', src: shots[0].u, alt: row.name })
-            : ((row.photo || '').trim()
-              ? h('img', { class: 'detail-img', src: row.photo.trim(), alt: row.name })
-              : coverArt(row.name))),
+        strip,
         h('a', { class: 'backbtn', href: `#/city/${entry.slug}/${kindTab(row.kind)}` }, icon('back'), entry.city)),
       h('div', { class: 'detail-body' },
-        h('h1', null, row.name),
-        h('p', { class: 'detail-meta' }, meta),
+        stripShots.length ? h('h1', null, row.name) : null,
+        h('p', { class: 'detail-meta' }, stripShots.length ? meta : metaNoPhoto),
+        priceHead ? h('p', { class: 'hotel-headline' }, priceText(priceHead)) : null,
+        priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
+        hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null,
         h('div', { class: 'detail-rating' },
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
           row.review_count != null ? h('span', { class: 'of' }, `${num(row.review_count)} reviews`) : null,
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
-        shots && shots.length > 1
-          ? h('div', { class: 'gallery' },
-            ...shots.slice(1, 5).map(sh => h('img', { class: 'gallery-img', src: sh.u, alt: '', loading: 'lazy', decoding: 'async' })))
-          : null,
-        shots ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
+        shots && shots.length > 1 ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
         usefulDesc(row) ? h('p', { class: 'desc' }, usefulDesc(row)) : null,
         facts,
+        isEat ? menuBlock(row) : null,
         h('p', { class: 'detail-note' },
           row.last_checked ? `Rating and review count checked ${niceDate(row.last_checked)}. ` : '',
           'This is a guide, not a booking. Check the venue before you go.'))));
