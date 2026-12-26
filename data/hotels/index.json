@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 56,
- "rows": 449,
+ "cities": 59,
+ "rows": 461,
  "index": [
   {
    "city": "Delhi",
@@ -550,6 +550,38 @@
    "kind": "hotel",
    "areas": 4,
    "depth": "full"
+  },
+  {
+   "city": "Sofia",
+   "state": "Sofia",
+   "country": "Bulgaria",
+   "file": "sofia.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full"
+  },
+  {
+   "city": "Düsseldorf",
+   "state": "North Rhine-Westphalia",
+   "country": "Germany",
+   "file": "dusseldorf.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full",
+   "note": "Only 3 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Catania",
+   "state": "Sicily",
+   "country": "Italy",
+   "file": "catania.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
   }
  ],
  "skipped_overlap": [
@@ -561,6 +593,9 @@
   "cologne": "Widened over Altstadt, Belgisches Viertel, Ehrenfeld and Deutz. The independents either score under 8.3 with 500+ reviews or have no room photo on Booking (Legend is exterior-only, Stadtpalais shows its restaurant), so the file stays at 4 with the Hyatt Regency as the top end. Not a search failure: the pool is chains, country estates outside the city, and photo-less boutiques.",
   "thessaloniki": "Small inventory above the bar; ON Residence and Ifos were cut on photos (facade only).",
   "bologna": "Thin for 300 places: the city's top-scoring properties on Booking are guesthouses and B&Bs, and the 4-star centre hotels (Majestic, Commercianti, Corona d'Oro) did not appear in the score or price pools. A star-class pass is still owed.",
-  "hamburg": "No row under Rs 14,000: everything cheaper was a Motel One, Moxy, Holiday Inn or an airport/suburb property. Top end is the Atlantic at Rs 32,926."
+  "hamburg": "No row under Rs 14,000: everything cheaper was a Motel One, Moxy, Holiday Inn or an airport/suburb property. Top end is the Atlantic at Rs 32,926.",
+  "dusseldorf": "3 rows, and the city is genuinely thin at this bar: the cheap end is Moxy, Candlewood and airport stock with exterior-only photos, Hotel National (8.9, 1,149 reviews) fails a sub-score gate, and the Altstadt and MedienHafen independents show a lobby, a staircase or a facade. Worth a second pass only if the parent wants one.",
+  "catania": "4 rows: Catania's top-scoring properties are B&Bs whose hero photo is a breakfast room, a terrace or a decorated wall rather than a bedroom (le 4 leggende, Asmundo di Gisira, Palazzo Cerami, Liotru), so the properties that pass the photo gate are fewer than the scores suggest.",
+  "sofia": "Good range: Visito Aparthouse Rs 4,512 to Grand Hotel Millennium Rs 14,876. The cheap end of the pool was a hostel and two guesthouses that show a sign or a breakfast room instead of a room."
  }
 }
