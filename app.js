@@ -5,7 +5,7 @@ const DATA_DIR = 'data/cities/';
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
    Set by stampdata.sh at build time. */
-const DATA_V = '20261226-1625-88800';
+let DATA_V = '20261226-1605-88705';   /* replaced at boot from the live index */
 const PHOTO_DIR = 'data/photos/';
 const COVER_INDEX = 'data/covers/index.json';
 const LS_ADDED = 'gp.added.v1';
@@ -1015,7 +1015,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=98', srcset: './hero-sm.jpg?v=98 700w, ./hero.jpg?v=98 1000w', sizes: '100vw',
+    src: './hero.jpg?v=99', srcset: './hero-sm.jpg?v=99 700w, ./hero.jpg?v=99 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -3710,12 +3710,26 @@ function onScroll() {
   requestAnimationFrame(() => { scrollTick = false; rememberScroll(); });
 }
 
+/* The data stamp cannot be baked at build time: a push that lands after the
+   build would keep the old stamp and be cached exactly as before. The city
+   index is fetched fresh on every open (no-store, and the worker asks the
+   network first for it), and the cut it carries becomes the stamp for every
+   other data URL in that session. One small request buys a stamp that is
+   always the truth. */
+function cutStamp(idx) {
+  const gen = String((idx && idx.generated) || '').replace(/[^0-9]/g, '');
+  const rows = idx && idx.rows ? idx.rows : 0;
+  return gen ? gen + (rows ? '-' + rows : '') : '';
+}
+
 async function boot() {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   try {
-    const res = await fetch(dq(DATA_DIR + 'index.json'));
+    const res = await fetch(DATA_DIR + 'index.json', { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const idx = await res.json();
+    const stamp = cutStamp(idx);
+    if (stamp) DATA_V = stamp;
     state.index = idx;
     state.entries = (idx.index || []).map(e => Object.assign({}, e, { slug: String(e.file).replace(/\.json$/, '') }));
     state.countries = [...new Set(state.entries.map(e => e.country))];
