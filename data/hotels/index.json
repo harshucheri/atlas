@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 46,
- "rows": 376,
+ "cities": 48,
+ "rows": 395,
  "index": [
   {
    "city": "Delhi",
@@ -447,6 +447,26 @@
    "areas": 2,
    "depth": "quick",
    "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Amsterdam",
+   "state": "North Holland",
+   "country": "Netherlands",
+   "file": "amsterdam.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "full"
+  },
+  {
+   "city": "Madrid",
+   "state": "Community of Madrid",
+   "country": "Spain",
+   "file": "madrid.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "full"
   }
  ]
 }
