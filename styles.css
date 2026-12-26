@@ -1003,6 +1003,7 @@ body[data-screen="home"] .topbar .brand { display: none; }
 .countrychip[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .countrychip[aria-selected="true"] .areachip-n { color: color-mix(in srgb, var(--paper) 74%, transparent); }
 .countrychip.more { color: var(--ink2); border-style: dashed; }
+.areachip.moreareas { color: var(--ink2); border-style: dashed; cursor: pointer; font-family: inherit; }
 @media (min-width: 900px) {
   .arearail { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 14px; flex-wrap: wrap; overflow: visible; }
 }

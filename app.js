@@ -1,6 +1,10 @@
 'use strict';
 
 const DATA_DIR = 'data/cities/';
+/* The city positions are their own file, so they carry their own stamp: a
+   phone that asked for it while it was missing must not keep the miss. It
+   moves with every build, which is at least as often as the file does. */
+const GEO_V = '115';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -1257,7 +1261,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=114', srcset: './hero-sm.jpg?v=114 700w, ./hero.jpg?v=114 1000w', sizes: '100vw',
+    src: './hero.jpg?v=115', srcset: './hero-sm.jpg?v=115 700w, ./hero.jpg?v=115 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2509,10 +2513,26 @@ async function renderCity(slug, tab, area) {
        row at all. Blank is honest data in a single-town city - Sitges and
        Jerez are all blank - and an empty row of chips reads as broken. */
     if (areas.length < 2) return;
-    for (const [name, n] of areas) {
-      rail.append(h('a', { class: 'areachip', href: `#/area/${entry.slug}/${encodeURIComponent(name)}` },
-        h('span', null, name), h('span', { class: 'areachip-n' }, num(n))));
-    }
+    /* Eight at a time. Twenty-three chips push the first card off the screen,
+       and the cards are what he came for. A small city shows every area and no
+       toggle at all. */
+    const CAP = 8;
+    let expanded = false;
+    const draw = () => {
+      rail.innerHTML = '';
+      const shown = expanded ? areas : areas.slice(0, CAP);
+      for (const [name, n] of shown) {
+        rail.append(h('a', { class: 'areachip', href: `#/area/${entry.slug}/${encodeURIComponent(name)}` },
+          h('span', null, name), h('span', { class: 'areachip-n' }, num(n))));
+      }
+      if (areas.length > CAP) {
+        rail.append(h('button', {
+          class: 'areachip moreareas', type: 'button', 'aria-expanded': String(expanded),
+          onclick: () => { expanded = !expanded; draw(); }
+        }, expanded ? 'Fewer areas' : `More areas (${num(areas.length - CAP)})`));
+      }
+    };
+    draw();
   })();
 
   view.append(h('div', { class: 'stickybar' }, tabs, bar), rail, list);
@@ -2777,7 +2797,7 @@ function citiesNear(lat, lon, limitKm) {
 let geoPromise = null;
 function loadGeo() {
   if (!geoPromise) {
-    geoPromise = fetch(dq('data/geo.json'))
+    geoPromise = fetch('data/geo.json?v=' + GEO_V)
       .then(r => (r.ok ? r.json() : null))
       .then(d => { if (d) state.geo = d; return state.geo; })
       .catch(() => state.geo);

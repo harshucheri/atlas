@@ -1,17 +1,17 @@
-const VERSION = 'gp-v114';
+const VERSION = 'gp-v115';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=114',
-  './app.js?v=114',
+  './styles.css?v=115',
+  './app.js?v=115',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
-  './hero.jpg?v=114',
-  './hero-sm.jpg?v=114'
+  './hero.jpg?v=115',
+  './hero-sm.jpg?v=115'
 ];
 
 self.addEventListener('install', event => {
