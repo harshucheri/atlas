@@ -803,7 +803,10 @@ function linkLabel(url) {
 function placeCard(entry, row, i, opts) {
   opts = opts || {};
   const href = i == null ? `#/city/${entry.slug}` : (opts.hotel ? `#/h/${entry.slug}/${i}` : `#/p/${entry.slug}/${i}`);
-  const line = opts.noLine ? '' : (opts.showCity ? entry.city : areaKey(row));
+  const room = String(row.room || '').trim();
+  const line = opts.noLine ? ''
+    : (opts.showCity ? entry.city : (room && canonKind(row.kind) === 'eat' ? room : areaKey(row)));
+  const open = openState(row);
 
   /* The photograph is the card. Everything a guest might want to compare -
      the rating, the price, what kind of place it is - is read on the place
@@ -820,7 +823,9 @@ function placeCard(entry, row, i, opts) {
     art,
     h('div', { class: 'place-main' },
       h('h3', { class: 'place-name' }, row.name),
-      line ? h('p', { class: 'place-line' }, line) : null));
+      line ? h('p', { class: 'place-line' }, line) : null,
+      open ? h('p', { class: 'place-open' + (open.open ? ' is-open' : '') },
+        h('span', { class: 'open-dot' }), open.open ? 'Open now' : 'Closed') : null));
 
   const wrap = h('div', { class: 'place-wrap' }, link);
   if (i != null) wrap.append(saveButton(entry, row, i));
@@ -1477,6 +1482,76 @@ function runSearch(q, results, browse) {
 /* The neighbourhood a place sits in. The source hands us street addresses as
    areas, so a clean field arrives separately; until it does, the raw one
    stands in and nothing breaks. */
+const DAY_KEYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+const DAY_NAME = { mon: 'Monday', tue: 'Tuesday', wed: 'Wednesday', thu: 'Thursday', fri: 'Friday', sat: 'Saturday', sun: 'Sunday' };
+
+/* A week of windows, or nothing at all. A day that is null was not printed;
+   an empty list means closed that day. */
+function hoursWeek(row) {
+  const w = row && row.hours_week;
+  if (!w || typeof w !== 'object') return null;
+  const out = {};
+  let any = false;
+  for (const k of DAY_KEYS) {
+    const v = w[k];
+    if (!Array.isArray(v)) { out[k] = null; continue; }
+    out[k] = v.filter(p => Array.isArray(p) && p.length >= 2)
+      .map(p => [String(p[0]).slice(0, 5), String(p[1]).slice(0, 5)]);
+    any = true;
+  }
+  return any ? out : null;
+}
+
+function clockMins(hm) {
+  const m = /^(\d{1,2}):(\d{2})$/.exec(hm || '');
+  return m ? (+m[1]) * 60 + (+m[2]) : null;
+}
+
+/* His clock, not the device's: the guide is read in one place. */
+function hisClock(now) {
+  try {
+    const parts = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+    }).formatToParts(now || new Date());
+    const get = t => (parts.find(p => p.type === t) || {}).value;
+    return { day: String(get('weekday') || '').toLowerCase().slice(0, 3), mins: (+get('hour')) * 60 + (+get('minute')) };
+  } catch (e) {
+    const d = now || new Date();
+    return { day: DAY_KEYS[(d.getDay() + 6) % 7], mins: d.getHours() * 60 + d.getMinutes() };
+  }
+}
+
+/* Open now, including the small hours: a place that closes at 1am is open at
+   1am, and yesterday's window is what says so. */
+function openState(row, now) {
+  const w = hoursWeek(row);
+  if (!w) return null;
+  const t = hisClock(now);
+  const i = Math.max(0, DAY_KEYS.indexOf(t.day));
+  const today = w[DAY_KEYS[i]] || [];
+  const yesterday = w[DAY_KEYS[(i + 6) % 7]] || [];
+  let open = false;
+  let until = '';
+  for (const [o, cl] of today) {
+    const s = clockMins(o), e = clockMins(cl);
+    if (s == null || e == null) continue;
+    if (e > s ? (t.mins >= s && t.mins < e) : (t.mins >= s)) { open = true; until = cl; }
+  }
+  if (!open) {
+    for (const [o, cl] of yesterday) {
+      const s = clockMins(o), e = clockMins(cl);
+      if (s == null || e == null) continue;
+      if (e <= s && t.mins < e) { open = true; until = cl; }
+    }
+  }
+  return { open, until };
+}
+
+function prettyWindow(pair) {
+  const [o, cl] = pair;
+  return `${o} \u2013 ${cl}`;
+}
+
 function areaKey(r) { return String((r && (r.area_clean || r.area)) || '').trim(); }
 
 function citySlugOf(row) {
@@ -2517,6 +2592,11 @@ async function renderPlace(slug, rawIdx) {
   const priceHead = pm ? pm[1] : pn;
   const priceSub = pm ? pm[2] : '';
   const hours = (row.hours || '').trim();
+  const room = String(row.room || '').trim();
+  const week = hoursWeek(row);
+  const openNow = openState(row);
+  const todayKey = DAY_KEYS[Math.max(0, DAY_KEYS.indexOf(hisClock().day))];
+  const todayHours = week ? week[todayKey] : null;
   const isEat = canonKind(row.kind) === 'eat';
   state.repaint = repaintPrices;
   /* the hero already says the name and the area, so the line under it only
@@ -2539,7 +2619,19 @@ async function renderPlace(slug, rawIdx) {
         vegBadge(row) ? h('div', { class: 'vegrow' }, vegBadge(row)) : null,
         priceHead ? h('p', { class: 'hotel-headline', 'data-price': priceHead }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
+        room ? h('p', { class: 'roomline' }, room) : null,
         hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null,
+        week ? h('details', { class: 'weekhours' },
+          h('summary', null,
+            h('span', { class: 'open-dot' + (openNow && openNow.open ? ' live' : '') }),
+            h('span', { class: 'wh-v' + (openNow && openNow.open ? ' is-open' : '') },
+              (openNow ? (openNow.open ? 'Open now' : 'Closed now') : 'Hours')),
+            h('span', { class: 'wh-today' }, todayHours == null ? ''
+              : (todayHours.length ? todayHours.map(prettyWindow).join(', ') : 'closed today'))),
+          h('div', { class: 'wh-list' }, DAY_KEYS.map(k => h('div', { class: 'wh-row' },
+            h('span', { class: 'wh-d' }, DAY_NAME[k]),
+            h('span', { class: 'wh-h' }, week[k] == null ? 'Not printed'
+              : (week[k].length ? week[k].map(prettyWindow).join(', ') : 'Closed')))))) : null,
         h('div', { class: 'detail-rating' },
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),

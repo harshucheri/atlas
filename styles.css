@@ -997,3 +997,30 @@ body[data-screen="home"] .topbar .brand { display: none; }
   .daily-name { font-size: 34px; margin-top: 0; }
   .daily-line { font-size: 15.5px; max-width: 42ch; }
 }
+
+/* ---------- open now ---------- */
+.open-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink3); display: inline-block; }
+.is-open .open-dot, .open-dot.live { background: #2f7d4f; }
+.place-open { margin-top: 4px; font-size: 11.5px; color: var(--ink3); display: flex; align-items: center; gap: 5px; }
+.place-open.is-open { color: #2f7d4f; }
+.opennow {
+  display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
+  font-size: 13px; color: var(--ink2); letter-spacing: .01em;
+}
+.opennow.is-open { color: #2f7d4f; }
+.roomline {
+  margin-top: 12px; font-size: 13.5px; line-height: 1.5; color: var(--ink3); max-width: 44ch;
+}
+.weekhours { margin-top: 14px; }
+.weekhours summary {
+  display: flex; align-items: center; gap: 7px; cursor: pointer; list-style: none;
+  font-size: 13px; color: var(--ink2);
+}
+.weekhours summary .wh-v.is-open { color: #2f7d4f; }
+.wh-today { color: var(--ink3); }
+.weekhours summary::-webkit-details-marker { display: none; }
+.wh-k { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink3); min-width: 52px; }
+.wh-v { color: var(--ink); }
+.wh-list { margin-top: 10px; display: grid; gap: 6px; }
+.wh-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; font-size: 13px; color: var(--ink2); }
+.wh-d { color: var(--ink3); }
