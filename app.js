@@ -751,8 +751,10 @@ function rowImages(row) {
   return out;
 }
 
-function thumbWithFallback(url, alt) {
+function thumbWithFallback(url, alt, href) {
   const img = h('img', { class: 'place-thumb', src: url, alt: alt || '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+  /* the photo is part of the card's target: a tap on it opens the place */
+  if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
   img.addEventListener('error', () => {
     const none = h('span', { class: 'place-thumb none', 'aria-hidden': 'true' });
     if (img.parentNode) img.parentNode.replaceChild(none, img);
@@ -802,9 +804,10 @@ function placeCard(entry, row, i, opts) {
   const href = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
   const shot = opts.photo || photoFor(entry.slug, i);
   const rowShots = rowImages(row);
+  const thumbHref = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
   const thumb = rowShots.length
-    ? thumbWithFallback(rowShots[0])
-    : (shot ? thumbWithFallback(shot[0].u) : null);
+    ? thumbWithFallback(rowShots[0], '', thumbHref)
+    : (shot ? thumbWithFallback(shot[0].u, '', thumbHref) : null);
   const link = h('a', { class: 'place', href }, thumb, main, ratingBadge(row));
   const wrap = h('div', { class: 'place-wrap' }, link);
   if (i != null) wrap.append(saveButton(entry, row, i));
@@ -1717,8 +1720,10 @@ function compareBlock(rows) {
 /* No photo is not a hole in the page: the city's own cover sits behind the
    place's name, quietly, so the page still reads as finished. */
 function noPhotoArt(row, entry, compact) {
+  /* The city's picture standing in for a place we hold no photo of is
+     decoration: nothing to tap, nothing to open, nothing counted. */
   const c = state.covers && state.covers[entry.slug];
-  const box = h('div', { class: 'nophoto' + (compact ? ' compact' : '') });
+  const box = h('div', { class: 'nophoto' + (compact ? ' compact' : ''), 'aria-hidden': 'true' });
   if (c && c.f) {
     box.append(h('img', { class: 'nophoto-bg', src: c.f, alt: '', loading: 'lazy', decoding: 'async' }));
     box.append(h('div', { class: 'nophoto-scrim' }));
@@ -1727,6 +1732,52 @@ function noPhotoArt(row, entry, compact) {
     h('span', { class: 'nophoto-name' }, row.name || ''),
     h('span', { class: 'nophoto-area' }, [row.area, entry.city].filter(Boolean).join(' \u00b7 '))));
   return box;
+}
+
+
+/* ---------- photo viewer ----------
+   A photo is a thing you tap. It opens full screen at the one you touched,
+   swipes sideways through the rest, and closes with the button or Escape. */
+
+function openViewer(urls, start) {
+  if (!urls || !urls.length) return;
+  const idx = Math.max(0, Math.min(urls.length - 1, start || 0));
+  const root = h('div', { class: 'viewer', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo' });
+  const track = h('div', { class: 'viewer-track' });
+  urls.forEach((u, n) => {
+    track.append(h('img', {
+      class: 'viewer-img', src: u, alt: '', decoding: 'async',
+      loading: Math.abs(n - idx) < 2 ? 'eager' : 'lazy'
+    }));
+  });
+  const count = h('span', { class: 'viewer-count' }, `${idx + 1} / ${urls.length}`);
+  const close = h('button', { class: 'viewer-close', type: 'button', 'aria-label': 'Close photo' }, icon('close'));
+
+  const shut = () => {
+    document.removeEventListener('keydown', onKey);
+    root.remove();
+    document.body.style.overflow = '';
+  };
+  const onKey = e => {
+    if (e.key === 'Escape') { e.preventDefault(); shut(); }
+    if (e.key === 'ArrowRight') track.scrollBy({ left: track.clientWidth, behavior: 'smooth' });
+    if (e.key === 'ArrowLeft') track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' });
+  };
+  close.addEventListener('click', shut);
+  root.addEventListener('click', e => { if (e.target === root || e.target === track) shut(); });
+  track.addEventListener('scroll', () => {
+    const n = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+    count.textContent = `${Math.min(urls.length, n + 1)} / ${urls.length}`;
+  }, { passive: true });
+
+  root.append(track, h('div', { class: 'viewer-bar' }, count, close));
+  document.body.append(root);
+  document.body.style.overflow = 'hidden';
+  document.addEventListener('keydown', onKey);
+  requestAnimationFrame(() => {
+    track.scrollLeft = idx * track.clientWidth;
+    close.focus({ preventScroll: true });
+  });
 }
 
 /* ---------- the menu ----------
@@ -1789,11 +1840,16 @@ async function renderHotel(slug, idx) {
   for (const p of (row.photos || [])) if (p && shots.indexOf(p) < 0) shots.push(p);
   const strip = h('div', { class: shots.length > 1 ? 'detail-strip multi' : 'detail-strip' });
   if (shots.length) {
-    for (const src of shots.slice(0, 6)) {
+    const urls = shots.slice(0, 6);
+    urls.forEach((src, n) => {
       const img = h('img', { class: 'strip-img', src, alt: row.name, referrerpolicy: 'no-referrer', loading: 'lazy', decoding: 'async' });
       img.addEventListener('error', () => { if (img.parentNode) img.parentNode.remove(); });
-      strip.append(img);
-    }
+      strip.append(h('button', {
+        class: 'strip-frame', type: 'button',
+        'aria-label': `Open photo ${n + 1} of ${urls.length}`,
+        onclick: () => openViewer(urls, n)
+      }, img));
+    });
   } else {
     strip.append(noPhotoArt(row, entry, true));
   }
@@ -1952,10 +2008,16 @@ async function renderPlace(slug, rawIdx) {
   const stripShots = (dataShots.length ? dataShots : (shots || [])).slice(0, 5);
   const strip = h('div', { class: 'detail-strip' + (stripShots.length > 1 ? ' multi' : '') });
   if (stripShots.length) {
-    stripShots.forEach(sh => {
+    const urls = stripShots.map(sh => sh.u);
+    stripShots.forEach((sh, n) => {
       const img = h('img', { class: 'strip-img', src: sh.u, alt: row.name, referrerpolicy: 'no-referrer', decoding: 'async' });
       img.addEventListener('error', () => { if (img.parentNode) img.parentNode.remove(); });
-      strip.append(img);
+      const frame = h('button', {
+        class: 'strip-frame', type: 'button',
+        'aria-label': `Open photo ${n + 1} of ${urls.length}`,
+        onclick: () => openViewer(urls, n)
+      }, img);
+      strip.append(frame);
     });
   } else {
     strip.append(noPhotoArt(row, entry, true));
