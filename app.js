@@ -305,13 +305,35 @@ function repaintPrices() {
   });
 }
 
+
+/* A source name is a proper noun wherever it is printed. */
+function proper(name) {
+  const n = String(name || '').trim();
+  if (!n) return n;
+  const known = { district: 'District', google: 'Google', zomato: 'Zomato', swiggy: 'Swiggy',
+                  booking: 'Booking.com', 'booking.com': 'Booking.com', tripadvisor: 'Tripadvisor',
+                  opentable: 'OpenTable', thefork: 'TheFork', expedia: 'Expedia', agoda: 'Agoda' };
+  const k = n.toLowerCase();
+  if (known[k]) return known[k];
+  return n.charAt(0).toUpperCase() + n.slice(1);
+}
+
+function grouped(n) {
+  try { return new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(n); }
+  catch (e) { return String(Math.round(n)); }
+}
 function priceText(text) {
   const s = (text || '').trim();
   if (!s) return s;
   const target = state.currency;
   const p = parsePrice(s);
-  if (!p || !state.rates || !state.rates.rates) return s;
-  if (p.code === target) return s;
+  if (!p) return s;
+  /* Same currency: still tidy the number, so 1400 reads 1,400 like every other
+     price in the app. The symbol and the words around it are left as written. */
+  if (p.code === target) {
+    return s.replace(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?[\d,]+(?:\.\d+)?/i, m => m.replace(/[\d,]+(?:\.\d+)?$/, grouped(p.amount)));
+  }
+  if (!state.rates || !state.rates.rates) return s;
   const from = state.rates.rates[p.code];
   const to = state.rates.rates[target];
   if (!from || !to) return s;
@@ -1970,7 +1992,7 @@ async function renderPlace(slug, rawIdx) {
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
           row.review_count != null
-            ? h('span', { class: 'of' }, row.rating_source ? `${num(row.review_count)} ratings on ${row.rating_source}` : `${num(row.review_count)} reviews`)
+            ? h('span', { class: 'of' }, row.rating_source ? `${num(row.review_count)} ratings on ${proper(row.rating_source)}` : `${num(row.review_count)} reviews`)
             : null,
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
