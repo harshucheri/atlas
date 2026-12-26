@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
  "cities": 140,
- "rows": 1112,
+ "rows": 1145,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -491,11 +491,13 @@
    "state": "Andalusia",
    "country": "Spain",
    "file": "granada-es.json",
-   "rows": 8,
+   "rows": 19,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 6,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "region": "Andalusia",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
    "city": "Greater Noida",
@@ -783,15 +785,17 @@
   },
   {
    "city": "Manchester",
-   "state": "",
+   "state": "Greater Manchester",
    "country": "United Kingdom",
    "file": "manchester.json",
-   "rows": 8,
+   "rows": 20,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 7,
    "depth": "quick",
    "wide_pass": true,
-   "patched": true
+   "patched": true,
+   "region": "Greater Manchester",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
    "city": "Marseille",
@@ -981,7 +985,7 @@
    "state": "Balearic Islands",
    "country": "Spain",
    "file": "palma-de-mallorca.json",
-   "rows": 8,
+   "rows": 18,
    "kind": "hotel",
    "areas": 2,
    "depth": "quick",
@@ -1016,10 +1020,12 @@
    "file": "poznan.json",
    "rows": 17,
    "kind": "hotel",
-   "areas": 2,
+   "areas": 7,
    "depth": "quick",
    "wide_pass": true,
-   "patched": true
+   "patched": true,
+   "region": "Greater Poland",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
    "city": "Prague",
