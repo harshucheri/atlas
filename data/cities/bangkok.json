@@ -456,7 +456,7 @@
   "price_note": "",
   "hours": "Mon 8am-8pm; Tue 8am-8pm; Wed 8am-8pm; Thu 8am-8pm; Fri 8am-8pm; Sat 8am-8pm; Sun 8am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=RISE+COFFEE+-+One+Bangkok&query_place_id=ChIJ931sDQCf4jARTtgGPfel9-8",
-  "source": "Google Maps place data",
+  "source": "restaurantguru https://restaurantguru.com/RISE-COFFEE-One-Bangkok-Bangkok",
   "last_checked": "2026-12-26",
   "description": "Cafe in ชั้น บี1.",
   "state": "Bangkok",
@@ -504,7 +504,9 @@
     ]
    ]
   },
-  "price": "$"
+  "price": "$",
+  "hours_source": "restaurantguru https://restaurantguru.com/RISE-COFFEE-One-Bangkok-Bangkok",
+  "price_source": "restaurantguru https://restaurantguru.com/RISE-COFFEE-One-Bangkok-Bangkok"
  },
  {
   "name": "EAT ME RESTAURANT",
@@ -522,7 +524,7 @@
   "price_note": "",
   "hours": "Mon 3pm-1am; Tue 3pm-1am; Wed 3pm-1am; Thu 3pm-1am; Fri 3pm-1am; Sat 3pm-1am; Sun 3pm-1am",
   "link": "https://www.google.com/maps/search/?api=1&query=EAT+ME+RESTAURANT&query_place_id=ChIJw8qoMrme4jARCoOj3rudgOs",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/2398070810; restaurantguru https://restaurantguru.com/EAT-ME-RESTAURANT-Bangkok",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
@@ -570,7 +572,9 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours node/2398070810",
+  "price_source": "restaurantguru https://restaurantguru.com/EAT-ME-RESTAURANT-Bangkok"
  },
  {
   "name": "The Family",
@@ -588,11 +592,13 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=The+Family&query_place_id=ChIJhW6hs4uZ4jARwfIKUtEHyRw",
-  "source": "Google Maps place data",
+  "source": "restaurantguru https://restaurantguru.com/The-Family-Bangkok",
   "last_checked": "2026-12-26",
   "description": "Restaurant in 6 Prachathipatai Rd.",
   "state": "Bangkok",
-  "price": "$$"
+  "price": "$$",
+  "hours_source": "",
+  "price_source": "restaurantguru https://restaurantguru.com/The-Family-Bangkok"
  },
  {
   "name": "Sühring",
@@ -695,7 +701,7 @@
   "price_note": "",
   "hours": "Mon 11am-10:30pm; Tue 11am-10:30pm; Wed closed; Thu 11am-10:30pm; Fri 11am-10:30pm; Sat 11am-10:30pm; Sun 11am-10:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Sit+and+Wonder&query_place_id=ChIJK2vw16if4jARNY3pRc4cfFw",
-  "source": "Google Maps place data",
+  "source": "restaurantguru https://restaurantguru.com/Sit-and-Wonder-Bangkok",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Soi Ban Kluai Nuea.",
   "state": "Bangkok",
@@ -738,7 +744,9 @@
     ]
    ]
   },
-  "price": "$"
+  "price": "$",
+  "hours_source": "restaurantguru https://restaurantguru.com/Sit-and-Wonder-Bangkok",
+  "price_source": "restaurantguru https://restaurantguru.com/Sit-and-Wonder-Bangkok"
  },
  {
   "name": "Mercy Republic",
@@ -756,7 +764,7 @@
   "price_note": "",
   "hours": "Mon 11am-12am; Tue 11am-12am; Wed 11am-12am; Thu 11am-12am; Fri 11am-12am; Sat 11am-12am; Sun 11am-12am",
   "link": "https://www.google.com/maps/search/?api=1&query=Mercy+Republic&query_place_id=ChIJXU_guo6f4jARpit2dkTfWAo",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/12509209683; restaurantguru https://restaurantguru.com/Mercy-Republic-Bangkok",
   "last_checked": "2026-12-26",
   "description": "Restaurant in /17 ถนน สุขุมวิท Khwaeng Khlong Toei Nuea.",
   "state": "Bangkok",
@@ -804,7 +812,9 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours node/12509209683",
+  "price_source": "restaurantguru https://restaurantguru.com/Mercy-Republic-Bangkok"
  },
  {
   "name": "Shree Khodiyar Kathiyawadi Dhaba pure vegetarian Indian restaurant Bangkok",
@@ -843,7 +853,7 @@
   "price_note": "",
   "hours": "Mon 9am-12am; Tue 9am-12am; Wed 9am-12am; Thu 9am-12am; Fri 9am-12am; Sat 9am-12am; Sun 9am-12am",
   "link": "https://www.google.com/maps/search/?api=1&query=Shree+Bhavan+Pure+South+Indian+Vegetarian+Restaurant&query_place_id=ChIJ99vxsLWf4jAROkDwUVo-NT8",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/11729671061",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Pratunam Market.",
   "state": "Bangkok",
@@ -891,7 +901,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours node/11729671061",
+  "price_source": ""
  },
  {
   "name": "Waree Thara Seafood วารีธารา ซีฟู้ด",
@@ -930,7 +942,7 @@
   "price_note": "",
   "hours": "Mon 7am-8pm; Tue 7am-8pm; Wed 7am-8pm; Thu 7am-8pm; Fri 7am-8pm; Sat 7am-8pm; Sun 7am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Kope+Hya+Tai+Kee+Na+Saranrom&query_place_id=ChIJJ82DqQ-Z4jARl6PzeeKcJCo",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/1478790367",
   "last_checked": "2026-12-26",
   "description": "Restaurant in ถ. เจริญกรุง Khwaeng Wang Burapha Phirom.",
   "state": "Bangkok",
@@ -978,7 +990,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours way/1478790367",
+  "price_source": ""
  },
  {
   "name": "Mango Vegetarian & Vegan",
@@ -1080,7 +1094,7 @@
   "price_note": "",
   "hours": "Mon 7:30am-9:30pm; Tue 7:30am-9:30pm; Wed 7:30am-9:30pm; Thu 7:30am-9:30pm; Fri 7:30am-9:30pm; Sat 7:30am-9:30pm; Sun 7:30am-9:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Somboon+Seafood&query_place_id=ChIJl-fumtGY4jARTrlCA7w6pgI",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/4377059090",
   "last_checked": "2026-12-26",
   "description": "Restaurant in 7-12 Surawong Rd.",
   "state": "Bangkok",
@@ -1128,7 +1142,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours node/4377059090",
+  "price_source": ""
  },
  {
   "name": "Snooze Coffee House",
@@ -1146,7 +1162,7 @@
   "price_note": "",
   "hours": "Mon 8am-5pm; Tue 8am-5pm; Wed 8am-5pm; Thu 8am-5pm; Fri 8am-5pm; Sat 8am-5pm; Sun 8am-5pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Snooze+Coffee+House&query_place_id=ChIJH5oDvG6Z4jARaF01cVPa2HA",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/4346775770",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
@@ -1194,7 +1210,9 @@
      "17:00"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours node/4346775770",
+  "price_source": ""
  },
  {
   "name": "PEPE Bangkok",
@@ -1443,7 +1461,7 @@
   "price_note": "",
   "hours": "Mon 10am-11:30pm; Tue 10am-11:30pm; Wed closed; Thu 10am-11:30pm; Fri 10am-11:30pm; Sat 10am-11:30pm; Sun 10am-11:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Olive+Kitchen+-+Khaosan&query_place_id=ChIJX-KkpY6Z4jARX-__yemXASE",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/11903078204",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
@@ -1486,7 +1504,9 @@
      "23:30"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours node/11903078204",
+  "price_source": ""
  },
  {
   "name": "Côte by Mauro Colagreco",
@@ -1798,7 +1818,7 @@
   "price_note": "",
   "hours": "Mon 7am-3pm; Tue 7am-3pm; Wed closed; Thu 7am-3pm; Fri 7am-3pm; Sat 7am-3pm; Sun 7am-3pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Sae+Phun+%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%84%E0%B8%81%E0%B9%88%E0%B9%81%E0%B8%8B%E0%B9%88%E0%B8%9E%E0%B8%B8%E0%B9%89%E0%B8%99&query_place_id=ChIJTR7xCDiZ4jARXB6cqm1sy6U",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/1455533067",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Thanon Tanao.",
   "state": "Bangkok",
@@ -1841,7 +1861,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours way/1455533067",
+  "price_source": ""
  },
  {
   "name": "Olive Kitchen x The Branch - Songwat",
@@ -1943,7 +1965,7 @@
   "price_note": "",
   "hours": "Mon 11:30am-2:30pm, 5pm-1am; Tue 11:30am-2:30pm, 5pm-1am; Wed 11:30am-2:30pm, 5pm-1am; Thu 11:30am-2:30pm, 5pm-1am; Fri 11:30am-2:30pm, 5pm-1am; Sat 11:30am-2:30pm, 5pm-1am; Sun 11:30am-2:30pm, 5pm-1am",
   "link": "https://www.google.com/maps/search/?api=1&query=Le+Du+Kaan&query_place_id=ChIJnZCts5ef4jARUCL9qleu_oc",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/12983570701",
   "last_checked": "2026-12-26",
   "description": "Restaurant in th Floor Empire Tower.",
   "state": "Bangkok",
@@ -2019,7 +2041,9 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours node/12983570701",
+  "price_source": ""
  },
  {
   "name": "Cheaper & Better Street Food",
@@ -2142,7 +2166,7 @@
   "price_note": "",
   "hours": "Mon 4pm-9pm; Tue 4pm-9pm; Wed 4pm-9pm; Thu 4pm-9pm; Fri 4pm-9pm; Sat 4pm-9pm; Sun 4pm-9pm",
   "link": "https://www.google.com/maps/search/?api=1&query=MaeThum+Padthai&query_place_id=ChIJX0LkNJqZ4jARHOJRM7KBeRc",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/1467340716",
   "last_checked": "2026-12-26",
   "description": "Restaurant in /3 Thanon Siri Phong.",
   "state": "Bangkok",
@@ -2190,7 +2214,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours way/1467340716",
+  "price_source": ""
  },
  {
   "name": "THE SIXTH 6th",
@@ -2397,7 +2423,7 @@
   "price_note": "",
   "hours": "Mon 5am-4pm; Tue 5am-4pm; Wed 5am-4pm; Thu 5am-4pm; Fri 5am-4pm; Sat 5am-4pm; Sun 5am-4pm",
   "link": "https://www.google.com/maps/search/?api=1&query=On+Lok+Yun&query_place_id=ChIJ3Sbd0P6Z4jARdVP-cMH6PmY",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/4294833689",
   "last_checked": "2026-12-26",
   "description": "Restaurant in ถ. เจริญกรุง Khwaeng Wang Burapha Phirom.",
   "state": "Bangkok",
@@ -2445,7 +2471,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours node/4294833689",
+  "price_source": ""
  },
  {
   "name": "VEGANERIE Ratchathewi",
@@ -2736,7 +2764,7 @@
   "price_note": "",
   "hours": "Mon 4pm-12am; Tue 4pm-12am; Wed 4pm-12am; Thu 4pm-12am; Fri 4pm-12am; Sat 4pm-12am; Sun 4pm-12am",
   "link": "https://www.google.com/maps/search/?api=1&query=Embers&query_place_id=ChIJaZEaAGCZ4jARDri8TzszXuQ",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours node/12551647298",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Arun Amarin.",
   "state": "Bangkok",
@@ -2784,7 +2812,9 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours node/12551647298",
+  "price_source": ""
  },
  {
   "name": "MTR 1924 Bangkok",
@@ -3227,7 +3257,7 @@
   "price_note": "",
   "hours": "Mon 5am-7pm; Tue 5am-7pm; Wed 5am-7pm; Thu 5am-7pm; Fri 5am-7pm; Sat 5am-7pm; Sun 5am-7pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Queen+Sirikit+Park&query_place_id=ChIJiYe3uWuc4jARYAJGPbMAAR0",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/23487332",
   "last_checked": "2026-12-26",
   "description": "Park in /1 Kamphaeng Phet 2 Rd.",
   "state": "Bangkok",
@@ -3275,7 +3305,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours way/23487332",
+  "price_source": ""
  },
  {
   "name": "Asiatique The Riverfront",
@@ -3404,7 +3436,7 @@
   "price_note": "",
   "hours": "Mon closed; Tue closed; Wed 9am-4pm; Thu 9am-4pm; Fri 9am-4pm; Sat 9am-4pm; Sun 9am-4pm",
   "link": "https://www.google.com/maps/search/?api=1&query=National+Museum+Bangkok&query_place_id=ChIJbXZLwgyZ4jARO_0Exd6l_lU",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours relation/20505832",
   "last_checked": "2026-12-26",
   "description": "Museum in Soi Na Phra That.",
   "state": "Bangkok",
@@ -3444,7 +3476,9 @@
   },
   "price": "",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Siwamok_Phiman_Hall_at_Noon.jpg/1280px-Siwamok_Phiman_Hall_at_Noon.jpg",
-  "img_credit": "Supanut Arunoprayote · CC BY 4.0"
+  "img_credit": "Supanut Arunoprayote · CC BY 4.0",
+  "hours_source": "OSM opening_hours relation/20505832",
+  "price_source": ""
  },
  {
   "name": "Museum Siam",
@@ -3462,7 +3496,7 @@
   "price_note": "",
   "hours": "Mon closed; Tue 10am-6pm; Wed 10am-6pm; Thu 10am-6pm; Fri 10am-6pm; Sat 10am-6pm; Sun 10am-6pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Museum+Siam&query_place_id=ChIJu2YM5gSZ4jARoL7Fey_yXy0",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/349609932",
   "last_checked": "2026-12-26",
   "description": "Museum in Thanon Sanam Chai.",
   "state": "Bangkok",
@@ -3507,7 +3541,9 @@
   },
   "price": "",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Museum_Siam_20250825.jpg/1280px-Museum_Siam_20250825.jpg",
-  "img_credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0"
+  "img_credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0",
+  "hours_source": "OSM opening_hours way/349609932",
+  "price_source": ""
  },
  {
   "name": "Wat Mangkon Kamalawat (Wat Leng Noei Yi)",
@@ -3567,7 +3603,7 @@
   "price_note": "",
   "hours": "Mon 9am-5pm; Tue 9am-5pm; Wed 9am-5pm; Thu 9am-5pm; Fri 9am-5pm; Sat 9am-5pm; Sun 9am-5pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Jim+Thompson+House+Museum&query_place_id=ChIJWVT7hDKZ4jARGJOhe21RhOk",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/341577340; OSM fee=yes way/341577340",
   "last_checked": "2026-12-26",
   "description": "Museum in Soi Kasem San 2.",
   "state": "Bangkok",
@@ -3615,7 +3651,9 @@
      "17:00"
     ]
    ]
-  }
+  },
+  "hours_source": "OSM opening_hours way/341577340",
+  "price_source": "OSM fee=yes way/341577340"
  },
  {
   "name": "Wat Trai Mit Witthayaram Worawihan",
@@ -3717,7 +3755,7 @@
   "price_note": "",
   "hours": "Mon closed; Tue 10am-8pm; Wed 10am-8pm; Thu 10am-8pm; Fri 10am-8pm; Sat 10am-8pm; Sun 10am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Bangkok+Art+%26+Culture+Centre&query_place_id=ChIJfWxvUM2e4jARCxWWp4sC0B4",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/48966995; OSM fee=no way/48966995",
   "last_checked": "2026-12-26",
   "description": "Art gallery in Rama I Rd.",
   "state": "Bangkok",
@@ -3762,7 +3800,9 @@
   },
   "price": "Free",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BKK_Art_and_Culture_Centre_%28II%29.jpg/1280px-BKK_Art_and_Culture_Centre_%28II%29.jpg",
-  "img_credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0"
+  "img_credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0",
+  "hours_source": "OSM opening_hours way/48966995",
+  "price_source": "OSM fee=no way/48966995"
  },
  {
   "name": "Wat Pathum Wanaram Rachaworawihan",
@@ -3822,13 +3862,15 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Safari+World&query_place_id=ChIJc50ygA1jHTERbHsyFbmUFV0",
-  "source": "Google Maps place data",
+  "source": "OSM fee=yes way/706259602",
   "last_checked": "2026-12-26",
   "description": "Zoo in Panya Indra Rd.",
   "state": "Bangkok",
   "price": "Ticketed (price not stated)",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Before_the_Show_-_panoramio.jpg/1280px-Before_the_Show_-_panoramio.jpg",
-  "img_credit": "Anil Kaushik · CC BY-SA 3.0"
+  "img_credit": "Anil Kaushik · CC BY-SA 3.0",
+  "hours_source": "",
+  "price_source": "OSM fee=yes way/706259602"
  },
  {
   "name": "Suan Luang Rama IX",
@@ -3846,7 +3888,7 @@
   "price_note": "",
   "hours": "Mon 5am-7pm; Tue 5am-7pm; Wed 5am-7pm; Thu 5am-7pm; Fri 5am-7pm; Sat 5am-7pm; Sun 5am-7pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Suan+Luang+Rama+IX&query_place_id=ChIJu1mpMZRgHTERRNTicTdIHxg",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/33042465; OSM charge way/33042465",
   "last_checked": "2026-12-26",
   "description": "Park in Chaloem Phrakiat Ratchakan Thi 9 Rd.",
   "state": "Bangkok",
@@ -3894,7 +3936,9 @@
     ]
    ]
   },
-  "price": "10 THB"
+  "price": "10 THB",
+  "hours_source": "OSM opening_hours way/33042465",
+  "price_source": "OSM charge way/33042465"
  },
  {
   "name": "Wachirabenchathat Park (State Railway Public Park)",
@@ -3954,7 +3998,7 @@
   "price_note": "",
   "hours": "Mon 4:30am-10pm; Tue 4:30am-10pm; Wed 4:30am-10pm; Thu 4:30am-10pm; Fri 4:30am-10pm; Sat 4:30am-10pm; Sun 4:30am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Lumphini+Park&query_place_id=ChIJG7BL7Saf4jARNmn5AQiyAaw",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/23483299",
   "last_checked": "2026-12-26",
   "description": "Park in Lumphini.",
   "state": "Bangkok",
@@ -4004,7 +4048,9 @@
   },
   "price": "",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aerial_view_of_Lumphini_Park.jpg/1280px-Aerial_view_of_Lumphini_Park.jpg",
-  "img_credit": "Terence Ong · CC BY 2.5"
+  "img_credit": "Terence Ong · CC BY 2.5",
+  "hours_source": "OSM opening_hours way/23483299",
+  "price_source": ""
  },
  {
   "name": "The Temple of the Emerald Buddha",
@@ -4022,7 +4068,7 @@
   "price_note": "",
   "hours": "Mon 9am-3:30pm; Tue 9am-3:30pm; Wed 9am-3:30pm; Thu 9am-3:30pm; Fri 9am-3:30pm; Sat 9am-3:30pm; Sun 9am-3:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=The+Temple+of+the+Emerald+Buddha&query_place_id=ChIJ5Wl37g6Z4jARiP4itarBPDQ",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/82542154",
   "last_checked": "2026-12-26",
   "description": "Place of worship in Na Phra Lan Rd.",
   "state": "Bangkok",
@@ -4070,7 +4116,9 @@
     ]
    ]
   },
-  "price": ""
+  "price": "",
+  "hours_source": "OSM opening_hours way/82542154",
+  "price_source": ""
  },
  {
   "name": "The Grand Palace",
@@ -4176,7 +4224,7 @@
   "price_note": "",
   "hours": "Mon 4:30am-10pm; Tue 4:30am-10pm; Wed 4:30am-10pm; Thu 4:30am-10pm; Fri 4:30am-10pm; Sat 4:30am-10pm; Sun 4:30am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Benchasiri+Park&query_place_id=ChIJt9HTSwKf4jARsDoLPbMAAQ8",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/23487144",
   "last_checked": "2026-12-26",
   "description": "Park in Sukhumvit Rd.",
   "state": "Bangkok",
@@ -4226,7 +4274,9 @@
   },
   "price": "",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%AA%E0%B8%B4%E0%B8%A3%E0%B8%B4_Benchasiri_Park_2020.jpg/1280px-%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%AA%E0%B8%B4%E0%B8%A3%E0%B8%B4_Benchasiri_Park_2020.jpg",
-  "img_credit": "Chainwit. · CC BY-SA 4.0"
+  "img_credit": "Chainwit. · CC BY-SA 4.0",
+  "hours_source": "OSM opening_hours way/23487144",
+  "price_source": ""
  },
  {
   "name": "Chatuchak Park",
@@ -4244,7 +4294,7 @@
   "price_note": "",
   "hours": "Mon 4:30am-10pm; Tue 4:30am-10pm; Wed 4:30am-10pm; Thu 4:30am-10pm; Fri 4:30am-10pm; Sat 4:30am-10pm; Sun 4:30am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Chatuchak+Park&query_place_id=ChIJnZuu10Oc4jAR0DkLPbMAAQ8",
-  "source": "Google Maps place data",
+  "source": "OSM opening_hours way/23486417",
   "last_checked": "2026-12-26",
   "description": "Park in Thanon Kamphaeng Phet.",
   "state": "Bangkok",
@@ -4294,7 +4344,9 @@
   },
   "price": "",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chatuchak_Park_%28I%29.jpg/1280px-Chatuchak_Park_%28I%29.jpg",
-  "img_credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0"
+  "img_credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0",
+  "hours_source": "OSM opening_hours way/23486417",
+  "price_source": ""
  },
  {
   "name": "Benchakitti Park",
