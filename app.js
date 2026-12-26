@@ -1015,7 +1015,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=99', srcset: './hero-sm.jpg?v=99 700w, ./hero.jpg?v=99 1000w', sizes: '100vw',
+    src: './hero.jpg?v=100', srcset: './hero-sm.jpg?v=100 700w, ./hero.jpg?v=100 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2198,8 +2198,11 @@ async function renderCity(slug, tab, area) {
     icon('filter'), 'Filters', h('span', { class: 'count' }, ''));
   const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
   const match = h('span', { class: 'matchline' }, '');
-  /* Veg only belongs to eating places; it is not offered anywhere else. */
-  const vegToggle = canonKind(kind) === 'eat'
+  /* Veg only belongs to eating places, and only where the data can divide the
+     list: if no restaurant here is marked veg, the chip can only empty the
+     screen, so it is not offered. */
+  const canVeg = canonKind(kind) === 'eat' && all.some(r => canonKind(r.kind) === 'eat' && vegState(r) !== '');
+  const vegToggle = canVeg
     ? h('button', {
         class: 'chipbtn vegtoggle', type: 'button', 'aria-pressed': String(state.filters.vegOnly),
         onclick: () => {
@@ -2818,6 +2821,9 @@ function menuBlock(row) {
           h('span', { class: 'menudots' }),
           h('span', { class: 'menuprice' }, anyPrice && typeof m.price === 'number' && m.price > 0 ? money(m.price, cur) : '')));
       }
+    }
+    if (!list.children.length && state.filters.menuVeg) {
+      box.append(h('p', { class: 'menu-sub' }, 'No veg dishes are listed here. Turn off "Veg dishes only" to see the rest.'));
     }
     box.append(list);
     if (link) {
