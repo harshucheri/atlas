@@ -58,7 +58,7 @@ const state = {
   geo: null,
   photoCache: new Map(),
   photoLoading: new Map(),
-  filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', cats: new Set() },
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: readVegOnly(), cats: new Set() },
   search: { q: '', data: null, cities: null, cats: null, names: null, started: false, error: null,
             attr: null, attrId: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
@@ -674,8 +674,21 @@ function activeFilterCount() {
   return n;
 }
 function anyFilter() { return activeFilterCount() > 0; }
+
+/* Veg only is remembered between visits, like the other filters. */
+function readVegOnly() {
+  try { return localStorage.getItem('gp.vegonly') === '1'; } catch (e) { return false; }
+}
+function writeVegOnly(on) {
+  try { localStorage.setItem('gp.vegonly', on ? '1' : '0'); } catch (e) { }
+}
+function vegOk(row) {
+  const v = String(row.veg || '').trim().toLowerCase();
+  return v === 'pure veg' || v === 'veg available';
+}
+
 function resetFilters() {
-  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', cats: new Set() };
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: false, cats: new Set() };
 }
 
 /* ---------- routing ---------- */
@@ -1517,18 +1530,33 @@ async function renderCity(slug, tab) {
     icon('filter'), 'Filters', h('span', { class: 'count' }, ''));
   const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
   const match = h('span', { class: 'matchline' }, '');
-  const bar = h('div', { class: 'filterbar' }, chip, reset, match);
+  /* Veg only belongs to eating places; it is not offered anywhere else. */
+  const vegToggle = canonKind(kind) === 'eat'
+    ? h('button', {
+        class: 'chipbtn vegtoggle', type: 'button', 'aria-pressed': String(state.filters.vegOnly),
+        onclick: () => {
+          state.filters.vegOnly = !state.filters.vegOnly;
+          writeVegOnly(state.filters.vegOnly);
+          paint();
+        }
+      }, h('span', { class: 'veg-mark' }), 'Veg only')
+    : null;
+  const bar = h('div', { class: 'filterbar' }, chip, vegToggle, reset, match);
   const list = h('div', { id: 'list' });
 
   view.append(h('div', { class: 'stickybar' }, tabs, bar), list);
 
   function paint() {
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
-    const shown = tabRows.filter(passes);
+    const shown = tabRows.filter(r => passes(r) && (!state.filters.vegOnly || vegOk(r)));
     const nActive = activeFilterCount();
     chip.dataset.active = nActive ? '1' : '0';
     chip.querySelector('.count').textContent = nActive ? String(nActive) : '';
     reset.hidden = !nActive;
+    if (vegToggle) {
+      vegToggle.dataset.active = state.filters.vegOnly ? '1' : '0';
+      vegToggle.setAttribute('aria-pressed', String(state.filters.vegOnly));
+    }
     match.textContent = shown.length === tabRows.length
       ? `${num(tabRows.length)} ${kindMeta(kind).count}`
       : `${num(shown.length)} of ${num(tabRows.length)}`;
@@ -1888,6 +1916,18 @@ function openViewer(urls, start) {
   });
 }
 
+
+/* Diet, only where the data says so. Empty means no badge at all. */
+function vegBadge(row) {
+  if (canonKind(row.kind) !== 'eat') return null;
+  const v = String(row.veg || '').trim().toLowerCase();
+  if (!v) return null;
+  if (v === 'pure veg') return h('span', { class: 'veg-badge pure' }, h('span', { class: 'veg-mark' }), 'Pure veg');
+  if (v === 'veg and non-veg') return h('span', { class: 'veg-badge mixed' }, h('span', { class: 'veg-mark' }), 'Veg & non-veg');
+  if (v === 'veg available') return h('span', { class: 'veg-badge avail' }, h('span', { class: 'veg-mark' }), 'Veg available');
+  return null;
+}
+
 /* ---------- the menu ----------
    A menu is shown only where we hold one. Otherwise the place gets a single
    button to the app that carries its menu, and where we know of no such app,
@@ -1903,18 +1943,38 @@ function menuFor(row) {
 }
 
 function menuBlock(row) {
-  const m = menuFor(row);
+  const items = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
   const box = h('div', { class: 'menu' }, h('p', { class: 'menu-head' }, 'Menu'));
+  if (items.length) {
+    const list = h('div', { class: 'menulist' });
+    items.slice(0, 40).forEach(m => {
+      list.append(h('div', { class: 'menuitem' },
+        h('span', { class: 'menudish' }, m.item),
+        h('span', { class: 'menudots' }),
+        h('span', { class: 'menuprice' }, m.price ? priceText(String(m.price)) : '')));
+    });
+    box.append(list);
+    const link = (row.menu_link || '').trim();
+    if (link) {
+      box.append(h('a', { class: 'compare-row', href: link, target: '_blank', rel: 'noopener noreferrer' },
+        h('span', { class: 'cr-app' }, 'See the full menu'),
+        h('span', { class: 'cr-price' }, ''),
+        h('span', { class: 'cr-note' }, 'leaves the app'),
+        h('span', { class: 'cr-go' }, icon('out'))));
+    }
+    return box;
+  }
+  /* no dishes: one clear way to the menu where it lives */
+  const m = menuFor(row);
   if (m) {
     box.append(h('a', { class: 'compare-row', href: m.href, target: '_blank', rel: 'noopener noreferrer' },
       h('span', { class: 'cr-app' }, 'Menu on ' + m.app),
       h('span', { class: 'cr-price' }, ''),
       h('span', { class: 'cr-note' }, m.note),
       h('span', { class: 'cr-go' }, icon('out'))));
-  } else {
-    box.append(h('p', { class: 'menu-none' }, 'No menu published for this place. The dishes and prices we could not read are left out rather than guessed.'));
+    return box;
   }
-  return box;
+  return null;
 }
 
 /* ---------- one hotel ---------- */
@@ -2155,6 +2215,7 @@ async function renderPlace(slug, rawIdx) {
       h('div', { class: 'detail-body' },
         stripShots.length ? h('h1', null, row.name) : null,
         h('p', { class: 'detail-meta' }, stripShots.length ? meta : metaNoPhoto),
+        vegBadge(row) ? h('div', { class: 'vegrow' }, vegBadge(row)) : null,
         priceHead ? h('p', { class: 'hotel-headline', 'data-price': priceHead }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null,
@@ -2169,7 +2230,7 @@ async function renderPlace(slug, rawIdx) {
         shots && shots.length > 1 ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
         usefulDesc(row) ? h('p', { class: 'desc', 'data-price': usefulDesc(row) }, priceText(usefulDesc(row))) : null,
         facts,
-        isEat && menuFor(row) ? menuBlock(row) : null,
+        isEat ? menuBlock(row) : null,
         h('p', { class: 'detail-note' }, 'A guide, not a booking. Worth a call before you go.'))));
 }
 

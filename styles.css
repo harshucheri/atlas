@@ -750,3 +750,22 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 .viewer-close .ic { width: 18px; height: 18px; }
 
 .pickergroup { margin: 14px 0 6px; font-size: 11.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--ink3); }
+
+/* ---------- veg ---------- */
+.vegrow { margin-top: 10px; }
+.veg-badge { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px 5px 9px;
+  border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; color: var(--ink2); }
+.veg-mark { width: 9px; height: 9px; border-radius: 2px; border: 1.5px solid #2f7d32; display: inline-block; }
+.veg-badge.pure .veg-mark { background: #2f7d32; }
+.veg-badge.avail .veg-mark { border-color: #a8791f; background: transparent; }
+.veg-badge.mixed .veg-mark { border-color: #a8791f; background: linear-gradient(135deg, #2f7d32 50%, transparent 50%); }
+.vegtoggle { gap: 7px; }
+.vegtoggle[data-active="1"] { border-color: var(--ink); color: var(--ink); }
+.vegtoggle[data-active="1"] .veg-mark { background: #2f7d32; }
+
+/* ---------- menu list ---------- */
+.menulist { margin-top: 6px; }
+.menuitem { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 8px; padding: 9px 0; }
+.menudish { font-family: var(--serif); font-size: 16px; }
+.menudots { border-bottom: 1px dotted var(--line); transform: translateY(-3px); }
+.menuprice { font-size: 14px; color: var(--ink2); font-variant-numeric: tabular-nums; }
