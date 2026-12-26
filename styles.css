@@ -162,7 +162,7 @@ body[data-searching="1"] .hero { display: none; }
 .hero-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .hero-art::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(180deg, rgba(18,12,6,.40) 0%, rgba(18,12,6,.02) 24%, rgba(18,12,6,.22) 52%, rgba(18,12,6,.72) 76%, rgba(18,12,6,.92) 100%);
+  background: linear-gradient(180deg, rgba(18,12,6,.40) 0%, rgba(18,12,6,.02) 24%, rgba(18,12,6,.18) 52%, rgba(18,12,6,.46) 76%, rgba(18,12,6,.62) 100%);
 }
 .hero-copy { position: absolute; left: 0; right: 0; bottom: 34px; padding: 0 18px; color: #fff;
   text-shadow: 0 1px 2px rgba(0,0,0,.42), 0 6px 22px rgba(0,0,0,.34); }
@@ -796,8 +796,11 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 .cover-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .cover-art::after { content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(16,12,8,.34) 0%, rgba(16,12,8,.04) 26%, rgba(16,12,8,.28) 62%, rgba(16,12,8,.82) 100%); }
-.cover-copy { position: absolute; left: 0; right: 0; bottom: 44px; padding: 0 var(--gutter); color: #fff;
-  text-shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 28px rgba(0,0,0,.32); }
+/* The wordmark and its line sit on a soft scrim of their own, so they hold
+   against a bright sky without turning a dark cover into a grey box. */
+.cover-copy { position: absolute; left: 0; right: 0; bottom: 0; padding: 88px var(--gutter) 44px; color: #fff;
+  background: linear-gradient(180deg, rgba(18,12,6,0) 0%, rgba(18,12,6,.26) 38%, rgba(18,12,6,.58) 74%, rgba(18,12,6,.68) 100%);
+  text-shadow: 0 1px 2px rgba(0,0,0,.5), 0 10px 30px rgba(0,0,0,.42); }
 .cover-name { font-family: var(--serif); font-weight: 600; letter-spacing: -.03em; line-height: .92;
   font-size: clamp(48px, 11vw, 104px); }
 .cover-line { margin-top: 12px; font-family: var(--serif); font-size: clamp(14px, 3.9vw, 20px);
@@ -808,7 +811,7 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 
 @media (min-width: 900px) {
   .cover { height: min(78vh, 780px); }
-  .cover-copy { bottom: 64px; padding: 0 max(40px, 6vw); }
+  .cover-copy { bottom: 0; padding: 110px max(40px, 6vw) 64px; }
   .enter { max-width: 760px; margin: 0 auto; padding: 30px 24px 0; }
   .citygrid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; padding: 4px 40px 24px; max-width: 1400px; margin: 0 auto; }
   .railhead { max-width: 1400px; margin: 0 auto; padding: 34px 40px 8px; }
@@ -825,7 +828,7 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 @media (min-width: 900px) {
   .view { max-width: none; }
   .cover { height: min(62vh, 540px); }
-  .cover-copy { bottom: 72px; padding: 0 56px; max-width: 1280px; margin: 0 auto; left: 0; right: 0; }
+  .cover-copy { bottom: 0; padding: 120px 56px 72px; max-width: 1280px; margin: 0 auto; left: 0; right: 0; }
   .cover-name { font-size: clamp(64px, 7vw, 108px); }
   .cover-line { font-size: 20px; max-width: none; white-space: nowrap; }
   /* the way in is one line: the search, then the two choices beside it */
