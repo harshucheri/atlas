@@ -585,7 +585,7 @@ function sortRows(list) {
 }
 function groupRows(entry, rows) {
   const byTown = entry.group === 'other';
-  const withArea = rows.filter(r => (r.area || '').trim()).length;
+  const withArea = rows.filter(r => areaKey(r)).length;
   /* When a town has no real localities in the data, fall back to a few broad
      brackets by category instead of one long ungrouped list. */
   const useCat = !byTown && withArea < rows.length * 0.4;
@@ -593,10 +593,12 @@ function groupRows(entry, rows) {
   for (const r of rows) {
     const key = useCat
       ? (catLabel(catKey(r)) || 'Other')
-      : ((byTown ? r.city : r.area) || '');
+      : (byTown ? (r.city || '') : areaKey(r));
     if (!map.has(key)) map.set(key, []);
     map.get(key).push(r);
   }
+  /* A row with no neighbourhood is not put into a bucket of its own; it trails
+     the list under no heading at all. */
   const groups = [];
   for (const [name, list] of map) {
     sortRows(list);
@@ -604,7 +606,8 @@ function groupRows(entry, rows) {
     const reviews = list.reduce((s, r) => s + (r.review_count || 0), 0);
     groups.push({ name, list, score, reviews });
   }
-  groups.sort((a, b) => b.score - a.score || b.reviews - a.reviews || a.name.localeCompare(b.name));
+  /* biggest first, the same order as the neighbourhood rail above the list */
+  groups.sort((a, b) => b.list.length - a.list.length || b.score - a.score || a.name.localeCompare(b.name));
   return groups;
 }
 
@@ -712,6 +715,9 @@ function route() {
   }
 
   if (parts[0] === 'city' && parts[1]) return renderCity(decodeURIComponent(parts[1]), parts[2] || null);
+  if (parts[0] === 'area' && parts[1] && parts[2]) {
+    return renderCity(decodeURIComponent(parts[1]), parts[3] || null, decodeURIComponent(parts[2]));
+  }
   if (parts[0] === 'p' && parts[1] && parts[2] != null) return renderPlace(decodeURIComponent(parts[1]), parts[2]);
   if (parts[0] === 'h' && parts[1] && parts[2] != null) return renderHotel(decodeURIComponent(parts[1]), parts[2]);
   if (parts[0] === 'near' && parts[1]) return renderNear(parts[1]);
@@ -796,32 +802,26 @@ function linkLabel(url) {
 
 function placeCard(entry, row, i, opts) {
   opts = opts || {};
-  const bits = [];
-  if (row.category) bits.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
-  const areaText = opts.showCity ? entry.city : (row.area || '').trim();
-  if (areaText) bits.push(h('span', { class: 'area-name' }, areaText));
-  if (opts.kindLabel && !row.category) bits.push(h('span', { class: 'area-name' }, opts.kindLabel));
-  if ((row.price_note || '').trim()) bits.push(h('span', { class: 'price' }, priceText(row.price_note)));
-  if (vegState(row) === 'veg') bits.push(h('span', { class: 'vegdot' }, 'Veg'));
+  const href = i == null ? `#/city/${entry.slug}` : (opts.hotel ? `#/h/${entry.slug}/${i}` : `#/p/${entry.slug}/${i}`);
+  const line = opts.noLine ? '' : (opts.showCity ? entry.city : areaKey(row));
 
-  const metaKids = [];
-  bits.forEach((b, n) => {
-    if (n) metaKids.push(h('span', { class: 'sep' }, '·'));
-    metaKids.push(b);
-  });
-
-  const main = h('div', { class: 'place-main' },
-    h('h3', { class: 'place-name' }, row.name),
-    metaKids.length ? h('p', { class: 'place-meta' }, metaKids) : null);
-
-  const href = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
+  /* The photograph is the card. Everything a guest might want to compare -
+     the rating, the price, what kind of place it is - is read on the place
+     page, where there is room to say it properly. */
+  const shots = rowImages(row);
   const shot = opts.photo || photoFor(entry.slug, i);
-  const rowShots = rowImages(row);
-  const thumbHref = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
-  const thumb = rowShots.length
-    ? thumbWithFallback(rowShots[0], '', thumbHref)
-    : (shot ? thumbWithFallback(shot[0].u, '', thumbHref) : null);
-  const link = h('a', { class: 'place', href }, thumb, main, ratingBadge(row));
+  const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
+  const art = h('div', { class: 'place-art' });
+  if (url) art.append(thumbWithFallback(url, '', href));
+  else art.append(h('span', { class: 'place-initial', 'aria-hidden': 'true' },
+    (String(row.name || '').trim().charAt(0) || '').toUpperCase()));
+
+  const link = h('a', { class: 'place', href },
+    art,
+    h('div', { class: 'place-main' },
+      h('h3', { class: 'place-name' }, row.name),
+      line ? h('p', { class: 'place-line' }, line) : null));
+
   const wrap = h('div', { class: 'place-wrap' }, link);
   if (i != null) wrap.append(saveButton(entry, row, i));
   return wrap;
@@ -879,6 +879,61 @@ function heroTiles() {
   });
 }
 
+/* ---------- the day's pick ----------
+   One place, chosen for how it looks and how it reads, rotating across the
+   cities in the guide so the front page keeps opening somewhere new. It only
+   ever draws from places that carry a photograph and a line worth reading: a
+   day with nothing good to show shows nothing. */
+
+const DAILY_PICK_ENABLED = false;
+
+function dayNumber() {
+  const d = new Date();
+  return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+}
+
+async function dailyPick() {
+  const pool = state.entries.filter(e => (e.rows || 0) >= 30).sort((x, y) => (y.rows || 0) - (x.rows || 0));
+  if (!pool.length) return null;
+  const day = dayNumber();
+  const ring = pool.slice(0, 60);
+  let entry = null;
+  let good = [];
+  /* Walk on through the rotation until a city has something worth showing, so
+     one thin city does not cost the whole day its pick. */
+  for (let k = 0; k < 6 && !good.length; k++) {
+    const cand = ring[(day + k) % Math.min(pool.length, 60)];
+    if (!cand) continue;
+    let rows;
+    try { rows = await loadCity(cand.file); } catch (e) { continue; }
+    const ok = [];
+    for (let i = 0; i < rows.length; i++) {
+      const r = rows[i];
+      if (!(r.img || '').trim()) continue;
+      if (canonKind(r.kind) === 'hotel') continue;
+      if (r.rating == null || (r.review_count || 0) < 40) continue;
+      const line = usefulDesc(r);
+      if (!line || line.length < 40) continue;
+      ok.push({ row: r, i, line });
+    }
+    if (ok.length) { entry = cand; good = ok; }
+  }
+  if (!entry || !good.length) return null;
+  good.sort((x, y) => (y.row.rating || 0) - (x.row.rating || 0) || (y.row.review_count || 0) - (x.row.review_count || 0));
+  const top = good.slice(0, 6);
+  const p = top[Math.floor(day / 60) % top.length] || top[0];
+  const where = [areaKey(p.row), entry.city].filter(Boolean).join(' \u00b7 ');
+  return h('section', { class: 'daily' },
+    h('p', { class: 'daily-eyebrow' }, "Today's pick"),
+    h('a', { class: 'daily-card', href: `#/p/${entry.slug}/${p.i}` },
+      h('div', { class: 'daily-art' },
+        h('img', { src: p.row.img.trim(), alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' })),
+      h('div', { class: 'daily-body' },
+        h('h2', { class: 'daily-name' }, p.row.name),
+        where ? h('p', { class: 'daily-where' }, where) : null,
+        h('p', { class: 'daily-line' }, p.line))));
+}
+
 function renderHome(prefill) {
   closeSheet(true);
   state.repaint = null;
@@ -897,26 +952,31 @@ function renderHome(prefill) {
   });
   const clear = h('button', { class: 'searchclear', type: 'button', hidden: true, 'aria-label': 'Clear search' }, icon('close'));
   const results = h('div', { id: 'results' });
+  const daily = h('div', { id: 'daily' });
   const browse = h('div', { id: 'browse' });
   const idx = state.index || { rows: 0, cities: 0 };
 
   view.append(
-    h('section', { class: 'hero' },
-      h('div', { class: 'hero-art' }, heroTiles()),
-      h('div', { class: 'hero-copy' },
-        h('h1', null, 'Atlas'),
-        h('p', { class: 'hero-tagline' }, 'A field guide to eating, seeing and staying.'))),
-    h('div', { class: 'searchwrap' },
-      h('div', { class: 'searchbar' }, icon('search'), input, clear),
-      h('div', { class: 'sugrow', id: 'suggest', hidden: true })),
-    h('div', { class: 'findrow' },
-      h('button', { class: 'findbtn', type: 'button', onclick: e => locateMe(e.currentTarget) }, icon('pin'), 'Find my city'),
-      h('button', { class: 'findbtn', type: 'button', onclick: e => nearMe(e.currentTarget) }, icon('near'), 'Near me now'),
-      h('button', { class: 'findbtn', type: 'button', onclick: () => openCityPicker() }, icon('go'), 'Pick a city')),
+    h('section', { class: 'cover' },
+      h('div', { class: 'cover-art' }, heroTiles()),
+      h('div', { class: 'cover-copy' },
+        h('h1', { class: 'cover-name' }, 'Atlas'),
+        h('p', { class: 'cover-line' }, 'A field guide to eating, seeing, staying.'))),
+    h('div', { class: 'enter' },
+      h('div', { class: 'searchwrap quiet' },
+        h('div', { class: 'searchbar' }, icon('search'), input, clear),
+        h('div', { class: 'sugpanel', id: 'sugpanel', role: 'listbox', 'aria-label': 'Suggestions', hidden: true }),
+        h('div', { class: 'sugrow', id: 'suggest', hidden: true })),
+      h('div', { class: 'findrow' },
+        h('button', { class: 'findbtn', type: 'button', onclick: e => nearMe(e.currentTarget) }, icon('near'), 'Near me'),
+        h('button', { class: 'findbtn', type: 'button', onclick: () => openCityPicker() }, icon('go'), 'Pick a city'))),
     results,
+    daily,
     browse
   );
 
+  /* The day's pick ships in the next build; the code is here and off. */
+  if (DAILY_PICK_ENABLED) dailyPick().then(sec => { if (sec && daily.isConnected) daily.append(sec); }).catch(() => {});
   paintBrowse(browse);
   restoreScroll(screen);
   ensureSuggest();
@@ -924,14 +984,27 @@ function renderHome(prefill) {
   let timer = null;
   const kick = () => {
     clear.hidden = !input.value;
+    paintSugPanel(input.value);
     clearTimeout(timer);
     timer = setTimeout(() => runSearch(input.value, results, browse), 45);
   };
   input.addEventListener('input', kick);
+  /* He types rather than taps on a laptop: arrows and enter pick, escape puts
+     the list away. */
+  input.addEventListener('keydown', e => {
+    const items = state.sugItems || [];
+    if (!items.length || !panelOpen()) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); state.sugSel = Math.min(items.length - 1, state.sugSel + 1); markSug(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); state.sugSel = Math.max(0, state.sugSel - 1); markSug(); }
+    else if (e.key === 'Enter') {
+      const pick = items[state.sugSel];
+      if (pick) { e.preventDefault(); hideSugPanel(); go(pick.href); }
+    } else if (e.key === 'Escape') { e.preventDefault(); hideSugPanel(); }
+  });
   input.addEventListener('focus', () => { ensureSearchIndex(); ensureSuggest(); paintSuggest(); });
   /* A tap on a chip blurs the box first, so give the tap time to land before
      the row is put away. */
-  input.addEventListener('blur', () => setTimeout(paintSuggest, 180));
+  input.addEventListener('blur', () => { setTimeout(paintSuggest, 180); setTimeout(hideSugPanel, 180); });
   clear.addEventListener('click', () => { input.value = ''; kick(); input.focus(); });
 
   if (prefill) {
@@ -987,13 +1060,20 @@ function openCityPicker() {
   const input = h('input', { type: 'search', placeholder: 'City name', autocomplete: 'off', 'aria-label': 'Search cities' });
 
   const all = state.entries.slice().sort((a, b) => (b.rows || 0) - (a.rows || 0) || a.city.localeCompare(b.city));
-  const rowFor = e => h('a', {
-    class: 'pickerrow', href: `#/city/${e.slug}`,
-    'aria-label': `${e.city}${e.state ? ', ' + e.state : ''}, ${e.country} \u2014 ${num(e.rows)} places`,
-    onclick: () => closeSheet(true)
-  },
-    h('span', { class: 'pickername' }, e.city, e.state ? h('span', { class: 'city-state' }, e.state) : null),
-    h('span', { class: 'pickercountry' }, `${[e.state, e.country].filter(Boolean).join(', ')} · ${num(e.rows)}`));
+  /* Inside a group the heading has already said where these cities are, so the
+     row carries the name and the count alone. On its own, a row says where the
+     city is once, on the right, where it answers "do I know this place?". */
+  const rowFor = (e, inGroup) => {
+    const n = `${num(e.rows)} place${e.rows === 1 ? '' : 's'}`;
+    const where = inGroup ? n : `${[e.state, e.country].filter(Boolean).join(', ')} · ${n}`;
+    return h('a', {
+      class: 'pickerrow', href: `#/city/${e.slug}`,
+      'aria-label': `${e.city}${e.state ? ', ' + e.state : ''}, ${e.country} \u2014 ${n}`,
+      onclick: () => closeSheet(true)
+    },
+      h('span', { class: 'pickername' }, e.city),
+      h('span', { class: 'pickercountry' }, where));
+  };
 
   function paint() {
     const q = input.value.trim().toLowerCase();
@@ -1038,7 +1118,7 @@ function openCityPicker() {
       if (!rows.length) continue;
       const label = kind === 'country' ? grp.name : `${grp.name}${grp.country ? ' · ' + grp.country : ''}`;
       list.append(h('p', { class: 'pickergroup' }, `${label} · ${rows.length} ${rows.length === 1 ? 'city' : 'cities'}`));
-      rows.slice(0, 40).forEach(e => { seen.add(e.slug); list.append(rowFor(e)); });
+      rows.slice(0, 40).forEach(e => { seen.add(e.slug); list.append(rowFor(e, true)); });
     }
 
     /* 3. anything else that contains the query */
@@ -1084,14 +1164,12 @@ function cityCard(e) {
     h('div', { class: 'citycard-art' }, cityCover(e)),
     h('div', { class: 'citycard-body' },
       h('div', { class: 'citycard-name' }, e.city),
-      h('div', { class: 'citycard-meta' }, bits.join(' · ') || `${num(e.rows)} places`)));
+      h('div', { class: 'citycard-meta' }, e.country || '')));
 }
 
 function paintBrowse(browse) {
   browse.innerHTML = '';
-  browse.append(h('div', { class: 'railhead' },
-    h('h2', null, 'Browse'),
-    h('span', null, `${num(state.entries.length)} cities`)));
+  browse.append(h('div', { class: 'railhead' }, h('h2', null, 'Places')));
 
   /* Big cities first: a country's cities are ordered by how much is in them, so
      the section leads with the places people actually want, not with whatever
@@ -1156,7 +1234,7 @@ async function ensureSearchIndex() {
     state.search.data = [];
     state.search.error = e.message;
   }
-  if (state.search.q.length > 1) paintResults(state.search.q);
+  if (state.search.q.length > 1) { paintResults(state.search.q); paintSugPanel(state.search.q); }
 }
 
 /* ---------- suggestions ---------- */
@@ -1204,6 +1282,117 @@ function attrCandidates(q) {
     if (out.length >= 6) break;
   }
   return out;
+}
+
+/* ---------- suggestions as he types ----------
+   Everything here comes from the index already in memory: a keystroke never
+   waits on a request. Areas first, because an area is a place you can open,
+   then the places themselves, then cities. */
+
+function buildAreaIndex() {
+  if (state.search.areaIndex || !state.search.data) return;
+  const m = new Map();
+  for (const row of state.search.data) {
+    const area = String(row[1] || '').trim();
+    if (!area) continue;
+    const slug = citySlugOf(row);
+    const key = slug + '|' + area.toLowerCase();
+    if (!m.has(key)) {
+      m.set(key, { name: area, slug, city: state.search.names ? (state.search.names[row[8]] || slug) : slug, n: 0 });
+    }
+    m.get(key).n++;
+  }
+  state.search.areaIndex = [...m.values()];
+}
+
+function panelOpen() {
+  const p = $('#sugpanel');
+  return !!(p && !p.hidden);
+}
+
+function hideSugPanel() {
+  const p = $('#sugpanel');
+  if (p) { p.hidden = true; p.innerHTML = ''; }
+  state.sugItems = [];
+  state.sugSel = -1;
+}
+
+function markSug() {
+  const items = state.sugItems || [];
+  items.forEach((it, n) => {
+    if (!it.el) return;
+    it.el.dataset.sel = n === state.sugSel ? '1' : '0';
+    if (n === state.sugSel && it.el.scrollIntoView) it.el.scrollIntoView({ block: 'nearest' });
+  });
+}
+
+function paintSugPanel(raw) {
+  const panel = $('#sugpanel');
+  if (!panel) return;
+  const q = String(raw == null ? (state.search.q || '') : raw).trim().toLowerCase();
+  state.sugItems = [];
+  state.sugSel = -1;
+  if (q.length < 2 || !state.search.data || !state.search.data.length) { hideSugPanel(); return; }
+  buildAreaIndex();
+
+  /* A name he is part-way through typing should reach the city he is most
+     likely to mean, so the size of the city the area sits in breaks the tie
+     before the area's own size does. */
+  const cityRows = slug => (findEntry(slug) || {}).rows || 0;
+  const areas = (state.search.areaIndex || [])
+    .filter(x => areaScore(x.name, q) >= 40)
+    .sort((x, y) => areaScore(y.name, q) - areaScore(x.name, q) || cityRows(y.slug) - cityRows(x.slug) || y.n - x.n)
+    .slice(0, 3);
+  const cities = state.entries
+    .filter(e => cityScore(e.city, q) >= 40)
+    .sort((x, y) => (y.rows || 0) - (x.rows || 0))
+    .slice(0, 3);
+
+  const seen = new Set();
+  const places = [];
+  for (const row of state.search.data) {
+    if (cityScore(row[0], q) < 40) continue;
+    const slug = citySlugOf(row);
+    const sig = slug + '|' + row[0] + '|' + row[6];
+    if (seen.has(sig)) continue;
+    seen.add(sig);
+    places.push({ row, slug });
+    if (places.length >= 40) break;
+  }
+  places.sort((x, y) => (y.row[4] || 0) - (x.row[4] || 0) || (y.row[5] || 0) - (x.row[5] || 0));
+  const topPlaces = places.slice(0, 5);
+
+  if (!areas.length && !topPlaces.length && !cities.length) { hideSugPanel(); return; }
+
+  panel.innerHTML = '';
+  panel.hidden = false;
+  const addGroup = (title, rows) => {
+    if (!rows.length) return;
+    panel.append(h('p', { class: 'suggroup' }, title));
+    for (const r of rows) {
+      const el = h('a', { class: 'sugitem', href: r.href, role: 'option', 'aria-selected': 'false' },
+        h('span', { class: 'sugitem-label' }, r.label),
+        r.sub ? h('span', { class: 'sugitem-sub' }, r.sub) : null);
+      el.addEventListener('click', () => hideSugPanel());
+      panel.append(el);
+      state.sugItems.push({ href: r.href, el });
+    }
+  };
+  addGroup('Areas', areas.map(x => ({
+    label: x.name,
+    sub: [x.city, `${num(x.n)} place${x.n === 1 ? '' : 's'}`].filter(Boolean).join(' · '),
+    href: `#/area/${x.slug}/${encodeURIComponent(x.name)}`
+  })));
+  addGroup('Places', topPlaces.map(p => ({
+    label: p.row[0],
+    sub: [state.search.names ? (state.search.names[p.row[8]] || '') : '', kindMeta(p.row[3]).label].filter(Boolean).join(' · '),
+    href: (canonKind(p.row[3]) === 'hotel' ? `#/h/${p.slug}/` : `#/p/${p.slug}/`) + p.row[6]
+  })));
+  addGroup('Cities', cities.map(e => ({
+    label: e.city,
+    sub: [e.state, e.country].filter(Boolean).join(', '),
+    href: `#/city/${e.slug}`
+  })));
 }
 
 function paintSuggest() {
@@ -1285,6 +1474,11 @@ function runSearch(q, results, browse) {
   paintResults(state.search.q);
 }
 
+/* The neighbourhood a place sits in. The source hands us street addresses as
+   areas, so a clean field arrives separately; until it does, the raw one
+   stands in and nothing breaks. */
+function areaKey(r) { return String((r && (r.area_clean || r.area)) || '').trim(); }
+
 function citySlugOf(row) {
   return state.search.cities ? state.search.cities[row[2]] : row[2];
 }
@@ -1345,6 +1539,7 @@ function paintResults(q) {
   }
 
   const LIMIT = 60;
+  const hits = [];
   const groups = new Map();
   const addTo = (key, label, entry, item) => {
     if (!groups.has(key)) groups.set(key, { label, entry, items: [], seen: new Set() });
@@ -1368,12 +1563,15 @@ function paintResults(q) {
     const slug = citySlugOf(row);
     const entry = findEntry(slug) || { city: slug, slug };
     const key = entry.group === 'other' ? slug + '#' + cityName : slug;
-    addTo(key, entry.group === 'other' ? cityName || entry.city : entry.city, entry, {
-      idx: row[6] == null ? null : row[6],
-      kind: row[3],
-      row: {
-        name: row[0], area: row[1], kind: row[3], rating: row[4], review_count: row[5],
-        category: state.search.cats ? (state.search.cats[row[7]] || '') : ''
+    hits.push({
+      key, entry, label: entry.group === 'other' ? cityName || entry.city : entry.city,
+      item: {
+        idx: row[6] == null ? null : row[6],
+        kind: row[3],
+        row: {
+          name: row[0], area: row[1], kind: row[3], rating: row[4], review_count: row[5],
+          category: state.search.cats ? (state.search.cats[row[7]] || '') : ''
+        }
       }
     });
   }
@@ -1385,11 +1583,28 @@ function paintResults(q) {
       const r = list[j];
       const hay = [r.name, r.area, r.city].join(' ').toLowerCase();
       if (!hay.includes(needle)) continue;
-      addTo(slug, entry.city, entry, { idx: 'a' + j, kind: r.kind, row: r });
+      hits.push({ key: slug, entry, label: entry.city, item: { idx: 'a' + j, kind: r.kind, row: r } });
     }
   }
 
-  if (!groups.size) {
+  /* An area is a place you can walk into: a heading you can open, then the
+     places inside it. Typing a neighbourhood should never leave you with a
+     flat list of streets. */
+  const areas = new Map();
+  for (const hit of hits) {
+    const name = String(hit.item.row.area || '').trim();
+    if (!name || areaScore(name, needle) < 40) { addTo(hit.key, hit.label, hit.entry, hit.item); continue; }
+    const akey = hit.entry.slug + '|' + name.toLowerCase();
+    if (!areas.has(akey)) areas.set(akey, { name, entry: hit.entry, items: [], seen: new Set() });
+    const g = areas.get(akey);
+    const sig = [hit.item.row.name, hit.item.kind].join('|');
+    if (g.seen.has(sig)) continue;
+    g.seen.add(sig);
+    g.items.push(hit.item);
+  }
+  const areaList = [...areas.values()].sort((x, y) => y.items.length - x.items.length || x.name.localeCompare(y.name)).slice(0, 3);
+
+  if (!groups.size && !areaList.length) {
     const fallback = noResultSuggestion(q);
     wrap.append(h('div', { class: 'empty' },
       h('h2', null, 'Nothing for that'),
@@ -1406,11 +1621,28 @@ function paintResults(q) {
   }
 
   const list = [...groups.values()].sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
-  const total = list.reduce((n, g) => n + g.items.length, 0);
+  const total = list.reduce((n, g) => n + g.items.length, 0) + areaList.reduce((n, g) => n + g.items.length, 0);
 
   wrap.append(h('div', { class: 'results-head' },
-    h('h2', null, attr ? attr.label : 'Results'),
-    h('span', { class: 'n' }, `${num(total)} places${list.length > 1 ? ' in ' + num(list.length) + ' lists' : ''}`)));
+    h('h2', null, attr ? attr.label : areaList.length && !list.length ? 'Areas' : 'Results'),
+    h('span', { class: 'n' }, `${num(total)} places${list.length + areaList.length > 1 ? ' in ' + num(list.length + areaList.length) + ' lists' : ''}`)));
+
+  /* the area itself first, as a heading you can open */
+  for (const g of areaList) {
+    const href = `#/area/${g.entry.slug}/${encodeURIComponent(g.name)}`;
+    g.items.sort((x, y) => (y.row.rating || 0) - (x.row.rating || 0) || (y.row.review_count || 0) - (x.row.review_count || 0));
+    const sec = h('section', { class: 'resultarea' },
+      h('a', { class: 'resultarea-head', href },
+        h('span', { class: 'resultarea-name' }, g.name),
+        h('span', { class: 'resultarea-sub' }, [g.entry.city, g.entry.country, `${num(g.items.length)} place${g.items.length === 1 ? '' : 's'}`].filter(Boolean).join(' · ')),
+        icon('go')),
+      h('div', { class: 'cards' }, g.items.slice(0, 6).map(it => placeCard(g.entry, it.row, it.idx,
+        canonKind(it.kind) === 'hotel' ? { noLine: true, hotel: true } : { noLine: true }))));
+    if (g.items.length > 6) {
+      sec.append(h('a', { class: 'morelink', href }, `All ${num(g.items.length)} in ${g.name}`, icon('go')));
+    }
+    wrap.append(sec);
+  }
 
   let shown = 0;
   for (const g of list) {
@@ -1424,7 +1656,8 @@ function paintResults(q) {
       h('span', { class: 'resultcity-name' }, `${g.items.length} match${g.items.length === 1 ? '' : 'es'}`)));
     const cards = h('div', { class: 'cards' });
     for (const it of take) {
-      cards.append(placeCard(g.entry, it.row, it.idx, { kindLabel: kindMeta(it.kind).label }));
+      const isHotel = canonKind(it.kind) === 'hotel';
+      cards.append(placeCard(g.entry, it.row, it.idx, isHotel ? { hotel: true, noLine: false } : { kindLabel: kindMeta(it.kind).label }));
       shown++;
     }
     sec.append(cards);
@@ -1439,29 +1672,39 @@ function paintResults(q) {
 
 /* ---------- city ---------- */
 
-function cityHero(entry, all) {
-  /* Hotels have their own tab and their own count, so the header counts the
-     places in the guide and leaves stays out of it. */
-  const places = all.filter(r => canonKind(r.kind) !== 'hotel');
-  const areas = new Set(places.map(r => r.area).filter(Boolean)).size;
+/* A city opens on its own photograph, the way the home screen does. Where we
+   hold no cover, the page is still the city: a quiet typographic block, never
+   a grey rectangle and never another city's picture. */
+function cityHero(entry, all, area) {
+  const title = area || entry.city;
+  const sub = area
+    ? [entry.city, entry.country].filter(Boolean).join(', ')
+    : [entry.state && entry.state !== entry.city ? entry.state : '', entry.country].filter(Boolean).join(', ');
+  const back = h('a', { class: 'backbtn', href: area ? `#/city/${entry.slug}` : '#/' }, icon('back'), area ? entry.city : 'Cities');
+  const c = state.covers[entry.slug];
+
+  if (area || !c || !c.f) {
+    return h('section', { class: 'cityhero typeonly' },
+      back,
+      h('div', { class: 'citytype' },
+        h('h1', null, title),
+        sub ? h('p', { class: 'citytype-sub' }, sub) : null));
+  }
+
+  const who = (c.c || '').trim();
+  const lic = (c.l || '').trim();
   return h('section', { class: 'cityhero' },
     h('div', { class: 'cityart' }, cityCover(entry)),
-    h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+    back,
     h('div', { class: 'cityhero-in' },
-      h('p', { class: 'eyebrow' }, [entry.state, entry.country].filter(Boolean).join(', ')),
-      h('h1', null, entry.city),
-      h('p', { class: 'sub' }, `${num(places.length)} places${areas ? ' · ' + num(areas) + ' areas' : ''}`)),
-    (function () {
-      const c = state.covers[entry.slug];
-      if (!c || !c.f) return null;
-      const who = (c.c || '').trim();
-      const lic = (c.l || '').trim();
-      if (!who && !lic) return null;
-      return h('p', { class: 'cover-credit' }, [who ? 'Cover photo ' + who : 'Cover photo', lic].filter(Boolean).join(' · '));
-    })());
+      h('h1', null, title),
+      sub ? h('p', { class: 'cityhero-sub' }, sub) : null),
+    who || lic
+      ? h('p', { class: 'cover-credit' }, [who ? 'Cover photo ' + who : 'Cover photo', lic].filter(Boolean).join(' · '))
+      : null);
 }
 
-async function renderCity(slug, tab) {
+async function renderCity(slug, tab, area) {
   const entry = findEntry(slug);
   if (!entry) { go('#/'); return; }
   const token = ++routeToken;
@@ -1502,8 +1745,10 @@ async function renderCity(slug, tab) {
   const hotels = await loadHotels(entry.slug);
   if (token !== routeToken) return;
 
-  const all = allRows(entry);
+  let all = allRows(entry);
   for (let j = 0; j < hotels.length; j++) { hotels[j]._i = 'h' + j; all.push(hotels[j]); }
+  /* An area is the same screen with the list narrowed to one neighbourhood. */
+  if (area) all = all.filter(r => areaKey(r).toLowerCase() === area.toLowerCase());
   const kinds = cityKinds(all);
   const countOf = kind => all.filter(r => canonKind(r.kind) === kind).length;
   let kind = tabToKind(tab);
@@ -1515,14 +1760,18 @@ async function renderCity(slug, tab) {
   state.lastTab = activeTab;
 
   view.innerHTML = '';
-  view.append(cityHero(entry, all));
+  view.append(cityHero(entry, all, area));
+  if (area) view.append(h('p', { class: 'areanote' }, 'Some places in this area are not listed here yet.'));
 
   const tabs = h('div', { class: 'tabs', role: 'tablist' });
   for (const k of kinds) {
     const m = kindMeta(k);
     tabs.append(h('button', {
       class: 'tab', role: 'tab', type: 'button', 'aria-selected': String(k === kind),
-      onclick: () => { resetCategoriesFor(m.tab); go(`#/city/${entry.slug}/${m.tab}`); }
+      onclick: () => {
+        resetCategoriesFor(m.tab);
+        go(area ? `#/area/${entry.slug}/${encodeURIComponent(area)}/${m.tab}` : `#/city/${entry.slug}/${m.tab}`);
+      }
     }, m.label, h('span', { class: 'tab-n' }, num(countOf(k)))));
   }
 
@@ -1544,7 +1793,26 @@ async function renderCity(slug, tab) {
   const bar = h('div', { class: 'filterbar' }, chip, vegToggle, reset, match);
   const list = h('div', { id: 'list' });
 
-  view.append(h('div', { class: 'stickybar' }, tabs, bar), list);
+  /* The neighbourhoods, as a way in rather than a label: ordered by how much
+     is in each, one tap to that area's own page. */
+  const rail = h('div', { class: 'arearail' });
+  (function () {
+    if (area) return;
+    const counts = new Map();
+    for (const r of all) {
+      const k = areaKey(r);
+      if (!k) continue;
+      counts.set(k, (counts.get(k) || 0) + 1);
+    }
+    const areas = [...counts.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])).slice(0, 24);
+    if (areas.length < 3) return;
+    for (const [name, n] of areas) {
+      rail.append(h('a', { class: 'areachip', href: `#/area/${entry.slug}/${encodeURIComponent(name)}` },
+        h('span', null, name), h('span', { class: 'areachip-n' }, num(n))));
+    }
+  })();
+
+  view.append(h('div', { class: 'stickybar' }, tabs, bar), rail, list);
 
   function paint() {
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
@@ -1558,7 +1826,7 @@ async function renderCity(slug, tab) {
       vegToggle.setAttribute('aria-pressed', String(state.filters.vegOnly));
     }
     match.textContent = shown.length === tabRows.length
-      ? `${num(tabRows.length)} ${kindMeta(kind).count}`
+      ? ''
       : `${num(shown.length)} of ${num(tabRows.length)}`;
     list.innerHTML = '';
 
@@ -1591,7 +1859,7 @@ async function renderCity(slug, tab) {
       }
       const cards = h('div', { class: kind === 'hotel' ? 'cards hotelcards' : 'cards' });
       for (const r of g.list) {
-        cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, {}));
+        cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, area ? { noLine: true } : {}));
       }
       box.append(cards);
       list.append(box);
@@ -1637,13 +1905,28 @@ function cityScore(city, q) {
   return 0;
 }
 
+/* An area matches the way a city does: the query has to start a word. */
+function areaScore(name, q) {
+  const n = String(name || '').toLowerCase().trim();
+  const s = String(q || '').toLowerCase().trim();
+  if (!s || !n) return 0;
+  if (n === s) return 100;
+  if (n.startsWith(s)) return 80;
+  const at = n.indexOf(s);
+  if (at > 0 && /[\s\-(,]/.test(n.charAt(at - 1))) return 60;
+  return 0;
+}
+
 function groupScore(name, q) {
   const n = String(name || '').toLowerCase().trim();
   const s = String(q || '').toLowerCase().trim();
   if (!s || !n) return 0;
   if (n === s) return 100;
   if (n.startsWith(s)) return 70;
-  return n.includes(s) ? 20 : 0;
+  /* "old" is not a way to find Moldova: a match has to start a word. */
+  const at = n.indexOf(s);
+  if (at > 0 && /[\s\-(,]/.test(n.charAt(at - 1))) return 40;
+  return 0;
 }
 
 /* every state, region and country in the index, with the cities we hold */
@@ -1769,7 +2052,7 @@ const COMPARE_BY_COUNTRY = {
   India: ['booking', 'mmt', 'agoda', 'google'],
   europe: ['booking', 'agoda', 'expedia', 'hotels'],
   north_america: ['booking', 'expedia', 'hotels', 'kayak'],
-  asia_pacific: ['booking', 'agoda', 'trip', 'expedia']
+  asia_pacific: ['booking', 'agoda', 'expedia', 'hotels', 'kayak', 'trip', 'google']
 };
 const EUROPE = new Set(['United Kingdom', 'Ireland', 'France', 'Germany', 'Italy', 'Spain', 'Portugal', 'Netherlands', 'Belgium', 'Austria', 'Switzerland', 'Greece', 'Turkey', 'Sweden', 'Norway', 'Denmark', 'Finland', 'Poland', 'Czechia', 'Czech Republic', 'Hungary', 'Croatia', 'Iceland']);
 const NORTH_AMERICA = new Set(['United States', 'Canada', 'Mexico']);
@@ -1784,6 +2067,20 @@ function compareAppsFor(country) {
 }
 const APP_LABEL = { booking: 'Booking.com', mmt: 'MakeMyTrip', agoda: 'Agoda', google: 'Google Hotels',
                     expedia: 'Expedia', hotels: 'Hotels.com', kayak: 'Kayak', trip: 'Trip.com' };
+
+/* The data writes some of these keys with a suffix and some without, so both
+   spellings mean the same site and either one is enough to show the row. */
+const CMP_ALIAS = {
+  booking: ['booking'], mmt: ['mmt'], agoda: ['agoda'], expedia: ['expedia'],
+  hotels: ['hotels', 'hotels_com'], kayak: ['kayak'], trip: ['trip', 'trip_com'],
+  google: ['google', 'google_hotels']
+};
+function cmpEntry(cmp, app) {
+  for (const k of (CMP_ALIAS[app] || [app])) {
+    if (cmp[k]) return { href: cmp[k], price: cmp[k + '_price'] || '', read: cmp[k + '_read'] || '' };
+  }
+  return null;
+}
 
 const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 
@@ -1814,6 +2111,16 @@ function compareRows(row, entry, stay) {
         anchor: true
       });
     } else if (app === 'google') {
+      /* A link we read from the row wins; the generated one is only a stand-in
+         for a hotel we hold no link for. Either way it renders once. */
+      const g = cmpEntry(cmp, 'google');
+      if (g) {
+        out.push({
+          app: APP_LABEL.google, href: g.href, price: g.price,
+          note: g.price ? 'read ' + g.read : 'no price read yet \u00b7 opens the app'
+        });
+        continue;
+      }
       if (!stay) continue;
       const nm = row.name || '';
       const q = encodeURIComponent(nm.toLowerCase().includes((entry.city || '').toLowerCase()) ? nm : `${nm} ${entry.city}`);
@@ -1822,12 +2129,14 @@ function compareRows(row, entry, stay) {
         href: `https://www.google.com/travel/search?q=${q}&checkin=${stay.in}&checkout=${stay.out}&adults=2&hl=en&gl=in`,
         price: '', note: 'no price shown \u00b7 opens the app'
       });
-    } else if (cmp[app]) {
+    } else {
+      const e = cmpEntry(cmp, app);
+      if (!e) continue;
       out.push({
         app: APP_LABEL[app] || app,
-        href: cmp[app],
-        price: cmp[app + '_price'] || '',
-        note: cmp[app + '_price'] ? 'read ' + (cmp[app + '_read'] || '') : 'no price read yet \u00b7 opens the app'
+        href: e.href,
+        price: e.price,
+        note: e.price ? 'read ' + e.read : 'no price read yet \u00b7 opens the app'
       });
     }
   }
@@ -1856,18 +2165,13 @@ function compareBlock(rows) {
 /* No photo is not a hole in the page: the city's own cover sits behind the
    place's name, quietly, so the page still reads as finished. */
 function noPhotoArt(row, entry, compact) {
-  /* The city's picture standing in for a place we hold no photo of is
-     decoration: nothing to tap, nothing to open, nothing counted. */
-  const c = state.covers && state.covers[entry.slug];
-  const box = h('div', { class: 'nophoto' + (compact ? ' compact' : ''), 'aria-hidden': 'true' });
-  if (c && c.f) {
-    box.append(h('img', { class: 'nophoto-bg', src: c.f, alt: '', loading: 'lazy', decoding: 'async' }));
-    box.append(h('div', { class: 'nophoto-scrim' }));
-  }
-  box.append(h('div', { class: 'nophoto-copy' },
-    h('span', { class: 'nophoto-name' }, row.name || ''),
-    h('span', { class: 'nophoto-area' }, [row.area, entry.city].filter(Boolean).join(' \u00b7 '))));
-  return box;
+  /* No photograph is no photograph. The city's cover belongs to the city page
+     and standing it in here would pass it off as this place's picture, so the
+     place gets its own name set quietly instead. */
+  return h('div', { class: 'nophoto' + (compact ? ' compact' : '') },
+    h('div', { class: 'nophoto-copy' },
+      h('h1', { class: 'nophoto-name' }, row.name || ''),
+      h('span', { class: 'nophoto-area' }, [areaKey(row), entry.city].filter(Boolean).join(' \u00b7 '))));
 }
 
 
@@ -1943,18 +2247,33 @@ function menuFor(row) {
 }
 
 function menuBlock(row) {
-  const items = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
+  const raw = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
+  const link = (row.menu_link || '').trim();
   const box = h('div', { class: 'menu' }, h('p', { class: 'menu-head' }, 'Menu'));
-  if (items.length) {
-    const list = h('div', { class: 'menulist' });
-    items.slice(0, 40).forEach(m => {
-      list.append(h('div', { class: 'menuitem' },
-        h('span', { class: 'menudish' }, m.item),
-        h('span', { class: 'menudots' }),
-        h('span', { class: 'menuprice' }, m.price ? priceText(String(m.price)) : '')));
-    });
+
+  if (raw.length) {
+    const cur = row.menu_currency || 'INR';
+    const anyPrice = raw.some(m => typeof m.price === 'number' && m.price > 0);
+    /* sections keep the menu's own shape; entries without one come first */
+    const order = [];
+    const bySection = new Map();
+    for (const m of raw) {
+      const sec = (m.section || '').trim();
+      if (!bySection.has(sec)) { bySection.set(sec, []); order.push(sec); }
+      bySection.get(sec).push(m);
+    }
+    const list = h('div', { class: 'menulist' + (anyPrice ? '' : ' noprice') });
+    for (const sec of order) {
+      if (sec) list.append(h('p', { class: 'menusec' }, sec));
+      for (const m of bySection.get(sec).slice(0, 60)) {
+        const note = (m.note || '').trim();
+        list.append(h('div', { class: 'menuitem' },
+          h('span', { class: 'menudish' }, m.item, note ? h('span', { class: 'menunote' }, ' ' + note) : null),
+          h('span', { class: 'menudots' }),
+          h('span', { class: 'menuprice' }, anyPrice && typeof m.price === 'number' && m.price > 0 ? money(m.price, cur) : '')));
+      }
+    }
     box.append(list);
-    const link = (row.menu_link || '').trim();
     if (link) {
       box.append(h('a', { class: 'compare-row', href: link, target: '_blank', rel: 'noopener noreferrer' },
         h('span', { class: 'cr-app' }, 'See the full menu'),
@@ -1962,8 +2281,10 @@ function menuBlock(row) {
         h('span', { class: 'cr-note' }, 'leaves the app'),
         h('span', { class: 'cr-go' }, icon('out'))));
     }
+    if (row.menu_checked) box.append(h('p', { class: 'menuchecked' }, `Menu read ${niceDate(row.menu_checked)}`));
     return box;
   }
+
   /* no dishes: one clear way to the menu where it lives */
   const m = menuFor(row);
   if (m) {
@@ -2136,9 +2457,9 @@ async function renderPlace(slug, rawIdx) {
   const veg = vegState(row);
   const meta = [];
   if (row.category) meta.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
-  if (row.area) { meta.push(h('span', { class: 'sep' }, '·')); meta.push(h('span', null, row.area)); }
-  meta.push(h('span', { class: 'sep' }, '·'));
-  meta.push(h('span', null, entry.city));
+  const hood = areaKey(row);
+  if (hood) { meta.push(h('span', { class: 'sep' }, '·')); meta.push(h('span', null, hood)); }
+  else { meta.push(h('span', { class: 'sep' }, '·')); meta.push(h('span', null, entry.city)); }
   if (veg === 'veg') meta.push(h('span', { class: 'vegdot' }, 'Veg'));
 
   const saveBtn = h('button', {
@@ -2203,7 +2524,7 @@ async function renderPlace(slug, rawIdx) {
   const metaNoPhoto = [];
   if (row.category) metaNoPhoto.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
   metaNoPhoto.push(h('span', { class: 'sep' }, '·'));
-  metaNoPhoto.push(h('span', null, entry.city));
+  metaNoPhoto.push(h('span', null, areaKey(row) || entry.city));
   if (veg === 'veg') metaNoPhoto.push(h('span', { class: 'vegdot' }, 'Veg'));
 
   view.innerHTML = '';
@@ -2223,7 +2544,9 @@ async function renderPlace(slug, rawIdx) {
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
           row.review_count != null
-            ? h('span', { class: 'of' }, row.rating_source ? `${num(row.review_count)} ratings on ${proper(row.rating_source)}` : `${num(row.review_count)} reviews`)
+            ? h('span', { class: 'of' }, reviewSource(row)
+                ? `${num(row.review_count)} ratings on ${reviewSource(row)}`
+                : `${num(row.review_count)} ratings`)
             : null,
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
@@ -2232,6 +2555,14 @@ async function renderPlace(slug, rawIdx) {
         facts,
         isEat ? menuBlock(row) : null,
         h('p', { class: 'detail-note' }, 'A guide, not a booking. Worth a call before you go.'))));
+}
+
+/* Where a score came from is the guest's business only when it is somebody
+   else's number: the guide's own source never appears. */
+function reviewSource(row) {
+  const s = proper(row.rating_source);
+  if (!s) return '';
+  return /^(district|zomato|swiggy)$/i.test(s) ? '' : s;
 }
 
 /* BY and BY-SA images must name the photographer; public domain ones need nothing. */
