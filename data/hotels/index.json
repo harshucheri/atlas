@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 141,
- "rows": 1215,
+ "cities": 139,
+ "rows": 1168,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -117,13 +117,14 @@
    "state": "Belgrade",
    "country": "Serbia",
    "file": "belgrade.json",
-   "rows": 18,
+   "rows": 16,
    "kind": "hotel",
-   "areas": 7,
+   "areas": 6,
    "depth": "quick",
    "wide_pass": true,
    "region": "Belgrade",
-   "bar": "Booking 9.0+ (200+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Bengaluru",
@@ -264,13 +265,13 @@
    "state": "Crete",
    "country": "Greece",
    "file": "chania.json",
-   "rows": 8,
+   "rows": 6,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 3,
    "depth": "full",
    "region": "Crete",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared."
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Chennai",
@@ -320,13 +321,13 @@
    "state": "Ionian Islands",
    "country": "Greece",
    "file": "corfu.json",
-   "rows": 8,
+   "rows": 4,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 2,
    "depth": "full",
    "region": "Ionian Islands",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared."
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
   },
   {
    "city": "Delhi",
@@ -389,13 +390,14 @@
    "state": "Scotland",
    "country": "United Kingdom",
    "file": "edinburgh.json",
-   "rows": 14,
+   "rows": 12,
    "kind": "hotel",
-   "areas": 6,
+   "areas": 5,
    "depth": "quick",
    "patched": true,
    "region": "Scotland",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Faridabad",
@@ -570,10 +572,12 @@
    "state": "Crete",
    "country": "Greece",
    "file": "heraklion.json",
-   "rows": 14,
+   "rows": 11,
    "kind": "hotel",
-   "areas": 3,
-   "depth": "full"
+   "areas": 4,
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 3 rows out, 0 in."
   },
   {
    "city": "Hyderabad",
@@ -870,13 +874,13 @@
    "state": "South Aegean",
    "country": "Greece",
    "file": "mykonos.json",
-   "rows": 14,
+   "rows": 11,
    "kind": "hotel",
-   "areas": 7,
+   "areas": 6,
    "depth": "full",
    "region": "South Aegean",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared."
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 3 rows out, 0 in."
   },
   {
    "city": "Mysuru",
@@ -1001,11 +1005,13 @@
    "state": "Balearic Islands",
    "country": "Spain",
    "file": "palma-de-mallorca.json",
-   "rows": 18,
+   "rows": 10,
    "kind": "hotel",
-   "areas": 2,
+   "areas": 4,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 8 rows out, 0 in."
   },
   {
    "city": "Paris",
@@ -1070,13 +1076,13 @@
    "state": "South Aegean",
    "country": "Greece",
    "file": "rhodes.json",
-   "rows": 5,
+   "rows": 3,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 3,
    "depth": "full",
    "region": "South Aegean",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared."
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Rishikesh",
@@ -1126,13 +1132,13 @@
    "state": "South Aegean",
    "country": "Greece",
    "file": "santorini.json",
-   "rows": 14,
+   "rows": 7,
    "kind": "hotel",
-   "areas": 8,
+   "areas": 4,
    "depth": "full",
    "region": "South Aegean",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared."
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 7 rows out, 0 in."
   },
   {
    "city": "Seville",
@@ -1390,25 +1396,27 @@
    "state": "Ionian Islands",
    "country": "Greece",
    "file": "zakynthos.json",
-   "rows": 6,
+   "rows": 4,
    "kind": "hotel",
-   "areas": 3,
+   "areas": 2,
    "depth": "full",
    "region": "Ionian Islands",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared. Rows priced on 29 Jun 2027 had no rate on 15 Jun."
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Zurich",
    "state": "Zurich",
    "country": "Switzerland",
    "file": "zurich.json",
-   "rows": 8,
+   "rows": 13,
    "kind": "hotel",
-   "areas": 5,
+   "areas": 9,
    "depth": "quick",
    "wide_pass": true,
-   "patched": true
+   "patched": true,
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 0 rows out, 5 in."
   },
   {
    "city": "Funchal",
@@ -1482,26 +1490,12 @@
    "region": "South Aegean",
    "country": "Greece",
    "file": "naxos.json",
-   "rows": 8,
-   "kind": "hotel",
-   "areas": 4,
-   "depth": "full",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Each row records which line it cleared in bar_cleared."
-  },
-  {
-   "city": "Milos",
-   "state": "South Aegean",
-   "region": "South Aegean",
-   "country": "Greece",
-   "file": "milos.json",
-   "rows": 5,
+   "rows": 4,
    "kind": "hotel",
    "areas": 3,
-   "depth": "quick",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "reason": "One Milos property has 500+ reviews: Liogerma at 9.0 with 1,235, and it has no bookable rate on the date read. The next highest is Hotel Delfini at 9.2 with 467, then Santa Maria Village 9.3/338 and Glaronissia 9.4/357.",
-   "note": "Re-cut after the floor moved; the earlier zero-row entry was the 500-review floor, not an absence of hotels."
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
   },
   {
    "city": "Rethymno",
@@ -1509,11 +1503,12 @@
    "region": "Crete",
    "country": "Greece",
    "file": "rethymno.json",
-   "rows": 4,
+   "rows": 2,
    "kind": "hotel",
    "areas": 2,
    "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Nafplio",
@@ -1545,11 +1540,12 @@
    "region": "Attica",
    "country": "Greece",
    "file": "hydra.json",
-   "rows": 2,
+   "rows": 1,
    "kind": "hotel",
    "areas": 1,
    "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
    "city": "Patras",
@@ -1557,11 +1553,12 @@
    "region": "Western Greece",
    "country": "Greece",
    "file": "patras.json",
-   "rows": 4,
+   "rows": 3,
    "kind": "hotel",
    "areas": 1,
    "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
    "city": "Kalambaka",
@@ -1569,11 +1566,12 @@
    "region": "Thessaly",
    "country": "Greece",
    "file": "kalambaka.json",
-   "rows": 5,
+   "rows": 4,
    "kind": "hotel",
    "areas": 2,
    "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
    "city": "Delphi",
@@ -1587,19 +1585,6 @@
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
    "built_from": "Known property list. Booking has no city page for Delphi under any slug (delphi, delphoi, delfi, delfoi, delphi-greece all fall back to an all-Greece list), so this city was assembled by reading named Delphi properties directly rather than from the site ranking. It may miss places."
-  },
-  {
-   "city": "Paros",
-   "state": "South Aegean",
-   "region": "South Aegean",
-   "country": "Greece",
-   "file": "paros.json",
-   "rows": 3,
-   "kind": "hotel",
-   "areas": 3,
-   "depth": "quick",
-   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
-   "note": "Re-cut after the floor moved; the earlier zero-row entry was the 500-review floor, not an absence of hotels."
   }
  ],
  "skipped_overlap": [
