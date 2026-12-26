@@ -127,11 +127,7 @@ svg.ic.fill { fill: currentColor; stroke: none; }
 .navplus:active { transform: scale(.94); }
 
 /* the build stamp: small, quiet, and the quickest way to tell which shell is running */
-.build {
-  text-align: center; padding: 22px 0 26px;
-  font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase;
-  color: var(--ink3); opacity: .65; font-variant-numeric: tabular-nums;
-}
+.build { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
 
 /* ---------- shell ---------- */
 
@@ -731,3 +727,8 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 
 /* a thumbnail that failed to load keeps its space, quietly */
 .place-thumb.none { display: block; width: 54px; height: 54px; border-radius: 10px; background: var(--field); flex: 0 0 auto; }
+
+/* the closing line rests at the foot of the page instead of floating mid-air */
+.detail { display: flex; flex-direction: column; min-height: calc(100dvh - 62px); }
+.detail-body { flex: 1 1 auto; display: flex; flex-direction: column; }
+.detail-body > .detail-note { margin-top: auto; padding-top: 26px; padding-bottom: 30px; }

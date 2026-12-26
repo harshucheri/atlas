@@ -738,6 +738,25 @@ function thumbWithFallback(url, alt) {
   return img;
 }
 
+
+/* Name the place a link goes to, the way the hotel page names Booking.com. */
+function linkLabel(url) {
+  const u = (url || '').trim();
+  if (!u) return 'Open';
+  let host = '';
+  try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'Open'; }
+  if (/google\./.test(host) && /\/maps/.test(u)) return 'Open in Google Maps';
+  if (/district\./.test(host)) return 'Open on District';
+  if (/zomato\./.test(host)) return 'Open on Zomato';
+  if (/swiggy\./.test(host)) return 'Open on Swiggy';
+  if (/booking\./.test(host)) return 'Open on Booking.com';
+  if (/tripadvisor\./.test(host)) return 'Open on Tripadvisor';
+  if (/opentable\./.test(host)) return 'Open on OpenTable';
+  if (/thefork\./.test(host)) return 'Open on TheFork';
+  const bare = host.split('.').slice(-2).join('.');
+  return bare.replace(/\.(com|in|org|net|co\.uk|ae|sg|th|id)$/, '').replace(/^./, c => c.toUpperCase()) || 'Open';
+}
+
 function placeCard(entry, row, i, opts) {
   opts = opts || {};
   const bits = [];
@@ -1888,8 +1907,9 @@ async function renderPlace(slug, rawIdx) {
 
   const shareBtn = h('button', { class: 'act', type: 'button', onclick: () => sharePlace(entry, row, i) }, icon('share'), 'Share');
   const mapsBtn = h('a', { class: 'act', href: mapsURL(entry, row), target: '_blank', rel: 'noopener noreferrer' }, icon('pin'), 'Maps');
+  const siteLabel = linkLabel(row.link);
   const siteBtn = (row.link || '').trim()
-    ? h('a', { class: 'act', href: row.link.trim(), target: '_blank', rel: 'noopener noreferrer' }, icon('out'), 'Their page')
+    ? h('a', { class: 'act', href: row.link.trim(), target: '_blank', rel: 'noopener noreferrer' }, icon('out'), siteLabel)
     : null;
 
   const actions = h('div', { class: 'actions' }, saveBtn, shareBtn, mapsBtn, siteBtn);
@@ -1957,10 +1977,8 @@ async function renderPlace(slug, rawIdx) {
         shots && shots.length > 1 ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
         usefulDesc(row) ? h('p', { class: 'desc', 'data-price': usefulDesc(row) }, priceText(usefulDesc(row))) : null,
         facts,
-        isEat ? menuBlock(row) : null,
-        h('p', { class: 'detail-note' },
-          row.last_checked ? `Rating and review count checked ${niceDate(row.last_checked)}. ` : '',
-          'This is a guide, not a booking. Check the venue before you go.'))));
+        isEat && menuFor(row) ? menuBlock(row) : null,
+        h('p', { class: 'detail-note' }, 'A guide, not a booking. Worth a call before you go.'))));
 }
 
 /* BY and BY-SA images must name the photographer; public domain ones need nothing. */
@@ -1992,13 +2010,20 @@ function niceDate(s) {
 function usefulDesc(row) {
   const d = (row.description || '').trim();
   if (!d) return '';
-  const low = d.toLowerCase();
-  const cat = (row.category || '').toLowerCase().trim();
-  if (cat && low === cat) return '';
-  if (cat && row.area && low === `${cat} in ${row.area.toLowerCase()}`) return '';
-  if (cat && low === `${cat} in ${row.city.toLowerCase()}`) return '';
-  if (cat && low === `${cat}s with ${cat}s`) return '';
-  return d;
+  /* Drop anything that only restates the heading, the area or the price. What
+     is left has to carry at least a few words we do not already show. */
+  const stripped = d
+    .replace(/(?:from\s*)?[\u20b9$\u20ac\u00a3]\s?[\d,]+(?:\.\d+)?/g, ' ')
+    .replace(/\b(?:for two|for one|a night|per night|approx|from)\b/gi, ' ')
+    .replace(/[^A-Za-z ]+/g, ' ');
+  const known = new Set(
+    `${row.name || ''} ${row.category || ''} ${row.area || ''} ${row.city || ''} cafe restaurant bar hotel`
+      .toLowerCase().split(/\s+/).filter(Boolean)
+  );
+  const fresh = stripped.split(/\s+/)
+    .map(w => w.toLowerCase())
+    .filter(w => w.length > 2 && !known.has(w));
+  return fresh.length >= 3 ? d : '';
 }
 
 function ratingWord(r) {
