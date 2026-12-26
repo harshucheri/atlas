@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 48,
- "rows": 397,
+ "cities": 49,
+ "rows": 407,
  "index": [
   {
    "city": "Delhi",
@@ -467,6 +467,20 @@
    "kind": "hotel",
    "areas": 4,
    "depth": "full"
+  },
+  {
+   "city": "Lisbon",
+   "state": "Lisbon",
+   "country": "Portugal",
+   "file": "lisbon.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full"
   }
+ ],
+ "skipped_overlap": [
+  "Bali (shipped by the India slice, 56 rows)",
+  "Barcelona (shipped by another world slice, 10 rows)"
  ]
 }
