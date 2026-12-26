@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '125';
+const GEO_V = '126';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -1519,7 +1519,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=125', srcset: './hero-sm.jpg?v=125 700w, ./hero.jpg?v=125 1000w', sizes: '100vw',
+    src: './hero.jpg?v=126', srcset: './hero-sm.jpg?v=126 700w, ./hero.jpg?v=126 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -4484,6 +4484,7 @@ async function boot() {
    the page compares the stamp it is running with the one the host serves and
    drops the old worker and its caches itself. */
 const REL_KEY = 'gp.reload.v1';
+const CTRL_KEY = 'gp.ctrl.v1';
 const BUILD_STAMP = (($('#build') || {}).textContent || '').trim();
 
 function servedStamp() {
@@ -4529,6 +4530,21 @@ const stampDigits = v => String(v || '').replace(/[^0-9]/g, '');
 
 function checkBuild() {
   if (!BUILD_STAMP) return;
+  /* The worker in control carries the build in its own URL. If the worker
+     holding this page is from another build it goes now, before anything else
+     is asked of it: unregister, clear every cache, reload once. This needs no
+     cooperation from the old worker, which is the point. */
+  const digits = String(BUILD_STAMP).replace(/[^0-9]/g, '');
+  const ctrl = navigator.serviceWorker && navigator.serviceWorker.controller;
+  if (ctrl && digits && String(ctrl.scriptURL || '').indexOf('?v=' + digits) < 0) {
+    let seen = '';
+    try { seen = sessionStorage.getItem(CTRL_KEY) || ''; } catch (e) {}
+    if (seen !== digits) {
+      try { sessionStorage.setItem(CTRL_KEY, digits); } catch (e) {}
+      dropOldWorker().then(() => location.reload()).catch(() => {});
+      return;
+    }
+  }
   const stage = () => { try { return Number(sessionStorage.getItem(REL_KEY) || 0) || 0; } catch (e) { return 0; } };
   const bump = () => { try { sessionStorage.setItem(REL_KEY, String(stage() + 1)); } catch (e) {} };
   const clearIt = () => {
@@ -4574,7 +4590,13 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   /* Registered at once, not on load, and past the HTTP cache for its own
      script: a phone coming back to the app should learn about a new build
      before it settles on the old one. */
-  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+  /* The worker's own URL carries the build number. A browser holding the old
+     worker script in its HTTP cache is therefore asked for a URL it has never
+     seen, which it has to fetch, and that is the only way to be sure a phone
+     that is already running tonight's build picks up the next one. Same scope,
+     so it replaces the old worker rather than sitting beside it. */
+  const SW_URL = './sw.js?v=' + (String(BUILD_STAMP).replace(/[^0-9]/g, '') || '1');
+  navigator.serviceWorker.register(SW_URL, { updateViaCache: 'none' })
     .then(reg => { if (reg && reg.update) reg.update().catch(() => {}); })
     .catch(() => {});
   checkBuild();

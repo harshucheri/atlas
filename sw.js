@@ -1,17 +1,17 @@
-const VERSION = 'gp-v125';
+const VERSION = 'gp-v126';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=125',
-  './app.js?v=125',
+  './styles.css?v=126',
+  './app.js?v=126',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
-  './hero.jpg?v=125',
-  './hero-sm.jpg?v=125'
+  './hero.jpg?v=126',
+  './hero-sm.jpg?v=126'
 ];
 
 self.addEventListener('message', event => {
@@ -65,7 +65,12 @@ self.addEventListener('fetch', event => {
     || url.pathname.endsWith('/index.html');
   if (isShell) {
     event.respondWith(
-      fetch(req).then(res => {
+      /* cache: no-store as well as network-first. A plain fetch inside a worker
+         can be answered from the browser's own HTTP cache, which is how a
+         deploy can sit on the host and never arrive: the page looks fetched
+         fresh while it is a copy saved ten minutes earlier. Offline is the only
+         case that gets the saved shell. */
+      fetch(req, { cache: 'no-store' }).then(res => {
         if (res && res.ok) caches.open(VERSION).then(cache => cache.put(req, res.clone())).catch(() => null);
         return res;
       }).catch(() => caches.match(req)
