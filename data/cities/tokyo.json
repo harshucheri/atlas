@@ -481,7 +481,79 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Tokyo",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Tsukishima Monja Tamatoya Shimokitazawa",
@@ -713,7 +785,51 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Tokyo",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "GYUKATSU Kyoto Katsugyu DiverCity Tokyo Plaza",
@@ -777,7 +893,51 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Tokyo",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Yellow 下北沢",
@@ -793,12 +953,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-10pm; Tue 11am-10pm; Wed 11am-10pm; Thu 11am-10pm; Fri 11am-10pm; Sat 11am-10pm; Sun 11am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Yellow+%E4%B8%8B%E5%8C%97%E6%B2%A2&query_place_id=ChIJb_ZhcgDzGGAROh6fSHq4Y00",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Tokyo Omakase Sushi Wagyu (Halal) Shinjuku Restaurant 新宿寿司和牛餐厅",
@@ -1213,12 +1418,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-11pm; Tue 11am-11pm; Wed 11am-11pm; Thu 11am-11pm; Fri 11am-11pm; Sat 11am-10pm; Sun 11am-9:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Uogashi+Nihon-Ichi&query_place_id=ChIJ5-LVSdGMGGARO2nfNb18X8c",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Seafood bar Ermitage Yoyogi branch",
@@ -1360,12 +1610,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5pm-9:30pm; Tue 5pm-9:30pm; Wed 5pm-9:30pm; Thu 5pm-9:30pm; Fri 5pm-9:30pm; Sat 5pm-9:30pm; Sun 5pm-9:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Kaikaya+by+the+Sea&query_place_id=ChIJ33l4hlWLGGARDOCI8LI6JqY",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "sun": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Imagawa shokudo nishishinjuku-ten",
@@ -1661,7 +1956,31 @@
   "last_checked": "2026-12-26",
   "description": "Cafe in -chōme-16-11 Tomigaya.",
   "state": "Tokyo",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  }
  },
  {
   "name": "Flapjack's Breakfast and Lunch",
@@ -1740,12 +2059,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-8pm; Tue 11am-8pm; Wed 11am-8pm; Thu 11am-8pm; Fri 11am-8pm; Sat 11am-8pm; Sun 11am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Vegan+Bistro+Jangara&query_place_id=ChIJaWQvzaiNGGARhBHfiQXyKWs",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in シャンゼール原宿２.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Musashino Mori Diner Shinjuku Central Park",
@@ -1845,12 +2209,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5pm-11:30pm; Tue 5pm-11:30pm; Wed 5pm-11:30pm; Thu 5pm-11:30pm; Fri 5pm-11:30pm; Sat 5pm-11:30pm; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Andy%27s+Shin+Hinomoto&query_place_id=ChIJnwbl7e-LGGARLR7Qgyt-c4k",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in -chōme-4-4 Yūrakuchō.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": ""
  },
  {
   "name": "VEGAN GYOZA",
@@ -1866,12 +2270,47 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed 12pm-9pm; Thu 12pm-9pm; Fri 12pm-9pm; Sat 12pm-9pm; Sun 12pm-9pm",
   "link": "https://www.google.com/maps/search/?api=1&query=VEGAN+GYOZA&query_place_id=ChIJ3xyKtKePGGARglfZPr8JVjE",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in -chōme-11-17 Negishi.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "HATCOFFEE",
@@ -1956,7 +2395,51 @@
   "last_checked": "2026-12-26",
   "description": "Cafe in -chōme-15-3 Jingūmae.",
   "state": "Tokyo",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ]
+  }
  },
  {
   "name": "GYOPAO Gyoza Roppongi",
@@ -2098,12 +2581,77 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11am-2:30pm, 5pm-9pm; Tue 11am-2:30pm, 5pm-9pm; Wed 11am-2:30pm, 5pm-9pm; Thu 11am-2:30pm, 5pm-9pm; Fri 11am-2:30pm, 5pm-9pm; Sat 11am-9pm; Sun 11am-9pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Sushi+no+Midori&query_place_id=ChIJVVXlVe-LGGARYiyj90sLc3g",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in 中央区銀座８丁目 3番先.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM",
@@ -2146,7 +2694,51 @@
   "last_checked": "2026-12-26",
   "description": "Open-air observation deck on top of Shibuya Scramble Square, 229 m up.",
   "state": "Tokyo",
-  "price": "2700 JPY;3400 JPY"
+  "price": "2700 JPY;3400 JPY",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ]
+  }
  },
  {
   "name": "North Observation Deck",
@@ -2288,12 +2880,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 10am-4:30pm; Tue 10am-4:30pm; Wed 10am-4:30pm; Thu closed; Fri 10am-4:30pm; Sat 10am-4:30pm; Sun 10am-4:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Meiji+Jingu&query_place_id=ChIJ5SZMmreMGGARcz8QSTiJyo8",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Shinto shrine in the Yoyogi forest, with a torii walk and rows of sake barrels.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "thu": [],
+   "fri": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Hibiya Park",
@@ -2351,12 +2983,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 8am-10pm; Tue 8am-10pm; Wed 8am-10pm; Thu 8am-10pm; Fri 8am-10pm; Sat 8am-10pm; Sun 8am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Tokyo+Skytree&query_place_id=ChIJ35ov0dCOGGARKvdDH7NPHX0",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "634 m broadcasting tower with two observation decks over the Kanto plain.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "22:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Ghibli Museum",
@@ -2440,7 +3117,8 @@
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Shrine in Bunkyo with a tunnel of red torii and azalea beds.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "price": "500 JPY"
  },
  {
   "name": "Tokyo Dome City",
@@ -2477,12 +3155,27 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat 9:30am-7:30pm; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Edo-Tokyo+Museum&query_place_id=ChIJOWXu4TSJGGAR07vEEi8fZAw",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Museum in -chōme-4-1 Yokoami.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [
+    [
+     "09:30",
+     "19:30"
+    ]
+   ],
+   "sun": []
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Shinjuku Gyoen National Garden",
@@ -2498,12 +3191,22 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Shinjuku+Gyoen+National+Garden&query_place_id=ChIJPyOTG8KMGGARh_IXobWxHmo",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in Naitōmachi.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Tokyo National Museum",
@@ -2519,12 +3222,37 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri 9:30am-8pm; Sat 9:30am-8pm; Sun 9:30am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Tokyo+National+Museum&query_place_id=ChIJEX3XFIOOGGAR3XdJvRjWLyM",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Museum in -9 Uenokōen.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Yoyogi Park",
@@ -2666,12 +3394,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 6am-5pm; Tue 6am-5pm; Wed 6am-5pm; Thu 6am-5pm; Fri 6am-5pm; Sat 6am-5pm; Sun 6am-5pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Sens%C5%8D-ji&query_place_id=ChIJ8T1GpMGOGGARDYGSgpooDWw",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Asakusa's Kannon temple, with the Nakamise shopping street leading in.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "17:00"
+    ]
+   ]
+  },
+  "price": "Free"
  },
  {
   "name": "Kaminarimon Gate",
@@ -2771,12 +3544,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-11pm; Tue 9am-11pm; Wed 9am-11pm; Thu 9am-11pm; Fri 9am-11pm; Sat 9am-11pm; Sun 9am-11pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Tokyo+Tower&query_place_id=ChIJCewJkL2LGGAR3Qmk0vCTGkg",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Red-and-white lattice tower with a main deck at 150 m and a top deck.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Zojo-ji",
@@ -2834,12 +3652,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9:30am-5pm; Tue 9:30am-5pm; Wed 9:30am-5pm; Thu 9:30am-5pm; Fri 9:30am-5pm; Sat 9:30am-5pm; Sun 9:30am-5pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Ueno+Park&query_place_id=ChIJw2qQRZuOGGARWmROEiM2y7E",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in Uenokoen.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ]
+  },
+  "price": "Free"
  },
  {
   "name": "teamLab Planets TOKYO DMM",
@@ -2918,12 +3781,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 9:30am-5:30pm; Wed 9:30am-5:30pm; Thu 9:30am-5:30pm; Fri 9:30am-8pm; Sat 9:30am-8pm; Sun 9:30am-5:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=The+National+Museum+of+Western+Art&query_place_id=ChIJf8xB-pyOGGARizzhlNTcI7s",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Museum in -7 Uenokōen.",
-  "state": "Tokyo"
+  "state": "Tokyo",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ]
+  },
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "The National Art Center, Tokyo",

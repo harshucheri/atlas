@@ -481,7 +481,51 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "15:00",
+     "01:00"
+    ]
+   ]
+  }
  },
  {
   "name": "The Family",
@@ -630,7 +674,51 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant in /17 ถนน สุขุมวิท Khwaeng Khlong Toei Nuea.",
   "state": "Bangkok",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Shree Khodiyar Kathiyawadi Dhaba pure vegetarian Indian restaurant Bangkok",
@@ -667,12 +755,57 @@
   "veg_flag": "pure_veg",
   "veg_source": "listing veg tag",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-12am; Tue 9am-12am; Wed 9am-12am; Thu 9am-12am; Fri 9am-12am; Sat 9am-12am; Sun 9am-12am",
   "link": "https://www.google.com/maps/search/?api=1&query=Shree+Bhavan+Pure+South+Indian+Vegetarian+Restaurant&query_place_id=ChIJ99vxsLWf4jAROkDwUVo-NT8",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Pratunam Market.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Waree Thara Seafood วารีธารา ซีฟู้ด",
@@ -709,12 +842,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7am-8pm; Tue 7am-8pm; Wed 7am-8pm; Thu 7am-8pm; Fri 7am-8pm; Sat 7am-8pm; Sun 7am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Kope+Hya+Tai+Kee+Na+Saranrom&query_place_id=ChIJJ82DqQ-Z4jARl6PzeeKcJCo",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in ถ. เจริญกรุง Khwaeng Wang Burapha Phirom.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Mango Vegetarian & Vegan",
@@ -814,12 +992,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7:30am-9:30pm; Tue 7:30am-9:30pm; Wed 7:30am-9:30pm; Thu 7:30am-9:30pm; Fri 7:30am-9:30pm; Sat 7:30am-9:30pm; Sun 7:30am-9:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Somboon+Seafood&query_place_id=ChIJl-fumtGY4jARTrlCA7w6pgI",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in 7-12 Surawong Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "21:30"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Snooze Coffee House",
@@ -841,7 +1064,51 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ]
+  }
  },
  {
   "name": "PEPE Bangkok",
@@ -1094,7 +1361,46 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant.",
   "state": "Bangkok",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "wed": [],
+   "thu": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Côte by Mauro Colagreco",
@@ -1404,12 +1710,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 7am-3pm; Tue 7am-3pm; Wed closed; Thu 7am-3pm; Fri 7am-3pm; Sat 7am-3pm; Sun 7am-3pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Sae+Phun+%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%84%E0%B8%81%E0%B9%88%E0%B9%81%E0%B8%8B%E0%B9%88%E0%B8%9E%E0%B8%B8%E0%B9%89%E0%B8%99&query_place_id=ChIJTR7xCDiZ4jARXB6cqm1sy6U",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in Thanon Tanao.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "15:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "15:00"
+    ]
+   ],
+   "wed": [],
+   "thu": [
+    [
+     "07:00",
+     "15:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "15:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "15:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "15:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Olive Kitchen x The Branch - Songwat",
@@ -1515,7 +1861,79 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant in th Floor Empire Tower.",
   "state": "Bangkok",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "17:00",
+     "01:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Cheaper & Better Street Food",
@@ -1636,12 +2054,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 4pm-9pm; Tue 4pm-9pm; Wed 4pm-9pm; Thu 4pm-9pm; Fri 4pm-9pm; Sat 4pm-9pm; Sun 4pm-9pm",
   "link": "https://www.google.com/maps/search/?api=1&query=MaeThum+Padthai&query_place_id=ChIJX0LkNJqZ4jARHOJRM7KBeRc",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in /3 Thanon Siri Phong.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "THE SIXTH 6th",
@@ -1846,12 +2309,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5am-4pm; Tue 5am-4pm; Wed 5am-4pm; Thu 5am-4pm; Fri 5am-4pm; Sat 5am-4pm; Sun 5am-4pm",
   "link": "https://www.google.com/maps/search/?api=1&query=On+Lok+Yun&query_place_id=ChIJ3Sbd0P6Z4jARdVP-cMH6PmY",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Restaurant in ถ. เจริญกรุง Khwaeng Wang Burapha Phirom.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ],
+   "thu": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "16:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "VEGANERIE Ratchathewi",
@@ -2146,7 +2654,51 @@
   "last_checked": "2026-12-26",
   "description": "Restaurant in Arun Amarin.",
   "state": "Bangkok",
-  "price": ""
+  "price": "",
+  "hours_week": {
+   "mon": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "16:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "MTR 1924 Bangkok",
@@ -2583,12 +3135,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5am-7pm; Tue 5am-7pm; Wed 5am-7pm; Thu 5am-7pm; Fri 5am-7pm; Sat 5am-7pm; Sun 5am-7pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Queen+Sirikit+Park&query_place_id=ChIJiYe3uWuc4jARYAJGPbMAAR0",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in /1 Kamphaeng Phet 2 Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Asiatique The Riverfront",
@@ -2709,12 +3306,47 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue closed; Wed 9am-4pm; Thu 9am-4pm; Fri 9am-4pm; Sat 9am-4pm; Sun 9am-4pm",
   "link": "https://www.google.com/maps/search/?api=1&query=National+Museum+Bangkok&query_place_id=ChIJbXZLwgyZ4jARO_0Exd6l_lU",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Museum in Soi Na Phra That.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [
+    [
+     "09:00",
+     "16:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "16:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "16:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "16:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Museum Siam",
@@ -2730,12 +3362,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 10am-6pm; Wed 10am-6pm; Thu 10am-6pm; Fri 10am-6pm; Sat 10am-6pm; Sun 10am-6pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Museum+Siam&query_place_id=ChIJu2YM5gSZ4jARoL7Fey_yXy0",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Museum in Thanon Sanam Chai.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Wat Mangkon Kamalawat (Wat Leng Noei Yi)",
@@ -2799,7 +3471,51 @@
   "last_checked": "2026-12-26",
   "description": "Museum in Soi Kasem San 2.",
   "state": "Bangkok",
-  "price": "Ticketed (price not stated)"
+  "price": "Ticketed (price not stated)",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Wat Trai Mit Witthayaram Worawihan",
@@ -2899,12 +3615,52 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon closed; Tue 10am-8pm; Wed 10am-8pm; Thu 10am-8pm; Fri 10am-8pm; Sat 10am-8pm; Sun 10am-8pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Bangkok+Art+%26+Culture+Centre&query_place_id=ChIJfWxvUM2e4jARCxWWp4sC0B4",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Art gallery in Rama I Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ]
+  },
+  "price": "Free"
  },
  {
   "name": "Wat Pathum Wanaram Rachaworawihan",
@@ -2967,7 +3723,8 @@
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Zoo in Panya Indra Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "price": "Ticketed (price not stated)"
  },
  {
   "name": "Suan Luang Rama IX",
@@ -2983,12 +3740,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 5am-7pm; Tue 5am-7pm; Wed 5am-7pm; Thu 5am-7pm; Fri 5am-7pm; Sat 5am-7pm; Sun 5am-7pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Suan+Luang+Rama+IX&query_place_id=ChIJu1mpMZRgHTERRNTicTdIHxg",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in Chaloem Phrakiat Ratchakan Thi 9 Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "19:00"
+    ]
+   ]
+  },
+  "price": "10 THB"
  },
  {
   "name": "Wachirabenchathat Park (State Railway Public Park)",
@@ -3046,12 +3848,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 4:30am-10pm; Tue 4:30am-10pm; Wed 4:30am-10pm; Thu 4:30am-10pm; Fri 4:30am-10pm; Sat 4:30am-10pm; Sun 4:30am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Lumphini+Park&query_place_id=ChIJG7BL7Saf4jARNmn5AQiyAaw",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in Lumphini.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "The Temple of the Emerald Buddha",
@@ -3067,12 +3914,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 9am-3:30pm; Tue 9am-3:30pm; Wed 9am-3:30pm; Thu 9am-3:30pm; Fri 9am-3:30pm; Sat 9am-3:30pm; Sun 9am-3:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=The+Temple+of+the+Emerald+Buddha&query_place_id=ChIJ5Wl37g6Z4jARiP4itarBPDQ",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Place of worship in Na Phra Lan Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "The Grand Palace",
@@ -3172,12 +4064,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 4:30am-10pm; Tue 4:30am-10pm; Wed 4:30am-10pm; Thu 4:30am-10pm; Fri 4:30am-10pm; Sat 4:30am-10pm; Sun 4:30am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Benchasiri+Park&query_place_id=ChIJt9HTSwKf4jARsDoLPbMAAQ8",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in Sukhumvit Rd.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Chatuchak Park",
@@ -3193,12 +4130,57 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 4:30am-10pm; Tue 4:30am-10pm; Wed 4:30am-10pm; Thu 4:30am-10pm; Fri 4:30am-10pm; Sat 4:30am-10pm; Sun 4:30am-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Chatuchak+Park&query_place_id=ChIJnZuu10Oc4jAR0DkLPbMAAQ8",
   "source": "Google Maps place data",
   "last_checked": "2026-12-26",
   "description": "Park in Thanon Kamphaeng Phet.",
-  "state": "Bangkok"
+  "state": "Bangkok",
+  "hours_week": {
+   "mon": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "04:30",
+     "22:00"
+    ]
+   ]
+  },
+  "price": ""
  },
  {
   "name": "Benchakitti Park",
