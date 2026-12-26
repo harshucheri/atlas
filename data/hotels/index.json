@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 131,
- "rows": 1023,
+ "cities": 140,
+ "rows": 1094,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -381,11 +381,10 @@
    "state": "Scotland",
    "country": "United Kingdom",
    "file": "edinburgh.json",
-   "rows": 8,
+   "rows": 14,
    "kind": "hotel",
-   "areas": 2,
-   "depth": "quick",
-   "wide_pass": true,
+   "areas": 6,
+   "depth": "full",
    "patched": true
   },
   {
@@ -773,11 +772,10 @@
    "state": "Andalusia",
    "country": "Spain",
    "file": "malaga.json",
-   "rows": 7,
+   "rows": 16,
    "kind": "hotel",
-   "areas": 2,
-   "depth": "quick",
-   "wide_pass": true
+   "areas": 4,
+   "depth": "full"
   },
   {
    "city": "Manchester",
@@ -1068,11 +1066,10 @@
    "state": "Riyadh",
    "country": "Saudi Arabia",
    "file": "riyadh.json",
-   "rows": 9,
+   "rows": 17,
    "kind": "hotel",
-   "areas": 6,
-   "depth": "quick",
-   "wide_pass": true
+   "areas": 8,
+   "depth": "full"
   },
   {
    "city": "Rome",
@@ -1145,9 +1142,9 @@
    "state": "Stockholm",
    "country": "Sweden",
    "file": "stockholm.json",
-   "rows": 6,
+   "rows": 16,
    "kind": "hotel",
-   "areas": 2,
+   "areas": 6,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1335,11 +1332,10 @@
    "state": "Lower Silesia",
    "country": "Poland",
    "file": "wroc-aw.json",
-   "rows": 7,
+   "rows": 17,
    "kind": "hotel",
    "areas": 4,
-   "depth": "quick",
-   "wide_pass": true,
+   "depth": "full",
    "patched": true
   },
   {
@@ -1440,6 +1436,116 @@
    "areas": 5,
    "depth": "quick",
    "wide_pass": true
+  },
+  {
+   "city": "Naxos",
+   "state": "South Aegean",
+   "region": "South Aegean",
+   "country": "Greece",
+   "file": "naxos.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Milos",
+   "state": "South Aegean",
+   "region": "South Aegean",
+   "country": "Greece",
+   "file": "milos.json",
+   "rows": 0,
+   "kind": "hotel",
+   "areas": 0,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
+   "reason": "One Milos property has 500+ reviews: Liogerma at 9.0 with 1,235, and it has no bookable rate on the date read. The next highest is Hotel Delfini at 9.2 with 467, then Santa Maria Village 9.3/338 and Glaronissia 9.4/357."
+  },
+  {
+   "city": "Rethymno",
+   "state": "Crete",
+   "region": "Crete",
+   "country": "Greece",
+   "file": "rethymno.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Nafplio",
+   "state": "Peloponnese",
+   "region": "Peloponnese",
+   "country": "Greece",
+   "file": "nafplio.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Monemvasia",
+   "state": "Peloponnese",
+   "region": "Peloponnese",
+   "country": "Greece",
+   "file": "monemvasia.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Hydra",
+   "state": "Attica",
+   "region": "Attica",
+   "country": "Greece",
+   "file": "hydra.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Patras",
+   "state": "Western Greece",
+   "region": "Western Greece",
+   "country": "Greece",
+   "file": "patras.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Kalambaka",
+   "state": "Thessaly",
+   "region": "Thessaly",
+   "country": "Greece",
+   "file": "kalambaka.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Delphi",
+   "state": "Central Greece",
+   "region": "Central Greece",
+   "country": "Greece",
+   "file": "delphi.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
+   "built_from": "Known property list. Booking has no city page for Delphi under any slug (delphi, delphoi, delfi, delfoi, delphi-greece all fall back to an all-Greece list), so this city was assembled by reading named Delphi properties directly rather than from the site ranking. It may miss places."
   }
  ],
  "skipped_overlap": [

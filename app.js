@@ -53,6 +53,8 @@ function cityKinds(all) {
 const state = {
   entries: [],
   countries: [],
+  browseCountry: '',
+  browseMore: false,
   index: null,
   rows: new Map(),
   loading: new Map(),
@@ -64,11 +66,11 @@ const state = {
   geo: null,
   photoCache: new Map(),
   photoLoading: new Map(),
-  filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: readVegOnly(), menuVeg: readMenuVeg(), cats: new Set() },
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: readDiet(), menuVeg: readMenuVeg(), cats: new Set() },
   search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
             attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
-  currency: readCurrency(),
+  currencyPick: null,
   rates: null,
   current: null,
   lastTab: null,
@@ -228,11 +230,54 @@ const SYMBOL_TO_CODE = { '₹': 'INR', '$': 'USD', '£': 'GBP', '€': 'EUR', '�
 const RATES_URL = 'https://open.er-api.com/v6/latest/INR';
 const RATES_TTL = 24 * 60 * 60 * 1000;
 
-function readCurrency() {
-  try { return localStorage.getItem('gp.currency') || 'INR'; } catch (e) { return 'INR'; }
+/* The currency follows the place in front of you, not the last thing picked
+   somewhere else: a Delhi page reads in rupees because Delhi is in India, not
+   because a reader once chose dollars in Lisbon. A pick on a page holds for
+   that country while the app is open and is never carried across borders. */
+const COUNTRY_CURRENCY = {
+  'india': 'INR', 'pakistan': 'PKR', 'bangladesh': 'BDT', 'sri lanka': 'LKR', 'nepal': 'NPR',
+  'maldives': 'MVR', 'united states': 'USD', 'canada': 'CAD', 'mexico': 'MXN', 'brazil': 'BRL',
+  'argentina': 'ARS', 'chile': 'CLP', 'colombia': 'COP', 'peru': 'PEN', 'bolivia': 'BOB',
+  'ecuador': 'USD', 'uruguay': 'UYU', 'paraguay': 'PYG', 'costa rica': 'CRC', 'panama': 'USD',
+  'guatemala': 'GTQ', 'honduras': 'HNL', 'nicaragua': 'NIO', 'el salvador': 'USD',
+  'dominican republic': 'DOP', 'cuba': 'CUP', 'venezuela': 'VES', 'jamaica': 'JMD',
+  'trinidad and tobago': 'TTD', 'bahamas': 'BSD', 'barbados': 'BBD',
+  'united kingdom': 'GBP', 'ireland': 'EUR', 'france': 'EUR', 'germany': 'EUR', 'italy': 'EUR',
+  'spain': 'EUR', 'portugal': 'EUR', 'netherlands': 'EUR', 'belgium': 'EUR', 'austria': 'EUR',
+  'greece': 'EUR', 'finland': 'EUR', 'slovenia': 'EUR', 'malta': 'EUR', 'cyprus': 'EUR',
+  'croatia': 'EUR', 'slovakia': 'EUR', 'estonia': 'EUR', 'latvia': 'EUR', 'lithuania': 'EUR',
+  'luxembourg': 'EUR', 'montenegro': 'EUR', 'switzerland': 'CHF', 'norway': 'NOK',
+  'sweden': 'SEK', 'denmark': 'DKK', 'iceland': 'ISK', 'poland': 'PLN', 'czechia': 'CZK',
+  'czech republic': 'CZK', 'hungary': 'HUF', 'romania': 'RON', 'bulgaria': 'BGN',
+  'serbia': 'RSD', 'albania': 'ALL', 'bosnia and herzegovina': 'BAM',
+  'north macedonia': 'MKD', 'turkey': 'TRY', 'russia': 'RUB', 'ukraine': 'UAH',
+  'georgia': 'GEL', 'armenia': 'AMD', 'azerbaijan': 'AZN', 'kazakhstan': 'KZT',
+  'uzbekistan': 'UZS', 'mongolia': 'MNT', 'china': 'CNY', 'japan': 'JPY', 'south korea': 'KRW',
+  'taiwan': 'TWD', 'hong kong': 'HKD', 'macau': 'MOP', 'thailand': 'THB', 'vietnam': 'VND',
+  'indonesia': 'IDR', 'malaysia': 'MYR', 'singapore': 'SGD', 'philippines': 'PHP',
+  'brunei': 'BND', 'cambodia': 'KHR', 'laos': 'LAK', 'myanmar': 'MMK',
+  'united arab emirates': 'AED', 'saudi arabia': 'SAR', 'qatar': 'QAR', 'kuwait': 'KWD',
+  'bahrain': 'BHD', 'oman': 'OMR', 'jordan': 'JOD', 'lebanon': 'LBP', 'israel': 'ILS',
+  'egypt': 'EGP', 'morocco': 'MAD', 'tunisia': 'TND', 'iran': 'IRR', 'iraq': 'IQD',
+  'south africa': 'ZAR', 'kenya': 'KES', 'tanzania': 'TZS', 'ethiopia': 'ETB',
+  'nigeria': 'NGN', 'ghana': 'GHS', 'uganda': 'UGX', 'rwanda': 'RWF', 'mozambique': 'MZN',
+  'angola': 'AOA', 'zambia': 'ZMW', 'botswana': 'BWP', 'namibia': 'NAD', 'zimbabwe': 'ZWL',
+  'mauritius': 'MUR', 'seychelles': 'SCR', 'australia': 'AUD', 'new zealand': 'NZD',
+  'fiji': 'FJD'
+};
+function currentCountry() {
+  const c = state.current || {};
+  const e = c.slug ? findEntry(c.slug) : null;
+  return e ? String(e.country || '').trim() : '';
 }
-function writeCurrency(code) {
-  try { localStorage.setItem('gp.currency', code); } catch (e) { }
+function localCurrency() {
+  return COUNTRY_CURRENCY[currentCountry().toLowerCase()] || 'INR';
+}
+function displayCurrency() {
+  const country = currentCountry();
+  const pick = state.currencyPick;
+  if (pick && pick.country === country) return pick.code;
+  return localCurrency();
 }
 function ratesUsable(r) {
   return r && r.rates && r.rates.INR && r.base === 'INR';
@@ -331,7 +376,7 @@ function grouped(n) {
 function priceText(text) {
   const s = (text || '').trim();
   if (!s) return s;
-  const target = state.currency;
+  const target = displayCurrency();
   const p = parsePrice(s);
   if (!p) return s;
   /* Same currency: still tidy the number, so 1400 reads 1,400 like every other
@@ -352,20 +397,21 @@ function priceText(text) {
 }
 
 function currencyLabel() {
-  const c = CURRENCIES.find(x => x[0] === state.currency);
-  return c ? c[1] : state.currency;
+  const code = displayCurrency();
+  const c = CURRENCIES.find(x => x[0] === code);
+  return c ? c[1] : code;
 }
 
 function paintCurrency() {
   const btn = $('#curbtn');
-  if (btn) btn.textContent = state.currency;
+  if (btn) btn.textContent = displayCurrency();
   const note = $('#ratenote');
   if (note) {
     const d = state.rates && state.rates.date;
     note.textContent = d ? `Rates ${d}` : 'Rates unavailable';
   }
   for (const el of document.querySelectorAll('[data-currency-pick]')) {
-    el.setAttribute('aria-pressed', String(el.dataset.currencyPick === state.currency));
+    el.setAttribute('aria-pressed', String(el.dataset.currencyPick === displayCurrency()));
   }
 }
 
@@ -373,8 +419,8 @@ function openCurrencySheet() {
   const rows = CURRENCIES.map(([code, sym, name]) =>
     h('button', {
       class: 'currow', type: 'button', 'data-currency-pick': code,
-      'aria-pressed': String(state.currency === code),
-      onclick: () => { state.currency = code; writeCurrency(code); closeSheet(true); paintCurrency(); if (state.repaint) state.repaint(); }
+      'aria-pressed': String(displayCurrency() === code),
+      onclick: () => { state.currencyPick = { country: currentCountry(), code }; closeSheet(true); paintCurrency(); if (state.repaint) state.repaint(); }
     }, h('span', { class: 'curcode' }, code), h('span', { class: 'curname' }, name), h('span', { class: 'cursym' }, sym)));
   const backdrop = h('div', { class: 'sheet-backdrop', onclick: () => closeSheet() });
   const sheet = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Currency' },
@@ -744,8 +790,25 @@ function sortRows(list) {
     (b.review_count || 0) - (a.review_count || 0) ||
     String(a.name).localeCompare(String(b.name)));
 }
-function groupRows(entry, rows) {
+function groupRows(entry, rows, opts) {
+  opts = opts || {};
   const byTown = entry.group === 'other';
+  /* A sight with no rating is not a worse sight. It came from an encyclopaedia
+     rather than a listing, and sorted by strength it lands under every rated
+     cafe view, which for a city's most famous monument is worse than useless.
+     The unrated sights lead their tab under one heading, with no number
+     printed. Nothing is invented to fill the gap. */
+  let landmarks = [];
+  if (!opts.area && rows.length > 1 && rows.every(r => canonKind(r.kind) === 'sight')) {
+    const un = rows.filter(r => r.rating == null);
+    if (un.length >= 2) landmarks = un;
+  }
+  /* His own list leads the Eat tab, above everything rated. */
+  const picks = (!opts.area && rows.some(r => r.pick === true)) ? rows.filter(r => r.pick === true) : [];
+  const picked = new Set(picks);
+  const body = (landmarks.length || picks.length)
+    ? rows.filter(r => !picked.has(r) && !landmarks.includes(r))
+    : rows;
   const withArea = rows.filter(r => areaKey(r)).length;
   /* Activities now carry a real category - Escape rooms, Turf and nets - rather
      than the word Activity, so that tab reads as sections. Where they do not,
@@ -753,16 +816,16 @@ function groupRows(entry, rows) {
   const isActivity = rows.length > 0 && rows.every(r => canonKind(r.kind) === 'activity');
   const actCats = new Set();
   for (const r of rows) {
-    const c = catLabel(catKey(r));
+    const c = catLabelFor(r);
     if (c && !/^activit(y|ies)$/i.test(c.trim())) actCats.add(c);
   }
   /* When a town has no real localities in the data, fall back to a few broad
      brackets by category instead of one long ungrouped list. */
   const useCat = (!byTown && withArea < rows.length * 0.4) || (isActivity && actCats.size >= 2);
   const map = new Map();
-  for (const r of rows) {
+  for (const r of body) {
     const key = useCat
-      ? (catLabel(catKey(r)) || (isActivity ? '' : 'Other'))
+      ? (catLabelFor(r) || (isActivity ? '' : 'Other'))
       : (byTown ? (r.city || '') : areaKey(r));
     if (!map.has(key)) map.set(key, []);
     map.get(key).push(r);
@@ -778,6 +841,14 @@ function groupRows(entry, rows) {
   }
   /* biggest first, the same order as the neighbourhood rail above the list */
   groups.sort((a, b) => b.list.length - a.list.length || b.score - a.score || a.name.localeCompare(b.name));
+  if (landmarks.length) {
+    landmarks.sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    groups.unshift({ name: 'Landmarks', list: landmarks, score: 0, reviews: 0 });
+  }
+  if (picks.length) {
+    picks.sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    groups.unshift({ name: 'Picks', list: picks, score: 0, reviews: 0 });
+  }
   return groups;
 }
 
@@ -786,17 +857,64 @@ function groupRows(entry, rows) {
 function catKey(r) { return (r.category || '').toLowerCase().trim(); }
 function catLabel(k) { return k ? k.charAt(0).toUpperCase() + k.slice(1) : ''; }
 
-function vegState(r) {
-  const flag = (r.veg_flag || '').toLowerCase().trim();
-  if (flag === 'stated vegetarian') return 'veg';
-  if (flag === 'veg options') return 'options';
-  if (flag === 'none') return '';
-  const v = (r.veg || '').toLowerCase().trim();
-  if (!v) return '';
-  if (v.startsWith('stated') || v.startsWith('veg-only') || v.startsWith('vegetarian') ||
-      v === 'yes' || /vegetarian kitchen|vegan kitchen/.test(v)) return 'veg';
-  if (v === 'likely' || v === 'options' || v.startsWith('veg options')) return 'options';
+/* The categories this guide prints. Anything else in the data - a stray
+   "attraction" from a foreign sweep - is mapped to the nearest of these and
+   never shown as the raw word. A generic word that only repeats the tab's own
+   name is dropped, because the reader already knows they are looking at
+   sights. */
+const CAT_DEFINED = {
+  eat: ['Restaurant', 'Cafe', 'Bar', 'Bakery', 'Dessert', 'Street food', 'Fast food', 'Pub'],
+  sight: ['Museum', 'Park', 'Church', 'Other place of worship', 'Monument', 'Temple', 'Mosque',
+          'Art gallery', 'Beach', 'Garden', 'Zoo', 'Lake', 'Peak and viewpoint', 'Market',
+          'Bridge', 'Harbour and waterfront', 'Aquarium', 'Fort', 'Square', 'Memorial',
+          'Amusement park', 'Street and neighbourhood', 'Palace', 'Ruins', 'Fountain', 'Statue'],
+  activity: ['Boat tour', 'Tour', 'Amusement park', 'Shopping mall', 'Outdoors', 'Gaming', 'Wildlife',
+             'Bowling', 'Sports', 'Kids activity', 'Winery', 'Cooking class', 'Adventure', 'Spa',
+             'Karting', 'Cinema', 'Water park', 'Arcade', 'Theatre'],
+  hotel: ['Hotel', 'Hostel', 'Guesthouse', 'Apartment', 'Resort', 'Villa', 'Homestay', 'Inn']
+};
+function catLabelFor(row) {
+  const raw = String(row.category || '').replace(/\s+/g, ' ').trim();
+  if (!raw) return '';
+  const kind = canonKind(row.kind);
+  const defined = CAT_DEFINED[kind] || [];
+  const exact = defined.find(c => c.toLowerCase() === raw.toLowerCase());
+  if (exact) return exact;
+  const low = raw.toLowerCase();
+  /* Nearest defined category the words point at, if any. */
+  const near = defined.find(c => {
+    const lc = c.toLowerCase();
+    return low.indexOf(lc) >= 0 || lc.indexOf(low) >= 0;
+  });
+  if (near) return near;
+  /* Nothing in the defined list answers to it: print the plain name for what
+     kind of place it is, and never the raw word. */
+  return CAT_FALLBACK[kind] || '';
+}
+const CAT_FALLBACK = { eat: 'Restaurant', sight: 'Sight', activity: 'Activity', hotel: 'Hotel' };
+
+/* What a place serves, read from the flag the data actually carries. Zomato and
+   District send pure_veg and veg_available; older rows say it in words. A note
+   that a menu was never read ("inferred - ...") is not a flag: it is a gap, and
+   a gap is never treated as evidence either way. */
+function vegClass(r) {
+  const raw = String(r.veg_flag || r.veg_level || '').toLowerCase().trim();
+  const words = String(r.veg || '').toLowerCase().trim();
+  if (!raw && !words) return '';
+  if (/^inferred|not checked|not_checked/.test(raw) || /^inferred|not checked/.test(words)) return '';
+  const flag = raw.replace(/[\s-]+/g, '_');
+  const w = words.replace(/[\s-]+/g, '_');
+  if (/veg_and_non|both_veg/.test(w) || /veg_and_non/.test(flag)) return 'options';
+  if (/non_?veg|meat_only/.test(flag) || /non_?veg|meat_only|only_non/.test(w)) return 'nonveg';
+  /* The newest rows say it plainly: veg_flag "veg" and veg "veg". */
+  if (/pure_?veg|stated_vegetarian|^veg$|vegetarian$/.test(flag) ||
+      /^veg$|^pure_?veg|^pure_vegetarian|vegetarian_kitchen|vegan_kitchen|^stated_vegetarian|^yes$/.test(w)) return 'veg';
+  if (/veg_available|veg_options/.test(flag) || /veg_available|vegetarian_options|^veg_options|^likely$/.test(w)) return 'options';
   return '';
+}
+function vegState(r) {
+  const c = vegClass(r);
+  return c === 'veg' ? 'veg' : c === 'options' ? 'options' : '';
 }
 /* Read during the first tick, before this file's own consts are initialised,
    so the key is written out rather than referenced. */
@@ -819,14 +937,40 @@ function dishVeg(m) {
   return '';
 }
 
-function vegMatches(r) {
-  const mode = state.filters.vegMode;
-  if (mode === 'any') return true;
-  const s = vegState(r);
-  if (mode === 'veg') return s === 'veg';
-  if (mode === 'options') return s === 'options';
+/* What a kitchen can put in front of you is a question about its menu, not
+   about what kind of restaurant it is. Three fields come with every row that
+   has a menu: veg_dishes, nonveg_dishes and has_veg (with has_nonveg). A row
+   with no menu read carries null, which is a gap and never a no. */
+function triBool(v) {
+  if (v === true || v === 'true') return true;
+  if (v === false || v === 'false') return false;
+  return null;
+}
+function hasVeg(r) { return triBool(r.has_veg); }
+function hasNonVeg(r) { return triBool(r.has_nonveg); }
+function dietDataPresent(rows) {
+  return rows.some(r => hasVeg(r) !== null || hasNonVeg(r) !== null);
+}
+
+/* Veg keeps a place when its menu has a veg dish, and keeps every place whose
+   menu nobody has read. Non-veg asks the other question and keeps the same
+   unread rows, so the two overlap there: they are different questions, not
+   opposites. Where the menu fields have not arrived yet, the older veg flag
+   still answers, so a city that has not been patched behaves as it did. */
+function dietKeep(r, diet, dataPresent) {
+  if (diet === 'all') return true;
+  if (dataPresent) {
+    if (diet === 'veg') return hasVeg(r) !== false;
+    if (diet === 'nonveg') return hasNonVeg(r) !== false;
+    return true;
+  }
+  const c = vegClass(r);
+  if (!c) return true;
+  if (diet === 'veg') return c !== 'nonveg';
+  if (diet === 'nonveg') return c !== 'veg';
   return true;
 }
+function dietMatches(r) { return dietKeep(r, state.filters.diet, !!state.dietData); }
 
 function priceBand(r) {
   const s = (r.price_note || '').trim();
@@ -850,10 +994,17 @@ const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed'
 
 function passes(r) {
   const f = state.filters;
-  if (r.rating == null || r.rating < f.minRating) return false;
+  /* The rating floor is for rated places. A sight with no rating did not fail
+     it: it has no number at all, because it came from an encyclopaedia rather
+     than a listing, and dropping it hides the very monuments a city is known
+     for. Everything else still has to clear the floor. */
+  if (r.rating != null) { if (r.rating < f.minRating) return false; }
+  /* A place from his own list has no rating to clear, and no floor may drop it:
+     the one set we know he actually eats at is not a row to filter out. */
+  else if (canonKind(r.kind) !== 'sight' && r.pick !== true) return false;
   if ((r.review_count || 0) < f.minReviews) return false;
-  if (f.cats.size && !f.cats.has(catKey(r))) return false;
-  if (!vegMatches(r)) return false;
+  if (f.cats.size && !f.cats.has(catLabelFor(r))) return false;
+  if (!dietMatches(r)) return false;
   if (f.priceBand !== 'any' && priceBand(r) !== f.priceBand) return false;
   return true;
 }
@@ -862,27 +1013,27 @@ function activeFilterCount() {
   let n = 0;
   if (f.minRating > 4) n++;
   if (f.minReviews > 0) n++;
-  if (f.vegMode !== 'any') n++;
+  if (f.diet !== 'all') n++;
   if (f.priceBand !== 'any') n++;
   n += f.cats.size;
   return n;
 }
 function anyFilter() { return activeFilterCount() > 0; }
 
-/* Veg only is remembered between visits, like the other filters. */
-function readVegOnly() {
-  try { return localStorage.getItem('gp.vegonly') === '1'; } catch (e) { return false; }
+/* The veg choice is remembered between visits, like the other filters. */
+function readDiet() {
+  try {
+    const v = localStorage.getItem('atlas.diet');
+    if (v === 'veg' || v === 'nonveg' || v === 'all') return v;
+    return localStorage.getItem('gp.vegonly') === '1' ? 'veg' : 'all';
+  } catch (e) { return 'all'; }
 }
-function writeVegOnly(on) {
-  try { localStorage.setItem('gp.vegonly', on ? '1' : '0'); } catch (e) { }
-}
-function vegOk(row) {
-  const v = String(row.veg || '').trim().toLowerCase();
-  return v === 'pure veg' || v === 'veg available';
+function writeDiet(v) {
+  try { localStorage.setItem('atlas.diet', v); } catch (e) { }
 }
 
 function resetFilters() {
-  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: false, menuVeg: state.filters.menuVeg, cats: new Set() };
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set() };
 }
 
 /* ---------- routing ---------- */
@@ -1009,7 +1160,8 @@ function placeCard(entry, row, i, opts) {
   const link = h('a', { class: 'place', href },
     art,
     h('div', { class: 'place-main' },
-      h('h3', { class: 'place-name' }, row.name),
+      h('h3', { class: 'place-name' }, row.name,
+        vegClass(row) === 'veg' ? h('span', { class: 'pureveg' }, 'Pure veg') : null),
       line ? h('p', { class: 'place-line' }, line) : null,
       open ? h('p', { class: 'place-open' + (open.open ? ' is-open' : '') },
         h('span', { class: 'open-dot' }), open.open ? 'Open now' : 'Closed') : null));
@@ -1067,7 +1219,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=105', srcset: './hero-sm.jpg?v=105 700w, ./hero.jpg?v=105 1000w', sizes: '100vw',
+    src: './hero.jpg?v=112', srcset: './hero-sm.jpg?v=112 700w, ./hero.jpg?v=112 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -1363,13 +1515,15 @@ function cityCard(e) {
       h('div', { class: 'citycard-meta' }, e.country || '')));
 }
 
+/* Countries worth a chip before "More": the one this guide is mostly about,
+   then the countries with the most cities in it. The order is by how much there
+   is, not alphabetically, because a country with three cities is not what a
+   reader is looking for. */
+const COUNTRY_LEAD = ['India', 'Italy', 'Spain', 'United States', 'United Kingdom', 'France', 'United Arab Emirates', 'Germany'];
+const COUNTRY_SHORT = { 'United States': 'USA', 'United Kingdom': 'UK', 'United Arab Emirates': 'UAE' };
+
 function paintBrowse(browse) {
   browse.innerHTML = '';
-  browse.append(h('div', { class: 'railhead' }, h('h2', null, 'Places')));
-
-  /* Big cities first: a country's cities are ordered by how much is in them, so
-     the section leads with the places people actually want, not with whatever
-     sorts first alphabetically. */
   const groups = [];
   for (const country of state.countries) {
     const cities = state.entries.filter(e => e.country === country);
@@ -1377,33 +1531,81 @@ function paintBrowse(browse) {
     cities.sort((a, b) => (b.rows || 0) - (a.rows || 0) || a.city.localeCompare(b.city));
     groups.push({ country, cities, total: cities.reduce((n, e) => n + (e.rows || 0), 0) });
   }
-  groups.sort((a, b) => b.total - a.total || a.country.localeCompare(b.country));
+  if (!groups.length) return;
+  groups.sort((a, b) => b.cities.length - a.cities.length || a.country.localeCompare(b.country));
+  const byName = new Map(groups.map(g => [g.country, g]));
 
-  /* Countries arrive as the reader scrolls, so the first screen is instant
-     and the page never builds a thousand cards up front. */
-  const sentinel = h('div', { class: 'sentinel' });
-  browse.append(sentinel);
-  let i = 0;
-  let io = null;
-  const addChunk = () => {
-    const end = Math.min(i + 5, groups.length);
-    for (; i < end; i++) {
-      const g = groups[i];
-      browse.insertBefore(h('h2', { class: 'countryhead' }, g.country), sentinel);
-      const grid = h('div', { class: 'citygrid' });
-      for (const e of g.cities) grid.append(cityCard(e));
-      browse.insertBefore(grid, sentinel);
+  /* One country at a time. The chips are the way across, and a country with a
+     single city keeps its heading rather than being folded into another. */
+  const lead = [];
+  for (const name of COUNTRY_LEAD) { const g = byName.get(name); if (g) lead.push(g); }
+  const leadSet = new Set(lead.map(g => g.country));
+  const rest = groups.filter(g => !leadSet.has(g.country));
+  const all = lead.concat(rest);
+  if (!byName.has(state.browseCountry)) state.browseCountry = byName.has('India') ? 'India' : all[0].country;
+
+  const rail = h('div', { class: 'arearail countryrail', role: 'tablist', 'aria-label': 'Country' });
+  const moreBtn = h('button', { class: 'areachip countrychip more', type: 'button' }, '');
+  moreBtn.addEventListener('click', () => { state.browseMore = !state.browseMore; drawRail(); });
+
+  const drawRail = () => {
+    rail.innerHTML = '';
+    let shown = state.browseMore ? all : lead.slice();
+    /* A country chosen from behind "More" stays visible after it closes. */
+    if (!state.browseMore && !shown.some(g => g.country === state.browseCountry)) {
+      const sel = byName.get(state.browseCountry);
+      if (sel) shown = shown.concat([sel]);
     }
-    if (i >= groups.length && io) { io.disconnect(); io = null; }
+    for (const g of shown) {
+      rail.append(h('button', {
+        class: 'areachip countrychip', type: 'button', role: 'tab',
+        'aria-selected': String(g.country === state.browseCountry),
+        onclick: () => { state.browseCountry = g.country; drawRail(); renderCountry(); }
+      }, h('span', null, COUNTRY_SHORT[g.country] || g.country),
+         h('span', { class: 'areachip-n' }, num(g.cities.length))));
+    }
+    if (rest.length) {
+      moreBtn.textContent = state.browseMore ? 'Less' : `More (${num(rest.length)})`;
+      moreBtn.setAttribute('aria-expanded', String(!!state.browseMore));
+      rail.append(moreBtn);
+    }
   };
-  addChunk();
-  state.growBrowse = addChunk;
-  if ('IntersectionObserver' in window) {
-    io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '900px' });
-    io.observe(sentinel);
-  } else {
-    while (i < groups.length) addChunk();
-  }
+
+  const listWrap = h('div', { class: 'browselist' });
+  let io = null;
+  /* Cities arrive as the reader scrolls, so a country with hundreds of them
+     paints its first screen at once and the rest follows. */
+  const renderCountry = () => {
+    if (io) { io.disconnect(); io = null; }
+    listWrap.innerHTML = '';
+    const g = byName.get(state.browseCountry);
+    if (!g) return;
+    listWrap.append(h('h2', { class: 'countryhead' }, g.country));
+    const grid = h('div', { class: 'citygrid' });
+    const sentinel = h('div', { class: 'sentinel' });
+    listWrap.append(grid, sentinel);
+    let i = 0;
+    const addChunk = () => {
+      const end = Math.min(i + 24, g.cities.length);
+      for (; i < end; i++) grid.append(cityCard(g.cities[i]));
+      if (i >= g.cities.length) {
+        if (io) { io.disconnect(); io = null; }
+        if (sentinel.parentNode) sentinel.remove();
+      }
+    };
+    state.growBrowse = addChunk;
+    addChunk();
+    if (i < g.cities.length && 'IntersectionObserver' in window) {
+      io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '900px' });
+      io.observe(sentinel);
+    } else {
+      while (i < g.cities.length) addChunk();
+    }
+  };
+
+  browse.append(h('div', { class: 'railhead' }, h('h2', null, 'Places')), rail, listWrap);
+  drawRail();
+  renderCountry();
 }
 
 /* ---------- search ---------- */
@@ -2250,21 +2452,56 @@ async function renderCity(slug, tab, area) {
     icon('filter'), 'Filters', h('span', { class: 'count' }, ''));
   const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
   const match = h('span', { class: 'matchline' }, '');
-  /* Veg only belongs to eating places, and only where the data can divide the
-     list: if no restaurant here is marked veg, the chip can only empty the
-     screen, so it is not offered. */
-  const canVeg = canonKind(kind) === 'eat' && all.some(r => canonKind(r.kind) === 'eat' && vegState(r) !== '');
-  const vegToggle = canVeg
-    ? h('button', {
-        class: 'chipbtn vegtoggle', type: 'button', 'aria-pressed': String(state.filters.vegOnly),
-        onclick: () => {
-          state.filters.vegOnly = !state.filters.vegOnly;
-          writeVegOnly(state.filters.vegOnly);
-          paint();
-        }
-      }, h('span', { class: 'veg-mark' }), 'Veg only')
-    : null;
-  const bar = h('div', { class: 'filterbar' }, chip, vegToggle, reset, match);
+  /* Veg or non-veg belongs to eating places, and only where enough of them
+     carry a flag for the choice to mean anything. It never hides a place whose
+     kitchen nobody has verified. */
+  /* The control is always there on a city with places to eat, even before a
+     single flag has arrived. A control that comes and goes is the thing that
+     made him ask twice; a quiet line saying the data is not in yet is honest
+     and keeps the list untouched. */
+  const canDiet = canonKind(kind) === 'eat' && all.some(r => canonKind(r.kind) === 'eat');
+  const dietBtns = new Map();
+  const dietSeg = canDiet ? h('div', { class: 'dietseg', role: 'group', 'aria-label': 'Veg or non-veg' }) : null;
+  if (dietSeg) {
+    for (const [mode, label] of [['all', 'All'], ['veg', 'Veg'], ['nonveg', 'Non-veg']]) {
+      const n = h('span', { class: 'dietseg-n' }, '');
+      const b = h('button', {
+        class: 'dietseg-b', type: 'button', 'aria-pressed': String(state.filters.diet === mode),
+        onclick: () => { state.filters.diet = mode; writeDiet(mode); paint(); }
+      }, label, n);
+      dietBtns.set(mode, { btn: b, n });
+      dietSeg.append(b);
+    }
+  }
+  const dietNote = canDiet ? h('p', { class: 'dietnote', hidden: true }) : null;
+  const dietRow = canDiet ? h('div', { class: 'dietrow' }, dietSeg, dietNote) : null;
+  const paintDietNote = (rows, fallback) => {
+    if (!dietNote) return;
+    const diet = state.filters.diet;
+    if (!state.dietData) {
+      dietNote.hidden = false;
+      dietNote.textContent = 'The veg data is not in yet for this city, so the list is left as it is.';
+      return;
+    }
+    if (diet === 'all') { dietNote.hidden = true; dietNote.textContent = ''; return; }
+    if (fallback) {
+      dietNote.hidden = false;
+      dietNote.textContent = 'Nothing here is confirmed for that choice, so nothing is hidden and the full list stays.';
+      return;
+    }
+    const total = rows.length;
+    const keep = rows.filter(r => dietKeep(r, diet, true)).length;
+    const hid = total - keep;
+    const unread = rows.filter(r => (diet === 'veg' ? hasVeg(r) : hasNonVeg(r)) === null).length;
+    let line = diet === 'veg'
+      ? `${num(keep)} of ${num(total)} can feed you veg`
+      : `${num(keep)} of ${num(total)} serve non-veg`;
+    if (hid) line += ` \u00b7 ${num(hid)} hidden`;
+    if (unread) line += ` \u00b7 ${num(unread)} unread, kept`;
+    dietNote.hidden = false;
+    dietNote.textContent = line;
+  };
+  const bar = h('div', { class: 'filterbar' }, chip, reset, match);
   const list = h('div', { id: 'list' });
 
   /* The neighbourhoods, as a way in rather than a label: ordered by how much
@@ -2289,19 +2526,37 @@ async function renderCity(slug, tab, area) {
     }
   })();
 
-  view.append(h('div', { class: 'stickybar' }, tabs, bar), rail, list);
+  view.append(h('div', { class: 'stickybar' }, tabs, bar, dietRow), rail, list);
 
   function paint() {
+    /* A choice made in a city that could support it must not go on filtering a
+       city that cannot: here the control is not even shown. */
+    if (!canDiet && state.filters.diet !== 'all') { state.filters.diet = 'all'; writeDiet('all'); }
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
-    const shown = tabRows.filter(r => passes(r) && (!state.filters.vegOnly || vegOk(r)));
+    /* Which question this city can answer: a menu-read count where the fields
+       have arrived, the old flag where they have not. */
+    state.dietData = dietDataPresent(tabRows);
+    let shown = tabRows.filter(r => passes(r));
+    /* A veg choice never empties the screen. If every flagged place here says
+       the other thing, the choice yields and the list stands: a blank page
+       teaches nothing, and a flag is not a reason to hide a whole city. */
+    let dietFallback = 0;
+    if (!shown.length && state.filters.diet !== 'all') {
+      const keep = state.filters.diet;
+      state.filters.diet = 'all';
+      shown = tabRows.filter(r => passes(r));
+      state.filters.diet = keep;
+      dietFallback = shown.length;
+    }
     const nActive = activeFilterCount();
     chip.dataset.active = nActive ? '1' : '0';
     chip.querySelector('.count').textContent = nActive ? String(nActive) : '';
     reset.hidden = !nActive;
-    if (vegToggle) {
-      vegToggle.dataset.active = state.filters.vegOnly ? '1' : '0';
-      vegToggle.setAttribute('aria-pressed', String(state.filters.vegOnly));
+    for (const [m, o] of dietBtns) {
+      o.btn.setAttribute('aria-pressed', String(state.filters.diet === m));
+      o.n.textContent = num(tabRows.filter(r => dietKeep(r, m, !!state.dietData)).length);
     }
+    paintDietNote(tabRows, dietFallback);
     match.textContent = shown.length === tabRows.length
       ? ''
       : `${num(shown.length)} of ${num(tabRows.length)}`;
@@ -2315,16 +2570,16 @@ async function renderCity(slug, tab, area) {
       return;
     }
     if (!shown.length) {
-      const vegOff = state.filters.vegMode === 'veg' && !tabRows.some(r => vegState(r) !== '');
+      const dietOn = state.filters.diet !== 'all';
       list.append(h('div', { class: 'empty' },
         h('h2', null, 'Nothing matches'),
-        h('p', null, vegOff
-          ? `Vegetarian is not verified for any of the ${num(tabRows.length)} places here, so nothing is being hidden as vegetarian in this city.`
+        h('p', null, dietOn
+          ? 'The veg choice is set, and another filter is narrowing the rest. Clear one and the list fills back up.'
           : 'Loosen a filter and the list fills back up.'),
         h('p', null, h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Clear all filters'))));
       return;
     }
-    const groups = groupRows(entry, shown);
+    const groups = groupRows(entry, shown, { area: !!area });
     const single = groups.length === 1;
     for (const g of groups) {
       const box = h('section', { class: 'area' });
@@ -2823,11 +3078,14 @@ function openViewer(urls, start, credit) {
 /* Diet, only where the data says so. Empty means no badge at all. */
 function vegBadge(row) {
   if (canonKind(row.kind) !== 'eat') return null;
-  const v = String(row.veg || '').trim().toLowerCase();
-  if (!v) return null;
-  if (v === 'pure veg') return h('span', { class: 'veg-badge pure' }, h('span', { class: 'veg-mark' }), 'Pure veg');
-  if (v === 'veg and non-veg') return h('span', { class: 'veg-badge mixed' }, h('span', { class: 'veg-mark' }), 'Veg & non-veg');
-  if (v === 'veg available') return h('span', { class: 'veg-badge avail' }, h('span', { class: 'veg-mark' }), 'Veg available');
+  const c = vegClass(row);
+  if (!c) return null;
+  const said = String(row.veg_flag || row.veg || '').toLowerCase();
+  if (c === 'veg') {
+    return h('span', { class: 'veg-badge pure' }, h('span', { class: 'veg-mark' }),
+      /pure/.test(said) ? 'Pure veg' : 'Vegetarian');
+  }
+  if (c === 'options') return h('span', { class: 'veg-badge avail' }, h('span', { class: 'veg-mark' }), 'Veg available');
   return null;
 }
 
@@ -2857,32 +3115,75 @@ function menuBlock(row) {
   if (raw.length) {
     const cur = row.menu_currency || 'INR';
     const anyPrice = raw.some(m => typeof m.price === 'number' && m.price > 0);
-    /* sections keep the menu's own shape; entries without one come first */
+    /* The menu's own sections, in the menu's own order. The section travels in
+       the data as "sec"; reading only "section" flattened every menu into one
+       run of dishes. A section of three items is three lines: nothing padded,
+       nothing invented, nothing repeated. */
+    const secName = m => String(m.section || m.sec || '').replace(/\s+/g, ' ').trim().replace(/[.:;,]+$/, '');
+    const dishName = m => String(m.item || '').replace(/\s+/g, ' ').trim().replace(/\.$/, '');
+    /* Delivery menus list the same dish twice with a plural or a full stop
+       moved: "Waffles" and "Waffle", "OG" and "O.g". Same dish, one line. */
+    const dishKey = m => {
+      const w = dishName(m).toLowerCase().replace(/\./g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim().split(' ');
+      if (w.length > 1 && w[w.length - 1].endsWith('s') && w[w.length - 1].length > 3) w[w.length - 1] = w[w.length - 1].slice(0, -1);
+      return w.join(' ');
+    };
     const order = [];
     const bySection = new Map();
     for (const m of raw) {
-      const sec = (m.section || '').trim();
+      const sec = secName(m);
       if (!bySection.has(sec)) { bySection.set(sec, []); order.push(sec); }
       bySection.get(sec).push(m);
     }
     const list = h('div', { class: 'menulist' + (anyPrice ? '' : ' noprice') });
+    const buildList = () => {
+    list.innerHTML = '';
     for (const sec of order) {
+      /* A dish printed twice in one section is one line. The same dish under
+         two headings is the menu's own doing, so both stay. */
+      const seen = new Set();
+      const dishes = [];
+      for (const m of bySection.get(sec)) {
+        if (state.filters.menuVeg && dishVeg(m) === 'non') continue;
+        const key = dishKey(m);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        dishes.push(m);
+      }
+      if (!dishes.length) continue;
       if (sec) list.append(h('p', { class: 'menusec' }, sec));
-      const dishes = bySection.get(sec).filter(m => !state.filters.menuVeg || dishVeg(m) !== 'non');
-      for (const m of dishes.slice(0, 60)) {
+      for (const m of dishes) {
         const note = (m.note || '').trim();
         const veg = dishVeg(m);
         list.append(h('div', { class: 'menuitem' },
           h('span', { class: 'menudish' },
             veg ? h('span', { class: 'vegmark ' + veg, 'aria-label': veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian' }) : null,
-            m.item, note ? h('span', { class: 'menunote' }, ' ' + note) : null),
+            dishName(m), note ? h('span', { class: 'menunote' }, ' ' + note) : null),
           h('span', { class: 'menudots' }),
           h('span', { class: 'menuprice' }, anyPrice && typeof m.price === 'number' && m.price > 0 ? money(m.price, cur) : '')));
       }
     }
     if (!list.children.length && state.filters.menuVeg) {
-      box.append(h('p', { class: 'menu-sub' }, 'No veg dishes are listed here. Turn off "Veg dishes only" to see the rest.'));
+      list.append(h('p', { class: 'menu-sub' }, 'No veg dishes are listed here. Turn this off to see the rest.'));
     }
+    };
+    /* The filter sits with the menu it filters, above the first section. It
+       hides dishes, never the place: a restaurant with no veg dish left still
+       stands, it simply has nothing to show here. */
+    if (raw.some(m => dishVeg(m) === 'non')) {
+      const vegBtn = h('button', {
+        class: 'chipbtn vegtoggle menuveg', type: 'button',
+        'aria-pressed': String(state.filters.menuVeg),
+        onclick: () => {
+          state.filters.menuVeg = !state.filters.menuVeg;
+          writeMenuVeg(state.filters.menuVeg);
+          vegBtn.setAttribute('aria-pressed', String(state.filters.menuVeg));
+          buildList();
+        }
+      }, h('span', { class: 'veg-mark' }), 'Veg dishes only');
+      box.append(vegBtn);
+    }
+    buildList();
     box.append(list);
     if (link) {
       box.append(h('a', { class: 'compare-row', href: link, target: '_blank', rel: 'noopener noreferrer' },
@@ -3085,7 +3386,7 @@ async function renderPlace(slug, rawIdx) {
 
   const veg = vegState(row);
   const meta = [];
-  if (row.category) meta.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
+  if (catLabelFor(row)) meta.push(h('span', { class: 'cat' }, catLabelFor(row)));
   const hood = areaKey(row);
   if (hood) { meta.push(h('span', { class: 'sep' }, '·')); meta.push(h('span', null, hood)); }
   else { meta.push(h('span', { class: 'sep' }, '·')); meta.push(h('span', null, entry.city)); }
@@ -3155,7 +3456,7 @@ async function renderPlace(slug, rawIdx) {
   /* the hero already says the name and the area, so the line under it only
      carries what is new */
   const metaNoPhoto = [];
-  if (row.category) metaNoPhoto.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
+  if (catLabelFor(row)) metaNoPhoto.push(h('span', { class: 'cat' }, catLabelFor(row)));
   metaNoPhoto.push(h('span', { class: 'sep' }, '·'));
   metaNoPhoto.push(h('span', null, areaKey(row) || entry.city));
   if (veg === 'veg') metaNoPhoto.push(h('span', { class: 'vegdot' }, 'Veg'));
@@ -3588,7 +3889,7 @@ function openSheet(entry, kind) {
   /* categories present in this tab */
   const catCounts = new Map();
   for (const r of tabRows) {
-    const k = catKey(r);
+    const k = catLabelFor(r);
     /* A row with no category gets no chip. An "Uncategorised" box would be a
        label the data never gave us, and it confuses more than it filters. */
     if (!k) continue;
@@ -3597,13 +3898,13 @@ function openSheet(entry, kind) {
   const cats = [...catCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   const catBox = h('div', { class: 'checklist' });
   for (const [key, n] of cats) {
-    const id = 'cat-' + (key || 'none');
+    const id = 'cat-' + (key || 'none').toLowerCase().replace(/[^a-z0-9]+/g, '-');
     const input = h('input', { type: 'checkbox', id, checked: f.cats.has(key) });
     input.addEventListener('change', () => {
       if (input.checked) f.cats.add(key); else f.cats.delete(key);
       onChange();
     });
-    catBox.append(h('label', { class: 'check', for: id }, input, `${catLabel(key)} (${n})`));
+    catBox.append(h('label', { class: 'check', for: id }, input, `${key} (${n})`));
   }
   if (cats.length >= 2) body.append(group('Category', catBox));
 
@@ -3671,30 +3972,33 @@ function openSheet(entry, kind) {
   /* Vegetarian: only when the data can actually divide the list. "Not
      verified" is never offered as a choice, because it is not a kind of food.
      A row with no veg evidence simply is not filtered by this facet. */
-  const vegCounts = new Map();
-  for (const r of tabRows) {
-    const v = vegState(r);
-    if (v) vegCounts.set(v, (vegCounts.get(v) || 0) + 1);
-  }
-  if (vegCounts.size >= 2) {
-    const vegSeg = h('div', { class: 'segmented' });
-    const vegOpts = [['any', 'Any']];
-    if (vegCounts.get('veg')) vegOpts.push(['veg', `Vegetarian (${num(vegCounts.get('veg'))})`]);
-    if (vegCounts.get('options')) vegOpts.push(['options', `Veg options (${num(vegCounts.get('options'))})`]);
-    const vegBtns = new Map();
-    for (const [mode, label] of vegOpts) {
+  /* The same three choices as the bar, from the same rule, so the sheet and
+     the bar can never disagree about what "veg" means. */
+  const sheetData = dietDataPresent(tabRows);
+  if (canonKind(kind) === 'eat' && !sheetData) {
+    body.append(group('Veg or non-veg', h('p', { class: 'fnote' }, 'The veg data is not in yet for this city, so the list is left as it is.')));
+  } else if (canonKind(kind) === 'eat') {
+    const dietSeg = h('div', { class: 'segmented' });
+    const dietBtns = new Map();
+    const dietOpts = [['all', 'All'], ['veg', 'Veg'], ['nonveg', 'Non-veg']].map(([m, label]) => {
+      const n = tabRows.filter(r => dietKeep(r, m, sheetData)).length;
+      return [m, `${label} (${num(n)})`];
+    });
+    for (const [mode, label] of dietOpts) {
       const btn = h('button', {
-        class: 'seg', type: 'button', 'aria-pressed': String(f.vegMode === mode),
+        class: 'seg', type: 'button', 'aria-pressed': String(f.diet === mode),
         onclick: () => {
-          f.vegMode = mode;
-          for (const [m, b] of vegBtns) b.setAttribute('aria-pressed', String(m === mode));
+          f.diet = mode;
+          writeDiet(mode);
+          for (const [m, b] of dietBtns) b.setAttribute('aria-pressed', String(m === mode));
           onChange();
         }
       }, label);
-      vegBtns.set(mode, btn);
-      vegSeg.append(btn);
+      dietBtns.set(mode, btn);
+      dietSeg.append(btn);
     }
-    body.append(group('Vegetarian', vegSeg));
+    body.append(group('Veg or non-veg', dietSeg));
+    body.append(h('p', { class: 'fnote' }, 'Veg asks whether a menu has a veg dish, not whether the restaurant is vegetarian. A place whose menu nobody has read stays in both lists.'));
   }
 
   /* Dishes, not restaurants: this one changes what a menu shows, so it is its
@@ -3719,9 +4023,9 @@ function openSheet(entry, kind) {
     }
     body.append(group('In menus', dishSeg));
     body.append(h('p', { class: 'fnote' }, 'Hides non-veg dishes inside a menu. Egg dishes stay, marked. No place leaves the list.'));
-  } else if (f.vegMode !== 'any') {
-    /* the facet cannot divide this list, so it cannot be left filtering it */
-    f.vegMode = 'any';
+  } else if (f.diet !== 'all') {
+    /* the control cannot be offered here, so it cannot be left filtering */
+    f.diet = 'all';
   }
 
   sheet.append(
