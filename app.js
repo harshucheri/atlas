@@ -2734,7 +2734,15 @@ async function renderHotel(slug, idx) {
   if (shots.length) {
     const urls = shots.slice(0, 6);
     urls.forEach((src, n) => {
-      const img = h('img', { class: 'strip-img', src, alt: row.name, referrerpolicy: 'no-referrer', loading: 'lazy', decoding: 'async' });
+      /* Every frame in the strip is given its source now, rather than left to
+         the browser's lazy heuristics: inside a sideways scroller a lazy image
+         can sit unpainted until the strip itself is scrolled, which reads as an
+         empty frame. The hero leads at high priority, the rest at low, so the
+         strip never holds up the page. */
+      const img = h('img', {
+        class: 'strip-img', src, alt: row.name, referrerpolicy: 'no-referrer',
+        decoding: 'async', fetchpriority: n === 0 ? 'high' : 'low'
+      });
       img.addEventListener('error', () => { if (img.parentNode) img.parentNode.remove(); });
       strip.append(h('button', {
         class: 'strip-frame', type: 'button',
