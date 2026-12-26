@@ -808,10 +808,6 @@ function vegState(r) {
   const c = vegClass(r);
   return c === 'veg' ? 'veg' : c === 'options' ? 'options' : '';
 }
-/* One flagged place is enough to offer the choice: the control hides only what
-   it can prove, so it is never wrong, and it fills in as the per-venue flags
-   arrive. A city with no flags at all gets no three dead buttons. */
-const DIET_FLOOR = 1;
 /* Read during the first tick, before this file's own consts are initialised,
    so the key is written out rather than referenced. */
 function readMenuVeg() {
@@ -1085,7 +1081,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=106', srcset: './hero-sm.jpg?v=106 700w, ./hero.jpg?v=106 1000w', sizes: '100vw',
+    src: './hero.jpg?v=107', srcset: './hero-sm.jpg?v=107 700w, ./hero.jpg?v=107 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2271,8 +2267,11 @@ async function renderCity(slug, tab, area) {
   /* Veg or non-veg belongs to eating places, and only where enough of them
      carry a flag for the choice to mean anything. It never hides a place whose
      kitchen nobody has verified. */
-  const flaggedHere = all.filter(r => canonKind(r.kind) === 'eat' && vegClass(r) !== '').length;
-  const canDiet = canonKind(kind) === 'eat' && flaggedHere >= DIET_FLOOR;
+  /* The control is always there on a city with places to eat, even before a
+     single flag has arrived. A control that comes and goes is the thing that
+     made him ask twice; a quiet line saying the data is not in yet is honest
+     and keeps the list untouched. */
+  const canDiet = canonKind(kind) === 'eat' && all.some(r => canonKind(r.kind) === 'eat');
   const dietBtns = new Map();
   const dietSeg = canDiet ? h('div', { class: 'dietseg', role: 'group', 'aria-label': 'Veg or non-veg' }) : null;
   if (dietSeg) {
@@ -2291,7 +2290,12 @@ async function renderCity(slug, tab, area) {
     if (!dietNote) return;
     const diet = state.filters.diet;
     const flaggedRows = rows.filter(r => vegClass(r) !== '');
-    if (diet === 'all' || !flaggedRows.length) { dietNote.hidden = true; dietNote.textContent = ''; return; }
+    if (!flaggedRows.length) {
+      dietNote.hidden = false;
+      dietNote.textContent = 'The veg data is not in yet for this city, so nothing here is hidden.';
+      return;
+    }
+    if (diet === 'all') { dietNote.hidden = true; dietNote.textContent = ''; return; }
     const vegN = flaggedRows.filter(r => vegClass(r) === 'veg').length;
     const nonN = flaggedRows.filter(r => vegClass(r) === 'nonveg').length;
     const hid = diet === 'veg' ? nonN : vegN;
@@ -3752,7 +3756,9 @@ function openSheet(entry, kind) {
   /* The same three choices as the bar, from the same rule, so the sheet and
      the bar can never disagree about what "veg" means. */
   const dietFlagged = tabRows.filter(r => vegClass(r) !== '');
-  if (canonKind(kind) === 'eat' && dietFlagged.length >= DIET_FLOOR) {
+  if (canonKind(kind) === 'eat' && !dietFlagged.length) {
+    body.append(group('Veg or non-veg', h('p', { class: 'fnote' }, 'The veg data is not in yet for this city, so nothing is hidden.')));
+  } else if (canonKind(kind) === 'eat') {
     const vegN = dietFlagged.filter(r => vegClass(r) === 'veg').length;
     const nonN = dietFlagged.filter(r => vegClass(r) === 'nonveg').length;
     const dietSeg = h('div', { class: 'segmented' });
