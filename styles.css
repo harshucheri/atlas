@@ -188,11 +188,7 @@ body[data-screen="home"] .brand-name { display: none; }
   margin-top: -22px; border-radius: 22px 22px 0 0;
 }
 body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-top: 18px; }
-.sugrow {
-  display: flex; gap: 7px; overflow-x: auto; padding: 10px 0 0;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch;
-}
-.sugrow::-webkit-scrollbar { display: none; }
+.sugrow { display: flex; flex-wrap: wrap; gap: 7px; padding: 10px 0 0; max-width: 100%; }
 .sug {
   flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px;
   height: 32px; padding: 0 12px; border-radius: 999px;
@@ -260,9 +256,8 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 .railhead h2 { font-family: var(--serif); font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
 .railhead span { font-size: 12px; color: var(--ink3); }
 .rail {
-  display: flex; gap: 11px; overflow-x: auto; padding: 2px 18px 4px;
-  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
+  display: flex; flex-wrap: wrap; gap: 11px; padding: 2px 18px 4px;
+  max-width: 100%;
 }
 .rail::-webkit-scrollbar { display: none; }
 .railcard {
@@ -280,7 +275,8 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 
 /* country + city grid */
 .sentinel { height: 1px; }
-.citygrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 2px 18px 8px; }
+.citygrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 2px 18px 8px; }
+.citygrid > * { min-width: 0; }
 .citycard {
   background: var(--card); border: 1px solid var(--line); border-radius: 15px;
   overflow: hidden; box-shadow: var(--shadow);
@@ -434,10 +430,11 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 .areahead { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 16px 0 8px; }
 .areaname { font-size: 11px; font-weight: 650; letter-spacing: .13em; text-transform: uppercase; color: var(--ink3); }
 .areacount { font-size: 11.5px; color: var(--ink3); font-variant-numeric: tabular-nums; }
-.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 12px; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+.cards > * { min-width: 0; }
 .cards.hotelcards { display: flex; flex-direction: column; gap: 10px; }
 
-.place-wrap { position: relative; display: block; }
+.place-wrap { position: relative; display: block; min-width: 0; max-width: 100%; }
 .place { display: block; padding: 0; }
 .place-art {
   position: relative; aspect-ratio: 4 / 3; border-radius: 13px; overflow: hidden;
@@ -456,6 +453,7 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
   font-family: var(--serif);
   font-size: 16.5px; font-weight: 600; line-height: 1.2; letter-spacing: -.016em;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  overflow-wrap: anywhere;
 }
 .place-line {
   margin-top: 3px; font-size: 12px; color: var(--ink3);
@@ -984,11 +982,13 @@ body[data-screen="home"] .topbar .brand { display: none; }
 }
 
 /* the neighbourhoods, as a way in */
+/* A chip row wraps onto a second line instead of running off the edge of the
+   phone. A row clipped mid-word reads as a broken page, and the reader cannot
+   see what is out there to tap. */
 .arearail {
-  display: flex; gap: 7px; overflow-x: auto; padding: 2px 18px 12px;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  display: flex; flex-wrap: wrap; gap: 7px; padding: 2px 18px 12px;
+  max-width: 100%;
 }
-.arearail::-webkit-scrollbar { display: none; }
 .areachip {
   flex: 0 0 auto; display: inline-flex; align-items: baseline; gap: 6px;
   height: 34px; padding: 0 12px; border-radius: 999px;
@@ -1105,3 +1105,12 @@ body[data-screen="home"] .topbar .brand { display: none; }
   .detail-strip .strip-frame .strip-img { height: 460px; }
   .detail-body { max-width: 780px; margin: 0 auto; padding: 30px 8px 0; }
 }
+
+/* ---------- width discipline ----------
+   Nothing in this app may be wider than the screen. A page that scrolls
+   sideways feels broken on a phone even when every card on it is right, so
+   every container is capped and every row of chips wraps. */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, video, canvas { max-width: 100%; }
+.stickybar, .filterbar, .searchwrap, .cards, .citygrid, .detail-strip, .menulist { max-width: 100%; min-width: 0; }
+.filterbar { flex-wrap: wrap; row-gap: 8px; }

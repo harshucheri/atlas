@@ -265,6 +265,11 @@ const COUNTRY_CURRENCY = {
   'mauritius': 'MUR', 'seychelles': 'SCR', 'australia': 'AUD', 'new zealand': 'NZD',
   'fiji': 'FJD'
 };
+
+/* Every currency the app may have to read or convert: the ones a reader can
+   pick, plus every local currency a source can quote. */
+const RATE_CODES = new Set([...CURRENCIES.map(c => c[0]), ...Object.values(COUNTRY_CURRENCY)]);
+const KNOWN_CODES = RATE_CODES;
 function currentCountry() {
   const c = state.current || {};
   const e = c.slug ? findEntry(c.slug) : null;
@@ -304,7 +309,7 @@ function refreshRates() {
         source: 'open.er-api.com', savedAt: Date.now(),
         rates: {}
       };
-      for (const [code] of CURRENCIES) if (d.rates[code]) slim.rates[code] = d.rates[code];
+      for (const code of RATE_CODES) if (d.rates[code]) slim.rates[code] = d.rates[code];
       if (!ratesUsable(slim)) return;
       state.rates = slim;
       try { localStorage.setItem('gp.rates', JSON.stringify(slim)); } catch (e) { }
@@ -318,19 +323,36 @@ function refreshRates() {
 function parsePrice(text) {
   const s = (text || '').trim();
   if (!s) return null;
-  const m = s.match(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?([\d,]+(?:\.\d+)?)/i);
-  if (!m) return null;
-  const amount = parseFloat(m[2].replace(/,/g, ''));
-  if (!isFinite(amount) || amount <= 0) return null;
-  const raw = m[1].toUpperCase().replace('.', '');
-  let code = SYMBOL_TO_CODE[m[1]] || null;
-  if (!code) {
-    if (raw === 'RS') code = 'INR';
-    else if (raw === 'AED') code = 'AED';
-    else if (raw === 'S$') code = 'SGD';
+  /* A booking site writes "EUR 154"; a menu writes "₹625". Both are a currency
+     and an amount, and both must be read, or a foreign figure is printed raw
+     under the reader's own currency chip. */
+  const sym = s.match(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?([\d][\d,]*(?:\.\d+)?)/i);
+  if (sym) {
+    const amount = parseFloat(sym[2].replace(/,/g, ''));
+    if (!isFinite(amount) || amount <= 0) return null;
+    const raw = sym[1].toUpperCase().replace('.', '');
+    let code = SYMBOL_TO_CODE[sym[1]] || null;
+    if (!code) {
+      if (raw === 'RS') code = 'INR';
+      else if (raw === 'AED') code = 'AED';
+      else if (raw === 'S$') code = 'SGD';
+    }
+    if (!code) return null;
+    const numStart = sym.index + sym[0].lastIndexOf(sym[2]);
+    return { amount, code, numStart, numEnd: numStart + sym[2].length, tokStart: sym.index, tokEnd: sym.index + sym[0].length };
   }
-  if (!code) return null;
-  return { amount, code };
+  const iso = s.match(/\b([A-Z]{3})\b\s?([\d][\d,]*(?:\.\d+)?)/) ||
+              s.match(/([\d][\d,]*(?:\.\d+)?)\s?\b([A-Z]{3})\b/);
+  if (iso) {
+    const codeFirst = /^[A-Z]{3}$/.test(iso[1]);
+    const code = codeFirst ? iso[1] : iso[2];
+    const num = codeFirst ? iso[2] : iso[1];
+    if (!KNOWN_CODES.has(code)) return null;
+    const amount = parseFloat(num.replace(/,/g, ''));
+    if (!isFinite(amount) || amount <= 0) return null;
+    return { amount, code, numStart: iso.index, numEnd: iso.index + iso[0].length, tokStart: iso.index, tokEnd: iso.index + iso[0].length };
+  }
+  return null;
 }
 
 function money(amount, code) {
@@ -379,21 +401,24 @@ function priceText(text) {
   const target = displayCurrency();
   const p = parsePrice(s);
   if (!p) return s;
-  /* Same currency: still tidy the number, so 1400 reads 1,400 like every other
-     price in the app. The symbol and the words around it are left as written. */
+  /* Same currency: tidy the number and leave the words around it alone. */
   if (p.code === target) {
-    return s.replace(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?[\d,]+(?:\.\d+)?/i, m => m.replace(/[\d,]+(?:\.\d+)?$/, grouped(p.amount)));
+    return s.slice(0, p.numStart) + grouped(p.amount) + s.slice(p.numEnd);
   }
-  if (!state.rates || !state.rates.rates) return s;
-  const from = state.rates.rates[p.code];
-  const to = state.rates.rates[target];
-  if (!from || !to) return s;
-  const converted = p.amount / from * to;
-  const shown = money(converted, target);
-  /* Replace just the amount and keep the words around it. The replacement goes
-     through a function: a plain string would read "$1" inside the formatted
-     money as a capture reference and print the wrong number. */
-  return s.replace(/(₹|Rs\.?|\$|£|€|฿|Rp|AED|S\$)\s?[\d,]+(?:\.\d+)?/i, () => shown + ' approx');
+  const shown = convertMoney(p.amount, p.code, target);
+  if (shown == null) return s;
+  /* A converted figure replaces the currency and the number together, so the
+     words around it cannot disagree with the number. */
+  return s.slice(0, p.tokStart) + shown + ' approx' + s.slice(p.tokEnd);
+}
+
+/* One conversion, used by every money path in the app. Null when the rate set
+   cannot answer, so nothing is ever guessed. */
+function convertMoney(amount, from, to) {
+  if (from === to) return money(amount, to);
+  const rates = state.rates && state.rates.rates;
+  if (!rates || !rates[from] || !rates[to]) return null;
+  return money(amount / rates[from] * rates[to], to);
 }
 
 function currencyLabel() {
@@ -1183,7 +1208,9 @@ function placeCard(entry, row, i, opts) {
 }
 
 function hotelCard(entry, row) {
-  const photo = (row.photo || '').trim();
+  /* The same chain as every other card, so a hotel that arrives with img
+     instead of photo is not shown as "No photo". */
+  const photo = (rowImages(row)[0] || '').trim();
   const blank = () => h('div', { class: 'hotel-art-none' }, h('span', null, 'No photo'));
   let art = blank();
   if (photo) {
@@ -1230,7 +1257,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=113', srcset: './hero-sm.jpg?v=113 700w, ./hero.jpg?v=113 1000w', sizes: '100vw',
+    src: './hero.jpg?v=114', srcset: './hero-sm.jpg?v=114 700w, ./hero.jpg?v=114 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2463,55 +2490,6 @@ async function renderCity(slug, tab, area) {
     icon('filter'), 'Filters', h('span', { class: 'count' }, ''));
   const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
   const match = h('span', { class: 'matchline' }, '');
-  /* Veg or non-veg belongs to eating places, and only where enough of them
-     carry a flag for the choice to mean anything. It never hides a place whose
-     kitchen nobody has verified. */
-  /* The control is always there on a city with places to eat, even before a
-     single flag has arrived. A control that comes and goes is the thing that
-     made him ask twice; a quiet line saying the data is not in yet is honest
-     and keeps the list untouched. */
-  const canDiet = canonKind(kind) === 'eat' && all.some(r => canonKind(r.kind) === 'eat');
-  const dietBtns = new Map();
-  const dietSeg = canDiet ? h('div', { class: 'dietseg', role: 'group', 'aria-label': 'Veg or non-veg' }) : null;
-  if (dietSeg) {
-    for (const [mode, label] of [['all', 'All'], ['veg', 'Veg'], ['nonveg', 'Non-veg']]) {
-      const n = h('span', { class: 'dietseg-n' }, '');
-      const b = h('button', {
-        class: 'dietseg-b', type: 'button', 'aria-pressed': String(state.filters.diet === mode),
-        onclick: () => { state.filters.diet = mode; writeDiet(mode); paint(); }
-      }, label, n);
-      dietBtns.set(mode, { btn: b, n });
-      dietSeg.append(b);
-    }
-  }
-  const dietNote = canDiet ? h('p', { class: 'dietnote', hidden: true }) : null;
-  const dietRow = canDiet ? h('div', { class: 'dietrow' }, dietSeg, dietNote) : null;
-  const paintDietNote = (rows, fallback) => {
-    if (!dietNote) return;
-    const diet = state.filters.diet;
-    if (!state.dietData) {
-      dietNote.hidden = false;
-      dietNote.textContent = 'The veg data is not in yet for this city, so the list is left as it is.';
-      return;
-    }
-    if (diet === 'all') { dietNote.hidden = true; dietNote.textContent = ''; return; }
-    if (fallback) {
-      dietNote.hidden = false;
-      dietNote.textContent = 'Nothing here is confirmed for that choice, so nothing is hidden and the full list stays.';
-      return;
-    }
-    const total = rows.length;
-    const keep = rows.filter(r => dietKeep(r, diet, true)).length;
-    const hid = total - keep;
-    const unread = rows.filter(r => (diet === 'veg' ? hasVeg(r) : hasNonVeg(r)) === null).length;
-    let line = diet === 'veg'
-      ? `${num(keep)} of ${num(total)} can feed you veg`
-      : `${num(keep)} of ${num(total)} serve non-veg`;
-    if (hid) line += ` \u00b7 ${num(hid)} hidden`;
-    if (unread) line += ` \u00b7 ${num(unread)} unread, kept`;
-    dietNote.hidden = false;
-    dietNote.textContent = line;
-  };
   const bar = h('div', { class: 'filterbar' }, chip, reset, match);
   const list = h('div', { id: 'list' });
 
@@ -2537,37 +2515,23 @@ async function renderCity(slug, tab, area) {
     }
   })();
 
-  view.append(h('div', { class: 'stickybar' }, tabs, bar, dietRow), rail, list);
+  view.append(h('div', { class: 'stickybar' }, tabs, bar), rail, list);
 
   function paint() {
-    /* A choice made in a city that could support it must not go on filtering a
-       city that cannot: here the control is not even shown. */
-    if (!canDiet && state.filters.diet !== 'all') { state.filters.diet = 'all'; writeDiet('all'); }
+    /* The veg question belongs to a menu, not to the top of a city list: the
+       list itself is never filtered by it. */
+    if (state.filters.diet !== 'all') { state.filters.diet = 'all'; writeDiet('all'); }
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
-    /* Which question this city can answer: a menu-read count where the fields
-       have arrived, the old flag where they have not. */
-    state.dietData = dietDataPresent(tabRows);
     let shown = tabRows.filter(r => passes(r));
     /* A veg choice never empties the screen. If every flagged place here says
        the other thing, the choice yields and the list stands: a blank page
        teaches nothing, and a flag is not a reason to hide a whole city. */
-    let dietFallback = 0;
-    if (!shown.length && state.filters.diet !== 'all') {
-      const keep = state.filters.diet;
-      state.filters.diet = 'all';
-      shown = tabRows.filter(r => passes(r));
-      state.filters.diet = keep;
-      dietFallback = shown.length;
-    }
+
     const nActive = activeFilterCount();
     chip.dataset.active = nActive ? '1' : '0';
     chip.querySelector('.count').textContent = nActive ? String(nActive) : '';
     reset.hidden = !nActive;
-    for (const [m, o] of dietBtns) {
-      o.btn.setAttribute('aria-pressed', String(state.filters.diet === m));
-      o.n.textContent = num(tabRows.filter(r => dietKeep(r, m, !!state.dietData)).length);
-    }
-    paintDietNote(tabRows, dietFallback);
+
     match.textContent = shown.length === tabRows.length
       ? ''
       : `${num(shown.length)} of ${num(tabRows.length)}`;
@@ -2581,12 +2545,9 @@ async function renderCity(slug, tab, area) {
       return;
     }
     if (!shown.length) {
-      const dietOn = state.filters.diet !== 'all';
       list.append(h('div', { class: 'empty' },
         h('h2', null, 'Nothing matches'),
-        h('p', null, dietOn
-          ? 'The veg choice is set, and another filter is narrowing the rest. Clear one and the list fills back up.'
-          : 'Loosen a filter and the list fills back up.'),
+        h('p', null, 'Loosen a filter and the list fills back up.'),
         h('p', null, h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Clear all filters'))));
       return;
     }
@@ -2811,9 +2772,25 @@ function citiesNear(lat, lon, limitKm) {
   return out;
 }
 
+/* City positions arrive in their own small file. A page that needs them waits
+   for that file rather than telling the reader to come back later. */
+let geoPromise = null;
+function loadGeo() {
+  if (!geoPromise) {
+    geoPromise = fetch(dq('data/geo.json'))
+      .then(r => (r.ok ? r.json() : null))
+      .then(d => { if (d) state.geo = d; return state.geo; })
+      .catch(() => state.geo);
+  }
+  return geoPromise;
+}
+
 function nearMe(btn) {
   if (!navigator.geolocation) { toast('This browser cannot share a location'); return; }
-  if (!state.geo) { toast('Still loading city positions. Try again in a moment.'); return; }
+  if (!state.geo) {
+    loadGeo().then(() => { if (state.geo) nearMe(btn); else toast('City positions are not available right now.'); });
+    return;
+  }
   const label = btn.lastChild;
   const original = label.nodeValue;
   btn.disabled = true;
@@ -2830,6 +2807,7 @@ function nearMe(btn) {
 }
 
 async function renderNear(arg) {
+  await loadGeo();
   const [lat, lon] = String(arg).split(',').map(Number);
   const token = ++routeToken;
   closeSheet(true);
@@ -2937,6 +2915,19 @@ function hotelStay(row) {
   return { in: iso(d), out: iso(new Date(d.getTime() + 86400000)) };
 }
 
+/* A link that opens a search is not the hotel's page, and a button that says
+   "Agoda" over a search is a promise the link cannot keep. */
+function linkKind(href, flag) {
+  if (flag === 'search' || flag === true) return 'search';
+  if (flag === 'page') return 'page';
+  const u = String(href || '');
+  /* A property page carries its dates in the query, so dates prove nothing.
+     What proves a search is a search path or a search parameter. */
+  if (/\/(hotel-search|hotels\/list|search|sr)\b/i.test(u)) return 'search';
+  if (/[?&](ss|destination|keyword|q|query|searchText|searchtext)=/i.test(u)) return 'search';
+  return 'page';
+}
+
 function compareRows(row, entry, stay) {
   const out = [];
   const cmp = row.compare || {};
@@ -2945,11 +2936,13 @@ function compareRows(row, entry, stay) {
   for (const app of order) {
     if (app === 'booking') {
       if (!booking) continue;
+      const kind = linkKind(booking, cmp.booking_kind);
       out.push({
         app: APP_LABEL.booking,
         href: booking,
-        price: (row.price_note || '').trim() ? (row.price_note || '').replace(/\s*\(.*$/, '').trim() : '',
-        note: "Booking's price, for the stated night",
+        kind,
+        price: kind === 'page' && (row.price_note || '').trim() ? (row.price_note || '').replace(/\s*\(.*$/, '').trim() : '',
+        note: kind === 'search' ? 'opens a search, not this hotel' : "Booking's price, for the stated night",
         anchor: true
       });
     } else if (app === 'google') {
@@ -2957,9 +2950,11 @@ function compareRows(row, entry, stay) {
          for a hotel we hold no link for. Either way it renders once. */
       const g = cmpEntry(cmp, 'google');
       if (g) {
+        const kind = linkKind(g.href, cmp.google_kind);
         out.push({
-          app: APP_LABEL.google, href: g.href, price: g.price,
-          note: g.price ? 'read ' + g.read : 'no price read yet \u00b7 opens the app'
+          app: APP_LABEL.google, href: g.href, kind,
+          price: kind === 'page' ? g.price : '',
+          note: kind === 'search' ? 'opens a search, not this hotel' : (g.price ? 'read ' + g.read : 'no price read yet \u00b7 opens the app')
         });
         continue;
       }
@@ -2969,16 +2964,19 @@ function compareRows(row, entry, stay) {
       out.push({
         app: APP_LABEL.google,
         href: `https://www.google.com/travel/search?q=${q}&checkin=${stay.in}&checkout=${stay.out}&adults=2&hl=en&gl=in`,
-        price: '', note: 'no price shown \u00b7 opens the app'
+        price: '', kind: 'search', note: 'opens a search \u00b7 no price shown'
       });
     } else {
       const e = cmpEntry(cmp, app);
       if (!e) continue;
+      const kind = linkKind(e.href, cmp[app + '_kind'] || cmp[app + '_search']);
       out.push({
         app: APP_LABEL[app] || app,
         href: e.href,
-        price: e.price,
-        note: e.price ? 'read ' + e.read : 'no price read yet \u00b7 opens the app'
+        kind,
+        price: kind === 'page' ? e.price : '',
+        note: kind === 'search' ? 'opens a search, not this hotel'
+          : (e.price ? 'read ' + e.read : 'no price read yet \u00b7 opens the app')
       });
     }
   }
@@ -2993,7 +2991,7 @@ function compareBlock(rows) {
   const list = h('div', { class: 'compare-list' });
   rows.forEach(r => {
     list.append(h('a', { class: 'compare-row', href: r.href, target: '_blank', rel: 'noopener noreferrer' },
-      h('span', { class: 'cr-app' }, r.app),
+      h('span', { class: 'cr-app' }, r.kind === 'search' ? r.app + ' search' : r.app),
       h('span', { class: 'cr-price', 'data-price': r.price || '' }, r.price ? priceText(r.price) : ''),
       h('span', { class: 'cr-note' }, r.note),
       h('span', { class: 'cr-go' }, icon('out'))));
@@ -3125,6 +3123,14 @@ function menuBlock(row) {
 
   if (raw.length) {
     const cur = row.menu_currency || 'INR';
+    const priceCur = displayCurrency();
+    /* A menu quoted in one currency, read by someone whose chip says another:
+       the figure follows the chip and the line below the head says what it was
+       converted from. */
+    const dishPrice = n => {
+      if (!(typeof n === 'number' && n > 0)) return '';
+      return convertMoney(n, cur, priceCur) || money(n, cur);
+    };
     const anyPrice = raw.some(m => typeof m.price === 'number' && m.price > 0);
     /* The menu's own sections, in the menu's own order. The section travels in
        the data as "sec"; reading only "section" flattened every menu into one
@@ -3171,7 +3177,7 @@ function menuBlock(row) {
             veg ? h('span', { class: 'vegmark ' + veg, 'aria-label': veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian' }) : null,
             dishName(m), note ? h('span', { class: 'menunote' }, ' ' + note) : null),
           h('span', { class: 'menudots' }),
-          h('span', { class: 'menuprice' }, anyPrice && typeof m.price === 'number' && m.price > 0 ? money(m.price, cur) : '')));
+          h('span', { class: 'menuprice' }, anyPrice ? dishPrice(m.price) : '')));
       }
     }
     if (!list.children.length && state.filters.menuVeg) {
@@ -3193,6 +3199,9 @@ function menuBlock(row) {
         }
       }, h('span', { class: 'veg-mark' }), 'Veg dishes only');
       box.append(vegBtn);
+    if (cur !== priceCur && anyPrice) {
+      box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));
+    }
     }
     buildList();
     box.append(list);
@@ -3985,33 +3994,6 @@ function openSheet(entry, kind) {
      A row with no veg evidence simply is not filtered by this facet. */
   /* The same three choices as the bar, from the same rule, so the sheet and
      the bar can never disagree about what "veg" means. */
-  const sheetData = dietDataPresent(tabRows);
-  if (canonKind(kind) === 'eat' && !sheetData) {
-    body.append(group('Veg or non-veg', h('p', { class: 'fnote' }, 'The veg data is not in yet for this city, so the list is left as it is.')));
-  } else if (canonKind(kind) === 'eat') {
-    const dietSeg = h('div', { class: 'segmented' });
-    const dietBtns = new Map();
-    const dietOpts = [['all', 'All'], ['veg', 'Veg'], ['nonveg', 'Non-veg']].map(([m, label]) => {
-      const n = tabRows.filter(r => dietKeep(r, m, sheetData)).length;
-      return [m, `${label} (${num(n)})`];
-    });
-    for (const [mode, label] of dietOpts) {
-      const btn = h('button', {
-        class: 'seg', type: 'button', 'aria-pressed': String(f.diet === mode),
-        onclick: () => {
-          f.diet = mode;
-          writeDiet(mode);
-          for (const [m, b] of dietBtns) b.setAttribute('aria-pressed', String(m === mode));
-          onChange();
-        }
-      }, label);
-      dietBtns.set(mode, btn);
-      dietSeg.append(btn);
-    }
-    body.append(group('Veg or non-veg', dietSeg));
-    body.append(h('p', { class: 'fnote' }, 'Veg asks whether a menu has a veg dish, not whether the restaurant is vegetarian. A place whose menu nobody has read stays in both lists.'));
-  }
-
   /* Dishes, not restaurants: this one changes what a menu shows, so it is its
      own group with its own wording. It never removes a place from the list. */
   if (tabRows.some(r => canonKind(r.kind) === 'eat')) {
@@ -4117,10 +4099,7 @@ async function boot() {
     renderError(`Could not load the city index (${e.message}). If you opened this file directly, serve the folder instead.`);
     return;
   }
-  fetch(dq(DATA_DIR + 'geo.json'))
-    .then(r => (r.ok ? r.json() : null))
-    .then(d => { if (d) state.geo = d; })
-    .catch(() => {});
+  loadGeo();
 
   fetch(dq(COVER_INDEX))
     .then(r => (r.ok ? r.json() : null))
