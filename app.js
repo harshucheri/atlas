@@ -53,6 +53,8 @@ function cityKinds(all) {
 const state = {
   entries: [],
   countries: [],
+  browseCountry: '',
+  browseMore: false,
   index: null,
   rows: new Map(),
   loading: new Map(),
@@ -1147,7 +1149,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=109', srcset: './hero-sm.jpg?v=109 700w, ./hero.jpg?v=109 1000w', sizes: '100vw',
+    src: './hero.jpg?v=110', srcset: './hero-sm.jpg?v=110 700w, ./hero.jpg?v=110 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -1443,13 +1445,15 @@ function cityCard(e) {
       h('div', { class: 'citycard-meta' }, e.country || '')));
 }
 
+/* Countries worth a chip before "More": the one this guide is mostly about,
+   then the countries with the most cities in it. The order is by how much there
+   is, not alphabetically, because a country with three cities is not what a
+   reader is looking for. */
+const COUNTRY_LEAD = ['India', 'Italy', 'Spain', 'United States', 'United Kingdom', 'France', 'United Arab Emirates', 'Germany'];
+const COUNTRY_SHORT = { 'United States': 'USA', 'United Kingdom': 'UK', 'United Arab Emirates': 'UAE' };
+
 function paintBrowse(browse) {
   browse.innerHTML = '';
-  browse.append(h('div', { class: 'railhead' }, h('h2', null, 'Places')));
-
-  /* Big cities first: a country's cities are ordered by how much is in them, so
-     the section leads with the places people actually want, not with whatever
-     sorts first alphabetically. */
   const groups = [];
   for (const country of state.countries) {
     const cities = state.entries.filter(e => e.country === country);
@@ -1457,33 +1461,81 @@ function paintBrowse(browse) {
     cities.sort((a, b) => (b.rows || 0) - (a.rows || 0) || a.city.localeCompare(b.city));
     groups.push({ country, cities, total: cities.reduce((n, e) => n + (e.rows || 0), 0) });
   }
-  groups.sort((a, b) => b.total - a.total || a.country.localeCompare(b.country));
+  if (!groups.length) return;
+  groups.sort((a, b) => b.cities.length - a.cities.length || a.country.localeCompare(b.country));
+  const byName = new Map(groups.map(g => [g.country, g]));
 
-  /* Countries arrive as the reader scrolls, so the first screen is instant
-     and the page never builds a thousand cards up front. */
-  const sentinel = h('div', { class: 'sentinel' });
-  browse.append(sentinel);
-  let i = 0;
-  let io = null;
-  const addChunk = () => {
-    const end = Math.min(i + 5, groups.length);
-    for (; i < end; i++) {
-      const g = groups[i];
-      browse.insertBefore(h('h2', { class: 'countryhead' }, g.country), sentinel);
-      const grid = h('div', { class: 'citygrid' });
-      for (const e of g.cities) grid.append(cityCard(e));
-      browse.insertBefore(grid, sentinel);
+  /* One country at a time. The chips are the way across, and a country with a
+     single city keeps its heading rather than being folded into another. */
+  const lead = [];
+  for (const name of COUNTRY_LEAD) { const g = byName.get(name); if (g) lead.push(g); }
+  const leadSet = new Set(lead.map(g => g.country));
+  const rest = groups.filter(g => !leadSet.has(g.country));
+  const all = lead.concat(rest);
+  if (!byName.has(state.browseCountry)) state.browseCountry = byName.has('India') ? 'India' : all[0].country;
+
+  const rail = h('div', { class: 'arearail countryrail', role: 'tablist', 'aria-label': 'Country' });
+  const moreBtn = h('button', { class: 'areachip countrychip more', type: 'button' }, '');
+  moreBtn.addEventListener('click', () => { state.browseMore = !state.browseMore; drawRail(); });
+
+  const drawRail = () => {
+    rail.innerHTML = '';
+    let shown = state.browseMore ? all : lead.slice();
+    /* A country chosen from behind "More" stays visible after it closes. */
+    if (!state.browseMore && !shown.some(g => g.country === state.browseCountry)) {
+      const sel = byName.get(state.browseCountry);
+      if (sel) shown = shown.concat([sel]);
     }
-    if (i >= groups.length && io) { io.disconnect(); io = null; }
+    for (const g of shown) {
+      rail.append(h('button', {
+        class: 'areachip countrychip', type: 'button', role: 'tab',
+        'aria-selected': String(g.country === state.browseCountry),
+        onclick: () => { state.browseCountry = g.country; drawRail(); renderCountry(); }
+      }, h('span', null, COUNTRY_SHORT[g.country] || g.country),
+         h('span', { class: 'areachip-n' }, num(g.cities.length))));
+    }
+    if (rest.length) {
+      moreBtn.textContent = state.browseMore ? 'Less' : `More (${num(rest.length)})`;
+      moreBtn.setAttribute('aria-expanded', String(!!state.browseMore));
+      rail.append(moreBtn);
+    }
   };
-  addChunk();
-  state.growBrowse = addChunk;
-  if ('IntersectionObserver' in window) {
-    io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '900px' });
-    io.observe(sentinel);
-  } else {
-    while (i < groups.length) addChunk();
-  }
+
+  const listWrap = h('div', { class: 'browselist' });
+  let io = null;
+  /* Cities arrive as the reader scrolls, so a country with hundreds of them
+     paints its first screen at once and the rest follows. */
+  const renderCountry = () => {
+    if (io) { io.disconnect(); io = null; }
+    listWrap.innerHTML = '';
+    const g = byName.get(state.browseCountry);
+    if (!g) return;
+    listWrap.append(h('h2', { class: 'countryhead' }, g.country));
+    const grid = h('div', { class: 'citygrid' });
+    const sentinel = h('div', { class: 'sentinel' });
+    listWrap.append(grid, sentinel);
+    let i = 0;
+    const addChunk = () => {
+      const end = Math.min(i + 24, g.cities.length);
+      for (; i < end; i++) grid.append(cityCard(g.cities[i]));
+      if (i >= g.cities.length) {
+        if (io) { io.disconnect(); io = null; }
+        if (sentinel.parentNode) sentinel.remove();
+      }
+    };
+    state.growBrowse = addChunk;
+    addChunk();
+    if (i < g.cities.length && 'IntersectionObserver' in window) {
+      io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '900px' });
+      io.observe(sentinel);
+    } else {
+      while (i < g.cities.length) addChunk();
+    }
+  };
+
+  browse.append(h('div', { class: 'railhead' }, h('h2', null, 'Places')), rail, listWrap);
+  drawRail();
+  renderCountry();
 }
 
 /* ---------- search ---------- */

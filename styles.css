@@ -986,6 +986,12 @@ body[data-screen="home"] .topbar .brand { display: none; }
 }
 .areachip-n { font-size: 11.5px; color: var(--ink3); font-variant-numeric: tabular-nums; }
 .areachip:active { background: var(--accent-soft); }
+
+/* Country chips: one country at a time, its own count on the chip. */
+.countrychip { cursor: pointer; font-family: inherit; }
+.countrychip[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.countrychip[aria-selected="true"] .areachip-n { color: color-mix(in srgb, var(--paper) 74%, transparent); }
+.countrychip.more { color: var(--ink2); border-style: dashed; }
 @media (min-width: 900px) {
   .arearail { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 14px; flex-wrap: wrap; overflow: visible; }
 }
