@@ -1,17 +1,17 @@
-const VERSION = 'gp-v126';
+const VERSION = 'gp-v127';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=126',
-  './app.js?v=126',
+  './styles.v127.css',
+  './app.v127.js',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
-  './hero.jpg?v=126',
-  './hero-sm.jpg?v=126'
+  './hero.jpg?v=127',
+  './hero-sm.jpg?v=127'
 ];
 
 self.addEventListener('message', event => {
