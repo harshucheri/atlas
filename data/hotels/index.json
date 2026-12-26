@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
  "cities": 140,
- "rows": 1198,
+ "rows": 1204,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -570,7 +570,7 @@
    "state": "Crete",
    "country": "Greece",
    "file": "heraklion.json",
-   "rows": 10,
+   "rows": 14,
    "kind": "hotel",
    "areas": 3,
    "depth": "full"
@@ -1390,10 +1390,13 @@
    "state": "Ionian Islands",
    "country": "Greece",
    "file": "zakynthos.json",
-   "rows": 4,
+   "rows": 6,
    "kind": "hotel",
-   "areas": 2,
-   "depth": "full"
+   "areas": 3,
+   "depth": "full",
+   "region": "Ionian Islands",
+   "bar": "Booking 9.0+ with 200+ reviews, or 9.5+ with 100+ reviews; cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye",
+   "note": "Each row records which line it cleared in bar_cleared. Rows priced on 29 Jun 2027 had no rate on 15 Jun."
   },
   {
    "city": "Zurich",

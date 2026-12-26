@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '116';
+const GEO_V = '117';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -1157,7 +1157,17 @@ function rowImages(row) {
   if (Array.isArray(row.imgs)) row.imgs.forEach(push);
   push(row.img);
   push(row.photo);
+  /* A file we hold ourselves, written relative to data/. It comes last, so a
+     gallery image from the listing still wins, but it is the one that is
+     actually there when nothing else is. */
+  const own = String(row.photo_file || '').trim().replace(/^\/+/, '');
+  if (own) push(dq('data/' + own));
   return out;
+}
+
+/* The drawn mark a card carries when it has no photograph at all. */
+function glyphNode(row) {
+  return h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic'));
 }
 
 function thumbWithFallback(url, alt, href) {
@@ -1205,8 +1215,14 @@ function placeCard(entry, row, i, opts) {
   const shot = opts.photo || photoFor(entry.slug, i, row);
   const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
   const art = h('div', { class: 'place-art' });
-  if (url) art.append(thumbWithFallback(url, '', href));
-  else art.append(h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic')));
+  if (url) {
+    const img = thumbWithFallback(url, '', href);
+    /* A file that is missing falls back to the mark, never to a broken image. */
+    img.addEventListener('error', () => { art.innerHTML = ''; art.append(glyphNode(row)); });
+    art.append(img);
+  } else {
+    art.append(glyphNode(row));
+  }
 
   const link = h('a', { class: 'place', href },
     art,
@@ -1272,7 +1288,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=116', srcset: './hero-sm.jpg?v=116 700w, ./hero.jpg?v=116 1000w', sizes: '100vw',
+    src: './hero.jpg?v=117', srcset: './hero-sm.jpg?v=117 700w, ./hero.jpg?v=117 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
