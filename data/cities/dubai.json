@@ -8641,7 +8641,39 @@
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in 20B St - opp. Lulu Supermarket - Al…, free.",
-  "state": "Dubai"
+  "state": "Dubai",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "11:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "11:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "11:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "11:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "11:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Hor Al Anz Community Facility-3",
@@ -8839,7 +8871,7 @@
   "review_count": 3048,
   "veg": "",
   "price_note": "Free",
-  "hours": "Mon 7am-10pm; Tue 7am-10pm; Wed 7am-10pm; Thu 7am-10pm; Fri 7am-10pm; Sat 7am-10pm; Sun 7am-10pm",
+  "hours": "Weekday 6-9 AM",
   "link": "https://www.google.com/maps/search/?api=1&query=Al+Rashidiya+Park&query_place_id=ChIJCwlVfvhdXz4RMIfijNlNvQU",
   "source": "beauty index",
   "last_checked": "2026-12-25",
@@ -8851,44 +8883,32 @@
   "hours_week": {
    "mon": [
     [
-     "07:00",
-     "22:00"
+     "06:00",
+     "09:00"
     ]
    ],
    "tue": [
     [
-     "07:00",
-     "22:00"
+     "06:00",
+     "09:00"
     ]
    ],
    "wed": [
     [
-     "07:00",
-     "22:00"
+     "06:00",
+     "09:00"
     ]
    ],
    "thu": [
     [
-     "07:00",
-     "22:00"
+     "06:00",
+     "09:00"
     ]
    ],
    "fri": [
     [
-     "07:00",
-     "22:00"
-    ]
-   ],
-   "sat": [
-    [
-     "07:00",
-     "22:00"
-    ]
-   ],
-   "sun": [
-    [
-     "07:00",
-     "22:00"
+     "06:00",
+     "09:00"
     ]
    ]
   }
@@ -11285,7 +11305,39 @@
   "description": "Beach in Jumeirah Beach - Jumeira Third - Jumeirah…, free.",
   "state": "Dubai",
   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Beach_%40_Jumeirah_Beach_Residence_%40_Dubai_Marina_%2815852332215%29.jpg/1280px-Beach_%40_Jumeirah_Beach_Residence_%40_Dubai_Marina_%2815852332215%29.jpg",
-  "img_credit": "Guilhem Vellut · CC BY 2.0"
+  "img_credit": "Guilhem Vellut · CC BY 2.0",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "10:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "10:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "10:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "10:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "10:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Kite and Surf Beach",
@@ -11385,7 +11437,21 @@
   "veg_flag": "",
   "veg_level": "",
   "description": "Monument in Opposite Dubai Museum, free.",
-  "state": "Dubai"
+  "state": "Dubai",
+  "hours_week": {
+   "thu": [
+    [
+     "09:30",
+     "11:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "11:30"
+    ]
+   ]
+  }
  },
  {
   "name": "The View at The Palm",
