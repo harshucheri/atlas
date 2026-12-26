@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '121';
+const GEO_V = '122';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -743,16 +743,25 @@ function photoFor(slug, i, row) {
    rebuilt and no list is repainted: one node is swapped for another. */
 function cityCover(entry) {
   const art = coverArt(entry.city);
-  onCovers(() => {
+  /* The drawn art is built before it is placed on the page, so when the covers
+     are already in hand the swap has to wait for the next frame. Without that
+     wait a card or a hero drawn after the covers arrive keeps its drawing and
+     never shows its photograph. */
+  const put = tries => {
     const c = state.covers[entry.slug];
-    if (!c || !c.f || !art.parentNode) return;
+    if (!c || !c.f) return;
+    if (!art.parentNode) {
+      if (tries > 0) requestAnimationFrame(() => put(tries - 1));
+      return;
+    }
     const img = h('img', { class: 'cover-img', src: c.f, alt: entry.city, loading: 'lazy', decoding: 'async' });
     /* A file that will not load leaves the drawn art rather than a hole. */
     img.addEventListener('error', () => {
       if (img.parentNode) img.parentNode.replaceChild(coverArt(entry.city), img);
     });
-    if (art.parentNode) art.parentNode.replaceChild(img, art);
-  });
+    art.parentNode.replaceChild(img, art);
+  };
+  onCovers(() => put(3));
   return art;
 }
 
@@ -1510,7 +1519,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=121', srcset: './hero-sm.jpg?v=121 700w, ./hero.jpg?v=121 1000w', sizes: '100vw',
+    src: './hero.jpg?v=122', srcset: './hero-sm.jpg?v=122 700w, ./hero.jpg?v=122 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
