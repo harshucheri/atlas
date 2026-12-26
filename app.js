@@ -506,21 +506,73 @@ function coverArt(seed) {
    Freely licensed photographs are optional per place. When none exists the
    drawn cover stands in, so a missing photo is never a hole in the layout. */
 
+/* A photograph belongs to a row, not to a position. Keying by position meant
+   one inserted row put every photograph below it on the wrong venue, and it
+   would have looked like bad data rather than a bad lookup. A photo file may
+   now key by the row's link, or by its name and area when it has no link, and
+   an older file keyed by position still reads. */
+function photoKeys(row) {
+  const out = [];
+  if (!row) return out;
+  const link = String(row.link || row.url || '').trim();
+  if (link) out.push('u:' + link.toLowerCase());
+  const name = fold(row.name);
+  if (name) out.push('n:' + name + '|' + fold(areaKey(row)));
+  return out;
+}
+
+/* A photo entry has been written three ways over time: a url under "u", a path
+   under "file", and a photographer under "credit" or "c". One shape from here
+   on, so nothing downstream has to guess which one it got. */
+function normShot(e) {
+  if (!e || typeof e !== 'object') return null;
+  const u = String(e.u || e.url || e.file || '').trim();
+  if (!u) return null;
+  return {
+    u,
+    credit: String(e.credit || e.image_credit || e.c || '').trim(),
+    license: String(e.license || e.licence || e.l || '').trim(),
+    source: String(e.source || e.s || '').trim()
+  };
+}
+
+function photoIndex(d) {
+  const byKey = new Map();
+  const byPos = new Map();
+  for (const k in d || {}) {
+    const raw = d[k];
+    if (!Array.isArray(raw) || !raw.length) continue;
+    const list = raw.map(normShot).filter(Boolean);
+    if (!list.length) continue;
+    if (/^\d+$/.test(k)) byPos.set(k, list);
+    else byKey.set(String(k).trim().toLowerCase(), list);
+  }
+  return { byKey, byPos };
+}
+
 async function loadPhotos(slug) {
   if (state.photoCache.has(slug)) return state.photoCache.get(slug);
   if (state.photoLoading.has(slug)) return state.photoLoading.get(slug);
-  const p = fetch(PHOTO_DIR + slug + '.json')
+  const p = fetch(dq(PHOTO_DIR + slug + '.json'))
     .then(res => (res.ok ? res.json() : {}))
     .catch(() => ({}))
-    .then(d => { state.photoCache.set(slug, d || {}); return d || {}; })
+    .then(d => { const idx = photoIndex(d); state.photoCache.set(slug, idx); return idx; })
     .finally(() => state.photoLoading.delete(slug));
   state.photoLoading.set(slug, p);
   return p;
 }
-function photoFor(slug, i) {
+
+/* The row is asked first, by its link and then by its name and area. A file
+   written before either of those still answers by position, but only after no
+   key matched, so a keyed file can never be overridden by a stale index. */
+function photoFor(slug, i, row) {
   const m = state.photoCache.get(slug);
   if (!m) return null;
-  const list = m[String(i)];
+  for (const k of photoKeys(row)) {
+    const hit = m.byKey.get(k);
+    if (hit && hit.length) return hit;
+  }
+  const list = m.byPos.get(String(i));
   return list && list.length ? list : null;
 }
 function cityCover(entry) {
@@ -947,7 +999,7 @@ function placeCard(entry, row, i, opts) {
      the rating, the price, what kind of place it is - is read on the place
      page, where there is room to say it properly. */
   const shots = rowImages(row);
-  const shot = opts.photo || photoFor(entry.slug, i);
+  const shot = opts.photo || photoFor(entry.slug, i, row);
   const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
   const art = h('div', { class: 'place-art' });
   if (url) art.append(thumbWithFallback(url, '', href));
@@ -1015,7 +1067,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=103', srcset: './hero-sm.jpg?v=103 700w, ./hero.jpg?v=103 1000w', sizes: '100vw',
+    src: './hero.jpg?v=105', srcset: './hero-sm.jpg?v=105 700w, ./hero.jpg?v=105 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2713,8 +2765,11 @@ function viewerCredit(shot, row) {
     (row && (row.image_credit || row.credit || row.photo_credit)) || ''
   ).trim();
   if (!who) return '';
-  const src = String((row && row.image_source) || '').trim().toLowerCase();
-  const where = src === 'wikimedia-commons' ? 'Wikimedia Commons' : String((shot && shot.license) || '').trim();
+  const lic = String((shot && shot.license) || (row && row.image_license) || '').trim();
+  const src = String((shot && shot.source) || (row && row.image_source) || '').trim().toLowerCase();
+  /* The licence is the part a reader is owed; the library's name only stands
+     in when there is no licence to print. */
+  const where = lic || (src === 'wikimedia-commons' ? 'Wikimedia Commons' : '');
   return 'Photo: ' + [who, where].filter(Boolean).join(' \u00b7 ');
 }
 
@@ -3026,7 +3081,7 @@ async function renderPlace(slug, rawIdx) {
 
   pushRecent(entry, row, i);
   await loadPhotos(entry.slug);
-  const shots = photoFor(entry.slug, i);
+  const shots = photoFor(entry.slug, i, row);
 
   const veg = vegState(row);
   const meta = [];
