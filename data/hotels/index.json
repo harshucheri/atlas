@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
  "cities": 100,
- "rows": 731,
+ "rows": 789,
  "index": [
   {
    "city": "Delhi",
@@ -236,10 +236,11 @@
    "state": "Veneto",
    "country": "Italy",
    "file": "venice.json",
-   "rows": 10,
+   "rows": 11,
    "kind": "hotel",
    "areas": 5,
-   "depth": "full"
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Paris",
@@ -266,10 +267,11 @@
    "state": "Campania",
    "country": "Italy",
    "file": "naples.json",
-   "rows": 8,
+   "rows": 9,
    "kind": "hotel",
    "areas": 6,
-   "depth": "full"
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Budapest",
@@ -286,20 +288,22 @@
    "state": "Berlin",
    "country": "Germany",
    "file": "berlin.json",
-   "rows": 10,
+   "rows": 11,
    "kind": "hotel",
    "areas": 3,
-   "depth": "full"
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Prague",
    "state": "Prague",
    "country": "Czechia",
    "file": "prague.json",
-   "rows": 9,
+   "rows": 11,
    "kind": "hotel",
-   "areas": 3,
-   "depth": "full"
+   "areas": 5,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Athens",
@@ -316,10 +320,11 @@
    "state": "Vienna",
    "country": "Austria",
    "file": "vienna.json",
-   "rows": 11,
+   "rows": 13,
    "kind": "hotel",
-   "areas": 5,
-   "depth": "full"
+   "areas": 7,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Munich",
@@ -413,10 +418,11 @@
    "state": "Provence-Alpes-Côte d'Azur",
    "country": "France",
    "file": "nice.json",
-   "rows": 8,
+   "rows": 11,
    "kind": "hotel",
-   "areas": 1,
-   "depth": "full"
+   "areas": 2,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Verona",
@@ -445,20 +451,22 @@
    "state": "North Holland",
    "country": "Netherlands",
    "file": "amsterdam.json",
-   "rows": 8,
+   "rows": 9,
    "kind": "hotel",
-   "areas": 5,
-   "depth": "full"
+   "areas": 6,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Madrid",
    "state": "Community of Madrid",
    "country": "Spain",
    "file": "madrid.json",
-   "rows": 11,
+   "rows": 12,
    "kind": "hotel",
    "areas": 4,
-   "depth": "full"
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Lisbon",
@@ -475,10 +483,11 @@
    "state": "Brussels",
    "country": "Belgium",
    "file": "brussels.json",
-   "rows": 6,
+   "rows": 7,
    "kind": "hotel",
    "areas": 3,
-   "depth": "full"
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Frankfurt",
@@ -495,84 +504,92 @@
    "state": "Central Macedonia",
    "country": "Greece",
    "file": "thessaloniki.json",
-   "rows": 4,
+   "rows": 6,
    "kind": "hotel",
    "areas": 1,
    "depth": "full",
-   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check.",
+   "patched": "2026-12-26"
   },
   {
    "city": "Cologne",
    "state": "North Rhine-Westphalia",
    "country": "Germany",
    "file": "cologne.json",
-   "rows": 4,
+   "rows": 14,
    "kind": "hotel",
-   "areas": 3,
+   "areas": 10,
    "depth": "full",
-   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check.",
+   "patched": "2026-12-26"
   },
   {
    "city": "Bologna",
    "state": "Emilia-Romagna",
    "country": "Italy",
    "file": "bologna.json",
-   "rows": 5,
+   "rows": 9,
    "kind": "hotel",
-   "areas": 2,
-   "depth": "full"
+   "areas": 3,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Hamburg",
    "state": "Hamburg",
    "country": "Germany",
    "file": "hamburg.json",
-   "rows": 5,
+   "rows": 10,
    "kind": "hotel",
-   "areas": 4,
-   "depth": "full"
+   "areas": 6,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Turin",
    "state": "Piedmont",
    "country": "Italy",
    "file": "turin.json",
-   "rows": 8,
+   "rows": 13,
    "kind": "hotel",
-   "areas": 4,
-   "depth": "full"
+   "areas": 6,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Sofia",
    "state": "Sofia",
    "country": "Bulgaria",
    "file": "sofia.json",
-   "rows": 5,
+   "rows": 9,
    "kind": "hotel",
-   "areas": 2,
-   "depth": "full"
+   "areas": 3,
+   "depth": "full",
+   "patched": "2026-12-26"
   },
   {
    "city": "Düsseldorf",
    "state": "North Rhine-Westphalia",
    "country": "Germany",
    "file": "dusseldorf.json",
-   "rows": 3,
+   "rows": 11,
    "kind": "hotel",
-   "areas": 3,
+   "areas": 8,
    "depth": "full",
-   "note": "Only 3 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+   "note": "Only 3 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check.",
+   "patched": "2026-12-26"
   },
   {
    "city": "Catania",
    "state": "Sicily",
    "country": "Italy",
    "file": "catania.json",
-   "rows": 4,
+   "rows": 11,
    "kind": "hotel",
    "areas": 1,
    "depth": "full",
-   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check.",
+   "patched": "2026-12-26"
   },
   {
    "city": "Kraków",
