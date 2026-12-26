@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 49,
- "rows": 407,
+ "cities": 53,
+ "rows": 426,
  "index": [
   {
    "city": "Delhi",
@@ -477,10 +477,57 @@
    "kind": "hotel",
    "areas": 3,
    "depth": "full"
+  },
+  {
+   "city": "Brussels",
+   "state": "Brussels",
+   "country": "Belgium",
+   "file": "brussels.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full"
+  },
+  {
+   "city": "Frankfurt",
+   "state": "Hesse",
+   "country": "Germany",
+   "file": "frankfurt.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "full"
+  },
+  {
+   "city": "Thessaloniki",
+   "state": "Central Macedonia",
+   "country": "Greece",
+   "file": "thessaloniki.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
+  },
+  {
+   "city": "Cologne",
+   "state": "North Rhine-Westphalia",
+   "country": "Germany",
+   "file": "cologne.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full",
+   "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
   }
  ],
  "skipped_overlap": [
   "Bali (shipped by the India slice, 56 rows)",
   "Barcelona (shipped by another world slice, 10 rows)"
- ]
+ ],
+ "notes": {
+  "lisbon": "No sub-Rs 10,000 row on purpose: the cheap guesthouses that clear the score bar fail the photo check (logo-only, facade-only, plain balcony), so the cheapest clean room is LR Guest House at Rs 10,115.",
+  "cologne": "Thin for its size (213 places): a widening pass over Altstadt, Deutz, Belgisches Viertel and Ehrenfeld is still owed.",
+  "thessaloniki": "Small inventory above the bar; ON Residence and Ifos were cut on photos (facade only)."
+ }
 }
