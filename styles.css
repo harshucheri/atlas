@@ -446,6 +446,11 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
   font-family: var(--serif); font-size: 34px; line-height: 1; color: var(--ink3);
   opacity: .42; letter-spacing: -.02em;
 }
+/* No photograph is not a broken card: a small drawn mark at low opacity sits
+   where the picture would be, quiet enough to read as a choice. */
+.place-glyph { display: grid; place-items: center; color: var(--ink2); opacity: .22; }
+.place-glyph svg { width: 40px; height: 40px; stroke-width: 1.2; }
+.place-wrap:hover .place-glyph { opacity: .3; }
 .place-wrap:active .place-art { transform: scale(.985); }
 .place-art { transition: transform 180ms var(--ease); }
 .place-main { padding: 9px 2px 0; min-width: 0; }

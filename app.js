@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '115';
+const GEO_V = '116';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -207,8 +207,20 @@ const ICON = {
   out: '<path d="M14.6 4.2h5.2v5.2M19.8 4.2l-7.9 7.9"/><path d="M18 13.7v5a1.3 1.3 0 0 1-1.3 1.3H5.3A1.3 1.3 0 0 1 4 18.7V7.3A1.3 1.3 0 0 1 5.3 6h5"/>',
   close: '<path d="M6.6 6.6l10.8 10.8M17.4 6.6L6.6 17.4"/>',
   filter: '<path d="M4 7.2h16M7.2 12h9.6M10.4 16.8h3.2"/>',
-  copy: '<rect x="8.8" y="8.8" width="10.8" height="10.8" rx="2.2"/><path d="M15.2 5.4H6.6A2.2 2.2 0 0 0 4.4 7.6v8.6"/>'
+  copy: '<rect x="8.8" y="8.8" width="10.8" height="10.8" rx="2.2"/><path d="M15.2 5.4H6.6A2.2 2.2 0 0 0 4.4 7.6v8.6"/>',
+  /* The marks a card without a photograph carries. Drawn, not lettered: a
+     single initial reads as a picture that failed to load. */
+  eat: '<path d="M7 3.5v7.2a2 2 0 0 0 4 0V3.5M9 10.7V20.5"/><path d="M16.6 3.5c-1.5 1.6-2 3.4-2 5.4 0 1.7.7 2.8 2 3.1V20.5"/>',
+  sight: '<rect x="3.2" y="7" width="17.6" height="12.4" rx="2.6"/><path d="M8.4 7l1.5-2.4h4.2L15.6 7"/><circle cx="12" cy="13.1" r="3.4"/>',
+  do: '<path d="M4 9.2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.4a1.7 1.7 0 0 0 0 3.4v1.4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1.4a1.7 1.7 0 0 0 0-3.4z"/><path d="M13.4 7.2v9.6"/>',
+  stay: '<path d="M3.4 18.4v-8M3.4 13.6h17.2v4.8M20.6 18.4v-3.2a2.4 2.4 0 0 0-2.4-2.4H9.6v3.2"/><circle cx="6.6" cy="11.2" r="1.7"/>'
 };
+/* One glyph per kind of place, so a card with no photograph still says what it
+   is without shouting a letter. */
+function glyphFor(row) {
+  const k = canonKind(row.kind);
+  return k === 'sight' ? 'sight' : k === 'activity' ? 'do' : k === 'hotel' ? 'stay' : 'eat';
+}
 function icon(name, cls) {
   const el = document.createElementNS(SVGNS, 'svg');
   el.setAttribute('viewBox', '0 0 24 24');
@@ -1194,8 +1206,7 @@ function placeCard(entry, row, i, opts) {
   const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
   const art = h('div', { class: 'place-art' });
   if (url) art.append(thumbWithFallback(url, '', href));
-  else art.append(h('span', { class: 'place-initial', 'aria-hidden': 'true' },
-    (String(row.name || '').trim().charAt(0) || '').toUpperCase()));
+  else art.append(h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic')));
 
   const link = h('a', { class: 'place', href },
     art,
@@ -1261,7 +1272,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=115', srcset: './hero-sm.jpg?v=115 700w, ./hero.jpg?v=115 1000w', sizes: '100vw',
+    src: './hero.jpg?v=116', srcset: './hero-sm.jpg?v=116 700w, ./hero.jpg?v=116 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
