@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 103,
- "rows": 797,
+ "cities": 110,
+ "rows": 854,
  "index": [
   {
    "city": "Delhi",
@@ -1091,6 +1091,83 @@
    "rows": 1,
    "kind": "hotel",
    "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Bari",
+   "state": "Apulia",
+   "country": "Italy",
+   "file": "bari.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Oslo",
+   "state": "Oslo",
+   "country": "Norway",
+   "file": "oslo.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Toulouse",
+   "state": "Occitanie",
+   "country": "France",
+   "file": "toulouse.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Dresden",
+   "state": "Saxony",
+   "country": "Germany",
+   "file": "dresden.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "New York City",
+   "state": "New York",
+   "country": "United States",
+   "file": "new-york-city.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Amman",
+   "state": "Amman",
+   "country": "Jordan",
+   "file": "amman.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Chania",
+   "state": "Crete",
+   "country": "Greece",
+   "file": "chania.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
    "depth": "quick",
    "wide_pass": true
   }
