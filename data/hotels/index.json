@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 83,
- "rows": 624,
+ "cities": 88,
+ "rows": 672,
  "index": [
   {
    "city": "Delhi",
@@ -681,11 +681,12 @@
    "state": "Scotland",
    "country": "United Kingdom",
    "file": "edinburgh.json",
-   "rows": 7,
+   "rows": 8,
    "kind": "hotel",
    "areas": 2,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Málaga",
@@ -703,22 +704,24 @@
    "state": "Bucharest",
    "country": "Romania",
    "file": "bucharest.json",
-   "rows": 8,
+   "rows": 9,
    "kind": "hotel",
    "areas": 4,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Wrocław",
    "state": "Lower Silesia",
    "country": "Poland",
    "file": "wroc-aw.json",
-   "rows": 5,
+   "rows": 7,
    "kind": "hotel",
-   "areas": 3,
+   "areas": 4,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Riyadh",
@@ -747,22 +750,24 @@
    "state": "Greater Poland",
    "country": "Poland",
    "file": "poznan.json",
-   "rows": 5,
+   "rows": 7,
    "kind": "hotel",
    "areas": 2,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Manchester",
    "state": "",
    "country": "United Kingdom",
    "file": "manchester.json",
-   "rows": 7,
+   "rows": 8,
    "kind": "hotel",
    "areas": 4,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Granada",
@@ -791,11 +796,12 @@
    "state": "Mecca",
    "country": "Saudi Arabia",
    "file": "jeddah.json",
-   "rows": 6,
+   "rows": 8,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 5,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Gdańsk",
@@ -824,11 +830,12 @@
    "state": "Zurich",
    "country": "Switzerland",
    "file": "zurich.json",
-   "rows": 6,
+   "rows": 8,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 5,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "patched": true
   },
   {
    "city": "Mykonos",
@@ -853,6 +860,62 @@
    "areas": 3,
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Tirupati",
+   "state": "Andhra Pradesh",
+   "country": "India",
+   "file": "tirupati.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick"
+  },
+  {
+   "city": "Glasgow",
+   "state": "",
+   "country": "United Kingdom",
+   "file": "glasgow.json",
+   "rows": 7,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Tel Aviv",
+   "state": "Tel Aviv",
+   "country": "Israel",
+   "file": "tel-aviv.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true,
+   "patched": true
+  },
+  {
+   "city": "Belgrade",
+   "state": "Belgrade",
+   "country": "Serbia",
+   "file": "belgrade.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Strasbourg",
+   "state": "Grand Est",
+   "country": "France",
+   "file": "strasbourg.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true,
+   "patched": true
   }
  ],
  "skipped_overlap": [
