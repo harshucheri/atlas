@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '124';
+const GEO_V = '125';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -1519,7 +1519,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=124', srcset: './hero-sm.jpg?v=124 700w, ./hero.jpg?v=124 1000w', sizes: '100vw',
+    src: './hero.jpg?v=125', srcset: './hero-sm.jpg?v=125 700w, ./hero.jpg?v=125 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2774,7 +2774,7 @@ async function renderCity(slug, tab, area) {
 
   /* The neighbourhoods, as a way in rather than a label: ordered by how much
      is in each, one tap to that area's own page. */
-  const rail = h('div', { class: 'arearail' });
+  const rail = h('div', { class: 'arearail areagrid' });
   (function () {
     if (area) return;
     const counts = new Map();
@@ -2796,15 +2796,26 @@ async function renderCity(slug, tab, area) {
     const draw = () => {
       rail.innerHTML = '';
       const shown = expanded ? areas : areas.slice(0, CAP);
-      for (const [name, n] of shown) {
-        rail.append(h('a', { class: 'areachip', href: `#/area/${entry.slug}/${encodeURIComponent(name)}` },
-          h('span', null, name), h('span', { class: 'areachip-n' }, num(n))));
-      }
+      /* A tile, not a pill. A row of pills in eleven different widths read as a
+         table sitting next to the cards; tiles of one size sit in the same grid
+         as the places and look like part of the same page. */
+      const tile = (name, n) => h('a', {
+        class: 'areatile', href: `#/area/${entry.slug}/${encodeURIComponent(name)}`
+      },
+        h('span', { class: 'areatile-ic' }, icon('pin')),
+        h('span', { class: 'areatile-tx' },
+          h('span', { class: 'areatile-name' }, name),
+          h('span', { class: 'areatile-n' }, `${num(n)} place${n === 1 ? '' : 's'}`)));
+      for (const [name, n] of shown) rail.append(tile(name, n));
       if (areas.length > CAP) {
         rail.append(h('button', {
-          class: 'areachip moreareas', type: 'button', 'aria-expanded': String(expanded),
+          class: 'areatile moreareas', type: 'button', 'aria-expanded': String(expanded),
           onclick: () => { expanded = !expanded; draw(); }
-        }, expanded ? 'Fewer areas' : `More areas (${num(areas.length - CAP)})`));
+        },
+          h('span', { class: 'areatile-ic' }, icon(expanded ? 'back' : 'plus')),
+          h('span', { class: 'areatile-tx' },
+            h('span', { class: 'areatile-name' }, expanded ? 'Fewer areas' : 'More areas'),
+            h('span', { class: 'areatile-n' }, expanded ? 'Show the first eight' : `${num(areas.length - CAP)} more`))));
       }
     };
     draw();
