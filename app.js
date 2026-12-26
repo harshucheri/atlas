@@ -946,8 +946,19 @@ function triBool(v) {
   if (v === false || v === 'false') return false;
   return null;
 }
-function hasVeg(r) { return triBool(r.has_veg); }
-function hasNonVeg(r) { return triBool(r.has_nonveg); }
+/* The patch writes has_veg; the dish counts are the same answer in numbers, so
+   a row that carries only the counts still counts. Nothing is inferred past
+   what the menu said. */
+function hasVeg(r) {
+  const v = triBool(r.has_veg);
+  if (v !== null) return v;
+  return typeof r.veg_dishes === 'number' ? r.veg_dishes > 0 : null;
+}
+function hasNonVeg(r) {
+  const v = triBool(r.has_nonveg);
+  if (v !== null) return v;
+  return typeof r.nonveg_dishes === 'number' ? r.nonveg_dishes > 0 : null;
+}
 function dietDataPresent(rows) {
   return rows.some(r => hasVeg(r) !== null || hasNonVeg(r) !== null);
 }
@@ -1219,7 +1230,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=112', srcset: './hero-sm.jpg?v=112 700w, ./hero.jpg?v=112 1000w', sizes: '100vw',
+    src: './hero.jpg?v=113', srcset: './hero-sm.jpg?v=113 700w, ./hero.jpg?v=113 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
