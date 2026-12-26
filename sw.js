@@ -1,22 +1,22 @@
-const VERSION = 'gp-v96';
+const VERSION = 'gp-v98';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=96',
-  './app.js?v=96',
+  './styles.css?v=98',
+  './app.js?v=98',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
-  './data/cities/index.json',
-  './data/cities/geo.json',
-  './data/covers/index.json',
-  './hero.jpg?v=96',
-  './hero-sm.jpg?v=96',
-  './data/rates.json',
-  './data/cities/suggest.json'
+  './data/cities/index.json?d=20261226-1625-88800',
+  './data/cities/geo.json?d=20261226-1625-88800',
+  './data/covers/index.json?d=20261226-1625-88800',
+  './hero.jpg?v=98',
+  './hero-sm.jpg?v=98',
+  './data/rates.json?d=20261226-1625-88800',
+  './data/cities/suggest.json?d=20261226-1625-88800'
 ];
 
 self.addEventListener('install', event => {

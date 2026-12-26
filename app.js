@@ -1,6 +1,11 @@
 'use strict';
 
 const DATA_DIR = 'data/cities/';
+/* Data changes without the shell changing, so every data URL carries the cut
+   it was built against. A push is a new URL, which no cache can answer from
+   the old one, and the previous copy simply stops being asked for.
+   Set by stampdata.sh at build time. */
+const DATA_V = '20261226-1625-88800';
 const PHOTO_DIR = 'data/photos/';
 const COVER_INDEX = 'data/covers/index.json';
 const LS_ADDED = 'gp.added.v1';
@@ -59,7 +64,7 @@ const state = {
   geo: null,
   photoCache: new Map(),
   photoLoading: new Map(),
-  filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: readVegOnly(), cats: new Set() },
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: readVegOnly(), menuVeg: readMenuVeg(), cats: new Set() },
   search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
             attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
@@ -560,7 +565,7 @@ function normalizeRow(r) {
 async function loadCity(file) {
   if (state.rows.has(file)) return state.rows.get(file);
   if (state.loading.has(file)) return state.loading.get(file);
-  const p = fetch(DATA_DIR + file, { cache: 'default' })
+  const p = fetch(dq(DATA_DIR + file), { cache: 'default' })
     .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
     .then(rows => {
       const list = (Array.isArray(rows) ? rows : []).map(normalizeRow);
@@ -579,7 +584,7 @@ const HOTELS = 'data/hotels/';
 let hotelIndex = null;
 function loadHotelIndex() {
   if (!hotelIndex) {
-    hotelIndex = fetch(HOTELS + 'index.json', { cache: 'default' })
+    hotelIndex = fetch(dq(HOTELS + 'index.json'), { cache: 'default' })
       .then(res => (res.ok ? res.json() : null))
       .then(d => (d && d.index) || [])
       .catch(() => []);
@@ -607,7 +612,7 @@ async function hotelsViaIndex(slug, entry) {
   }
   const pick = cands[0];
   if (!pick || !pick.file) return [];      /* the index knows this city has none */
-  const rows = await fetch(HOTELS + pick.file, { cache: 'default' })
+  const rows = await fetch(dq(HOTELS + pick.file), { cache: 'default' })
     .then(res => (res.ok ? res.json() : []))
     .catch(() => []);
   const out = [];
@@ -622,12 +627,34 @@ async function hotelsViaIndex(slug, entry) {
 }
 
 async function resolveHotels(slug, entry) {
+  const wantCity = slugOfName((entry && entry.city) || slug);
+  const wantCountry = slugOfName((entry && entry.country) || '');
+  /* The city's own file is the first authority: a file called after the city,
+     whose rows name that city and country, is that city's list, whatever the
+     index says about it. This is what keeps a stale index from halving a city's
+     hotels or hiding a city it forgot to list. */
+  const rows = await fetch(dq(HOTELS + slug + '.json'), { cache: 'default' })
+    .then(res => (res.ok ? res.json() : null))
+    .catch(() => null);
+  if (Array.isArray(rows) && rows.length) {
+    const marked = rows.map((r, i) => {
+      const row = normalizeRow(r);
+      row._i = 'h' + i;      /* the id is the row's place in its own file */
+      return row;
+    });
+    const agree = marked.filter(r => {
+      const c = slugOfName(r && r.city);
+      const co = slugOfName(r && r.country);
+      if (c && c !== wantCity) return false;
+      if (wantCountry && co && co !== wantCountry) return false;
+      return true;
+    });
+    if (agree.length) return agree;
+  }
+  /* No file of its own, or a file that belongs to a same-named place: the
+     hotels index says which file carries this city's rows. */
   const viaIndex = await hotelsViaIndex(slug, entry);
-  if (viaIndex) return viaIndex;
-  const rows = await fetch(HOTELS + slug + '.json', { cache: 'default' })
-    .then(res => (res.ok ? res.json() : []))
-    .catch(() => []);
-  return (Array.isArray(rows) ? rows : []).map(normalizeRow);
+  return viaIndex || [];
 }
 
 function loadHotels(slug, entry) {
@@ -719,6 +746,27 @@ function vegState(r) {
   if (v === 'likely' || v === 'options' || v.startsWith('veg options')) return 'options';
   return '';
 }
+/* Read during the first tick, before this file's own consts are initialised,
+   so the key is written out rather than referenced. */
+function readMenuVeg() {
+  try { return localStorage.getItem('atlas.menuveg') === '1'; } catch (e) { return false; }
+}
+function writeMenuVeg(on) {
+  try { localStorage.setItem('atlas.menuveg', on ? '1' : '0'); } catch (e) {}
+}
+
+/* What a dish is, from the mark a menu puts beside it. Egg is kept apart from
+   both, because a vegetarian who eats eggs is choosing between three things,
+   not two. */
+function dishVeg(m) {
+  const v = String((m && m.veg) || '').trim().toLowerCase();
+  if (!v) return '';
+  if (/egg/.test(v)) return 'egg';
+  if (/non|no[n-]?veg|chicken|mutton|fish|prawn|meat/.test(v)) return 'non';
+  if (/veg|vegetarian|vegan/.test(v)) return 'veg';
+  return '';
+}
+
 function vegMatches(r) {
   const mode = state.filters.vegMode;
   if (mode === 'any') return true;
@@ -782,7 +830,7 @@ function vegOk(row) {
 }
 
 function resetFilters() {
-  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: false, cats: new Set() };
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', vegOnly: false, menuVeg: state.filters.menuVeg, cats: new Set() };
 }
 
 /* ---------- routing ---------- */
@@ -967,7 +1015,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=96', srcset: './hero-sm.jpg?v=96 700w, ./hero.jpg?v=96 1000w', sizes: '100vw',
+    src: './hero.jpg?v=98', srcset: './hero-sm.jpg?v=98 700w, ./hero.jpg?v=98 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -1350,8 +1398,13 @@ function shardKey(s) {
   return null;
 }
 
+function dq(u) {
+  if (!DATA_V || DATA_V === 'dev') return u;
+  return u + (u.indexOf('?') < 0 ? '?' : '&') + 'd=' + encodeURIComponent(DATA_V);
+}
+
 function idxFetch(path) {
-  return fetch(IDX_DIR + path, { cache: 'default' })
+  return fetch(dq(IDX_DIR + path), { cache: 'default' })
     .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); });
 }
 
@@ -1478,7 +1531,7 @@ async function requestSearchData(q) {
 function ensureSuggest() {
   if (state.suggest.started) return;
   state.suggest.started = true;
-  fetch(DATA_DIR + 'suggest.json', { cache: 'default' })
+  fetch(dq(DATA_DIR + 'suggest.json'), { cache: 'default' })
     .then(res => (res.ok ? res.json() : null))
     .then(d => { state.suggest.list = (d && d.attrs) || []; state.suggest.home = (d && d.home) || []; paintSuggest(); })
     .catch(e => { console.error('suggest failed', e); state.suggest.list = []; });
@@ -2734,7 +2787,11 @@ function menuFor(row) {
 function menuBlock(row) {
   const raw = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
   const link = (row.menu_link || '').trim();
-  const box = h('div', { class: 'menu' }, h('p', { class: 'menu-head' }, 'Menu'));
+  const src = String(row.menu_source || '').trim();
+  const delivery = /swiggy|zomato|delivery|takeaway/i.test(src);
+  const box = h('div', { class: 'menu' },
+    h('p', { class: 'menu-head' }, delivery ? 'Delivery menu' : 'Menu'),
+    delivery ? h('p', { class: 'menu-sub' }, 'Prices as the delivery app lists them, not the price at the table.') : null);
 
   if (raw.length) {
     const cur = row.menu_currency || 'INR';
@@ -2750,10 +2807,14 @@ function menuBlock(row) {
     const list = h('div', { class: 'menulist' + (anyPrice ? '' : ' noprice') });
     for (const sec of order) {
       if (sec) list.append(h('p', { class: 'menusec' }, sec));
-      for (const m of bySection.get(sec).slice(0, 60)) {
+      const dishes = bySection.get(sec).filter(m => !state.filters.menuVeg || dishVeg(m) !== 'non');
+      for (const m of dishes.slice(0, 60)) {
         const note = (m.note || '').trim();
+        const veg = dishVeg(m);
         list.append(h('div', { class: 'menuitem' },
-          h('span', { class: 'menudish' }, m.item, note ? h('span', { class: 'menunote' }, ' ' + note) : null),
+          h('span', { class: 'menudish' },
+            veg ? h('span', { class: 'vegmark ' + veg, 'aria-label': veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian' }) : null,
+            m.item, note ? h('span', { class: 'menunote' }, ' ' + note) : null),
           h('span', { class: 'menudots' }),
           h('span', { class: 'menuprice' }, anyPrice && typeof m.price === 'number' && m.price > 0 ? money(m.price, cur) : '')));
       }
@@ -3570,6 +3631,30 @@ function openSheet(entry, kind) {
       vegSeg.append(btn);
     }
     body.append(group('Vegetarian', vegSeg));
+  }
+
+  /* Dishes, not restaurants: this one changes what a menu shows, so it is its
+     own group with its own wording. It never removes a place from the list. */
+  if (tabRows.some(r => canonKind(r.kind) === 'eat')) {
+    const dishSeg = h('div', { class: 'segmented' });
+    const dishOpts = [['any', 'Any dish'], ['veg', 'Veg dishes only']];
+    const dishBtns = new Map();
+    for (const [mode, label] of dishOpts) {
+      const on = mode === 'veg' ? f.menuVeg : !f.menuVeg;
+      const btn = h('button', {
+        class: 'seg', type: 'button', 'aria-pressed': String(on),
+        onclick: () => {
+          f.menuVeg = mode === 'veg';
+          writeMenuVeg(f.menuVeg);
+          for (const [m, b] of dishBtns) b.setAttribute('aria-pressed', String(m === 'veg' ? f.menuVeg : !f.menuVeg));
+          onChange();
+        }
+      }, label);
+      dishBtns.set(mode, btn);
+      dishSeg.append(btn);
+    }
+    body.append(group('In menus', dishSeg));
+    body.append(h('p', { class: 'fnote' }, 'Hides non-veg dishes inside a menu. Egg dishes stay, marked. No place leaves the list.'));
   } else if (f.vegMode !== 'any') {
     /* the facet cannot divide this list, so it cannot be left filtering it */
     f.vegMode = 'any';
@@ -3628,7 +3713,7 @@ function onScroll() {
 async function boot() {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   try {
-    const res = await fetch(DATA_DIR + 'index.json');
+    const res = await fetch(dq(DATA_DIR + 'index.json'));
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const idx = await res.json();
     state.index = idx;
@@ -3639,12 +3724,12 @@ async function boot() {
     renderError(`Could not load the city index (${e.message}). If you opened this file directly, serve the folder instead.`);
     return;
   }
-  fetch(DATA_DIR + 'geo.json')
+  fetch(dq(DATA_DIR + 'geo.json'))
     .then(r => (r.ok ? r.json() : null))
     .then(d => { if (d) state.geo = d; })
     .catch(() => {});
 
-  fetch(COVER_INDEX)
+  fetch(dq(COVER_INDEX))
     .then(r => (r.ok ? r.json() : null))
     .then(d => {
       if (!d) return;
