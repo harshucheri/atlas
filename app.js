@@ -1015,7 +1015,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=102', srcset: './hero-sm.jpg?v=102 700w, ./hero.jpg?v=102 1000w', sizes: '100vw',
+    src: './hero.jpg?v=103', srcset: './hero-sm.jpg?v=103 700w, ./hero.jpg?v=103 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2227,7 +2227,10 @@ async function renderCity(slug, tab, area) {
       counts.set(k, (counts.get(k) || 0) + 1);
     }
     const areas = [...counts.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])).slice(0, 24);
-    if (areas.length < 3) return;
+    /* Two is the floor: a city with one neighbourhood, or none, gets no chip
+       row at all. Blank is honest data in a single-town city - Sitges and
+       Jerez are all blank - and an empty row of chips reads as broken. */
+    if (areas.length < 2) return;
     for (const [name, n] of areas) {
       rail.append(h('a', { class: 'areachip', href: `#/area/${entry.slug}/${encodeURIComponent(name)}` },
         h('span', null, name), h('span', { class: 'areachip-n' }, num(n))));
