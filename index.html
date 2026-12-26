@@ -36,8 +36,13 @@
     </a>
   </div>
 </header>
+<section class="cover" id="boothero" aria-hidden="true">
+  <div class="cover-art"><img src="./hero-sm.jpg" srcset="./hero-sm.jpg 700w, ./hero.jpg 1000w" sizes="100vw" alt="" width="700" height="546" fetchpriority="high" decoding="async"></div>
+  <div class="cover-copy"><h1 class="cover-name">Atlas</h1><p class="cover-line">A field guide to eating, seeing, staying.</p></div>
+</section>
+<script>if (location.hash && location.hash !== '#' && location.hash !== '#/') { var b = document.getElementById('boothero'); if (b) b.remove(); }</script>
 <main id="view" class="view" aria-live="polite"></main>
-<div class="build" id="build">v83</div>
+<div class="build" id="build">v84</div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <div id="sheet-root"></div>
 <script src="./app.js"></script>

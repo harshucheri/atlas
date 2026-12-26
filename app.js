@@ -533,12 +533,40 @@ function cityCover(entry) {
 
 /* ---------- data ---------- */
 
+/* A city file can arrive from another pipeline with the older field names.
+   One renamed field must not blank a whole tab, so every row is read through
+   here and both spellings work. */
+const KIND_ALIAS = {
+  restaurant: 'eat', restaurants: 'eat', cafe: 'eat', cafes: 'eat', food: 'eat', dining: 'eat',
+  attraction: 'sight', attractions: 'sight', sightseeing: 'sight', landmark: 'sight',
+  activity: 'activity', experience: 'activity', tour: 'activity',
+  stay: 'hotel', stays: 'hotel', accommodation: 'hotel'
+};
+
+function normalizeRow(r) {
+  if (!r || typeof r !== 'object') return r;
+  if (r.review_count == null && r.count != null) r.review_count = r.count;
+  if (r.hours_week == null && r.hours != null) r.hours_week = r.hours;
+  if (r.link == null && r.url != null) r.link = r.url;
+  if (r.category == null && r.type != null) r.category = r.type;
+  if (r.area == null && r.area_clean != null) r.area = r.area_clean;
+  if (r.kind) {
+    const k = String(r.kind).trim().toLowerCase();
+    if (KIND_ALIAS[k]) r.kind = KIND_ALIAS[k];
+  }
+  return r;
+}
+
 async function loadCity(file) {
   if (state.rows.has(file)) return state.rows.get(file);
   if (state.loading.has(file)) return state.loading.get(file);
   const p = fetch(DATA_DIR + file, { cache: 'default' })
     .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
-    .then(rows => { state.rows.set(file, Array.isArray(rows) ? rows : []); return state.rows.get(file); })
+    .then(rows => {
+      const list = (Array.isArray(rows) ? rows : []).map(normalizeRow);
+      state.rows.set(file, list);
+      return state.rows.get(file);
+    })
     .finally(() => state.loading.delete(file));
   state.loading.set(file, p);
   return p;
@@ -548,7 +576,7 @@ function loadHotels(slug) {
   if (!state.hotels.has(slug)) {
     const p = fetch(HOTELS + slug + '.json', { cache: 'default' })
       .then(res => (res.ok ? res.json() : []))
-      .then(rows => (Array.isArray(rows) ? rows : []))
+      .then(rows => (Array.isArray(rows) ? rows : []).map(normalizeRow))
       .catch(() => []);
     state.hotels.set(slug, p);
   }
@@ -875,8 +903,10 @@ function skeletonCards(n) {
 /* One cover, full bleed: the home screen is already a grid of photo cards
    below, so the hero has to read as the cover, not as more cards. */
 function heroTiles() {
+  /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg', alt: '', width: 1000, height: 780,
+    src: './hero.jpg', srcset: './hero-sm.jpg 700w, ./hero.jpg 1000w', sizes: '100vw',
+    alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
 }
@@ -937,6 +967,8 @@ async function dailyPick() {
 }
 
 function renderHome(prefill) {
+  const boot = document.getElementById('boothero');
+  if (boot) boot.remove();
   closeSheet(true);
   state.repaint = null;
   state.current = null;
