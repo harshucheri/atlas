@@ -68,7 +68,7 @@ const state = {
   search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
             attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
-  currency: readCurrency(),
+  currencyPick: null,
   rates: null,
   current: null,
   lastTab: null,
@@ -228,11 +228,54 @@ const SYMBOL_TO_CODE = { '₹': 'INR', '$': 'USD', '£': 'GBP', '€': 'EUR', '�
 const RATES_URL = 'https://open.er-api.com/v6/latest/INR';
 const RATES_TTL = 24 * 60 * 60 * 1000;
 
-function readCurrency() {
-  try { return localStorage.getItem('gp.currency') || 'INR'; } catch (e) { return 'INR'; }
+/* The currency follows the place in front of you, not the last thing picked
+   somewhere else: a Delhi page reads in rupees because Delhi is in India, not
+   because a reader once chose dollars in Lisbon. A pick on a page holds for
+   that country while the app is open and is never carried across borders. */
+const COUNTRY_CURRENCY = {
+  'india': 'INR', 'pakistan': 'PKR', 'bangladesh': 'BDT', 'sri lanka': 'LKR', 'nepal': 'NPR',
+  'maldives': 'MVR', 'united states': 'USD', 'canada': 'CAD', 'mexico': 'MXN', 'brazil': 'BRL',
+  'argentina': 'ARS', 'chile': 'CLP', 'colombia': 'COP', 'peru': 'PEN', 'bolivia': 'BOB',
+  'ecuador': 'USD', 'uruguay': 'UYU', 'paraguay': 'PYG', 'costa rica': 'CRC', 'panama': 'USD',
+  'guatemala': 'GTQ', 'honduras': 'HNL', 'nicaragua': 'NIO', 'el salvador': 'USD',
+  'dominican republic': 'DOP', 'cuba': 'CUP', 'venezuela': 'VES', 'jamaica': 'JMD',
+  'trinidad and tobago': 'TTD', 'bahamas': 'BSD', 'barbados': 'BBD',
+  'united kingdom': 'GBP', 'ireland': 'EUR', 'france': 'EUR', 'germany': 'EUR', 'italy': 'EUR',
+  'spain': 'EUR', 'portugal': 'EUR', 'netherlands': 'EUR', 'belgium': 'EUR', 'austria': 'EUR',
+  'greece': 'EUR', 'finland': 'EUR', 'slovenia': 'EUR', 'malta': 'EUR', 'cyprus': 'EUR',
+  'croatia': 'EUR', 'slovakia': 'EUR', 'estonia': 'EUR', 'latvia': 'EUR', 'lithuania': 'EUR',
+  'luxembourg': 'EUR', 'montenegro': 'EUR', 'switzerland': 'CHF', 'norway': 'NOK',
+  'sweden': 'SEK', 'denmark': 'DKK', 'iceland': 'ISK', 'poland': 'PLN', 'czechia': 'CZK',
+  'czech republic': 'CZK', 'hungary': 'HUF', 'romania': 'RON', 'bulgaria': 'BGN',
+  'serbia': 'RSD', 'albania': 'ALL', 'bosnia and herzegovina': 'BAM',
+  'north macedonia': 'MKD', 'turkey': 'TRY', 'russia': 'RUB', 'ukraine': 'UAH',
+  'georgia': 'GEL', 'armenia': 'AMD', 'azerbaijan': 'AZN', 'kazakhstan': 'KZT',
+  'uzbekistan': 'UZS', 'mongolia': 'MNT', 'china': 'CNY', 'japan': 'JPY', 'south korea': 'KRW',
+  'taiwan': 'TWD', 'hong kong': 'HKD', 'macau': 'MOP', 'thailand': 'THB', 'vietnam': 'VND',
+  'indonesia': 'IDR', 'malaysia': 'MYR', 'singapore': 'SGD', 'philippines': 'PHP',
+  'brunei': 'BND', 'cambodia': 'KHR', 'laos': 'LAK', 'myanmar': 'MMK',
+  'united arab emirates': 'AED', 'saudi arabia': 'SAR', 'qatar': 'QAR', 'kuwait': 'KWD',
+  'bahrain': 'BHD', 'oman': 'OMR', 'jordan': 'JOD', 'lebanon': 'LBP', 'israel': 'ILS',
+  'egypt': 'EGP', 'morocco': 'MAD', 'tunisia': 'TND', 'iran': 'IRR', 'iraq': 'IQD',
+  'south africa': 'ZAR', 'kenya': 'KES', 'tanzania': 'TZS', 'ethiopia': 'ETB',
+  'nigeria': 'NGN', 'ghana': 'GHS', 'uganda': 'UGX', 'rwanda': 'RWF', 'mozambique': 'MZN',
+  'angola': 'AOA', 'zambia': 'ZMW', 'botswana': 'BWP', 'namibia': 'NAD', 'zimbabwe': 'ZWL',
+  'mauritius': 'MUR', 'seychelles': 'SCR', 'australia': 'AUD', 'new zealand': 'NZD',
+  'fiji': 'FJD'
+};
+function currentCountry() {
+  const c = state.current || {};
+  const e = c.slug ? findEntry(c.slug) : null;
+  return e ? String(e.country || '').trim() : '';
 }
-function writeCurrency(code) {
-  try { localStorage.setItem('gp.currency', code); } catch (e) { }
+function localCurrency() {
+  return COUNTRY_CURRENCY[currentCountry().toLowerCase()] || 'INR';
+}
+function displayCurrency() {
+  const country = currentCountry();
+  const pick = state.currencyPick;
+  if (pick && pick.country === country) return pick.code;
+  return localCurrency();
 }
 function ratesUsable(r) {
   return r && r.rates && r.rates.INR && r.base === 'INR';
@@ -331,7 +374,7 @@ function grouped(n) {
 function priceText(text) {
   const s = (text || '').trim();
   if (!s) return s;
-  const target = state.currency;
+  const target = displayCurrency();
   const p = parsePrice(s);
   if (!p) return s;
   /* Same currency: still tidy the number, so 1400 reads 1,400 like every other
@@ -352,20 +395,21 @@ function priceText(text) {
 }
 
 function currencyLabel() {
-  const c = CURRENCIES.find(x => x[0] === state.currency);
-  return c ? c[1] : state.currency;
+  const code = displayCurrency();
+  const c = CURRENCIES.find(x => x[0] === code);
+  return c ? c[1] : code;
 }
 
 function paintCurrency() {
   const btn = $('#curbtn');
-  if (btn) btn.textContent = state.currency;
+  if (btn) btn.textContent = displayCurrency();
   const note = $('#ratenote');
   if (note) {
     const d = state.rates && state.rates.date;
     note.textContent = d ? `Rates ${d}` : 'Rates unavailable';
   }
   for (const el of document.querySelectorAll('[data-currency-pick]')) {
-    el.setAttribute('aria-pressed', String(el.dataset.currencyPick === state.currency));
+    el.setAttribute('aria-pressed', String(el.dataset.currencyPick === displayCurrency()));
   }
 }
 
@@ -373,8 +417,8 @@ function openCurrencySheet() {
   const rows = CURRENCIES.map(([code, sym, name]) =>
     h('button', {
       class: 'currow', type: 'button', 'data-currency-pick': code,
-      'aria-pressed': String(state.currency === code),
-      onclick: () => { state.currency = code; writeCurrency(code); closeSheet(true); paintCurrency(); if (state.repaint) state.repaint(); }
+      'aria-pressed': String(displayCurrency() === code),
+      onclick: () => { state.currencyPick = { country: currentCountry(), code }; closeSheet(true); paintCurrency(); if (state.repaint) state.repaint(); }
     }, h('span', { class: 'curcode' }, code), h('span', { class: 'curname' }, name), h('span', { class: 'cursym' }, sym)));
   const backdrop = h('div', { class: 'sheet-backdrop', onclick: () => closeSheet() });
   const sheet = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Currency' },
@@ -744,8 +788,20 @@ function sortRows(list) {
     (b.review_count || 0) - (a.review_count || 0) ||
     String(a.name).localeCompare(String(b.name)));
 }
-function groupRows(entry, rows) {
+function groupRows(entry, rows, opts) {
+  opts = opts || {};
   const byTown = entry.group === 'other';
+  /* A sight with no rating is not a worse sight. It came from an encyclopaedia
+     rather than a listing, and sorted by strength it lands under every rated
+     cafe view, which for a city's most famous monument is worse than useless.
+     The unrated sights lead their tab under one heading, with no number
+     printed. Nothing is invented to fill the gap. */
+  let landmarks = [];
+  if (!opts.area && rows.length > 1 && rows.every(r => canonKind(r.kind) === 'sight')) {
+    const un = rows.filter(r => r.rating == null);
+    if (un.length >= 2) landmarks = un;
+  }
+  const body = landmarks.length ? rows.filter(r => r.rating != null) : rows;
   const withArea = rows.filter(r => areaKey(r)).length;
   /* Activities now carry a real category - Escape rooms, Turf and nets - rather
      than the word Activity, so that tab reads as sections. Where they do not,
@@ -760,7 +816,7 @@ function groupRows(entry, rows) {
      brackets by category instead of one long ungrouped list. */
   const useCat = (!byTown && withArea < rows.length * 0.4) || (isActivity && actCats.size >= 2);
   const map = new Map();
-  for (const r of rows) {
+  for (const r of body) {
     const key = useCat
       ? (catLabel(catKey(r)) || (isActivity ? '' : 'Other'))
       : (byTown ? (r.city || '') : areaKey(r));
@@ -778,6 +834,10 @@ function groupRows(entry, rows) {
   }
   /* biggest first, the same order as the neighbourhood rail above the list */
   groups.sort((a, b) => b.list.length - a.list.length || b.score - a.score || a.name.localeCompare(b.name));
+  if (landmarks.length) {
+    landmarks.sort((a, b) => String(a.name).localeCompare(String(b.name)));
+    groups.unshift({ name: 'Landmarks', list: landmarks, score: 0, reviews: 0 });
+  }
   return groups;
 }
 
@@ -799,8 +859,9 @@ function vegClass(r) {
   const w = words.replace(/[\s-]+/g, '_');
   if (/veg_and_non|both_veg/.test(w) || /veg_and_non/.test(flag)) return 'options';
   if (/non_?veg|meat_only/.test(flag) || /non_?veg|meat_only|only_non/.test(w)) return 'nonveg';
+  /* The newest rows say it plainly: veg_flag "veg" and veg "veg". */
   if (/pure_?veg|stated_vegetarian|^veg$|vegetarian$/.test(flag) ||
-      /^pure_?veg|^pure_vegetarian|vegetarian_kitchen|vegan_kitchen|^stated_vegetarian|^yes$/.test(w)) return 'veg';
+      /^veg$|^pure_?veg|^pure_vegetarian|vegetarian_kitchen|vegan_kitchen|^stated_vegetarian|^yes$/.test(w)) return 'veg';
   if (/veg_available|veg_options/.test(flag) || /veg_available|vegetarian_options|^veg_options|^likely$/.test(w)) return 'options';
   return '';
 }
@@ -864,7 +925,12 @@ const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed'
 
 function passes(r) {
   const f = state.filters;
-  if (r.rating == null || r.rating < f.minRating) return false;
+  /* The rating floor is for rated places. A sight with no rating did not fail
+     it: it has no number at all, because it came from an encyclopaedia rather
+     than a listing, and dropping it hides the very monuments a city is known
+     for. Everything else still has to clear the floor. */
+  if (r.rating != null) { if (r.rating < f.minRating) return false; }
+  else if (canonKind(r.kind) !== 'sight') return false;
   if ((r.review_count || 0) < f.minReviews) return false;
   if (f.cats.size && !f.cats.has(catKey(r))) return false;
   if (!dietMatches(r)) return false;
@@ -1081,7 +1147,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=107', srcset: './hero-sm.jpg?v=107 700w, ./hero.jpg?v=107 1000w', sizes: '100vw',
+    src: './hero.jpg?v=109', srcset: './hero-sm.jpg?v=109 700w, ./hero.jpg?v=109 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2380,7 +2446,7 @@ async function renderCity(slug, tab, area) {
         h('p', null, h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Clear all filters'))));
       return;
     }
-    const groups = groupRows(entry, shown);
+    const groups = groupRows(entry, shown, { area: !!area });
     const single = groups.length === 1;
     for (const g of groups) {
       const box = h('section', { class: 'area' });
@@ -2937,6 +3003,8 @@ function menuBlock(row) {
       bySection.get(sec).push(m);
     }
     const list = h('div', { class: 'menulist' + (anyPrice ? '' : ' noprice') });
+    const buildList = () => {
+    list.innerHTML = '';
     for (const sec of order) {
       /* A dish printed twice in one section is one line. The same dish under
          two headings is the menu's own doing, so both stay. */
@@ -2963,8 +3031,26 @@ function menuBlock(row) {
       }
     }
     if (!list.children.length && state.filters.menuVeg) {
-      box.append(h('p', { class: 'menu-sub' }, 'No veg dishes are listed here. Turn off "Veg dishes only" to see the rest.'));
+      list.append(h('p', { class: 'menu-sub' }, 'No veg dishes are listed here. Turn this off to see the rest.'));
     }
+    };
+    /* The filter sits with the menu it filters, above the first section. It
+       hides dishes, never the place: a restaurant with no veg dish left still
+       stands, it simply has nothing to show here. */
+    if (raw.some(m => dishVeg(m) === 'non')) {
+      const vegBtn = h('button', {
+        class: 'chipbtn vegtoggle menuveg', type: 'button',
+        'aria-pressed': String(state.filters.menuVeg),
+        onclick: () => {
+          state.filters.menuVeg = !state.filters.menuVeg;
+          writeMenuVeg(state.filters.menuVeg);
+          vegBtn.setAttribute('aria-pressed', String(state.filters.menuVeg));
+          buildList();
+        }
+      }, h('span', { class: 'veg-mark' }), 'Veg dishes only');
+      box.append(vegBtn);
+    }
+    buildList();
     box.append(list);
     if (link) {
       box.append(h('a', { class: 'compare-row', href: link, target: '_blank', rel: 'noopener noreferrer' },
