@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 35,
- "rows": 285,
+ "cities": 39,
+ "rows": 318,
  "index": [
   {
    "city": "Delhi",
@@ -324,10 +324,50 @@
    "state": "Vienna",
    "country": "Austria",
    "file": "vienna.json",
-   "rows": 9,
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "full"
+  },
+  {
+   "city": "Munich",
+   "state": "Bavaria",
+   "country": "Germany",
+   "file": "munich.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "full"
+  },
+  {
+   "city": "Dublin",
+   "state": "Leinster",
+   "country": "Ireland",
+   "file": "dublin.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "full"
+  },
+  {
+   "city": "Lyon",
+   "state": "Auvergne-Rhône-Alpes",
+   "country": "France",
+   "file": "lyon.json",
+   "rows": 6,
    "kind": "hotel",
    "areas": 4,
-   "depth": "full"
+   "depth": "quick"
+  },
+  {
+   "city": "Palermo",
+   "state": "Sicily",
+   "country": "Italy",
+   "file": "palermo.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick"
   }
  ]
 }
