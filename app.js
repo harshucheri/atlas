@@ -591,18 +591,29 @@ function slugOfName(s) {
   return String(s || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
-async function hotelsViaIndex(slug) {
+/* City slugs and hotel-city slugs are the same namespace, and two places can
+   share a name: Granada in Nicaragua and Granada in Spain. So a city's hotels
+   are resolved through the hotels index by the city's own name and country,
+   never by assuming a file that happens to be called after the slug. */
+async function hotelsViaIndex(slug, entry) {
   const list = await loadHotelIndex();
-  const entry = (list || []).find(e => slugOfName(e.city) === slug);
-  if (!entry || !entry.file) return [];
-  const rows = await fetch(HOTELS + entry.file, { cache: 'default' })
+  if (!list.length) return null;          /* no index: let the caller try the file */
+  const wantCity = slugOfName((entry && entry.city) || slug);
+  const wantCountry = slugOfName((entry && entry.country) || '');
+  let cands = list.filter(e => slugOfName(e.city) === wantCity);
+  if (cands.length > 1 && wantCountry) {
+    const exact = cands.filter(e => slugOfName(e.country) === wantCountry);
+    if (exact.length) cands = exact;
+  }
+  const pick = cands[0];
+  if (!pick || !pick.file) return [];      /* the index knows this city has none */
+  const rows = await fetch(HOTELS + pick.file, { cache: 'default' })
     .then(res => (res.ok ? res.json() : []))
     .catch(() => []);
-  const want = slugOfName(entry.city);
   const out = [];
   (Array.isArray(rows) ? rows : []).forEach((r, i) => {
-    const city = slugOfName(r && r.city);
-    if (city && city !== want) return;
+    if (slugOfName(r && r.city) !== wantCity) return;
+    if (wantCountry && r.country && slugOfName(r.country) !== wantCountry) return;
     const row = normalizeRow(r);
     row._i = 'h' + i;          /* the id is the row's place in its own file */
     out.push(row);
@@ -610,18 +621,19 @@ async function hotelsViaIndex(slug) {
   return out;
 }
 
-function loadHotels(slug) {
-  if (!state.hotels.has(slug)) {
-    const p = fetch(HOTELS + slug + '.json', { cache: 'default' })
-      .then(res => (res.ok ? res.json() : null))
-      .then(rows => {
-        if (Array.isArray(rows)) return rows.map(normalizeRow);
-        return hotelsViaIndex(slug);
-      })
-      .catch(() => hotelsViaIndex(slug));
-    state.hotels.set(slug, p);
-  }
-  return state.hotels.get(slug);
+async function resolveHotels(slug, entry) {
+  const viaIndex = await hotelsViaIndex(slug, entry);
+  if (viaIndex) return viaIndex;
+  const rows = await fetch(HOTELS + slug + '.json', { cache: 'default' })
+    .then(res => (res.ok ? res.json() : []))
+    .catch(() => []);
+  return (Array.isArray(rows) ? rows : []).map(normalizeRow);
+}
+
+function loadHotels(slug, entry) {
+  const key = slug + '|' + ((entry && entry.country) || '');
+  if (!state.hotels.has(key)) state.hotels.set(key, resolveHotels(slug, entry));
+  return state.hotels.get(key);
 }
 
 function allRows(entry) {
@@ -2087,7 +2099,7 @@ async function renderCity(slug, tab, area) {
   /* Hotels come from their own layer and are only fetched for cities that have
      them, so the tab appears where there is something behind it and nowhere
      else. */
-  const hotels = await loadHotels(entry.slug);
+  const hotels = await loadHotels(entry.slug, entry);
   if (token !== routeToken) return;
 
   let all = allRows(entry);
@@ -2628,7 +2640,10 @@ function noPhotoArt(row, entry, compact) {
    the photograph when the bundle carries one, otherwise from the row. No
    credit in the data means no line: nothing is invented. */
 function viewerCredit(shot, row) {
-  const who = String((shot && shot.credit) || (row && row.credit) || '').trim();
+  const who = String(
+    (shot && (shot.credit || shot.image_credit)) ||
+    (row && (row.image_credit || row.credit || row.photo_credit)) || ''
+  ).trim();
   if (!who) return '';
   const src = String((row && row.image_source) || '').trim().toLowerCase();
   const where = src === 'wikimedia-commons' ? 'Wikimedia Commons' : String((shot && shot.license) || '').trim();
@@ -2778,7 +2793,7 @@ async function renderHotel(slug, idx) {
     h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city),
     h('div', { style: 'margin-top:20px' }, skeletonCards(3))));
 
-  const hotels = await loadHotels(slug);
+  const hotels = await loadHotels(slug, entry);
   if (token !== routeToken) return;
   const key = String(idx).replace(/^h/, '');
   const row = hotels.find((r, i) => String(r._i == null ? '' : r._i).replace(/^h/, '') === key || String(i) === key);
