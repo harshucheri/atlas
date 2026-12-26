@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-26",
- "cities": 139,
- "rows": 1168,
+ "cities": 141,
+ "rows": 1208,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -124,7 +124,7 @@
    "wide_pass": true,
    "region": "Belgrade",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Bengaluru",
@@ -194,6 +194,17 @@
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
+   "city": "Bristol",
+   "state": "England",
+   "country": "United Kingdom",
+   "file": "bristol.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Brussels",
    "state": "Brussels",
    "country": "Belgium",
@@ -227,6 +238,17 @@
    "depth": "full"
   },
   {
+   "city": "Buenos Aires",
+   "state": "Buenos Aires",
+   "country": "Argentina",
+   "file": "buenos-aires.json",
+   "rows": 8,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Cagliari",
    "state": "Sardinia",
    "country": "Italy",
@@ -236,6 +258,17 @@
    "areas": 1,
    "depth": "quick",
    "wide_pass": true
+  },
+  {
+   "city": "Calangute",
+   "state": "",
+   "country": "India",
+   "file": "goa.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
    "city": "Catania",
@@ -341,6 +374,19 @@
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
+   "city": "Delphi",
+   "state": "Central Greece",
+   "region": "Central Greece",
+   "country": "Greece",
+   "file": "delphi.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
+   "built_from": "Known property list. Booking has no city page for Delphi under any slug (delphi, delphoi, delfi, delfoi, delphi-greece all fall back to an all-Greece list), so this city was assembled by reading named Delphi properties directly rather than from the site ranking. It may miss places."
+  },
+  {
    "city": "Dresden",
    "state": "Saxony",
    "country": "Germany",
@@ -397,7 +443,7 @@
    "patched": true,
    "region": "Scotland",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Faridabad",
@@ -431,6 +477,17 @@
    "depth": "full"
   },
   {
+   "city": "Funchal",
+   "state": "Madeira",
+   "country": "Portugal",
+   "file": "funchal.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 5,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Gdańsk",
    "state": "Pomerania",
    "country": "Poland",
@@ -441,7 +498,8 @@
    "depth": "quick",
    "wide_pass": true,
    "region": "Pomerania",
-   "bar": "Booking 9.0+ (200+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Genoa",
@@ -476,30 +534,8 @@
    "depth": "quick",
    "wide_pass": true,
    "region": "Scotland",
-   "bar": "Booking 9.0+ (200+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
-   "note": "Only two properties in Glasgow clear 9.0 on Booking with 200+ reviews; the rest of the city sits between 8.3 and 8.8."
-  },
-  {
-   "city": "Calangute",
-   "state": "",
-   "country": "India",
-   "file": "goa.json",
-   "rows": 2,
-   "kind": "hotel",
-   "areas": 1,
-   "depth": "quick",
-   "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
-  },
-  {
-   "city": "Panaji",
-   "state": "",
-   "country": "India",
-   "file": "goa.json",
-   "rows": 2,
-   "kind": "hotel",
-   "areas": 1,
-   "depth": "quick",
-   "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Granada",
@@ -513,6 +549,19 @@
    "wide_pass": true,
    "region": "Andalusia",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Granada",
+   "state": "Andalusia",
+   "country": "Spain",
+   "file": "granada.json",
+   "rows": 19,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "quick",
+   "region": "Andalusia",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 19 in."
   },
   {
    "city": "Greater Noida",
@@ -580,6 +629,17 @@
    "note": "Re-cut to the single floor on 2026-12-26: 3 rows out, 0 in."
   },
   {
+   "city": "Ho Chi Minh City",
+   "state": "",
+   "country": "Vietnam",
+   "file": "ho-chi-minh-city.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Hyderabad",
    "state": "Telangana",
    "country": "India",
@@ -589,6 +649,19 @@
    "areas": 5,
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+  },
+  {
+   "city": "Hydra",
+   "state": "Attica",
+   "region": "Attica",
+   "country": "Greece",
+   "file": "hydra.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
    "city": "Indore",
@@ -646,7 +719,8 @@
    "wide_pass": true,
    "patched": true,
    "region": "Makkah Province",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Jodhpur",
@@ -658,6 +732,19 @@
    "areas": 2,
    "depth": "quick",
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+  },
+  {
+   "city": "Kalambaka",
+   "state": "Thessaly",
+   "region": "Thessaly",
+   "country": "Greece",
+   "file": "kalambaka.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
    "city": "Kochi",
@@ -791,18 +878,6 @@
    "patched": "2026-12-26"
   },
   {
-   "city": "Málaga",
-   "state": "Andalusia",
-   "country": "Spain",
-   "file": "malaga.json",
-   "rows": 16,
-   "kind": "hotel",
-   "areas": 4,
-   "depth": "full",
-   "region": "Andalusia",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
-  },
-  {
    "city": "Manchester",
    "state": "Greater Manchester",
    "country": "United Kingdom",
@@ -814,7 +889,8 @@
    "wide_pass": true,
    "patched": true,
    "region": "Greater Manchester",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Marseille",
@@ -847,6 +923,18 @@
    "kind": "hotel",
    "areas": 5,
    "depth": "full"
+  },
+  {
+   "city": "Monemvasia",
+   "state": "Peloponnese",
+   "region": "Peloponnese",
+   "country": "Greece",
+   "file": "monemvasia.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
    "city": "Mumbai",
@@ -893,6 +981,31 @@
    "depth": "quick"
   },
   {
+   "city": "Málaga",
+   "state": "Andalusia",
+   "country": "Spain",
+   "file": "malaga.json",
+   "rows": 16,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "full",
+   "region": "Andalusia",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
+  },
+  {
+   "city": "Nafplio",
+   "state": "Peloponnese",
+   "region": "Peloponnese",
+   "country": "Greece",
+   "file": "nafplio.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full",
+   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
    "city": "Nagpur",
    "state": "",
    "country": "India",
@@ -922,6 +1035,19 @@
    "kind": "hotel",
    "areas": 1,
    "depth": "quick"
+  },
+  {
+   "city": "Naxos",
+   "state": "South Aegean",
+   "region": "South Aegean",
+   "country": "Greece",
+   "file": "naxos.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
   },
   {
    "city": "New York City",
@@ -968,17 +1094,6 @@
    "wide_pass": true
   },
   {
-   "city": "Łódź",
-   "state": "Łódź",
-   "country": "Poland",
-   "file": "odz.json",
-   "rows": 11,
-   "kind": "hotel",
-   "areas": 5,
-   "depth": "quick",
-   "wide_pass": true
-  },
-  {
    "city": "Oslo",
    "state": "Oslo",
    "country": "Norway",
@@ -1014,6 +1129,17 @@
    "note": "Re-cut to the single floor on 2026-12-26: 8 rows out, 0 in."
   },
   {
+   "city": "Panaji",
+   "state": "",
+   "country": "India",
+   "file": "goa.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+  },
+  {
    "city": "Paris",
    "state": "Île-de-France",
    "country": "France",
@@ -1022,6 +1148,19 @@
    "kind": "hotel",
    "areas": 13,
    "depth": "full"
+  },
+  {
+   "city": "Patras",
+   "state": "Western Greece",
+   "region": "Western Greece",
+   "country": "Greece",
+   "file": "patras.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
    "city": "Porto",
@@ -1047,7 +1186,8 @@
    "wide_pass": true,
    "patched": true,
    "region": "Greater Poland",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Prague",
@@ -1070,6 +1210,19 @@
    "areas": 6,
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+  },
+  {
+   "city": "Rethymno",
+   "state": "Crete",
+   "region": "Crete",
+   "country": "Greece",
+   "file": "rethymno.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "full",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
    "city": "Rhodes",
@@ -1099,12 +1252,13 @@
    "state": "Riyadh Province",
    "country": "Saudi Arabia",
    "file": "riyadh.json",
-   "rows": 17,
+   "rows": 16,
    "kind": "hotel",
-   "areas": 8,
+   "areas": 7,
    "depth": "quick",
    "region": "Riyadh Province",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 1 rows out, 0 in."
   },
   {
    "city": "Rome",
@@ -1151,18 +1305,21 @@
    "depth": "quick",
    "wide_pass": true,
    "region": "Andalusia",
-   "bar": "Booking 9.0+ (200+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Singapore",
    "state": "Singapore",
    "country": "Singapore",
    "file": "singapore.json",
-   "rows": 7,
+   "rows": 12,
    "kind": "hotel",
-   "areas": 4,
+   "areas": 6,
    "depth": "quick",
-   "wide_pass": true
+   "wide_pass": true,
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 1 rows out, 6 in."
   },
   {
    "city": "Sofia",
@@ -1186,7 +1343,8 @@
    "depth": "quick",
    "wide_pass": true,
    "region": "Stockholm County",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
    "city": "Strasbourg",
@@ -1208,6 +1366,17 @@
    "rows": 9,
    "kind": "hotel",
    "areas": 6,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "São Paulo",
+   "state": "São Paulo",
+   "country": "Brazil",
+   "file": "sao-paulo.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 8,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1381,6 +1550,19 @@
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
+   "city": "Wrocław",
+   "state": "Lower Silesia",
+   "country": "Poland",
+   "file": "wroclaw.json",
+   "rows": 17,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "region": "Lower Silesia",
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 17 in."
+  },
+  {
    "city": "Zagreb",
    "state": "Zagreb",
    "country": "Croatia",
@@ -1405,53 +1587,6 @@
    "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
-   "city": "Zurich",
-   "state": "Zurich",
-   "country": "Switzerland",
-   "file": "zurich.json",
-   "rows": 13,
-   "kind": "hotel",
-   "areas": 9,
-   "depth": "quick",
-   "wide_pass": true,
-   "patched": true,
-   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 0 rows out, 5 in."
-  },
-  {
-   "city": "Funchal",
-   "state": "Madeira",
-   "country": "Portugal",
-   "file": "funchal.json",
-   "rows": 9,
-   "kind": "hotel",
-   "areas": 5,
-   "depth": "quick",
-   "wide_pass": true
-  },
-  {
-   "city": "Ho Chi Minh City",
-   "state": "",
-   "country": "Vietnam",
-   "file": "ho-chi-minh-city.json",
-   "rows": 6,
-   "kind": "hotel",
-   "areas": 6,
-   "depth": "quick",
-   "wide_pass": true
-  },
-  {
-   "city": "São Paulo",
-   "state": "São Paulo",
-   "country": "Brazil",
-   "file": "sao-paulo.json",
-   "rows": 9,
-   "kind": "hotel",
-   "areas": 8,
-   "depth": "quick",
-   "wide_pass": true
-  },
-  {
    "city": "Zaragoza",
    "state": "Aragon",
    "country": "Spain",
@@ -1463,128 +1598,29 @@
    "wide_pass": true
   },
   {
-   "city": "Bristol",
-   "state": "England",
-   "country": "United Kingdom",
-   "file": "bristol.json",
-   "rows": 10,
+   "city": "Zurich",
+   "state": "Zurich",
+   "country": "Switzerland",
+   "file": "zurich.json",
+   "rows": 13,
+   "kind": "hotel",
+   "areas": 9,
+   "depth": "quick",
+   "wide_pass": true,
+   "patched": true,
+   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
+   "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
+  },
+  {
+   "city": "Łódź",
+   "state": "Łódź",
+   "country": "Poland",
+   "file": "odz.json",
+   "rows": 11,
    "kind": "hotel",
    "areas": 5,
    "depth": "quick",
    "wide_pass": true
-  },
-  {
-   "city": "Buenos Aires",
-   "state": "Buenos Aires",
-   "country": "Argentina",
-   "file": "buenos-aires.json",
-   "rows": 8,
-   "kind": "hotel",
-   "areas": 5,
-   "depth": "quick",
-   "wide_pass": true
-  },
-  {
-   "city": "Naxos",
-   "state": "South Aegean",
-   "region": "South Aegean",
-   "country": "Greece",
-   "file": "naxos.json",
-   "rows": 4,
-   "kind": "hotel",
-   "areas": 3,
-   "depth": "full",
-   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
-  },
-  {
-   "city": "Rethymno",
-   "state": "Crete",
-   "region": "Crete",
-   "country": "Greece",
-   "file": "rethymno.json",
-   "rows": 2,
-   "kind": "hotel",
-   "areas": 2,
-   "depth": "full",
-   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
-  },
-  {
-   "city": "Nafplio",
-   "state": "Peloponnese",
-   "region": "Peloponnese",
-   "country": "Greece",
-   "file": "nafplio.json",
-   "rows": 4,
-   "kind": "hotel",
-   "areas": 2,
-   "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
-  },
-  {
-   "city": "Monemvasia",
-   "state": "Peloponnese",
-   "region": "Peloponnese",
-   "country": "Greece",
-   "file": "monemvasia.json",
-   "rows": 1,
-   "kind": "hotel",
-   "areas": 1,
-   "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
-  },
-  {
-   "city": "Hydra",
-   "state": "Attica",
-   "region": "Attica",
-   "country": "Greece",
-   "file": "hydra.json",
-   "rows": 1,
-   "kind": "hotel",
-   "areas": 1,
-   "depth": "full",
-   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
-  },
-  {
-   "city": "Patras",
-   "state": "Western Greece",
-   "region": "Western Greece",
-   "country": "Greece",
-   "file": "patras.json",
-   "rows": 3,
-   "kind": "hotel",
-   "areas": 1,
-   "depth": "full",
-   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
-  },
-  {
-   "city": "Kalambaka",
-   "state": "Thessaly",
-   "region": "Thessaly",
-   "country": "Greece",
-   "file": "kalambaka.json",
-   "rows": 4,
-   "kind": "hotel",
-   "areas": 2,
-   "depth": "full",
-   "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
-   "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
-  },
-  {
-   "city": "Delphi",
-   "state": "Central Greece",
-   "region": "Central Greece",
-   "country": "Greece",
-   "file": "delphi.json",
-   "rows": 2,
-   "kind": "hotel",
-   "areas": 1,
-   "depth": "full",
-   "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
-   "built_from": "Known property list. Booking has no city page for Delphi under any slug (delphi, delphoi, delfi, delfoi, delphi-greece all fall back to an all-Greece list), so this city was assembled by reading named Delphi properties directly rather than from the site ranking. It may miss places."
   }
  ],
  "skipped_overlap": [
