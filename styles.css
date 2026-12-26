@@ -436,19 +436,28 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 
 .place-wrap { position: relative; display: block; min-width: 0; max-width: 100%; }
 .place { display: block; padding: 0; }
+/* A block, not a flex box. A child's height: 100% inside a flex parent whose
+   own height comes from an aspect ratio cannot be resolved - the two wait on
+   each other and the frame collapses to the image's line box, which is how a
+   photograph ends up as a band. As a block the height comes from the width and
+   the ratio, so it is definite, the percentage resolves, and the frame holds
+   its shape before the picture arrives as well as after. */
 .place-art {
   position: relative; aspect-ratio: 4 / 3; border-radius: 13px; overflow: hidden;
-  background: var(--field); display: flex; align-items: center; justify-content: center;
+  background: var(--field); display: block;
 }
 .place-art img, .place-art .place-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
 .place-art .place-thumb.none { display: block; width: 100%; height: 100%; }
 .place-initial {
+  position: absolute; inset: 0; display: grid; place-items: center;
   font-family: var(--serif); font-size: 34px; line-height: 1; color: var(--ink3);
   opacity: .42; letter-spacing: -.02em;
 }
 /* No photograph is not a broken card: a small drawn mark at low opacity sits
    where the picture would be, quiet enough to read as a choice. */
-.place-glyph { display: grid; place-items: center; color: var(--ink2); opacity: .22; }
+/* The mark that stands in for a missing photograph centres itself now that the
+   box is no longer a flex container. */
+.place-glyph { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ink2); opacity: .22; }
 .place-glyph svg { width: 40px; height: 40px; stroke-width: 1.2; }
 .place-wrap:hover .place-glyph { opacity: .3; }
 .place-wrap:active .place-art { transform: scale(.985); }

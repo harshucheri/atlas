@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '122';
+const GEO_V = '124';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -1519,7 +1519,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=122', srcset: './hero-sm.jpg?v=122 700w, ./hero.jpg?v=122 1000w', sizes: '100vw',
+    src: './hero.jpg?v=124', srcset: './hero-sm.jpg?v=124 700w, ./hero.jpg?v=124 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -2282,6 +2282,12 @@ function syncSearchUrl(q) {
 
 function runSearch(q, results, browse) {
   state.search.q = (q || '').trim();
+  /* A town that is now folded into a bigger city searches as that city, so a
+     name that has left the index still lands somewhere instead of nowhere. The
+     box keeps what was typed; the results are the city it belongs to. */
+  const aliasSlug = CITY_ALIASES[state.search.q.toLowerCase()];
+  const aliasEntry = aliasSlug ? findEntry(aliasSlug) : null;
+  if (aliasEntry) state.search.q = aliasEntry.city;
   syncSearchUrl(state.search.q);
   ensureSuggest();
   state.search.attr = attrMatch(state.search.q);
