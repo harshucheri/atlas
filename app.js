@@ -1,0 +1,2020 @@
+'use strict';
+
+const DATA_DIR = 'data/cities/';
+const PHOTO_DIR = 'data/photos/';
+const COVER_INDEX = 'data/covers/index.json';
+const LS_ADDED = 'gp.added.v1';
+const LS_SAVED = 'gp.saved.v1';
+const LS_RECENT = 'gp.recent.v1';
+/* Four tabs, fixed. Anything a row calls nightlife or a day trip is folded into
+   the tab it belongs to, and nothing else ever adds a fifth. */
+const KIND_META = {
+  eat: { label: 'Eat', tab: 'eat', count: 'to eat', plural: 'places to eat' },
+  sight: { label: 'Sights', tab: 'sights', count: 'to see', plural: 'sights' },
+  activity: { label: 'Activities', tab: 'activities', count: 'to do', plural: 'activities' },
+  hotel: { label: 'Hotels', tab: 'hotels', count: 'to stay', plural: 'hotels' }
+};
+const KIND_ORDER = ['eat', 'sight', 'activity', 'hotel'];
+const KIND_FOLD = {
+  nightlife: 'eat', bar: 'eat', pub: 'eat', cafe: 'eat', food: 'eat', drink: 'eat',
+  restaurant: 'eat', dhaba: 'eat', bakery: 'eat',
+  daytrip: 'sight', landmark: 'sight', attraction: 'sight', sightseeing: 'sight',
+  shop: 'sight', shopping: 'sight', market: 'sight', mall: 'sight', bazaar: 'sight', store: 'sight',
+  event: 'activity', experience: 'activity', tour: 'activity', adventure: 'activity',
+  stay: 'hotel', lodging: 'hotel', guesthouse: 'hotel', hostel: 'hotel', resort: 'hotel'
+};
+
+function canonKind(kind) {
+  const k = String(kind || '').toLowerCase().trim();
+  return KIND_FOLD[k] || k;
+}
+function kindMeta(kind) {
+  const k = canonKind(kind);
+  if (KIND_META[k]) return KIND_META[k];
+  return { label: k ? k.charAt(0).toUpperCase() + k.slice(1) : 'Sights', tab: '', count: 'to see', plural: 'places' };
+}
+function kindTab(kind) { return kindMeta(kind).tab || 'eat'; }
+function tabToKind(tab) {
+  for (const k in KIND_META) if (KIND_META[k].tab === tab) return k;
+  return 'eat';
+}
+function cityKinds(all) {
+  const present = new Set(all.map(r => canonKind(r.kind)));
+  return KIND_ORDER.filter(k => present.has(k));
+}
+
+const state = {
+  entries: [],
+  countries: [],
+  index: null,
+  rows: new Map(),
+  loading: new Map(),
+  added: readAdded(),
+  saved: readSaved(),
+  recent: readRecent(),
+  covers: {},
+  hotels: new Map(),
+  geo: null,
+  photoCache: new Map(),
+  photoLoading: new Map(),
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', cats: new Set() },
+  search: { q: '', data: null, cities: null, cats: null, names: null, started: false, error: null,
+            attr: null, attrId: null, attrSet: null, attrLoading: null },
+  suggest: { list: null, started: false, rows: null, rowsLoading: null },
+  current: null,
+  lastTab: null,
+  repaint: null
+};
+let routeToken = 0;
+let lastRoute = '';
+
+/* Back should land where the reader left off, not at the top. Each list screen
+   keeps its own offset: the browse, every city tab, and every search. */
+const scrollMemo = new Map();
+let screen = 'home';
+let restoring = false;
+let restoreSeq = 0;
+let restoreTimer = 0;
+let pendingRestore = 0;
+let restoreCancel = false;
+
+/* If the reader starts scrolling themselves, stop putting them back. */
+for (const ev of ['pointerdown', 'wheel', 'touchstart', 'keydown']) {
+  window.addEventListener(ev, () => {
+    if (!restoring) return;
+    restoreCancel = true;
+    pendingRestore = 0;
+    restoring = false;
+  }, { passive: true });
+}
+
+function screenKey() {
+  const parts = (location.hash.replace(/^#/, '') || '/').split('/').filter(Boolean);
+  if (parts[0] === 'city' && parts[1]) return 'city:' + parts[1] + ':' + (parts[2] || '');
+  if (parts[0] === 'p') return 'place:' + (parts[1] || '') + ':' + (parts[2] || '');
+  if (parts[0] === 's') return 'search:' + decodeURIComponent(parts.slice(1).join('/') || '').toLowerCase();
+  if (parts[0] === 'saved') return 'saved';
+  if (parts[0] === 'add') return 'add';
+  return 'home';
+}
+
+function rememberScroll() {
+  if (!restoring) scrollMemo.set(screen, window.scrollY);
+}
+
+/* Put the reader back on an offset and keep them there for a moment. The browse
+   grid builds itself as you scroll and covers arrive after the paint, so one
+   scrollTo is not enough on a phone: the page can shrink under it a frame
+   later and clamp to the top. Grow what can grow, re-apply every frame until
+   the offset sticks, then stop. */
+/* The shell asks for smooth scrolling so in-page jumps glide, but a restore
+   must be instant: a smooth one is an animation that any tap or repaint
+   cancels, and then the reader is left at the top. */
+function jumpTo(y) {
+  const root = document.documentElement;
+  const prev = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  window.scrollTo(0, y);
+  root.style.scrollBehavior = prev;
+}
+
+function applyScroll(y, tries) {
+  if (restoreCancel) { restoring = false; return; }
+  let guard = 0;
+  while (document.documentElement.scrollHeight < y + window.innerHeight &&
+         typeof state.growBrowse === 'function' && guard++ < 140) {
+    state.growBrowse();
+  }
+  jumpTo(y);
+  if (Math.abs(window.scrollY - y) <= 1) { pendingRestore = 0; restoring = false; return; }
+  if (tries <= 0) { pendingRestore = y; restoring = false; return; }
+  requestAnimationFrame(() => applyScroll(y, tries - 1));
+}
+
+function restoreScroll(key) {
+  const y = scrollMemo.get(key) || 0;
+  restoreSeq++;
+  clearTimeout(restoreTimer);
+  pendingRestore = 0;
+  restoreCancel = false;
+  if (!y) { jumpTo(0); restoring = false; return; }
+  restoring = true;
+  applyScroll(y, 40);
+}
+
+/* A list that paints after the route runs (search results) asks for the offset
+   again once it is there. */
+function settleRestore() {
+  if (!pendingRestore || restoreCancel) return;
+  const y = pendingRestore;
+  restoring = true;
+  applyScroll(y, 24);
+}
+
+/* ---------- DOM ---------- */
+
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  if (attrs) {
+    for (const k in attrs) {
+      const v = attrs[k];
+      if (v === null || v === undefined || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = v;
+      else if (k === 'html') el.innerHTML = v;
+      else if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
+      else if (k === 'dataset') Object.assign(el.dataset, v);
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+  }
+  for (const kid of kids.flat()) {
+    if (kid === null || kid === undefined || kid === false) continue;
+    el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  }
+  return el;
+}
+const $ = (sel, root = document) => root.querySelector(sel);
+const num = n => (n == null ? '' : Number(n).toLocaleString());
+
+const SVGNS = 'http://www.w3.org/2000/svg';
+const ICON = {
+  search: '<circle cx="11" cy="11" r="6.6"/><path d="M16.1 16.1l4.4 4.4"/>',
+  heart: '<path d="M12 20.2C9.2 17.9 4.2 14.2 4.2 10.3A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.8 3c0 3.9-5 7.6-7.8 9.9z"/>',
+  plus: '<path d="M12 5.5v13M5.5 12h13"/>',
+  back: '<path d="M14.5 5.5L8 12l6.5 6.5"/>',
+  go: '<path d="M9 5.5l6.5 6.5L9 18.5"/>',
+  star: '<path d="M12 3.4l2.7 5.5 6.05.88-4.38 4.27 1.04 6.02L12 17.22l-5.41 2.85 1.04-6.02L3.25 9.78l6.05-.88z"/>',
+  share: '<path d="M12 15.2V3.8M8.6 7.2L12 3.8l3.4 3.4"/><path d="M5 13.4v5.4a1.4 1.4 0 0 0 1.4 1.4h11.2a1.4 1.4 0 0 0 1.4-1.4v-5.4"/>',
+  pin: '<path d="M12 20.6c3.9-4.1 6.4-7.4 6.4-10.4a6.4 6.4 0 1 0-12.8 0c0 3 2.5 6.3 6.4 10.4z"/><circle cx="12" cy="10" r="2.3"/>',
+  out: '<path d="M14.6 4.2h5.2v5.2M19.8 4.2l-7.9 7.9"/><path d="M18 13.7v5a1.3 1.3 0 0 1-1.3 1.3H5.3A1.3 1.3 0 0 1 4 18.7V7.3A1.3 1.3 0 0 1 5.3 6h5"/>',
+  close: '<path d="M6.6 6.6l10.8 10.8M17.4 6.6L6.6 17.4"/>',
+  filter: '<path d="M4 7.2h16M7.2 12h9.6M10.4 16.8h3.2"/>',
+  copy: '<rect x="8.8" y="8.8" width="10.8" height="10.8" rx="2.2"/><path d="M15.2 5.4H6.6A2.2 2.2 0 0 0 4.4 7.6v8.6"/>'
+};
+function icon(name, cls) {
+  const el = document.createElementNS(SVGNS, 'svg');
+  el.setAttribute('viewBox', '0 0 24 24');
+  el.setAttribute('class', 'ic' + (cls ? ' ' + cls : ''));
+  el.setAttribute('aria-hidden', 'true');
+  el.innerHTML = ICON[name] || '';
+  return el;
+}
+
+/* ---------- storage ---------- */
+
+function readJSON(key, fallback) {
+  try { const v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? fallback : v; }
+  catch (e) { return fallback; }
+}
+function writeJSON(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* private mode */ }
+}
+function readAdded() { const v = readJSON(LS_ADDED, {}); return v && typeof v === 'object' ? v : {}; }
+function readSaved() { const v = readJSON(LS_SAVED, {}); return v && typeof v === 'object' ? v : {}; }
+function readRecent() { const v = readJSON(LS_RECENT, []); return Array.isArray(v) ? v : []; }
+function writeAdded() { writeJSON(LS_ADDED, state.added); }
+function writeSaved() { writeJSON(LS_SAVED, state.saved); }
+function writeRecent() { writeJSON(LS_RECENT, state.recent); }
+function addedFor(slug) { return state.added[slug] || []; }
+
+function savedKey(slug, i) { return slug + ':' + i; }
+function isSaved(slug, i) { return !!state.saved[savedKey(slug, i)]; }
+
+function snapshot(entry, row, i) {
+  return {
+    key: savedKey(entry.slug, i), slug: entry.slug, idx: i,
+    name: row.name, area: row.area || '', city: entry.city, country: entry.country,
+    kind: row.kind, category: row.category || '', rating: row.rating,
+    review_count: row.review_count, price_note: row.price_note || '', at: Date.now()
+  };
+}
+function toggleSave(snap) {
+  if (state.saved[snap.key]) delete state.saved[snap.key];
+  else state.saved[snap.key] = snap;
+  writeSaved();
+  paintNav();
+  return !!state.saved[snap.key];
+}
+function savedCount() { return Object.keys(state.saved).length; }
+function paintNav() {
+  const el = $('#navcount');
+  if (!el) return;
+  const n = savedCount();
+  el.textContent = String(n);
+  el.hidden = n === 0;
+  document.querySelectorAll('.save').forEach(b => {
+    const on = !!state.saved[b.dataset.key];
+    b.setAttribute('aria-pressed', String(on));
+    b.setAttribute('aria-label', (on ? 'Saved: ' : 'Save ') + (b.dataset.name || 'place'));
+  });
+}
+
+function pushRecent(entry, row, i) {
+  const item = { slug: entry.slug, city: entry.city, idx: i, name: row.name, area: row.area || '', kind: row.kind, rating: row.rating };
+  state.recent = [item].concat(state.recent.filter(x => !(x.slug === item.slug && x.idx === item.idx))).slice(0, 10);
+  writeRecent();
+}
+
+let toastTimer = null;
+function toast(msg) {
+  const el = $('#toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.dataset.open = '1';
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.dataset.open = '0'; }, 2400);
+}
+
+/* ---------- cover art ----------
+   No photographs ship with the data, so each city gets a drawn cover:
+   three soft hills and a sun, seeded from its name so it never changes. */
+
+const COVERS = [
+  ['#efe4d0', '#e2cdaa', '#c9ad86', '#c0602f'],
+  ['#e6e9df', '#cdd6c4', '#aebaa4', '#7a8a5e'],
+  ['#f0ddd6', '#e3c3b8', '#c99e90', '#b8503a'],
+  ['#e2e6ea', '#c6cdd6', '#a3aeba', '#5f7a94'],
+  ['#f2e8cd', '#e4d3a4', '#cdb57f', '#bf8a2e'],
+  ['#e9e4ef', '#d2c9e0', '#b3a6c8', '#7a6298'],
+  ['#dfeae7', '#c1d7d1', '#9ab8b0', '#3d7d70'],
+  ['#efe6df', '#dccabf', '#c3a89a', '#9a6a48']
+];
+
+function hash32(s) {
+  let x = 2166136261;
+  for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); }
+  return x >>> 0;
+}
+function svgEl(tag, attrs) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  return e;
+}
+function coverArt(seed) {
+  const p = hash32(String(seed));
+  const pal = COVERS[p % COVERS.length];
+  const svg = svgEl('svg', { viewBox: '0 0 320 160', preserveAspectRatio: 'xMidYMid slice' });
+  svg.append(svgEl('rect', { x: 0, y: 0, width: 320, height: 160, fill: pal[0] }));
+  const sunX = 152 + ((p >>> 4) % 128);
+  const sunY = 50 + ((p >>> 11) % 14);
+  const sunR = 14 + ((p >>> 17) % 8);
+  svg.append(svgEl('circle', { cx: sunX, cy: sunY, r: sunR, fill: pal[3], opacity: '0.9' }));
+  const y1 = 96 + ((p >>> 5) % 16);
+  const y2 = 110 + ((p >>> 9) % 16);
+  svg.append(svgEl('path', {
+    d: 'M0 ' + y1 + ' C 66 ' + (y1 - 20) + ', 126 ' + (y1 + 14) + ', 188 ' + (y1 - 4) +
+       ' S 266 ' + (y1 + 10) + ', 320 ' + (y1 - 6) + ' L320 160 L0 160 Z',
+    fill: pal[2], opacity: '0.9'
+  }));
+  svg.append(svgEl('path', {
+    d: 'M0 ' + y2 + ' C 74 ' + (y2 - 14) + ', 148 ' + (y2 + 18) + ', 224 ' + (y2 - 2) +
+       ' S 286 ' + (y2 + 6) + ', 320 ' + (y2 + 2) + ' L320 160 L0 160 Z',
+    fill: pal[1]
+  }));
+  return svg;
+}
+
+/* ---------- photos ----------
+   Freely licensed photographs are optional per place. When none exists the
+   drawn cover stands in, so a missing photo is never a hole in the layout. */
+
+async function loadPhotos(slug) {
+  if (state.photoCache.has(slug)) return state.photoCache.get(slug);
+  if (state.photoLoading.has(slug)) return state.photoLoading.get(slug);
+  const p = fetch(PHOTO_DIR + slug + '.json')
+    .then(res => (res.ok ? res.json() : {}))
+    .catch(() => ({}))
+    .then(d => { state.photoCache.set(slug, d || {}); return d || {}; })
+    .finally(() => state.photoLoading.delete(slug));
+  state.photoLoading.set(slug, p);
+  return p;
+}
+function photoFor(slug, i) {
+  const m = state.photoCache.get(slug);
+  if (!m) return null;
+  const list = m[String(i)];
+  return list && list.length ? list : null;
+}
+function cityCover(entry) {
+  const c = state.covers[entry.slug];
+  if (!c || !c.f) return coverArt(entry.city);
+  const img = h('img', { class: 'cover-img', src: c.f, alt: entry.city, loading: 'lazy', decoding: 'async' });
+  /* Covers ship as their own bundle, so a card can be drawn before its file
+     lands. Swap to the drawn art rather than showing a broken image. */
+  img.addEventListener('error', () => {
+    const art = coverArt(entry.city);
+    if (img.parentNode) img.parentNode.replaceChild(art, img);
+  });
+  return img;
+}
+
+/* ---------- data ---------- */
+
+async function loadCity(file) {
+  if (state.rows.has(file)) return state.rows.get(file);
+  if (state.loading.has(file)) return state.loading.get(file);
+  const p = fetch(DATA_DIR + file, { cache: 'default' })
+    .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+    .then(rows => { state.rows.set(file, Array.isArray(rows) ? rows : []); return state.rows.get(file); })
+    .finally(() => state.loading.delete(file));
+  state.loading.set(file, p);
+  return p;
+}
+const HOTELS = 'data/hotels/';
+function loadHotels(slug) {
+  if (!state.hotels.has(slug)) {
+    const p = fetch(HOTELS + slug + '.json', { cache: 'default' })
+      .then(res => (res.ok ? res.json() : []))
+      .then(rows => (Array.isArray(rows) ? rows : []))
+      .catch(() => []);
+    state.hotels.set(slug, p);
+  }
+  return state.hotels.get(slug);
+}
+
+function allRows(entry) {
+  const base = state.rows.get(entry.file) || [];
+  const added = addedFor(entry.slug);
+  const out = [];
+  for (let i = 0; i < base.length; i++) { base[i]._i = i; out.push(base[i]); }
+  for (let j = 0; j < added.length; j++) { added[j]._i = 'a' + j; out.push(added[j]); }
+  return out;
+}
+function findEntry(slug) { return state.entries.find(e => e.slug === slug); }
+function kindTab(kind) { return kind === 'sight' ? 'sights' : kind === 'activity' ? 'activities' : 'eat'; }
+
+/* ---------- scoring ----------
+   Strength of a row: its rating, nudged by how many reviews stand behind it.
+   One point of rating is worth far more than any amount of volume, so a 4.9
+   with 200 reviews still sits above a 4.3 with 40,000. The nudge is zero at
+   100 reviews (the floor in the data) and grows slowly: +0.25 at 1,000,
+   +0.5 at 10,000, +0.75 at 100,000. */
+
+function strength(r) {
+  const rating = r.rating == null ? 0 : r.rating;
+  const rc = Math.max(r.review_count || 0, 100);
+  return rating + 0.25 * Math.log10(rc / 100);
+}
+function sortRows(list) {
+  return list.sort((a, b) =>
+    strength(b) - strength(a) ||
+    (b.review_count || 0) - (a.review_count || 0) ||
+    String(a.name).localeCompare(String(b.name)));
+}
+function groupRows(entry, rows) {
+  const byTown = entry.group === 'other';
+  const withArea = rows.filter(r => (r.area || '').trim()).length;
+  /* When a town has no real localities in the data, fall back to a few broad
+     brackets by category instead of one long ungrouped list. */
+  const useCat = !byTown && withArea < rows.length * 0.4;
+  const map = new Map();
+  for (const r of rows) {
+    const key = useCat
+      ? (catLabel(catKey(r)) || 'Other')
+      : ((byTown ? r.city : r.area) || '');
+    if (!map.has(key)) map.set(key, []);
+    map.get(key).push(r);
+  }
+  const groups = [];
+  for (const [name, list] of map) {
+    sortRows(list);
+    const score = list.slice(0, 3).reduce((s, r) => s + strength(r), 0);
+    const reviews = list.reduce((s, r) => s + (r.review_count || 0), 0);
+    groups.push({ name, list, score, reviews });
+  }
+  groups.sort((a, b) => b.score - a.score || b.reviews - a.reviews || a.name.localeCompare(b.name));
+  return groups;
+}
+
+/* ---------- filters ---------- */
+
+function catKey(r) { return (r.category || '').toLowerCase().trim(); }
+function catLabel(k) { return k ? k.charAt(0).toUpperCase() + k.slice(1) : ''; }
+
+function vegState(r) {
+  const flag = (r.veg_flag || '').toLowerCase().trim();
+  if (flag === 'stated vegetarian') return 'veg';
+  if (flag === 'veg options') return 'options';
+  if (flag === 'none') return '';
+  const v = (r.veg || '').toLowerCase().trim();
+  if (!v) return '';
+  if (v.startsWith('stated') || v.startsWith('veg-only') || v.startsWith('vegetarian') ||
+      v === 'yes' || /vegetarian kitchen|vegan kitchen/.test(v)) return 'veg';
+  if (v === 'likely' || v === 'options' || v.startsWith('veg options')) return 'options';
+  return '';
+}
+function vegMatches(r) {
+  const mode = state.filters.vegMode;
+  if (mode === 'any') return true;
+  const s = vegState(r);
+  if (mode === 'veg') return s === 'veg';
+  if (mode === 'options') return s === 'options';
+  return true;
+}
+
+function priceBand(r) {
+  const s = (r.price_note || '').trim();
+  if (!s) return 'none';
+  if (/^free/i.test(s)) return 'free';
+  const m = s.match(/(\d[\d,]*(?:\.\d+)?)/);
+  if (!m) return 'ticketed';
+  const inr = /₹|\brs\b/i.test(s);
+  if (!inr) return 'stated';
+  const n = parseFloat(m[1].replace(/,/g, ''));
+  if (n < 1000) return 'inr1';
+  if (n < 2000) return 'inr2';
+  if (n < 3000) return 'inr3';
+  return 'inr4';
+}
+const BAND_LABEL = {
+  free: 'Free', inr1: 'Under ₹1,000', inr2: '₹1,000–2,000', inr3: '₹2,000–3,000',
+  inr4: '₹3,000 and up', stated: 'Price stated', ticketed: 'Ticketed', none: 'Not stated'
+};
+const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
+
+function passes(r) {
+  const f = state.filters;
+  if (r.rating == null || r.rating < f.minRating) return false;
+  if ((r.review_count || 0) < f.minReviews) return false;
+  if (f.cats.size && !f.cats.has(catKey(r))) return false;
+  if (!vegMatches(r)) return false;
+  if (f.priceBand !== 'any' && priceBand(r) !== f.priceBand) return false;
+  return true;
+}
+function activeFilterCount() {
+  const f = state.filters;
+  let n = 0;
+  if (f.minRating > 4) n++;
+  if (f.minReviews > 0) n++;
+  if (f.vegMode !== 'any') n++;
+  if (f.priceBand !== 'any') n++;
+  n += f.cats.size;
+  return n;
+}
+function anyFilter() { return activeFilterCount() > 0; }
+function resetFilters() {
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', vegMode: 'any', cats: new Set() };
+}
+
+/* ---------- routing ---------- */
+
+function route() {
+  const raw = location.hash.replace(/^#/, '') || '/';
+  const parts = raw.split('/').filter(Boolean);
+  /* Memo the screen being left, then stop auto-memos until the new screen has
+     painted and restored: clearing the DOM clamps the page to the top and that
+     scroll event would otherwise overwrite the offset we are about to restore. */
+  scrollMemo.set(screen, window.scrollY);
+  restoring = true;
+  const seq = ++restoreSeq;
+  clearTimeout(restoreTimer);
+  restoreTimer = setTimeout(() => { if (seq === restoreSeq) restoring = false; }, 700);
+  screen = screenKey();
+  lastRoute = raw;
+  document.body.dataset.screen = parts[0] || 'home';
+
+  if (parts[0] === 'city' && parts[1]) return renderCity(decodeURIComponent(parts[1]), parts[2] || null);
+  if (parts[0] === 'p' && parts[1] && parts[2] != null) return renderPlace(decodeURIComponent(parts[1]), parts[2]);
+  if (parts[0] === 'add') return renderAdd();
+  if (parts[0] === 'saved') return renderSaved();
+  if (parts[0] === 's') return renderHome(decodeURIComponent(parts.slice(1).join('/') || ''));
+  return renderHome();
+}
+function go(hash) { location.hash = hash; }
+
+/* ---------- shared pieces ---------- */
+
+function ratingBadge(row) {
+  const side = h('div', { class: 'place-side' });
+  if (row.rating != null) {
+    side.append(h('span', { class: 'rating' }, icon('star', 'fill'), Number(row.rating).toFixed(1)));
+  }
+  if (row.review_count != null) side.append(h('span', { class: 'reviews' }, num(row.review_count)));
+  return side;
+}
+
+function saveButton(entry, row, i) {
+  const key = savedKey(entry.slug, i);
+  const btn = h('button', {
+    class: 'save', type: 'button',
+    'aria-pressed': String(isSaved(entry.slug, i)),
+    'aria-label': (isSaved(entry.slug, i) ? 'Saved: ' : 'Save ') + row.name,
+    dataset: { key, name: row.name },
+    onclick: e => {
+      e.preventDefault();
+      e.stopPropagation();
+      const now = toggleSave(snapshot(entry, row, i));
+      toast(now ? 'Saved' : 'Removed from saved');
+    }
+  }, icon('heart'));
+  return btn;
+}
+
+/* One card, used on city pages, search results and the saved list. */
+function placeCard(entry, row, i, opts) {
+  opts = opts || {};
+  const bits = [];
+  if (row.category) bits.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
+  const areaText = opts.showCity ? entry.city : (row.area || '').trim();
+  if (areaText) bits.push(h('span', { class: 'area-name' }, areaText));
+  if (opts.kindLabel && !row.category) bits.push(h('span', { class: 'area-name' }, opts.kindLabel));
+  if ((row.price_note || '').trim()) bits.push(h('span', { class: 'price' }, row.price_note.trim()));
+  if (vegState(row) === 'veg') bits.push(h('span', { class: 'vegdot' }, 'Veg'));
+
+  const metaKids = [];
+  bits.forEach((b, n) => {
+    if (n) metaKids.push(h('span', { class: 'sep' }, '·'));
+    metaKids.push(b);
+  });
+
+  const main = h('div', { class: 'place-main' },
+    h('h3', { class: 'place-name' }, row.name),
+    metaKids.length ? h('p', { class: 'place-meta' }, metaKids) : null);
+
+  const href = i == null ? `#/city/${entry.slug}` : `#/p/${entry.slug}/${i}`;
+  const shot = opts.photo || photoFor(entry.slug, i);
+  const thumb = shot
+    ? h('img', { class: 'place-thumb', src: shot[0].file, alt: '', loading: 'lazy', decoding: 'async' })
+    : ((row.photo || '').trim()
+      ? h('img', { class: 'place-thumb', src: row.photo.trim(), alt: '', loading: 'lazy', decoding: 'async' })
+      : null);
+  const link = h('a', { class: 'place', href }, thumb, main, ratingBadge(row));
+  const wrap = h('div', { class: 'place-wrap' }, link);
+  if (i != null) wrap.append(saveButton(entry, row, i));
+  return wrap;
+}
+
+function hotelCard(entry, row) {
+  const photo = (row.photo || '').trim();
+  const blank = () => h('div', { class: 'hotel-art-none' }, h('span', null, 'No photo'));
+  let art = blank();
+  if (photo) {
+    art = h('img', { class: 'hotel-art-img', src: photo, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+    art.addEventListener('error', () => {
+      if (art.parentNode) art.parentNode.replaceChild(blank(), art);
+    });
+  }
+  const score = row.rating == null ? null : Number(row.rating);
+  const scale = row.rating_scale || 10;
+  const src = (row.review_count_source || '').trim();
+  const meta = h('div', { class: 'hotel-meta' },
+    score != null ? h('span', { class: 'hotel-score' }, score.toFixed(1), h('span', { class: 'hotel-of' }, '/' + scale)) : null,
+    src ? h('span', { class: 'hotel-src' }, src) : null,
+    row.review_count != null ? h('span', { class: 'hotel-reviews' }, num(row.review_count) + ' reviews') : null);
+  const bits = [];
+  if (row.area) bits.push(h('span', { class: 'area-name' }, row.area));
+  if (row.category) bits.push(h('span', { class: 'cat' }, row.category));
+  const metaKids = [];
+  bits.forEach((b, n) => { if (n) metaKids.push(h('span', { class: 'sep' }, '·')); metaKids.push(b); });
+
+  const href = (row.link || '').trim();
+  const inner = [
+    h('div', { class: 'hotel-art' }, art),
+    h('div', { class: 'hotel-body' },
+      h('h3', { class: 'hotel-name' }, row.name),
+      metaKids.length ? h('p', { class: 'hotel-line' }, metaKids) : null,
+      meta,
+      (row.price_note || '').trim() ? h('p', { class: 'hotel-price' }, row.price_note.trim()) : null)
+  ];
+  const card = href
+    ? h('a', { class: 'hotelcard', href, target: '_blank', rel: 'noopener noreferrer' }, inner)
+    : h('div', { class: 'hotelcard' }, inner);
+  return card;
+}
+
+function skeletonCards(n) {
+  const box = h('div', { class: 'cards' });
+  for (let i = 0; i < n; i++) box.append(h('div', { class: 'skel skel-card' }));
+  return box;
+}
+
+/* ---------- home ---------- */
+
+/* One cover, full bleed: the home screen is already a grid of photo cards
+   below, so the hero has to read as the cover, not as more cards. */
+function heroTiles() {
+  return h('img', {
+    src: './hero.jpg', alt: '', width: 1000, height: 780,
+    decoding: 'async', fetchpriority: 'high'
+  });
+}
+
+function renderHome(prefill) {
+  closeSheet(true);
+  state.repaint = null;
+  state.current = null;
+  document.body.dataset.searching = '0';
+  const view = $('#view');
+  view.innerHTML = '';
+  view.classList.remove('is-entering');
+  void view.offsetWidth;
+  view.classList.add('is-entering');
+
+  const input = h('input', {
+    type: 'search', id: 'q', placeholder: 'Search a place, an area or a city',
+    autocomplete: 'off', autocapitalize: 'none', spellcheck: 'false',
+    'aria-label': 'Search places, areas and cities'
+  });
+  const clear = h('button', { class: 'searchclear', type: 'button', hidden: true, 'aria-label': 'Clear search' }, icon('close'));
+  const results = h('div', { id: 'results' });
+  const browse = h('div', { id: 'browse' });
+  const idx = state.index || { rows: 0, cities: 0 };
+
+  view.append(
+    h('section', { class: 'hero' },
+      h('div', { class: 'hero-art' }, heroTiles()),
+      h('div', { class: 'hero-copy' },
+        h('p', { class: 'hero-kicker' }, 'A field guide'),
+        h('h1', null, 'Atlas'))),
+    h('div', { class: 'searchwrap' },
+      h('div', { class: 'searchbar' }, icon('search'), input, clear),
+      h('div', { class: 'sugrow', id: 'suggest', hidden: true })),
+    h('div', { class: 'findrow' },
+      h('button', { class: 'findbtn', type: 'button', onclick: e => locateMe(e.currentTarget) }, icon('pin'), 'Find my city'),
+      h('button', { class: 'findbtn', type: 'button', onclick: () => openCityPicker() }, icon('go'), 'Pick a city')),
+    results,
+    browse
+  );
+
+  paintBrowse(browse);
+  restoreScroll(screen);
+  ensureSuggest();
+
+  let timer = null;
+  const kick = () => {
+    clear.hidden = !input.value;
+    clearTimeout(timer);
+    timer = setTimeout(() => runSearch(input.value, results, browse), 45);
+  };
+  input.addEventListener('input', kick);
+  input.addEventListener('focus', () => { ensureSearchIndex(); ensureSuggest(); paintSuggest(); });
+  /* A tap on a chip blurs the box first, so give the tap time to land before
+     the row is put away. */
+  input.addEventListener('blur', () => setTimeout(paintSuggest, 180));
+  clear.addEventListener('click', () => { input.value = ''; kick(); input.focus(); });
+
+  if (prefill) {
+    input.value = prefill;
+    clear.hidden = false;
+    runSearch(prefill, results, browse);
+  }
+}
+
+/* ---------- find your city ---------- */
+
+function nearestCity(lat, lon) {
+  if (!state.geo) return null;
+  let best = null;
+  let bestD = Infinity;
+  for (const slug in state.geo) {
+    const p = state.geo[slug];
+    if (!p) continue;
+    const dLat = (p[0] - lat) * 111.32;
+    const dLon = (p[1] - lon) * 111.32 * Math.cos(lat * Math.PI / 180);
+    const d = dLat * dLat + dLon * dLon;
+    if (d < bestD) { bestD = d; best = slug; }
+  }
+  return best;
+}
+
+function locateMe(btn) {
+  if (!navigator.geolocation) { toast('This browser cannot share a location'); return; }
+  const label = btn.lastChild;
+  const original = label.nodeValue;
+  btn.disabled = true;
+  label.nodeValue = 'Finding you…';
+  const done = () => { btn.disabled = false; label.nodeValue = original; };
+  navigator.geolocation.getCurrentPosition(
+    pos => {
+      done();
+      const slug = nearestCity(pos.coords.latitude, pos.coords.longitude);
+      const entry = slug ? findEntry(slug) : null;
+      if (entry) { toast(`Nearest city in the guide: ${entry.city}`); go(`#/city/${slug}`); }
+      else toast('No city in the guide near you. Pick one instead.');
+    },
+    () => { done(); toast('Location is off. Pick a city instead.'); },
+    { timeout: 9000, maximumAge: 600000, enableHighAccuracy: false }
+  );
+}
+
+function openCityPicker() {
+  const root = $('#sheet-root');
+  root.innerHTML = '';
+  const backdrop = h('div', { class: 'sheet-backdrop', onclick: () => closeSheet() });
+  const sheet = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Pick a city' });
+  const list = h('div', { class: 'pickerlist' });
+  const input = h('input', { type: 'search', placeholder: 'City name', autocomplete: 'off', 'aria-label': 'Search cities' });
+
+  const all = state.entries.slice().sort((a, b) => (b.rows || 0) - (a.rows || 0) || a.city.localeCompare(b.city));
+  function paint() {
+    const q = input.value.trim().toLowerCase();
+    list.innerHTML = '';
+    let n = 0;
+    for (const e of all) {
+      if (q && !e.city.toLowerCase().includes(q) && !String(e.country).toLowerCase().includes(q)) continue;
+      if (n++ > 60) break;
+      list.append(h('a', {
+        class: 'pickerrow', href: `#/city/${e.slug}`,
+        onclick: () => closeSheet(true)
+      },
+        h('span', { class: 'pickername' }, e.city, e.state ? h('span', { class: 'city-state' }, e.state) : null),
+        h('span', { class: 'pickercountry' }, `${[e.state, e.country].filter(Boolean).join(', ')} · ${num(e.rows)}`)));
+    }
+    if (!n) list.append(h('p', { class: 'fhint' }, 'No city by that name in the guide.'));
+  }
+  input.addEventListener('input', paint);
+  paint();
+
+  sheet.append(
+    h('div', { class: 'sheet-grab' }),
+    h('div', { class: 'sheet-head' },
+      h('span', { class: 'sheet-title' }, 'Pick a city'),
+      h('button', { class: 'sheet-close', type: 'button', onclick: () => closeSheet(), 'aria-label': 'Close' }, 'Close')),
+    h('div', { class: 'picker-search' }, input),
+    list
+  );
+  root.append(backdrop, sheet);
+  document.body.style.overflow = 'hidden';
+  document.body.dataset.sheet = '1';
+  requestAnimationFrame(() => { backdrop.dataset.open = '1'; sheet.dataset.open = '1'; });
+  setTimeout(() => input.focus(), 120);
+}
+
+function cityCard(e) {
+  const bits = [];
+  for (const k of KIND_ORDER) {
+    const n = e[k];
+    if (!n) continue;
+    bits.push(`${num(n)} ${kindMeta(k).count}`);
+  }
+  return h('a', { class: 'citycard', href: `#/city/${e.slug}` },
+    h('div', { class: 'citycard-art' }, cityCover(e)),
+    h('div', { class: 'citycard-body' },
+      h('div', { class: 'citycard-name' }, e.city),
+      h('div', { class: 'citycard-meta' }, bits.join(' · ') || `${num(e.rows)} places`)));
+}
+
+function paintBrowse(browse) {
+  browse.innerHTML = '';
+  browse.append(h('div', { class: 'railhead' },
+    h('h2', null, 'Browse'),
+    h('span', null, `${num(state.entries.length)} cities`)));
+
+  /* Big cities first: a country's cities are ordered by how much is in them, so
+     the section leads with the places people actually want, not with whatever
+     sorts first alphabetically. */
+  const groups = [];
+  for (const country of state.countries) {
+    const cities = state.entries.filter(e => e.country === country);
+    if (!cities.length) continue;
+    cities.sort((a, b) => (b.rows || 0) - (a.rows || 0) || a.city.localeCompare(b.city));
+    groups.push({ country, cities, total: cities.reduce((n, e) => n + (e.rows || 0), 0) });
+  }
+  groups.sort((a, b) => b.total - a.total || a.country.localeCompare(b.country));
+
+  /* Countries arrive as the reader scrolls, so the first screen is instant
+     and the page never builds a thousand cards up front. */
+  const sentinel = h('div', { class: 'sentinel' });
+  browse.append(sentinel);
+  let i = 0;
+  let io = null;
+  const addChunk = () => {
+    const end = Math.min(i + 5, groups.length);
+    for (; i < end; i++) {
+      const g = groups[i];
+      browse.insertBefore(h('h2', { class: 'countryhead' }, g.country), sentinel);
+      const grid = h('div', { class: 'citygrid' });
+      for (const e of g.cities) grid.append(cityCard(e));
+      browse.insertBefore(grid, sentinel);
+    }
+    if (i >= groups.length && io) { io.disconnect(); io = null; }
+  };
+  addChunk();
+  state.growBrowse = addChunk;
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '900px' });
+    io.observe(sentinel);
+  } else {
+    while (i < groups.length) addChunk();
+  }
+}
+
+/* ---------- search ---------- */
+
+async function ensureSearchIndex() {
+  if (state.search.started) return;
+  state.search.started = true;
+  try {
+    const res = await fetch(DATA_DIR + 'search.json', { cache: 'default' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const d = await res.json();
+    if (Array.isArray(d)) {
+      state.search.data = d;
+      state.search.cities = null;
+      state.search.cats = null;
+      state.search.names = null;
+    } else {
+      state.search.data = d.rows || [];
+      state.search.cities = d.cities || null;
+      state.search.cats = d.cats || null;
+      state.search.names = d.names || null;
+    }
+  } catch (e) {
+    state.search.data = [];
+    state.search.error = e.message;
+  }
+  if (state.search.q.length > 1) paintResults(state.search.q);
+}
+
+/* ---------- suggestions ---------- */
+
+/* Chips come from a small vocabulary of things people actually search for in
+   Indian cities and Dubai, but a chip only exists if our own rows can answer
+   it, so tapping one can never land on an empty screen. */
+function ensureSuggest() {
+  if (state.suggest.started) return;
+  state.suggest.started = true;
+  fetch(DATA_DIR + 'suggest.json', { cache: 'default' })
+    .then(res => (res.ok ? res.json() : null))
+    .then(d => { state.suggest.list = (d && d.attrs) || []; state.suggest.home = (d && d.home) || []; paintSuggest(); })
+    .catch(e => { console.error('suggest failed', e); state.suggest.list = []; });
+}
+
+function attrMatch(q) {
+  const s = (q || '').trim().toLowerCase();
+  if (!s) return null;
+  for (const a of state.suggest.list || []) {
+    if (a.label.toLowerCase() === s || a.q === s || a.id === s) return a;
+    const syn = (a.syn || '').split('|');
+    for (const t of syn) if (t && t.trim() === s) return a;
+  }
+  return null;
+}
+
+function attrCandidates(q) {
+  const list = state.suggest.list || [];
+  const s = (q || '').trim().toLowerCase();
+  if (!s) {
+    const home = state.suggest.home || [];
+    const out = [];
+    for (const id of home) {
+      const a = list.find(x => x.id === id);
+      if (a) out.push(a);
+      if (out.length >= 6) break;
+    }
+    return out;
+  }
+  const out = [];
+  for (const a of list) {
+    const hay = (a.label + ' ' + a.q + ' ' + (a.syn || '')).toLowerCase();
+    if (hay.includes(s)) out.push(a);
+    if (out.length >= 6) break;
+  }
+  return out;
+}
+
+function paintSuggest() {
+  const box = $('#suggest');
+  if (!box) return;
+  const input = $('#q');
+  const active = state.search.attr;
+  const focused = input && document.activeElement === input;
+  if (!state.suggest.list || (!focused && !active)) { box.hidden = true; box.innerHTML = ''; return; }
+  const cands = attrCandidates(input ? input.value : '');
+  if (!cands.length) { box.hidden = true; box.innerHTML = ''; return; }
+  box.innerHTML = '';
+  box.hidden = false;
+  for (const a of cands) {
+    box.append(h('button', {
+      class: 'sug', type: 'button',
+      'aria-pressed': String(!!active && active.id === a.id),
+      onclick: () => {
+        if (!input) return;
+        input.value = a.label;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+        paintSuggest();
+      }
+    }, h('span', null, a.label), h('span', { class: 'sug-n' }, num(a.n))));
+  }
+}
+
+/* Which rows answer an attribute is decided at build time from the full rows
+   (name, category, description, hours), so the match is exact and instant. */
+async function ensureAttrRows(id) {
+  if (!state.suggest.rows) {
+    if (!state.suggest.rowsLoading) {
+      state.suggest.rowsLoading = fetch(DATA_DIR + 'attrrows.json', { cache: 'default' })
+        .then(res => (res.ok ? res.json() : {}))
+        .then(d => { state.suggest.rows = d || {}; })
+        .catch(() => { state.suggest.rows = {}; });
+    }
+    await state.suggest.rowsLoading;
+  }
+  return new Set((state.suggest.rows || {})[id] || []);
+}
+
+function syncSearchUrl(q) {
+  if (!location.hash.startsWith('#/')) return;
+  const have = location.hash;
+  let next = '';
+  if (q.length > 1) {
+    const want = '#/s/' + encodeURIComponent(q);
+    if (have !== want && (have === '#/' || have.startsWith('#/s/'))) next = want;
+  } else if (have.startsWith('#/s/')) {
+    next = '#/';
+  }
+  if (!next) return;
+  history.replaceState(null, '', next);
+  /* replaceState does not fire hashchange, so the route never runs and the
+     screen key would stay on the old one. Point it at the search screen here,
+     otherwise the offset is filed under home and back lands at the top. */
+  screen = screenKey();
+}
+
+function runSearch(q, results, browse) {
+  state.search.q = (q || '').trim();
+  syncSearchUrl(state.search.q);
+  ensureSuggest();
+  state.search.attr = attrMatch(state.search.q);
+  document.body.dataset.searching = state.search.q.length > 1 ? '1' : '0';
+  if (state.search.q.length < 2) {
+    state.search.attr = null;
+    state.search.attrId = null;
+    state.search.attrSet = null;
+    results.innerHTML = '';
+    if (browse) browse.hidden = false;
+    paintSuggest();
+    return;
+  }
+  paintSuggest();
+  if (browse) browse.hidden = true;
+  ensureSearchIndex();
+  paintResults(state.search.q);
+}
+
+function citySlugOf(row) {
+  return state.search.cities ? state.search.cities[row[2]] : row[2];
+}
+
+/* A dead end should still leave somewhere to go: offer the closest chip that
+   is backed by rows, preferring one whose words overlap the query. */
+function noResultSuggestion(q) {
+  const list = state.suggest.list || [];
+  if (!list.length) return null;
+  const words = (q || '').toLowerCase().split(/\s+/).filter(w => w.length > 2);
+  let best = null;
+  let bestScore = -1;
+  for (const a of list) {
+    const hay = (a.label + ' ' + a.q + ' ' + (a.syn || '')).toLowerCase();
+    let score = 0;
+    for (const w of words) if (hay.includes(w)) score += 2;
+    for (const w of words) if (w.length > 3 && hay.includes(w.slice(0, 4))) score += 1;
+    if (!score) continue;          /* no shared words, so nothing to offer */
+    score += Math.min(a.n, 5000) / 100000;
+    if (score > bestScore) { bestScore = score; best = a; }
+  }
+  return best;
+}
+
+function paintResults(q) {
+  const box = $('#results');
+  if (!box) return;
+  const needle = q.toLowerCase();
+  const attr = state.search.attr;
+
+  /* An attribute search needs its row list, which is fetched once and kept. */
+  if (attr && state.search.attrId !== attr.id) {
+    state.search.attrId = attr.id;
+    state.search.attrSet = null;
+    box.innerHTML = '';
+    box.append(h('div', { class: 'results' }, h('p', { class: 'note' }, 'Searching every city…'), skeletonCards(4)));
+    ensureAttrRows(attr.id).then(set => {
+      if (state.search.attrId !== attr.id) return;
+      state.search.attrSet = set;
+      paintResults(state.search.q);
+    });
+    return;
+  }
+  if (!attr) { state.search.attrId = null; state.search.attrSet = null; }
+
+  box.innerHTML = '';
+  box.append(h('div', { class: 'results' }, h('p', { class: 'note' }, 'Searching every city…'), skeletonCards(4)));
+
+  if (!state.search.data) return;
+  box.innerHTML = '';
+
+  const wrap = h('div', { class: 'results' });
+  box.append(wrap);
+
+  if (state.search.error) {
+    wrap.append(h('p', { class: 'note' }, `Search is not available right now (${state.search.error}).`));
+    return;
+  }
+
+  const LIMIT = 60;
+  const groups = new Map();
+  const addTo = (key, label, entry, item) => {
+    if (!groups.has(key)) groups.set(key, { label, entry, items: [], seen: new Set() });
+    const g = groups.get(key);
+    const sig = [item.row.name, item.row.area, item.kind].join('|');
+    if (g.seen.has(sig)) return;      /* the data holds a few exact repeats */
+    g.seen.add(sig);
+    g.items.push(item);
+  };
+
+  const attrSet = attr ? state.search.attrSet : null;
+  for (let ri = 0; ri < state.search.data.length; ri++) {
+    if (attrSet && !attrSet.has(ri)) continue;
+    const row = state.search.data[ri];
+    const cityName = state.search.names ? (state.search.names[row[8]] || '') : '';
+    if (!attrSet) {
+      const name = String(row[0] || '').toLowerCase();
+      const area = String(row[1] || '').toLowerCase();
+      if (!name.includes(needle) && !area.includes(needle) && !cityName.toLowerCase().includes(needle)) continue;
+    }
+    const slug = citySlugOf(row);
+    const entry = findEntry(slug) || { city: slug, slug };
+    const key = entry.group === 'other' ? slug + '#' + cityName : slug;
+    addTo(key, entry.group === 'other' ? cityName || entry.city : entry.city, entry, {
+      idx: row[6] == null ? null : row[6],
+      kind: row[3],
+      row: {
+        name: row[0], area: row[1], kind: row[3], rating: row[4], review_count: row[5],
+        category: state.search.cats ? (state.search.cats[row[7]] || '') : ''
+      }
+    });
+  }
+
+  for (const slug in state.added) {
+    const entry = findEntry(slug) || { city: slug, slug };
+    const list = state.added[slug];
+    for (let j = 0; j < list.length; j++) {
+      const r = list[j];
+      const hay = [r.name, r.area, r.city].join(' ').toLowerCase();
+      if (!hay.includes(needle)) continue;
+      addTo(slug, entry.city, entry, { idx: 'a' + j, kind: r.kind, row: r });
+    }
+  }
+
+  if (!groups.size) {
+    const fallback = noResultSuggestion(q);
+    wrap.append(h('div', { class: 'empty' },
+      h('h2', null, 'Nothing for that'),
+      h('p', null, attr
+        ? `No place in the guide matches ${attr.label.toLowerCase()} yet.`
+        : `No place, area or city matches “${q}”. Try a shorter word, or browse below.`),
+      fallback ? h('p', null,
+        h('button', {
+          class: 'sug', type: 'button',
+          onclick: () => { const i = $('#q'); if (i) { i.value = fallback.label; i.dispatchEvent(new Event('input', { bubbles: true })); } }
+        }, h('span', null, fallback.label), h('span', { class: 'sug-n' }, num(fallback.n)))) : null,
+      h('p', null, h('a', { class: 'morelink', href: '#/' }, 'Back to the cities'))));
+    return;
+  }
+
+  const list = [...groups.values()].sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
+  const total = list.reduce((n, g) => n + g.items.length, 0);
+
+  wrap.append(h('div', { class: 'results-head' },
+    h('h2', null, attr ? attr.label : 'Results'),
+    h('span', { class: 'n' }, `${num(total)} places${list.length > 1 ? ' in ' + num(list.length) + ' lists' : ''}`)));
+
+  let shown = 0;
+  for (const g of list) {
+    if (shown >= LIMIT) break;
+    g.items.sort((a, b) => (b.row.rating || 0) - (a.row.rating || 0) || (b.row.review_count || 0) - (a.row.review_count || 0));
+    const take = g.items.slice(0, Math.min(6, LIMIT - shown));
+    const sec = h('section', { class: 'resultcity' });
+    sec.append(h('div', { class: 'resultcity-head' },
+      h('span', { class: 'resultcity-name' }, h('a', { href: `#/city/${g.entry.slug}` }, g.label),
+        g.entry.state ? h('span', { class: 'city-state' }, g.entry.state) : null),
+      h('span', { class: 'resultcity-name' }, `${g.items.length} match${g.items.length === 1 ? '' : 'es'}`)));
+    const cards = h('div', { class: 'cards' });
+    for (const it of take) {
+      cards.append(placeCard(g.entry, it.row, it.idx, { kindLabel: kindMeta(it.kind).label }));
+      shown++;
+    }
+    sec.append(cards);
+    if (g.items.length > take.length) {
+      sec.append(h('a', { class: 'morelink', href: `#/city/${g.entry.slug}/${kindTab(g.items[0].kind)}` },
+        g.entry.group === 'other' ? 'See the full list' : `Open ${g.label}`, icon('go')));
+    }
+    wrap.append(sec);
+  }
+  settleRestore();
+}
+
+/* ---------- city ---------- */
+
+function cityHero(entry, all) {
+  /* Hotels have their own tab and their own count, so the header counts the
+     places in the guide and leaves stays out of it. */
+  const places = all.filter(r => canonKind(r.kind) !== 'hotel');
+  const areas = new Set(places.map(r => r.area).filter(Boolean)).size;
+  return h('section', { class: 'cityhero' },
+    h('div', { class: 'cityart' }, cityCover(entry)),
+    h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+    h('div', { class: 'cityhero-in' },
+      h('p', { class: 'eyebrow' }, [entry.state, entry.country].filter(Boolean).join(', ')),
+      h('h1', null, entry.city),
+      h('p', { class: 'sub' }, `${num(places.length)} places${areas ? ' · ' + num(areas) + ' areas' : ''}`)),
+    (function () {
+      const c = state.covers[entry.slug];
+      if (!c || !c.f) return null;
+      const who = (c.c || '').trim();
+      const lic = (c.l || '').trim();
+      if (!who && !lic) return null;
+      return h('p', { class: 'cover-credit' }, [who ? 'Cover photo ' + who : 'Cover photo', lic].filter(Boolean).join(' · '));
+    })());
+}
+
+async function renderCity(slug, tab) {
+  const entry = findEntry(slug);
+  if (!entry) { go('#/'); return; }
+  const token = ++routeToken;
+  closeSheet(true);
+  state.repaint = null;
+  state.current = { slug, tab };
+  const view = $('#view');
+  view.innerHTML = '';
+  view.classList.remove('is-entering');
+  void view.offsetWidth;
+  view.classList.add('is-entering');
+
+  view.append(h('div', { class: 'pad' },
+    h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+    h('div', { style: 'margin-top:20px' }, skeletonCards(5))));
+
+  let rows;
+  try {
+    rows = await loadCity(entry.file);
+  } catch (e) {
+    if (token !== routeToken) return;
+    const offline = /504|fetch|network|Failed/i.test(String(e.message));
+    view.innerHTML = '';
+    view.append(h('div', { class: 'pad' },
+      h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+      h('div', { class: 'empty' },
+        h('h2', null, entry.city),
+        h('p', null, offline
+          ? `${entry.city} is not saved on this device yet. Open it once with a connection and it will stay available offline.`
+          : `Could not load ${entry.city}. ${e.message}`))));
+    return;
+  }
+  if (token !== routeToken) return;
+
+  /* Hotels come from their own layer and are only fetched for cities that have
+     them, so the tab appears where there is something behind it and nowhere
+     else. */
+  const hotels = await loadHotels(entry.slug);
+  if (token !== routeToken) return;
+
+  const all = allRows(entry);
+  for (let j = 0; j < hotels.length; j++) { hotels[j]._i = 'h' + j; all.push(hotels[j]); }
+  const kinds = cityKinds(all);
+  const countOf = kind => all.filter(r => canonKind(r.kind) === kind).length;
+  let kind = tabToKind(tab);
+  if (!kinds.includes(kind) || !countOf(kind)) {
+    kind = kinds.find(k => countOf(k) > 0) || kinds[0] || 'eat';
+  }
+  const activeTab = kindMeta(kind).tab;
+  state.current = { slug, tab: activeTab };
+  state.lastTab = activeTab;
+
+  view.innerHTML = '';
+  view.append(cityHero(entry, all));
+
+  const tabs = h('div', { class: 'tabs', role: 'tablist' });
+  for (const k of kinds) {
+    const m = kindMeta(k);
+    tabs.append(h('button', {
+      class: 'tab', role: 'tab', type: 'button', 'aria-selected': String(k === kind),
+      onclick: () => { resetCategoriesFor(m.tab); go(`#/city/${entry.slug}/${m.tab}`); }
+    }, m.label, h('span', { class: 'tab-n' }, num(countOf(k)))));
+  }
+
+  const chip = h('button', { class: 'chipbtn', type: 'button', onclick: () => openSheet(entry, kind) },
+    icon('filter'), 'Filters', h('span', { class: 'count' }, ''));
+  const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
+  const match = h('span', { class: 'matchline' }, '');
+  const bar = h('div', { class: 'filterbar' }, chip, reset, match);
+  const list = h('div', { id: 'list' });
+
+  view.append(h('div', { class: 'stickybar' }, tabs, bar), list);
+
+  function paint() {
+    const tabRows = all.filter(r => canonKind(r.kind) === kind);
+    const shown = tabRows.filter(passes);
+    const nActive = activeFilterCount();
+    chip.dataset.active = nActive ? '1' : '0';
+    chip.querySelector('.count').textContent = nActive ? String(nActive) : '';
+    reset.hidden = !nActive;
+    match.textContent = shown.length === tabRows.length
+      ? `${num(tabRows.length)} ${kindMeta(kind).count}`
+      : `${num(shown.length)} of ${num(tabRows.length)}`;
+    list.innerHTML = '';
+
+    if (!tabRows.length) {
+      const label = kindMeta(kind).plural;
+      list.append(h('div', { class: 'empty' },
+        h('h2', null, `No ${label} here yet`),
+        h('p', null, `Nothing in ${entry.city} has cleared the bar for ${label} yet.`)));
+      return;
+    }
+    if (!shown.length) {
+      const vegOff = state.filters.vegMode === 'veg' && !tabRows.some(r => vegState(r) !== '');
+      list.append(h('div', { class: 'empty' },
+        h('h2', null, 'Nothing matches'),
+        h('p', null, vegOff
+          ? `Vegetarian is not verified for any of the ${num(tabRows.length)} places here, so nothing is being hidden as vegetarian in this city.`
+          : 'Loosen a filter and the list fills back up.'),
+        h('p', null, h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Clear all filters'))));
+      return;
+    }
+    const groups = groupRows(entry, shown);
+    const single = groups.length === 1;
+    for (const g of groups) {
+      const box = h('section', { class: 'area' });
+      if (!single && g.name) {
+        const noun = kind === 'hotel' ? 'hotel' : 'place';
+        box.append(h('div', { class: 'areahead' },
+          h('span', { class: 'areaname' }, g.name),
+          h('span', { class: 'areacount' }, `${g.list.length} ${noun}${g.list.length === 1 ? '' : 's'}`)));
+      }
+      const cards = h('div', { class: kind === 'hotel' ? 'cards hotelcards' : 'cards' });
+      for (const r of g.list) {
+        cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, {}));
+      }
+      box.append(cards);
+      list.append(box);
+    }
+  }
+
+  state.repaint = paint;
+  paint();
+  restoreScroll(screen);
+  loadPhotos(entry.slug).then(() => { if (token === routeToken) paint(); });
+}
+
+function resetCategoriesFor(tab) {
+  if (tab !== state.lastTab) {
+    state.filters.cats = new Set();
+    state.lastTab = tab;
+  }
+}
+
+/* ---------- one place ---------- */
+
+function mapsURL(entry, row) {
+  const q = [row.name, row.area, entry.city, entry.country].filter(Boolean).join(', ');
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+}
+
+async function sharePlace(entry, row, i) {
+  const url = location.origin + location.pathname + `#/p/${entry.slug}/${i}`;
+  const text = [row.name, row.area || entry.city, entry.city].filter(Boolean).join(' · ');
+  if (navigator.share) {
+    try { await navigator.share({ title: row.name, text, url }); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    toast('Link copied');
+  } catch (e) {
+    toast('Could not copy the link');
+  }
+}
+
+async function renderPlace(slug, rawIdx) {
+  state.growBrowse = null;
+  const entry = findEntry(slug);
+  if (!entry) { go('#/'); return; }
+  const token = ++routeToken;
+  closeSheet(true);
+  state.repaint = null;
+  const view = $('#view');
+  view.innerHTML = '';
+  view.append(h('div', { class: 'pad' }, h('div', { style: 'margin-top:20px' }, skeletonCards(3))));
+
+  let rows;
+  try { rows = await loadCity(entry.file); }
+  catch (e) {
+    if (token !== routeToken) return;
+    view.innerHTML = '';
+    view.append(h('div', { class: 'pad' },
+      h('a', { class: 'backbtn', href: `#/city/${entry.slug}` }, icon('back'), entry.city),
+      h('div', { class: 'empty' },
+        h('h2', null, 'Not available offline'),
+        h('p', null, 'This place is in a city that has not been opened on this device yet. Open it once with a connection and it will stay.'))));
+    return;
+  }
+  if (token !== routeToken) return;
+
+  const all = allRows(entry);
+  let row = null;
+  let i = rawIdx;
+  if (/^\d+$/.test(String(rawIdx))) { i = Number(rawIdx); row = all[i] || null; }
+  else if (/^a\d+$/.test(String(rawIdx))) { i = String(rawIdx); row = addedFor(entry.slug)[Number(i.slice(1))] || null; }
+
+  if (!row) {
+    view.innerHTML = '';
+    view.append(h('div', { class: 'pad' },
+      h('a', { class: 'backbtn', href: `#/city/${entry.slug}` }, icon('back'), entry.city),
+      h('div', { class: 'empty' },
+        h('h2', null, 'That place has moved'),
+        h('p', null, 'It is not in this build any more. Browse the city to find it again.'))));
+    return;
+  }
+
+  pushRecent(entry, row, i);
+  await loadPhotos(entry.slug);
+  const shots = photoFor(entry.slug, i);
+
+  const veg = vegState(row);
+  const meta = [];
+  if (row.category) meta.push(h('span', { class: 'cat' }, catLabel(catKey(row))));
+  if (row.area) { meta.push(h('span', { class: 'sep' }, '·')); meta.push(h('span', null, row.area)); }
+  meta.push(h('span', { class: 'sep' }, '·'));
+  meta.push(h('span', null, entry.city));
+  if (veg === 'veg') meta.push(h('span', { class: 'vegdot' }, 'Veg'));
+
+  const saveBtn = h('button', {
+    class: 'act' + (isSaved(entry.slug, i) ? ' saved' : ''), type: 'button',
+    onclick: () => {
+      const on = toggleSave(snapshot(entry, row, i));
+      saveBtn.className = 'act' + (on ? ' saved' : '');
+      saveBtn.replaceChildren(icon('heart'), document.createTextNode(on ? 'Saved' : 'Save'));
+      toast(on ? 'Saved' : 'Removed from saved');
+    }
+  }, icon('heart'), isSaved(entry.slug, i) ? 'Saved' : 'Save');
+
+  const shareBtn = h('button', { class: 'act', type: 'button', onclick: () => sharePlace(entry, row, i) }, icon('share'), 'Share');
+  const mapsBtn = h('a', { class: 'act', href: mapsURL(entry, row), target: '_blank', rel: 'noopener noreferrer' }, icon('pin'), 'Maps');
+  const siteBtn = (row.link || '').trim()
+    ? h('a', { class: 'act', href: row.link.trim(), target: '_blank', rel: 'noopener noreferrer' }, icon('out'), 'Their page')
+    : null;
+
+  const actions = h('div', { class: 'actions' }, saveBtn, shareBtn, mapsBtn, siteBtn);
+
+  const facts = h('dl', { class: 'facts' });
+  const addFact = (label, value) => { if (value) facts.append(h('div', { class: 'fact' }, h('dt', null, label), h('dd', null, value))); };
+  addFact('Category', row.category ? catLabel(catKey(row)) : '');
+  addFact('Area', row.area || '');
+  addFact('City', `${entry.city}, ${entry.country}`);
+  addFact('Price', (row.price_note || '').trim());
+  addFact('Hours', (row.hours || '').trim());
+  addFact('Vegetarian', veg === 'veg' ? 'Stated vegetarian' : veg === 'options' ? 'Vegetarian options' : '');
+  addFact('Checked', niceDate(row.last_checked));
+
+  view.innerHTML = '';
+  view.append(
+    h('div', { class: 'detail' },
+      h('div', { class: 'detail-hero' },
+        h('div', { class: 'detail-art' + (shots ? ' has-photo' : '') },
+          shots
+            ? h('img', { class: 'detail-img', src: shots[0].file, alt: row.name })
+            : ((row.photo || '').trim()
+              ? h('img', { class: 'detail-img', src: row.photo.trim(), alt: row.name })
+              : coverArt(row.name))),
+        h('a', { class: 'backbtn', href: `#/city/${entry.slug}/${kindTab(row.kind)}` }, icon('back'), entry.city)),
+      h('div', { class: 'detail-body' },
+        h('h1', null, row.name),
+        h('p', { class: 'detail-meta' }, meta),
+        h('div', { class: 'detail-rating' },
+          row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
+          icon('star', 'fill'),
+          row.review_count != null ? h('span', { class: 'of' }, `${num(row.review_count)} reviews`) : null,
+          h('span', { class: 'band' }, ratingWord(row.rating))),
+        actions,
+        shots && shots.length > 1
+          ? h('div', { class: 'gallery' },
+            ...shots.slice(1, 5).map(sh => h('img', { class: 'gallery-img', src: sh.file, alt: '', loading: 'lazy', decoding: 'async' })))
+          : null,
+        shots ? h('p', { class: 'credit' }, photoCredit(shots)) : null,
+        usefulDesc(row) ? h('p', { class: 'desc' }, usefulDesc(row)) : null,
+        facts,
+        h('p', { class: 'detail-note' },
+          row.last_checked ? `Rating and review count checked ${niceDate(row.last_checked)}. ` : '',
+          'This is a guide, not a booking. Check the venue before you go.'))));
+}
+
+/* BY and BY-SA images must name the photographer; public domain ones need nothing. */
+function photoCredit(shots) {
+  const seen = new Set();
+  const bits = [];
+  for (const s of shots) {
+    const who = (s.credit || '').trim();
+    const lic = (s.license || '').trim();
+    const key = who + '|' + lic;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    if (!who && !lic) continue;
+    bits.push([who ? 'Photo ' + who : 'Photo', lic].filter(Boolean).join(' · '));
+  }
+  return bits.join('  ·  ');
+}
+
+function niceDate(s) {
+  if (!s) return '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s));
+  if (!m) return String(s);
+  const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
+/* The data carries a description on about one row in twenty, and many of those
+   just restate the category and the area. Show the ones that say something. */
+function usefulDesc(row) {
+  const d = (row.description || '').trim();
+  if (!d) return '';
+  const low = d.toLowerCase();
+  const cat = (row.category || '').toLowerCase().trim();
+  if (cat && low === cat) return '';
+  if (cat && row.area && low === `${cat} in ${row.area.toLowerCase()}`) return '';
+  if (cat && low === `${cat} in ${row.city.toLowerCase()}`) return '';
+  if (cat && low === `${cat}s with ${cat}s`) return '';
+  return d;
+}
+
+function ratingWord(r) {
+  if (r == null) return '';
+  if (r >= 4.8) return 'Exceptional';
+  if (r >= 4.5) return 'Excellent';
+  if (r >= 4.2) return 'Very good';
+  return 'Good';
+}
+
+/* ---------- saved ---------- */
+
+function renderSaved() {
+  state.growBrowse = null;
+  closeSheet(true);
+  state.repaint = null;
+  state.current = null;
+  const view = $('#view');
+  view.innerHTML = '';
+  view.classList.remove('is-entering');
+  void view.offsetWidth;
+  view.classList.add('is-entering');
+
+  const items = Object.values(state.saved).sort((a, b) => (b.at || 0) - (a.at || 0));
+  view.append(h('div', { class: 'pagehead' },
+    h('a', { class: 'backbtn', href: '#/', style: 'margin-left:0' }, icon('back'), 'Cities'),
+    h('h1', { style: 'margin-top:14px' }, 'Saved'),
+    h('p', null, items.length
+      ? `${num(items.length)} place${items.length === 1 ? '' : 's'}, kept on this device.`
+      : 'Nothing saved yet. Tap the heart on any place and it lands here.'),
+    h('p', { class: 'addlink-row' },
+      h('a', { class: 'addlink', href: '#/add' }, icon('plus'), 'Add a place'))));
+
+  if (!items.length) {
+    view.append(h('div', { class: 'empty' },
+      h('h2', null, 'Your list starts empty'),
+      h('p', null, 'The heart sits on every place. Save the ones you want to remember, then come back to them here, even with no signal.'),
+      h('p', null, h('a', { class: 'morelink', href: '#/' }, 'Find a city', icon('go')))));
+    return;
+  }
+
+  const byCity = new Map();
+  for (const it of items) {
+    if (!byCity.has(it.slug)) byCity.set(it.slug, { city: it.city, country: it.country, items: [] });
+    byCity.get(it.slug).items.push(it);
+  }
+
+  for (const [slug, group] of byCity) {
+    const entry = findEntry(slug) || { slug, city: group.city, country: group.country };
+    const sec = h('section', { class: 'area', style: 'margin-top:8px' });
+    sec.append(h('div', { class: 'areahead' },
+      h('span', { class: 'areaname' }, `${group.city}${group.country ? ' · ' + group.country : ''}`),
+      h('span', { class: 'areacount' }, `${group.items.length}`)));
+    const cards = h('div', { class: 'cards' });
+    for (const it of group.items) {
+      const row = { name: it.name, area: it.area, category: it.category, rating: it.rating, review_count: it.review_count, price_note: it.price_note, kind: it.kind };
+      cards.append(placeCard(entry, row, it.idx, {}));
+    }
+    sec.append(cards);
+    view.append(sec);
+  }
+  paintNav();
+}
+
+/* ---------- add ---------- */
+
+function readCSV(text) {
+  const rows = [];
+  let row = [], field = '', quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; } else quoted = false;
+      } else field += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ',') { row.push(field); field = ''; }
+    else if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; }
+    else if (c !== '\r') field += c;
+  }
+  if (field.length || row.length) { row.push(field); rows.push(row); }
+  return rows.filter(r => r.some(c => c.trim() !== ''));
+}
+
+function checkRow(r) {
+  const fails = [];
+  if (!String(r.name || '').trim()) fails.push('name is empty');
+  if (r.rating == null || Number.isNaN(Number(r.rating))) fails.push('rating is empty');
+  else if (Number(r.rating) < 4) fails.push(`rating ${Number(r.rating).toFixed(1)} is under 4.0`);
+  if (r.review_count == null || Number.isNaN(Number(r.review_count))) fails.push('review count is empty');
+  else if (Number(r.review_count) < 100) fails.push(`review count ${num(Number(r.review_count))} is under 100`);
+  return fails;
+}
+
+function renderAdd() {
+  state.growBrowse = null;
+  closeSheet(true);
+  state.repaint = null;
+  state.current = null;
+  const view = $('#view');
+  view.innerHTML = '';
+  view.classList.remove('is-entering');
+  void view.offsetWidth;
+  view.classList.add('is-entering');
+
+  const nameI = h('input', { id: 'f-name', type: 'text', placeholder: 'Place name' });
+  const cityS = h('select', { id: 'f-city' }, ...state.entries.map(e => h('option', { value: e.slug }, `${e.city} · ${e.country}`)));
+  const areaI = h('input', { id: 'f-area', type: 'text', placeholder: 'Area or neighbourhood' });
+  const kindS = h('select', { id: 'f-kind' },
+    h('option', { value: 'eat' }, 'Eat'),
+    h('option', { value: 'sight' }, 'Sight'),
+    h('option', { value: 'activity' }, 'Activity'));
+  const catI = h('input', { id: 'f-cat', type: 'text', placeholder: 'restaurant, cafe, park…' });
+  const ratingI = h('input', { id: 'f-rating', type: 'number', step: '0.1', min: '0', max: '5', placeholder: '4.4', inputmode: 'decimal' });
+  const reviewsI = h('input', { id: 'f-reviews', type: 'number', step: '1', min: '0', placeholder: '1200', inputmode: 'numeric' });
+  const priceI = h('input', { id: 'f-price', type: 'text', placeholder: '₹900 for two' });
+  const hoursI = h('input', { id: 'f-hours', type: 'text', placeholder: '12pm–11pm' });
+  const linkI = h('input', { id: 'f-link', type: 'url', placeholder: 'https://…' });
+  const msg = h('p', { class: 'msg' });
+
+  const form = h('form', { class: 'form', onsubmit: e => { e.preventDefault(); save(); } },
+    h('div', { class: 'field' }, h('label', { for: 'f-name' }, 'Name'), nameI),
+    h('div', { class: 'row2' },
+      h('div', { class: 'field' }, h('label', { for: 'f-city' }, 'City'), cityS),
+      h('div', { class: 'field' }, h('label', { for: 'f-kind' }, 'Kind'), kindS)),
+    h('div', { class: 'field' }, h('label', { for: 'f-area' }, 'Area'), areaI),
+    h('div', { class: 'field' }, h('label', { for: 'f-cat' }, 'Category'), catI),
+    h('div', { class: 'row2' },
+      h('div', { class: 'field' }, h('label', { for: 'f-rating' }, 'Rating'), ratingI),
+      h('div', { class: 'field' }, h('label', { for: 'f-reviews' }, 'Reviews'), reviewsI)),
+    h('div', { class: 'field' }, h('label', { for: 'f-price' }, 'Price'), priceI),
+    h('div', { class: 'field' }, h('label', { for: 'f-hours' }, 'Hours'), hoursI),
+    h('div', { class: 'field' }, h('label', { for: 'f-link' }, 'Link'), linkI),
+    h('button', { class: 'btn btn-primary', type: 'submit' }, 'Add place'),
+    msg
+  );
+
+  function save() {
+    const entry = findEntry(cityS.value);
+    const row = {
+      name: nameI.value.trim(),
+      city: entry.city,
+      country: entry.country,
+      area: areaI.value.trim(),
+      kind: kindS.value,
+      category: catI.value.trim().toLowerCase(),
+      rating: ratingI.value === '' ? null : Number(ratingI.value),
+      review_count: reviewsI.value === '' ? null : Math.round(Number(reviewsI.value)),
+      veg: '', veg_flag: '', veg_level: '',
+      price_note: priceI.value.trim(),
+      hours: hoursI.value.trim(),
+      link: linkI.value.trim(),
+      source: 'Added by me',
+      last_checked: new Date().toISOString().slice(0, 10),
+      _added: true
+    };
+    const fails = checkRow(row);
+    if (fails.length) {
+      msg.className = 'msg bad';
+      msg.textContent = `Not added: ${fails.join('; ')}.`;
+      return;
+    }
+    if (!state.added[entry.slug]) state.added[entry.slug] = [];
+    state.added[entry.slug].push(row);
+    writeAdded();
+    msg.className = 'msg good';
+    msg.textContent = `${row.name} added to ${entry.city}. It stays in this browser.`;
+    form.reset();
+    paintAdded();
+  }
+
+  const csvMsg = h('p', { class: 'msg' });
+  const file = h('input', { type: 'file', accept: '.csv,text/csv', class: 'fileinput' });
+  file.addEventListener('change', async () => {
+    const f = file.files && file.files[0];
+    if (!f) return;
+    const text = await f.text();
+    const rows = readCSV(text);
+    if (!rows.length) { csvMsg.className = 'msg bad'; csvMsg.textContent = 'That file is empty.'; return; }
+    const head = rows[0].map(c => c.trim().toLowerCase());
+    const need = ['name', 'city', 'rating', 'review_count'];
+    const missing = need.filter(k => !head.includes(k));
+    if (missing.length) {
+      csvMsg.className = 'msg bad';
+      csvMsg.textContent = `Header is missing ${missing.join(', ')}. Use: name,city,area,kind,category,rating,review_count,price_note,hours,link`;
+      return;
+    }
+    let added = 0;
+    const problems = [];
+    for (let i = 1; i < rows.length; i++) {
+      const get = k => { const j = head.indexOf(k); return j < 0 ? '' : (rows[i][j] || '').trim(); };
+      const cityName = get('city');
+      const entry = state.entries.find(e => e.city.toLowerCase() === cityName.toLowerCase());
+      if (!entry) { problems.push(`line ${i + 1}: city “${cityName}” is not in the list`); continue; }
+      const kindRaw = get('kind').toLowerCase();
+      const kind = kindRaw === 'sight' || kindRaw === 'sights' ? 'sight' : kindRaw === 'activity' || kindRaw === 'activities' ? 'activity' : 'eat';
+      const row = {
+        name: get('name'), city: entry.city, country: entry.country, area: get('area'),
+        kind, category: get('category').toLowerCase(),
+        rating: get('rating') === '' ? null : Number(get('rating')),
+        review_count: get('review_count') === '' ? null : Math.round(Number(get('review_count'))),
+        veg: get('veg'), veg_flag: '', veg_level: '', price_note: get('price_note'), hours: get('hours'),
+        link: get('link'), source: 'Added by me',
+        last_checked: new Date().toISOString().slice(0, 10), _added: true
+      };
+      const fails = checkRow(row);
+      if (fails.length) { problems.push(`line ${i + 1}: ${fails.join('; ')}`); continue; }
+      if (!state.added[entry.slug]) state.added[entry.slug] = [];
+      state.added[entry.slug].push(row);
+      added++;
+    }
+    writeAdded();
+    if (added) {
+      csvMsg.className = 'msg good';
+      csvMsg.textContent = `Added ${added}.${problems.length ? ' Skipped ' + problems.length + ': ' + problems.slice(0, 6).join('; ') + (problems.length > 6 ? '…' : '') : ''}`;
+    } else {
+      csvMsg.className = 'msg bad';
+      csvMsg.textContent = `Nothing added. ${problems.slice(0, 6).join('; ')}`;
+    }
+    file.value = '';
+    paintAdded();
+  });
+
+  const addedBox = h('div', { class: 'added-list' });
+  function paintAdded() {
+    addedBox.innerHTML = '';
+    let total = 0;
+    for (const slug in state.added) {
+      for (const r of state.added[slug]) {
+        total++;
+        addedBox.append(h('div', { class: 'added-item' },
+          h('span', null, `${r.name} · ${r.city}`),
+          h('button', {
+            type: 'button',
+            onclick: () => {
+              state.added[slug] = state.added[slug].filter(x => x !== r);
+              if (!state.added[slug].length) delete state.added[slug];
+              writeAdded(); paintAdded();
+            }
+          }, 'Remove')));
+      }
+    }
+    if (!total) addedBox.append(h('p', { class: 'hint', style: 'padding:0' }, 'Nothing added from this browser yet.'));
+  }
+
+  view.append(
+    h('div', { class: 'pagehead' },
+      h('a', { class: 'backbtn', href: '#/', style: 'margin-left:0' }, icon('back'), 'Cities'),
+      h('h1', { style: 'margin-top:14px' }, 'Add a place'),
+      h('p', null, 'The bar is a 4.0 rating with at least 100 reviews. Anything under it stays out.')),
+    form,
+    h('div', { class: 'sectiontitle' }, h('h2', null, 'Import a CSV')),
+    h('p', { class: 'hint' }, 'Columns: name, city, area, kind, category, rating, review_count, price_note, hours, link'),
+    h('div', { class: 'pad', style: 'margin-top:10px' }, file, csvMsg),
+    h('div', { class: 'sectiontitle' }, h('h2', null, 'Added from this browser')),
+    addedBox,
+    h('p', { class: 'hint', style: 'margin-top:14px' }, 'Saved in this browser only. Nothing is sent anywhere.')
+  );
+  paintAdded();
+}
+
+/* ---------- filter sheet ---------- */
+
+let sheetOpen = false;
+
+function closeSheet(immediate) {
+  const root = $('#sheet-root');
+  if (!root || !root.firstChild) { sheetOpen = false; return; }
+  const back = $('.sheet-backdrop', root);
+  const sheet = $('.sheet', root);
+  if (back) back.dataset.open = '0';
+  if (sheet) sheet.dataset.open = '0';
+  document.body.style.overflow = '';
+  document.body.dataset.sheet = '0';
+  sheetOpen = false;
+  if (immediate) root.innerHTML = '';
+  else setTimeout(() => { root.innerHTML = ''; }, 320);
+}
+
+function openSheet(entry, kind) {
+  const root = $('#sheet-root');
+  root.innerHTML = '';
+  const all = allRows(entry);
+  const tabRows = all.filter(r => canonKind(r.kind) === kind);
+  const f = state.filters;
+  const countNow = () => tabRows.filter(passes).length;
+
+  const backdrop = h('div', { class: 'sheet-backdrop', onclick: () => closeSheet() });
+  const sheet = h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Filters' });
+  const body = h('div', { class: 'sheet-body' });
+  const showBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: () => closeSheet() }, '');
+
+  const refresh = () => {
+    const n = countNow();
+    showBtn.textContent = `Show ${num(n)} place${n === 1 ? '' : 's'}`;
+    if (state.repaint) state.repaint();
+  };
+  const onChange = () => refresh();
+
+  const group = (label, ...kids) => h('div', { class: 'fgroup' }, h('div', { class: 'flabel' }, label), ...kids);
+
+  /* categories present in this tab */
+  const catCounts = new Map();
+  for (const r of tabRows) {
+    const k = catKey(r);
+    /* A row with no category gets no chip. An "Uncategorised" box would be a
+       label the data never gave us, and it confuses more than it filters. */
+    if (!k) continue;
+    catCounts.set(k, (catCounts.get(k) || 0) + 1);
+  }
+  const cats = [...catCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const catBox = h('div', { class: 'checklist' });
+  for (const [key, n] of cats) {
+    const id = 'cat-' + (key || 'none');
+    const input = h('input', { type: 'checkbox', id, checked: f.cats.has(key) });
+    input.addEventListener('change', () => {
+      if (input.checked) f.cats.add(key); else f.cats.delete(key);
+      onChange();
+    });
+    catBox.append(h('label', { class: 'check', for: id }, input, `${catLabel(key)} (${n})`));
+  }
+  if (cats.length >= 2) body.append(group('Category', catBox));
+
+  /* minimum rating */
+  const rated = tabRows.map(r => (r.rating == null ? 0 : Number(r.rating))).filter(v => v > 0);
+  const minR = rated.length ? Math.min(...rated) : 5;
+  if (rated.length && minR < 4.9) {
+    const ratingVal = h('span', { class: 'rangeval' }, Number(f.minRating).toFixed(1));
+    const range = h('input', {
+      type: 'range', min: '4', max: '5', step: '0.1', value: String(f.minRating),
+      'aria-label': 'Minimum rating'
+    });
+    range.addEventListener('input', () => {
+      f.minRating = parseFloat(range.value);
+      ratingVal.textContent = f.minRating.toFixed(1);
+      onChange();
+    });
+    body.append(group('Minimum rating', h('div', { class: 'range-row' }, range, ratingVal)));
+  } else if (f.minRating > 4) {
+    f.minRating = 4;
+  }
+
+  /* minimum reviews */
+  const reviewSeg = h('div', { class: 'segmented' });
+  const rc = tabRows.map(r => r.review_count || 0);
+  const reviewOpts = [0].concat([100, 500, 1000, 5000].filter(n => rc.some(v => v >= n) && rc.some(v => v < n)));
+  for (const n of reviewOpts) {
+    const btn = h('button', {
+      class: 'seg', type: 'button', 'aria-pressed': String(f.minReviews === n),
+      onclick: () => {
+        f.minReviews = n;
+        for (const b of reviewSeg.children) b.setAttribute('aria-pressed', String(b === btn));
+        onChange();
+      }
+    }, n === 0 ? 'Any' : `${num(n)}+`);
+    reviewSeg.append(btn);
+  }
+  body.append(group('Minimum reviews', reviewSeg));
+
+  /* price band */
+  const present = BAND_ORDER.filter(b => tabRows.some(r => priceBand(r) === b));
+  if (present.length > 1) {
+    const priceSeg = h('div', { class: 'segmented' });
+    const anyBtn = h('button', {
+      class: 'seg', type: 'button', 'aria-pressed': String(f.priceBand === 'any'),
+      onclick: () => { f.priceBand = 'any'; syncPrice(); onChange(); }
+    }, 'Any');
+    priceSeg.append(anyBtn);
+    const bandBtns = new Map();
+    for (const b of present) {
+      const btn = h('button', {
+        class: 'seg', type: 'button', 'aria-pressed': String(f.priceBand === b),
+        onclick: () => { f.priceBand = b; syncPrice(); onChange(); }
+      }, BAND_LABEL[b]);
+      bandBtns.set(b, btn);
+      priceSeg.append(btn);
+    }
+    function syncPrice() {
+      anyBtn.setAttribute('aria-pressed', String(f.priceBand === 'any'));
+      for (const [b, btn] of bandBtns) btn.setAttribute('aria-pressed', String(f.priceBand === b));
+    }
+    body.append(group('Price', priceSeg));
+  }
+
+  /* Vegetarian: only when the data can actually divide the list. "Not
+     verified" is never offered as a choice, because it is not a kind of food.
+     A row with no veg evidence simply is not filtered by this facet. */
+  const vegCounts = new Map();
+  for (const r of tabRows) {
+    const v = vegState(r);
+    if (v) vegCounts.set(v, (vegCounts.get(v) || 0) + 1);
+  }
+  if (vegCounts.size >= 2) {
+    const vegSeg = h('div', { class: 'segmented' });
+    const vegOpts = [['any', 'Any']];
+    if (vegCounts.get('veg')) vegOpts.push(['veg', `Vegetarian (${num(vegCounts.get('veg'))})`]);
+    if (vegCounts.get('options')) vegOpts.push(['options', `Veg options (${num(vegCounts.get('options'))})`]);
+    const vegBtns = new Map();
+    for (const [mode, label] of vegOpts) {
+      const btn = h('button', {
+        class: 'seg', type: 'button', 'aria-pressed': String(f.vegMode === mode),
+        onclick: () => {
+          f.vegMode = mode;
+          for (const [m, b] of vegBtns) b.setAttribute('aria-pressed', String(m === mode));
+          onChange();
+        }
+      }, label);
+      vegBtns.set(mode, btn);
+      vegSeg.append(btn);
+    }
+    body.append(group('Vegetarian', vegSeg));
+  } else if (f.vegMode !== 'any') {
+    /* the facet cannot divide this list, so it cannot be left filtering it */
+    f.vegMode = 'any';
+  }
+
+  sheet.append(
+    h('div', { class: 'sheet-grab' }),
+    h('div', { class: 'sheet-head' },
+      h('span', { class: 'sheet-title' }, 'Filters'),
+      h('button', { class: 'sheet-close', type: 'button', onclick: () => closeSheet(), 'aria-label': 'Close filters' }, 'Close')),
+    body,
+    h('div', { class: 'sheet-foot' },
+      h('button', {
+        class: 'btn', type: 'button', onclick: () => {
+          resetFilters();
+          if (state.repaint) state.repaint();
+          closeSheet(true);
+        }
+      }, 'Reset'),
+      showBtn)
+  );
+
+  root.append(backdrop, sheet);
+  document.body.style.overflow = 'hidden';
+  document.body.dataset.sheet = '1';
+  sheetOpen = true;
+  requestAnimationFrame(() => {
+    backdrop.dataset.open = '1';
+    sheet.dataset.open = '1';
+  });
+  refresh();
+  sheet.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+  setTimeout(() => showBtn.focus(), 80);
+}
+
+/* ---------- errors and boot ---------- */
+
+function renderError(text) {
+  const view = $('#view');
+  view.innerHTML = '';
+  view.append(h('div', { class: 'pad' },
+    h('div', { class: 'empty' },
+      h('h2', null, 'Atlas'),
+      h('p', null, text))));
+}
+
+let scrollTick = false;
+function onScroll() {
+  const bar = $('#topbar');
+  if (bar) bar.dataset.scrolled = window.scrollY > 4 ? '1' : '0';
+  if (scrollTick) return;
+  scrollTick = true;
+  requestAnimationFrame(() => { scrollTick = false; rememberScroll(); });
+}
+
+function maybePrefetchSearch() {
+  const c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  if (c && c.saveData) return;
+  if (c && c.effectiveType && !/4g/.test(c.effectiveType)) return;
+  const idle = window.requestIdleCallback || (fn => setTimeout(fn, 1400));
+  idle(() => ensureSearchIndex());
+}
+
+async function boot() {
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  try {
+    const res = await fetch(DATA_DIR + 'index.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const idx = await res.json();
+    state.index = idx;
+    state.entries = (idx.index || []).map(e => Object.assign({}, e, { slug: String(e.file).replace(/\.json$/, '') }));
+    state.countries = [...new Set(state.entries.map(e => e.country))];
+    if (!state.entries.length) throw new Error('the index is empty');
+  } catch (e) {
+    renderError(`Could not load the city index (${e.message}). If you opened this file directly, serve the folder instead.`);
+    return;
+  }
+  fetch(DATA_DIR + 'geo.json')
+    .then(r => (r.ok ? r.json() : null))
+    .then(d => { if (d) state.geo = d; })
+    .catch(() => {});
+
+  fetch(COVER_INDEX)
+    .then(r => (r.ok ? r.json() : null))
+    .then(d => {
+      if (!d) return;
+      state.covers = d;
+      /* the hero is a set of covers, so it fills in when they arrive */
+      const art = document.querySelector('.hero-art');
+      if (art && !art.querySelector('.hero-grid')) {
+        art.innerHTML = '';
+        art.append(heroTiles());
+      }
+      const browse = $('#browse');
+      if (browse) paintBrowse(browse);
+    })
+    .catch(() => {});
+
+  window.addEventListener('hashchange', route);
+  /* Coming back from the back/forward cache, an installed app can be shown
+     again with the scroll reset and no hashchange at all. */
+  window.addEventListener('pageshow', e => {
+    if (!e.persisted) return;
+    restoring = true;
+    const y = scrollMemo.get(screen) || 0;
+    if (y) applyScroll(y, 40);
+    else restoring = false;
+  });
+  window.addEventListener('scroll', onScroll, { passive: true });
+  paintNav();
+  route();
+  onScroll();
+  maybePrefetchSearch();
+}
+
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  /* A new worker taking over means a new build is ready. Reload once so the new
+     shell shows on this open rather than the one after. The two guards keep it
+     from firing on a first install, when the fresh worker claims the page. */
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (reloading) return;
+    if (!hadController && performance.now() < 8000) return;
+    reloading = true;
+    location.reload();
+  });
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+
+boot();

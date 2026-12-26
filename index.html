@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas</title>
+<meta name="description" content="A field guide to places worth going to, in every city.">
+<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100f0d" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Atlas">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar" id="topbar">
+  <a class="brand" href="#/" aria-label="Atlas, home">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="14.2" cy="8.6" r="3.1" fill="currentColor"/>
+      <path d="M1.8 20.4c2.6-4.6 5.4-7 8.2-7 3.4 0 5.2 3.1 12.2 7z" fill="currentColor" opacity=".38"/>
+    </svg>
+    <span class="brand-name">Atlas</span>
+  </a>
+  <div class="topnav">
+    <a class="navpill" href="#/saved" aria-label="Saved places">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C9.4 18.2 4.4 14.4 4.4 10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.6 3c0 4-5 7.8-7.6 9.9z"/></svg>
+      <span class="navpill-label">Saved</span>
+      <span class="navcount" id="navcount" hidden>0</span>
+    </a>
+  </div>
+</header>
+<main id="view" class="view" aria-live="polite"></main>
+<div class="build" id="build">v28</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="sheet-root"></div>
+<script src="./app.js"></script>
+</body>
+</html>

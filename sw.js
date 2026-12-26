@@ -1,0 +1,75 @@
+const VERSION = 'gp-v28';
+const SHELL = [
+  './',
+  './index.html',
+  './styles.css',
+  './app.js',
+  './manifest.webmanifest',
+  './favicon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-512-maskable.png',
+  './apple-touch-icon.png',
+  './data/cities/index.json',
+  './data/cities/geo.json',
+  './data/covers/index.json',
+  './hero.jpg',
+  './data/cities/suggest.json'
+];
+
+self.addEventListener('install', event => {
+  /* Precache one file at a time and keep going if one is missing. A single 404
+     used to fail the whole install, which left every installed copy on the old
+     shell and was invisible from the outside. */
+  event.waitUntil(
+    caches.open(VERSION)
+      .then(cache => Promise.all(SHELL.map(path =>
+        cache.add(path).catch(() => null))))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(
+    caches.keys()
+      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== location.origin) return;
+
+  // City and search data: serve the saved copy at once, refresh it in the background.
+  if (url.pathname.includes('/data/')) {
+    event.respondWith(
+      caches.open(VERSION).then(cache =>
+        cache.match(req).then(hit => {
+          const refresh = fetch(req).then(res => {
+            if (res && res.ok) cache.put(req, res.clone());
+            return res;
+          }).catch(() => null);
+          return hit || refresh.then(res => res || new Response('', { status: 504, statusText: 'offline and not saved' }));
+        })
+      )
+    );
+    return;
+  }
+
+  // Everything else: cache first, network fallback, and the shell for navigations.
+  event.respondWith(
+    caches.match(req).then(hit => hit || fetch(req).then(res => {
+      if (res && res.ok && res.type === 'basic') {
+        const copy = res.clone();
+        caches.open(VERSION).then(cache => cache.put(req, copy));
+      }
+      return res;
+    }).catch(() => {
+      if (req.mode === 'navigate') return caches.match('./index.html');
+      return new Response('', { status: 504 });
+    }))
+  );
+});
