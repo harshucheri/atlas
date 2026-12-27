@@ -978,7 +978,10 @@ function slugOfName(s) {
 async function hotelsViaIndex(slug, entry) {
   const list = await loadHotelIndex();
   if (!list.length) return null;          /* no index: let the caller try the file */
-  const wantCity = slugOfName((entry && entry.city) || slug);
+  /* cityKey, not slugOfName: slugOfName turns each accented character into a
+     hyphen, so "São Paulo" became "s-o-paulo" and stopped matching "Sao Paulo".
+     The city comparison folds the raw names instead. */
+  const wantCity = cityKey((entry && entry.city) || slug);
   const wantCountry = slugOfName((entry && entry.country) || '');
   let cands = list.filter(e => slugOfName(e.city) === wantCity);
   if (cands.length > 1 && wantCountry) {
@@ -1015,7 +1018,10 @@ function sameCity(a, b) {
 }
 
 async function resolveHotels(slug, entry) {
-  const wantCity = slugOfName((entry && entry.city) || slug);
+  /* cityKey, not slugOfName: slugOfName turns each accented character into a
+     hyphen, so "São Paulo" became "s-o-paulo" and stopped matching "Sao Paulo".
+     The city comparison folds the raw names instead. */
+  const wantCity = cityKey((entry && entry.city) || slug);
   const wantCountry = slugOfName((entry && entry.country) || '');
   /* The city's own file is the first authority: a file called after the city,
      whose rows name that city and country, is that city's list, whatever the
@@ -1031,7 +1037,7 @@ async function resolveHotels(slug, entry) {
       return row;
     });
     const agree = marked.filter(r => {
-      const c = slugOfName(r && r.city);
+      const c = cityKey(r && r.city);
       const co = slugOfName(r && r.country);
       if (c && !sameCity(c, wantCity)) return false;
       if (wantCountry && co && co !== wantCountry) return false;
