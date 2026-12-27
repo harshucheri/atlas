@@ -1443,6 +1443,7 @@ img, svg, video, canvas { max-width: 100%; }
 
 
 
+
 /* ---------- Country selector ----------
    One row of countries, and everything else behind More. */
 .crumb {
@@ -1458,6 +1459,17 @@ img, svg, video, canvas { max-width: 100%; }
   overflow-x: auto; overflow-y: hidden;
   -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
   scrollbar-width: none; padding-bottom: 12px;
+  /* The row starts where the cards start and still runs to the screen edge
+     when it is scrolled. The app sets no overflow on html or body on purpose,
+     so a negative inline margin here would hand the page a sideways scrollbar;
+     insetting the first and last chip gives the same bleed without it. */
+  padding-left: 0; padding-right: 0;
+}
+.arearail.countryrail .areachip:first-child { margin-left: 18px; }
+.arearail.countryrail .areachip:last-child { margin-right: 18px; }
+@media (min-width: 900px) {
+  .arearail.countryrail .areachip:first-child { margin-left: 56px; }
+  .arearail.countryrail .areachip:last-child { margin-right: 56px; }
 }
 .arearail.countryrail::-webkit-scrollbar { display: none; }
 .arearail.countryrail .areachip { flex: 0 0 auto; }
