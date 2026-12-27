@@ -12,7 +12,40 @@ Shard row is [name, area, id, kind, rating, reviews, category] and id is the row
 position in its city file, which is what the place page opens with. The category is
 the row's own category, never a classifier index.
 """
-import json, os, re, time, glob, collections
+import json, os, re, time, glob, collections, unicodedata
+
+# --- slug guard -------------------------------------------------------------
+# The slug builder folds a city name to ascii and strips what is left, which
+# silently drops letters it cannot fold (L with stroke, D with stroke, o with
+# stroke, ae, eszett). Six cities already carry such a slug; they are kept as
+# they are so live links keep working. Any NEW city whose slug loses letters
+# fails the build instead of shipping a city nobody can reach.
+SLUG_KNOWN = {'helsing-r','isafjor-ur','svolv-r','troms','wroc-aw','odz'}
+_SLUG_EXTRA = {'\u0142':'l','\u0141':'L','\u0111':'d','\u0110':'D','\u00df':'ss',
+               '\u00f8':'O','\u00d8':'O','\u00e6':'ae','\u00c6':'AE','\u00fe':'th',
+               '\u00de':'TH','\u00f0':'d','\u0131':'i','\u0153':'oe','\u0152':'OE'}
+def _fold_good(s):
+    for k, v in _SLUG_EXTRA.items():
+        s = s.replace(k, v)
+    s = unicodedata.normalize('NFKD', s)
+    s = ''.join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r'[^a-z0-9]', '', s.lower())
+def _fold_old(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]', '', s.lower())
+def slug_guard(entries):
+    bad = []
+    for e in entries.values() if isinstance(entries, dict) else entries:
+        slug = (e.get('file') or '')[:-5]
+        name = e.get('city') or ''
+        if not slug or not name or slug in SLUG_KNOWN:
+            continue
+        if _fold_old(name) != _fold_good(name):
+            bad.append((slug, name, _fold_good(name)))
+    if bad:
+        for slug, name, want in bad:
+            print('SLUG LOSES LETTERS: %s from %r (should fold to %r)' % (slug, name, want))
+        raise SystemExit('refusing to build: %d new city slug(s) lose letters' % len(bad))
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CITY_DIR = os.path.join(ROOT, 'data', 'cities')
@@ -87,28 +120,16 @@ def main():
             for kind in ('eat', 'sight', 'activity'):
                 e[kind] = counts.get(kind, 0)
             e['areas'] = len({a for a in (area_of(r) for r in rows or []) if a and plausible(a)})
-            # counts the app shows on the city index: rows with a picture, and
-            # eat rows with structured opening hours. Computed here, never typed.
-            e['photo'] = sum(1 for r in (rows or [])
-                             if str(r.get('kind') or '') in ('eat', 'sight')
-                             and (r.get('photo_file') or (isinstance(r.get('imgs'), list) and r.get('imgs'))))
-            e['hours'] = sum(1 for r in (rows or [])
-                             if str(r.get('kind') or '') == 'eat' and r.get('hours_week'))
 
     # write the shards
     for d in ('q', 'places', 'areas', 'attr'):
         os.makedirs(os.path.join(IDX, d), exist_ok=True)
-    # q/ is packed one file per first letter: {'k': {key: {slug: rows}}}.
-    # The client fetches one letter and picks its three-letter key in memory.
-    qb = collections.defaultdict(dict)
-    for k, by_city in q.items():
-        qb[k[0] if 'a' <= k[0] <= 'z' else '_'][k] = by_city
     old_q = set(os.listdir(os.path.join(IDX, 'q')))
-    for letter, keys in qb.items():
-        with open(os.path.join(IDX, 'q', letter + '.json'), 'w') as fh:
-            json.dump({'k': keys}, fh, ensure_ascii=False, separators=(',', ':'))
-        old_q.discard(letter + '.json')
-    for stale in ():   # stale three-letter shards are left in place; harmless, and deleting 4,000 files on this volume takes minutes
+    for k, by_city in q.items():
+        with open(os.path.join(IDX, 'q', k + '.json'), 'w') as fh:
+            json.dump({'s': by_city}, fh, ensure_ascii=False, separators=(',', ':'))
+        old_q.discard(k + '.json')
+    for stale in old_q:
         os.remove(os.path.join(IDX, 'q', stale))
     for slug, payload in places.items():
         with open(os.path.join(IDX, 'places', slug + '.json'), 'w') as fh:
@@ -138,6 +159,7 @@ def main():
     index['rows'] = rows_total
     with open(index_path, 'w') as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
+    slug_guard(entries)
     print('built', manifest, 'generated', index['generated'])
 
 if __name__ == '__main__':
