@@ -943,6 +943,9 @@ body[data-screen="home"] .cover { margin-top: -62px; padding-top: 0; }
 /* On the cover the name is set at display size, so a 12px mark next to it is
    just a speck: the brand steps aside and the pills stay. */
 body[data-screen="home"] .topbar .brand { display: none; }
+/* A search is open: the front page's own wordmark is the way home, so it comes
+   back for as long as results are on screen. */
+body[data-screen="home"][data-searching="1"] .topbar .brand { display: inline-flex; }
 
 @media (min-width: 900px) { :root { --gutter: 56px; } }
 
@@ -1320,7 +1323,7 @@ img, svg, video, canvas { max-width: 100%; }
   position: absolute; inset: 0; display: flex; flex-direction: column;
   justify-content: space-between; gap: 5px; padding: 10px 11px 9px;
   border-radius: inherit; overflow: hidden;
-  background: color-mix(in srgb, var(--tint, var(--ink3)) 14%, var(--card));
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 22%, var(--card));
 }
 .tn.tn-eat      { --tint: #a4713c; }
 .tn.tn-sight    { --tint: #3c6a68; }

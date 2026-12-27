@@ -2485,8 +2485,15 @@ const DAY_NAME = { mon: 'Monday', tue: 'Tuesday', wed: 'Wednesday', thu: 'Thursd
 /* A week of windows, or nothing at all. A day that is null was not printed;
    an empty list means closed that day. */
 function hoursWeek(row) {
-  const w = row && row.hours_week;
-  if (!w || typeof w !== 'object') return null;
+  /* Hours arrive under two names across the data: hours_week, which is the
+     weekday table, and hours, which is sometimes that same table and sometimes
+     a plain string. A badge can only be read from the table, so a row that
+     carries it under the other name is read here too. Where both exist
+     hours_week wins, because that is what this has always read and a row that
+     works must not start behaving differently. */
+  let w = row && row.hours_week;
+  if (!w || typeof w !== 'object' || Array.isArray(w)) w = row && row.hours;
+  if (!w || typeof w !== 'object' || Array.isArray(w)) return null;
   const out = {};
   let any = false;
   for (const k of DAY_KEYS) {
