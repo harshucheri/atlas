@@ -1,0 +1,6 @@
+# Photographs are served from their own repository over jsDelivr
+# (see PHOTO_BASE in app.js). This repo is at GitHub Pages' 1 GB ceiling, so no
+# photograph may be added here again: a new patch that writes under data/photos/
+# is ignored until it is pointed at the store instead.
+data/photos/**
+!data/photos/.keep
