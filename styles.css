@@ -443,11 +443,18 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
    the ratio, so it is definite, the percentage resolves, and the frame holds
    its shape before the picture arrives as well as after. */
 .place-art {
-  position: relative; aspect-ratio: 4 / 3; border-radius: 13px; overflow: hidden;
+  /* The frame's height comes from padding, never from its content: a card with
+     no photograph, a photograph that is portrait, and a photograph that is a
+     panorama all draw the same box. aspect-ratio could not promise that inside
+     a sideways strip, where the card is a stretched flex item: the box took the
+     image's own height, so a photo drew as a band and a blank drew nothing. */
+  position: relative; height: 0; padding-top: 75%; border-radius: 13px; overflow: hidden;
   background: var(--field); display: block;
 }
-.place-art img, .place-art .place-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
-.place-art .place-thumb.none { display: block; width: 100%; height: 100%; }
+.place-art img, .place-art .place-thumb {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.place-art .place-thumb.none { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 .place-initial {
   position: absolute; inset: 0; display: grid; place-items: center;
   font-family: var(--serif); font-size: 34px; line-height: 1; color: var(--ink3);
@@ -1423,7 +1430,7 @@ img, svg, video, canvas { max-width: 100%; }
 }
 .cards.areastrip::-webkit-scrollbar { display: none; }
 .cards.areastrip .place-wrap { flex: 0 0 62%; max-width: 250px; scroll-snap-align: start; }
-.cards.areastrip .place-art { aspect-ratio: 4 / 5; border-radius: 14px; }
+.cards.areastrip .place-art { padding-top: 125%; border-radius: 14px; }
 .cards.areastrip .place-name { font-size: 16px; }
 .cards.areastrip .place-line { font-size: 12px; }
 .cards.areastrip .save { top: 32px; right: 12px; }
