@@ -3242,10 +3242,28 @@ async function renderCity(slug, tab, area) {
      not, the veg question is not offered rather than answered with a guess. */
   state.dietData = dietDataPresent(all);
   if (state.pickSlug !== slug) {
+    /* The chosen area lives in ?a=, and a query string survives a hash change.
+       It was therefore being carried from one city to the next: a Chennai
+       neighbourhood filtered Barcelona and left the page empty under a
+       breadcrumb naming Mylapore. The parameter is honoured only on a fresh
+       load of the city it belongs to; changing city clears the area and drops
+       it from the URL. */
+    const freshLoad = !state.pickSlug;
     state.pickSlug = slug;
-    let q = null;
-    try { q = new URLSearchParams(location.search).get('a'); } catch (e) { q = null; }
-    state.areaPick = q || null;
+    if (freshLoad) {
+      let q = null;
+      try { q = new URLSearchParams(location.search).get('a'); } catch (e) { q = null; }
+      state.areaPick = q || null;
+    } else {
+      state.areaPick = null;
+      try {
+        const u = new URL(location.href);
+        if (u.searchParams.has('a')) {
+          u.searchParams.delete('a');
+          history.replaceState(null, '', u.pathname + (u.search ? u.search : '') + u.hash);
+        }
+      } catch (e) { /* the filter is cleared even when the URL cannot be rewritten */ }
+    }
   }
   const kinds = cityKinds(all);
   /* A tab's number is what the page can draw, not how many rows the file holds.
@@ -3410,6 +3428,25 @@ async function renderCity(slug, tab, area) {
      crumb by the tabs: the context is always visible without a list of chips. */
   const crumb = h('div', { class: 'crumb' });
   const paintCrumb = () => {
+    /* A name that is not an area of this city is not a filter, it is a stale
+       link. Dropping it here - before the breadcrumb and the chips are drawn -
+       means the page can never be left blank under a crumb naming another
+       city's neighbourhood, and the chips always offer the way back. */
+    if (state.areaPick) {
+      const here = new Set(all.map(r => areaLabel(r)).filter(Boolean));
+      if (!here.has(state.areaPick)) {
+        const was = state.areaPick;
+        state.areaPick = null;
+        try {
+          const u = new URL(location.href);
+          if (u.searchParams.has('a')) {
+            u.searchParams.delete('a');
+            history.replaceState(null, '', u.pathname + (u.search ? u.search : '') + u.hash);
+          }
+        } catch (e) { /* nothing to rewrite */ }
+        setTimeout(() => toast('"' + was + '" is not an area of ' + entry.city + ' - showing all areas'), 60);
+      }
+    }
     const parts = [(entry.country || '').trim(), state.areaPick || ''].filter(Boolean);
     crumb.textContent = parts.join(' / ');
     crumb.hidden = !parts.length;
