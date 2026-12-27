@@ -1633,3 +1633,290 @@ body.crsheet-open { overflow: hidden; }
   .tn-r { font-size: 14.5px; }
   .tn-p { font-size: 11.5px; }
 }
+
+/* ===== v165 =====
+   Three fixes and the paper stylesheet. Nothing here moves a card's frame, a
+   strip's geometry or the grid. */
+
+/* 1 · the no-photo tile fills its host, not the page.
+   The tile was absolutely placed so it could fill the photograph's frame. When
+   a card had no frame around it - a hotel card's art box, a row that failed
+   before its frame existed - it resolved against the nearest positioned
+   ancestor and drew a full-screen box with its text stranded at the top, which
+   is the blank card and the stray text seen under the chips. It is now a normal
+   block that fills its parent, and absolute only inside a real photo frame. */
+.tn { position: relative; inset: auto; }
+.place-art > .tn, .hotel-art > .tn { position: absolute; inset: 0; }
+
+/* 2 · the handles on every row that can run off the edge.
+   The row keeps its own gutter and gains room for the button outside it, so a
+   button never sits on a chip or a card. */
+.stripwrap.rows { position: relative; }
+.stripwrap.rows > .stripbtn { top: 50%; width: 30px; height: 30px; }
+.stripwrap.rows > .stripbtn.prev { left: 2px; }
+.stripwrap.rows > .stripbtn.next { right: 2px; }
+.stripwrap.rows > .areapick,
+.stripwrap.rows > .arearail,
+.stripwrap.rows > .tabs,
+.stripwrap.rows > .gallery,
+.stripwrap.rows > .detail-strip { padding-inline: 34px; }
+.stripwrap.rows > .areapick { margin-inline: -18px; }
+@media (min-width: 900px) {
+  .stripwrap.rows > .stripbtn { width: 36px; height: 36px; }
+  .stripwrap.rows > .areapick,
+  .stripwrap.rows > .arearail,
+  .stripwrap.rows > .tabs,
+  .stripwrap.rows > .gallery,
+  .stripwrap.rows > .detail-strip { padding-inline: 56px; }
+}
+
+/* 3 · the wordmark in the topbar and on the cover */
+.brand { display: inline-flex; align-items: center; gap: 0; }
+.brand .brand-mark { width: auto; height: 19px; display: block; color: var(--ink); }
+.cover-wordmark { margin: 0; }
+.cover-wordmark .wordmark-hero { display: block; width: auto; height: clamp(54px, 8.4vw, 92px); color: #fff;
+  filter: drop-shadow(0 2px 14px rgba(0,0,0,.45)); }
+/* Below 22px the compass point is a smudge, so the topbar mark carries none. */
+/* ===== Variant C - Gallery =====
+   Paper, type and accent only: no card geometry, no frame ratio, no control
+   behaviour is touched. The surface is a warm/cool paper with a soft light
+   behind the top of the page and a hairline vignette at the edges; every name
+   is set in a display face; the city cover runs edge to edge with the city set
+   on it; one accent leads the eye and nothing else uses it. */
+
+:root {
+  --paper: #fbfbf8; --paper-hi: #ffffff; --paper-lo: #f1f1ec;
+  --card: #ffffff; --ink: #17181a; --ink2: #54585a; --ink3: #8c9092;
+  --line: #e6e6e0; --line2: #efefe9; --accent: #5b6b34; --accent-soft: #eef0e2;
+  --radius: 10px; --display: 'Instrument Serif', ui-serif, Georgia, serif;
+}
+
+body {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.045'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23g)'/%3E%3C/svg%3E") repeat,
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(150% 100% at 50% 0%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 48%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+}
+
+/* the topbar is the same paper as the page, not a strip of its own tone */
+body:not([data-screen="home"]) .topbar {
+  background:
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+  border-bottom-color: transparent;
+}
+
+/* the home cover settles into the paper instead of ending on a line */
+.hero-art {
+  -webkit-mask-image: linear-gradient(180deg, #000 87%, rgba(0,0,0,0) 100%);
+  mask-image: linear-gradient(180deg, #000 87%, rgba(0,0,0,0) 100%);
+}
+
+/* a country heading that starts something rather than labelling a dead section */
+.countryhead {
+  font-family: var(--display); font-weight: 400; letter-spacing: -.02em;
+  color: var(--ink); font-size: 25px; padding: 34px 16px 12px;
+}
+.countryhead::after { background: none; content: none; }
+
+/* ---------- the display face ---------- */
+.cityhero-in h1, .areaname, .place-name, .hero h1, .detail-title, .sec-title, .citytype h1 {
+  font-family: var(--display); font-weight: 400; letter-spacing: -.02em;
+  
+}
+
+/* ---------- the cover ---------- */
+.cityhero { height: auto !important; max-height: none !important; overflow: visible !important; }
+.cityhero .cityart, .cityhero .cityhero-in { height: clamp(300px, 32vw, 440px) !important; }
+.cityart::after {
+  background: linear-gradient(180deg, rgba(14,12,8,.30) 0%, rgba(14,12,8,0) 26%, rgba(14,12,8,.04) 50%, rgba(14,12,8,.48) 80%, rgba(14,12,8,.72) 100%);
+}
+.cityhero .cityhero-in { padding: 0 16px 20px; }
+.cityhero-in h1 { font-size: clamp(34px, 5.4vw, 80px); line-height: .94; color: #fff; text-shadow: 0 2px 26px rgba(0,0,0,.34); margin: 0; }
+.cityhero-in .sub { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85); margin-top: 10px; }
+.cover-credit { color: var(--ink3); font-size: 10px; letter-spacing: .02em; }
+.cityhero .backbtn { background: rgba(255,255,255,.86); color: #17181a; border-color: rgba(0,0,0,.06); }
+
+/* ---------- the controls sit on the page, not on a band ---------- */
+.stickybar {
+  padding: 14px 16px 8px;
+  background: none;
+  /* keeps the full-bleed paint inside the bar's own stacking context, so the
+     list scrolls under the controls instead of over them */
+  isolation: isolate;
+}
+/* The bar is a max-width column on a wider page, so the surface behind it has to
+   be drawn full-bleed by the bar itself, in the page's own fixed-attachment
+   gradient: the page continues behind the controls, no band, no seam, no edge. */
+.stickybar::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw;
+  transform: translateX(-50%); z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(150% 100% at 50% 0%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 48%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+}
+.crumb { color: var(--accent); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; font-weight: 650; }
+
+/* tabs: words with a rule under the one in force, no trough */
+.tabs { background: none; padding: 0; gap: 22px; border-radius: 0; }
+.tab {
+  flex: 0 0 auto; height: 40px; padding: 0 0 2px; border-radius: 0;
+  background: none !important; box-shadow: none !important;
+  font-size: 15.5px; font-weight: 550; color: var(--ink3); border-bottom: 2px solid transparent;
+}
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tab-n { font-size: 11px; color: var(--ink3); }
+.tab[aria-selected="true"] .tab-n { color: var(--accent); }
+
+/* chips: the paper does the work; the chosen one is filled or outlined */
+.chipbtn, .pickchip, .togchip { border-radius: 9px; }
+.pickchip[aria-pressed="true"], .togchip[aria-pressed="true"] {
+  background: transparent; color: var(--ink); border-color: color-mix(in srgb, var(--ink) 42%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent);
+}
+.viewswitch { border-radius: 9px; }
+.vsbtn { border-radius: calc(9px - 2px); }
+
+/* ---------- area headings ---------- */
+.list.byarea .areaname { font-size: 29px; }
+.list.byarea .areahead {
+  border-bottom: 0; background: none;
+}
+.list.byarea .areahead::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw;
+  transform: translateX(-50%); z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+}
+.list.byarea .areacount { color: var(--ink3); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+.place-name { font-size: 17.5px; }
+
+/* one accent, where it earns attention */
+.open-dot, .place-line .dot, .dot.open { background: var(--accent); }
+.save[aria-pressed="true"] { color: var(--accent); }
+
+@media (min-width: 900px) {
+  .cityhero .cityhero-in { max-width: 1280px; margin: 0 auto; padding: 0 max(24px,3vw) 40px; }
+  .cityhero-in .sub { font-size: 11px; }
+  .stickybar { max-width: 1280px; margin: 0 auto; padding: 18px max(24px,3vw) 8px; }
+  .tabs { gap: 30px; }
+  .tab { font-size: 16px; height: 44px; }
+  .list.byarea .areaname { font-size: 33px; }
+  .place-name { font-size: 19px; }
+}
+
+/* ---------- the card with no photograph ----------
+   The model for everything on this surface that has no picture to carry it: a
+   muted ink band across the top, one per category, the category named in white
+   on it, the description clamped and the rating on the bottom edge. The ink is
+   mixed against a fixed dark base so the band stays a band in dark mode too. */
+.tn {
+  background: var(--card); border: 1px solid var(--line);
+  padding: 0; gap: 0; display: flex; flex-direction: column;
+}
+.tn-top {
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 30%, #191712);
+  padding: 9px 12px 8px; padding-right: 38px; gap: 6px;
+}
+.tn-mark { display: none; }
+.tn-cat { color: #fff; opacity: .95; font-size: 9.5px; letter-spacing: .16em; }
+.tn-desc {
+  font-family: var(--serif); font-size: 12px; line-height: 1.3; color: var(--ink);
+  padding: 9px 12px 0; -webkit-line-clamp: 2;
+}
+.tn-foot { padding: 0 12px 10px; margin-top: auto; }
+.tn-r { font-family: var(--serif); font-size: 12.5px; font-weight: 600; }
+.tn-p { font-size: 10.5px; }
+.place-wrap:has(.tn) .save { color: #fff; }
+.place-wrap:has(.tn) .save .ic { filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+@media (min-width: 900px) {
+  .tn-top { padding: 12px 16px 11px; padding-right: 44px; }
+  .tn-cat { font-size: 10.5px; }
+  .tn-desc { font-size: 14px; padding: 12px 16px 0; -webkit-line-clamp: 3; }
+  .tn-foot { padding: 0 16px 13px; }
+  .tn-r { font-size: 14.5px; }
+  .tn-p { font-size: 11.5px; }
+}
+
+/* ---------- nothing on the page can be blank ----------
+   An opener and its strip are one unit: while the strip is still filling it
+   holds the height of a card and shows its hairline, so a heading can never sit
+   over emptiness. Matched on the absence of cards, because a strip always
+   carries its load sentinel and is never technically empty. */
+.cards.areastrip:not(:has(.place-wrap, .hotelcard)) {
+  min-height: 430px;
+  padding-top: 12px;
+}
+.cards.areastrip:not(:has(.place-wrap, .hotelcard))::before {
+  content: ""; display: block; flex: 0 0 62%; max-width: 250px;
+  height: 360px; border-radius: 14px; border: 1px solid var(--line2);
+  background: linear-gradient(100deg, var(--line2) 0%, var(--paper-hi) 46%, var(--line2) 92%);
+}
+@media (min-width: 900px) {
+  .cards.areastrip:not(:has(.place-wrap, .hotelcard)) { min-height: 420px; }
+  .cards.areastrip:not(:has(.place-wrap, .hotelcard))::before { flex: 0 0 22%; max-width: 280px; height: 340px; }
+}
+
+/* ============ four type steps, and rules instead of pills ============
+   One scale, four steps, real jumps between them: the city is the title, an
+   area is a section, a place is a name, everything else is a fact. Nothing in
+   between. The controls are type on the page too - a hairline under the one in
+   force, not a filled pill - so the only enclosed shapes left on the surface
+   are the photographs themselves. */
+:root {
+  --t-title: clamp(34px, 5.4vw, 80px);
+  --t-section: 30px;
+  --t-place: 16.5px;
+  --t-fact: 12.5px;
+}
+.cityhero-in h1 { font-size: var(--t-title); }
+.list.byarea .areaname { font-size: var(--t-section); }
+.place-name { font-size: var(--t-place); }
+.cards.areastrip .place-name { font-size: var(--t-place); }
+.place-line, .place-meta, .place-facts, .tab-n, .areacount, .crumb,
+.cityhero-in .sub, .cover-credit, .matchline, .pickchip .n, .togchip .n {
+  font-size: var(--t-fact);
+}
+.tab { font-size: var(--t-place); }
+.pickchip, .togchip, .chipbtn { font-size: var(--t-place); }
+
+/* the view switch: two words on the page, the one in force ruled */
+.viewswitch {
+  background: none; border-radius: 0; padding: 0; gap: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.vsbtn {
+  background: none !important; border: 0; border-radius: 0; box-shadow: none !important;
+  height: 34px; padding: 0 0 2px; color: var(--ink3);
+  font-size: var(--t-fact); letter-spacing: .16em; text-transform: uppercase; font-weight: 600;
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.vsbtn[aria-selected="true"], .vsbtn[aria-pressed="true"] {
+  color: var(--ink); border-bottom-color: var(--accent);
+}
+
+/* the area chips and the filter chips: type with a hairline, no lozenge */
+.areapick { border-bottom: 1px solid var(--line); }
+.pickchip, .togchip, .chipbtn {
+  background: none !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; height: 36px; padding: 0 2px; margin-right: 18px;
+  color: var(--ink2); border-bottom: 2px solid transparent !important; margin-bottom: -1px;
+}
+.pickchip[aria-pressed="true"], .togchip[aria-pressed="true"], .chipbtn[data-active="1"] {
+  color: var(--ink); border-bottom-color: var(--ink) !important; font-weight: 600;
+}
+.pickchip .n, .togchip .n, .tab-n { color: var(--ink3); font-variant-numeric: tabular-nums; }
+.filterbar { border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+
+/* 6 · a small source is cropped, never stretched. Marked by guardUpscale(). */
+img.no-upscale { object-fit: none; object-position: center; }

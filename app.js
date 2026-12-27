@@ -1519,6 +1519,22 @@ function stripArrows(strip) {
   return { prev, next, sync };
 }
 
+/* Every row that can run off the edge gets the same handles as the strip, so a
+   reader who does not want to drag is never stuck. Applied after the row is in
+   the page, because a row only knows whether it overflows once it is laid out. */
+const ARROW_ROWS = '.cards.areastrip, .areapick, .arearail, .tabs, .gallery, .detail-strip';
+function attachRowArrows(root) {
+  if (!root || !root.querySelectorAll) return;
+  for (const row of root.querySelectorAll(ARROW_ROWS)) {
+    if (row.closest('.stripwrap') || row.dataset.arrows === '1') continue;
+    row.dataset.arrows = '1';
+    const nav = stripArrows(row);
+    const wrap = h('div', { class: 'stripwrap rows' }, row, nav.prev, nav.next);
+    row.parentNode.insertBefore(wrap, row);
+    nav.sync();
+  }
+}
+
 /* ---------- shared pieces ---------- */
 
 function ratingBadge(row) {
@@ -1767,6 +1783,51 @@ function skeletonCards(n) {
   return box;
 }
 
+/* The wordmark is drawn, not set: one monoline stroke, the compass point at the
+   apex of the first A, and a horizon with a latitude tick at each end. It comes
+   from the design file as a path set, so nothing here re-draws it. Below 22px
+   the compass point turns to a smudge and is dropped; the horizon and its ticks
+   stay at every size. */
+function wordmark(cls, opts) {
+  opts = opts || {};
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 560 132');
+  svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', 'Atlas');
+  svg.setAttribute('class', cls || 'wordmark');
+  if (opts.height) svg.setAttribute('height', opts.height);
+  const ink = 'currentColor';
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('fill', 'none'); g.setAttribute('stroke', ink);
+  g.setAttribute('stroke-width', '7'); g.setAttribute('stroke-linecap', 'square');
+  g.setAttribute('stroke-linejoin', 'miter');
+  for (const d of ['M14 104 L48 24 L82 104','M29 76 L67 76','M110 24 L162 24','M136 24 L136 104',
+                   'M190 24 L190 104','M190 104 L234 104','M262 104 L296 24 L330 104','M277 76 L315 76',
+                   'M404 36 C 396 22 366 20 358 36 C 350 52 372 58 384 64 C 398 71 404 78 398 90 C 391 104 360 106 352 92']) {
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', d);
+    g.append(p);
+  }
+  svg.append(g);
+  if (!opts.noApex) {
+    const apex = document.createElementNS(NS, 'path');
+    apex.setAttribute('d', 'M48 12 L56 24 L48 36 L40 24 Z');
+    apex.setAttribute('fill', ink);
+    apex.setAttribute('class', 'apex');
+    svg.append(apex);
+  }
+  const hz = document.createElementNS(NS, 'g');
+  hz.setAttribute('stroke', ink); hz.setAttribute('stroke-width', '1.5'); hz.setAttribute('opacity', '.55');
+  for (const d of ['M0 104 L560 104','M6 96 L6 112','M554 96 L554 112']) {
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', d);
+    hz.append(p);
+  }
+  svg.append(hz);
+  return svg;
+}
+
 /* ---------- home ---------- */
 
 /* One cover, full bleed: the home screen is already a grid of photo cards
@@ -1777,8 +1838,8 @@ function heroTiles() {
      intrinsic size is the real one, so the browser reserves the right box and
      never scales a thumbnail up. */
   return h('img', {
-    src: './hero.v2.webp?v=164', sizes: '100vw',
-    alt: '', width: 2400, height: 1600,
+    src: './hero.jpg?v=165', srcset: './hero-sm.jpg?v=165 700w, ./hero.jpg?v=165 1000w', sizes: '100vw',
+    alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
 }
@@ -1866,7 +1927,7 @@ function renderHome(prefill) {
     h('section', { class: 'cover' },
       h('div', { class: 'cover-art' }, heroTiles()),
       h('div', { class: 'cover-copy' },
-        h('h1', { class: 'cover-name' }, 'Atlas'),
+        h('h1', { class: 'cover-name cover-wordmark' }, wordmark('wordmark-hero')),
         h('p', { class: 'cover-line' }, 'A field guide to dining, seeing, staying.'))),
     h('div', { class: 'enter' },
       h('div', { class: 'searchwrap quiet' },
@@ -3486,8 +3547,38 @@ async function renderCity(slug, tab, area) {
     list.append(sentinel);
     let si = 0;
     let io = null;
+    /* A budget shared across sections starved every section after the first:
+       in by-area view the first strip took all 24 cards and every later section
+       drew its heading and nothing under it. Each section now fills its own
+       strip first - three cards, more than a phone shows - and only then does
+       the rest of the budget top the sections up in turn. */
+    const FIRST_FILL = 3;
     const addChunk = () => {
       let budget = 24;
+      if (byAreaView) {
+        for (const slot of slots) {
+          while (budget > 0 && slot.at < slot.rows.length && slot.at < FIRST_FILL) {
+            const r = slot.rows[slot.at];
+            slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, { noLine: true }));
+            slot.at++; budget--;
+          }
+        }
+        let grew = true;
+        while (budget > 0 && grew) {
+          grew = false;
+          for (const slot of slots) {
+            if (budget <= 0) break;
+            if (slot.at < slot.rows.length) {
+              const r = slot.rows[slot.at];
+              slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, { noLine: true }));
+              slot.at++; budget--; grew = true;
+            }
+          }
+        }
+        if (state.stripSync) state.stripSync();
+        attachRowArrows(list);
+        return;
+      }
       while (si < slots.length && budget > 0) {
         const slot = slots[si];
         const end = Math.min(slot.at + budget, slot.rows.length);
@@ -3500,6 +3591,7 @@ async function renderCity(slug, tab, area) {
         else break;
       }
       if (state.stripSync) state.stripSync();
+      attachRowArrows(list);
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
