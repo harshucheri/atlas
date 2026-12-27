@@ -3607,7 +3607,7 @@ async function renderCity(slug, tab, area) {
           }
         }
         if (state.stripSync) state.stripSync();
-        attachRowArrows(document.getElementById('view') || list);
+        attachRowArrows(document.body);
       guardRow(list);
         guardRow(list);
         return;
@@ -3624,7 +3624,7 @@ async function renderCity(slug, tab, area) {
         else break;
       }
       if (state.stripSync) state.stripSync();
-      attachRowArrows(document.getElementById('view') || list);
+      attachRowArrows(document.body);
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
