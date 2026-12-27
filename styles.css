@@ -1575,3 +1575,61 @@ body.crsheet-open { overflow: hidden; }
   .stickybar .filterbar { flex-wrap: wrap; row-gap: 2px; }
   .stickybar .filterbar .matchline { flex: 0 0 100%; margin-left: 0; text-align: right; font-size: 12px; }
 }
+/* ---------- handles on a strip ----------
+   One arrow at each end of every By area strip, at the vertical middle so they
+   never cover the heart in the photograph's corner. They are there when there
+   is somewhere to go and gone at the ends, rather than sitting there dimmed. */
+.stripwrap { position: relative; }
+.stripbtn {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
+  display: grid; place-items: center; width: 34px; height: 34px; padding: 0;
+  border-radius: 999px; border: 1px solid var(--line2);
+  background: var(--card); color: var(--ink); cursor: pointer;
+  box-shadow: 0 2px 10px rgba(24,18,8,.18);
+  transition: opacity 140ms ease;
+}
+.stripbtn[hidden] { display: none; }
+.stripbtn.prev { left: 4px; }
+.stripbtn.next { right: 4px; }
+.stripbtn .ic { width: 16px; height: 16px; }
+.stripbtn:hover { background: var(--field); }
+.stripbtn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (min-width: 900px) {
+  .stripbtn { width: 40px; height: 40px; }
+  .stripbtn.prev { left: 8px; }
+  .stripbtn.next { right: 8px; }
+  .stripbtn .ic { width: 18px; height: 18px; }
+}
+/* V3 refined - the band pulled back to an ink.
+   The category colour no longer fills the band; a muted ink that carries a hint
+   of the category does, the way a printed guide tints a heading. The category is
+   named in white on it, so the band reads as a label rather than a highlight.
+   The ink is mixed against a fixed dark base, not var(--ink), so the band stays
+   a band in dark mode too. */
+.tn {
+  background: var(--card); border: 1px solid var(--line);
+  padding: 0; gap: 0; display: flex; flex-direction: column;
+}
+.tn-top {
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 30%, #191712);
+  padding: 9px 12px 8px; padding-right: 38px; gap: 6px;
+}
+.tn-mark { display: none; }
+.tn-cat { color: #fff; opacity: .95; font-size: 9.5px; letter-spacing: .16em; }
+.tn-desc {
+  font-family: var(--serif); font-size: 12px; line-height: 1.3; color: var(--ink);
+  padding: 9px 12px 0; -webkit-line-clamp: 2;
+}
+.tn-foot { padding: 0 12px 10px; margin-top: auto; }
+.tn-r { font-family: var(--serif); font-size: 12.5px; font-weight: 600; }
+.tn-p { font-size: 10.5px; }
+.place-wrap:has(.tn) .save { color: #fff; }
+.place-wrap:has(.tn) .save .ic { filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+@media (min-width: 900px) {
+  .tn-top { padding: 12px 16px 11px; padding-right: 44px; }
+  .tn-cat { font-size: 10.5px; }
+  .tn-desc { font-size: 14px; padding: 12px 16px 0; -webkit-line-clamp: 3; }
+  .tn-foot { padding: 0 16px 13px; }
+  .tn-r { font-size: 14.5px; }
+  .tn-p { font-size: 11.5px; }
+}

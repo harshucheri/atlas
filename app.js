@@ -1492,6 +1492,33 @@ function orderRows(list, key) {
   return list;
 }
 
+/* A strip is dragged on a phone and needs handles on a page, and the same
+   handles help a thumb that does not want to drag at all. Each arrow appears
+   only when there is somewhere to go in that direction, and both sit at the
+   vertical middle so they never fight the heart in the photograph's own
+   corner. */
+function stripArrows(strip) {
+  const prev = h('button', { class: 'stripbtn prev', type: 'button', 'aria-label': 'Earlier places' }, icon('back'));
+  const next = h('button', { class: 'stripbtn next', type: 'button', 'aria-label': 'More places' }, icon('go'));
+  const room = () => Math.max(0, strip.scrollWidth - strip.clientWidth);
+  const sync = () => {
+    const m = room();
+    prev.hidden = strip.scrollLeft <= 2;
+    next.hidden = m <= 2 || strip.scrollLeft >= m - 2;
+  };
+  const step = dir => () => {
+    const card = strip.querySelector('.place-wrap, .hotelcard');
+    const w = card ? card.getBoundingClientRect().width + 10 : strip.clientWidth * 0.8;
+    strip.scrollBy({ left: dir * Math.max(w, strip.clientWidth * 0.55), behavior: 'smooth' });
+  };
+  prev.addEventListener('click', step(-1));
+  next.addEventListener('click', step(1));
+  strip.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  requestAnimationFrame(sync);
+  return { prev, next, sync };
+}
+
 /* ---------- shared pieces ---------- */
 
 function ratingBadge(row) {
@@ -3432,9 +3459,18 @@ async function renderCity(slug, tab, area) {
           h('span', { class: 'areacount' }, `${g.list.length} ${noun}${g.list.length === 1 ? '' : 's'}`)));
       }
       const cards = h('div', { class: (kind === 'hotel' ? 'cards hotelcards' : 'cards') + (byAreaView ? ' areastrip' : '') });
-      box.append(cards);
+      let nav = null;
+      if (byAreaView) {
+        nav = stripArrows(cards);
+        /* A strip starts with its first card whole, on the page's own gutter,
+           and the left handle waits until it has been scrolled. */
+        cards.scrollLeft = 0;
+        box.append(h('div', { class: 'stripwrap' }, cards, nav.prev, nav.next));
+      } else {
+        box.append(cards);
+      }
       list.append(box);
-      slots.push({ cards, rows: g.list, at: 0 });
+      slots.push({ cards, rows: g.list, at: 0, nav });
     }
     const sentinel = h('div', { class: 'sentinel' });
     list.append(sentinel);
@@ -3453,12 +3489,15 @@ async function renderCity(slug, tab, area) {
         if (slot.at >= slot.rows.length) si++;
         else break;
       }
+      if (state.stripSync) state.stripSync();
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
       }
     };
     state.growList = addChunk;
+    /* One pass over the strips whose cards have just been appended. */
+    state.stripSync = () => { for (const slot of slots) if (slot.nav) slot.nav.sync(); };
     diagStep('city:cards');
     addChunk();
     diagStep('city:cards:' + document.querySelectorAll('.place, .hotelcard').length);
