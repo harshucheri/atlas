@@ -3709,7 +3709,7 @@ async function renderCity(slug, tab, area) {
          strip of cards with no heading and no count, after the last named
          section. In by-area view they get the city's own name so the page
          accounts for every card it draws. */
-      const gname = g.name || (byAreaView ? (entry.city || entry.slug || 'Other places') : '');
+      const gname = g.name || (byAreaView ? ('Elsewhere in ' + (entry.city || entry.slug || 'this city')) : '');
       if ((!single || byAreaView) && gname) {
         const noun = kind === 'hotel' ? 'hotel' : 'place';
         box.append(h('div', { class: 'areahead' },
