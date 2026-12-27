@@ -1546,23 +1546,14 @@ function guardRow(root) {
   for (const img of root.querySelectorAll('.place-art img, .hotel-art img, .cityhero img, .cover-art img, .areatile img')) guardUpscale(img);
 }
 function attachRowArrows(root) {
-  /* A handle is a convenience; it must never be the reason a page fails to
-     draw. One row that cannot be wrapped is skipped and the rest carry on. */
   if (!root || !root.querySelectorAll) return;
-  let rows;
-  try { rows = [...root.querySelectorAll(ARROW_ROWS)]; } catch (e) { return; }
-  for (const row of rows) {
-    try {
-      if (row.closest('.stripwrap') || row.dataset.arrows === '1') continue;
-      if (!row.parentNode) continue;
-      row.dataset.arrows = '1';
-      const nav = stripArrows(row);
-      const wrap = h('div', { class: 'stripwrap rows' }, row, nav.prev, nav.next);
-      row.parentNode.insertBefore(wrap, row);
-      nav.sync();
-    } catch (e) {
-      /* a row that cannot take handles keeps working as a plain scroller */
-    }
+  for (const row of root.querySelectorAll(ARROW_ROWS)) {
+    if (row.closest('.stripwrap') || row.dataset.arrows === '1') continue;
+    row.dataset.arrows = '1';
+    const nav = stripArrows(row);
+    const wrap = h('div', { class: 'stripwrap rows' }, row, nav.prev, nav.next);
+    row.parentNode.insertBefore(wrap, row);
+    nav.sync();
   }
 }
 
@@ -3607,7 +3598,7 @@ async function renderCity(slug, tab, area) {
           }
         }
         if (state.stripSync) state.stripSync();
-        attachRowArrows(document.body);
+        attachRowArrows(list);
       guardRow(list);
         guardRow(list);
         return;
@@ -3624,7 +3615,7 @@ async function renderCity(slug, tab, area) {
         else break;
       }
       if (state.stripSync) state.stripSync();
-      attachRowArrows(document.body);
+      attachRowArrows(list);
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
