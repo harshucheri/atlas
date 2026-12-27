@@ -1949,3 +1949,11 @@ img.no-upscale { object-fit: none; object-position: center; }
 .stripbtn.inbar { position: absolute; z-index: 6; }
 .stripbtn.inbar.prev { left: 0; }
 .stripbtn.inbar.next { right: 0; }
+
+/* 11 · the wordmark belongs in the top bar on the home screen too.
+   The stylesheet hid the brand on home because the cover carries the wordmark,
+   which left the bar with a single child: the pills slid to the left edge and
+   the bar read as broken. The cover and the bar can both carry it; the bar's
+   version is the small mark, the cover's is the large one. */
+body[data-screen="home"] .topbar .brand { display: inline-flex; }
+body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)); }
