@@ -1282,9 +1282,12 @@ function passes(r) {
      than a listing, and dropping it hides the very monuments a city is known
      for. Everything else still has to clear the floor. */
   if (r.rating != null) { if (r.rating < f.minRating) return false; }
-  /* A place from his own list has no rating to clear, and no floor may drop it:
-     the one set we know he actually eats at is not a row to filter out. */
-  else if (canonKind(r.kind) !== 'sight' && r.pick !== true) return false;
+  /* A place with no rating is still a place: it has a name, an area, a link and
+     often a price. It used to be dropped unless it was a sight or one of his
+     picks, which is why Bengaluru Activities claimed 105 and drew 116 rows'
+     worth of nothing, and every city was short by its unrated rows. It is
+     listed now and ranked under the rated ones; the card leaves the rating line
+     off instead of the row leaving the page. */
   if ((r.review_count || 0) < f.minReviews) return false;
   if (f.cats.size && !f.cats.has(catLabelFor(r))) return false;
   if (!dietMatches(r)) return false;
@@ -3311,7 +3314,9 @@ async function renderCity(slug, tab, area) {
      The default filter drops a row with no rating unless it is a sight or one of
      his picks, so counting those rows printed "66 of 68" on a page that could
      never show 68 and made the whole list look like it was losing rows. */
-  const drawable = r => r.rating != null || canonKind(r.kind) === 'sight' || r.pick === true;
+  /* Every row in the file is drawable, so the tab's number is the file's
+     number. */
+  const drawable = () => true;
   const countOf = kind => all.filter(r => canonKind(r.kind) === kind && drawable(r)).length;
   let kind = tabToKind(tab);
   if (!kinds.includes(kind) || !countOf(kind)) {
