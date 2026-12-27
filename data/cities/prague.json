@@ -21299,7 +21299,7 @@
   "country": "Czechia",
   "area": "Praha-Praha 1",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Restaurant",
   "rating": 4.4,
   "review_count": 3998,
   "veg": "",
@@ -21307,14 +21307,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Chlo%C3%A9+Praha&query_place_id=ChIJAaa2AVCVC0cRVZOzNVHR5FQ",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Praha-Praha 1.",
+  "description": "Breakfast restaurant in Prague; open Mon–Sat 09:30–20:00; open Sun 10:00–19:00.",
   "state": "Prague",
   "photo_file": "photos/prague/caf-chlo-praha-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "20:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Istanbul Kebab & Grill – Halal Restaurant - Turkish food",
@@ -21330,14 +21417,157 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Istanbul+Kebab+%26+Grill+%E2%80%93+Halal+Restaurant+-+Turkish+food&query_place_id=ChIJoXJKyOqUC0cRZlR-T04z7bs",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Kebab / Turkish in Praha-Praha 1 restaurant.",
+  "description": "Halal restaurant in Prague; open Mon–Fri 00:00–05:00 and 10:00–00:00; open Sat/Sun 00:00–06:00 and 10:00–00:00.",
   "state": "Prague",
   "photo_file": "photos/prague/istanbul-kebab-grill-halal-restaurant-turkish-food-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "05:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "06:00"
+    ],
+    [
+     "10:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "La Corte",
@@ -21353,12 +21583,100 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=La+Corte&query_place_id=ChIJR7xkJb6UC0cRvsrIMgSNgYo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Italian in Praha-Praha 1 restaurant.",
-  "state": "Prague"
+  "description": "Italian restaurant in Prague; open Mon–Sun 11:00–23:00.",
+  "state": "Prague",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/la-corte.jpg"
  },
  {
   "name": "420 Restaurant",
@@ -21374,14 +21692,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=420+Restaurant&query_place_id=ChIJk1eLxhuVC0cRj_OcjFRHcgY",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Fine dining (Michelin) in Praha-Praha 1 restaurant.",
+  "description": "Restaurant in Prague; open Mon–Sun 11:30–22:30.",
   "state": "Prague",
   "photo_file": "photos/prague/420-restaurant-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Kebab star&Pizza",
@@ -21397,14 +21802,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Kebab+star%26Pizza&query_place_id=ChIJGSPgeMaVC0cRc_jfGJG5IwA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Kebab / Turkish in Praha-Praha 1 restaurant.",
+  "description": "Kebab shop in Prague; open Mon–Wed, Sun 10:00–04:00; open Thu–Sat 10:00–05:00.",
   "state": "Prague",
   "photo_file": "photos/prague/kebab-star-pizza-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "04:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ]
+  }
  },
  {
   "name": "La Casa Latina - restaurant & lounge bar",
@@ -21420,14 +21912,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=La+Casa+Latina+-+restaurant+%26+lounge+bar&query_place_id=ChIJ09IXCuqUC0cRkMBh6KbO03U",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha-Praha 1.",
+  "description": "Mexican restaurant in Prague; open Mon, Sun 12:00–23:30; open Tue–Thu 12:00–01:00; open Fri/Sat 12:00–02:00.",
   "state": "Prague",
   "photo_file": "photos/prague/la-casa-latina-restaurant-lounge-bar-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Ristorante Pizzeria Giovanni",
@@ -21443,14 +22022,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Ristorante+Pizzeria+Giovanni&query_place_id=ChIJy8c7TumUC0cR86Kg1kVLC1Q",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza in Praha-Praha 1 restaurant.",
+  "description": "Italian restaurant in Prague; open Mon–Sun 09:00–23:00.",
   "state": "Prague",
   "photo_file": "photos/prague/ristorante-pizzeria-giovanni-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "MOON Chinese Restaurant",
@@ -21466,14 +22132,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=MOON+Chinese+Restaurant&query_place_id=ChIJF2h--8GUC0cRfcUn06NKKYk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Chinese in Praha-Praha 1 restaurant.",
+  "description": "Chinese restaurant in Prague; open Mon–Sun 11:00–22:00.",
   "state": "Prague",
   "photo_file": "photos/prague/moon-chinese-restaurant-praha-praha-1.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "CHIAKI RESTAURANT",
@@ -21489,14 +22242,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=CHIAKI+RESTAURANT&query_place_id=ChIJh0-BhxeVC0cRkqCEmjYdqu8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Japanese in Praha-Praha 2 restaurant.",
+  "description": "Sushi restaurant in Prague; open Mon–Fri 11:00–22:00; open Sat/Sun 12:00–22:00.",
   "state": "Prague",
   "photo_file": "photos/prague/chiaki-restaurant-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Johnny Pizza Bistro (Takeaway)",
@@ -21512,14 +22352,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Johnny+Pizza+Bistro+%28Takeaway%29&query_place_id=ChIJkXVjAomUC0cRLdBbGts9vP0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza in Praha-Praha 2 restaurant.",
+  "description": "Pizza Takeout in Prague; open Mon–Sun 11:00–00:00.",
   "state": "Prague",
   "photo_file": "photos/prague/johnny-pizza-bistro-takeaway-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "GRØN Bistro",
@@ -21527,7 +22454,7 @@
   "country": "Czechia",
   "area": "Praha-Praha 2",
   "kind": "eat",
-  "category": "Restaurant",
+  "category": "Cafe",
   "rating": 4.8,
   "review_count": 1255,
   "veg": "",
@@ -21535,14 +22462,89 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=GR%C3%98N+Bistro&query_place_id=ChIJue94YgCVC0cR5P0nIyjD1YU",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch in Praha-Praha 2 restaurant.",
+  "description": "Bistro in Prague; open Mon–Wed 08:00–21:00; open Thu 08:00–16:00; open Sat/Sun 09:00–21:00.",
   "state": "Prague",
   "photo_file": "photos/prague/gr-n-bistro-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ]
+  }
  },
  {
   "name": "LA VIE",
@@ -21558,12 +22560,65 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [],
+   "mon": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=LA+VIE&query_place_id=ChIJ3V4V1pGUC0cR4-xKL0jiyE0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha-Praha 2.",
-  "state": "Prague"
+  "description": "Restaurant in Prague; open Mon/Tue, Sat 17:00–22:00; open Wed 11:30–22:00; closed Sun.",
+  "state": "Prague",
+  "hours_week": {
+   "sun": [],
+   "mon": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Bílá kráva - steaky a francouzská venkovská kuchyně",
@@ -21579,14 +22634,69 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [],
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sat": []
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=B%C3%ADl%C3%A1+kr%C3%A1va+-+steaky+a+francouzsk%C3%A1+venkovsk%C3%A1+kuchyn%C4%9B&query_place_id=ChIJVzWfd46UC0cRuyD0gGE94yM",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha-Praha 2.",
+  "description": "Steak house in Prague; open Mon–Thu 11:30–22:30; closed Sat/Sun.",
   "state": "Prague",
   "photo_file": "photos/prague/b-l-kr-va-steaky-a-francouzsk-venkovsk-kuchyn-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [],
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sat": []
+  }
  },
  {
   "name": "VEGANLAND",
@@ -21602,14 +22712,57 @@
   "veg_flag": "pure_veg",
   "veg_source": "listing veg tag",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [],
+   "mon": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "sat": []
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=VEGANLAND&query_place_id=ChIJd0YsbfSUC0cRVZkpdr7ioLw",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Vegetarian in Praha-Praha 2 restaurant.",
+  "description": "Vegan restaurant in Prague; open Mon–Wed 10:30–20:30; closed Sat/Sun.",
   "state": "Prague",
   "photo_file": "photos/prague/veganland-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [],
+   "mon": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "sat": []
+  }
  },
  {
   "name": "San Carlo Dittrichova",
@@ -21625,14 +22778,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=San+Carlo+Dittrichova&query_place_id=ChIJM7v1tPaUC0cRkMeTXk_nbmA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Praha-Praha 2.",
+  "description": "Pizza restaurant in Prague; open Mon–Fri 11:30–22:30; open Sat/Sun 12:00–22:30.",
   "state": "Prague",
   "photo_file": "photos/prague/san-carlo-dittrichova-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Gran Fierro",
@@ -21648,14 +22888,89 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Gran+Fierro&query_place_id=ChIJNaV-1vGUC0cRl-Dh8r8vmd4",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha-Praha 2.",
+  "description": "Restaurant in Prague; open Mon–Wed 11:30–00:00; open Thu 16:30–00:00; open Sat/Sun 12:00–00:00.",
   "state": "Prague",
   "photo_file": "photos/prague/gran-fierro-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "16:30",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Coffee Factory",
@@ -21671,14 +22986,125 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Coffee+Factory&query_place_id=ChIJtRHx_ouUC0cRVjNQqvL0frA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch in Praha-Praha 2 restaurant.",
+  "description": "Breakfast restaurant in Prague; open Mon–Thu 08:00–16:00; open Fri–Sun 08:00–16:00 and 18:00–22:00.",
   "state": "Prague",
   "photo_file": "photos/prague/coffee-factory-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "The Tavern, Burgers, Cocktails & Brunch",
@@ -21694,14 +23120,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=The+Tavern%2C+Burgers%2C+Cocktails+%26+Brunch&query_place_id=ChIJIahrW5qUC0cRV6_XCwk_kwU",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Burgers in Praha-Praha 2 restaurant.",
+  "description": "Hamburger restaurant in Prague; open Mon–Sun 11:30–22:00.",
   "state": "Prague",
   "photo_file": "photos/prague/the-tavern-burgers-cocktails-brunch-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "La Bohème Café Specialty Coffee Roastery",
@@ -21717,12 +23230,100 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=La+Boh%C3%A8me+Caf%C3%A9+Specialty+Coffee+Roastery&query_place_id=ChIJkVxe0JuRC0cRAN012RgIZsg",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Praha-Praha 2.",
-  "state": "Prague"
+  "description": "Coffee shop in Prague; open Mon–Wed, Sat/Sun 08:30–20:00; open Thu 08:30–18:00; open Fri 10:00–20:00.",
+  "state": "Prague",
+  "hours_week": {
+   "sun": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "20:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/la-boheme-cafe-specialty-coffee-roastery.jpg"
  },
  {
   "name": "Lal Qila The Indian Restaurant in Prague",
@@ -21738,14 +23339,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Lal+Qila+The+Indian+Restaurant+in+Prague&query_place_id=ChIJAxed1Y-UC0cRxR2Vi55TDSw",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian in Praha-Praha 2 restaurant.",
+  "description": "Indian restaurant in Prague; open Mon–Sun 11:00–22:50.",
   "state": "Prague",
   "photo_file": "photos/prague/lal-qila-the-indian-restaurant-in-prague-praha-praha-2.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:50"
+    ]
+   ]
+  }
  },
  {
   "name": "Sumi Garden Slavíkova",
