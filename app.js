@@ -3598,9 +3598,9 @@ async function renderCity(slug, tab, area) {
           }
         }
         if (state.stripSync) state.stripSync();
-        attachRowArrows(list);
-      guardRow(list);
-        guardRow(list);
+        attachRowArrows(document.getElementById('view') || list);
+      guardRow(document.getElementById('view') || list);
+        guardRow(document.getElementById('view') || list);
         return;
       }
       while (si < slots.length && budget > 0) {
@@ -3615,7 +3615,7 @@ async function renderCity(slug, tab, area) {
         else break;
       }
       if (state.stripSync) state.stripSync();
-      attachRowArrows(list);
+      attachRowArrows(document.getElementById('view') || list);
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
