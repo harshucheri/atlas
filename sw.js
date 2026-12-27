@@ -2,8 +2,8 @@ const VERSION = 'gp-v159';
 const SHELL = [
   './',
   './index.html',
-  './styles.v157.css',
-  './app.v158.js',
+  './styles.v158.css',
+  './app.v160.js',
   './manifest.webmanifest',
   './favicon.svg',
   './icon-192.png',

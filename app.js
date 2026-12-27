@@ -103,6 +103,8 @@ const state = {
   current: null,
   lastTab: null,
   repaint: null,
+  /* The order he chose. Recommended is the page as it was. */
+  sort: 'rec',
   /* The area the reader picked on a city page, and the city it belongs to, so
      the choice survives a tab change and does not follow them to another city. */
   areaPick: null,
@@ -888,6 +890,20 @@ const KIND_ALIAS = {
   stay: 'hotel', stays: 'hotel', accommodation: 'hotel'
 };
 
+/* "about ₹1,200 for two" is a sentence, not a number. Read once here, at
+   load, rather than on every sort. A row with no figure is not a row with a
+   price of zero: it comes back null and sorts to the end. "Free" is a price,
+   and it is nought. */
+function priceNumber(v) {
+  const s = txt(v).trim();
+  if (!s) return null;
+  if (/^free\b/i.test(s)) return 0;
+  const m = s.match(/(\d[\d,]*(?:\.\d+)?)/);
+  if (!m) return null;
+  const n = parseFloat(m[1].replace(/,/g, ''));
+  return isFinite(n) ? n : null;
+}
+
 function normalizeRow(r) {
   if (!r || typeof r !== 'object') return r;
   if (r.review_count == null && r.count != null) r.review_count = r.count;
@@ -899,6 +915,12 @@ function normalizeRow(r) {
     const k = String(r.kind).trim().toLowerCase();
     if (KIND_ALIAS[k]) r.kind = KIND_ALIAS[k];
   }
+  /* A rating above five comes from a ten-point source, so it is halved to sit
+     on the same scale as the rest instead of beating a five-point 4.6 by
+     accident. A row with no rating comes back null. */
+  r.priceNum = priceNumber(r.price_note);
+  const rt = Number(r.rating);
+  r.ratingNum = isFinite(rt) && rt > 0 ? (rt > 5 ? rt / 2 : rt) : null;
   return r;
 }
 
@@ -1041,7 +1063,7 @@ function groupRows(entry, rows, opts) {
      The unrated sights lead their tab under one heading, with no number
      printed. Nothing is invented to fill the gap. */
   let landmarks = [];
-  if (!opts.area && rows.length > 1 && rows.every(r => canonKind(r.kind) === 'sight')) {
+  if (!opts.order && !opts.area && rows.length > 1 && rows.every(r => canonKind(r.kind) === 'sight')) {
     const un = rows.filter(r => r.rating == null);
     if (un.length >= 2) landmarks = un;
   }
@@ -1078,7 +1100,9 @@ function groupRows(entry, rows, opts) {
      the list under no heading at all. */
   const groups = [];
   for (const [name, list] of map) {
-    sortRows(list);
+    /* An order he asked for replaces the house order inside every group, so a
+       neighbourhood's strip is sorted like the rest of the page. */
+    if (opts.order) opts.order(list); else sortRows(list);
     const score = list.slice(0, 3).reduce((s, r) => s + strength(r), 0);
     const reviews = list.reduce((s, r) => s + (r.review_count || 0), 0);
     groups.push({ name, list, score, reviews });
@@ -1451,6 +1475,22 @@ document.addEventListener('click', (e) => {
   e.preventDefault();
   history.back();
 }, true);
+
+/* Sorted for a reader, not for a machine: a row with no price, or no rating,
+   goes to the end whichever way the order runs. Ties keep the order they came
+   in, so nothing shuffles for no reason. */
+function orderRows(list, key) {
+  const get = key === 'price' ? (r => r.priceNum) : (r => r.ratingNum);
+  const has = v => typeof v === 'number' && isFinite(v);
+  list.sort((a, b) => {
+    const x = get(a), y = get(b);
+    if (!has(x) && !has(y)) return 0;
+    if (!has(x)) return 1;
+    if (!has(y)) return -1;
+    return key === 'price' ? x - y : y - x;
+  });
+  return list;
+}
 
 /* ---------- shared pieces ---------- */
 
@@ -3293,6 +3333,20 @@ async function renderCity(slug, tab, area) {
         if (f.serves.has(key)) f.serves.delete(key); else f.serves.add(key);
       }));
     }
+    /* One chip that steps through the orders, so it reads as the same kind of
+       thing as the chips beside it rather than a menu in disguise. The label
+       says the order in force, the way Open now says its state. */
+    const SORT_LABEL = { rec: 'Recommended', price: 'Price: low', rating: 'Rating: high' };
+    const sortChip = h('button', {
+      class: 'togchip sortchip', type: 'button',
+      'aria-pressed': String(state.sort !== 'rec'),
+      'aria-label': 'Order: ' + SORT_LABEL[state.sort] + '. Tap to change it.',
+      onclick: () => {
+        state.sort = state.sort === 'rec' ? 'price' : (state.sort === 'price' ? 'rating' : 'rec');
+        paint();
+      }
+    }, SORT_LABEL[state.sort]);
+    toggles.append(sortChip);
   }
 
   function paint() {
@@ -3358,7 +3412,11 @@ async function renderCity(slug, tab, area) {
     const sb = document.querySelector('.stickybar');
     if (sb) document.documentElement.style.setProperty('--sbh', sb.offsetHeight + 'px');
     const picked = state.areaPick ? (byArea.get(state.areaPick) || []) : shown;
-    const groups = groupRows(entry, picked, { area: !!area, flat: !byAreaView });
+    const groups = groupRows(entry, picked, {
+      area: !!area, flat: !byAreaView,
+      /* Recommended is the page exactly as it was; the other two are his. */
+      order: state.sort === 'rec' ? null : (l => orderRows(l, state.sort))
+    });
     const single = groups.length === 1;
     /* The cards arrive in chunks as the reader scrolls. A tab can hold three
        hundred places, and building every card at once means every photograph
