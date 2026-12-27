@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-27",
  "cities": 143,
- "rows": 1331,
+ "rows": 1328,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -1154,13 +1154,14 @@
   },
   {
    "city": "Paris",
-   "state": "Île-de-France",
+   "state": "",
    "country": "France",
    "file": "paris.json",
-   "rows": 21,
+   "rows": 18,
    "kind": "hotel",
-   "areas": 13,
-   "depth": "full"
+   "areas": 16,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Patras",
