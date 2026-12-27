@@ -61,7 +61,7 @@ function cityKinds(all) {
 const state = {
   entries: [],
   countries: [],
-  browseCountry: '',
+  browseCountry: null,
   browseMore: false,
   index: null,
   rows: new Map(),
@@ -1991,7 +1991,7 @@ function paintBrowse(browse) {
   const leadSet = new Set(lead.map(g => g.country));
   const rest = groups.filter(g => !leadSet.has(g.country));
   const all = lead.concat(rest);
-  if (!byName.has(state.browseCountry)) state.browseCountry = byName.has('India') ? 'India' : all[0].country;
+  if (state.browseCountry == null) state.browseCountry = byName.has('India') ? 'India' : all[0].country;
 
   const rail = h('div', { class: 'arearail countryrail', role: 'tablist', 'aria-label': 'Country' });
   const moreBtn = h('button', { class: 'areachip countrychip more', type: 'button' }, '');
@@ -2009,7 +2009,12 @@ function paintBrowse(browse) {
       rail.append(h('button', {
         class: 'areachip countrychip', type: 'button', role: 'tab',
         'aria-selected': String(g.country === state.browseCountry),
-        onclick: () => { state.browseCountry = g.country; drawRail(); renderCountry(); }
+        /* The same toggle the area chips have: a second tap on the chosen
+           country puts the whole guide back. */
+        onclick: () => {
+          state.browseCountry = g.country === state.browseCountry ? '' : g.country;
+          drawRail(); renderCountry();
+        }
       }, h('span', null, COUNTRY_SHORT[g.country] || g.country),
          h('span', { class: 'areachip-n' }, num(g.cities.length))));
     }
@@ -2028,27 +2033,42 @@ function paintBrowse(browse) {
     if (io) { io.disconnect(); io = null; }
     listWrap.innerHTML = '';
     const g = byName.get(state.browseCountry);
-    if (!g) return;
-    listWrap.append(h('h2', { class: 'countryhead' }, g.country));
+    /* No country chosen is a state of its own: the whole guide, every country
+       under its own heading. The chips are how a reader narrows it and the same
+       chips are how they get back out. */
+    const flat = [];
+    if (g) { for (const c of g.cities) flat.push({ g, c }); }
+    else { for (const grp of all) for (const c of grp.cities) flat.push({ g: grp, c }); }
+    if (!flat.length) return;
     const grid = h('div', { class: 'citygrid' });
     const sentinel = h('div', { class: 'sentinel' });
     listWrap.append(grid, sentinel);
     let i = 0;
+    let head = null;
     const addChunk = () => {
-      const end = Math.min(i + 24, g.cities.length);
-      for (; i < end; i++) grid.append(cityCard(g.cities[i]));
-      if (i >= g.cities.length) {
+      const end = Math.min(i + 24, flat.length);
+      for (; i < end; i++) {
+        const it = flat[i];
+        if (it.g !== head) {
+          head = it.g;
+          const hd = h('h2', { class: 'countryhead' }, it.g.country);
+          hd.style.gridColumn = '1 / -1';
+          grid.append(hd);
+        }
+        grid.append(cityCard(it.c));
+      }
+      if (i >= flat.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
       }
     };
     state.growBrowse = addChunk;
     addChunk();
-    if (i < g.cities.length && 'IntersectionObserver' in window) {
+    if (i < flat.length && 'IntersectionObserver' in window) {
       io = new IntersectionObserver(es => { if (es[0].isIntersecting) addChunk(); }, { rootMargin: '900px' });
       io.observe(sentinel);
     } else {
-      while (i < g.cities.length) addChunk();
+      while (i < flat.length) addChunk();
     }
   };
 
@@ -3080,9 +3100,13 @@ async function renderCity(slug, tab, area) {
   function drawPicker(items, total) {
     const keep = picker.scrollLeft;
     picker.innerHTML = '';
+    /* A second tap on the chosen chip clears it, the same state as All areas:
+       the way out of a filter is the thing that put it there. Clearing drops
+       ?a= from the URL too, so back and forward cannot land on an area the
+       reader has already left and a copied link carries no stale filter. */
     const pick = (name, n, on) => h('button', {
       class: 'pickchip', type: 'button', 'aria-pressed': String(on),
-      onclick: () => setAreaPick(name === 'All areas' ? null : name)
+      onclick: () => setAreaPick(on || name === 'All areas' ? null : name)
     }, name, h('span', { class: 'pickchip-n' }, num(n)));
     picker.append(pick('All areas', total, !state.areaPick));
     for (const [name, list] of items) picker.append(pick(name, list.length, state.areaPick === name));

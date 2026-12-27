@@ -1374,6 +1374,9 @@ img, svg, video, canvas { max-width: 100%; }
   .stripnav.next { right: 14px; }
   .stripnav .ic { width: 18px; height: 18px; }
   .stripnav:hover:not(:disabled) { background: rgba(12,10,8,.62); }
-  .stripnav:disabled { opacity: .26; cursor: default; }
+  /* Disabled, not gone: the circle keeps its shape so the reader can see the
+     strip has an end, and only the arrow goes faint. */
+  .stripnav:disabled { cursor: default; background: rgba(12,10,8,.24); border-color: rgba(255,255,255,.22); }
+  .stripnav:disabled .ic { opacity: .35; }
   .stripnav:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 }
