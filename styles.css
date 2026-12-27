@@ -1937,3 +1937,15 @@ img.no-upscale { object-fit: none; object-position: center; }
   margin-top: 10px; font-size: 10.5px; letter-spacing: .02em;
   color: rgba(255,255,255,.72);
 }
+
+/* 9 · the wordmark in the top bar needs a width of its own. An SVG with a viewBox
+   and width:auto inside an inline-flex anchor resolves to nothing, which is why
+   the mark vanished and the pills slid to the left edge. */
+.brand .brand-mark { width: 81px; height: 19px; display: block; }
+
+/* 10 · the area chips row keeps its own padding and gets a right gutter for the
+   handle, so no chip is ever covered by a button. */
+.areapick { padding-right: 40px; }
+.stripbtn.inbar { position: absolute; z-index: 6; }
+.stripbtn.inbar.prev { left: 0; }
+.stripbtn.inbar.next { right: 0; }

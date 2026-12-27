@@ -1567,6 +1567,36 @@ function attachRowArrows(root) {
   }
 }
 
+/* The area chips row sits in the sticky bar, and re-parenting it there is what
+   took the tabs and the chips off the page twice. So its handles are added
+   beside it, not around it: two buttons appended to the bar and positioned over
+   the row's own padding. The row itself is never moved. */
+function chipsArrows(row) {
+  if (!row || row.dataset.arrows === '1') return;
+  const bar = row.parentElement;
+  if (!bar) return;
+  row.dataset.arrows = '1';
+  const prev = h('button', { class: 'stripbtn inbar prev', type: 'button', 'aria-label': 'Earlier areas' }, icon('back'));
+  const next = h('button', { class: 'stripbtn inbar next', type: 'button', 'aria-label': 'More areas' }, icon('go'));
+  const place = () => {
+    try {
+      const rb = row.getBoundingClientRect(), bb = bar.getBoundingClientRect();
+      const top = rb.top - bb.top + rb.height / 2 - 15;
+      prev.style.top = next.style.top = Math.max(0, Math.round(top)) + 'px';
+      const room = row.scrollWidth - row.clientWidth;
+      prev.hidden = row.scrollLeft <= 2;
+      next.hidden = room <= 2 || row.scrollLeft >= room - 2;
+    } catch (e) { /* a bar that is not laid out yet simply waits for the next pass */ }
+  };
+  const step = dir => () => row.scrollBy({ left: dir * Math.max(220, row.clientWidth * 0.7), behavior: 'smooth' });
+  prev.addEventListener('click', step(-1));
+  next.addEventListener('click', step(1));
+  row.addEventListener('scroll', place, { passive: true });
+  window.addEventListener('resize', place);
+  bar.append(prev, next);
+  requestAnimationFrame(place);
+}
+
 /* ---------- shared pieces ---------- */
 
 function ratingBadge(row) {
@@ -3620,6 +3650,7 @@ async function renderCity(slug, tab, area) {
         }
         if (state.stripSync) state.stripSync();
         attachRowArrows(list);
+      try { chipsArrows(document.querySelector('.areapick')); } catch (e) { /* the row keeps scrolling by hand */ }
       guardRow(list);
         guardRow(list);
         return;
