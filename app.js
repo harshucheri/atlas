@@ -1002,14 +1002,16 @@ async function hotelsViaIndex(slug, entry) {
 }
 
 /* Booking writes the same city three ways - "New York", "NewYork", "New York
-   City" - and an exact slug comparison drops rows for it. One slug being a
-   prefix of the other is the same city; anything shorter than four letters is
-   not enough to judge on. */
+   City" - and an exact slug comparison drops rows for it. Fold both sides the
+   same way, drop a trailing "City", then require equality. A prefix rule would
+   be wrong here: San Jose is a prefix of San Jose del Cabo. */
+function cityKey(s) {
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '').replace(/city$/, '');
+}
 function sameCity(a, b) {
-  if (!a || !b) return false;
-  if (a === b) return true;
-  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
-  return short.length >= 4 && long.indexOf(short) === 0;
+  const x = cityKey(a), y = cityKey(b);
+  return !!x && x === y;
 }
 
 async function resolveHotels(slug, entry) {
