@@ -1920,3 +1920,12 @@ body:not([data-screen="home"]) .topbar {
 
 /* 6 · a small source is cropped, never stretched. Marked by guardUpscale(). */
 img.no-upscale { object-fit: none; object-position: center; }
+
+/* 7 · the handles are on screen whenever there is somewhere to go.
+   Nothing in this stylesheet may hide one: no opacity trick, no hover reveal,
+   no inherited visibility. The only thing that hides a handle is its own
+   [hidden] attribute, set when that end has nothing more to show. */
+.stripbtn, .stripbtn.prev, .stripbtn.next {
+  opacity: 1; visibility: visible; display: grid; pointer-events: auto;
+}
+.stripbtn[hidden] { display: none; opacity: 0; }

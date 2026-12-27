@@ -3577,7 +3577,14 @@ async function renderCity(slug, tab, area) {
        drew its heading and nothing under it. Each section now fills its own
        strip first - three cards, more than a phone shows - and only then does
        the rest of the budget top the sections up in turn. */
-    const FIRST_FILL = 3;
+    /* A strip is filled with a screen's worth before it waits for a scroll.
+       Three cards filled a phone and left two thirds of a 1,425px row empty,
+       which read as three places in a section of six. The number comes from the
+       width of the strip and the width of a card, so a phone still gets three
+       and a desktop gets the six or seven it can show. */
+    const stripWidth = list.clientWidth || window.innerWidth || 390;
+    const cardWidth = stripWidth >= 900 ? Math.round(stripWidth * 0.22) : Math.round(stripWidth * 0.62);
+    const FIRST_FILL = Math.max(3, Math.ceil(stripWidth / Math.max(120, cardWidth)) + 1);
     const addChunk = () => {
       let budget = 24;
       if (byAreaView) {
