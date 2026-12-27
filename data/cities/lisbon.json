@@ -4183,7 +4183,17 @@
   "price_note": "",
   "hours": "Open 24 hours",
   "link": "https://www.google.com/maps/search/?api=1&query=Miradouro+de+S%C3%A3o+Pedro+de+Alc%C3%A2ntara&query_place_id=ChIJYQgAN4AzGQ0RoeNtM3J56xs",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Miradouro de São Pedro de Alcântara - Lisboa - Portugal (9233169264).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Miradouro_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_-_Lisboa_-_Portugal_(9233169264).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Miradouro_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_-_Lisboa_-_Portugal_%289233169264%29.jpg/960px-Miradouro_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_-_Lisboa_-_Portugal_%289233169264%29.jpg",
+   "original_width": 3609,
+   "original_height": 5415,
+   "match": "gps",
+   "gps_km": 1.14,
+   "city_in_metadata": false,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
   "state": "Lisbon",
@@ -4230,6 +4240,14 @@
      "24:00"
     ]
    ]
+  },
+  "city_file": "data/cities/lisbon.json",
+  "set": {
+   "photo_file": "photos/lisbon/miradouro-de-s-o-pedro-de-alc-ntara.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 2.0)",
+   "credit": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+   "image_license": "CC BY-SA 2.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Miradouro_de_S%C3%A3o_Pedro_de_Alc%C3%A2ntara_-_Lisboa_-_Portugal_(9233169264).jpg"
   }
  },
  {
@@ -4936,7 +4954,17 @@
   "price_note": "",
   "hours": "Mon closed; Tue 10am-5pm; Wed 10am-5pm; Thu 10am-5pm; Fri 10am-5pm; Sat 10am-5pm; Sun 10am-5pm",
   "link": "https://www.google.com/maps/search/?api=1&query=National+Pantheon&query_place_id=ChIJfZ_qo4ozGQ0RN07tPE-K274",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Pipe organ - National Pantheon - Lisbon - Portugal - 04.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Pipe_organ_-_National_Pantheon_-_Lisbon_-_Portugal_-_04.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pipe_organ_-_National_Pantheon_-_Lisbon_-_Portugal_-_04.jpg/960px-Pipe_organ_-_National_Pantheon_-_Lisbon_-_Portugal_-_04.jpg",
+   "original_width": 2570,
+   "original_height": 4000,
+   "match": "gps",
+   "gps_km": 2.34,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in Lisboa.",
   "state": "Lisbon",
@@ -4978,6 +5006,14 @@
      "17:00"
     ]
    ]
+  },
+  "city_file": "data/cities/lisbon.json",
+  "set": {
+   "photo_file": "photos/lisbon/national-pantheon.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "NorbertNagel",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Pipe_organ_-_National_Pantheon_-_Lisbon_-_Portugal_-_04.jpg"
   }
  },
  {

@@ -5058,7 +5058,17 @@
   "price_note": "",
   "hours": "Open 24 hours",
   "link": "https://www.google.com/maps/place/Fontana+Angelica/data=!4m7!3m6!1s0x47886d6d11d315b9:0x5210781ab302ae8c!8m2!3d45.0697177!4d7.6776935!16s%2Fg%2F11h2qtg8kw!19sChIJuRXTEW1tiEcRjK4Csxp4EFI",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Torino - Fontana Angelica.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Torino_-_Fontana_Angelica.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Torino_-_Fontana_Angelica.jpg/960px-Torino_-_Fontana_Angelica.jpg",
+   "original_width": 6708,
+   "original_height": 4476,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Fountain with four statues in Piazza Solferino.",
   "state": "Piedmont",
@@ -5106,6 +5116,14 @@
      "24:00"
     ]
    ]
+  },
+  "city_file": "data/cities/turin.json",
+  "set": {
+   "photo_file": "photos/turin/fontana-angelica-centro.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Benjamin Smith",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Torino_-_Fontana_Angelica.jpg"
   }
  },
  {
@@ -8131,7 +8149,17 @@
   "price_note": "",
   "hours": "Open 24 hours",
   "link": "https://www.google.com/maps/place/Fiume+Po+Torino/data=!4m7!3m6!1s0x4788734a05f48a2b:0x32f4f10c3deda69!8m2!3d45.0641841!4d7.7004963!16s%2Fg%2F11k0vy5180!19sChIJK4r0BUpziEcRadrewxBPLwM",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Fiume Po - Torino 06-2011 - panoramio.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Fiume_Po_-_Torino_06-2011_-_panoramio.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fiume_Po_-_Torino_06-2011_-_panoramio.jpg/960px-Fiume_Po_-_Torino_06-2011_-_panoramio.jpg",
+   "original_width": 1280,
+   "original_height": 853,
+   "match": "gps",
+   "gps_km": 0.19,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "The Po through Turin, with the Murazzi embankment and riverside paths.",
   "state": "Piedmont",
@@ -8178,6 +8206,14 @@
      "24:00"
     ]
    ]
+  },
+  "city_file": "data/cities/turin.json",
+  "set": {
+   "photo_file": "photos/turin/fiume-po-torino-vanchiglia.webp",
+   "photo_source": "Wikimedia Commons (CC BY 3.0)",
+   "credit": "adirricor",
+   "image_license": "CC BY 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Fiume_Po_-_Torino_06-2011_-_panoramio.jpg"
   }
  },
  {

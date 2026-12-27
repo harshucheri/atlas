@@ -708,10 +708,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Trundle+Manor&query_place_id=ChIJ2ezzo2TuNIgRgfzfxw1FjZE",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Trundle Manor Parlor.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Trundle_Manor_Parlor.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Trundle_Manor_Parlor.jpg/960px-Trundle_Manor_Parlor.jpg",
+   "original_width": 5004,
+   "original_height": 3753,
+   "match": "city",
+   "gps_km": 9.96,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/pittsburgh.json",
+  "set": {
+   "photo_file": "photos/pittsburgh/trundle-manor.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Popscreenshot",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Trundle_Manor_Parlor.jpg"
+  }
  },
  {
   "name": "Point State Park",
@@ -991,9 +1009,27 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Pittsburgh+Botanic+Garden&query_place_id=ChIJuXiabp5ZNIgR6lS1H-L-v40",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Pittsburgh Botanic Garden.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Botanic_Garden.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pittsburgh_Botanic_Garden.jpg/960px-Pittsburgh_Botanic_Garden.jpg",
+   "original_width": 6000,
+   "original_height": 4000,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in Oakdale.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/pittsburgh.json",
+  "set": {
+   "photo_file": "photos/pittsburgh/pittsburgh-botanic-garden-oakdale.webp",
+   "photo_source": "Wikimedia Commons (CC BY 2.0)",
+   "credit": "Nick Amoscato",
+   "image_license": "CC BY 2.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Botanic_Garden.jpg"
+  }
  }
 ]

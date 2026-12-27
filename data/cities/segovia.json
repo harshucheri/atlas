@@ -792,10 +792,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Catedral+de+Segovia&query_place_id=ChIJWTuwrsY-QQ0RB4jqJkSxspo",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Catedral de Segovia.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Segovia.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Catedral_de_Segovia.jpg/960px-Catedral_de_Segovia.jpg",
+   "original_width": 1181,
+   "original_height": 934,
+   "match": "gps",
+   "gps_km": 0.58,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Church.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/segovia.json",
+  "set": {
+   "photo_file": "photos/segovia/catedral-de-segovia.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "Óscar Ibáñez Fernández",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Segovia.jpg"
+  }
  },
  {
   "name": "Paseo Don Juan II Defensive Wall",

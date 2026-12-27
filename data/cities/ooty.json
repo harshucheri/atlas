@@ -412,12 +412,30 @@
   "price_note": "Ticketed (price not stated)",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Tea+Park&query_place_id=ChIJ3UYyawe-qDsREv2NqvdyHdg",
-  "source": "beauty index",
+  "source": {
+   "commons_title": "File:Tea park.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Tea_park.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tea_park.jpg/960px-Tea_park.jpg",
+   "original_width": 2016,
+   "original_height": 4592,
+   "match": "city",
+   "gps_km": 4.54,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-25",
   "veg_flag": "",
   "veg_level": "",
   "description": "Monument in Ooty, Ticketed (price not stated).",
-  "state": "Tamil Nadu"
+  "state": "Tamil Nadu",
+  "city_file": "data/cities/ooty.json",
+  "set": {
+   "photo_file": "photos/ooty/tea-park.webp",
+   "photo_source": "Wikimedia Commons (CC BY 4.0)",
+   "credit": "Immanuvel Arokiyadass",
+   "image_license": "CC BY 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Tea_park.jpg"
+  }
  },
  {
   "name": "Pine Forest (Ooty) - Nilgiris",

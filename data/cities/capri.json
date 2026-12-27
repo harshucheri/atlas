@@ -981,12 +981,30 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Phoenician+Steps/data=!4m7!3m6!1s0x133b79d7f4319b59:0xb01ccfe65634985a!8m2!3d40.5564486!4d14.2281751!16s%2Fm%2F06w6jnp!19sChIJWZsx9Nd5OxMRWpg0VubPHLA",
-  "source": "gmaps_place",
+  "source": {
+   "commons_title": "File:Phoenician steps.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Phoenician_steps.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Phoenician_steps.jpg/960px-Phoenician_steps.jpg",
+   "original_width": 2736,
+   "original_height": 3648,
+   "match": "gps",
+   "gps_km": 0.14,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Tourist attraction.",
   "state": "",
   "lat": 40.5564486,
-  "lng": 14.2281751
+  "lng": 14.2281751,
+  "city_file": "data/cities/capri.json",
+  "set": {
+   "photo_file": "photos/capri/phoenician-steps.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Ymblanter",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Phoenician_steps.jpg"
+  }
  },
  {
   "name": "Grotta Bianca",
@@ -1004,12 +1022,30 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Grotta+Bianca/data=!4m7!3m6!1s0x133b782064cbbd6f:0xffacdf8870337891!8m2!3d40.5529506!4d14.261051!16s%2Fm%2F0k3nh9j!19sChIJb73LZCB4OxMRkXgzcIjfrP8",
-  "source": "gmaps_place",
+  "source": {
+   "commons_title": "File:Capri (Italien) 11; Grotta Bianca.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Capri_(Italien)_11;_Grotta_Bianca.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Capri_%28Italien%29_11%3B_Grotta_Bianca.jpg/960px-Capri_%28Italien%29_11%3B_Grotta_Bianca.jpg",
+   "original_width": 5184,
+   "original_height": 3456,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Tourist attraction.",
   "state": "",
   "lat": 40.5529506,
-  "lng": 14.261051
+  "lng": 14.261051,
+  "city_file": "data/cities/capri.json",
+  "set": {
+   "photo_file": "photos/capri/grotta-bianca.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "Colling-architektur",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Capri_(Italien)_11;_Grotta_Bianca.jpg"
+  }
  },
  {
   "name": "Capri",

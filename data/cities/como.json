@@ -820,12 +820,30 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Museo+Archeologico+Giovio/data=!4m7!3m6!1s0x47868ea7569dd537:0xc0be74d6db94e0d8!8m2!3d45.8086754!4d9.0861798!16s%2Fg%2F122kcb7m!19sChIJN9WdVqeOhkcR2OCU29Z0vsA",
-  "source": "gmaps_place",
+  "source": {
+   "commons_title": "File:Cervi alla fonte, Museo Archeologico Giovio, Como 24.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Cervi_alla_fonte,_Museo_Archeologico_Giovio,_Como_24.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cervi_alla_fonte%2C_Museo_Archeologico_Giovio%2C_Como_24.jpg/960px-Cervi_alla_fonte%2C_Museo_Archeologico_Giovio%2C_Como_24.jpg",
+   "original_width": 4608,
+   "original_height": 3456,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Tourist attraction.",
   "state": "",
   "lat": 45.8086754,
-  "lng": 9.0861798
+  "lng": 9.0861798,
+  "city_file": "data/cities/como.json",
+  "set": {
+   "photo_file": "photos/como/museo-archeologico-giovio.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Carlo Dell'Orto",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Cervi_alla_fonte,_Museo_Archeologico_Giovio,_Como_24.jpg"
+  }
  },
  {
   "name": "Balcone d'Italia",
@@ -1188,12 +1206,30 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Isola+Comacina/data=!4m7!3m6!1s0x478423720eaaaaab:0xdd9e164303725ab8!8m2!3d45.9646883!4d9.1764482!16s%2Fg%2F1td0xb8t!19sChIJq6qqDnIjhEcRuFpyA0MWnt0",
-  "source": "gmaps_place",
+  "source": {
+   "commons_title": "File:Isola Comacina view2.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Isola_Comacina_view2.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Isola_Comacina_view2.jpg/960px-Isola_Comacina_view2.jpg",
+   "original_width": 2448,
+   "original_height": 3264,
+   "match": "gps",
+   "gps_km": 0.01,
+   "city_in_metadata": false,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
   "state": "",
   "lat": 45.9646883,
-  "lng": 9.1764482
+  "lng": 9.1764482,
+  "city_file": "data/cities/como.json",
+  "set": {
+   "photo_file": "photos/como/isola-comacina-borgo-vico.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "ChrisSampson87",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Isola_Comacina_view2.jpg"
+  }
  },
  {
   "name": "Busto di Pencio Slavejkov",

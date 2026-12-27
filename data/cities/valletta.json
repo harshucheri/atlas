@@ -587,10 +587,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Lower+Barrakka&query_place_id=ChIJEZzvZipFDhMR4AjAdMW3R8I",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Lower barrakka gardens-IMG 1645.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Lower_barrakka_gardens-IMG_1645.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lower_barrakka_gardens-IMG_1645.jpg/960px-Lower_barrakka_gardens-IMG_1645.jpg",
+   "original_width": 3793,
+   "original_height": 2529,
+   "match": "gps",
+   "gps_km": 0.37,
+   "city_in_metadata": false,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Park in Il-Belt Valletta.",
-  "state": "Valletta"
+  "state": "Valletta",
+  "city_file": "data/cities/valletta.json",
+  "set": {
+   "photo_file": "photos/valletta/lower-barrakka-il-belt-valletta.webp",
+   "photo_source": "Wikimedia Commons (CC BY 3.0)",
+   "credit": "C T Johansson",
+   "image_license": "CC BY 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Lower_barrakka_gardens-IMG_1645.jpg"
+  }
  },
  {
   "name": "Mysterium Fidei Museum St Catherine's Monastery and Secret Garden",
@@ -734,10 +752,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Palace+Armoury&query_place_id=ChIJ6QywkitFDhMRQKRtJ_8mmaY",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Hilt sword Palace Armoury Valletta.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Hilt_sword_Palace_Armoury_Valletta.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hilt_sword_Palace_Armoury_Valletta.jpg/960px-Hilt_sword_Palace_Armoury_Valletta.jpg",
+   "original_width": 4000,
+   "original_height": 2658,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in Il-Belt Valletta VLT.",
-  "state": "Valletta"
+  "state": "Valletta",
+  "city_file": "data/cities/valletta.json",
+  "set": {
+   "photo_file": "photos/valletta/palace-armoury-il-belt-valletta-vlt.webp",
+   "photo_source": "Wikimedia Commons (CC BY 2.5)",
+   "credit": "Marie-Lan Nguyen",
+   "image_license": "CC BY 2.5",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Hilt_sword_Palace_Armoury_Valletta.jpg"
+  }
  },
  {
   "name": "The Malta Experience",

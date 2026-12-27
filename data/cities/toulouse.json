@@ -419,10 +419,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Pont+Saint-Pierre&query_place_id=ChIJtZkJomW7rhIR3p7tw0x8w3I",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Pont-Saint-Pierre - Toulouse.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Pont-Saint-Pierre_-_Toulouse.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Pont-Saint-Pierre_-_Toulouse.jpg/960px-Pont-Saint-Pierre_-_Toulouse.jpg",
+   "original_width": 9890,
+   "original_height": 4892,
+   "match": "gps",
+   "gps_km": 0.64,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Attraction.",
-  "state": "Occitanie"
+  "state": "Occitanie",
+  "city_file": "data/cities/toulouse.json",
+  "set": {
+   "photo_file": "photos/toulouse/pont-saint-pierre.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Didier Descouens",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Pont-Saint-Pierre_-_Toulouse.jpg"
+  }
  },
  {
   "name": "Musée Saint-Raymond",
@@ -482,10 +500,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=L%27Envol+des+Pionniers&query_place_id=ChIJAQBAXEm8rhIRYC7OvM3PmbE",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Jardins de la Ligne, vue sur l'Envol des Pionniers (Toulouse).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jardins_de_la_Ligne,_vue_sur_l%27Envol_des_Pionniers_(Toulouse).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jardins_de_la_Ligne%2C_vue_sur_l%27Envol_des_Pionniers_%28Toulouse%29.jpg/960px-Jardins_de_la_Ligne%2C_vue_sur_l%27Envol_des_Pionniers_%28Toulouse%29.jpg",
+   "original_width": 4189,
+   "original_height": 2792,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Occitanie"
+  "state": "Occitanie",
+  "city_file": "data/cities/toulouse.json",
+  "set": {
+   "photo_file": "photos/toulouse/l-envol-des-pionniers.webp",
+   "photo_source": "Wikimedia Commons (CC0)",
+   "credit": "Abdoucondorcet",
+   "image_license": "CC0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Jardins_de_la_Ligne,_vue_sur_l%27Envol_des_Pionniers_(Toulouse).jpg"
+  }
  },
  {
   "name": "Musée départemental de la Résistance et de la Déportation",
