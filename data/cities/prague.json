@@ -5648,7 +5648,7 @@
   "country": "Czechia",
   "area": "Praha 1-Staré Město",
   "kind": "eat",
-  "category": "Restaurant",
+  "category": "Cafe",
   "rating": 4.8,
   "review_count": 2861,
   "veg": "",
@@ -5656,12 +5656,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Venue&query_place_id=ChIJLYXTn_-VC0cR3pVqK9Rm0b0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Bistro in Prague; open Mon–Wed, Sat/Sun 08:00–18:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/venue.jpg"
  },
  {
   "name": "Artisan Cafe & Bistrot",
@@ -5677,12 +5745,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Artisan+Cafe+%26+Bistrot&query_place_id=ChIJ9TkL7u6UC0cRkaZRwLZA1xM",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Cafe in Prague; open Mon–Wed, Sun 09:00–19:00; open Sat 09:00–20:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/artisan-cafe-bistrot.jpg"
  },
  {
   "name": "Ribs of Prague",
@@ -5698,12 +5834,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Ribs+of+Prague&query_place_id=ChIJZ4JX-VKVC0cREvoqN13UeB0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Restaurant in Prague; open Mon–Wed, Sun 11:30–23:30; open Sat 11:30–00:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/ribs-of-prague.jpg"
  },
  {
   "name": "Bond cafe",
@@ -5719,12 +5923,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "09:00",
+     "14:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "14:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Bond+cafe&query_place_id=ChIJbYFeyOuUC0cReIgYdblKWC4",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Coffee shop in Prague; open Mon–Wed 09:00–14:00; open Sat/Sun 09:00–14:30; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "09:00",
+     "14:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "14:30"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/bond-cafe.jpg"
  },
  {
   "name": "SASY Pizzeria Napoletana",
@@ -5740,12 +6012,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=SASY+Pizzeria+Napoletana&query_place_id=ChIJoXG2ph2VC0cRxBKiJ58Ivgw",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Pizza restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–22:30; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/sasy-pizzeria-napoletana.jpg"
  },
  {
   "name": "V Zátiší",
@@ -5753,7 +6093,7 @@
   "country": "Czechia",
   "area": "Praha 1-Staré Město",
   "kind": "eat",
-  "category": "Bar",
+  "category": "Restaurant",
   "rating": 4.7,
   "review_count": 2687,
   "veg": "",
@@ -5761,12 +6101,120 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=V+Z%C3%A1ti%C5%A1%C3%AD&query_place_id=ChIJK8NWCe-UC0cRuMPBeoI0Ai8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Bar in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Fine dining restaurant in Prague; open Mon–Wed, Sat/Sun 11:30–15:00 and 17:00–23:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/v-zatisi.jpg"
  },
  {
   "name": "Yami Sushi House",
@@ -5782,12 +6230,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Yami+Sushi+House&query_place_id=ChIJ02uyjumUC0cRpoLdVxRLOw8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Japanese in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Asian restaurant in Prague; open Mon–Wed, Sat/Sun 12:00–23:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/yami-sushi-house.jpg"
  },
  {
   "name": "U Malvaze - Czech restaurant",
@@ -5803,12 +6319,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=U+Malvaze+-+Czech+restaurant&query_place_id=ChIJxTPlUxiVC0cRQL70iM1RtCo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Czech in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 08:00–23:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/u-malvaze-czech-restaurant.jpg"
  },
  {
   "name": "FOGGYYAMI Sushi Prague",
@@ -5824,12 +6408,70 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": null,
+   "sun": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=FOGGYYAMI+Sushi+Prague&query_place_id=ChIJ49qrzXmVC0cR05EpBbCNUvk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Japanese in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Sushi restaurant in Prague; open Mon–Wed, Sun 11:30–02:00; holiday hours listed Thu–Sat.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": null,
+   "sun": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/foggyyami-sushi-prague.jpg"
  },
  {
   "name": "Mistral Cafe",
@@ -5837,7 +6479,7 @@
   "country": "Czechia",
   "area": "Praha 1-Staré Město",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Restaurant",
   "rating": 4.6,
   "review_count": 4592,
   "veg": "",
@@ -5845,12 +6487,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Mistral+Cafe&query_place_id=ChIJ9XdFnuiUC0cR78EyLOsi128",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Brunch restaurant in Prague; open Mon–Wed 08:00–18:00; open Sat/Sun 08:30–18:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/mistral-cafe.jpg"
  },
  {
   "name": "El Gaucho Melantrichova",
@@ -5866,12 +6576,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=El+Gaucho+Melantrichova&query_place_id=ChIJ-wAbgkWVC0cRA7EV2uOfLIo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Steak house in Prague; open Mon–Wed, Sun 11:00–23:00; open Sat 11:00–00:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/el-gaucho-melantrichova.jpg"
  },
  {
   "name": "Five Rivers Indian Kitchen and Bar",
@@ -5887,12 +6665,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Five+Rivers+Indian+Kitchen+and+Bar&query_place_id=ChIJvSH-6_qVC0cRP_GT6hTdOKQ",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Indian restaurant in Prague; open Mon–Wed, Sat 11:00–22:30; open Sun 12:00–21:30; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/five-rivers-indian-kitchen-and-bar.jpg"
  },
  {
   "name": "Field Restaurant",
@@ -5908,12 +6754,120 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Field+Restaurant&query_place_id=ChIJxyKFfMKUC0cRauBsYpvume8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Fine dining restaurant in Prague; open Mon–Wed 11:00–14:30 and 18:00–22:30; open Sat 12:00–15:00 and 18:00–22:30; open Sun 12:00–15:00 and 18:00–22:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/field-restaurant.jpg"
  },
  {
   "name": "Antricote",
@@ -5929,12 +6883,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Antricote&query_place_id=ChIJz-kIWgmVC0cRCoz0wLe0dCo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Steak house in Prague; open Mon–Wed, Sun 12:30–22:00; open Sat 12:30–00:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:30",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/antricote.jpg"
  },
  {
   "name": "La Degustation Bohême Bourgeoise",
@@ -5950,12 +6972,120 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=La+Degustation+Boh%C3%AAme+Bourgeoise&query_place_id=ChIJV126_8GUC0cR13kZj9XQV-M",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Fine dining restaurant in Prague; open Mon–Wed, Sat/Sun 11:30–15:00 and 18:00–00:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/la-degustation-boheme-bourgeoise.jpg"
  },
  {
   "name": "Cafe No. 3",
@@ -5971,12 +7101,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Cafe+No.+3&query_place_id=ChIJkRFYTOqUC0cRFh1yG7gyWJY",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Espresso bar in Prague; open Mon–Wed, Sat 10:00–20:00; open Sun 10:00–18:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/cafe-no-3.jpg"
  },
  {
   "name": "George Prime Steak",
@@ -5992,12 +7190,120 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=George+Prime+Steak&query_place_id=ChIJh7wXw-iUC0cRQSxnIPnD4gE",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Praha 1-Staré Město.",
-  "state": "Prague"
+  "description": "Steak house in Prague; open Mon–Wed, Sat/Sun 12:00–14:30 and 18:00–22:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/george-prime-steak.jpg"
  },
  {
   "name": "Famous Kebab",
@@ -6013,12 +7319,70 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": null,
+   "sun": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Famous+Kebab&query_place_id=ChIJAzlv_gyVC0cR0wL4LnP_vvI",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Kebab / Turkish in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Turkish restaurant in Prague; open Mon–Wed, Sun 10:00–03:00; holiday hours listed Thu–Sat.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": null,
+   "sun": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/famous-kebab.jpg"
  },
  {
   "name": "U Pivrnce",
@@ -6034,12 +7398,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=U+Pivrnce&query_place_id=ChIJk-Fn7uiUC0cRETi1s2bwOAk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Czech in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Czech restaurant in Prague; open Mon–Wed 11:30–23:00; open Sat/Sun 12:00–23:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/u-pivrnce.jpg"
  },
  {
   "name": "Kozlovna U Paukerta",
@@ -6055,12 +7487,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Kozlovna+U+Paukerta&query_place_id=ChIJmVcKLu6UC0cRzOzVqTCchpY",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Czech in Praha 1-Staré Město restaurant.",
-  "state": "Prague"
+  "description": "Czech restaurant in Prague; open Mon–Wed 11:00–00:00; open Sat/Sun 12:00–00:00; holiday hours listed Thu/Fri.",
+  "state": "Prague",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
+  "photo_file": "photos/prague/kozlovna-u-paukerta.jpg"
  },
  {
   "name": "Jazz Boat",
