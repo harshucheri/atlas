@@ -1772,10 +1772,13 @@ function skeletonCards(n) {
 /* One cover, full bleed: the home screen is already a grid of photo cards
    below, so the hero has to read as the cover, not as more cards. */
 function heroTiles() {
-  /* a phone gets the small file; a laptop gets the full one */
+  /* One file, 2400px on its long edge: a 1000px source stretched across the
+     full width was soft everywhere, and softest on the widest screen. The
+     intrinsic size is the real one, so the browser reserves the right box and
+     never scales a thumbnail up. */
   return h('img', {
-    src: './hero.jpg?v=130', srcset: './hero-sm.jpg?v=130 700w, ./hero.jpg?v=130 1000w', sizes: '100vw',
-    alt: '', width: 1000, height: 780,
+    src: './hero.v2.webp?v=164', sizes: '100vw',
+    alt: '', width: 2400, height: 1600,
     decoding: 'async', fetchpriority: 'high'
   });
 }
