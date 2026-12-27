@@ -1929,3 +1929,11 @@ img.no-upscale { object-fit: none; object-position: center; }
   opacity: 1; visibility: visible; display: grid; pointer-events: auto;
 }
 .stripbtn[hidden] { display: none; opacity: 0; }
+
+/* 8 · the hero's credit. The photograph is Diego Delso's, CC BY-SA 4.0, and the
+   file page states it, so it is stated here too - small, under the line, in the
+   same white as the rest of the cover copy, never competing with the wordmark. */
+.hero-credit {
+  margin-top: 10px; font-size: 10.5px; letter-spacing: .02em;
+  color: rgba(255,255,255,.72);
+}

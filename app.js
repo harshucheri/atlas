@@ -1546,14 +1546,24 @@ function guardRow(root) {
   for (const img of root.querySelectorAll('.place-art img, .hotel-art img, .cityhero img, .cover-art img, .areatile img')) guardUpscale(img);
 }
 function attachRowArrows(root) {
+  /* A handle is a convenience and must never be the reason a page fails to
+     draw. Every row is wrapped in its own guard: one that cannot take handles
+     is skipped and the rest still get theirs. */
   if (!root || !root.querySelectorAll) return;
-  for (const row of root.querySelectorAll(ARROW_ROWS)) {
-    if (row.closest('.stripwrap') || row.dataset.arrows === '1') continue;
-    row.dataset.arrows = '1';
-    const nav = stripArrows(row);
-    const wrap = h('div', { class: 'stripwrap rows' }, row, nav.prev, nav.next);
-    row.parentNode.insertBefore(wrap, row);
-    nav.sync();
+  let rows;
+  try { rows = [...root.querySelectorAll(ARROW_ROWS)]; } catch (e) { return; }
+  for (const row of rows) {
+    try {
+      if (row.closest('.stripwrap') || row.dataset.arrows === '1') continue;
+      if (!row.parentNode) continue;
+      row.dataset.arrows = '1';
+      const nav = stripArrows(row);
+      const wrap = h('div', { class: 'stripwrap rows' }, row, nav.prev, nav.next);
+      row.parentNode.insertBefore(wrap, row);
+      nav.sync();
+    } catch (e) {
+      /* a row that cannot take handles keeps working as a plain scroller */
+    }
   }
 }
 
@@ -1953,7 +1963,8 @@ function renderHome(prefill) {
       h('div', { class: 'cover-art' }, heroTiles()),
       h('div', { class: 'cover-copy' },
         h('h1', { class: 'cover-name cover-wordmark' }, wordmark('wordmark-hero')),
-        h('p', { class: 'cover-line' }, 'A field guide to dining, seeing, staying.'))),
+        h('p', { class: 'cover-line' }, 'A field guide to dining, seeing, staying.'),
+        h('p', { class: 'hero-credit' }, 'Photo: Diego Delso / CC BY-SA 4.0'),)),
     h('div', { class: 'enter' },
       h('div', { class: 'searchwrap quiet' },
         h('div', { class: 'searchbar' }, icon('search'), input, clear),
@@ -3608,9 +3619,9 @@ async function renderCity(slug, tab, area) {
           }
         }
         if (state.stripSync) state.stripSync();
-        attachRowArrows(list);
-      guardRow(list);
-        guardRow(list);
+        attachRowArrows(document.body);
+      guardRow(document.body);
+        guardRow(document.body);
         return;
       }
       while (si < slots.length && budget > 0) {
@@ -3625,7 +3636,7 @@ async function renderCity(slug, tab, area) {
         else break;
       }
       if (state.stripSync) state.stripSync();
-      attachRowArrows(list);
+      attachRowArrows(document.body);
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
