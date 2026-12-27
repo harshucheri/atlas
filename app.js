@@ -25,6 +25,19 @@ function photoLocal(own) {
   const p = String(own || '').trim().replace(/^\/+/, '');
   return p ? dq('data/' + p) : '';
 }
+/* A throttled image is not a missing image. jsDelivr answers a burst with an
+   error status now and then; one quiet retry turns that into a slow picture
+   instead of a hole. Capture phase, so the per-element handlers only see a
+   real failure. */
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (!img || img.tagName !== 'IMG' || img.dataset.retried) return;
+  const src = img.currentSrc || img.src || '';
+  if (!src || src.indexOf('cdn.jsdelivr.net') < 0) return;
+  img.dataset.retried = '1';
+  e.stopImmediatePropagation();
+  setTimeout(() => { img.src = src + (src.indexOf('?') < 0 ? '?' : '&') + 'r=1'; }, 700);
+}, true);
 /* Two cover files, one job each. The slim map is slug to file, which is all a
    card needs; the full index also carries the photographer, the licence and the
    source page, and is only fetched by a page that prints a credit. */
