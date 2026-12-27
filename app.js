@@ -2522,8 +2522,8 @@ async function requestSearchData(q) {
   const jobs = [];
   if (!idxCache.areas.has(L)) {
     jobs.push(idxFetch('areas/' + L + '.json')
-      .then(d => { state.search.error = null; idxCache.areas.set(L, (d && d.a) || []); })
-      .catch(() => { idxCache.areas.set(L, []); state.search.error = 'the search index did not load'; })
+      .then(d => idxCache.areas.set(L, (d && d.a) || []))
+      .catch(() => idxCache.areas.set(L, []))
       .then(() => { if (seq === searchSeq) repaintSearch(); }));
   }
   if (K && !idxCache.q.has(K)) {
