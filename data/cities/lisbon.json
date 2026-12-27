@@ -19191,12 +19191,30 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": null,
+   "tue": null,
+   "wed": null,
+   "thu": null,
+   "fri": null,
+   "sat": null,
+   "sun": null
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=River+Steakhouse&query_place_id=ChIJdWjyzkczGQ0RJovAUQcuIxg",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Lisboa.",
-  "state": "Lisbon"
+  "description": "Steak house in Lisboa; hours not listed for Mon–Sun.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/river-steakhouse.jpg",
+  "hours_week": {
+   "mon": null,
+   "tue": null,
+   "wed": null,
+   "thu": null,
+   "fri": null,
+   "sat": null,
+   "sun": null
+  }
  },
  {
   "name": "India Gate Patio",
@@ -19212,12 +19230,84 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [],
+   "sun": []
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=India+Gate+Patio&query_place_id=ChIJmSYy5Hg0GQ0R0dNDiPi9d6g",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Indian restaurant in Lisboa; open Mon–Wed 12:00–15:00 and 18:00–22:00; closed Sat/Sun; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/india-gate-patio.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [],
+   "sun": []
+  }
  },
  {
   "name": "Lupita Pizzaria Cais do Sodré",
@@ -19233,12 +19323,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Lupita+Pizzaria+Cais+do+Sodr%C3%A9&query_place_id=ChIJkzqtM9k1GQ0R71UtnA3QIEs",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Pizza restaurant in Lisboa; open Mon–Wed, Sat/Sun 12:00–23:30; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/lupita-pizzaria-cais-do-sodre.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Que Pasa - Brunch all day",
@@ -19254,12 +19412,70 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Que+Pasa+-+Brunch+all+day&query_place_id=ChIJ12Z7LIEzGQ0RjLQWseMjKZ8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Brunch restaurant in Lisboa; open Mon, Wed, Sat/Sun 08:00–17:00; closed Tue; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/que-pasa-brunch-all-day.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Atalho do Cais",
@@ -19275,12 +19491,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:30",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "13:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Atalho+do+Cais&query_place_id=ChIJywk9Uek1GQ0RBfxUPI65iPw",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse in Lisboa.",
-  "state": "Lisbon"
+  "description": "Restaurant in Lisboa; open Mon, Wed 12:30–00:00; open Tue 06:00–00:00; open Sat 13:00–01:00; open Sun 13:00–00:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/atalho-do-cais.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "13:00",
+     "01:00"
+    ]
+   ],
+   "sun": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "LA MATTA CAIS PIZZERIA",
@@ -19296,12 +19580,112 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "01:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=LA+MATTA+CAIS+PIZZERIA&query_place_id=ChIJv-pilSE1GQ0R6tDgrsxCUYI",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Pizza restaurant in Lisboa; open Mon/Tue 12:30–15:00 and 18:00–22:30; open Wed 18:00–22:30; open Sat 12:30–15:00 and 18:00–23:00; open Sun 12:30–15:00 and 18:00–01:30; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/la-matta-cais-pizzeria.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "01:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Formosa",
@@ -19317,12 +19701,119 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Formosa&query_place_id=ChIJX1cd8O8zGQ0R-mMq-IM5Pk4",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Chinese in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Asian restaurant in Lisboa; open Mon–Wed 12:00–15:00 and 18:30–22:30; open Sat 12:00–15:00 and 18:30–23:00; open Sun 12:00–15:00 and 18:30–22:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "The Hideout",
@@ -19338,12 +19829,70 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ],
+   "wed": [],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=The+Hideout&query_place_id=ChIJmYIsnv81GQ0R07Io2QTbzUk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Brunch restaurant in Lisboa; open Mon/Tue, Sat/Sun 08:30–16:30; closed Wed; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/the-hideout.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ],
+   "wed": [],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "16:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Belcanto",
@@ -19359,12 +19908,84 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "sun": []
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Belcanto&query_place_id=ChIJITj75340GQ0RXULVgWMFloA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Lisboa.",
-  "state": "Lisbon"
+  "description": "Portuguese restaurant in Lisboa; open Tue/Wed, Sat 12:30–15:00 and 19:00–22:00; closed Mon, Sun; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/belcanto.jpg",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "sun": []
+  }
  },
  {
   "name": "Asian Cuisine Bar Alfama",
@@ -19380,12 +20001,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Asian+Cuisine+Bar+Alfama&query_place_id=ChIJkQkN6kY1GQ0R8d5yfQfITkQ",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Chinese in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Asian fusion restaurant in Lisboa; open Mon–Wed, Sat/Sun 11:30–22:30; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/asian-cuisine-bar-alfama.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Seventh Brunch",
@@ -19401,12 +20090,79 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Seventh+Brunch&query_place_id=ChIJARKDmgU1GQ0RnbF3yyvnF50",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Brunch restaurant in Lisboa; open Mon–Wed, Sat/Sun 08:00–16:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ]
+  }
  },
  {
   "name": "La Fiorentina",
@@ -19422,12 +20178,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=La+Fiorentina&query_place_id=ChIJZzjmHBczGQ0R6egd7gvWShE",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Italian in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Italian restaurant in Lisboa; open Mon–Wed, Sat/Sun 12:00–23:30; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/la-fiorentina.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Quase Café",
@@ -19435,7 +20259,7 @@
   "country": "Portugal",
   "area": "",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Restaurant",
   "rating": 4.7,
   "review_count": 2484,
   "veg": "",
@@ -19443,12 +20267,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:30",
+     "14:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "14:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "14:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "15:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Quase+Caf%C3%A9&query_place_id=ChIJgZZdGHY0GQ0R7AAOPp4GxEM",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Lisboa.",
-  "state": "Lisbon"
+  "description": "Brunch restaurant in Lisboa; open Mon–Wed 08:30–14:30; open Sat 08:30–16:00; open Sun 09:00–15:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/quase-cafe.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "08:30",
+     "14:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "14:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "14:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "15:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Azul Marisqueira - Time Out Market",
@@ -19464,12 +20356,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Azul+Marisqueira+-+Time+Out+Market&query_place_id=ChIJrZM7Uoc0GQ0RwEnQKnHyj7Q",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Seafood in Lisboa.",
-  "state": "Lisbon"
+  "description": "Seafood restaurant in Lisboa; open Mon–Wed, Sat/Sun 11:00–00:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/azul-marisqueira-time-out-market.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Floresta das Escadinhas",
@@ -19485,12 +20445,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Floresta+das+Escadinhas&query_place_id=ChIJx31Ab3g0GQ0RIQY9rn3J0QA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Portuguese in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Restaurant in Lisboa; open Mon 12:00–23:00; open Tue/Wed, Sat/Sun 12:00–22:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/floresta-das-escadinhas.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Breakfast Lovers Chiado",
@@ -19498,7 +20526,7 @@
   "country": "Portugal",
   "area": "",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Restaurant",
   "rating": 4.9,
   "review_count": 5290,
   "veg": "",
@@ -19506,12 +20534,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Breakfast+Lovers+Chiado&query_place_id=ChIJZ5pyChI1GQ0RVqpHzKBnq9o",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Lisboa.",
-  "state": "Lisbon"
+  "description": "Brunch restaurant in Lisboa; open Mon–Wed, Sat/Sun 08:00–16:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/breakfast-lovers-chiado.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "16:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Augusto Lisboa",
@@ -19519,7 +20615,7 @@
   "country": "Portugal",
   "area": "",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Restaurant",
   "rating": 4.8,
   "review_count": 3602,
   "veg": "",
@@ -19527,12 +20623,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Augusto+Lisboa&query_place_id=ChIJtx4y4YkzGQ0RJADhVgp16xc",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Lisboa.",
-  "state": "Lisbon"
+  "description": "Brunch restaurant in Lisboa; open Mon–Wed, Sun 08:30–16:00; open Sat 08:30–17:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/augusto-lisboa.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "08:30",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Putpari - India Restaurant",
@@ -19548,12 +20712,102 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Putpari+-+India+Restaurant&query_place_id=ChIJ71_9eQIzGQ0RgtNXjJOVT7E",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Indian restaurant in Lisboa; open Mon, Wed, Sat/Sun 12:00–15:00 and 18:00–22:30; closed Tue; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/putpari-india-restaurant.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Tasty Kebab and PizZa",
@@ -19569,12 +20823,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Tasty+Kebab+and+PizZa&query_place_id=ChIJvY4iGFjLHg0RaiCllxVleVs",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Kebab / Turkish in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Fast food restaurant in Lisboa; open Mon–Wed, Sat/Sun 11:00–02:00; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/tasty-kebab-and-pizza.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Pizzeria Romana® al Tavolo ( Alfama)",
@@ -19590,12 +20912,80 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "mon": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Romana%C2%AE+al+Tavolo+%28+Alfama%29&query_place_id=ChIJnbEvIiM1GQ0RDQiLwBT3Eds",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza in Lisboa restaurant.",
-  "state": "Lisbon"
+  "description": "Pizza restaurant in Lisboa; open Mon–Wed, Sat/Sun 12:00–22:30; holiday hours listed Thu/Fri.",
+  "state": "Lisbon",
+  "photo_file": "photos/lisbon/pizzeria-romana-al-tavolo-alfama.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "thu": null,
+   "fri": null,
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Pizzaria Tapas La Familia",
