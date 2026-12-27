@@ -11,10 +11,11 @@ const GEO_V = '144';
    Set by stampdata.sh at build time. */
 let DATA_V = '20261226-1605-88705';   /* replaced at boot from the live index */
 const PHOTO_DIR = 'data/photos/';
-/* Photographs live in their own repository, served by jsDelivr, so this repo
-   stays inside GitHub Pages' 1 GB. One constant: moving the store again, to a
+/* Photographs live in their own repository, served from raw GitHub, so this
+   repo stays inside GitHub Pages' 1 GB and the photo repo stays free of
+   jsDelivr's 50 MB package cap. One constant: moving the store again, to a
    second Pages repo or anywhere else, is this line and nothing else. */
-const PHOTO_BASE = 'https://cdn.jsdelivr.net/gh/harshucheri/atlas-photos/';
+const PHOTO_BASE = 'https://raw.githubusercontent.com/harshucheri/atlas-photos/main/';
 /* A file that is still only in this repo answers from here, so the move can be
    partial without a single card losing its photograph. */
 function photoURL(own) {
@@ -33,7 +34,7 @@ document.addEventListener('error', e => {
   const img = e.target;
   if (!img || img.tagName !== 'IMG' || img.dataset.retried) return;
   const src = img.currentSrc || img.src || '';
-  if (!src || src.indexOf('cdn.jsdelivr.net') < 0) return;
+  if (!src || src.indexOf(PHOTO_BASE) !== 0) return;
   img.dataset.retried = '1';
   e.stopImmediatePropagation();
   setTimeout(() => { img.src = src + (src.indexOf('?') < 0 ? '?' : '&') + 'r=1'; }, 700);
