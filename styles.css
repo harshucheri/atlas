@@ -1957,3 +1957,13 @@ img.no-upscale { object-fit: none; object-position: center; }
    version is the small mark, the cover's is the large one. */
 body[data-screen="home"] .topbar .brand { display: inline-flex; }
 body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)); }
+
+/* 12 · a long area name was widening the page.
+   The heading is a flex row of name and count; a name with no break opportunity
+   pushed the row wider than its section, and the overflow travelled up to the
+   document - the 8px horizontal scrollbar on a city page. The name wraps now,
+   and the count keeps its own width. */
+.areahead { min-width: 0; }
+.areahead .areaname { min-width: 0; overflow-wrap: anywhere; }
+.areahead .areacount { flex: 0 0 auto; }
+.list.byarea, .area, .stickybar, .view { min-width: 0; }

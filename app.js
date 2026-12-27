@@ -1657,8 +1657,21 @@ function thumbWithFallback(url, alt, href, fallback, onFail) {
   /* the photo is part of the card's target: a tap on it opens the place */
   if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
   let tried = false;
+  let retried = false;
   img.addEventListener('error', () => {
     diagImage(-1);
+    /* A throttled request is not a missing file. The CDN answers 403 to about
+       one request in eight above a dozen in parallel, and the same URL works a
+       second later, so the picture is asked for once more before it is given
+       up on: a slow photograph beats a missing one. */
+    if (!retried) {
+      retried = true;
+      setTimeout(() => {
+        const bust = url + (url.indexOf('?') < 0 ? '?' : '&') + 'r=1';
+        img.src = bust;
+      }, 600);
+      return;
+    }
     /* one retry, on the copy this repo still holds, then it is the owner's
        problem: a card draws its tile, a thumb goes quiet */
     if (!tried && fallback && fallback !== url) { tried = true; img.src = fallback; return; }
