@@ -1384,6 +1384,9 @@ img, svg, video, canvas { max-width: 100%; }
   .stripnav:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 }
 
+
+
+
 /* ---------- Grid / By area ----------
    A second way to see the same city. The switch sits above the tab bar; the
    tabs, the area chips, the search and the back arrow are untouched. */
@@ -1436,4 +1439,74 @@ img, svg, video, canvas { max-width: 100%; }
    to sit clear of it: the hero keeps its size and the title moves up. */
 @media (min-width: 900px) {
   .cityhero .cityhero-in { padding-bottom: 74px; }
+}
+
+
+
+/* ---------- Country selector ----------
+   One row of countries, and everything else behind More. */
+.crumb {
+  font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--ink3); margin: 2px 0 8px;
+}
+.crumb[hidden] { display: none; }
+
+/* One row, always. The eight biggest countries and More, scrolling sideways if
+   the screen is narrow, so the places begin directly under it. */
+.arearail.countryrail {
+  display: flex; flex-wrap: nowrap; gap: 7px;
+  overflow-x: auto; overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  scrollbar-width: none; padding-bottom: 12px;
+}
+.arearail.countryrail::-webkit-scrollbar { display: none; }
+.arearail.countryrail .areachip { flex: 0 0 auto; }
+
+.crsheet {
+  position: fixed; inset: 0; z-index: 70; background: var(--paper);
+  display: flex; flex-direction: column;
+}
+.crsheet-top {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px var(--gutter); border-bottom: 1px solid var(--line2);
+}
+.crsheet-in {
+  flex: 1; min-width: 0; font: inherit; font-size: 15px; color: var(--ink);
+  background: var(--field); border: 1px solid var(--line2); border-radius: 999px;
+  padding: 10px 15px; appearance: none;
+}
+.crsheet-in::-webkit-search-cancel-button { -webkit-appearance: none; }
+.crsheet-in:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.crsheet-x {
+  appearance: none; border: 0; background: none; font: inherit; font-size: 13px;
+  font-weight: 600; color: var(--ink2); padding: 10px 2px; cursor: pointer;
+}
+.crsheet-list {
+  flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding: 4px var(--gutter) 40px;
+}
+.crsheet-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  width: 100%; text-align: left; appearance: none; border: 0;
+  border-bottom: 1px solid var(--line2); background: none; font: inherit;
+  color: var(--ink); padding: 14px 2px; cursor: pointer;
+}
+.crsheet-name { font-family: var(--serif); font-size: 18px; }
+.crsheet-n { font-size: 12px; color: var(--ink3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.crsheet-none { padding: 26px 2px; color: var(--ink3); font-size: 14px; }
+body.crsheet-open { overflow: hidden; }
+
+@media (min-width: 900px) {
+  .crsheet-top { padding: 18px max(24px, 3vw); }
+  .crsheet-list { padding: 6px max(24px, 3vw) 48px; }
+  .crsheet-name { font-size: 19px; }
+}
+
+/* ---------- the phone home cover ----------
+   The first screen is places. On a phone the cover was 74vh, which pushed the
+   first card past the fold; at 60vh the wordmark, its line, the search, Near me
+   and the country row all stay on the first screen and the first card shows
+   above the fold. Desktop and the city pages keep their own cover. */
+@media (max-width: 899px) {
+  .cover { height: min(60vh, 520px); }
 }

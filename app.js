@@ -1983,8 +1983,46 @@ function cityCard(e) {
    then the countries with the most cities in it. The order is by how much there
    is, not alphabetically, because a country with three cities is not what a
    reader is looking for. */
-const COUNTRY_LEAD = ['India', 'Italy', 'Spain', 'United States', 'United Kingdom', 'France', 'United Arab Emirates', 'Germany'];
+const COUNTRY_TOP = 8;
 const COUNTRY_SHORT = { 'United States': 'USA', 'United Kingdom': 'UK', 'United Arab Emirates': 'UAE' };
+
+/* More is not a longer rail. It opens a sheet over the screen that takes
+   typing, so a country can be found by name instead of scrolled for, and it
+   shows how many places each country holds. It closes back where he was. */
+function openCountrySheet(all, pick) {
+  const y = window.scrollY;
+  const wrap = h('div', { class: 'crsheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'All countries' });
+  const input = h('input', { class: 'crsheet-in', type: 'search', placeholder: 'Search countries', 'aria-label': 'Search countries', autocomplete: 'off' });
+  const list = h('div', { class: 'crsheet-list' });
+  const close = () => {
+    wrap.remove();
+    document.body.classList.remove('crsheet-open');
+    window.scrollTo(0, y);
+  };
+  const draw = () => {
+    const q = input.value.trim().toLowerCase();
+    list.innerHTML = '';
+    let n = 0;
+    for (const g of all) {
+      if (q && g.country.toLowerCase().indexOf(q) < 0) continue;
+      n++;
+      list.append(h('button', {
+        class: 'crsheet-row', type: 'button',
+        onclick: () => { close(); pick(g.country); }
+      }, h('span', { class: 'crsheet-name' }, g.country),
+         h('span', { class: 'crsheet-n' }, num(g.total) + (g.total === 1 ? ' place' : ' places'))));
+    }
+    if (!n) list.append(h('div', { class: 'crsheet-none' }, 'No country matches that.'));
+  };
+  input.addEventListener('input', draw);
+  wrap.append(h('div', { class: 'crsheet-top' }, input,
+    h('button', { class: 'crsheet-x', type: 'button', onclick: close }, 'Close')), list);
+  wrap.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  document.body.classList.add('crsheet-open');
+  document.body.append(wrap);
+  draw();
+  input.focus();
+}
 
 function paintBrowse(browse) {
   browse.innerHTML = '';
@@ -2001,22 +2039,27 @@ function paintBrowse(browse) {
 
   /* One country at a time. The chips are the way across, and a country with a
      single city keeps its heading rather than being folded into another. */
-  const lead = [];
-  for (const name of COUNTRY_LEAD) { const g = byName.get(name); if (g) lead.push(g); }
+  /* Counted in places, not cities: a country with three cities and two
+     thousand places is what a reader is looking for, and a country with forty
+     cities and forty places is not. */
+  const ranked = groups.slice().sort((a, b) => b.total - a.total || a.country.localeCompare(b.country));
+  const lead = ranked.slice(0, COUNTRY_TOP);
   const leadSet = new Set(lead.map(g => g.country));
-  const rest = groups.filter(g => !leadSet.has(g.country));
-  const all = lead.concat(rest);
+  const rest = ranked.filter(g => !leadSet.has(g.country));
+  const all = ranked;
   if (state.browseCountry == null) state.browseCountry = byName.has('India') ? 'India' : all[0].country;
 
   const rail = h('div', { class: 'arearail countryrail', role: 'tablist', 'aria-label': 'Country' });
   const moreBtn = h('button', { class: 'areachip countrychip more', type: 'button' }, '');
-  moreBtn.addEventListener('click', () => { state.browseMore = !state.browseMore; drawRail(); });
+  const pickCountry = (name) => { state.browseCountry = name; drawRail(); renderCountry(); };
+  moreBtn.addEventListener('click', () => openCountrySheet(all, pickCountry));
 
   const drawRail = () => {
     rail.innerHTML = '';
-    let shown = state.browseMore ? all : lead.slice();
-    /* A country chosen from behind "More" stays visible after it closes. */
-    if (!state.browseMore && !shown.some(g => g.country === state.browseCountry)) {
+    let shown = lead.slice();
+    /* A country chosen from the sheet stays in the row after it closes, so the
+       context he chose is visible without opening anything again. */
+    if (!shown.some(g => g.country === state.browseCountry)) {
       const sel = byName.get(state.browseCountry);
       if (sel) shown = shown.concat([sel]);
     }
@@ -2031,11 +2074,11 @@ function paintBrowse(browse) {
           drawRail(); renderCountry();
         }
       }, h('span', null, COUNTRY_SHORT[g.country] || g.country),
-         h('span', { class: 'areachip-n' }, num(g.cities.length))));
+         h('span', { class: 'areachip-n' }, num(g.total))));
     }
     if (rest.length) {
-      moreBtn.textContent = state.browseMore ? 'Less' : `More (${num(rest.length)})`;
-      moreBtn.setAttribute('aria-expanded', String(!!state.browseMore));
+      moreBtn.textContent = `More (${num(rest.length)})`;
+      moreBtn.setAttribute('aria-expanded', 'false');
       rail.append(moreBtn);
     }
   };
@@ -2087,7 +2130,7 @@ function paintBrowse(browse) {
     }
   };
 
-  browse.append(h('div', { class: 'railhead' }, h('h2', null, 'Places')), rail, listWrap);
+  browse.append(rail, listWrap);
   drawRail();
   renderCountry();
 }
@@ -3137,7 +3180,16 @@ async function renderCity(slug, tab, area) {
     class: 'totop', type: 'button', 'aria-label': 'Back to the top',
     onclick: () => window.scrollTo({ top: 0, behavior: 'smooth' })
   }, '\u2191');
-  view.append(h('div', { class: 'stickybar' }, viewSwitch, tabs, picker, bar), list);
+  /* The country he is inside, and the area if one is on, sits as a small
+     crumb by the tabs: the context is always visible without a list of chips. */
+  const crumb = h('div', { class: 'crumb' });
+  const paintCrumb = () => {
+    const parts = [(entry.country || '').trim(), state.areaPick || ''].filter(Boolean);
+    crumb.textContent = parts.join(' / ');
+    crumb.hidden = !parts.length;
+  };
+  paintCrumb();
+  view.append(h('div', { class: 'stickybar' }, viewSwitch, crumb, tabs, picker, bar), list);
   document.body.append(toTop);
 
   /* Every area in this city as a picker that stays on screen. The counts come
@@ -3228,6 +3280,7 @@ async function renderCity(slug, tab, area) {
     /* Drawn on every paint, not only the first: a repaint after the photographs
        land must not leave the switch behind. */
     paintViewSwitch();
+    paintCrumb();
     let shown = tabRows.filter(r => passes(r));
     /* A veg choice never empties the screen. If every flagged place here says
        the other thing, the choice yields and the list stands: a blank page
