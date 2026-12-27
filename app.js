@@ -3958,8 +3958,8 @@ async function renderHotel(slug, idx) {
   if ((row.photo || '').trim()) shots.push(row.photo.trim());
   for (const p of (row.photos || [])) if (p && shots.indexOf(p) < 0) shots.push(p);
   const strip = h('div', { class: shots.length > 1 ? 'detail-strip multi' : 'detail-strip' });
+  const urls = shots.slice(0, 6);
   if (shots.length) {
-    const urls = shots.slice(0, 6);
     urls.forEach((src, n) => {
       /* Every frame in the strip is given its source now, rather than left to
          the browser's lazy heuristics: inside a sideways scroller a lazy image
@@ -3980,6 +3980,42 @@ async function renderHotel(slug, idx) {
   } else {
     strip.append(noPhotoArt(row, entry, true));
   }
+
+  /* A wide page has no thumb to swipe the strip with, so above the phone
+     breakpoint it gets two handles of its own. They are built for however many
+     frames this row actually has: one frame gets none, and the end of the strip
+     is a disabled arrow rather than an arrow that does nothing. */
+  const stripNav = (function (frames) {
+    if (!frames || frames.length < 2) return [];
+    const prev = h('button', { class: 'stripnav prev', type: 'button', 'aria-label': 'Previous photo' }, icon('back'));
+    const next = h('button', { class: 'stripnav next', type: 'button', 'aria-label': 'Next photo' }, icon('go'));
+    const frameList = () => Array.from(strip.querySelectorAll('.strip-frame'));
+    const at = () => {
+      const fs = frameList();
+      if (!fs.length) return 0;
+      const x = strip.scrollLeft + 8;
+      let n = 0;
+      for (let k = 0; k < fs.length; k++) if (fs[k].offsetLeft - strip.offsetLeft <= x) n = k;
+      return n;
+    };
+    const step = dir => () => {
+      const fs = frameList();
+      const n = Math.max(0, Math.min(fs.length - 1, at() + dir));
+      const f = fs[n];
+      if (f) strip.scrollTo({ left: f.offsetLeft - strip.offsetLeft, behavior: 'smooth' });
+    };
+    const sync = () => {
+      const fs = frameList();
+      const n = at();
+      prev.disabled = n <= 0;
+      next.disabled = n >= fs.length - 1;
+    };
+    prev.addEventListener('click', step(-1));
+    next.addEventListener('click', step(1));
+    strip.addEventListener('scroll', sync, { passive: true });
+    requestAnimationFrame(sync);
+    return [prev, next];
+  })(urls);
 
   const score = row.rating == null ? null : Number(row.rating);
   const scale = row.rating_scale || 10;
@@ -4008,6 +4044,7 @@ async function renderHotel(slug, idx) {
     h('div', { class: 'detail' },
       h('div', { class: 'detail-hero' },
         strip,
+        ...stripNav,
         h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city)),
       h('div', { class: 'detail-body' },
         shots.length ? h('h1', null, row.name) : null,
