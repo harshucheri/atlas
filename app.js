@@ -32,12 +32,14 @@ function photoLocal(own) {
    real failure. */
 document.addEventListener('error', e => {
   const img = e.target;
-  if (!img || img.tagName !== 'IMG' || img.dataset.retried) return;
+  if (!img || img.tagName !== 'IMG') return;
   const src = img.currentSrc || img.src || '';
   if (!src || src.indexOf(PHOTO_BASE) !== 0) return;
-  img.dataset.retried = '1';
+  const n = Number(img.dataset.retries || 0);
+  if (n >= 2) return;
+  img.dataset.retries = String(n + 1);
   e.stopImmediatePropagation();
-  setTimeout(() => { img.src = src + (src.indexOf('?') < 0 ? '?' : '&') + 'r=1'; }, 700);
+  setTimeout(() => { img.src = src + (src.indexOf('?') < 0 ? '?' : '&') + 'r=' + (n + 1); }, 700 * (n + 1));
 }, true);
 /* Two cover files, one job each. The slim map is slug to file, which is all a
    card needs; the full index also carries the photographer, the licence and the
@@ -1696,25 +1698,11 @@ function thumbWithFallback(url, alt, href, fallback, onFail) {
   img.addEventListener('load', done, { once: true });
   /* the photo is part of the card's target: a tap on it opens the place */
   if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
-  let tried = false;
-  let retried = false;
+  /* The retries live in the capture-phase handler above, which asks for the
+     same URL twice before any of this runs. When it has given up there is no
+     local copy to fall back to any more, so the card draws its tile. */
   img.addEventListener('error', () => {
     diagImage(-1);
-    /* A throttled request is not a missing file. The CDN answers 403 to about
-       one request in eight above a dozen in parallel, and the same URL works a
-       second later, so the picture is asked for once more before it is given
-       up on: a slow photograph beats a missing one. */
-    if (!retried) {
-      retried = true;
-      setTimeout(() => {
-        const bust = url + (url.indexOf('?') < 0 ? '?' : '&') + 'r=1';
-        img.src = bust;
-      }, 600);
-      return;
-    }
-    /* one retry, on the copy this repo still holds, then it is the owner's
-       problem: a card draws its tile, a thumb goes quiet */
-    if (!tried && fallback && fallback !== url) { tried = true; img.src = fallback; return; }
     if (onFail) { onFail(); return; }
     const none = h('span', { class: 'place-thumb none', 'aria-hidden': 'true' });
     if (img.parentNode) img.parentNode.replaceChild(none, img);
