@@ -10298,14 +10298,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Greenwoods+Singel&query_place_id=ChIJk6EAQsYJxkcRlqpS70FIz_w",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch restaurant.",
+  "description": "Brunch restaurant in Amsterdam; open Mon–Thu 09:00–15:30; open Fri–Sun 08:30–16:00.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/greenwoods-singel.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "15:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Bakers & Roasters",
@@ -10313,7 +10400,7 @@
   "country": "Netherlands",
   "area": "",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Restaurant",
   "rating": 4.6,
   "review_count": 5142,
   "veg": "",
@@ -10321,14 +10408,89 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Bakers+%26+Roasters&query_place_id=ChIJCX5FdO0JxkcRor975fXq3lA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe.",
+  "description": "Brunch restaurant in Amsterdam; open Mon–Thu 08:30–15:00; open Sat/Sun 08:30–16:00.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/bakers-roasters.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "15:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "16:00"
+    ]
+   ]
+  }
  },
  {
   "name": "nNea Pizza",
@@ -10344,12 +10506,38 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [],
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "sat": [
+    [
+     "17:30",
+     "23:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=nNea+Pizza&query_place_id=ChIJq4ftb8EJxkcRMye6w1MoG20",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza restaurant.",
-  "state": "North Holland"
+  "description": "Pizza restaurant in Amsterdam; open Sat 17:30–23:30; closed Mon–Thu, Sun.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [],
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "sat": [
+    [
+     "17:30",
+     "23:30"
+    ]
+   ]
+  },
+  "photo_file": "photos/amsterdam/nnea-pizza.jpg"
  },
  {
   "name": "Gourmet Burger",
@@ -10365,12 +10553,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Gourmet+Burger&query_place_id=ChIJXfOLd8EJxkcRyT_TnoYNudU",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Burgers restaurant.",
-  "state": "North Holland"
+  "description": "Hamburger restaurant in Amsterdam; open Mon–Thu, Sun 11:00–01:00; open Fri/Sat 10:00–03:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Pesca Amsterdam",
@@ -10386,14 +10661,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Pesca+Amsterdam&query_place_id=ChIJrRtggNsJxkcRIpqO9nQb448",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Seafood.",
+  "description": "Seafood restaurant in Amsterdam; open Mon–Sun 12:00–23:00.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/pesca-amsterdam.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Restaurant Argentalia Amsterdam",
@@ -10409,12 +10771,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Argentalia+Amsterdam&query_place_id=ChIJL9yiSLgJxkcRuPgxarR-2hI",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse.",
-  "state": "North Holland"
+  "description": "Steak house in Amsterdam; open Mon–Sun 12:00–00:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "NENI Amsterdam",
@@ -10430,14 +10879,123 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [],
+   "mon": [
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=NENI+Amsterdam&query_place_id=ChIJTYVKQEPhxUcR8iSrUMpyj4s",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Vegetarian restaurant.",
+  "description": "Restaurant in Amsterdam; open Mon 18:00–23:00; open Tue–Thu 12:00–16:00 and 18:00–23:00; open Fri 12:00–16:00 and 18:00–00:00; open Sat 18:00–00:00; closed Sun.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/neni-amsterdam.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [],
+   "mon": [
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "18:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Ashoka",
@@ -10445,7 +11003,7 @@
   "country": "Netherlands",
   "area": "",
   "kind": "eat",
-  "category": "Bar",
+  "category": "Restaurant",
   "rating": 4.6,
   "review_count": 4156,
   "veg": "",
@@ -10453,14 +11011,117 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "13:00",
+     "16:00"
+    ],
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "mon": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "tue": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "wed": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "thu": [
+    [
+     "17:00",
+     "00:30"
+    ]
+   ],
+   "fri": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "sat": [
+    [
+     "13:00",
+     "16:00"
+    ],
+    [
+     "17:00",
+     "22:15"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Ashoka&query_place_id=ChIJHcHVN8YJxkcR2mYCsTHbQ1o",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Bar.",
+  "description": "Indian restaurant in Amsterdam; open Mon–Wed, Fri 17:00–22:15; open Thu 17:00–00:30; open Sat/Sun 13:00–16:00 and 17:00–22:15.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/ashoka.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "13:00",
+     "16:00"
+    ],
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "mon": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "tue": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "wed": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "thu": [
+    [
+     "17:00",
+     "00:30"
+    ]
+   ],
+   "fri": [
+    [
+     "17:00",
+     "22:15"
+    ]
+   ],
+   "sat": [
+    [
+     "13:00",
+     "16:00"
+    ],
+    [
+     "17:00",
+     "22:15"
+    ]
+   ]
+  }
  },
  {
   "name": "Café Hill Street Blues",
@@ -10468,7 +11129,7 @@
   "country": "Netherlands",
   "area": "",
   "kind": "eat",
-  "category": "Cafe",
+  "category": "Bar",
   "rating": 4.6,
   "review_count": 4152,
   "veg": "",
@@ -10476,14 +11137,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "03:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "03:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Hill+Street+Blues&query_place_id=ChIJC3g7RLgJxkcR7MWadvd1_u0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe.",
+  "description": "Lounge bar in Amsterdam; open Mon–Thu, Sun 12:00–01:00; open Fri/Sat 12:00–03:00.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/caf-hill-street-blues.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "01:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "03:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "03:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Lombardo's",
@@ -10499,12 +11247,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Lombardo%27s&query_place_id=ChIJE_QVxusJxkcRh0nkvXNVXQM",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Burgers restaurant.",
-  "state": "North Holland"
+  "description": "Restaurant in Amsterdam; open Mon–Wed, Fri–Sun 12:00–21:00; open Thu 12:00–18:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Villa Maria Steakhouse",
@@ -10520,12 +11355,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Villa+Maria+Steakhouse&query_place_id=ChIJG-cUBOkJxkcRQafXHl2Blws",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse.",
-  "state": "North Holland"
+  "description": "Steak house in Amsterdam; open Mon–Sun 12:00–23:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "The Madras Diaries - Amsterdam",
@@ -10541,14 +11463,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "mon": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=The+Madras+Diaries+-+Amsterdam&query_place_id=ChIJQySj900JxkcRSOFjUf0Uq44",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian restaurant.",
+  "description": "Indian restaurant in Amsterdam; open Mon 17:00–21:30; open Tue–Sun 11:30–21:30.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/the-madras-diaries-amsterdam.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "mon": [
+    [
+     "17:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Café restaurant van Kerkwijk",
@@ -10564,12 +11573,77 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+restaurant+van+Kerkwijk&query_place_id=ChIJ09vXt8AJxkcRu2BMg6JrCSU",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Dutch restaurant.",
-  "state": "North Holland"
+  "description": "Restaurant in Amsterdam; open Mon–Wed, Sat/Sun 11:00–00:00; closed Thu.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "WOKINN RESTAURANT",
@@ -10585,12 +11659,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "04:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "04:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=WOKINN+RESTAURANT&query_place_id=ChIJyTqvQrgJxkcRxqMc9FcKs2M",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Chinese restaurant.",
-  "state": "North Holland"
+  "description": "Wok restaurant in Amsterdam; open Mon–Thu, Sun 11:00–03:00; open Fri/Sat 11:00–04:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "03:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "04:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "04:00"
+    ]
+   ]
+  }
  },
  {
   "name": "A. van Wees Tasting Locality",
@@ -10606,12 +11767,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=A.+van+Wees+Tasting+Locality&query_place_id=ChIJDyPty8MJxkcRjpDqIW6HUFo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Dutch restaurant.",
-  "state": "North Holland"
+  "description": "Dutch restaurant in Amsterdam; open Mon–Thu, Sun 10:00–23:30; open Fri/Sat 10:00–00:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Lagom Amsterdam",
@@ -10627,12 +11875,87 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Lagom+Amsterdam&query_place_id=ChIJdVLICfEJxkcRQxGmA3GbJnI",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch restaurant.",
-  "state": "North Holland"
+  "description": "Brunch restaurant in Amsterdam; open Mon–Wed, Sun 08:30–18:00; open Thu 08:30–17:00; open Sat 08:30–18:30.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Dilbar, Indian Restaurant, Amsterdam",
@@ -10648,12 +11971,100 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Dilbar%2C+Indian+Restaurant%2C+Amsterdam&query_place_id=ChIJ5dycU6gJxkcRBDmpw6uQvlI",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian restaurant.",
-  "state": "North Holland"
+  "description": "Indian restaurant in Amsterdam; open Mon–Sun 12:00–23:30.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
+  "photo_file": "photos/amsterdam/dilbar-indian-restaurant-amsterdam.jpg"
  },
  {
   "name": "Restaurant Piccolo Mondo",
@@ -10669,12 +12080,99 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Piccolo+Mondo&query_place_id=ChIJfSNNd7kJxkcRsr7JEsqmHLA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Italian restaurant.",
-  "state": "North Holland"
+  "description": "Italian restaurant in Amsterdam; open Mon–Sun 12:00–23:00.",
+  "state": "North Holland",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Day's StoneGrill 1870 · Amsterdam",
@@ -10690,14 +12188,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "15:00",
+     "22:30"
+    ]
+   ],
+   "mon": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "16:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "14:00",
+     "23:00"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Day%27s+StoneGrill+1870+%C2%B7+Amsterdam&query_place_id=ChIJodYd2DgJxkcRzo8GiE6BBzA",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steakhouse.",
+  "description": "Steak house in Amsterdam; open Mon–Thu 16:00–22:30; open Fri 16:00–23:00; open Sat 14:00–23:00; open Sun 15:00–22:30.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/day-s-stonegrill-1870-amsterdam.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "15:00",
+     "22:30"
+    ]
+   ],
+   "mon": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "16:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "16:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "14:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Umami by Han Amsterdam",
@@ -10713,14 +12298,101 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  },
   "link": "https://www.google.com/maps/search/?api=1&query=Umami+by+Han+Amsterdam&query_place_id=ChIJDQYOYeYJxkcRHzSbEw15xRg",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Japanese restaurant.",
+  "description": "Asian fusion restaurant in Amsterdam; open Mon 17:00–22:00; open Tue–Thu, Sun 12:00–22:00; open Fri/Sat 12:00–22:30.",
   "state": "North Holland",
   "photo_file": "photos/amsterdam/umami-by-han-amsterdam.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "17:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Vegan Temple Bar",
