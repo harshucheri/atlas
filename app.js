@@ -1859,9 +1859,12 @@ function heroTiles() {
      full width was soft everywhere, and softest on the widest screen. The
      intrinsic size is the real one, so the browser reserves the right box and
      never scales a thumbnail up. */
+  /* A 2400x1000 file across a 1440 band: the Golden Horn at dusk from the
+     Galata side, sharp from the water to the minarets, with the sky calm enough
+     at the top for the wordmark. Credit: Diego Delso, CC BY-SA 4.0. */
   return h('img', {
-    src: './hero.jpg?v=165', srcset: './hero-sm.jpg?v=165 700w, ./hero.jpg?v=165 1000w', sizes: '100vw',
-    alt: '', width: 1000, height: 780,
+    src: './hero.v3.webp?v=171', sizes: '100vw',
+    alt: '', width: 2400, height: 1000,
     decoding: 'async', fetchpriority: 'high'
   });
 }
