@@ -80,7 +80,7 @@ const state = {
   photoLoading: new Map(),
   menus: new Map(),
   menuLoading: new Map(),
-  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: readDiet(), menuVeg: readMenuVeg(), cats: new Set(), serves: new Set() },
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: readDiet(), menuVeg: readMenuVeg(), cats: new Set(), serves: new Set(), openNow: false },
   search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
             attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
@@ -1260,6 +1260,10 @@ function passes(r) {
       else if (flags.indexOf(SERVE_LETTER[t]) < 0) return false;
     }
   }
+  /* Open now is only ever offered where the hours are good enough to answer it
+     (see drawToggles), so a row that cannot say is a row with nothing to hide
+     here: it stays. */
+  if (f.openNow) { const o = openState(r); if (o && !o.open) return false; }
   return true;
 }
 
@@ -1287,6 +1291,7 @@ function activeFilterCount() {
   if (f.minReviews > 0) n++;
   if (f.diet !== 'all') n++;
   if (f.priceBand !== 'any') n++;
+  if (f.openNow) n++;
   n += f.cats.size;
   return n;
 }
@@ -1305,7 +1310,7 @@ function writeDiet(v) {
 }
 
 function resetFilters() {
-  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set(), serves: new Set() };
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set(), serves: new Set(), openNow: false };
 }
 
 /* The page a stalled phone can be asked to open: what the app was doing, how
@@ -1421,7 +1426,17 @@ function routeInner() {
   if (parts[0] === 's') return renderHome(decodeURIComponent(parts.slice(1).join('/') || ''));
   return renderHome();
 }
-function go(hash) { location.hash = hash; }
+function go(hash) { state.canGoBack = true; location.hash = hash; }
+
+/* The back arrow returns to where he came from. A page opened cold, from a
+   link, still falls through to the link's own href: there is no history to
+   return to, and going nowhere is worse than going home. */
+document.addEventListener('click', (e) => {
+  const b = e.target && e.target.closest ? e.target.closest('.backbtn') : null;
+  if (!b || !state.canGoBack) return;
+  e.preventDefault();
+  history.back();
+}, true);
 
 /* ---------- shared pieces ---------- */
 
@@ -2999,13 +3014,39 @@ async function renderCity(slug, tab, area) {
   const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
   const match = h('span', { class: 'matchline' }, '');
   const toggles = h('div', { class: 'togglerow' });
+
+  /* A second way to see the same city, never a replacement for the grid. The
+     tabs, the chips, the search and the back arrow are untouched: this only
+     swaps what the list below them draws. A city whose rows carry photographs
+     opens by area, one whose rows do not opens on the grid, and the pick is
+     remembered per city. */
+  const viewKey = 'gp:view:' + entry.slug;
+  let storedView = null;
+  try { storedView = localStorage.getItem(viewKey); } catch (e) { storedView = null; }
+  if (storedView !== 'grid' && storedView !== 'area') storedView = null;
+  const viewSwitch = h('div', { class: 'viewswitch', role: 'group', 'aria-label': 'How to show this city' });
+  function paintViewSwitch() {
+    viewSwitch.innerHTML = '';
+    for (const [v, label] of [['grid', 'Grid'], ['area', 'By area']]) {
+      viewSwitch.append(h('button', {
+        class: 'vsbtn', type: 'button', 'aria-pressed': String(state.cityView === v),
+        onclick: () => { if (state.cityView !== v) setView(v); }
+      }, label));
+    }
+  }
+  function setView(v) {
+    state.cityView = v;
+    try { localStorage.setItem(viewKey, v); } catch (e) { /* a private window still switches */ }
+    paintViewSwitch();
+    paint();
+  }
   /* Filters leads the row: a button at the end of a scrolling row is the one
      that gets cut in half, and he should never see a half button. */
   const bar = h('div', { class: 'filterbar' }, chip, toggles, reset, match);
   const picker = h('div', { class: 'areapick', role: 'group', 'aria-label': 'Choose an area' });
   /* The picker keeps a line of its own: nothing sits on top of a chip, and the
      row scrolls edge to edge however long the area names are. */
-  const list = h('div', { id: 'list' });
+  const list = h('div', { id: 'list', class: 'list' });
 
   /* The neighbourhoods, as a way in rather than a label: one row that scrolls
      sideways, ordered by how much is in each, one tap to that area's own page.
@@ -3096,7 +3137,7 @@ async function renderCity(slug, tab, area) {
     class: 'totop', type: 'button', 'aria-label': 'Back to the top',
     onclick: () => window.scrollTo({ top: 0, behavior: 'smooth' })
   }, '\u2191');
-  view.append(h('div', { class: 'stickybar' }, tabs, picker, bar), list);
+  view.append(h('div', { class: 'stickybar' }, viewSwitch, tabs, picker, bar), list);
   document.body.append(toTop);
 
   /* Every area in this city as a picker that stays on screen. The counts come
@@ -3153,6 +3194,14 @@ async function renderCity(slug, tab, area) {
       onclick: () => { fn(); paint(); }
     }, label);
 
+    /* Open now appears only when the hours are complete enough to be honest:
+       four rows in five have to say something before the switch is offered at
+       all. Where the hours are missing it stays hidden rather than guessing. */
+    const timed = tabRows.filter(r => openState(r) !== null).length;
+    if (tabRows.length && timed / tabRows.length >= 0.8) {
+      toggles.append(tog('Open now', f.openNow, () => { f.openNow = !f.openNow; }));
+    }
+
     const vegRows = tabRows.filter(r => vegClass(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
     if (vegRows.length) {
       toggles.append(tog('Veg', f.diet === 'veg', () => {
@@ -3172,6 +3221,13 @@ async function renderCity(slug, tab, area) {
 
   function paint() {
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
+    if (!state.cityView) {
+      const withPhoto = tabRows.filter(r => rowImages(r).length).length;
+      state.cityView = storedView || (tabRows.length && withPhoto / tabRows.length >= 0.6 ? 'area' : 'grid');
+    }
+    /* Drawn on every paint, not only the first: a repaint after the photographs
+       land must not leave the switch behind. */
+    paintViewSwitch();
     let shown = tabRows.filter(r => passes(r));
     /* A veg choice never empties the screen. If every flagged place here says
        the other thing, the choice yields and the list stands: a blank page
@@ -3215,11 +3271,17 @@ async function renderCity(slug, tab, area) {
     const areaItems = [...byArea.entries()]
       .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
     if (state.areaPick && !byArea.has(state.areaPick)) state.areaPick = null;
+    const byAreaView = state.cityView === 'area';
+    list.classList.toggle('byarea', byAreaView);
     drawPicker(areaItems, shown.length);
     drawToggles(tabRows);
     drawRail(areaItems.map(([name, list]) => ({ name, list })));
+    /* The area heading sticks under the sticky bar, so it has to know how tall
+       that bar is on this screen. Measured, not guessed. */
+    const sb = document.querySelector('.stickybar');
+    if (sb) document.documentElement.style.setProperty('--sbh', sb.offsetHeight + 'px');
     const picked = state.areaPick ? (byArea.get(state.areaPick) || []) : shown;
-    const groups = groupRows(entry, picked, { area: !!area, flat: true });
+    const groups = groupRows(entry, picked, { area: !!area, flat: !byAreaView });
     const single = groups.length === 1;
     /* The cards arrive in chunks as the reader scrolls. A tab can hold three
        hundred places, and building every card at once means every photograph
@@ -3228,13 +3290,13 @@ async function renderCity(slug, tab, area) {
     const slots = [];
     for (const g of groups) {
       const box = h('section', { class: 'area' });
-      if (!single && g.name) {
+      if ((!single || byAreaView) && g.name) {
         const noun = kind === 'hotel' ? 'hotel' : 'place';
         box.append(h('div', { class: 'areahead' },
           h('span', { class: 'areaname' }, g.name),
           h('span', { class: 'areacount' }, `${g.list.length} ${noun}${g.list.length === 1 ? '' : 's'}`)));
       }
-      const cards = h('div', { class: kind === 'hotel' ? 'cards hotelcards' : 'cards' });
+      const cards = h('div', { class: (kind === 'hotel' ? 'cards hotelcards' : 'cards') + (byAreaView ? ' areastrip' : '') });
       box.append(cards);
       list.append(box);
       slots.push({ cards, rows: g.list, at: 0 });
@@ -3250,7 +3312,7 @@ async function renderCity(slug, tab, area) {
         const end = Math.min(slot.at + budget, slot.rows.length);
         for (; slot.at < end; slot.at++) {
           const r = slot.rows[slot.at];
-          slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, (area || state.areaPick) ? { noLine: true } : {}));
+          slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, (area || state.areaPick || byAreaView) ? { noLine: true } : {}));
           budget--;
         }
         if (slot.at >= slot.rows.length) si++;
