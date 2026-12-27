@@ -3729,6 +3729,7 @@ async function renderCity(slug, tab, area) {
     list.append(sentinel);
     let si = 0;
     let io = null;
+    let byAreaGuard = 0;
     /* A budget shared across sections starved every section after the first:
        in by-area view the first strip took all 24 cards and every later section
        drew its heading and nothing under it. Each section now fills its own
@@ -3769,6 +3770,16 @@ async function renderCity(slug, tab, area) {
       try { chipsArrows(document.querySelector('.areapick')); } catch (e) { /* the row keeps scrolling by hand */ }
       guardRow(list);
         guardRow(list);
+        /* A section that has not been filled has no height, so filling the
+           sections above the sentinel never moves it out of view. The observer
+           therefore fires once, spends its 24 cards and never comes back -
+           which is why six sections drew and a hundred and twenty-nine stayed
+           blank under their counts. Keep filling while the sentinel is still
+           within the margin. */
+        if (slots.some(sl => sl.at < sl.rows.length) && byAreaGuard < 600) {
+          const sbox = sentinel.getBoundingClientRect();
+          if (sbox.top < (window.innerHeight || 800) + 1200) { byAreaGuard++; setTimeout(addChunk, 0); }
+        }
         return;
       }
       while (si < slots.length && budget > 0) {
