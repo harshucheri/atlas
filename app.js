@@ -3705,10 +3705,15 @@ async function renderCity(slug, tab, area) {
     const slots = [];
     for (const g of groups) {
       const box = h('section', { class: 'area' });
-      if ((!single || byAreaView) && g.name) {
+      /* Rows with no area of their own used to render as a nameless tail: a
+         strip of cards with no heading and no count, after the last named
+         section. In by-area view they get the city's own name so the page
+         accounts for every card it draws. */
+      const gname = g.name || (byAreaView ? (entry.city || entry.slug || 'Other places') : '');
+      if ((!single || byAreaView) && gname) {
         const noun = kind === 'hotel' ? 'hotel' : 'place';
         box.append(h('div', { class: 'areahead' },
-          h('span', { class: 'areaname' }, g.name),
+          h('span', { class: 'areaname' }, gname),
           h('span', { class: 'areacount' }, `${g.list.length} ${noun}${g.list.length === 1 ? '' : 's'}`)));
       }
       const cards = h('div', { class: (kind === 'hotel' ? 'cards hotelcards' : 'cards') + (byAreaView ? ' areastrip' : '') });
@@ -3776,9 +3781,12 @@ async function renderCity(slug, tab, area) {
            which is why six sections drew and a hundred and twenty-nine stayed
            blank under their counts. Keep filling while the sentinel is still
            within the margin. */
+        /* Finish the fill regardless of how fast the reader scrolls: a flick
+           moved the sentinel out of range and left the rest of the page blank.
+           Chunked through setTimeout so the page still paints between passes. */
         if (slots.some(sl => sl.at < sl.rows.length) && byAreaGuard < 600) {
-          const sbox = sentinel.getBoundingClientRect();
-          if (sbox.top < (window.innerHeight || 800) + 1200) { byAreaGuard++; setTimeout(addChunk, 0); }
+          byAreaGuard++;
+          setTimeout(addChunk, 0);
         }
         return;
       }
