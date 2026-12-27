@@ -4006,9 +4006,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=MATOKA%2C+Shawarma+Bar+City+Center&query_place_id=ChIJQw7A6Y6VC0cRKGnRywFbB-c",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Kebab shop in Prague; open Mon–Wed, Sat/Sun 11:00–02:00; holiday hours listed Thu/Fri.",
+  "description": "Kebab shop in Prague; open Mon–Thu, Sat/Sun 11:00–02:00; open Fri 14:30–02:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "02:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -4027,15 +4033,19 @@
      "02:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "02:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "14:30",
+     "02:00"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "02:00"
@@ -4095,9 +4105,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Galata+Restaurant+%28+Turkish+Restaurant+%29&query_place_id=ChIJSQsyYhCVC0cR3HVHrPeiP6g",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Turkish restaurant in Prague; open Mon–Wed, Sun 11:00–23:00; open Sat 09:00–23:30; holiday hours listed Thu/Fri.",
+  "description": "Turkish restaurant in Prague; open Mon–Wed, Fri, Sun 11:00–23:00; open Thu 10:00–23:00; open Sat 09:00–23:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -4116,18 +4132,22 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
+   "thu": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "sat": [
     [
      "09:00",
      "23:30"
-    ]
-   ],
-   "sun": [
-    [
-     "11:00",
-     "23:00"
     ]
    ]
   },
@@ -4179,9 +4199,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=EASY%E2%80%99s+Pizza+by+MATOKA&query_place_id=ChIJRZf-YhGVC0cRdJmUA9bH-3o",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza restaurant in Prague; open Mon–Wed 12:00–02:00; open Sun 12:00–04:00; holiday hours listed Thu–Sat.",
+  "description": "Pizza restaurant in Prague; open Mon–Wed 12:00–02:00; open Thu–Sun 12:00–04:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "04:00"
+    ]
+   ],
    "mon": [
     [
      "12:00",
@@ -4200,10 +4226,19 @@
      "02:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": null,
-   "sun": [
+   "thu": [
+    [
+     "12:00",
+     "04:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "04:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "04:00"
@@ -4263,9 +4298,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Le+Grill+Restaurant&query_place_id=ChIJ-2Qm3pSUC0cRfxXt8DlXd3k",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 07:00–22:30; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Sun 07:00–22:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
    "mon": [
     [
      "07:00",
@@ -4284,15 +4325,19 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "07:00",
      "22:30"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "07:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
     [
      "07:00",
      "22:30"
@@ -4352,9 +4397,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Papaiolo&query_place_id=ChIJ6UoDqhmVC0cRVSSlpdSl3E0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 12:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Sun 12:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "12:00",
@@ -4373,15 +4424,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "12:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "23:00"
@@ -4441,9 +4496,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Veget+bistro+caf%C3%A9&query_place_id=ChIJnagNqfKUC0cRnYwr6Zoi7Os",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Vegetarian restaurant in Prague; open Mon–Wed 08:00–15:00; open Sat/Sun 09:00–14:00; holiday hours listed Thu/Fri.",
+  "description": "Vegetarian restaurant in Prague; open Mon–Fri 08:00–15:00; open Sat/Sun 09:00–14:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
    "mon": [
     [
      "08:00",
@@ -4462,15 +4523,19 @@
      "15:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "09:00",
-     "14:00"
+     "08:00",
+     "15:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "08:00",
+     "15:00"
+    ]
+   ],
+   "sat": [
     [
      "09:00",
      "14:00"
@@ -4530,9 +4595,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Husinec+restaurace&query_place_id=ChIJQT9xoI2UC0cR80X1LJBQJWc",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Sun 11:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -4551,15 +4622,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "23:00"
@@ -4619,9 +4694,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Palo+Verde+Bistro&query_place_id=ChIJN23IztuVC0cRrZdaDYG4Z68",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Vegan restaurant in Prague; open Mon–Wed, Sat/Sun 07:30–22:30; holiday hours listed Thu/Fri.",
+  "description": "Vegan restaurant in Prague; open Mon–Sun 07:30–22:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
    "mon": [
     [
      "07:30",
@@ -4640,15 +4721,19 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "07:30",
      "22:30"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "07:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
     [
      "07:30",
      "22:30"
@@ -4708,9 +4793,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Namaste+India&query_place_id=ChIJi6vBH3CVC0cRzHiMHD00kfg",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Sun 11:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -4729,15 +4820,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "23:00"
@@ -4797,9 +4892,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Hanabi+Sushi+House&query_place_id=ChIJX-7Rkb-UC0cRXI8HFF5YgLE",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Sushi restaurant in Prague; open Mon–Wed, Sat/Sun 12:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Sushi restaurant in Prague; open Mon–Sun 12:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "12:00",
@@ -4818,15 +4919,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "12:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "23:00"
@@ -4886,9 +4991,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Seafood+Market+%26+Grill&query_place_id=ChIJG4cFVqqVC0cRXdv0AOk0UMk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Seafood restaurant in Prague; open Mon–Wed 11:30–22:00; open Sat/Sun 12:00–22:00; holiday hours listed Thu/Fri.",
+  "description": "Seafood restaurant in Prague; open Mon–Fri 11:30–22:00; open Sat/Sun 12:00–22:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -4907,15 +5018,19 @@
      "22:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "12:00",
+     "11:30",
      "22:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:30",
+     "22:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "22:00"
@@ -4970,9 +5085,10 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Trattoria+Cicala&query_place_id=ChIJrZGv_4yUC0cRARRtqKfe2JY",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Italian restaurant in Prague; open Mon–Wed, Sat 12:00–22:30; closed Sun; holiday hours listed Thu/Fri.",
+  "description": "Italian restaurant in Prague; open Mon–Sat 12:00–22:30; closed Sun.",
   "state": "Prague",
   "hours_week": {
+   "sun": [],
    "mon": [
     [
      "12:00",
@@ -4991,15 +5107,24 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "12:00",
      "22:30"
     ]
    ],
-   "sun": []
+   "fri": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
   },
   "photo_file": "photos/prague/trattoria-cicala.jpg"
  },
@@ -5054,9 +5179,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Dim+Sum+Spot+Palack%C3%A9ho&query_place_id=ChIJXduiQcyVC0cRnEYa5Utjw_A",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–22:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Thu, Sat/Sun 11:00–22:00; open Fri 12:00–22:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -5075,15 +5206,19 @@
      "22:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "22:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "22:00"
@@ -5143,9 +5278,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Louvre&query_place_id=ChIJj5XMEO6UC0cRSdD6zoOKd3k",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Prague; open Mon–Wed 08:00–23:30; open Sat/Sun 09:00–23:30; holiday hours listed Thu/Fri.",
+  "description": "Cafe in Prague; open Mon–Fri 08:00–23:30; open Sat/Sun 09:00–23:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "09:00",
+     "23:30"
+    ]
+   ],
    "mon": [
     [
      "08:00",
@@ -5164,15 +5305,19 @@
      "23:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "09:00",
+     "08:00",
      "23:30"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
     [
      "09:00",
      "23:30"
@@ -5232,9 +5377,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Kmotra+Kav%C3%A1rna&query_place_id=ChIJL47Kv_GUC0cRvcN9Fe2zitM",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Pizza restaurant in Prague; open Mon–Sun 11:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -5253,15 +5404,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "23:00"
@@ -5321,9 +5476,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Meat%26Greet+Burgerhouse&query_place_id=ChIJb7J_r5SUC0cRtiCeSW8SOc4",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Hamburger restaurant in Prague; open Mon–Wed 11:00–22:00; open Sat/Sun 12:00–22:00; holiday hours listed Thu/Fri.",
+  "description": "Hamburger restaurant in Prague; open Mon–Fri 11:00–22:00; open Sat/Sun 12:00–22:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -5342,15 +5503,19 @@
      "22:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "12:00",
+     "11:00",
      "22:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "22:00"
@@ -5410,9 +5575,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=%22K%22+-+The+Two+Brothers&query_place_id=ChIJOwkTk7-UC0cRHIN-7Wf9pxs",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian restaurant in Prague; open Mon–Wed 11:00–22:00; open Sat/Sun 12:00–22:00; holiday hours listed Thu/Fri.",
+  "description": "Indian restaurant in Prague; open Mon–Fri 11:00–22:00; open Sat/Sun 12:00–22:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -5431,15 +5602,19 @@
      "22:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "12:00",
+     "11:00",
      "22:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "22:00"
@@ -5499,9 +5674,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurace+U+Pinkas%C5%AF&query_place_id=ChIJd0KKsu2UC0cRHfSkd7GyWUs",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Czech restaurant in Prague; open Mon–Wed, Sat/Sun 10:00–22:30; holiday hours listed Thu/Fri.",
+  "description": "Czech restaurant in Prague; open Mon–Sun 10:00–22:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
    "mon": [
     [
      "10:00",
@@ -5520,15 +5701,19 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "10:00",
      "22:30"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
     [
      "10:00",
      "22:30"
@@ -5609,9 +5794,19 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Grand+Cru+Restaurant&query_place_id=ChIJfcFEdu-UC0cR4RJQnhAMFV0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 11:30–15:00 and 17:30–23:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Sun 11:30–15:00 and 17:30–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -5642,9 +5837,7 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:30",
      "15:00"
@@ -5654,7 +5847,17 @@
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "11:30",
      "15:00"
@@ -5718,9 +5921,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=The+Street+Burgers%2C+Street+food+and+Cocktails%2C+Prague+1&query_place_id=ChIJmd3Gr--UC0cRc0AqyV2gVG8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Hamburger restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Hamburger restaurant in Prague; open Mon–Sun 11:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -5739,15 +5948,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "23:00"
@@ -5807,9 +6020,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Venue&query_place_id=ChIJLYXTn_-VC0cR3pVqK9Rm0b0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Bistro in Prague; open Mon–Wed, Sat/Sun 08:00–18:00; holiday hours listed Thu/Fri.",
+  "description": "Bistro in Prague; open Mon–Sun 08:00–18:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
    "mon": [
     [
      "08:00",
@@ -5828,15 +6047,19 @@
      "18:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "08:00",
      "18:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
     [
      "08:00",
      "18:00"
@@ -5896,9 +6119,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Artisan+Cafe+%26+Bistrot&query_place_id=ChIJ9TkL7u6UC0cRkaZRwLZA1xM",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Cafe in Prague; open Mon–Wed, Sun 09:00–19:00; open Sat 09:00–20:00; holiday hours listed Thu/Fri.",
+  "description": "Cafe in Prague; open Mon–Fri, Sun 09:00–19:00; open Sat 09:00–20:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
    "mon": [
     [
      "09:00",
@@ -5917,18 +6146,22 @@
      "19:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
+   "thu": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
    "sat": [
     [
      "09:00",
      "20:00"
-    ]
-   ],
-   "sun": [
-    [
-     "09:00",
-     "19:00"
     ]
    ]
   },
@@ -5985,9 +6218,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Ribs+of+Prague&query_place_id=ChIJZ4JX-VKVC0cREvoqN13UeB0",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sun 11:30–23:30; open Sat 11:30–00:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Thu, Sun 11:30–23:30; open Fri/Sat 11:30–00:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -6006,18 +6245,22 @@
      "23:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
+    [
+     "11:30",
+     "23:30"
+    ]
+   ],
+   "fri": [
     [
      "11:30",
      "00:00"
     ]
    ],
-   "sun": [
+   "sat": [
     [
      "11:30",
-     "23:30"
+     "00:00"
     ]
    ]
   },
@@ -6074,9 +6317,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Bond+cafe&query_place_id=ChIJbYFeyOuUC0cReIgYdblKWC4",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Coffee shop in Prague; open Mon–Wed 09:00–14:00; open Sat/Sun 09:00–14:30; holiday hours listed Thu/Fri.",
+  "description": "Coffee shop in Prague; open Mon–Fri 09:00–14:00; open Sat/Sun 09:00–14:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "09:00",
+     "14:30"
+    ]
+   ],
    "mon": [
     [
      "09:00",
@@ -6095,15 +6344,19 @@
      "14:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "09:00",
-     "14:30"
+     "14:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "09:00",
+     "14:00"
+    ]
+   ],
+   "sat": [
     [
      "09:00",
      "14:30"
@@ -6163,9 +6416,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=SASY+Pizzeria+Napoletana&query_place_id=ChIJoXG2ph2VC0cRxBKiJ58Ivgw",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Pizza restaurant in Prague; open Mon–Wed, Sat/Sun 11:00–22:30; holiday hours listed Thu/Fri.",
+  "description": "Pizza restaurant in Prague; open Mon–Sun 11:00–22:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -6184,15 +6443,19 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "22:30"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
     [
      "11:00",
      "22:30"
@@ -6272,9 +6535,19 @@
   "link": "https://www.google.com/maps/search/?api=1&query=V+Z%C3%A1ti%C5%A1%C3%AD&query_place_id=ChIJK8NWCe-UC0cRuMPBeoI0Ai8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Fine dining restaurant in Prague; open Mon–Wed, Sat/Sun 11:30–15:00 and 17:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Fine dining restaurant in Prague; open Mon–Sun 11:30–15:00 and 17:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -6305,9 +6578,7 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:30",
      "15:00"
@@ -6317,7 +6588,17 @@
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "11:30",
      "15:00"
@@ -6381,9 +6662,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Yami+Sushi+House&query_place_id=ChIJ02uyjumUC0cRpoLdVxRLOw8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Asian restaurant in Prague; open Mon–Wed, Sat/Sun 12:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Asian restaurant in Prague; open Mon–Wed, Sat/Sun 12:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "12:00",
@@ -6402,15 +6689,7 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
    "sat": [
-    [
-     "12:00",
-     "23:00"
-    ]
-   ],
-   "sun": [
     [
      "12:00",
      "23:00"
@@ -6470,9 +6749,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=U+Malvaze+-+Czech+restaurant&query_place_id=ChIJxTPlUxiVC0cRQL70iM1RtCo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Restaurant in Prague; open Mon–Wed, Sat/Sun 08:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Restaurant in Prague; open Mon–Sun 08:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "08:00",
@@ -6491,15 +6776,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "08:00",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "08:00",
      "23:00"
@@ -6554,9 +6843,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=FOGGYYAMI+Sushi+Prague&query_place_id=ChIJ49qrzXmVC0cR05EpBbCNUvk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Sushi restaurant in Prague; open Mon–Wed, Sun 11:30–02:00; holiday hours listed Thu–Sat.",
+  "description": "Sushi restaurant in Prague; open Mon–Fri, Sun 11:30–02:00; open Sat 11:30–03:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -6575,13 +6870,22 @@
      "02:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": null,
-   "sun": [
+   "thu": [
     [
      "11:30",
      "02:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:30",
+     "03:00"
     ]
    ]
   },
@@ -6638,9 +6942,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Mistral+Cafe&query_place_id=ChIJ9XdFnuiUC0cR78EyLOsi128",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Brunch restaurant in Prague; open Mon–Wed 08:00–18:00; open Sat/Sun 08:30–18:00; holiday hours listed Thu/Fri.",
+  "description": "Brunch restaurant in Prague; open Mon–Wed 08:00–18:00; open Thu 08:30–15:00; open Fri 10:00–18:00; open Sat/Sun 08:30–18:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "08:30",
+     "18:00"
+    ]
+   ],
    "mon": [
     [
      "08:00",
@@ -6659,15 +6969,19 @@
      "18:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "08:30",
+     "15:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
      "18:00"
     ]
    ],
-   "sun": [
+   "sat": [
     [
      "08:30",
      "18:00"
@@ -6727,9 +7041,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=El+Gaucho+Melantrichova&query_place_id=ChIJ-wAbgkWVC0cRA7EV2uOfLIo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steak house in Prague; open Mon–Wed, Sun 11:00–23:00; open Sat 11:00–00:00; holiday hours listed Thu/Fri.",
+  "description": "Steak house in Prague; open Mon–Thu, Sun 11:00–23:00; open Fri/Sat 11:00–00:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -6748,18 +7068,22 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
     [
      "11:00",
      "00:00"
     ]
    ],
-   "sun": [
+   "sat": [
     [
      "11:00",
-     "23:00"
+     "00:00"
     ]
    ]
   },
@@ -6816,9 +7140,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Five+Rivers+Indian+Kitchen+and+Bar&query_place_id=ChIJvSH-6_qVC0cRP_GT6hTdOKQ",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Indian restaurant in Prague; open Mon–Wed, Sat 11:00–22:30; open Sun 12:00–21:30; holiday hours listed Thu/Fri.",
+  "description": "Indian restaurant in Prague; open Mon–Sat 11:00–22:30; open Sun 12:00–21:30.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -6837,18 +7167,22 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:00",
      "22:30"
     ]
    ],
-   "sun": [
+   "fri": [
     [
-     "12:00",
-     "21:30"
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:30"
     ]
    ]
   },
@@ -6925,9 +7259,19 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Field+Restaurant&query_place_id=ChIJxyKFfMKUC0cRauBsYpvume8",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Fine dining restaurant in Prague; open Mon–Wed 11:00–14:30 and 18:00–22:30; open Sat 12:00–15:00 and 18:00–22:30; open Sun 12:00–15:00 and 18:00–22:00; holiday hours listed Thu/Fri.",
+  "description": "Fine dining restaurant in Prague; open Mon–Fri 11:00–14:30 and 18:00–22:30; open Sat 12:00–15:00 and 18:00–22:30; open Sun 12:00–15:00 and 18:00–22:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -6958,8 +7302,26 @@
      "22:30"
     ]
    ],
-   "thu": null,
-   "fri": null,
+   "thu": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
    "sat": [
     [
      "12:00",
@@ -6968,16 +7330,6 @@
     [
      "18:00",
      "22:30"
-    ]
-   ],
-   "sun": [
-    [
-     "12:00",
-     "15:00"
-    ],
-    [
-     "18:00",
-     "22:00"
     ]
    ]
   },
@@ -7034,9 +7386,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Antricote&query_place_id=ChIJz-kIWgmVC0cRCoz0wLe0dCo",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steak house in Prague; open Mon–Wed, Sun 12:30–22:00; open Sat 12:30–00:00; holiday hours listed Thu/Fri.",
+  "description": "Steak house in Prague; open Mon–Wed, Sun 12:30–22:00; open Thu 12:30–23:00; open Fri/Sat 12:30–00:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:30",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "12:30",
@@ -7055,18 +7413,22 @@
      "22:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
+    [
+     "12:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
     [
      "12:30",
      "00:00"
     ]
    ],
-   "sun": [
+   "sat": [
     [
      "12:30",
-     "22:00"
+     "00:00"
     ]
    ]
   },
@@ -7143,9 +7505,19 @@
   "link": "https://www.google.com/maps/search/?api=1&query=La+Degustation+Boh%C3%AAme+Bourgeoise&query_place_id=ChIJV126_8GUC0cR13kZj9XQV-M",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Fine dining restaurant in Prague; open Mon–Wed, Sat/Sun 11:30–15:00 and 18:00–00:00; holiday hours listed Thu/Fri.",
+  "description": "Fine dining restaurant in Prague; open Mon–Sun 11:30–15:00 and 18:00–00:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -7176,9 +7548,7 @@
      "00:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "11:30",
      "15:00"
@@ -7188,7 +7558,17 @@
      "00:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:30",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
     [
      "11:30",
      "15:00"
@@ -7252,9 +7632,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Cafe+No.+3&query_place_id=ChIJkRFYTOqUC0cRFh1yG7gyWJY",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Espresso bar in Prague; open Mon–Wed, Sat 10:00–20:00; open Sun 10:00–18:00; holiday hours listed Thu/Fri.",
+  "description": "Espresso bar in Prague; open Mon–Wed, Sat 10:00–20:00; open Thu 10:00–17:00; open Fri 14:00–20:00; open Sun 10:00–18:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
    "mon": [
     [
      "10:00",
@@ -7273,18 +7659,22 @@
      "20:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
+   "thu": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "14:00",
+     "20:00"
+    ]
+   ],
    "sat": [
     [
      "10:00",
      "20:00"
-    ]
-   ],
-   "sun": [
-    [
-     "10:00",
-     "18:00"
     ]
    ]
   },
@@ -7361,9 +7751,19 @@
   "link": "https://www.google.com/maps/search/?api=1&query=George+Prime+Steak&query_place_id=ChIJh7wXw-iUC0cRQSxnIPnD4gE",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Steak house in Prague; open Mon–Wed, Sat/Sun 12:00–14:30 and 18:00–22:00; holiday hours listed Thu/Fri.",
+  "description": "Steak house in Prague; open Mon–Sun 12:00–14:30 and 18:00–22:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
    "mon": [
     [
      "12:00",
@@ -7394,9 +7794,7 @@
      "22:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
      "12:00",
      "14:30"
@@ -7406,7 +7804,17 @@
      "22:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "14:30"
@@ -7465,9 +7873,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Famous+Kebab&query_place_id=ChIJAzlv_gyVC0cR0wL4LnP_vvI",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Turkish restaurant in Prague; open Mon–Wed, Sun 10:00–03:00; holiday hours listed Thu–Sat.",
+  "description": "Turkish restaurant in Prague; open Mon–Wed, Sun 10:00–03:00; open Thu/Fri 10:00–05:00; open Sat 10:00–06:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "10:00",
+     "03:00"
+    ]
+   ],
    "mon": [
     [
      "10:00",
@@ -7486,13 +7900,22 @@
      "03:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": null,
-   "sun": [
+   "thu": [
     [
      "10:00",
-     "03:00"
+     "05:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "05:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "06:00"
     ]
    ]
   },
@@ -7549,9 +7972,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=U+Pivrnce&query_place_id=ChIJk-Fn7uiUC0cRETi1s2bwOAk",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Czech restaurant in Prague; open Mon–Wed 11:30–23:00; open Sat/Sun 12:00–23:00; holiday hours listed Thu/Fri.",
+  "description": "Czech restaurant in Prague; open Mon–Fri 11:30–23:00; open Sat/Sun 12:00–23:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
    "mon": [
     [
      "11:30",
@@ -7570,15 +7999,19 @@
      "23:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "12:00",
+     "11:30",
      "23:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "23:00"
@@ -7638,9 +8071,15 @@
   "link": "https://www.google.com/maps/search/?api=1&query=Kozlovna+U+Paukerta&query_place_id=ChIJmVcKLu6UC0cRzOzVqTCchpY",
   "source": "Google Maps places search",
   "last_checked": "2026-12-26",
-  "description": "Czech restaurant in Prague; open Mon–Wed 11:00–00:00; open Sat/Sun 12:00–00:00; holiday hours listed Thu/Fri.",
+  "description": "Czech restaurant in Prague; open Mon–Fri 11:00–00:00; open Sat/Sun 12:00–00:00.",
   "state": "Prague",
   "hours_week": {
+   "sun": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -7659,15 +8098,19 @@
      "00:00"
     ]
    ],
-   "thu": null,
-   "fri": null,
-   "sat": [
+   "thu": [
     [
-     "12:00",
+     "11:00",
      "00:00"
     ]
    ],
-   "sun": [
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "00:00"
