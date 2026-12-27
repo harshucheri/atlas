@@ -1919,12 +1919,13 @@ function heroTiles() {
      full width was soft everywhere, and softest on the widest screen. The
      intrinsic size is the real one, so the browser reserves the right box and
      never scales a thumbnail up. */
-  /* A 2400x1000 file across a 1440 band: the Golden Horn at dusk from the
-     Galata side, sharp from the water to the minarets, with the sky calm enough
-     at the top for the wordmark. Credit: Diego Delso, CC BY-SA 4.0. */
+  /* Three widths of one 2400x1160 frame: Hagia Sophia and the Blue Mosque
+     across the water at golden hour. CC0, so no credit line is owed. */
   return h('img', {
-    src: './hero.v3.webp?v=171', sizes: '100vw',
-    alt: '', width: 2400, height: 1000,
+    src: './hero.webp?v=186',
+    srcset: './hero-sm.webp?v=186 700w, ./hero-mid.webp?v=186 1400w, ./hero.webp?v=186 2400w',
+    sizes: '100vw',
+    alt: '', width: 2400, height: 1160,
     decoding: 'async', fetchpriority: 'high'
   });
 }
