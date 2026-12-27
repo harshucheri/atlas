@@ -1523,6 +1523,28 @@ function stripArrows(strip) {
    reader who does not want to drag is never stuck. Applied after the row is in
    the page, because a row only knows whether it overflows once it is laid out. */
 const ARROW_ROWS = '.cards.areastrip, .areapick, .arearail, .tabs, .gallery, .detail-strip';
+
+/* Nothing is drawn larger than its source. A photograph smaller than the box it
+   fills is marked soft and drawn at its own size, so the frame crops it instead
+   of blowing it up: a small file reads as a tight crop, never as a blur. The
+   mark is also what the data audit counts. */
+function guardUpscale(img) {
+  const check = () => {
+    if (!img.naturalWidth || !img.isConnected) return;
+    const box = img.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    const want = Math.max(box.width, box.height) * dpr;
+    if (want > 0 && img.naturalWidth < want * 0.92) {
+      img.dataset.soft = '1';
+      img.classList.add('no-upscale');
+    }
+  };
+  if (img.complete) check(); else img.addEventListener('load', check, { once: true });
+}
+function guardRow(root) {
+  if (!root || !root.querySelectorAll) return;
+  for (const img of root.querySelectorAll('.place-art img, .hotel-art img, .cityhero img, .cover-art img, .areatile img')) guardUpscale(img);
+}
 function attachRowArrows(root) {
   if (!root || !root.querySelectorAll) return;
   for (const row of root.querySelectorAll(ARROW_ROWS)) {
@@ -3577,6 +3599,8 @@ async function renderCity(slug, tab, area) {
         }
         if (state.stripSync) state.stripSync();
         attachRowArrows(list);
+      guardRow(list);
+        guardRow(list);
         return;
       }
       while (si < slots.length && budget > 0) {
