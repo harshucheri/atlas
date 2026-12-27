@@ -100,11 +100,29 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Museu+Judaico+de+S%C3%A3o+Paulo&query_place_id=ChIJSxE9mExYzpQRkGjKllIjR-M",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Museu Judaico de São Paulo, 30-09-2022 (1).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Museu_Judaico_de_S%C3%A3o_Paulo,_30-09-2022_(1).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Museu_Judaico_de_S%C3%A3o_Paulo%2C_30-09-2022_%281%29.jpg/960px-Museu_Judaico_de_S%C3%A3o_Paulo%2C_30-09-2022_%281%29.jpg",
+   "original_width": 1800,
+   "original_height": 4000,
+   "match": "gps",
+   "gps_km": 1.04,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum.",
   "state": "",
-  "alias": "Jewish Museum of São Paulo"
+  "alias": "Jewish Museum of São Paulo",
+  "city_file": "data/cities/sao-paulo.json",
+  "set": {
+   "photo_file": "photos/sao-paulo/museu-judaico-de-s-o-paulo.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Jcornelius",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Museu_Judaico_de_S%C3%A3o_Paulo,_30-09-2022_(1).jpg"
+  }
  },
  {
   "name": "Museum of Art of São Paulo Assis Chateaubriand",
@@ -417,11 +435,29 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Theatro+Municipal+de+S%C3%A3o+Paulo&query_place_id=ChIJi6GKOxFWzpQRHk7k7_d5Wyc",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Interior of the Theatro Municipal de São Paulo.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Theatro_Municipal_de_S%C3%A3o_Paulo.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Interior_of_the_Theatro_Municipal_de_S%C3%A3o_Paulo.jpg/960px-Interior_of_the_Theatro_Municipal_de_S%C3%A3o_Paulo.jpg",
+   "original_width": 2934,
+   "original_height": 2628,
+   "match": "gps",
+   "gps_km": 0.36,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
   "state": "",
-  "alias": "Theatro Municipal (São Paulo)"
+  "alias": "Theatro Municipal (São Paulo)",
+  "city_file": "data/cities/sao-paulo.json",
+  "set": {
+   "photo_file": "photos/sao-paulo/theatro-municipal-de-s-o-paulo-s-n-rep-blica.webp",
+   "photo_source": "Wikimedia Commons (CC0)",
+   "credit": "Wilfredo Rodríguez (Wilfredor)",
+   "image_license": "CC0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Theatro_Municipal_de_S%C3%A3o_Paulo.jpg"
+  }
  },
  {
   "name": "Ibirapuera Park",
@@ -460,10 +496,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Museu+Afro+Brasil&query_place_id=ChIJo2Ygwe9ZzpQRD-ge7J12tnk",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Onesto - Museu Afro Brasil.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Onesto_-_Museu_Afro_Brasil.JPG",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Onesto_-_Museu_Afro_Brasil.JPG",
+   "original_width": 800,
+   "original_height": 340,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in s/n - Vila Mariana.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/sao-paulo.json",
+  "set": {
+   "photo_file": "photos/sao-paulo/museu-afro-brasil-s-n-vila-mariana.webp",
+   "photo_source": "Wikimedia Commons (Public domain)",
+   "credit": "Dornicke",
+   "image_license": "Public domain",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Onesto_-_Museu_Afro_Brasil.JPG"
+  }
  },
  {
   "name": "São Paulo Museum of Modern Art",

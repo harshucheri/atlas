@@ -726,12 +726,30 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Piazza+del+Comune+Cremona/data=!4m7!3m6!1s0x4780ffaebc5a981d:0x9fbeb55526ed42d8!8m2!3d45.1334774!4d10.0248234!16s%2Fg%2F11vclwj49_!19sChIJHZhavK7_gEcR2ELtJlW1vp8",
-  "source": "gmaps_place",
+  "source": {
+   "commons_title": "File:Piazza del Comune, Cremona.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Comune,_Cremona.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Piazza_del_Comune%2C_Cremona.jpg/960px-Piazza_del_Comune%2C_Cremona.jpg",
+   "original_width": 10942,
+   "original_height": 3926,
+   "match": "gps",
+   "gps_km": 0.02,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Main square with the cathedral, the baptistery and the Torrazzo.",
   "state": "",
   "lat": 45.1334774,
-  "lng": 10.0248234
+  "lng": 10.0248234,
+  "city_file": "data/cities/cremona.json",
+  "set": {
+   "photo_file": "photos/cremona/piazza-del-comune-cremona-piazza-del-comune.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Davide Mauro",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Piazza_del_Comune,_Cremona.jpg"
+  }
  },
  {
   "name": "La Golena",

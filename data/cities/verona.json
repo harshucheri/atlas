@@ -1319,10 +1319,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Piazza+dei+Signori/data=!4m7!3m6!1s0x477f5f499e42269d:0x4c489626fcf177d5!8m2!3d45.4435331!4d10.9982135!16s%2Fm%2F04kk4vb!19sChIJnSZCnklff0cR1Xfx_CaWSEw",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:Piazza dei Signori (Verona).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori_(Verona).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Piazza_dei_Signori_%28Verona%29.jpg/960px-Piazza_dei_Signori_%28Verona%29.jpg",
+   "original_width": 7049,
+   "original_height": 6028,
+   "match": "gps",
+   "gps_km": 0.09,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
-  "state": "Veneto"
+  "state": "Veneto",
+  "city_file": "data/cities/verona.json",
+  "set": {
+   "photo_file": "photos/verona/piazza-dei-signori-borgo-trento.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Didier Descouens",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori_(Verona).jpg"
+  }
  },
  {
   "name": "Fontana di Madonna Verona",
@@ -1698,10 +1716,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Ponte+Nuovo/data=!4m7!3m6!1s0x477f5f49d8b52633:0x1e7d1b22c7a82173!8m2!3d45.4426334!4d11.0015591!16s%2Fg%2F120hnp9h!19sChIJMya12Elff0cRcyGoxyIbfR4",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:San Tommaso Cantuariense, Ponte Nuovo (Verona).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:San_Tommaso_Cantuariense,_Ponte_Nuovo_(Verona).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/San_Tommaso_Cantuariense%2C_Ponte_Nuovo_%28Verona%29.jpg/960px-San_Tommaso_Cantuariense%2C_Ponte_Nuovo_%28Verona%29.jpg",
+   "original_width": 1735,
+   "original_height": 2318,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Bridge in Borgo Trento.",
-  "state": "Veneto"
+  "state": "Veneto",
+  "city_file": "data/cities/verona.json",
+  "set": {
+   "photo_file": "photos/verona/ponte-nuovo-borgo-trento.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "San_Tommaso_Cantuariense_e_Ponte_Nuovo_(Verona)",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:San_Tommaso_Cantuariense,_Ponte_Nuovo_(Verona).jpg"
+  }
  },
  {
   "name": "Giardini Alessandro Canestrari",

@@ -881,10 +881,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Zugspitzplatt&query_place_id=ChIJx3IIjMECnUcRtJ76blehWm8",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Zugspitzplatt HQ.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Zugspitzplatt_HQ.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Zugspitzplatt_HQ.jpg/960px-Zugspitzplatt_HQ.jpg",
+   "original_width": 2048,
+   "original_height": 1536,
+   "match": "city",
+   "gps_km": 10.34,
+   "city_in_metadata": true,
+   "flag": "city_only_common_name"
+  },
   "last_checked": "2026-12-26",
   "description": "Attraction.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/garmisch-partenkirchen.json",
+  "set": {
+   "photo_file": "photos/garmisch-partenkirchen/zugspitzplatt.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "Heinrich Stürzl",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Zugspitzplatt_HQ.jpg"
+  }
  },
  {
   "name": "Partnach Gorge",

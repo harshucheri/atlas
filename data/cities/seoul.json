@@ -414,10 +414,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Deoksugung+Palace&query_place_id=ChIJMcWZMY2ifDUR2NLv8F3Togc",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Deoksugung Palace in winter.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Deoksugung_Palace_in_winter.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Deoksugung_Palace_in_winter.jpg/960px-Deoksugung_Palace_in_winter.jpg",
+   "original_width": 5184,
+   "original_height": 3456,
+   "match": "gps",
+   "gps_km": 0.32,
+   "city_in_metadata": false,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Tourist attraction.",
-  "state": "Seoul"
+  "state": "Seoul",
+  "city_file": "data/cities/seoul.json",
+  "set": {
+   "photo_file": "photos/seoul/deoksugung-palace.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "이창로",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Deoksugung_Palace_in_winter.jpg"
+  }
  },
  {
   "name": "N Seoul Tower",
@@ -435,10 +453,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=N+Seoul+Tower&query_place_id=ChIJqWqOqFeifDURpYJ5LnxX-Fw",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Seoul City Core from N-Seoul Tower (5464351080).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Seoul_City_Core_from_N-Seoul_Tower_(5464351080).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Seoul_City_Core_from_N-Seoul_Tower_%285464351080%29.jpg/960px-Seoul_City_Core_from_N-Seoul_Tower_%285464351080%29.jpg",
+   "original_width": 1000,
+   "original_height": 750,
+   "match": "gps",
+   "gps_km": 2.26,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
-  "state": "Seoul"
+  "state": "Seoul",
+  "city_file": "data/cities/seoul.json",
+  "set": {
+   "photo_file": "photos/seoul/n-seoul-tower-105-namsangongwon-gil.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 2.0)",
+   "credit": "InSapphoWeTrust from Los Angeles, California, USA",
+   "image_license": "CC BY-SA 2.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Seoul_City_Core_from_N-Seoul_Tower_(5464351080).jpg"
+  }
  },
  {
   "name": "National Palace Museum of Korea",

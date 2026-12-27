@@ -372,10 +372,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Cheongna+Hill&query_place_id=ChIJuUkBT-vjZTURFsQcK-v-_ug",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Cheongna hill station.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Cheongna_hill_station.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cheongna_hill_station.jpg/960px-Cheongna_hill_station.jpg",
+   "original_width": 1113,
+   "original_height": 1232,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/daegu.json",
+  "set": {
+   "photo_file": "photos/daegu/cheongna-hill-2029-dalgubeol-daero.webp",
+   "photo_source": "Wikimedia Commons (CC0)",
+   "credit": "기여자",
+   "image_license": "CC0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Cheongna_hill_station.jpg"
+  }
  },
  {
   "name": "DTC Textile Museum",
@@ -939,10 +957,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Suseongmot&query_place_id=ChIJyQ-RGs3jZTURFrdZIq8uTKI",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Suseongmot TBC Station 20150424 170911.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Suseongmot_TBC_Station_20150424_170911.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Suseongmot_TBC_Station_20150424_170911.jpg/960px-Suseongmot_TBC_Station_20150424_170911.jpg",
+   "original_width": 3264,
+   "original_height": 2448,
+   "match": "city",
+   "gps_km": 4.81,
+   "city_in_metadata": true,
+   "flag": "city_only_common_name"
+  },
   "last_checked": "2026-12-26",
   "description": "Park in Dusan-dong.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/daegu.json",
+  "set": {
+   "photo_file": "photos/daegu/suseongmot-dusan-dong.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "안우석",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Suseongmot_TBC_Station_20150424_170911.jpg"
+  }
  },
  {
   "name": "Waryong Park",

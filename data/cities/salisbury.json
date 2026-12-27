@@ -453,10 +453,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Poultry+Cross&query_place_id=ChIJGWDjA_Hrc0gRu567WT1LMws",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Salisbury - Poultry Cross - geograph.org.uk - 2910723.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Salisbury_-_Poultry_Cross_-_geograph.org.uk_-_2910723.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Salisbury_-_Poultry_Cross_-_geograph.org.uk_-_2910723.jpg",
+   "original_width": 800,
+   "original_height": 600,
+   "match": "gps",
+   "gps_km": 0.08,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/salisbury.json",
+  "set": {
+   "photo_file": "photos/salisbury/poultry-cross-salisbury-sp1-1th.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 2.0)",
+   "credit": "Chris Talbot",
+   "image_license": "CC BY-SA 2.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Salisbury_-_Poultry_Cross_-_geograph.org.uk_-_2910723.jpg"
+  }
  },
  {
   "name": "Salisbury Cathedral",
@@ -747,10 +765,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Stonehenge&query_place_id=ChIJEfYKhTvmc0gR3dLTvOJwkZc",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Stonehenge, Salisbury retouched.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Salisbury_retouched.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Stonehenge%2C_Salisbury_retouched.jpg/960px-Stonehenge%2C_Salisbury_retouched.jpg",
+   "original_width": 3264,
+   "original_height": 2228,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": "city_only_common_name"
+  },
   "last_checked": "2026-12-26",
   "description": "",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/salisbury.json",
+  "set": {
+   "photo_file": "photos/salisbury/stonehenge-salisbury-sp4-7de.webp",
+   "photo_source": "Wikimedia Commons (CC BY 3.0)",
+   "credit": "Operarius",
+   "image_license": "CC BY 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Salisbury_retouched.jpg"
+  }
  },
  {
   "name": "National Trust - Pepperbox Hill",

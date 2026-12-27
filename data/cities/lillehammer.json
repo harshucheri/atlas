@@ -120,10 +120,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Maihaugen&query_place_id=ChIJ_Q1T-wGIakYRqk9nRr26uOw",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Lillehammer-Maihaugen, skreddersøm (2).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Lillehammer-Maihaugen,_skredders%C3%B8m_(2).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lillehammer-Maihaugen%2C_skredders%C3%B8m_%282%29.jpg/960px-Lillehammer-Maihaugen%2C_skredders%C3%B8m_%282%29.jpg",
+   "original_width": 3968,
+   "original_height": 2976,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": "city_only_common_name"
+  },
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/lillehammer.json",
+  "set": {
+   "photo_file": "photos/lillehammer/maihaugen.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Palickap",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Lillehammer-Maihaugen,_skredders%C3%B8m_(2).jpg"
+  }
  },
  {
   "name": "Tyrili Climbing",
@@ -267,10 +285,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Lillehammer+Church&query_place_id=ChIJN1HT_gaIakYRP3WVMI4EC24",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Lillehammer Church.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Lillehammer_Church.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Lillehammer_Church.jpg/960px-Lillehammer_Church.jpg",
+   "original_width": 3024,
+   "original_height": 4032,
+   "match": "gps",
+   "gps_km": 0.41,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Church.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/lillehammer.json",
+  "set": {
+   "photo_file": "photos/lillehammer/lillehammer-church.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Bitte Sveen",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Lillehammer_Church.jpg"
+  }
  },
  {
   "name": "Lillehammer Olympic Park",

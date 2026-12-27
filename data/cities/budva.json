@@ -461,10 +461,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Citadela+Budva&query_place_id=ChIJL40vd5PUTRMR5kirTgql-Vk",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Citadela Budva.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Citadela_Budva.JPG",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Citadela_Budva.JPG/960px-Citadela_Budva.JPG",
+   "original_width": 1279,
+   "original_height": 865,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum.",
-  "state": "Budva"
+  "state": "Budva",
+  "city_file": "data/cities/budva.json",
+  "set": {
+   "photo_file": "photos/budva/citadela-budva.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "Decius",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Citadela_Budva.JPG"
+  }
  },
  {
   "name": "Fort Mogren",

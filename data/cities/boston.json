@@ -597,10 +597,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=USS+Constitution&query_place_id=ChIJU4NB08Fx44kRLFQMqMDCm1Y",
-  "source": "Google Maps",
+  "source": {
+   "commons_title": "File:USS Constitution 3.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:USS_Constitution_3.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/USS_Constitution_3.jpg/960px-USS_Constitution_3.jpg",
+   "original_width": 3024,
+   "original_height": 4032,
+   "match": "gps",
+   "gps_km": 1.58,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in Charlestown.",
-  "state": "Massachusetts"
+  "state": "Massachusetts",
+  "city_file": "data/cities/boston.json",
+  "set": {
+   "photo_file": "photos/boston/uss-constitution-charlestown.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "CurlingMan13",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:USS_Constitution_3.jpg"
+  }
  },
  {
   "name": "USS Constitution Museum",

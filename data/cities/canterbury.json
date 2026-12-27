@@ -957,10 +957,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Christ+Church+Gate&query_place_id=ChIJXS7KWLXL3kcRygUlAkViZjE",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Canterbury Christ Church Gate detail 02.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Canterbury_Christ_Church_Gate_detail_02.JPG",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Canterbury_Christ_Church_Gate_detail_02.JPG/960px-Canterbury_Christ_Church_Gate_detail_02.JPG",
+   "original_width": 2371,
+   "original_height": 3685,
+   "match": "gps",
+   "gps_km": 0.09,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/canterbury.json",
+  "set": {
+   "photo_file": "photos/canterbury/christ-church-gate.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Ad Meskens",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Canterbury_Christ_Church_Gate_detail_02.JPG"
+  }
  },
  {
   "name": "Royal Museum (The Beaney)",
@@ -978,10 +996,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Royal+Museum+%28The+Beaney%29&query_place_id=ChIJZZPbfrXL3kcR7wsM0xvtl6M",
-  "source": "Google Maps places search",
+  "source": {
+   "commons_title": "File:Royal Museum (The Beaney) 7.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Royal_Museum_(The_Beaney)_7.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Royal_Museum_%28The_Beaney%29_7.jpg/960px-Royal_Museum_%28The_Beaney%29_7.jpg",
+   "original_width": 6240,
+   "original_height": 4160,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in Canterbury CT1 2JE.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/canterbury.json",
+  "set": {
+   "photo_file": "photos/canterbury/royal-museum-the-beaney.webp",
+   "photo_source": "Wikimedia Commons (CC BY 4.0)",
+   "credit": "IreneAl",
+   "image_license": "CC BY 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Royal_Museum_(The_Beaney)_7.jpg"
+  }
  },
  {
   "name": "Canterbury Roman Museum",

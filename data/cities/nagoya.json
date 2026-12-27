@@ -897,10 +897,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Nagoya+Castle&query_place_id=ChIJse-wx8t2A2ARd6Z1knjp07k",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Nagoya Castle(Larger).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle(Larger).jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nagoya_Castle%28Larger%29.jpg/960px-Nagoya_Castle%28Larger%29.jpg",
+   "original_width": 3840,
+   "original_height": 2160,
+   "match": "gps",
+   "gps_km": 0.66,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Castle with golden shachihoko on the roof and a rebuilt palace.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/nagoya.json",
+  "set": {
+   "photo_file": "photos/nagoya/nagoya-castle-1-1-honmaru.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 3.0)",
+   "credit": "Base64",
+   "image_license": "CC BY-SA 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle(Larger).jpg"
+  }
  },
  {
   "name": "Port Of Nagoya Public Aquarium",
@@ -1023,10 +1041,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Aichi+Prefectural+Museum+Of+Art&query_place_id=ChIJD5FhuNBwA2ARhC5UKiCL4Qg",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Aichi-Prefectural-Museum-of-Art-3.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Aichi-Prefectural-Museum-of-Art-3.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Aichi-Prefectural-Museum-of-Art-3.jpg/960px-Aichi-Prefectural-Museum-of-Art-3.jpg",
+   "original_width": 2047,
+   "original_height": 1407,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Museum in -chōme-13-2 Higashisakura.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/nagoya.json",
+  "set": {
+   "photo_file": "photos/nagoya/aichi-prefectural-museum-of-art-1-ch-me-13-2-higashisakura.webp",
+   "photo_source": "Wikimedia Commons (CC0)",
+   "credit": "Evelyn-rose",
+   "image_license": "CC0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Aichi-Prefectural-Museum-of-Art-3.jpg"
+  }
  },
  {
   "name": "Meijō Park",
@@ -1044,10 +1080,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Meij%C5%8D+Park&query_place_id=ChIJGXlLvcp2A2ARjzehP-PoMqk",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Aichi Gakuin University (Meijō Park Campus).JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Aichi_Gakuin_University_(Meij%C5%8D_Park_Campus).JPG",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Aichi_Gakuin_University_%28Meij%C5%8D_Park_Campus%29.JPG/960px-Aichi_Gakuin_University_%28Meij%C5%8D_Park_Campus%29.JPG",
+   "original_width": 4800,
+   "original_height": 2560,
+   "match": "gps",
+   "gps_km": 0.61,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Park in -chōme-2-25 Meijō.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/nagoya.json",
+  "set": {
+   "photo_file": "photos/nagoya/meij-park-1-ch-me-2-25-meij.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Alpsdake",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Aichi_Gakuin_University_(Meij%C5%8D_Park_Campus).JPG"
+  }
  },
  {
   "name": "Nagoya City Archives and Museum",

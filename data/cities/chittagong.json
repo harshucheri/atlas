@@ -834,10 +834,28 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=CRB+Chittagong&query_place_id=ChIJwVFl0IvZrDARNFTix7t1mOU",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:An old tree at CRB ,Chittagong.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:An_old_tree_at_CRB_,Chittagong.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/An_old_tree_at_CRB_%2CChittagong.jpg/960px-An_old_tree_at_CRB_%2CChittagong.jpg",
+   "original_width": 4160,
+   "original_height": 3120,
+   "match": "gps",
+   "gps_km": 1.01,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Park in C.R.B. Rd.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/chittagong.json",
+  "set": {
+   "photo_file": "photos/chittagong/crb-chittagong-c-r-b-rd.webp",
+   "photo_source": "Wikimedia Commons (CC BY-SA 4.0)",
+   "credit": "Salim Khandoker",
+   "image_license": "CC BY-SA 4.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:An_old_tree_at_CRB_,Chittagong.jpg"
+  }
  },
  {
   "name": "Jamiatul Falah National Mosque",
@@ -1149,9 +1167,27 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Chandanpura+Masjid&query_place_id=ChIJv2G1JlwnrTARkF-UBE8FUtA",
-  "source": "Google Maps place data",
+  "source": {
+   "commons_title": "File:Chandanpura Masjid, Chittagong, Bangladesh.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Chandanpura_Masjid,_Chittagong,_Bangladesh.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chandanpura_Masjid%2C_Chittagong%2C_Bangladesh.jpg/960px-Chandanpura_Masjid%2C_Chittagong%2C_Bangladesh.jpg",
+   "original_width": 1500,
+   "original_height": 1000,
+   "match": "city",
+   "gps_km": null,
+   "city_in_metadata": true,
+   "flag": ""
+  },
   "last_checked": "2026-12-26",
   "description": "Mosque in Siraj Ud Dowla.",
-  "state": ""
+  "state": "",
+  "city_file": "data/cities/chittagong.json",
+  "set": {
+   "photo_file": "photos/chittagong/chandanpura-masjid-siraj-ud-dowla.webp",
+   "photo_source": "Wikimedia Commons (CC BY 3.0)",
+   "credit": "Astrothomas",
+   "image_license": "CC BY 3.0",
+   "image_source": "https://commons.wikimedia.org/wiki/File:Chandanpura_Masjid,_Chittagong,_Bangladesh.jpg"
+  }
  }
 ]
