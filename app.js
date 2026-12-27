@@ -4,7 +4,7 @@ const DATA_DIR = 'data/cities/';
 /* The city positions are their own file, so they carry their own stamp: a
    phone that asked for it while it was missing must not keep the miss. It
    moves with every build, which is at least as often as the file does. */
-const GEO_V = '126';
+const GEO_V = '144';
 /* Data changes without the shell changing, so every data URL carries the cut
    it was built against. A push is a new URL, which no cache can answer from
    the old one, and the previous copy simply stops being asked for.
@@ -24,7 +24,7 @@ const SESSION_KEY = 'gp.session.v1';
 /* Four tabs, fixed. Anything a row calls nightlife or a day trip is folded into
    the tab it belongs to, and nothing else ever adds a fifth. */
 const KIND_META = {
-  eat: { label: 'Eat', tab: 'eat', count: 'to eat', plural: 'places to eat' },
+  eat: { label: 'Dining', tab: 'eat', count: 'to eat', plural: 'places to dine' },
   sight: { label: 'Sights', tab: 'sights', count: 'to see', plural: 'sights' },
   activity: { label: 'Activities', tab: 'activities', count: 'to do', plural: 'activities' },
   hotel: { label: 'Hotels', tab: 'hotels', count: 'to stay', plural: 'hotels' }
@@ -78,7 +78,9 @@ const state = {
   geo: null,
   photoCache: new Map(),
   photoLoading: new Map(),
-  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: readDiet(), menuVeg: readMenuVeg(), cats: new Set() },
+  menus: new Map(),
+  menuLoading: new Map(),
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: readDiet(), menuVeg: readMenuVeg(), cats: new Set(), serves: new Set() },
   search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
             attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
@@ -86,7 +88,11 @@ const state = {
   rates: null,
   current: null,
   lastTab: null,
-  repaint: null
+  repaint: null,
+  /* The area the reader picked on a city page, and the city it belongs to, so
+     the choice survives a tab change and does not follow them to another city. */
+  areaPick: null,
+  pickSlug: null
 };
 let routeToken = 0;
 let lastRoute = '';
@@ -724,6 +730,22 @@ async function loadPhotos(slug) {
   return p;
 }
 
+/* A menu is its own small file, one per place, fetched only when the place
+   page opens. Menus were 85% of a city file's weight (Bengaluru 641 KB gzipped
+   against 84 KB without them) and the list never needs them. */
+async function loadMenu(slug, i) {
+  const key = slug + ':' + i;
+  if (state.menus.has(key)) return state.menus.get(key);
+  if (state.menuLoading.has(key)) return state.menuLoading.get(key);
+  const p = fetch(dq('data/menus/' + slug + '/' + i + '.json'))
+    .then(res => (res.ok ? res.json() : null))
+    .catch(() => null)
+    .then(d => { state.menus.set(key, d); return d; })
+    .finally(() => state.menuLoading.delete(key));
+  state.menuLoading.set(key, p);
+  return p;
+}
+
 /* The row is asked first, by its link and then by its name and area. A file
    written before either of those still answers by position, but only after no
    key matched, so a keyed file can never be overridden by a stale index. */
@@ -1030,9 +1052,11 @@ function groupRows(entry, rows, opts) {
   const useCat = (!byTown && withArea < rows.length * 0.4) || (isActivity && actCats.size >= 2);
   const map = new Map();
   for (const r of body) {
-    const key = useCat
-      ? (catLabelFor(r) || (isActivity ? '' : 'Other'))
-      : (byTown ? (r.city || '') : areaKey(r));
+    const key = opts.flat
+      ? ''
+      : (useCat
+        ? (catLabelFor(r) || (isActivity ? '' : 'Other'))
+        : (byTown ? (r.city || '') : areaKey(r)));
     if (!map.has(key)) map.set(key, []);
     map.get(key).push(r);
   }
@@ -1051,10 +1075,9 @@ function groupRows(entry, rows, opts) {
     landmarks.sort((a, b) => String(a.name).localeCompare(String(b.name)));
     groups.unshift({ name: 'Landmarks', list: landmarks, score: 0, reviews: 0 });
   }
-  if (picks.length) {
-    picks.sort((a, b) => String(a.name).localeCompare(String(b.name)));
-    groups.unshift({ name: 'Picks', list: picks, score: 0, reviews: 0 });
-  }
+  /* No separate Picks group: the eat tab is one list, ordered by the same
+     rule as everything else. The flag stays in the data, unused here. */
+  void picks;
   return groups;
 }
 
@@ -1189,6 +1212,11 @@ function dietKeep(r, diet, dataPresent) {
 }
 function dietMatches(r) { return dietKeep(r, state.filters.diet, !!state.dietData); }
 
+/* A field that should be text but arrived as a structure must not throw. Hours
+   come as a week map on every row that carries a menu, so "(row.hours || '')"
+   followed by .trim() killed the whole place page for 257 Bengaluru rows. */
+function txt(v) { return typeof v === 'string' ? v : ''; }
+
 function priceBand(r) {
   const s = (r.price_note || '').trim();
   if (!s) return 'none';
@@ -1223,7 +1251,34 @@ function passes(r) {
   if (f.cats.size && !f.cats.has(catLabelFor(r))) return false;
   if (!dietMatches(r)) return false;
   if (f.priceBand !== 'any' && priceBand(r) !== f.priceBand) return false;
+  if (f.serves && f.serves.size) {
+    /* The city list carries three flags per row, worked out from the menu when
+       the data was cut, so the list can answer this without the menu itself. */
+    const flags = String(r.serves || '') || (r.menu ? menuSections(r) : '');
+    for (const t of f.serves) {
+      if (r.menu && !r.serves) { if (!SERVES[t] || !SERVES[t].test(flags)) return false; }
+      else if (flags.indexOf(SERVE_LETTER[t]) < 0) return false;
+    }
+  }
   return true;
+}
+
+/* What a place's own menu says it serves. The section headings of a published
+   menu are the only evidence used: a place with no menu read answers nothing,
+   and nothing is inferred from the kind of place it is. */
+const SERVE_LETTER = { drinks: 'd', alcohol: 'a', dessert: 's' };
+const SERVES = {
+  drinks: /beverage|drink|shake|juice|coffee|tea\b|mocktail|smoothie|lassi|soda|cooler/,
+  alcohol: /cocktail|wine|beer|whisk|whisky|liquor|spirit|alcohol|sangria|margarita|\brum\b|vodka|\bgin\b|tequila/,
+  dessert: /dessert|ice ?cream|cake|pastry|sweet|gelato|brownie|pudding/
+};
+function menuSections(r) {
+  const out = [];
+  const m = r && r.menu;
+  if (Array.isArray(m)) {
+    for (const it of m) { if (it && it.sec) out.push(String(it.sec).toLowerCase()); }
+  }
+  return out.join(' | ');
 }
 function activeFilterCount() {
   const f = state.filters;
@@ -1250,7 +1305,7 @@ function writeDiet(v) {
 }
 
 function resetFilters() {
-  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set() };
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set(), serves: new Set() };
 }
 
 /* The page a stalled phone can be asked to open: what the app was doing, how
@@ -1316,7 +1371,30 @@ function diagUnder() {
 
 /* ---------- routing ---------- */
 
+/* A screen that fails still has to be a screen. Whatever goes wrong inside a
+   render, the reader gets a way out instead of the skeleton cards forever. */
+function routeFailed(e) {
+  try { console.error(e); } catch (x) { /* nothing to do */ }
+  const view = $('#view');
+  if (!view) return;
+  view.innerHTML = '';
+  view.append(h('div', { class: 'pad' },
+    h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+    h('div', { class: 'empty' },
+      h('h2', null, 'That screen could not be drawn'),
+      h('p', null, 'Part of the page failed to load. Everything else still works.'),
+      h('p', null, h('button', { class: 'btn btn-primary', type: 'button', onclick: () => route() }, 'Try again')))));
+}
+
 function route() {
+  try {
+    const out = routeInner();
+    if (out && typeof out.catch === 'function') out.catch(routeFailed);
+    return out;
+  } catch (e) { routeFailed(e); }
+}
+
+function routeInner() {
   const raw = location.hash.replace(/^#/, '') || '/';
   const parts = raw.split('/').filter(Boolean);
   /* Memo the screen being left, then stop auto-memos until the new screen has
@@ -1431,6 +1509,76 @@ function linkLabel(url) {
   return bare.replace(/\.(com|in|org|net|co\.uk|ae|sg|th|id)$/, '').replace(/^./, c => c.toUpperCase()) || 'Open';
 }
 
+/* The two facts a card can carry: how it is rated, and what it costs. Both are
+   written from the fields rather than printed from price_note, because that
+   string sometimes carries the name of the site it came from, and because the
+   card has no room for a sentence. */
+function ratingFacts(row) {
+  const n = parseFloat(String(row.rating == null ? '' : row.rating).replace(',', '.'));
+  if (!isFinite(n) || n <= 0) return null;
+  const scale = Number(row.rating_scale) > 0 ? Number(row.rating_scale) : 5;
+  const shown = (Math.round(n * 10) / 10).toFixed(1).replace(/\.0$/, '');
+  const head = shown + '/' + scale;
+  const cnt = parseInt(String(row.review_count == null ? '' : row.review_count).replace(/[^0-9]/g, ''), 10);
+  /* A rating without a count says only the rating: a zero would read as nobody
+     having rated it, which is not what a missing count means. */
+  if (!isFinite(cnt) || cnt <= 0) return head;
+  return head + ' \u00b7 ' + num(cnt) + (cnt === 1 ? ' rating' : ' ratings');
+}
+
+function costFacts(row) {
+  const note = txt(row.price_note).trim();
+  if (!note) return null;
+  const low = note.toLowerCase();
+  if (low.indexOf('free') === 0) return 'free';
+  if (low.indexOf('ticketed') >= 0) return 'ticketed';
+  const p = parsePrice(note);
+  if (!p) return null;
+  const shown = convertMoney(p.amount, p.code, displayCurrency()) || money(p.amount, p.code);
+  const kind = canonKind(row.kind);
+  if (kind === 'eat') return low.indexOf('for two') >= 0 ? 'about ' + shown + ' for two' : 'about ' + shown;
+  if (kind === 'activity') return low.indexOf('per person') >= 0 ? 'from ' + shown + ' per person' : 'from ' + shown;
+  if (kind === 'sight') return shown + ' entry';
+  return null;
+}
+
+function placeFacts(row) {
+  const kids = [];
+  const r = ratingFacts(row);
+  if (r) kids.push(h('span', { class: 'pf-r' }, r));
+  const c = costFacts(row);
+  if (c) kids.push(h('span', { class: 'pf-c' }, c));
+  return kids.length ? h('p', { class: 'place-facts' }, kids) : null;
+}
+
+/* A place with no photograph gets a made thing, not a hole: its own name,
+   its category and its area set on the card's surface, in the card's own
+   shape. The mark says what kind of place it is at a glance. */
+/* A card with no photograph is still a card. The tile carries what the eye
+   would otherwise hunt for: what kind of place it is, its own line about
+   itself, and the two numbers a reader compares with. The card body drops its
+   facts line under a tile, because they are already here. */
+function emptyArt(row, entry) {
+  const kind = canonKind(row.kind);
+  const cat = String(row.category || '').trim();
+  const desc = String(row.room || row.description || '').trim();
+  /* One line has room for one number, so the rating gives up its review count
+     on the tile; the card body still prints both. */
+  const rating = (ratingFacts(row) || '').split(' \u00b7 ')[0];
+  const cost = costFacts(row);
+  const foot = (rating || cost)
+    ? h('span', { class: 'tn-foot' },
+        rating ? h('span', { class: 'tn-r' }, rating) : null,
+        cost ? h('span', { class: 'tn-p' }, cost) : null)
+    : null;
+  return h('div', { class: 'tn tn-' + kind },
+    h('span', { class: 'tn-top' },
+      h('span', { class: 'tn-mark' }, icon(glyphFor(row))),
+      cat ? h('span', { class: 'tn-cat' }, cat) : null),
+    desc ? h('span', { class: 'tn-desc' }, desc) : null,
+    foot);
+}
+
 function placeCard(entry, row, i, opts) {
   opts = opts || {};
   const href = i == null ? `#/city/${entry.slug}` : (opts.hotel ? `#/h/${entry.slug}/${i}` : `#/p/${entry.slug}/${i}`);
@@ -1448,11 +1596,11 @@ function placeCard(entry, row, i, opts) {
   const art = h('div', { class: 'place-art' });
   if (url) {
     const img = thumbWithFallback(url, '', href);
-    /* A file that is missing falls back to the mark, never to a broken image. */
-    img.addEventListener('error', () => { art.innerHTML = ''; art.append(glyphNode(row)); });
+    /* A file that is missing falls back to the tile, never to a broken image. */
+    img.addEventListener('error', () => { art.innerHTML = ''; art.append(emptyArt(row, entry)); });
     art.append(img);
   } else {
-    art.append(glyphNode(row));
+    art.append(emptyArt(row, entry));
   }
 
   const link = h('a', { class: 'place', href },
@@ -1461,6 +1609,7 @@ function placeCard(entry, row, i, opts) {
       h('h3', { class: 'place-name' }, row.name,
         vegClass(row) === 'veg' ? h('span', { class: 'pureveg' }, 'Pure veg') : null),
       line ? h('p', { class: 'place-line' }, line) : null,
+      placeFacts(row),
       open ? h('p', { class: 'place-open' + (open.open ? ' is-open' : '') },
         h('span', { class: 'open-dot' }), open.open ? 'Open now' : 'Closed') : null));
 
@@ -1473,7 +1622,7 @@ function hotelCard(entry, row) {
   /* The same chain as every other card, so a hotel that arrives with img
      instead of photo is not shown as "No photo". */
   const photo = (rowImages(row)[0] || '').trim();
-  const blank = () => h('div', { class: 'hotel-art-none' }, h('span', null, 'No photo'));
+  const blank = () => emptyArt(row, entry);
   let art = blank();
   if (photo) {
     art = h('img', { class: 'hotel-art-img', src: photo, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
@@ -1501,7 +1650,7 @@ function hotelCard(entry, row) {
       h('h3', { class: 'hotel-name' }, row.name),
       metaKids.length ? h('p', { class: 'hotel-line' }, metaKids) : null,
       meta,
-      (row.price_note || '').trim() ? h('p', { class: 'hotel-price' }, priceText(row.price_note)) : null)
+      txt(row.price_note).trim() ? h('p', { class: 'hotel-price' }, priceText(row.price_note)) : null)
   ];
   return h('a', { class: 'hotelcard', href }, inner);
 }
@@ -1519,7 +1668,7 @@ function skeletonCards(n) {
 function heroTiles() {
   /* a phone gets the small file; a laptop gets the full one */
   return h('img', {
-    src: './hero.jpg?v=126', srcset: './hero-sm.jpg?v=126 700w, ./hero.jpg?v=126 1000w', sizes: '100vw',
+    src: './hero.jpg?v=130', srcset: './hero-sm.jpg?v=130 700w, ./hero.jpg?v=130 1000w', sizes: '100vw',
     alt: '', width: 1000, height: 780,
     decoding: 'async', fetchpriority: 'high'
   });
@@ -1609,15 +1758,15 @@ function renderHome(prefill) {
       h('div', { class: 'cover-art' }, heroTiles()),
       h('div', { class: 'cover-copy' },
         h('h1', { class: 'cover-name' }, 'Atlas'),
-        h('p', { class: 'cover-line' }, 'A field guide to eating, seeing, staying.'))),
+        h('p', { class: 'cover-line' }, 'A field guide to dining, seeing, staying.'))),
     h('div', { class: 'enter' },
       h('div', { class: 'searchwrap quiet' },
         h('div', { class: 'searchbar' }, icon('search'), input, clear),
         h('div', { class: 'sugpanel', id: 'sugpanel', role: 'listbox', 'aria-label': 'Suggestions', hidden: true }),
         h('div', { class: 'sugrow', id: 'suggest', hidden: true })),
       h('div', { class: 'findrow' },
-        h('button', { class: 'findbtn', type: 'button', onclick: e => nearMe(e.currentTarget) }, icon('near'), 'Near me'),
-        h('button', { class: 'findbtn', type: 'button', onclick: () => openCityPicker() }, icon('go'), 'Pick a city'))),
+        h('button', { class: 'findbtn findbtn-near', type: 'button', onclick: e => nearMe(e.currentTarget) }, icon('near'), 'Near me'),
+        h('button', { class: 'findbtn-text', type: 'button', onclick: () => openCityPicker() }, 'Pick a city', icon('go')))),
     results,
     daily,
     browse
@@ -2356,8 +2505,15 @@ function openState(row, now) {
   if (!w) return null;
   const t = hisClock(now);
   const i = Math.max(0, DAY_KEYS.indexOf(t.day));
-  const today = w[DAY_KEYS[i]] || [];
-  const yesterday = w[DAY_KEYS[(i + 6) % 7]] || [];
+  /* A weekday the source never printed is unknown, not closed. Saying
+     "Closed now" on a day nobody reported is the same falsehood the hours
+     passes were written to avoid, so an absent day gets no badge at all.
+     An empty list is a printed closure and still reads closed. */
+  const todayRaw = w[DAY_KEYS[i]];
+  if (todayRaw == null) return null;
+  const today = todayRaw;
+  const yRaw = w[DAY_KEYS[(i + 6) % 7]];
+  const yesterday = Array.isArray(yRaw) ? yRaw : [];
   let open = false;
   let until = '';
   for (const [o, cl] of today) {
@@ -2440,6 +2596,33 @@ function noResultSuggestion(q) {
   }
   if (bestCity && (!best || bestScore < 4)) return bestCity;
   return best;
+}
+
+/* How well a place answers what was typed, and how much a reader would trust
+   it. Order: the name is the query, the name starts with it, a whole word in
+   the name matches, the query appears anywhere. Ties go to the place with a
+   strong score AND a crowd behind it, so 5.0 on twelve reviews never outranks
+   4.7 on three thousand. */
+function nameMatchRank(name, needle) {
+  const n = String(name || '').toLowerCase().trim();
+  const q = String(needle || '').toLowerCase().trim();
+  if (!q || !n) return 0;
+  if (n === q) return 4;
+  if (n.startsWith(q)) return 3;
+  const esc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  if (new RegExp('(^|[^a-z0-9])' + esc, 'i').test(n)) return 2;
+  if (n.includes(q)) return 1;
+  return 0;
+}
+function trustScore(row) {
+  const r = Number(row && row.rating) || 0;
+  const c = Number(row && row.review_count) || 0;
+  return r * Math.log10(11 + c);
+}
+function searchRank(a, b, needle) {
+  return nameMatchRank(b.row.name, needle) - nameMatchRank(a.row.name, needle)
+    || trustScore(b.row) - trustScore(a.row)
+    || (Number(b.row.review_count) || 0) - (Number(a.row.review_count) || 0);
 }
 
 function paintResults(q) {
@@ -2584,8 +2767,14 @@ function paintResults(q) {
   }
 
   const all = [...groups.values()];
-  const heads = all.filter(g => g.head).sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
-  const rest = all.filter(g => !g.head).sort((a, b) => b.items.length - a.items.length || a.label.localeCompare(b.label));
+  /* The city he typed comes first, even when a place name merely contains the
+     word: typing "barcelona" must not bury Barcelona under Excursions
+     Barcelona. After it, a list whose best card matches the name more exactly
+     leads, and only then does size decide. */
+  const isExactCity = g => String((g.entry && g.entry.city) || g.label || '').toLowerCase().trim() === needle ? 0 : 1;
+  const bestNameRank = g => g.items.reduce((n, it) => Math.max(n, nameMatchRank(it.row.name, needle)), 0);
+  const heads = all.filter(g => g.head).sort((a, b) => isExactCity(a) - isExactCity(b) || b.items.length - a.items.length || a.label.localeCompare(b.label));
+  const rest = all.filter(g => !g.head).sort((a, b) => bestNameRank(b) - bestNameRank(a) || b.items.length - a.items.length || a.label.localeCompare(b.label));
   const strongAreas = areaList.filter(g => areaScore(g.name, needle) >= 80);
   const weakAreas = areaList.filter(g => areaScore(g.name, needle) < 80)
     .sort((a, b) => areaScore(b.name, needle) - areaScore(a.name, needle) || b.items.length - a.items.length);
@@ -2601,7 +2790,7 @@ function paintResults(q) {
   /* the area he typed, as a heading you can open */
   const renderArea = g => {
     const href = `#/area/${g.entry.slug}/${encodeURIComponent(g.name)}`;
-    g.items.sort((x, y) => (y.row.rating || 0) - (x.row.rating || 0) || (y.row.review_count || 0) - (x.row.review_count || 0));
+    g.items.sort((x, y) => searchRank(x, y, needle));
     const sec = h('section', { class: 'resultarea' },
       h('a', { class: 'resultarea-head', href },
         h('span', { class: 'resultarea-name' }, g.name),
@@ -2616,7 +2805,7 @@ function paintResults(q) {
   };
 
   const renderCity = g => {
-    g.items.sort((a, b) => (b.row.rating || 0) - (a.row.rating || 0) || (b.row.review_count || 0) - (a.row.review_count || 0));
+    g.items.sort((a, b) => searchRank(a, b, needle));
     const take = g.items.slice(0, Math.min(6, LIMIT - shown));
     const sec = h('section', { class: 'resultcity' });
     sec.append(h('div', { class: 'resultcity-head' },
@@ -2703,6 +2892,10 @@ async function renderCity(slug, tab, area) {
   state.current = { slug, tab };
   const view = $('#view');
   view.innerHTML = '';
+  /* One back-to-top button at a time, and on the body: a fixed element inside
+     a view that animates is positioned against the view, which put the button
+     at the bottom of the document instead of the bottom of the screen. */
+  for (const n of document.querySelectorAll('.totop')) n.remove();
   view.classList.remove('is-entering');
   void view.offsetWidth;
   view.classList.add('is-entering');
@@ -2739,6 +2932,15 @@ async function renderCity(slug, tab, area) {
   for (let j = 0; j < hotels.length; j++) { if (!hotels[j]._i) hotels[j]._i = 'h' + j; all.push(hotels[j]); }
   /* An area is the same screen with the list narrowed to one neighbourhood. */
   if (area) all = all.filter(r => areaKey(r).toLowerCase() === area.toLowerCase());
+  /* Whether this city's menus say anything about veg at all. Where they do
+     not, the veg question is not offered rather than answered with a guess. */
+  state.dietData = dietDataPresent(all);
+  if (state.pickSlug !== slug) {
+    state.pickSlug = slug;
+    let q = null;
+    try { q = new URLSearchParams(location.search).get('a'); } catch (e) { q = null; }
+    state.areaPick = q || null;
+  }
   const kinds = cityKinds(all);
   const countOf = kind => all.filter(r => canonKind(r.kind) === kind).length;
   let kind = tabToKind(tab);
@@ -2769,7 +2971,13 @@ async function renderCity(slug, tab, area) {
     icon('filter'), 'Filters', h('span', { class: 'count' }, ''));
   const reset = h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Reset');
   const match = h('span', { class: 'matchline' }, '');
-  const bar = h('div', { class: 'filterbar' }, chip, reset, match);
+  const toggles = h('div', { class: 'togglerow' });
+  /* Filters leads the row: a button at the end of a scrolling row is the one
+     that gets cut in half, and he should never see a half button. */
+  const bar = h('div', { class: 'filterbar' }, chip, toggles, reset, match);
+  const picker = h('div', { class: 'areapick', role: 'group', 'aria-label': 'Choose an area' });
+  /* The picker keeps a line of its own: nothing sits on top of a chip, and the
+     row scrolls edge to edge however long the area names are. */
   const list = h('div', { id: 'list' });
 
   /* The neighbourhoods, as a way in rather than a label: one row that scrolls
@@ -2779,35 +2987,159 @@ async function renderCity(slug, tab, area) {
      current tab's places are in that area. */
   const rail = h('div', { class: 'arearail cityareas' });
   const drawRail = groups => {
-    if (area) return;
-    const items = groups.filter(g => g.name).map(g => [g.name, g.list.length])
-      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    /* With an area picked the picker already says where he is, and the tiles
+       only push the list he asked for further down the screen. */
+    if (area || state.areaPick) { rail.innerHTML = ''; rail.hidden = true; return; }
+    const items = groups.filter(g => g.name).map(g => [g.name, g.list])
+      .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
     /* Two is the floor: a city with one neighbourhood, or none, gets no rail at
        all. Blank is honest data in a single-town city, and a row of one reads as
        broken. */
     if (items.length < 2) { rail.innerHTML = ''; rail.hidden = true; return; }
     rail.hidden = false;
     rail.innerHTML = '';
-    for (const [name, n] of items) {
+    for (const [name, rows] of items) {
       const href = `#/area/${entry.slug}/${encodeURIComponent(name)}`;
+      /* An area has no photograph of its own, so the tile carries the best one
+         from inside it: the highest rated place in that area that has a
+         picture. Where the city holds no pictures at all, the drawn cover
+         stands in, the same one the home screen uses for a city without a
+         photograph. */
+      const art = h('span', { class: 'areatile-art' });
+      /* The first cards of the area sit directly under this tile - two on a
+         phone, four on a wide screen - so their photographs are the last ones
+         to use here: two copies of the same picture a few hundred pixels apart
+         reads as carelessness. Take the best picture from well past the first
+         screen of cards, then from beyond the first row, then from anywhere, so
+         a thin area still gets a picture rather than a gap.
+
+         A file we hold wins over a link to somebody else's server. This app is
+         meant to work in a lift, and a tile must not depend on Google still
+         hosting a photograph tonight; the remote link is the fallback. */
+      const localOf = r => {
+        const own = String(r.photo_file || '').trim().replace(/^\/+/, '');
+        return own ? dq('data/' + own) : '';
+      };
+      const remoteOf = r => (String(r.img || '').trim() || String(r.photo || '').trim());
+      const bestOf = (list, get) => {
+        let found = null;
+        let score = -1;
+        for (const r of list) {
+          const u = get(r);
+          if (!u) continue;
+          const sc = (Number(r.rating) || 0) * 100000 + (Number(r.review_count) || 0);
+          if (sc > score) { score = sc; found = u; }
+        }
+        return found;
+      };
+      const ladder = get => bestOf(rows.slice(12), get) || bestOf(rows.slice(4), get)
+        || bestOf(rows.slice(1), get) || bestOf(rows, get);
+      const best = ladder(localOf) || ladder(remoteOf);
+      if (best) {
+        const img = h('img', { src: best, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+        /* A picture that will not load, or has not loaded in time, leaves the
+           drawn cover: a tile must look deliberate, never empty. */
+        let settled = false;
+        const draw = () => {
+          if (settled) return;
+          settled = true;
+          if (img.parentNode) img.parentNode.replaceChild(coverArt(name), img);
+        };
+        img.addEventListener('error', draw, { once: true });
+        img.addEventListener('load', () => { settled = true; }, { once: true });
+        setTimeout(() => { if (!img.complete || !img.naturalWidth) draw(); }, 2500);
+        art.append(img);
+      } else {
+        art.append(coverArt(name));
+      }
       rail.append(h('a', {
-        class: 'areachip', href,
+        class: 'areatile', href,
         /* The hash is set here as well as by the anchor. A tap that lands on
-           this row must move the page, whatever the browser does with the
+           this tile must move the page, whatever the browser does with the
            link. */
-        onclick: () => { if (location.hash !== href) location.hash = href; }
+        onclick: (e) => { e.preventDefault(); setAreaPick(name); }
       },
-        h('span', { class: 'areachip-name' }, name),
-        h('span', { class: 'areachip-n' }, `${num(n)} place${n === 1 ? '' : 's'}`)));
+        art,
+        h('span', { class: 'areatile-name' }, name),
+        h('span', { class: 'areatile-n' }, `${num(rows.length)} place${rows.length === 1 ? '' : 's'}`)));
     }
   };
 
-  view.append(h('div', { class: 'stickybar' }, tabs, bar), rail, list);
+  const toTop = h('button', {
+    class: 'totop', type: 'button', 'aria-label': 'Back to the top',
+    onclick: () => window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, '\u2191');
+  view.append(h('div', { class: 'stickybar' }, tabs, picker, bar), list);
+  document.body.append(toTop);
+
+  /* Every area in this city as a picker that stays on screen. The counts come
+     from the same rows the grid draws on the tab he is on, so the chip and the
+     list can never disagree. */
+  function areaLabel(r) { return areaKey(r) || 'Other'; }
+
+  function drawPicker(items, total) {
+    const keep = picker.scrollLeft;
+    picker.innerHTML = '';
+    const pick = (name, n, on) => h('button', {
+      class: 'pickchip', type: 'button', 'aria-pressed': String(on),
+      onclick: () => setAreaPick(name === 'All areas' ? null : name)
+    }, name, h('span', { class: 'pickchip-n' }, num(n)));
+    picker.append(pick('All areas', total, !state.areaPick));
+    for (const [name, list] of items) picker.append(pick(name, list.length, state.areaPick === name));
+    picker.scrollLeft = keep;
+    /* A page opened on a chosen area has to show which one it is, not leave the
+       answer off the right-hand edge. */
+    if (state.areaPick) {
+      const el = picker.querySelector('.pickchip[aria-pressed="true"]');
+      if (el) {
+        const pr = picker.getBoundingClientRect(), er = el.getBoundingClientRect();
+        picker.scrollLeft += (er.left - pr.left) - Math.max(0, (pr.width - er.width) / 2);
+      }
+    }
+  }
+
+  function setAreaPick(name) {
+    state.areaPick = name || null;
+    try {
+      const qs = new URLSearchParams(location.search);
+      if (state.areaPick) qs.set('a', state.areaPick); else qs.delete('a');
+      const q = qs.toString();
+      history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+    } catch (e) { /* a page opened from a file has no history to rewrite */ }
+    paint();
+  }
+
+  /* The questions he asks before choosing a place, on the page rather than
+     behind the Filters button. Each one appears only where the data can answer
+     it, so no chip offers a filter that would empty the screen. */
+  function drawToggles(tabRows) {
+    const f = state.filters;
+    toggles.innerHTML = '';
+    /* No number on a toggle: the labels are the useful part, and three of them
+       with counts do not fit one row of a phone. */
+    const tog = (label, on, fn) => h('button', {
+      class: 'togchip', type: 'button', 'aria-pressed': String(on),
+      onclick: () => { fn(); paint(); }
+    }, label);
+
+    const vegRows = tabRows.filter(r => vegClass(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
+    if (vegRows.length) {
+      toggles.append(tog('Veg', f.diet === 'veg', () => {
+        f.diet = f.diet === 'veg' ? 'all' : 'veg';
+        writeDiet(f.diet);
+      }));
+    }
+    const secs = tabRows.map(r => (r.menu ? menuSections(r) : String(r.serves || '')));
+    for (const [key, label] of [['drinks', 'Drinks'], ['alcohol', 'Alcohol'], ['dessert', 'Desserts']]) {
+      const n = tabRows.filter((r, j) => (r.serves ? String(r.serves).indexOf(SERVE_LETTER[key]) >= 0 : (secs[j] && SERVES[key].test(secs[j])))).length;
+      if (!n) continue;
+      toggles.append(tog(label, f.serves.has(key), () => {
+        if (f.serves.has(key)) f.serves.delete(key); else f.serves.add(key);
+      }));
+    }
+  }
 
   function paint() {
-    /* The veg question belongs to a menu, not to the top of a city list: the
-       list itself is never filtered by it. */
-    if (state.filters.diet !== 'all') { state.filters.diet = 'all'; writeDiet('all'); }
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
     let shown = tabRows.filter(r => passes(r));
     /* A veg choice never empties the screen. If every flagged place here says
@@ -2840,8 +3172,23 @@ async function renderCity(slug, tab, area) {
         h('p', null, h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Clear all filters'))));
       return;
     }
-    const groups = groupRows(entry, shown, { area: !!area });
-    drawRail(groups);
+    /* One list, narrowed by the picker above it. The areas are no longer
+       repeated as headings down the page: that is the block he was scrolling
+       past to find anything. */
+    const byArea = new Map();
+    for (const r of shown) {
+      const k = areaLabel(r);
+      if (!byArea.has(k)) byArea.set(k, []);
+      byArea.get(k).push(r);
+    }
+    const areaItems = [...byArea.entries()]
+      .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+    if (state.areaPick && !byArea.has(state.areaPick)) state.areaPick = null;
+    drawPicker(areaItems, shown.length);
+    drawToggles(tabRows);
+    drawRail(areaItems.map(([name, list]) => ({ name, list })));
+    const picked = state.areaPick ? (byArea.get(state.areaPick) || []) : shown;
+    const groups = groupRows(entry, picked, { area: !!area, flat: true });
     const single = groups.length === 1;
     /* The cards arrive in chunks as the reader scrolls. A tab can hold three
        hundred places, and building every card at once means every photograph
@@ -2872,7 +3219,7 @@ async function renderCity(slug, tab, area) {
         const end = Math.min(slot.at + budget, slot.rows.length);
         for (; slot.at < end; slot.at++) {
           const r = slot.rows[slot.at];
-          slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, area ? { noLine: true } : {}));
+          slot.cards.append(kind === 'hotel' ? hotelCard(entry, r) : placeCard(entry, r, r._i, (area || state.areaPick) ? { noLine: true } : {}));
           budget--;
         }
         if (slot.at >= slot.rows.length) si++;
@@ -2894,6 +3241,12 @@ async function renderCity(slug, tab, area) {
       while (si < slots.length) addChunk();
     }
   }
+
+  /* The credit belongs at the foot of the page, not in the most valuable space
+     on it. It fills in the same way the hero's line did. */
+  const footCredit = h('p', { class: 'cover-credit', hidden: 'hidden' });
+  view.append(footCredit);
+  fillCredit(footCredit, entry, null);
 
   state.repaint = paint;
   diagStep('city:paint');
@@ -3268,7 +3621,7 @@ function compareRows(row, entry, stay) {
         app: APP_LABEL.booking,
         href: booking,
         kind,
-        price: kind === 'page' && (row.price_note || '').trim() ? (row.price_note || '').replace(/\s*\(.*$/, '').trim() : '',
+        price: kind === 'page' && txt(row.price_note).trim() ? (row.price_note || '').replace(/\s*\(.*$/, '').trim() : '',
         note: kind === 'search' ? 'opens a search, not this hotel' : "Booking's price, for the stated night",
         anchor: true
       });
@@ -3335,8 +3688,10 @@ function noPhotoArt(row, entry, compact) {
   /* No photograph is no photograph. The city's cover belongs to the city page
      and standing it in here would pass it off as this place's picture, so the
      place gets its own name set quietly instead. */
+  const cat = String(row.category || '').trim();
   return h('div', { class: 'nophoto' + (compact ? ' compact' : '') },
     h('div', { class: 'nophoto-copy' },
+      cat ? h('span', { class: 'nophoto-kicker' }, cat) : null,
       h('h1', { class: 'nophoto-name' }, row.name || ''),
       h('span', { class: 'nophoto-area' }, [placeArea(row, entry) || entry.city].filter(Boolean).join(' \u00b7 '))));
 }
@@ -3378,6 +3733,21 @@ function openViewer(urls, start, credit) {
   const count = h('span', { class: 'viewer-count' }, `${idx + 1} / ${urls.length}`);
   const close = h('button', { class: 'viewer-close', type: 'button', 'aria-label': 'Close photo' }, icon('close'));
 
+  /* Left and right controls, the same shape as the close button: a thumb on a
+     phone has no other way to learn the gallery has more than one picture.
+     Swipe and the arrow keys still work; these are the visible handles. */
+  const go = dir => () => {
+    const w = Math.max(1, track.clientWidth);
+    track.scrollBy({ left: dir * w, behavior: 'smooth' });
+  };
+  const prevBtn = h('button', { class: 'viewer-nav prev', type: 'button', 'aria-label': 'Previous photo', onclick: go(-1) }, icon('back'));
+  const nextBtn = h('button', { class: 'viewer-nav next', type: 'button', 'aria-label': 'Next photo', onclick: go(1) }, icon('go'));
+  const syncNav = n => {
+    const at = Math.min(urls.length - 1, Math.max(0, n == null ? Math.round(track.scrollLeft / Math.max(1, track.clientWidth)) : n));
+    prevBtn.hidden = at <= 0;
+    nextBtn.hidden = at >= urls.length - 1;
+  };
+
   const shut = () => {
     document.removeEventListener('keydown', onKey);
     root.remove();
@@ -3393,14 +3763,16 @@ function openViewer(urls, start, credit) {
   track.addEventListener('scroll', () => {
     const n = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
     count.textContent = `${Math.min(urls.length, n + 1)} / ${urls.length}`;
+    syncNav(n);
     if (creditEl && Array.isArray(credit)) creditEl.textContent = creditAt(n);
   }, { passive: true });
 
   /* credits may be one line for the whole row or one per image */
   const creditAt = n => (Array.isArray(credit) ? (credit[n] || '') : (credit || ''));
   const creditEl = creditAt(idx) ? h('p', { class: 'viewer-credit' }, creditAt(idx)) : null;
-  if (creditEl) root.append(track, creditEl, h('div', { class: 'viewer-bar' }, count, close));
-  else root.append(track, h('div', { class: 'viewer-bar' }, count, close));
+  if (creditEl) root.append(track, prevBtn, nextBtn, creditEl, h('div', { class: 'viewer-bar' }, count, close));
+  else root.append(track, prevBtn, nextBtn, h('div', { class: 'viewer-bar' }, count, close));
+  syncNav(idx);
   document.body.append(root);
   document.body.style.overflow = 'hidden';
   document.addEventListener('keydown', onKey);
@@ -3629,7 +4001,7 @@ async function renderHotel(slug, idx) {
   const priceHead = split.head;
   const priceSub = split.sub;
   /* and drop the price sentence from the blurb so it is not said twice */
-  const blurb = onceList((row.description || '').replace(/\s*From\s*[\u20b9$\u20ac\u00a3][^.]*\.?\s*$/i, '').trim());
+  const blurb = onceList(txt(row.description).replace(/\s*From\s*[\u20b9$\u20ac\u00a3][^.]*\.?\s*$/i, '').trim());
 
   view.innerHTML = '';
   view.append(
@@ -3718,6 +4090,12 @@ async function renderPlace(slug, rawIdx) {
   if (/^\d+$/.test(String(rawIdx))) { i = Number(rawIdx); row = all[i] || null; }
   else if (/^a\d+$/.test(String(rawIdx))) { i = String(rawIdx); row = addedFor(entry.slug)[Number(i.slice(1))] || null; }
 
+  if (row && row.has_menu && !Array.isArray(row.menu)) {
+    const got = await loadMenu(entry.slug, i);
+    if (got) row.menu = got;
+  }
+  if (token !== routeToken) return;
+
   if (!row) {
     view.innerHTML = '';
     view.append(h('div', { class: 'pad' },
@@ -3793,7 +4171,7 @@ async function renderPlace(slug, rawIdx) {
   const splitPrice = splitPriceNote(row.price_note);
   const priceHead = splitPrice.head;
   const priceSub = splitPrice.sub;
-  const hours = (row.hours || '').trim();
+  const hours = txt(row.hours).trim();
   const room = String(row.room || '').trim();
   const week = hoursWeek(row);
   const openNow = openState(row);
@@ -3844,11 +4222,13 @@ async function renderPlace(slug, rawIdx) {
             : null,
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
-        /* One photograph, one credit, one line: the image and the words cannot
-           disagree. With several photographs the credit belongs in the viewer,
-           where it follows the picture he is actually looking at. */
-        stripShots.length === 1 && (viewerCredit(stripShots[0], row) || (shots && shots[0] ? viewerCredit(shots[0], row) : ''))
-          ? h('p', { class: 'credit' }, viewerCredit(stripShots[0], row) || viewerCredit(shots[0], row))
+        /* One photograph, one credit, one line, printed whenever the row carries
+           a credit however many photographs it shows: an attribution that only
+           appears on single-photo rows is a licence breach waiting to happen.
+           A credit that belongs to one image still prints only when there is
+           one image for it to belong to. */
+        (viewerCredit(null, row) || (stripShots.length === 1 ? viewerCredit(stripShots[0], row) : ''))
+          ? h('p', { class: 'credit' }, viewerCredit(null, row) || viewerCredit(stripShots[0], row))
           : null,
         usefulDesc(row) ? h('p', { class: 'desc', 'data-price': usefulDesc(row) }, priceText(usefulDesc(row))) : null,
         facts,
@@ -3917,7 +4297,7 @@ function splitPriceNote(note) {
 }
 
 function usefulDesc(row) {
-  const d = (row.description || '').trim();
+  const d = txt(row.description).trim();
   if (!d) return '';
   /* Drop anything that only restates the heading, the area or the price. What
      is left has to carry at least a few words we do not already show. */
@@ -4042,7 +4422,7 @@ function renderAdd() {
   const cityS = h('select', { id: 'f-city' }, ...state.entries.map(e => h('option', { value: e.slug }, `${e.city} · ${e.country}`)));
   const areaI = h('input', { id: 'f-area', type: 'text', placeholder: 'Area or neighbourhood' });
   const kindS = h('select', { id: 'f-kind' },
-    h('option', { value: 'eat' }, 'Eat'),
+    h('option', { value: 'eat' }, 'Dining'),
     h('option', { value: 'sight' }, 'Sight'),
     h('option', { value: 'activity' }, 'Activity'));
   const catI = h('input', { id: 'f-cat', type: 'text', placeholder: 'restaurant, cafe, park…' });
@@ -4402,6 +4782,8 @@ let scrollTick = false;
 function onScroll() {
   const bar = $('#topbar');
   if (bar) bar.dataset.scrolled = window.scrollY > 4 ? '1' : '0';
+  const top = document.querySelector('.totop');
+  if (top) top.dataset.show = window.scrollY > 700 ? '1' : '0';
   if (scrollTick) return;
   scrollTick = true;
   requestAnimationFrame(() => { scrollTick = false; rememberScroll(); });
