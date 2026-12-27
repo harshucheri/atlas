@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-27",
- "cities": 148,
- "rows": 1361,
+ "cities": 161,
+ "rows": 1382,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -311,9 +311,9 @@
    "state": "",
    "country": "India",
    "file": "chandigarh.json",
-   "rows": 3,
+   "rows": 4,
    "kind": "hotel",
-   "areas": 3,
+   "areas": 4,
    "depth": "quick",
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
@@ -348,7 +348,7 @@
    "file": "coimbatore.json",
    "rows": 6,
    "kind": "hotel",
-   "areas": 6,
+   "areas": 5,
    "depth": "quick"
   },
   {
@@ -385,6 +385,17 @@
    "region": "Ionian Islands",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
+  },
+  {
+   "city": "Dehradun",
+   "state": "",
+   "country": "India",
+   "file": "dehradun.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Delhi",
@@ -771,6 +782,17 @@
    "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
+   "city": "Katra",
+   "state": "",
+   "country": "India",
+   "file": "katra.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Kochi",
    "state": "",
    "country": "India",
@@ -793,6 +815,17 @@
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
+   "city": "Kozhikode",
+   "state": "",
+   "country": "India",
+   "file": "kozhikode.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Kraków",
    "state": "Lesser Poland",
    "country": "Poland",
@@ -803,6 +836,17 @@
    "depth": "full",
    "region": "Lesser Poland",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Kumbakonam",
+   "state": "",
+   "country": "India",
+   "file": "kumbakonam.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Kyiv",
@@ -1051,6 +1095,17 @@
    "depth": "quick"
   },
   {
+   "city": "Nainital",
+   "state": "",
+   "country": "India",
+   "file": "nainital.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Naples",
    "state": "Campania",
    "country": "Italy",
@@ -1237,6 +1292,17 @@
    "patched": "2026-12-26"
   },
   {
+   "city": "Puducherry",
+   "state": "",
+   "country": "India",
+   "file": "pondicherry.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Pune",
    "state": "Maharashtra",
    "country": "India",
@@ -1255,6 +1321,17 @@
    "rows": 5,
    "kind": "hotel",
    "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Rameswaram",
+   "state": "",
+   "country": "India",
+   "file": "rameswaram.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1318,6 +1395,17 @@
    "depth": "full"
   },
   {
+   "city": "Salem",
+   "state": "",
+   "country": "India",
+   "file": "salem.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Santa Cruz de Tenerife",
    "state": "Canary Islands",
    "country": "Spain",
@@ -1354,6 +1442,39 @@
    "region": "Andalusia",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
+  },
+  {
+   "city": "Shillong",
+   "state": "",
+   "country": "India",
+   "file": "shillong.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Shimla",
+   "state": "",
+   "country": "India",
+   "file": "shimla.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Siliguri",
+   "state": "",
+   "country": "India",
+   "file": "siliguri.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Singapore",
@@ -1484,6 +1605,17 @@
    "depth": "quick"
   },
   {
+   "city": "Tiruchirappalli",
+   "state": "",
+   "country": "India",
+   "file": "tiruchirappalli.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Tirupati",
    "state": "",
    "country": "India",
@@ -1537,6 +1669,17 @@
    "areas": 1,
    "depth": "quick",
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+  },
+  {
+   "city": "Vadodara",
+   "state": "",
+   "country": "India",
+   "file": "vadodara.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Valencia",
