@@ -3118,7 +3118,12 @@ async function renderCity(slug, tab, area) {
     state.areaPick = q || null;
   }
   const kinds = cityKinds(all);
-  const countOf = kind => all.filter(r => canonKind(r.kind) === kind).length;
+  /* A tab's number is what the page can draw, not how many rows the file holds.
+     The default filter drops a row with no rating unless it is a sight or one of
+     his picks, so counting those rows printed "66 of 68" on a page that could
+     never show 68 and made the whole list look like it was losing rows. */
+  const drawable = r => r.rating != null || canonKind(r.kind) === 'sight' || r.pick === true;
+  const countOf = kind => all.filter(r => canonKind(r.kind) === kind && drawable(r)).length;
   let kind = tabToKind(tab);
   if (!kinds.includes(kind) || !countOf(kind)) {
     kind = kinds.find(k => countOf(k) > 0) || kinds[0] || 'eat';
@@ -3396,9 +3401,11 @@ async function renderCity(slug, tab, area) {
     chip.querySelector('.count').textContent = nActive ? String(nActive) : '';
     reset.hidden = !nActive;
 
-    match.textContent = shown.length === tabRows.length
+    /* The denominator is the drawable count, the same number the tab prints. */
+    const tabTotal = tabRows.filter(drawable).length;
+    match.textContent = shown.length === tabTotal
       ? ''
-      : `${num(shown.length)} of ${num(tabRows.length)}`;
+      : `${num(shown.length)} of ${num(tabTotal)}`;
     list.innerHTML = '';
 
     if (!tabRows.length) {
