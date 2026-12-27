@@ -1974,3 +1974,21 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
 .sugitem-thumb.none { display: block; opacity: 0; }
 .sugitem-label { min-width: 0; }
 .sugitem-sub { margin-left: auto; }
+
+/* 14 · the card with no photograph is a deliberate card, not a failed one.
+   With most rows carrying no picture, this card is most of the app, so it can
+   no longer be a dark band with a category label and a sentence running off the
+   bottom. It is the same frame height as a photo card, a flat paper tint with a
+   hairline inset, and no text of its own: the name, the area, the rating and the
+   price are already under it, laid out exactly as they are under a photograph.
+   Nothing here hides the row. */
+.place-wrap:has(.tn) .place-facts { display: block; }
+.tn {
+  background: color-mix(in srgb, var(--field, #f1f1ec) 86%, var(--card, #fff));
+  border: 1px solid var(--line);
+}
+.tn-top, .tn-desc, .tn-foot, .tn-mark { display: none; }
+.tn::after {
+  content: ''; position: absolute; inset: 18px; border: 1px solid var(--line2);
+  border-radius: 10px; pointer-events: none;
+}
