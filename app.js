@@ -2515,20 +2515,21 @@ async function requestSearchData(q) {
   if (needle.length < 2) return;
   const seq = ++searchSeq;
   state.search.loading = true;
+  state.search.error = null;
 
   const L = shardLetter(needle);
   const K = shardKey(needle);
   const jobs = [];
   if (!idxCache.areas.has(L)) {
     jobs.push(idxFetch('areas/' + L + '.json')
-      .then(d => idxCache.areas.set(L, (d && d.a) || []))
-      .catch(() => idxCache.areas.set(L, []))
+      .then(d => { state.search.error = null; idxCache.areas.set(L, (d && d.a) || []); })
+      .catch(() => { idxCache.areas.set(L, []); state.search.error = 'the search index did not load'; })
       .then(() => { if (seq === searchSeq) repaintSearch(); }));
   }
   if (K && !idxCache.q.has(K)) {
-    jobs.push(idxFetch('q/' + K + '.json')
-      .then(d => idxCache.q.set(K, (d && d.s) || {}))
-      .catch(() => idxCache.q.set(K, {}))
+    jobs.push(idxFetch('q/' + (/^[a-z]/.test(K) ? K.charAt(0) : '_') + '.json')
+      .then(d => { state.search.error = null; idxCache.q.set(K, ((d && d.k) || {})[K] || {}); })
+      .catch(() => { idxCache.q.set(K, {}); state.search.error = 'the search index did not load'; })
       .then(() => { if (seq === searchSeq) repaintSearch(); }));
   }
   try {

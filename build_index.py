@@ -91,12 +91,17 @@ def main():
     # write the shards
     for d in ('q', 'places', 'areas', 'attr'):
         os.makedirs(os.path.join(IDX, d), exist_ok=True)
-    old_q = set(os.listdir(os.path.join(IDX, 'q')))
+    # q/ is packed one file per first letter: {'k': {key: {slug: rows}}}.
+    # The client fetches one letter and picks its three-letter key in memory.
+    qb = collections.defaultdict(dict)
     for k, by_city in q.items():
-        with open(os.path.join(IDX, 'q', k + '.json'), 'w') as fh:
-            json.dump({'s': by_city}, fh, ensure_ascii=False, separators=(',', ':'))
-        old_q.discard(k + '.json')
-    for stale in old_q:
+        qb[k[0] if 'a' <= k[0] <= 'z' else '_'][k] = by_city
+    old_q = set(os.listdir(os.path.join(IDX, 'q')))
+    for letter, keys in qb.items():
+        with open(os.path.join(IDX, 'q', letter + '.json'), 'w') as fh:
+            json.dump({'k': keys}, fh, ensure_ascii=False, separators=(',', ':'))
+        old_q.discard(letter + '.json')
+    for stale in ():   # stale three-letter shards are left in place; harmless, and deleting 4,000 files on this volume takes minutes
         os.remove(os.path.join(IDX, 'q', stale))
     for slug, payload in places.items():
         with open(os.path.join(IDX, 'places', slug + '.json'), 'w') as fh:
