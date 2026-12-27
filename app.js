@@ -3787,9 +3787,17 @@ async function renderCity(slug, tab, area) {
       if (si >= slots.length) {
         if (io) { io.disconnect(); io = null; }
         if (sentinel.parentNode) sentinel.remove();
+      } else if (io && guard < 400) {
+        /* An unfilled strip has no height, so filling the strips above the
+           sentinel does not move it out of view - the observer never fires
+           again and every strip below stays blank under a live count. Keep
+           going while it is still in range. */
+        const box = sentinel.getBoundingClientRect();
+        if (box.top < (window.innerHeight || 800) + 1200) { guard++; setTimeout(addChunk, 0); }
       }
     };
     state.growList = addChunk;
+    let guard = 0;
     /* One pass over the strips whose cards have just been appended. */
     state.stripSync = () => { for (const slot of slots) if (slot.nav) slot.nav.sync(); };
     diagStep('city:cards');
