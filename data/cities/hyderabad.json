@@ -1172,12 +1172,14 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Thrill+City/data=!4m7!3m6!1s0x3bcb911a5cd4f98f:0x38ee636dfb68f15d!8m2!3d17.4354103!4d78.4744097!16s%2Fg%2F11rf037hc0!19sChIJj_nUXBqRyzsRXfFo-21j7jg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "District",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Amusement park in Ranigunj with rides and arcade games.",
   "veg_flag": "",
   "veg_level": "",
-  "state": "Telangana"
+  "state": "Telangana",
+  "lat": 17.4354103,
+  "lng": 78.4744097
  },
  {
   "name": "Seasons Indoor Swimming Pool Erragadda",
@@ -1744,14 +1746,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sitarambagh+Mandir/data=!4m7!3m6!1s0x3bcb9776870fbca1:0xae5150a7194048c9!8m2!3d17.3843203!4d78.4569375!16s%2Fm%2F0gj8rln!19sChIJobwPh3aXyzsRyUhAGadQUa4?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Decorated temple complex from the 1830s",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sitarambagh-mandir-abids.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3843203,
+  "lng": 78.4569375
  },
  {
   "name": "Tahniyat Mahal",
@@ -1766,7 +1770,7 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Tahniyat+Mahal/data=!4m7!3m6!1s0x3bcb97f4cde5af6f:0x46329e6b79349841!8m2!3d17.3569455!4d78.471585!16s%2Fg%2F11c5g_fnbt!19sChIJb6_lzfSXyzsRQZg0eWueMkY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
@@ -1774,7 +1778,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: name",
   "photo_file": "photos/hyderabad/tahniyat-mahal-abids.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3569455,
+  "lng": 78.471585
  },
  {
   "name": "Salar Jung Museum",
@@ -1835,14 +1841,16 @@
   "price_note": "Free",
   "hours": "Morning or evening",
   "link": "https://www.google.com/maps/place/Barkatpura+Park/data=!4m7!3m6!1s0x3bcb99c7c4d86ed3:0xc9dec4bc1401d76a!8m2!3d17.3938235!4d78.4964672!16s%2Fg%2F11fx8hm9py!19sChIJ027YxMeZyzsRatcBFLzE3sk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Abids, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/barkatpura-park-abids.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3938235,
+  "lng": 78.4964672
  },
  {
   "name": "Gyan Bagh Palace",
@@ -1857,7 +1865,7 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Gyan+Bagh+Palace/data=!4m7!3m6!1s0x3bcb97829c8dc26d:0x7df844559deffe0d!8m2!3d17.3799704!4d78.4657195!16s%2Fg%2F11f4pphzy4!19sChIJbcKNnIKXyzsRDf7vnVVE-H0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
@@ -1865,7 +1873,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: name",
   "photo_file": "photos/hyderabad/gyan-bagh-palace-abids.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3799704,
+  "lng": 78.4657195
  },
  {
   "name": "Netaji Park",
@@ -2057,14 +2067,16 @@
   "price_note": "Free",
   "hours": "Morning or evening",
   "link": "https://www.google.com/maps/place/B+K+Guda+Park/data=!4m7!3m6!1s0x3bcb9157746633b3:0xb4a8b03bd7d126cb!8m2!3d17.4465947!4d78.4462371!16s%2Fg%2F11t9t7b29b!19sChIJszNmdFeRyzsRyybR1zuwqLQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Balanagar, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/b-k-guda-park-balanagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4465947,
+  "lng": 78.4462371
  },
  {
   "name": "Shri Jagannath Temple",
@@ -2125,14 +2137,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Swayambhu+Sri+Lakshmi+Narasimha+Swamy+Temple+%28Hare+Krishna+Golden+Temple%29/data=!4m7!3m6!1s0x3bcb972788b1623d:0x330ffd0af5c649e!8m2!3d17.4105988!4d78.4301791!16s%2Fg%2F11j4kyyvbx!19sChIJPWKxiCeXyzsRnmRcr9D_MAM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Ornate temple with tiered towers",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/swayambhu-sri-lakshmi-narasimha-swamy-temple-hare-krishna-golden-temple-banjara-hills.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4105988,
+  "lng": 78.4301791
  },
  {
   "name": "Sri Venkateshwara Swamy Devasthanam",
@@ -2147,14 +2161,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Venkateshwara+Swamy+Devasthanam/data=!4m7!3m6!1s0x3bcb90d38c59fccd:0xc93a1282141a3b65!8m2!3d17.4290451!4d78.4357356!16s%2Fg%2F1td3pyk6!19sChIJzfxZjNOQyzsRZTsaFIISOsk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "The premises are well-maintained, and the darshan felt very serene.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-venkateshwara-swamy-devasthanam-banjara-hills.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4290451,
+  "lng": 78.4357356
  },
  {
   "name": "S.R.Nagar Peddamma Talli Temple",
@@ -2169,14 +2185,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/S.R.Nagar+Peddamma+Talli+Temple/data=!4m7!3m6!1s0x3bcb90c5cb5e6b5d:0x5cee15e076eb5703!8m2!3d17.4401374!4d78.445687!16s%2Fg%2F1yglp_gh6!19sChIJXWtey8WQyzsRA1frduAV7lw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Very good and very power full temple with full of temple Art",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/s-r-nagar-peddamma-talli-temple-banjara-hills.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4401374,
+  "lng": 78.445687
  },
  {
   "name": "Shanthi Vanam Medipally Park",
@@ -2390,14 +2408,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Priyadarshini+Park/data=!4m7!3m6!1s0x3bcb988ddf654a79:0x7bdec8aa71024dde!8m2!3d17.3550396!4d78.5304108!16s%2Fg%2F1vg6s5px!19sChIJeUpl342YyzsR3k0CcarI3ns?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Seaside park with sports amenities",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/priyadarshini-park-east.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3550396,
+  "lng": 78.5304108
  },
  {
   "name": "F.C.I. Colony Park",
@@ -2434,14 +2454,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sree+Dharmapuri+Kshetram/data=!4m7!3m6!1s0x3bcb927e7fbffff9:0x3adc918144a8198!8m2!3d17.5072626!4d78.3409593!16s%2Fg%2F11c2jkz486!19sChIJ-f-_f36SyzsRmIFKFBjJrQM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Varied sprawl of temples amid greenery",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sree-dharmapuri-kshetram-forest-dept-colony.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.5072626,
+  "lng": 78.3409593
  },
  {
   "name": "GHMC Dog Park, Gachibowli",
@@ -2456,14 +2478,16 @@
   "price_note": "Free",
   "hours": "Morning or evening",
   "link": "https://www.google.com/maps/place/GHMC+Dog+Park,+Gachibowli/data=!4m7!3m6!1s0x3bcb93ac03026ac3:0x62ba13cecb650753!8m2!3d17.4489683!4d78.3621624!16s%2Fg%2F11fr99b6r6!19sChIJw2oCA6yTyzsRUwdly84TumI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Dog park in Gachibowli, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/ghmc-dog-park-gachibowli-gachibowli.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4489683,
+  "lng": 78.3621624
  },
  {
   "name": "Pranavayu Urban Forest Park (Oxygen Park)",
@@ -2523,14 +2547,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Panchatantra+Park/data=!4m7!3m6!1s0x3bcb93448b66fc63:0x3fa58b14b5bca026!8m2!3d17.4325276!4d78.3187839!16s%2Fg%2F11gvzb7v5b!19sChIJY_xmi0STyzsRJqC8tRSLpT8?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Gandipet.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/panchatantra-park-gandipet.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4325276,
+  "lng": 78.3187839
  },
  {
   "name": "Telangana State Museum",
@@ -2679,14 +2705,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Hanuman%2FShiva+Temple/data=!4m7!3m6!1s0x3bcb99ea16a51659:0xd9f57eabf4d53186!8m2!3d17.4062627!4d78.4932699!16s%2Fg%2F11c5hvt009!19sChIJWRalFuqZyzsRhjHV9Kt-9dk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Well maintained by Shankara trust and chanting / prayers excellent.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/hanuman-shiva-temple-himayatnagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4062627,
+  "lng": 78.4932699
  },
  {
   "name": "Hussain Sagar View Point",
@@ -2701,7 +2729,7 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Hussain+Sagar+View+Point/data=!4m7!3m6!1s0x3bcb99c5a2232ff5:0x6e88da9de4e7a377!8m2!3d17.4161054!4d78.4800555!16s%2Fg%2F11pw96dj36!19sChIJ9S8josWZyzsRd6Pn5J3aiG4?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
@@ -2709,7 +2737,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: view point",
   "photo_file": "photos/hyderabad/hussain-sagar-view-point-himayatnagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4161054,
+  "lng": 78.4800555
  },
  {
   "name": "Dr. G.S. Melkote Park",
@@ -2839,14 +2869,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Rotary+Park+For+Children+-+Hussain+Sagar/data=!4m7!3m6!1s0x3bcb99fa26fe7035:0x205e9071d14791e9!8m2!3d17.4168127!4d78.4808066!16s%2Fg%2F11d_9jcckn!19sChIJNXD-JvqZyzsR6ZFH0XGQXiA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Himayatnagar.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/rotary-park-for-children-hussain-sagar-himayatnagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4168127,
+  "lng": 78.4808066
  },
  {
   "name": "Hitex Charminar",
@@ -2971,14 +3003,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Hyderabad+Kalibari/data=!4m7!3m6!1s0x3bcb9bbafd02bb71:0x50dcf0a0d5c84155!8m2!3d17.4866232!4d78.5310669!16s%2Fg%2F11n_z26kpc!19sChIJcbsC_bqbyzsRVUHI1aDw3FA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Very peaceful spacious hindu temple , only cleanliness is needed",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/hyderabad-kalibari-jeedimetla.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4866232,
+  "lng": 78.5310669
  },
  {
   "name": "Sculpture Park",
@@ -3173,7 +3207,7 @@
   "price_note": "Free",
   "hours": "Evening",
   "link": "https://www.google.com/maps/place/Hussain+Sagar+Lake/data=!4m7!3m6!1s0x3bcb99e12be155c7:0x2d290d04fd7d3e83!8m2!3d17.4221803!4d78.4744262!16s%2Fg%2F11s4g4y90_!19sChIJx1XhK-GZyzsRgz59_QQNKS0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
@@ -3181,7 +3215,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: name",
   "photo_file": "photos/hyderabad/hussain-sagar-lake-khairtabad.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4221803,
+  "lng": 78.4744262
  },
  {
   "name": "NTR Gardens.",
@@ -3264,14 +3300,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Venugopala+Swamy+Temple/data=!4m7!3m6!1s0x3bcb91864d9635bd:0x3f9d1349573e7970!8m2!3d17.478376!4d78.3873505!16s%2Fg%2F1tfyc0h9!19sChIJvTWWTYaRyzsRcHk-V0kTnT8?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "The temple is well-maintained, creating a serene environment for worship.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-venugopala-swamy-temple-kondapur.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.478376,
+  "lng": 78.3873505
  },
  {
   "name": "Calvary Temple",
@@ -3286,14 +3324,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Calvary+Temple/data=!4m7!3m6!1s0x3bcb923ea3ac1fe7:0x326b41bede892118!8m2!3d17.4868284!4d78.3685787!16s%2Fg%2F11c4m0dbg6!19sChIJ5x-soz6SyzsRGCGJ3r5BazI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Church in Kondapur.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/calvary-temple-kondapur.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4868284,
+  "lng": 78.3685787
  },
  {
   "name": "Sri Kotla Vijayabhaskara Reddy Botanical Garden",
@@ -3375,7 +3415,7 @@
   "price_note": "Free",
   "hours": "Weekday morning",
   "link": "https://www.google.com/maps/place/Shri+Ashtalakshmi+Temple/data=!4m7!3m6!1s0x3bcb98c023912341:0xa680420324479bbc!8m2!3d17.3651166!4d78.5475185!16s%2Fm%2F04cx0c_!19sChIJQSORI8CYyzsRvJtHJANCgKY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Ornate architecture, idols & lights",
   "veg_flag": "",
@@ -3383,7 +3423,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: name",
   "photo_file": "photos/hyderabad/shri-ashtalakshmi-temple-kothapet.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3651166,
+  "lng": 78.5475185
  },
  {
   "name": "Sri Venkateswara Swamy Vari Devasthanam",
@@ -3398,14 +3440,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Venkateswara+Swamy+Vari+Devasthanam/data=!4m7!3m6!1s0x3bcb91f0b5655555:0x1d47fc151f109e22!8m2!3d17.5026171!4d78.3902497!16s%2Fg%2F11c2pn02gm!19sChIJVVVltfCRyzsRIp4QHxX8Rx0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Superb spiritual temple with seating place prayer, Pooja.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-venkateswara-swamy-vari-devasthanam-kukatpally.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.5026171,
+  "lng": 78.3902497
  },
  {
   "name": "Sri Ekambareshwara Swamy Temple",
@@ -3420,14 +3464,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Ekambareshwara+Swamy+Temple/data=!4m7!3m6!1s0x3bcb91ecc7d70a23:0xdce6d2c02872b06e!8m2!3d17.4936043!4d78.3997496!16s%2Fg%2F1thg8xh8!19sChIJIwrXx-yRyzsRbrByKMDS5tw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Very aesthetic and All Hindu traditions , rituals followed properly",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-ekambareshwara-swamy-temple-kukatpally.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4936043,
+  "lng": 78.3997496
  },
  {
   "name": "HUDA Park",
@@ -3442,14 +3488,16 @@
   "price_note": "Free",
   "hours": "Evening",
   "link": "https://www.google.com/maps/place/HUDA+Park/data=!4m7!3m6!1s0x3bcb918f811217a5:0x83546ebf1a6c0df!8m2!3d17.481004!4d78.393041!16s%2Fg%2F1tjbqmcz!19sChIJpRcSgY-RyzsR38Cm8etGNQg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Yoga, jogging & kids' playgrounds",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/huda-park-kukatpally.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.481004,
+  "lng": 78.393041
  },
  {
   "name": "Kukatpally park",
@@ -3464,14 +3512,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Kukatpally+park/data=!4m7!3m6!1s0x3bcb91d11ce2e29d:0x6764c41935997f15!8m2!3d17.4974722!4d78.4099536!16s%2Fg%2F11h51zwj45!19sChIJneLiHNGRyzsRFX-ZNRnEZGc?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Kukatpally.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/kukatpally-park-kukatpally.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4974722,
+  "lng": 78.4099536
  },
  {
   "name": "Vivekananda Nagar Park 1 (Senior Citizen Park)",
@@ -3552,14 +3602,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Lakshmi+Narayan+Temple/data=!4m7!3m6!1s0x3bcb93df9d6375f1:0x15b2921582668bb1!8m2!3d17.4481799!4d78.3833761!16s%2Fg%2F1ygbb7sjl!19sChIJ8XVjnd-TyzsRsYtmghWSshU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "This temple is beautifully maintained and has a very pleasant atmosphere.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-lakshmi-narayan-temple-madhapur.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4481799,
+  "lng": 78.3833761
  },
  {
   "name": "Madhura Nagar Park D-Block",
@@ -3931,14 +3983,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Tirumala+Venkateshwara+swami+Temple/data=!4m7!3m6!1s0x3bcb985ec9e7084f:0x574bed0742d8e61c!8m2!3d17.365248!4d78.5164222!16s%2Fg%2F11dxkzxrvx!19sChIJTwjnyV6YyzsRHObYQgftS1c?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Despite the crowd, the devotion and serenity of the place are unforgettable.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-tirumala-venkateshwara-swami-temple-new-malakpet.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.365248,
+  "lng": 78.5164222
  },
  {
   "name": "The Nizam's Museum",
@@ -4155,14 +4209,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Kanaka+Durga+Devi+Alayam/data=!4m7!3m6!1s0x3bcb90c8d8b8cddb:0xafdf960d4d58df5!8m2!3d17.4345816!4d78.4478855!16s%2Fg%2F1tfr_j6s!19sChIJ28242MiQyzsR9Y3V1GD5_Qo?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "The Temple offers pooja services between 2:30-5:00 it was very good.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-kanaka-durga-devi-alayam-punjagutta.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4345816,
+  "lng": 78.4478855
  },
  {
   "name": "Shiva Temple",
@@ -4177,14 +4233,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Shiva+Temple/data=!4m7!3m6!1s0x3bcb90c8dca84707:0xe5f208746c6dfca8!8m2!3d17.4352976!4d78.4478719!16s%2Fg%2F1x5qr769!19sChIJB0eo3MiQyzsRqPxtbHQI8uU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Very good place of worship.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/shiva-temple-punjagutta.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4352976,
+  "lng": 78.4478719
  },
  {
   "name": "Dog's Park",
@@ -4222,14 +4280,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Lake+Front+Park/data=!4m7!3m6!1s0x3bcb91e28c7e8e73:0x8451c8fbd80102bc!8m2!3d17.435044!4d78.4660849!16s%2Fg%2F11v5gjk798!19sChIJc45-jOKRyzsRvAIB2PvIUYQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Punjagutta.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/lake-front-park-punjagutta.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.435044,
+  "lng": 78.4660849
  },
  {
   "name": "Jalavihar Water Park",
@@ -4380,14 +4440,16 @@
   "price_note": "Free",
   "hours": "Morning or evening",
   "link": "https://www.google.com/maps/place/Padmarao+Nagar+Main+Park/data=!4m7!3m6!1s0x3bcb9988efae492b:0xcc17e855e9a613f0!8m2!3d17.42543!4d78.5073048!16s%2Fg%2F1wj_4h8j!19sChIJK0mu74iZyzsR8BOm6VXoF8w?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Ranigunj, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/padmarao-nagar-main-park-ranigunj.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.42543,
+  "lng": 78.5073048
  },
  {
   "name": "Army - Hyderabad Metropolitan Development Authority Urban Forest",
@@ -4581,14 +4643,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Chitra+Layout+Park/data=!4m7!3m6!1s0x3bcb98bbb434edc9:0xb146c2b3f1234e95!8m2!3d17.3544808!4d78.551296!16s%2Fg%2F11dxf2rpfb!19sChIJye00tLuYyzsRlU4j8bPCRrE?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Sri Ram Hills Colony.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/chitra-layout-park-sri-ram-hills-colony.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3544808,
+  "lng": 78.551296
  },
  {
   "name": "Sahara Big Park",
@@ -4603,14 +4667,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sahara+Big+Park/data=!4m7!3m6!1s0x3bcb9f53d306af0d:0xd9d78b1a26c33f6c!8m2!3d17.3483155!4d78.5712554!16s%2Fg%2F11c6ljpbj4!19sChIJDa8G01OfyzsRbD_DJhqL19k?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Sri Ram Hills Colony.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sahara-big-park-sri-ram-hills-colony.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3483155,
+  "lng": 78.5712554
  },
  {
   "name": "Sanjeevani Vanam",
@@ -4714,14 +4780,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Kesari+Hanuman+Mandir/data=!4m7!3m6!1s0x3bcb97a580c29223:0x1d0f444a3fd3054b!8m2!3d17.3703623!4d78.4414156!16s%2Fg%2F1tplns49!19sChIJI5LCgKWXyzsRSwXTP0pEDx0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Compact prayer halls on a riverside",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/shri-kesari-hanuman-mandir-tejaswi-nagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3703623,
+  "lng": 78.4414156
  },
  {
   "name": "Sri Ranganatha Swamy Devalayam",
@@ -4736,14 +4804,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Ranganatha+Swamy+Devalayam/data=!4m7!3m6!1s0x3bcb97a293498589:0x16d4d8e1b11602a1!8m2!3d17.3695458!4d78.451276!16s%2Fm%2F0dlm3kr!19sChIJiYVJk6KXyzsRoQIWseHY1BY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Storied temple with highly ornate idols",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-ranganatha-swamy-devalayam-tejaswi-nagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3695458,
+  "lng": 78.451276
  },
  {
   "name": "Nehru Zoological Park",
@@ -4781,7 +4851,7 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Deer+Park/data=!4m7!3m6!1s0x3bcb97c3f7acd4c1:0x3457bf3a8a73952d!8m2!3d17.3486328!4d78.4467717!16s%2Fg%2F11g8fmgg18!19sChIJwdSs98OXyzsRLZVzijq_VzQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
@@ -4789,7 +4859,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: name",
   "photo_file": "photos/hyderabad/deer-park-tejaswi-nagar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3486328,
+  "lng": 78.4467717
  },
  {
   "name": "Film Nagar Daiva Sannidhanam",
@@ -4804,14 +4876,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Film+Nagar+Daiva+Sannidhanam/data=!4m7!3m6!1s0x3bcb96c9022b49fb:0x8858bc6c7785b1f9!8m2!3d17.4156102!4d78.4103521!16s%2Fg%2F1tf5j2ln!19sChIJ-0krAsmWyzsR-bGFd2y8WIg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "A large Dashavatara Vishnu idol at the entrance sets a divine tone.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/film-nagar-daiva-sannidhanam-toli-chowki.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4156102,
+  "lng": 78.4103521
  },
  {
   "name": "Hatiyan Jhad Baobab Tree",
@@ -4826,7 +4900,7 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Hatiyan+Jhad+Baobab+Tree/data=!4m7!3m6!1s0x3bcb96ec4230b0f1:0xefec0600bf1e3520!8m2!3d17.3928915!4d78.4108186!16s%2Fg%2F1yj4h6dxz!19sChIJ8bAwQuyWyzsRIDUevwAG7O8?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "veg_flag": "",
   "veg_level": "",
@@ -4834,7 +4908,9 @@
   "state": "Telangana",
   "category_source": "attraction-split: name: a single famous tree",
   "photo_file": "photos/hyderabad/hatiyan-jhad-baobab-tree-toli-chowki.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.3928915,
+  "lng": 78.4108186
  },
  {
   "name": "Qutub Shahi Tombs",
@@ -4984,14 +5060,16 @@
   "price_note": "",
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Jagannath+Temple/data=!4m7!3m6!1s0x3bcb96d70ff8b6f3:0xde370030b7d7d2fe!8m2!3d17.4151656!4d78.4260914!16s%2Fg%2F120yr7qz!19sChIJ87b4D9eWyzsR_tLXtzAAN94?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
-  "source": "Google Maps",
+  "source": "gmaps_place",
   "last_checked": "2026-12-26",
   "description": "Ornate Hindu site with colorful carvings",
   "veg_flag": "",
   "veg_level": "",
   "state": "Odisha",
   "photo_file": "photos/hyderabad/shri-jagannath-temple.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "lat": 17.4151656,
+  "lng": 78.4260914
  },
  {
   "link": "https://www.google.com/maps/search/?api=1&query=Mecca+Masjid+Hyderabad",
