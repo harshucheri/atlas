@@ -87,6 +87,13 @@ def main():
             for kind in ('eat', 'sight', 'activity'):
                 e[kind] = counts.get(kind, 0)
             e['areas'] = len({a for a in (area_of(r) for r in rows or []) if a and plausible(a)})
+            # counts the app shows on the city index: rows with a picture, and
+            # eat rows with structured opening hours. Computed here, never typed.
+            e['photo'] = sum(1 for r in (rows or [])
+                             if str(r.get('kind') or '') in ('eat', 'sight')
+                             and (r.get('photo_file') or (isinstance(r.get('imgs'), list) and r.get('imgs'))))
+            e['hours'] = sum(1 for r in (rows or [])
+                             if str(r.get('kind') or '') == 'eat' and r.get('hours_week'))
 
     # write the shards
     for d in ('q', 'places', 'areas', 'attr'):
