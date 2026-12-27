@@ -1575,6 +1575,9 @@ function chipsArrows(row) {
   if (!row || row.dataset.arrows === '1') return;
   const bar = row.parentElement;
   if (!bar) return;
+  /* The buttons are positioned against the row's own container, so that
+     container has to be a containing block. On the sticky bar it already is. */
+  try { if (getComputedStyle(bar).position === 'static') bar.style.position = 'relative'; } catch (e) { /* leave it */ }
   row.dataset.arrows = '1';
   const prev = h('button', { class: 'stripbtn inbar prev', type: 'button', 'aria-label': 'Earlier areas' }, icon('back'));
   const next = h('button', { class: 'stripbtn inbar next', type: 'button', 'aria-label': 'More areas' }, icon('go'));
@@ -1593,6 +1596,7 @@ function chipsArrows(row) {
   next.addEventListener('click', step(1));
   row.addEventListener('scroll', place, { passive: true });
   window.addEventListener('resize', place);
+  row._arrowsSync = place;
   bar.append(prev, next);
   requestAnimationFrame(place);
 }
@@ -2314,6 +2318,7 @@ function paintBrowse(browse) {
       moreBtn.textContent = `More (${num(rest.length)})`;
       moreBtn.setAttribute('aria-expanded', 'false');
       rail.append(moreBtn);
+    if (rail._arrowsSync) requestAnimationFrame(rail._arrowsSync);
     }
   };
 
@@ -2365,6 +2370,9 @@ function paintBrowse(browse) {
   };
 
   browse.append(rail, listWrap);
+  /* The country row scrolls sideways on a phone - nine chips, 926px of content
+     in a 390px row - so it gets the same handles as the area chips. */
+  try { chipsArrows(rail); } catch (e) { /* the row still scrolls by hand */ }
   drawRail();
   renderCountry();
 }
