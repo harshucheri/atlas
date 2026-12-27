@@ -1746,7 +1746,7 @@ function renderHome(prefill) {
       h('div', { class: 'cover-art' }, heroTiles()),
       h('div', { class: 'cover-copy' },
         h('h1', { class: 'cover-name' }, 'Atlas'),
-        h('p', { class: 'cover-line' }, 'A field guide to eating, seeing, staying.'))),
+        h('p', { class: 'cover-line' }, 'A field guide to dining, seeing, staying.'))),
     h('div', { class: 'enter' },
       h('div', { class: 'searchwrap quiet' },
         h('div', { class: 'searchbar' }, icon('search'), input, clear),
