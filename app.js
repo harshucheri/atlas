@@ -11,6 +11,20 @@ const GEO_V = '144';
    Set by stampdata.sh at build time. */
 let DATA_V = '20261226-1605-88705';   /* replaced at boot from the live index */
 const PHOTO_DIR = 'data/photos/';
+/* Photographs live in their own repository, served by jsDelivr, so this repo
+   stays inside GitHub Pages' 1 GB. One constant: moving the store again, to a
+   second Pages repo or anywhere else, is this line and nothing else. */
+const PHOTO_BASE = 'https://cdn.jsdelivr.net/gh/harshucheri/atlas-photos/';
+/* A file that is still only in this repo answers from here, so the move can be
+   partial without a single card losing its photograph. */
+function photoURL(own) {
+  const p = String(own || '').trim().replace(/^\/+/, '');
+  return p ? PHOTO_BASE + p : '';
+}
+function photoLocal(own) {
+  const p = String(own || '').trim().replace(/^\/+/, '');
+  return p ? dq('data/' + p) : '';
+}
 /* Two cover files, one job each. The slim map is slug to file, which is all a
    card needs; the full index also carries the photographer, the licence and the
    source page, and is only fetched by a page that prints a credit. */
@@ -1481,7 +1495,7 @@ function rowImages(row) {
      gallery image from the listing still wins, but it is the one that is
      actually there when nothing else is. */
   const own = String(row.photo_file || '').trim().replace(/^\/+/, '');
-  if (own) push(dq('data/' + own));
+  if (own) push(photoURL(own));
   return out;
 }
 
@@ -1490,15 +1504,20 @@ function glyphNode(row) {
   return h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic'));
 }
 
-function thumbWithFallback(url, alt, href) {
+function thumbWithFallback(url, alt, href, fallback, onFail) {
   const img = h('img', { class: 'place-thumb', src: url, alt: alt || '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
   diagImage(1);
   const done = () => diagImage(-1);
   img.addEventListener('load', done, { once: true });
-  img.addEventListener('error', done, { once: true });
   /* the photo is part of the card's target: a tap on it opens the place */
   if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
+  let tried = false;
   img.addEventListener('error', () => {
+    diagImage(-1);
+    /* one retry, on the copy this repo still holds, then it is the owner's
+       problem: a card draws its tile, a thumb goes quiet */
+    if (!tried && fallback && fallback !== url) { tried = true; img.src = fallback; return; }
+    if (onFail) { onFail(); return; }
     const none = h('span', { class: 'place-thumb none', 'aria-hidden': 'true' });
     if (img.parentNode) img.parentNode.replaceChild(none, img);
   });
@@ -1610,9 +1629,14 @@ function placeCard(entry, row, i, opts) {
   const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
   const art = h('div', { class: 'place-art' });
   if (url) {
-    const img = thumbWithFallback(url, '', href);
-    /* A file that is missing falls back to the tile, never to a broken image. */
-    img.addEventListener('error', () => { art.innerHTML = ''; art.append(emptyArt(row, entry)); });
+    /* The photograph may be on the CDN or still in this repo while the move is
+       part-finished; either is fine, and only a file that is in neither falls
+       back to the tile. */
+    const local = String(row.photo_file || '').trim().replace(/^\/+/, '');
+    const img = thumbWithFallback(url, '', href, photoLocal(local), () => {
+      art.innerHTML = '';
+      art.append(emptyArt(row, entry));
+    });
     art.append(img);
   } else {
     art.append(emptyArt(row, entry));
@@ -3129,7 +3153,7 @@ async function renderCity(slug, tab, area) {
          hosting a photograph tonight; the remote link is the fallback. */
       const localOf = r => {
         const own = String(r.photo_file || '').trim().replace(/^\/+/, '');
-        return own ? dq('data/' + own) : '';
+        return own ? photoURL(own) : '';
       };
       const remoteOf = r => (String(r.img || '').trim() || String(r.photo || '').trim());
       const bestOf = (list, get) => {
