@@ -1967,3 +1967,10 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
 .areahead .areaname { min-width: 0; overflow-wrap: anywhere; }
 .areahead .areacount { flex: 0 0 auto; }
 .list.byarea, .area, .stickybar, .view { min-width: 0; }
+
+/* 13 · the search dropdown carries a thumbnail, and leads with the city. */
+.sugitem { display: flex; align-items: center; gap: 10px; }
+.sugitem-thumb { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; flex: 0 0 auto; background: var(--field); }
+.sugitem-thumb.none { display: block; opacity: 0; }
+.sugitem-label { min-width: 0; }
+.sugitem-sub { margin-left: auto; }

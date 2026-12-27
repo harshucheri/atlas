@@ -2632,21 +2632,35 @@ function paintSugPanel(raw) {
      likely to mean, so the size of the city the area sits in breaks the tie
      before the area's own size does. */
   const cityRows = slug => (findEntry(slug) || {}).rows || 0;
-  const areas = (state.search.areaIndex || [])
-    .filter(x => areaScore(x.name, q) >= 40)
-    .sort((x, y) => areaScore(y.name, q) - areaScore(x.name, q) || cityRows(y.slug) - cityRows(x.slug) || y.n - x.n)
-    .slice(0, 3);
+  /* The city he is typing comes first, always. Typing "pune" used to lead with
+     three areas called Pune in Lonavala, Navi Mumbai and Nanded, and put the
+     city ninth. An exact name match leads, then other cities that begin with
+     what was typed, then the areas of those cities, then places. An area in a
+     different city never outranks the city itself, and when no city matched,
+     no area row is offered at all. */
   const cities = state.entries
     .filter(e => cityScore(e.city, q) >= 40)
-    .sort((x, y) => (y.rows || 0) - (x.rows || 0))
+    .sort((x, y) => {
+      const ax = (x.city || '').toLowerCase() === q ? 0 : ((x.city || '').toLowerCase().startsWith(q) ? 1 : 2);
+      const ay = (y.city || '').toLowerCase() === q ? 0 : ((y.city || '').toLowerCase().startsWith(q) ? 1 : 2);
+      return ax - ay || cityScore(y.city, q) - cityScore(x.city, q) || (y.rows || 0) - (x.rows || 0);
+    })
+    .slice(0, 3);
+  const citySlugs = new Set(cities.map(c => c.slug));
+  const areas = (state.search.areaIndex || [])
+    .filter(x => areaScore(x.name, q) >= 40 && citySlugs.has(x.slug))
+    .sort((x, y) => areaScore(y.name, q) - areaScore(x.name, q) || cityRows(y.slug) - cityRows(x.slug) || y.n - x.n)
     .slice(0, 3);
 
+  /* One venue, one row. The same place is carried in two city files - PUNO
+     Advance appears under both Kanpur and Lucknow - so the signature is the
+     name, not the name plus the city it was filed under. */
   const seen = new Set();
   const places = [];
   for (const row of state.search.rows || []) {
     if (cityScore(row.name, q) < 40) continue;
     if (row.id == null) continue;
-    const sig = row.slug + '|' + row.name + '|' + row.id;
+    const sig = String(row.name || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     if (seen.has(sig)) continue;
     seen.add(sig);
     places.push(row);
@@ -2664,6 +2678,7 @@ function paintSugPanel(raw) {
     panel.append(h('p', { class: 'suggroup' }, title));
     for (const r of rows) {
       const el = h('a', { class: 'sugitem', href: r.href, role: 'option', 'aria-selected': 'false' },
+        r.thumb ? h('img', { class: 'sugitem-thumb', src: r.thumb, alt: '', loading: 'lazy', decoding: 'async' }) : h('span', { class: 'sugitem-thumb none' }),
         h('span', { class: 'sugitem-label' }, r.label),
         r.sub ? h('span', { class: 'sugitem-sub' }, r.sub) : null);
       el.addEventListener('click', () => hideSugPanel());
@@ -2671,21 +2686,26 @@ function paintSugPanel(raw) {
       state.sugItems.push({ href: r.href, el });
     }
   };
+  addGroup('Cities', cities.map(e => ({
+    label: e.city,
+    sub: [e.state, e.country].filter(Boolean).join(', '),
+    href: `#/city/${e.slug}`,
+    thumb: (state.covers[e.slug] || {}).f || null
+  })));
   addGroup('Areas', areas.map(x => ({
     label: x.name,
     sub: [x.city, `${num(x.n)} place${x.n === 1 ? '' : 's'}`].filter(Boolean).join(' · '),
     href: `#/area/${x.slug}/${encodeURIComponent(x.name)}`
   })));
-  addGroup('Places', topPlaces.map(p => ({
-    label: p.name,
-    sub: [p.cityName || p.slug, kindMeta(p.kind).label].filter(Boolean).join(' · '),
-    href: (canonKind(p.kind) === 'hotel' ? `#/h/${p.slug}/` : `#/p/${p.slug}/`) + p.id
-  })));
-  addGroup('Cities', cities.map(e => ({
-    label: e.city,
-    sub: [e.state, e.country].filter(Boolean).join(', '),
-    href: `#/city/${e.slug}`
-  })));
+  addGroup('Places', topPlaces.map(p => {
+    const shot = (rowImages(p)[0] || (photoFor(p.slug, p.id, p) || [''])[0] || '').trim();
+    return {
+      label: p.name,
+      sub: [p.cityName || p.slug, kindMeta(p.kind).label].filter(Boolean).join(' · '),
+      href: (canonKind(p.kind) === 'hotel' ? `#/h/${p.slug}/` : `#/p/${p.slug}/`) + p.id,
+      thumb: shot || null
+    };
+  }));
 }
 
 function paintSuggest() {
