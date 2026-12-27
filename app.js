@@ -1001,6 +1001,17 @@ async function hotelsViaIndex(slug, entry) {
   return out;
 }
 
+/* Booking writes the same city three ways - "New York", "NewYork", "New York
+   City" - and an exact slug comparison drops rows for it. One slug being a
+   prefix of the other is the same city; anything shorter than four letters is
+   not enough to judge on. */
+function sameCity(a, b) {
+  if (!a || !b) return false;
+  if (a === b) return true;
+  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+  return short.length >= 4 && long.indexOf(short) === 0;
+}
+
 async function resolveHotels(slug, entry) {
   const wantCity = slugOfName((entry && entry.city) || slug);
   const wantCountry = slugOfName((entry && entry.country) || '');
@@ -1020,7 +1031,7 @@ async function resolveHotels(slug, entry) {
     const agree = marked.filter(r => {
       const c = slugOfName(r && r.city);
       const co = slugOfName(r && r.country);
-      if (c && c !== wantCity) return false;
+      if (c && !sameCity(c, wantCity)) return false;
       if (wantCountry && co && co !== wantCountry) return false;
       return true;
     });
