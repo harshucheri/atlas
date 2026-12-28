@@ -1365,7 +1365,7 @@ const KIND_FLOOR = {
      the row itself (rating_scale "10", source Booking.com), so 8.3 is 8.3 and
      nothing is converted. needsShot is the beauty half: a hotel with no
      photograph of itself does not render. */
-  hotel: { rating: 8.3, reviews: 500, scale: 10, needsShot: true }
+  hotel: { rating: 8.3, reviews: 500, scale: 10 }
 };
 
 /* The dining line, exactly as he stated it:
@@ -1389,11 +1389,11 @@ function meetsFloor(r) {
     const need = eatFloorRating(reviews);
     return Number.isFinite(need) && rating >= need;
   }
-  if (f.needsShot) {
-    const shot = r.photo || (Array.isArray(r.photos) && r.photos.length) || r.photo_file ||
-      (Array.isArray(r.imgs) && r.imgs.length);
-    if (!shot) return false;
-  }
+  /* No photo test here, on hotels or anywhere else: his rule, 28 Dec - "even
+     if you cant fetch photos in app due to licensing but place is good based
+     on google photos never dare to remove it". A place with no picture stays
+     and renders as a card without one; beauty is judged from its Google
+     gallery, which decides whether it is good, never whether the row exists. */
   const clearsRating = f.strictRating ? rating > f.rating : rating >= f.rating;
   return clearsRating && reviews >= f.reviews;
 }
