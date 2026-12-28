@@ -575,6 +575,18 @@
    "reason": "Sits about 700 km south of Harar, near Bonke; the row stays in harar.json with no photo rather than being dropped, and is not framed from a wrong-city gallery.",
    "link": "https://www.google.com/maps/search/?api=1&query=Chebera-Churchura+National+Park&query_place_id=ChIJOzOUWMNVrhcRfPECMAizVG8",
    "place_id": "ChIJOzOUWMNVrhcRfPECMAizVG8"
+  },
+  {
+   "name": "Restaurant Merzouga",
+   "kind": "eat",
+   "category": "Restaurant",
+   "belongs_in": "Midelt",
+   "country": "Morocco",
+   "kept_blank_in": "merzouga",
+   "recorded_on": "2026-12-29",
+   "reason": "Address is N12 Avenue Mohamed V, Midelt 54350, about 200 km north of Merzouga, and its place id resolves to Midelt. No midelt city file exists, so the row stays in merzouga.json with no photo: its gallery frame is a Midelt shopfront and would be a shopfront from 200 km away on a desert town's page.",
+   "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Merzouga&query_place_id=ChIJHzLff3G_mA0RqA9mTsKZmB0",
+   "place_id": "ChIJHzLff3G_mA0RqA9mTsKZmB0"
   }
  ],
  "rule": "A misfiled row that has nowhere better to go gets a distance note and stays in the file it is in. A misfiled row that has a real city file to move to gets moved. This list is the record of which is which, not a delete queue.",
