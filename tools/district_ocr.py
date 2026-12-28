@@ -561,6 +561,45 @@ def set_city_price_range(lo, hi):
 # for. Kept so a run can report them instead of dropping them silently.
 DROPPED = []
 
+# Prices whose leading glyph digit was dropped by the page rule below, so a run
+# can show every price it changed.
+FUSED_FIXED = []
+
+
+def strip_fused_glyph(rows, path):
+    """Drop a fused rupee sign from a price, using the page's own evidence.
+
+    On some pages the rupee sign is printed tight against the digits, so the
+    ink-gap test finds no gap and the sign is read as a leading 2 or 7
+    ('₹349' -> '2349'). The rule here is narrow on purpose: the page must be a
+    three-digit price page (at least eight in ten of its prices are three
+    digits), the four-digit price must open with 2 or 7, and its last three
+    digits must already be printed as a price somewhere on the same page. That
+    last condition is the page stating the number, not an inference from a
+    range. Anything it changes is logged in FUSED_FIXED.
+    """
+    prices = [r['price'] for r in rows if isinstance(r.get('price'), int)]
+    if not prices:
+        return rows
+    threed = [p for p in prices if 100 <= p <= 999]
+    if len(threed) / len(prices) < 0.8:
+        return rows
+    printed = set(prices)
+    for r in rows:
+        p = r.get('price')
+        if not isinstance(p, int) or not (1000 <= p <= 9999):
+            continue
+        if str(p)[0] not in '27':
+            continue
+        tail = p % 1000
+        if tail in printed and 100 <= tail <= 999:
+            r['price'] = tail
+            r['fused_strip'] = p
+            FUSED_FIXED.append({'img': os.path.basename(path),
+                                'name': r.get('name', '')[:60],
+                                'from': p, 'to': tail})
+    return rows
+
 
 def _digits_only(im, box, scale=4):
     """Read one small box as digits, blown up. A price that tesseract loses on
@@ -933,6 +972,7 @@ def read_image(path):
         bare = read_bare_prices(im, partwords, path)
         if len(bare) >= 3:
             out = bare
+    out = strip_fused_glyph(out, path)
     return out
 
 
