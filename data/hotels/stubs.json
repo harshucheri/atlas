@@ -1,7 +1,17 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-28",
  "note": "Cities searched for hotels that produced no publishable row. Kept for the record only: none of these has an entry in index.json, so none gets a Hotels tab. The reason line is what stops the same search being run again next month.",
  "cities": [
+  {
+   "city": "Banjul",
+   "state": "",
+   "country": "Gambia",
+   "file": "banjul.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Banjul clears the bar for 15 January. Tropic Garden is the most-reviewed on 304 reviews at 7.7, and Sunset Beach on 294 at 8.2."
+  },
   {
    "city": "Bhopal",
    "state": "Madhya Pradesh",
@@ -13,6 +23,26 @@
    "reason": "No Booking hotel in Bhopal clears 8.3 with 500+ reviews. Best is Radisson Bhopal at 8.6 from 492 reviews. Searched 72 properties rated 8.0 or better."
   },
   {
+   "city": "Cap-Haitien",
+   "state": "",
+   "country": "Haiti",
+   "file": "cap-haitien.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Cap-Haitien clears the bar for 15 January. The most-reviewed property, Habitation Des Lauriers, is on 226 reviews at 6.6."
+  },
+  {
+   "city": "Cienfuegos",
+   "state": "",
+   "country": "Cuba",
+   "file": "cienfuegos.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Booking does not sell Cienfuegos: the search returns no properties at all, which matches the rest of Cuba on this site."
+  },
+  {
    "city": "Dehradun",
    "state": "Uttarakhand",
    "country": "India",
@@ -21,6 +51,56 @@
    "places": 47,
    "depth": "quick",
    "reason": "No Booking hotel in Dehradun clears 8.3 with 500+ reviews. Best is Hyatt Regency Dehradun Resort and Spa at 9 from 352 reviews. Read 114 of the 225 properties rated 8.0 or better; Booking stopped loading more when the list was scrolled to the end."
+  },
+  {
+   "city": "Gjakova",
+   "state": "",
+   "country": "Kosovo",
+   "file": "gjakova.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Gjakova clears the bar for 15 January. The scores are there - HOTEL 12 on 9.4 and Premium Apartments on 9.7 - but the volumes are 255 and 206 reviews."
+  },
+  {
+   "city": "Grand-Bassam",
+   "state": "",
+   "country": "Cote d'Ivoire",
+   "file": "grand-bassam.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Grand-Bassam clears the bar for 15 January. Hotel La Madrague leads on 108 reviews at 8.1."
+  },
+  {
+   "city": "Kasane",
+   "state": "",
+   "country": "Botswana",
+   "file": "kasane.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Nothing in Kasane clears the bar for 15 January. The only property past it, Elephant Trail at 8.7 on 767 reviews, is a backpackers hostel - its own gallery carries the Elephant Trail Backpackers logo - so it is cut."
+  },
+  {
+   "city": "Lubumbashi",
+   "state": "",
+   "country": "Democratic Republic of the Congo",
+   "file": "lubumbashi.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Nothing in Lubumbashi clears the bar for 15 January. The Novotel is the most-reviewed on 327 reviews at 7.6."
+  },
+  {
+   "city": "Malabo",
+   "state": "",
+   "country": "Equatorial Guinea",
+   "file": "malabo.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Malabo clears the bar for 15 January. Booking lists twelve properties and the most-reviewed, Ibis Malabo, is on 56 reviews at 7.5."
   },
   {
    "city": "Milos",
@@ -41,6 +121,16 @@
    "source": "stub file 2026-12-26"
   },
   {
+   "city": "Ouidah",
+   "state": "",
+   "country": "Benin",
+   "file": "ouidah.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Ouidah clears the bar for 15 January. Casa Del Papa Resort leads on 422 reviews at 7.9, and Bel Ami is on 275 at 8.6."
+  },
+  {
    "city": "Palwal",
    "state": "Haryana",
    "country": "India",
@@ -58,6 +148,16 @@
    "rows": 0,
    "depth": "full",
    "reason": "No Paros property reaches the 500-review floor: ten hotels read, the highest is Paros Bay at 9.1 with 435 reviews, then Play Paros 8.5/420 and High Mill 8.4/395."
+  },
+  {
+   "city": "Port-au-Prince",
+   "state": "",
+   "country": "Haiti",
+   "file": "port-au-prince.json",
+   "rows": 0,
+   "places": 4,
+   "depth": "quick",
+   "reason": "Nothing in Port-au-Prince clears the bar for 15 January. Booking lists six properties there, the most-reviewed El Rancho on 192 reviews at 7.7."
   },
   {
    "city": "Puducherry",
@@ -120,5 +220,5 @@
    "reason": "No Booking hotel in Visakhapatnam clears 8.3 with 500+ reviews. Best is Novotel Visakhapatnam Varun Beach at 8.3 from 468 reviews. Searched 87 properties rated 8.0 or better."
   }
  ],
- "count": 12
+ "count": 22
 }
