@@ -664,6 +664,34 @@
    "link": "https://www.google.com/maps/search/?api=1&query=Lag+Badana-Bushbush+National+Park&query_place_id=ChIJP3o3e5nJGxgR6RXzbNCnKoA",
    "place_id": "ChIJP3o3e5nJGxgR6RXzbNCnKoA",
    "source_commit": "ed70a627a"
+  },
+  {
+   "name": "Réserve spéciale d’Ankarana",
+   "kind": "sight",
+   "category": "Reserve",
+   "moved_from": "nosy-be",
+   "moved_to": "antsiranana",
+   "city": "Antsiranana",
+   "area": "",
+   "moved_on": "2026-12-29",
+   "reason": "Filed in Nosy Be, but the reserve is about 110 km from Antsiranana, which has its own city file, so it moved there rather than staying blank in Nosy Be.",
+   "source_commit": "005e24819",
+   "link": "https://www.google.com/maps/search/?api=1&query=R%C3%A9serve+sp%C3%A9ciale+d%E2%80%99Ankarana&query_place_id=ChIJ3UUl9ofBFCIRaS5xoin3Rfo",
+   "place_id": "ChIJ3UUl9ofBFCIRaS5xoin3Rfo"
+  },
+  {
+   "name": "Tsingy Rouge site",
+   "kind": "sight",
+   "category": "Geological site",
+   "moved_from": "nosy-be",
+   "moved_to": "antsiranana",
+   "city": "Antsiranana",
+   "area": "",
+   "moved_on": "2026-12-29",
+   "reason": "Filed in Nosy Be, but the site is about 60 km south of Antsiranana, which has its own city file, so it moved there rather than staying blank in Nosy Be.",
+   "source_commit": "005e24819",
+   "link": "https://www.google.com/maps/search/?api=1&query=Tsingy+Rouge+site&query_place_id=ChIJc5-CR5vRaiIR4YGwxTsiTA0",
+   "place_id": "ChIJc5-CR5vRaiIR4YGwxTsiTA0"
   }
  ],
  "duplicate_check_rule": "Before deleting a row as a duplicate, check the target file at the commit BEFORE the move. A check run after the move finds the row you just put there and calls it the original - that is how two real restaurants in Perth and Vienna were nearly deleted from Lalibela on 29 Dec. A real duplicate has both place ids visible in both files at the same commit."
