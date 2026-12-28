@@ -700,11 +700,12 @@ def read_bare_prices(im, parts, path):
     band = uniq
     if len(band) < 3:
         return []
-    vals = sorted(n['v'] for n in band)
-    med = vals[len(vals) // 2]
+    # The plausible band is NOT a gate on reading the page. A band handed to
+    # the parser used to decide whether a menu was read at all, so the same
+    # venue read differently under different bands; a page must read the same
+    # way every time. The band belongs to the repair step, as a filter on the
+    # rows, not here.
     lo, hi = CITY_PRICE_RANGE
-    if not (lo <= med <= hi):
-        return []
     bandx = min(n['x'] for n in band)
     top = band[0]['y']
     # The column header: a token above the first price and near the band that
