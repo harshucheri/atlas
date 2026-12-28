@@ -113,6 +113,7 @@ def main():
     areas = collections.defaultdict(lambda: collections.Counter())
     cats = set()
     rows_total = 0
+    added_cities = []
     # Not city files, though they live beside them: geo is a lookup table and the
     # url-only pair are harvest ledgers. Counting them as cities put 1,589 on the
     # front of the app when there are 1,586.
@@ -168,6 +169,21 @@ def main():
         places[slug] = {'c': city, 'r': packed}
         rows_total += len(packed)
         e = entries.get(base)
+        if e is None and packed:
+            # A city file with rows and no entry is a city the list has forgotten.
+            # That happens when a file is emptied, leaves the list, and is filled
+            # again later - the file is the truth, so the entry is rebuilt from its
+            # own first row rather than the city staying invisible until somebody
+            # remembers to add it back by hand.
+            first = (rows or [{}])[0]
+            e = {'city': (str(first.get('city') or '').strip() or
+                          slug.replace('-', ' ').title()),
+                 'country': str(first.get('country') or '').strip(),
+                 'file': base, 'group': 'city',
+                 'state': str(first.get('state') or '').strip()}
+            index['index'].append(e)
+            entries[base] = e
+            added_cities.append(e['city'])
         if e:
             e['rows'] = len(packed)
             for kind in ('eat', 'sight', 'activity'):
@@ -177,6 +193,12 @@ def main():
             # a remote imgs[0]. It used to be an ingest leftover that never moved.
             e['photo'] = sum(1 for r in rows or []
                              if (r.get('photo_file') or '') != '' or (r.get('imgs') or []))
+
+    if added_cities:
+        # Said out loud: a city coming back to the list is a change to the front
+        # page, and a silent one would look like a bug the other way round.
+        print('adding %d cities with rows and no entry: %s' % (
+            len(added_cities), ', '.join(added_cities)))
 
     # A city with no rows is a promise the app cannot keep: it opens to an empty
     # page. Its file stays (the scan may fill it later, and it comes back then);

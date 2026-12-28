@@ -1,4 +1,4 @@
-const VERSION = 'gp-v235';
+const VERSION = 'gp-v236';
 const SHELL = [
   './',
   './index.html',
@@ -10,8 +10,12 @@ const SHELL = [
   './icon-512.png',
   './icon-512-maskable.png',
   './apple-touch-icon.png',
-  './hero.jpg?v=144',
-  './hero-sm.jpg?v=144'
+  /* The hero the page actually asks for. These were the jpg pair from an older
+     shell, so a fresh install precached two files no page requests and went to
+     the network for the ones it draws. Keep these in step with index.html. */
+  './hero-sm.webp?v=186',
+  './hero-mid.webp?v=186',
+  './hero.webp?v=186'
 ];
 
 self.addEventListener('message', event => {
