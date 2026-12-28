@@ -26,6 +26,19 @@
       "link": "https://www.google.com/maps/search/?api=1&query=Lancashire+Canal+Cruises&query_place_id=ChIJ_0wXMcYWe0gR_pe_nt3A2oo",
       "place_id": "ChIJ_0wXMcYWe0gR_pe_nt3A2oo",
       "source_commit": "6ce797ef"
+    },
+    {
+      "name": "Boali Waterfalls",
+      "kind": "sight",
+      "category": "Attraction",
+      "belongs_in": "Boali",
+      "country": "Central African Republic",
+      "dropped_from": "bangui",
+      "dropped_on": "2026-12-28",
+      "reason": "Boali is about 95 km from Bangui in another prefecture; no boali.json in the atlas to re-file into.",
+      "link": "https://www.google.com/maps/search/?api=1&query=Boali+Waterfalls&query_place_id=ChIJ03mJ07RUxxARsLpsVrfFDv4",
+      "place_id": "ChIJ03mJ07RUxxARsLpsVrfFDv4",
+      "source_commit": "pending"
     }
   ],
   "removed_operators": [
