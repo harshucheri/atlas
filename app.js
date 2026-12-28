@@ -1323,12 +1323,12 @@ const BAND_LABEL = {
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
 /* His bars, from 28 Dec: somewhere to eat needs 4.5 with 700 ratings, a sight
-   4.0 with 500, an activity 4.3 with 300. Hotels and anything else carry no
+   4.1 with 500, an activity 4.3 with 300. Hotels and anything else carry no
    floor. The rows stay in the data; this decides only what is drawn, and no
    filter setting can drop below it. */
 const KIND_FLOOR = {
   eat: { rating: 4.5, reviews: 700 },
-  sight: { rating: 4.0, reviews: 500 },
+  sight: { rating: 4.1, reviews: 500 },
   activity: { rating: 4.3, reviews: 300 }
 };
 function meetsFloor(r) {
