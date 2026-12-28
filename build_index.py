@@ -97,7 +97,12 @@ def main():
     # the list with it. The counts below are refreshed per file, so an entry with
     # no file would otherwise sit on the front page pointing at a 404.
     present = {os.path.basename(f) for f in files}
-    if any(e.get('file') not in present for e in index['index']):
+    gone = [e for e in index['index'] if e.get('file') not in present]
+    if gone:
+        # Say what left the list: a city vanishing from the front page should be
+        # a line in the build log, not a silence.
+        print('dropping %d entries with no file: %s' % (
+            len(gone), ', '.join('%s (%s)' % (e.get('city'), e.get('file')) for e in gone)))
         index['index'] = [e for e in index['index'] if e.get('file') in present]
         entries = {e['file']: e for e in index['index']}
     for path in files:
