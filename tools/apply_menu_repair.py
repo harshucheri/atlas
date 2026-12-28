@@ -26,21 +26,33 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def mark_menu(menu):
-    printed = unknown = 0
+    """Mark a menu's veg provenance without inventing any.
+
+    A dish that arrives with its own veg_source keeps it: a guess stays a
+    guess, a printed icon stays printed. Only a dish with no source at all
+    falls back to "printed", which is the case the original repair path was
+    built for. Counts come back for the row's menu_marks.
+    """
+    printed = guessed = unknown = 0
     out = []
     for d in menu:
         if not isinstance(d, dict):
             continue
         v = str(d.get('veg') or '').strip().lower()
         item = dict(d)
+        incoming = str(d.get('veg_source') or '').strip().lower()
         if v in ('veg', 'egg', 'non-veg', 'nonveg'):
-            item['veg_source'] = 'printed'
-            printed += 1
+            src = incoming or 'printed'
+            item['veg_source'] = src
+            if src == 'guessed':
+                guessed += 1
+            elif src == 'printed':
+                printed += 1
         else:
             item['veg_source'] = ''
             unknown += 1
         out.append(item)
-    return out, printed, unknown
+    return out, printed, guessed, unknown
 
 
 def main():
@@ -62,7 +74,7 @@ def main():
     for v in venues:
         idx = v.get('row')
         i = v.get('i')
-        menu, printed, unknown = mark_menu(v.get('menu') or [])
+        menu, printed, guessed, unknown = mark_menu(v.get('menu') or [])
         row = rows[idx] if isinstance(idx, int) and 0 <= idx < len(rows) else None
         if row is None or str(row.get('name') or '').strip() != str(v.get('venue') or '').strip():
             print('row mismatch at %s: patch says %r, file has %r' % (
@@ -73,10 +85,10 @@ def main():
             os.makedirs(os.path.dirname(mp), exist_ok=True)
             open(mp, 'w').write(json.dumps(menu, ensure_ascii=False, indent=0) + '\n')
             row['menu'] = menu
-            row['menu_marks'] = {'printed': printed, 'unknown': unknown}
+            row['menu_marks'] = {'printed': printed, 'guessed': guessed, 'unknown': unknown}
             applied += 1
-        print('%-40s row %s i %s  dishes %d (printed %d, unknown %d)' % (
-            v.get('venue'), idx, i, len(menu), printed, unknown))
+        print('%-40s row %s i %s  dishes %d (printed %d, guessed %d, unknown %d)' % (
+            v.get('venue'), idx, i, len(menu), printed, guessed, unknown))
     if a.apply and applied:
         open(city_path, 'w').write(json.dumps(rows, ensure_ascii=False, indent=1) + '\n')
     print(json.dumps({'applied': applied, 'of': len(venues), 'wrote': bool(a.apply)}, indent=1))
