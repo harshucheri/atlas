@@ -1322,6 +1322,11 @@ const BAND_LABEL = {
 };
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
+/* His floor, from 28 Dec: nothing with fewer than 700 ratings is drawn
+   anywhere in the app. The rows stay in the data, untouched; this decides
+   only what is shown, and no filter setting can drop below it. */
+const MIN_REVIEWS = 700;
+
 function passes(r) {
   const f = state.filters;
   /* The rating floor is for rated places. A sight with no rating did not fail
@@ -1335,7 +1340,7 @@ function passes(r) {
      worth of nothing, and every city was short by its unrated rows. It is
      listed now and ranked under the rated ones; the card leaves the rating line
      off instead of the row leaving the page. */
-  if ((r.review_count || 0) < f.minReviews) return false;
+  if ((r.review_count || 0) < Math.max(MIN_REVIEWS, f.minReviews)) return false;
   if (f.cats.size && !f.cats.has(catLabelFor(r))) return false;
   if (!dietMatches(r)) return false;
   if (f.priceBand !== 'any' && priceBand(r) !== f.priceBand) return false;
@@ -1995,7 +2000,7 @@ async function dailyPick() {
       const r = rows[i];
       if (!(r.img || '').trim()) continue;
       if (canonKind(r.kind) === 'hotel') continue;
-      if (r.rating == null || (r.review_count || 0) < 40) continue;
+      if (r.rating == null || (r.review_count || 0) < MIN_REVIEWS) continue;
       const line = usefulDesc(r);
       if (!line || line.length < 40) continue;
       ok.push({ row: r, i, line });
@@ -3061,6 +3066,7 @@ function paintResults(q) {
   const words = foldWords(q);
   const rows = attr ? (state.search.attrRows || []) : state.search.rows;
   for (const row of rows) {
+    if ((Number(row.reviews) || 0) < MIN_REVIEWS) continue;
     const cityName = row.cityName;
     if (!attr && words.length && !wordsScore(foldWords(row.name + ' ' + row.area + ' ' + cityName), words)) continue;
     if (row.id == null) continue;
@@ -3672,7 +3678,7 @@ async function renderCity(slug, tab, area) {
       rail.innerHTML = ''; rail.hidden = true;
       list.append(h('div', { class: 'empty' },
         h('h2', null, `No ${label} here yet`),
-        h('p', null, `Nothing in ${entry.city} has cleared the bar for ${label} yet.`)));
+        h('p', null, `Nothing in ${entry.city} has ${num(MIN_REVIEWS)} or more ratings yet, and nothing below that is shown.`)));
       return;
     }
     if (!shown.length) {
@@ -4974,7 +4980,9 @@ function renderSaved() {
   void view.offsetWidth;
   view.classList.add('is-entering');
 
-  const items = Object.values(state.saved).sort((a, b) => (b.at || 0) - (a.at || 0));
+  const items = Object.values(state.saved)
+    .filter(it => (Number(it.review_count) || 0) >= MIN_REVIEWS)
+    .sort((a, b) => (b.at || 0) - (a.at || 0));
   view.append(h('div', { class: 'pagehead' },
     h('a', { class: 'backbtn', href: '#/', style: 'margin-left:0' }, icon('back'), 'Cities'),
     h('h1', { style: 'margin-top:14px' }, 'Saved'),
