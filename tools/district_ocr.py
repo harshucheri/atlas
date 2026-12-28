@@ -528,6 +528,38 @@ def set_city_price_range(lo, hi):
     CITY_PRICE_RANGE[:] = [lo, hi]
 
 
+# Lines the bare-price pass saw in the price column but could not read a number
+# for. Kept so a run can report them instead of dropping them silently.
+DROPPED = []
+
+
+def _digits_only(im, box, scale=4):
+    """Read one small box as digits, blown up. A price that tesseract loses on
+    the full-page pass is often plain at four times the size."""
+    x0, y0, x1, y1 = box
+    x0, y0 = max(0, int(x0)), max(0, int(y0))
+    x1, y1 = int(x1), int(y1)
+    if x1 - x0 < 6 or y1 - y0 < 6:
+        return None
+    crop = im.crop((x0, y0, x1, y1)).convert('L')
+    crop = crop.resize((crop.width * scale, crop.height * scale), Image.LANCZOS)
+    fd, path = tempfile.mkstemp(suffix='.png')
+    os.close(fd)
+    try:
+        crop.save(path)
+        out = subprocess.run(
+            ['tesseract', path, '-', '--psm', '7',
+             '-c', 'tessedit_char_whitelist=0123456789'], capture_output=True,
+            text=True)
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
+    t = re.sub(r'[^0-9]', '', out.stdout or '')
+    return int(t) if t else None
+
+
 def read_bare_prices(im, parts, path):
     """Read a page whose price column carries no per-line currency mark.
 
@@ -647,9 +679,43 @@ def read_bare_prices(im, parts, path):
         if pick:
             used[id(pick[1])] = n['v']
     rows = []
+    lo_y, hi_y = band[0]['y'], band[-1]['y']
+    cand.sort(key=lambda c: c['y'])
+    last_priced = None
     for c in cand:
         if id(c) not in used:
+            # A description is printed directly under the name that owns it,
+            # so a line sitting just below a priced line is that dish's
+            # description however the OCR cased it. Re-reading its band would
+            # pick up the neighbouring price and invent a dish.
+            # A description can share the name's own baseline as well as sit
+            # under it, so the band runs from just above the last priced line
+            # to a line's height below it.
+            under = (last_priced is not None
+                     and -12 <= c['y'] - last_priced <= 30)
+            # A name printed between the first and last price of the column is
+            # a dish whose number the page pass could not read. Read just that
+            # band again, larger, before giving the dish up.
+            if not under and lo_y - 8 <= c['y'] <= hi_y + 8:
+                nm0 = clean(c['ln'])
+                if sane(nm0) and not is_description(c['ln']):
+                    v = _digits_only(im, (bandx - 70, c['y'] - 14,
+                                          bandx + 110, c['bot'] + 14))
+                    if v is not None and lo <= v <= hi:
+                        used[id(c)] = v
+                        c['reocr'] = 1
+                    else:
+                        DROPPED.append({'img': os.path.basename(path),
+                                        'y': c['y'],
+                                        'text': ' '.join(w['text'] for w in c['ln'])})
+                        continue
+                else:
+                    continue
+            else:
+                continue
+        if id(c) not in used:
             continue
+        last_priced = c['y']
         ln = c['ln']
         # A heading is set in a larger face than the dishes; it is not a dish.
         # The tolerance is wide because a name printed beside a tall icon reads
@@ -662,9 +728,12 @@ def read_bare_prices(im, parts, path):
         name = clean(ln)
         if not sane(name):
             continue
-        rows.append({'img': os.path.basename(path), 'col': c['i'],
-                     'mark': mark_for(crops[c['i']], ln),
-                     'name': finish(name), 'price': used[id(c)], 'bare': 1})
+        row = {'img': os.path.basename(path), 'col': c['i'],
+               'mark': mark_for(crops[c['i']], ln),
+               'name': finish(name), 'price': used[id(c)], 'bare': 1}
+        if c.get('reocr'):
+            row['reocr'] = 1
+        rows.append(row)
     if len(rows) < 3:
         return []
     return rows
