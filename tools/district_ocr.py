@@ -294,6 +294,13 @@ def glyph_gap(crop, w):
     return False
 
 
+# The full run of prices printed on the line last passed to take_price, in
+# printed order. On District pages that print a veg and a chicken version of
+# one dish the first price is the veg one and the rest belong to the non-veg
+# version, so the order matters and is kept.
+LAST_PRICES = []
+
+
 def take_price(words, crop=None):
     """Split a printed line into its name words and its price.
 
@@ -329,11 +336,33 @@ def take_price(words, crop=None):
     # glyph, it is dropped and the rest is the price. Three-digit prices are
     # left alone: a genuine 250 and a fused rupee-2-50 look identical here, so
     # there is no honest split and the price stays as read.
-    if (crop is not None and re.match(r'^[72]\d{3}$', raw)
+    # A row that prints more than one price ('₹120/140' for the veg and the
+    # chicken version) fuses the glyph into the first number of the pair, so
+    # the test is made on that first part alone.
+    head = raw.split('/')[0]
+    if (crop is not None and re.match(r'^[72]\d{3}$', head)
             and glyph_gap(crop, words[i])):
-        value = int(re.sub(r'[^0-9]', '', raw)[1:])
+        value = int(re.sub(r'[^0-9]', '', head)[1:])
     if value < 10 or value > 100000:
+        LAST_PRICES[:] = []
         return words, None
+    # A run of prices on one line ('₹120/140', '295/315/345'): the first is
+    # the primary price, the rest are kept in printed order.
+    run = []
+    for k, part in enumerate(re.split(r'[/|]', raw)):
+        digits = re.sub(r'[^0-9]', '', part)
+        if not digits:
+            continue
+        v = value if k == 0 else int(digits)
+        # A later price that carries a fused glyph ('₹140' read as '1240')
+        # cannot be split with the geometry the first price gets, so when the
+        # primary price is three digits and a later one is four, the later one
+        # is dropped rather than guessed: the non-veg price stays unknown.
+        if k > 0 and value < 1000 and v >= 1000:
+            continue
+        if 10 <= v <= 100000:
+            run.append(v)
+    LAST_PRICES[:] = run if len(run) > 1 else []
     cut = i
     if cut >= 1 and PRICE_HEAD.match(toks[cut - 1].strip('.,;:')):
         cut -= 1
@@ -560,6 +589,37 @@ def _digits_only(im, box, scale=4):
     return int(t) if t else None
 
 
+def _text_only(im, box, scale=3):
+    """Read one line's band again, larger, as words."""
+    x0, y0, x1, y1 = [int(v) for v in box]
+    if x1 - x0 < 10 or y1 - y0 < 6:
+        return ''
+    crop = im.crop((max(0, x0), max(0, y0), x1, y1)).convert('L')
+    crop = crop.resize((crop.width * scale, crop.height * scale), Image.LANCZOS)
+    fd, path = tempfile.mkstemp(suffix='.png')
+    os.close(fd)
+    try:
+        crop.save(path)
+        out = subprocess.run(['tesseract', path, '-', '--psm', '7'],
+                             capture_output=True, text=True)
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
+    return (out.stdout or '').strip()
+
+
+def _agree(first, second):
+    """Does a second, larger read of the same line support the first?"""
+    a = re.findall(r'[A-Za-z]{2,}', first.lower())
+    b = re.findall(r'[A-Za-z]{2,}', second.lower())
+    if not a or not b:
+        return False
+    sa, sb = set(a), set(b)
+    return len(sa & sb) / len(sa) >= 0.75
+
+
 def read_bare_prices(im, parts, path):
     """Read a page whose price column carries no per-line currency mark.
 
@@ -653,7 +713,7 @@ def read_bare_prices(im, parts, path):
             hs = sorted(w['h'] for w in ln
                         if len(re.findall(r'[A-Za-z0-9]', w['text'])) >= 2) or \
                  [w['h'] for w in ln]
-            cand.append({'i': i, 'ln': ln,
+            cand.append({'i': i, 'x0': x0, 'ln': ln,
                          'y': min(w['y'] for w in ln),
                          'bot': max(w['y'] + w['h'] for w in ln),
                          'h': hs[len(hs) // 2]})
@@ -727,6 +787,19 @@ def read_bare_prices(im, parts, path):
             continue
         name = clean(ln)
         if not sane(name):
+            continue
+        # A small page image loses words outright ("Green Field" -> "Green"),
+        # so every recovered name is read a second time, larger, and the two
+        # reads must agree. Where they do not, the dish is dropped: a short
+        # menu is honest, a garbled name is not.
+        again = _text_only(im, (c['x0'] + min(w['x'] for w in ln) - 4,
+                                c['y'] - 4,
+                                c['x0'] + max(w['x'] + w['w'] for w in ln) + 4,
+                                c['bot'] + 4))
+        if not _agree(name, again):
+            DROPPED.append({'img': os.path.basename(path), 'y': c['y'],
+                            'text': ' '.join(w['text'] for w in ln),
+                            'again': again[:60]})
             continue
         row = {'img': os.path.basename(path), 'col': c['i'],
                'mark': mark_for(crops[c['i']], ln),
@@ -815,9 +888,10 @@ def read_image(path):
             if id(ln) in paired:
                 name = clean(ln)
                 if sane(name):
-                    out.append({'img': os.path.basename(path), 'col': i,
-                                'mark': mark_for(crop, ln),
-                                'name': finish(name), 'price': paired[id(ln)]})
+                    row = {'img': os.path.basename(path), 'col': i,
+                           'mark': mark_for(crop, ln),
+                           'name': finish(name), 'price': paired[id(ln)]}
+                    out.append(row)
                     last_bottom = max(w['y'] + w['h'] for w in ln)
                 continue
             if price is None:
@@ -843,9 +917,12 @@ def read_image(path):
             # the dish's description, not another dish.
             if DESC.search(' '.join(w['text'] for w in ln)):
                 continue
-            out.append({'img': os.path.basename(path), 'col': i,
-                        'mark': mark_for(crop, name_words),
-                        'name': finish(name), 'price': price})
+            row = {'img': os.path.basename(path), 'col': i,
+                   'mark': mark_for(crop, name_words),
+                   'name': finish(name), 'price': price}
+            if LAST_PRICES:
+                row['prices'] = list(LAST_PRICES)
+            out.append(row)
             last_bottom = max(w['y'] + w['h'] for w in ln)
             pending = None
     # A page in the header-currency layout can still yield one or two junk
