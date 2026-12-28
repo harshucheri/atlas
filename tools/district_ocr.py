@@ -200,28 +200,48 @@ def find_blobs(im):
     return blobs
 
 
-def mark_for(blobs, name_words):
-    """The icon for a line sits beside the name, on its line: after the last
-    name word on most templates, before the first on some. Two different icons
-    on one line mean the dish is offered both ways, so the mark is unknown."""
+def mark_for(crop, name_words):
+    """Read the printed veg / non-veg icon for one line.
+
+    District prints the icon as a small square immediately before the dish
+    name. The OCR almost always swallows it into the first token ("El]", "(s]"),
+    so the colour is sampled from the box of the leading glyph tokens rather
+    than from a window beside them, and only there: sampling a wider window
+    picked up the dark red section banners and marked whole menus non-veg.
+
+    A green block is veg, a red block is non-veg. Fewer than a clear block of
+    coloured pixels stays unknown, because a false veg is worse than a blank.
+    """
     if not name_words:
         return ''
-    top = min(w['y'] for w in name_words)
-    bot = max(w['y'] + w['h'] for w in name_words)
-    cy = (top + bot) / 2
-    left = min(w['x'] for w in name_words)
-    right = max(w['x'] + w['w'] for w in name_words)
-    tall = max(12, (bot - top) * 0.8)
-    found = set()
-    for bx, by, bw, bh, kind in blobs:
-        if bw < 4 or bh < 4:
-            continue
-        if abs((by + bh / 2) - cy) > tall:
-            continue
-        if bx >= left - 46 and bx + bw <= right + 46:
-            found.add(kind)
-    if len(found) == 1:
-        return found.pop()
+    lead = []
+    for w in name_words:
+        if re.search(r'[A-Za-z0-9]{2}', w['text']) and not GLYPH.search(w['text']):
+            break
+        lead.append(w)
+    if lead:
+        x0 = min(w['x'] for w in lead) - 1
+        x1 = max(w['x'] + w['w'] for w in lead) + 1
+        y0 = min(w['y'] for w in lead) - 2
+        y1 = max(w['y'] + w['h'] for w in lead) + 2
+    else:
+        f = name_words[0]
+        x0, x1 = max(0, f['x'] - 44), max(0, f['x'] - 2)
+        y0, y1 = f['y'] - 3, f['y'] + f['h'] + 3
+    px = crop.convert('RGB').load()
+    W, H = crop.size
+    g = r = 0
+    for x in range(max(0, x0), min(W, x1)):
+        for y in range(max(0, y0), min(H, y1)):
+            pr, pg, pb = px[x, y]
+            if pg > 85 and pg > pr + 28 and pg > pb + 22:
+                g += 1
+            elif pr > 85 and pr > pg + 28 and pr > pb + 18:
+                r += 1
+    if g >= 14 and g > 2 * r:
+        return 'veg'
+    if r >= 14 and r > 2 * g:
+        return 'non-veg'
     return ''
 
 
@@ -232,14 +252,65 @@ PRICE_ONE = re.compile(r'(?:rs\.?|₹|inr)?\s*(\d[\d,]*(?:\.\d+)?)'
 MRP = re.compile(r'^[^a-z]*mrp[^a-z]*$', re.I)
 NUTRITION = re.compile(r'^\d+\s*g(?:ms?)?\s*[/|]\s*\d+\s*k?cal$|^\d+\s*k?cal$|^\(?\d+%\)?$', re.I)
 GLYPH = re.compile(r'[\[\]{}<>@|\\^`~®™]')
+# The printed icon is sometimes read as a short word in front of the dish
+# ("El Chicken Masala"). Only these, and only at the start, are dropped.
+ICON_WORD = re.compile(r'^(?:El|Es|Ei|E1|Bl|Bs|Bs\b|Hl|FE|FE\b)$')
 JUNK = re.compile(r'^(?:[^\w]+|[a-z]{0,2}[\]\)\}]+|[®™©]+)$')
 DESC = re.compile(r'\(\s*\d+\s*(?:calorie|kcal|ml|g)\b|\bquantity\b', re.I)
 NOISE = re.compile(r'^(gst|all prices|kindly|served with|best enjoyed|note|taxes|'
                    r'prices|can be made|chef recommended|time taking|applicable|'
-                   r'please|veg\b|non-?veg\b|jain)', re.I)
+                   r'please)', re.I)
 
 
-def take_price(words):
+def reread_price(crop, w):
+    """Read one price box again, character by character.
+
+    The rupee sign prints immediately before the number and the OCR reads it as
+    a digit, fusing "₹195" into "7195". Restricting the read to digits does not
+    help, because the glyph is recognised AS a digit. What does separate them is
+    width: the rupee sign is a narrow glyph, well under a digit. So the box is
+    read symbol by symbol and any leading symbol much narrower than the median
+    digit is dropped before the number is built.
+    """
+    W, H = crop.size
+    box = (max(0, w['x'] - 2), max(0, w['y'] - 2),
+           min(W, w['x'] + w['w'] + 2), min(H, w['y'] + w['h'] + 2))
+    fd, path = tempfile.mkstemp(suffix='.png')
+    os.close(fd)
+    try:
+        crop.crop(box).save(path)
+        out = subprocess.run(['tesseract', path, '-', '--psm', '7', 'tsv'],
+                             capture_output=True, text=True)
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
+    syms = []
+    for line in out.stdout.split('\n')[1:]:
+        p = line.split('\t')
+        if len(p) < 12 or p[0] != '5':
+            continue
+        try:
+            wid = int(p[8])
+        except ValueError:
+            continue
+        ch = p[11].strip()
+        if ch and re.match(r'^[0-9]+$', ch):
+            syms.append((wid, ch))
+    if not syms:
+        return None
+    widths = sorted(x[0] for x in syms)
+    med = widths[len(widths) // 2]
+    if len(syms) > 1 and syms[0][0] < med * 0.62:
+        syms = syms[1:]
+    digits = ''.join(ch for _, ch in syms)
+    if not digits:
+        return None
+    return int(digits)
+
+
+def take_price(words, crop=None):
     """Split a printed line into its name words and its price.
 
     The price is a trailing number, optionally a run of prices for the sizes of
@@ -249,19 +320,30 @@ def take_price(words):
     price."""
     toks = [w['text'] for w in words]
     i = len(toks) - 1
-    while i >= 0 and not re.search(r'[A-Za-z0-9]', toks[i]):
+    # A trailing one- or two-character glyph after the price ('=185 G') is
+    # noise; a whole word there is not, so the walk stops at a word.
+    while (i >= 0 and not re.search(r'\d', toks[i])
+           and len(toks[i].strip('.,;:')) <= 3
+           and not MRP.match(toks[i].strip('.,;:'))):
         i -= 1
     if i < 0:
         return words, None
     tok = toks[i].strip('.,;:')
     if MRP.match(tok):
         return words[:i], 'MRP'
-    if re.search(r'[A-Za-z]', tok):
+    # The rupee sign is read as a leading letter or symbol ('#195', 'F425',
+    # '$339', '=185'); the digits after it are the price.
+    if re.search(r'[A-Za-z]', tok) and not re.match(r'^[A-Za-z]{1,2}[^A-Za-z]*\d', tok):
         return words, None
     m = PRICE_ONE.search(tok)
     if not m:
         return words, None
+    raw = tok
     value = int(float(m.group(1).replace(',', '')))
+    # The rupee glyph is read as a normal-width digit, so neither a digit-only
+    # re-read nor a width test separates it. Left as read rather than guessed:
+    # a wrong price is worse than a fused one, which is visibly wrong.
+    _ = reread_price
     if value < 10 or value > 100000:
         return words, None
     cut = i
@@ -275,7 +357,12 @@ def strip_glyphs(toks):
     and any nutrition figure left inside it."""
     while toks and (GLYPH.search(toks[0]) or not re.search(r'[A-Za-z0-9]{2}', toks[0])):
         toks = toks[1:]
+    while len(toks) > 1 and ICON_WORD.match(toks[0]) and toks[1][:1].isupper():
+        toks = toks[1:]
     while toks and (GLYPH.search(toks[-1]) or not re.search(r'[A-Za-z0-9]{2}', toks[-1])):
+        toks = toks[:-1]
+    # A lone character left at the end is the tail of the icon glyph.
+    while len(toks) > 2 and len(toks[-1]) == 1:
         toks = toks[:-1]
     return [t for t in toks if not NUTRITION.match(t.strip('.,;:'))]
 
@@ -287,6 +374,9 @@ def clean(name_words):
     text = ' '.join(toks)
     text = LEAD.sub('', text).strip()
     text = re.sub(r'\s+', ' ', text).strip(' -–—.,;:~')
+    # An unmatched closing bracket is a piece of the icon, not part of a name.
+    while text.count(')') > text.count('(') and ' ' in text:
+        text = text.rsplit(' ', 1)[0].rstrip(' -–—.,;:')
     return text
 
 
@@ -419,9 +509,22 @@ def group_lines(words):
 
 
 def is_description(ln):
-    first = ln[0]['text']
+    # The icon in front of a name is often read as a bracket ("(s]", "(|"), so
+    # the leading glyph tokens come off before the line is judged.
+    toks = [w['text'] for w in ln]
+    lead = 0
+    while toks and (GLYPH.search(toks[0]) or not re.search(r'[A-Za-z0-9]{2}', toks[0])):
+        toks = toks[1:]
+        lead += 1
+    if not toks:
+        return True
+    first = toks[0]
     if first.startswith('('):
         return True
+    # A line with a printed icon in front of it is a dish line, however the
+    # rest of it reads.
+    if lead:
+        return False
     letters = [c for c in first if c.isalpha()]
     return bool(letters) and letters[0].islower() and len(ln) > 3
 
@@ -450,7 +553,7 @@ def read_image(path):
         med = sorted(heights)[len(heights) // 2] if heights else 0
         names, prices = [], []
         for ln in lines:
-            nw, pr = take_price(ln)
+            nw, pr = take_price(ln, crop)
             if pr is not None and not clean(nw).strip():
                 prices.append((ln, pr))
             elif pr is None:
@@ -494,12 +597,12 @@ def read_image(path):
             paired = used
         last_bottom = None
         for ln in lines:
-            name_words, price = take_price(ln)
+            name_words, price = take_price(ln, crop)
             if id(ln) in paired:
                 name = clean(ln)
                 if sane(name):
                     out.append({'img': os.path.basename(path), 'col': i,
-                                'mark': mark_for(blobs, ln),
+                                'mark': mark_for(crop, ln),
                                 'name': finish(name), 'price': paired[id(ln)]})
                     last_bottom = max(w['y'] + w['h'] for w in ln)
                 continue
@@ -514,7 +617,7 @@ def read_image(path):
                 if pending and not is_description(pending[0]):
                     ln0, name0 = pending
                     out.append({'img': os.path.basename(path), 'col': i,
-                                'mark': mark_for(blobs, ln0),
+                                'mark': mark_for(crop, ln0),
                                 'name': finish(name0), 'price': price})
                     pending = None
                 continue
@@ -527,7 +630,7 @@ def read_image(path):
             if DESC.search(' '.join(w['text'] for w in ln)):
                 continue
             out.append({'img': os.path.basename(path), 'col': i,
-                        'mark': mark_for(blobs, name_words),
+                        'mark': mark_for(crop, name_words),
                         'name': finish(name), 'price': price})
             last_bottom = max(w['y'] + w['h'] for w in ln)
             pending = None

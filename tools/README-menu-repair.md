@@ -88,7 +88,35 @@ dish renamed by a spell-checker is worse than the typo:
 - Doubled spaces, trailing separators and stray end punctuation come off.
 - Anything ambiguous is left as the menu prints it.
 
+## The veg mark
+
+The icon is printed immediately before the dish name and the OCR swallows it
+into the first token (`"(s] Dal Makhani"`, `"El] Chicken Curry"`, `"[e] Cream of
+Tomato Soup"`). Two consequences, both fixed:
+
+- The colour must be sampled from the box of those leading glyph tokens, and
+  only there. Sampling a window beside the name found nothing, and accepting red
+  blobs anywhere within 46px of the line found the dark red section banners,
+  which marked whole menus non-veg.
+- `is_description()` used to treat any line starting `(` as a description, so
+  every row whose icon read as a bracket was thrown away. The leading glyph
+  tokens come off before a line is judged, and a line with an icon in front of
+  it is a dish line however the rest of it reads.
+
+The rule stays: a green block is veg, a red block is non-veg, two icons mean the
+dish is offered both ways and stays unknown, and no clear colour block stays
+unknown. A dish is never marked veg from its name or from the venue.
+
 ## What it still cannot read
+
+**Fused prices.** The rupee sign prints immediately before the number and the
+OCR reads it as a digit, so `₹195` becomes `7195`. Three certain-looking fixes
+were tried and all fail: a digits-only re-read returns `7195` again because the
+glyph is recognised as a digit; tesseract returns the whole run as one symbol,
+so there are no per-character boxes; and measuring the ink cells gives
+`[21, 15, 21, 19]` for `7195`, where the rupee is 21px and a digit is 19-21px,
+so width does not separate them. The price is left exactly as read. A fused
+price is visibly wrong; a silently trimmed one would not be.
 
 Illustrated poster menus are beyond it. The Big Chill Noida prints its burgers
 page as decorative script on a painted background and tesseract returns one
