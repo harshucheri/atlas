@@ -650,6 +650,20 @@
    "link": "https://www.google.com/maps/search/?api=1&query=Cascade+de+Wom%C3%A9&query_place_id=ChIJX6OWLt8dJxARqIDZ1zb7Sqw",
    "place_id": "ChIJX6OWLt8dJxARqIDZ1zb7Sqw",
    "source_commit": "642ab655d"
+  },
+  {
+   "name": "Lag Badana-Bushbush National Park",
+   "kind": "sight",
+   "category": "Park",
+   "moved_from": "mogadishu",
+   "moved_to": "kismayo",
+   "city": "Kismayo",
+   "area": "Burgabo",
+   "moved_on": "2026-12-29",
+   "reason": "Filed in Mogadishu, but its address is Burgabo, on the coast near the Kenyan border about 400 km south of Mogadishu. kismayo.json is the nearer file and did not hold the place_id, so the row moved there rather than being filled in Mogadishu. The row stays blank for now: the lane's gallery frame for it is not in the photo zip.",
+   "link": "https://www.google.com/maps/search/?api=1&query=Lag+Badana-Bushbush+National+Park&query_place_id=ChIJP3o3e5nJGxgR6RXzbNCnKoA",
+   "place_id": "ChIJP3o3e5nJGxgR6RXzbNCnKoA",
+   "source_commit": "ed70a627a"
   }
  ],
  "duplicate_check_rule": "Before deleting a row as a duplicate, check the target file at the commit BEFORE the move. A check run after the move finds the row you just put there and calls it the original - that is how two real restaurants in Perth and Vienna were nearly deleted from Lalibela on 29 Dec. A real duplicate has both place ids visible in both files at the same commit."
