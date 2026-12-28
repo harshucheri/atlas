@@ -259,7 +259,7 @@ JUNK = re.compile(r'^(?:[^\w]+|[a-z]{0,2}[\]\)\}]+|[®™©]+)$')
 DESC = re.compile(r'\(\s*\d+\s*(?:calorie|kcal|ml|g)\b|\bquantity\b', re.I)
 NOISE = re.compile(r'^(gst|all prices|kindly|served with|best enjoyed|note|taxes|'
                    r'prices|can be made|chef recommended|time taking|applicable|'
-                   r'please)', re.I)
+                   r'please|priced at|price on|market price|as per)', re.I)
 
 
 def glyph_gap(crop, w):
