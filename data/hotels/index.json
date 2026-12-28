@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27",
- "cities": 160,
- "rows": 1539,
+ "generated": "2026-12-28",
+ "cities": 245,
+ "rows": 1928,
  "index": [
   {
    "city": "Abu Dhabi",
@@ -70,6 +70,17 @@
    "patched": "2026-12-26"
   },
   {
+   "city": "Andorra la Vella",
+   "state": "",
+   "country": "Andorra",
+   "file": "andorra-la-vella.json",
+   "rows": 13,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Athens",
    "state": "Attica",
    "country": "Greece",
@@ -99,6 +110,17 @@
    "kind": "hotel",
    "areas": 21,
    "depth": "full"
+  },
+  {
+   "city": "Bandar Seri Begawan",
+   "state": "",
+   "country": "Brunei",
+   "file": "bandar-seri-begawan.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Bangkok",
@@ -131,6 +153,17 @@
    "rows": 8,
    "kind": "hotel",
    "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Basse-Terre",
+   "state": "",
+   "country": "Guadeloupe",
+   "file": "basse-terre.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
    "depth": "quick",
    "wide_pass": true
   },
@@ -171,6 +204,17 @@
    "patched": "2026-12-26"
   },
   {
+   "city": "Biarritz",
+   "state": "",
+   "country": "France",
+   "file": "biarritz.json",
+   "rows": 13,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Bilbao",
    "state": "Basque Country",
    "country": "Spain",
@@ -202,6 +246,17 @@
    "areas": 3,
    "depth": "full",
    "patched": "2026-12-26"
+  },
+  {
+   "city": "Bora Bora",
+   "state": "",
+   "country": "French Polynesia",
+   "file": "bora-bora.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Bordeaux",
@@ -283,6 +338,17 @@
    "wide_pass": true
   },
   {
+   "city": "Canillo",
+   "state": "",
+   "country": "Andorra",
+   "file": "canillo.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Catania",
    "state": "Sicily",
    "country": "Italy",
@@ -330,6 +396,17 @@
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
+   "city": "Cochem",
+   "state": "",
+   "country": "Germany",
+   "file": "cochem.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Coimbatore",
    "state": "",
    "country": "India",
@@ -375,6 +452,17 @@
    "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
   },
   {
+   "city": "Cēsis",
+   "state": "",
+   "country": "Latvia",
+   "file": "cesis.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Dehradun",
    "state": "",
    "country": "India",
@@ -402,12 +490,23 @@
    "region": "Central Greece",
    "country": "Greece",
    "file": "delphi.json",
-   "rows": 2,
+   "rows": 13,
    "kind": "hotel",
    "areas": 1,
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out",
    "built_from": "Known property list. Booking has no city page for Delphi under any slug (delphi, delphoi, delfi, delfoi, delphi-greece all fall back to an all-Greece list), so this city was assembled by reading named Delphi properties directly rather than from the site ranking. It may miss places."
+  },
+  {
+   "city": "Dinant",
+   "state": "",
+   "country": "Belgium",
+   "file": "dinant.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Dresden",
@@ -469,6 +568,28 @@
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
+   "city": "Ezulwini",
+   "state": "",
+   "country": "Eswatini",
+   "file": "ezulwini.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Fahaheel",
+   "state": "",
+   "country": "Kuwait",
+   "file": "fahaheel.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Faridabad",
    "state": "",
    "country": "India",
@@ -511,6 +632,28 @@
    "wide_pass": true
   },
   {
+   "city": "Gaborone",
+   "state": "South-East",
+   "country": "Botswana",
+   "file": "gaborone.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Ganja",
+   "state": "",
+   "country": "Azerbaijan",
+   "file": "ganja.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Gdańsk",
    "state": "Pomerania",
    "country": "Poland",
@@ -545,6 +688,17 @@
    "areas": 1,
    "depth": "quick",
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
+  },
+  {
+   "city": "Gjirokastër",
+   "state": "",
+   "country": "Albania",
+   "file": "gjirokaster.json",
+   "rows": 13,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Glasgow",
@@ -609,6 +763,17 @@
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
+   "city": "Guilin",
+   "state": "",
+   "country": "China",
+   "file": "guilin.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Gurgaon",
    "state": "Haryana",
    "country": "India",
@@ -630,6 +795,17 @@
    "depth": "quick"
   },
   {
+   "city": "Gyumri",
+   "state": "",
+   "country": "Armenia",
+   "file": "gyumri.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Hamburg",
    "state": "Hamburg",
    "country": "Germany",
@@ -639,6 +815,17 @@
    "areas": 6,
    "depth": "full",
    "patched": "2026-12-26"
+  },
+  {
+   "city": "Hanga Roa",
+   "state": "",
+   "country": "Chile",
+   "file": "hanga-roa.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Haridwar",
@@ -731,6 +918,17 @@
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
+   "city": "Jajce",
+   "state": "",
+   "country": "Bosnia and Herzegovina",
+   "file": "jajce.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Jakarta",
    "state": "Jakarta",
    "country": "Indonesia",
@@ -757,6 +955,17 @@
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
+   "city": "Jericoacoara",
+   "state": "",
+   "country": "Brazil",
+   "file": "jericoacoara.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Jodhpur",
    "state": "",
    "country": "India",
@@ -781,10 +990,54 @@
    "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
+   "city": "Kampot",
+   "state": "",
+   "country": "Cambodia",
+   "file": "kampot.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 4,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Katra",
    "state": "",
    "country": "India",
    "file": "katra.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Kingston",
+   "state": "",
+   "country": "Jamaica",
+   "file": "kingston.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Kinsale",
+   "state": "",
+   "country": "Ireland",
+   "file": "kinsale.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Kinshasa",
+   "state": "",
+   "country": "Democratic Republic of the Congo",
+   "file": "kinshasa.json",
    "rows": 1,
    "kind": "hotel",
    "areas": 1,
@@ -837,6 +1090,28 @@
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
   },
   {
+   "city": "Kralendijk",
+   "state": "",
+   "country": "Bonaire",
+   "file": "kralendijk.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Krujë",
+   "state": "",
+   "country": "Albania",
+   "file": "kruje.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Kumbakonam",
    "state": "",
    "country": "India",
@@ -848,11 +1123,44 @@
    "wide_pass": true
   },
   {
+   "city": "Kuressaare",
+   "state": "",
+   "country": "Estonia",
+   "file": "kuressaare.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Kyiv",
    "state": "Kyiv",
    "country": "Ukraine",
    "file": "kyiv.json",
    "rows": 7,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "La Serena",
+   "state": "",
+   "country": "Chile",
+   "file": "la-serena.json",
+   "rows": 7,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Levi",
+   "state": "",
+   "country": "Finland",
+   "file": "levi.json",
+   "rows": 5,
    "kind": "hotel",
    "areas": 1,
    "depth": "quick",
@@ -934,6 +1242,17 @@
    "depth": "quick"
   },
   {
+   "city": "Madaba",
+   "state": "",
+   "country": "Jordan",
+   "file": "madaba.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Madrid",
    "state": "Community of Madrid",
    "country": "Spain",
@@ -971,6 +1290,17 @@
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
+   "city": "Marsa Alam",
+   "state": "",
+   "country": "Egypt",
+   "file": "marsa-alam.json",
+   "rows": 12,
+   "kind": "hotel",
+   "areas": 6,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Marseille",
    "state": "Provence-Alpes-Côte d'Azur",
    "country": "France",
@@ -978,6 +1308,39 @@
    "rows": 8,
    "kind": "hotel",
    "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Maun",
+   "state": "",
+   "country": "Botswana",
+   "file": "maun.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Mbabane",
+   "state": "",
+   "country": "Eswatini",
+   "file": "mbabane.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Mechelen",
+   "state": "",
+   "country": "Belgium",
+   "file": "mechelen.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 1,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1003,16 +1366,38 @@
    "depth": "full"
   },
   {
+   "city": "Mindelo",
+   "state": "",
+   "country": "Cabo Verde",
+   "file": "mindelo.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Monemvasia",
    "state": "Peloponnese",
    "region": "Peloponnese",
    "country": "Greece",
    "file": "monemvasia.json",
-   "rows": 1,
+   "rows": 6,
    "kind": "hotel",
-   "areas": 1,
+   "areas": 2,
    "depth": "full",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Muharraq",
+   "state": "",
+   "country": "Bahrain",
+   "file": "muharraq.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 0,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Mumbai",
@@ -1072,6 +1457,17 @@
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
   },
   {
+   "city": "Nadi",
+   "state": "",
+   "country": "Fiji",
+   "file": "nadi.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Nafplio",
    "state": "Peloponnese",
    "region": "Peloponnese",
@@ -1116,6 +1512,17 @@
    "patched": "2026-12-26"
   },
   {
+   "city": "Narva",
+   "state": "",
+   "country": "Estonia",
+   "file": "narva.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Nashik",
    "state": "",
    "country": "India",
@@ -1124,6 +1531,17 @@
    "kind": "hotel",
    "areas": 1,
    "depth": "quick"
+  },
+  {
+   "city": "Natal",
+   "state": "",
+   "country": "Brazil",
+   "file": "natal.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Naxos",
@@ -1137,6 +1555,28 @@
    "depth": "full",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26: 4 rows out, 0 in."
+  },
+  {
+   "city": "Negril",
+   "state": "",
+   "country": "Jamaica",
+   "file": "negril.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Nesebar",
+   "state": "",
+   "country": "Bulgaria",
+   "file": "nesebar.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "New York City",
@@ -1183,6 +1623,50 @@
    "wide_pass": true
   },
   {
+   "city": "Olinda",
+   "state": "",
+   "country": "Brazil",
+   "file": "olinda.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Oranjestad",
+   "state": "",
+   "country": "Aruba",
+   "file": "oranjestad.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Ordino",
+   "state": "",
+   "country": "Andorra",
+   "file": "ordino.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Osh",
+   "state": "",
+   "country": "Kyrgyzstan",
+   "file": "osh.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Oslo",
    "state": "Oslo",
    "country": "Norway",
@@ -1205,6 +1689,17 @@
    "note": "Only 4 properties in the city cleared the bar (Booking 8.3+, 500+ reviews, cleanliness/staff/comfort 8.3+) and the room-photo check."
   },
   {
+   "city": "Palm Beach",
+   "state": "",
+   "country": "Aruba",
+   "file": "palm-beach.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Palma de Mallorca",
    "state": "Balearic Islands",
    "country": "Spain",
@@ -1218,6 +1713,28 @@
    "note": "Re-cut to the single floor on 2026-12-26: 8 rows out, 0 in."
   },
   {
+   "city": "Panajachel",
+   "state": "",
+   "country": "Guatemala",
+   "file": "panajachel.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Papeete",
+   "state": "",
+   "country": "French Polynesia",
+   "file": "papeete.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Paris",
    "state": "",
    "country": "France",
@@ -1225,6 +1742,17 @@
    "rows": 18,
    "kind": "hotel",
    "areas": 16,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Paros",
+   "state": "",
+   "country": "Greece",
+   "file": "paros.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1242,6 +1770,28 @@
    "note": "Re-cut to the single floor on 2026-12-26: 1 rows out, 0 in."
   },
   {
+   "city": "Peja",
+   "state": "",
+   "country": "Kosovo",
+   "file": "peja.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Plitvice Lakes",
+   "state": "",
+   "country": "Croatia",
+   "file": "plitvice-lakes.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 8,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Porto",
    "state": "Porto",
    "country": "Portugal",
@@ -1252,6 +1802,28 @@
    "depth": "full",
    "region": "Porto",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Porto Alegre",
+   "state": "",
+   "country": "Brazil",
+   "file": "porto-alegre.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Porvoo",
+   "state": "",
+   "country": "Finland",
+   "file": "porvoo.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Poznań",
@@ -1280,6 +1852,39 @@
    "patched": "2026-12-26"
   },
   {
+   "city": "Praia",
+   "state": "",
+   "country": "Cabo Verde",
+   "file": "praia.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Pristina",
+   "state": "",
+   "country": "Kosovo",
+   "file": "pristina.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Prizren",
+   "state": "",
+   "country": "Kosovo",
+   "file": "prizren.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Puducherry",
    "state": "",
    "country": "India",
@@ -1287,6 +1892,17 @@
    "rows": 2,
    "kind": "hotel",
    "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Puerto Varas",
+   "state": "",
+   "country": "Chile",
+   "file": "puerto-varas.json",
+   "rows": 7,
+   "kind": "hotel",
+   "areas": 1,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1302,6 +1918,17 @@
    "bar": "Booking 8.3+ (500+ reviews on Booking or Google), cleanliness/staff/comfort 8.3+, no site under 8.0, photos checked by eye"
   },
   {
+   "city": "Punta Arenas",
+   "state": "",
+   "country": "Chile",
+   "file": "punta-arenas.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Pushkar",
    "state": "",
    "country": "India",
@@ -1309,6 +1936,17 @@
    "rows": 5,
    "kind": "hotel",
    "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Qingdao",
+   "state": "",
+   "country": "China",
+   "file": "qingdao.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1350,6 +1988,17 @@
    "note": "Re-cut to the single floor on 2026-12-26: 2 rows out, 0 in."
   },
   {
+   "city": "Ribe",
+   "state": "",
+   "country": "Denmark",
+   "file": "ribe.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Rishikesh",
    "state": "",
    "country": "India",
@@ -1383,11 +2032,110 @@
    "depth": "full"
   },
   {
+   "city": "Roskilde",
+   "state": "",
+   "country": "Denmark",
+   "file": "roskilde.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Saint-Émilion",
+   "state": "",
+   "country": "France",
+   "file": "saint-emilion.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Sal Rei",
+   "state": "",
+   "country": "Cabo Verde",
+   "file": "sal-rei.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Salem",
    "state": "",
    "country": "India",
    "file": "salem.json",
    "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Salento",
+   "state": "",
+   "country": "Colombia",
+   "file": "salento.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Salmiya",
+   "state": "",
+   "country": "Kuwait",
+   "file": "salmiya.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "San Andres Island",
+   "state": "",
+   "country": "Colombia",
+   "file": "san-andres-island.json",
+   "rows": 4,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "San Pedro de Atacama",
+   "state": "",
+   "country": "Chile",
+   "file": "san-pedro-de-atacama.json",
+   "rows": 9,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "San Pedro Sula",
+   "state": "",
+   "country": "Honduras",
+   "file": "san-pedro-sula.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "San Salvador de Jujuy",
+   "state": "",
+   "country": "Argentina",
+   "file": "san-salvador-de-jujuy.json",
+   "rows": 6,
    "kind": "hotel",
    "areas": 1,
    "depth": "quick",
@@ -1405,6 +2153,17 @@
    "wide_pass": true
   },
   {
+   "city": "Santa Maria",
+   "state": "",
+   "country": "Cabo Verde",
+   "file": "santa-maria.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Santorini",
    "state": "South Aegean",
    "country": "Greece",
@@ -1416,6 +2175,17 @@
    "region": "South Aegean",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26: 7 rows out, 0 in."
+  },
+  {
+   "city": "Savonlinna",
+   "state": "",
+   "country": "Finland",
+   "file": "savonlinna.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Seville",
@@ -1454,6 +2224,28 @@
    "wide_pass": true
   },
   {
+   "city": "Shkodër",
+   "state": "",
+   "country": "Albania",
+   "file": "shkoder.json",
+   "rows": 11,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Sihanoukville",
+   "state": "",
+   "country": "Cambodia",
+   "file": "sihanoukville.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Siliguri",
    "state": "",
    "country": "India",
@@ -1476,6 +2268,17 @@
    "wide_pass": true,
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 1 rows out, 6 in."
+  },
+  {
+   "city": "Skagen",
+   "state": "",
+   "country": "Denmark",
+   "file": "skagen.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Sofia",
@@ -1537,6 +2340,28 @@
    "wide_pass": true
   },
   {
+   "city": "Suva",
+   "state": "",
+   "country": "Fiji",
+   "file": "suva.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Suzhou",
+   "state": "",
+   "country": "China",
+   "file": "suzhou.json",
+   "rows": 1,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "São Paulo",
    "state": "São Paulo",
    "country": "Brazil",
@@ -1569,6 +2394,17 @@
    "depth": "quick",
    "wide_pass": true,
    "patched": true
+  },
+  {
+   "city": "Telč",
+   "state": "",
+   "country": "Czechia",
+   "file": "telc.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Thessaloniki",
@@ -1637,6 +2473,17 @@
    "wide_pass": true
   },
   {
+   "city": "Trebinje",
+   "state": "",
+   "country": "Bosnia and Herzegovina",
+   "file": "trebinje.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Turin",
    "state": "Piedmont",
    "country": "Italy",
@@ -1646,6 +2493,17 @@
    "areas": 6,
    "depth": "full",
    "patched": "2026-12-26"
+  },
+  {
+   "city": "Tórshavn",
+   "state": "",
+   "country": "Denmark",
+   "file": "torshavn.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Udaipur",
@@ -1680,6 +2538,17 @@
    "depth": "full",
    "region": "Valencian Community",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Vang Vieng",
+   "state": "",
+   "country": "Laos",
+   "file": "vang-vieng.json",
+   "rows": 5,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Varanasi",
@@ -1726,6 +2595,17 @@
    "patched": "2026-12-26"
   },
   {
+   "city": "Villa de Leyva",
+   "state": "",
+   "country": "Colombia",
+   "file": "villa-de-leyva.json",
+   "rows": 10,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Visakhapatnam",
    "state": "",
    "country": "India",
@@ -1733,6 +2613,17 @@
    "rows": 3,
    "kind": "hotel",
    "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
+   "city": "Wadi Musa",
+   "state": "",
+   "country": "Jordan",
+   "file": "wadi-musa.json",
+   "rows": 6,
+   "kind": "hotel",
+   "areas": 2,
    "depth": "quick",
    "wide_pass": true
   },
@@ -1747,6 +2638,17 @@
    "depth": "full",
    "region": "Masovia",
    "bar": "Booking 8.3+ (500+ reviews), cleanliness/staff/comfort 8.3+, nothing under 8.0 on any site, rooms checked by eye; clean and modern stays in, dated rooms out"
+  },
+  {
+   "city": "Westport",
+   "state": "",
+   "country": "Ireland",
+   "file": "westport.json",
+   "rows": 12,
+   "kind": "hotel",
+   "areas": 3,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Wrocław",
@@ -1773,6 +2675,17 @@
    "region": "Lower Silesia",
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 17 in."
+  },
+  {
+   "city": "Xiamen",
+   "state": "",
+   "country": "China",
+   "file": "xiamen.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Zagreb",
@@ -1810,6 +2723,17 @@
    "wide_pass": true
   },
   {
+   "city": "Zhangjiajie",
+   "state": "",
+   "country": "China",
+   "file": "zhangjiajie.json",
+   "rows": 2,
+   "kind": "hotel",
+   "areas": 2,
+   "depth": "quick",
+   "wide_pass": true
+  },
+  {
    "city": "Zurich",
    "state": "Zurich",
    "country": "Switzerland",
@@ -1822,6 +2746,17 @@
    "patched": true,
    "bar": "Booking 8.3+ with 500+ reviews; staff/facilities/cleanliness/comfort 8.3+; nothing under 8.0 in any sub-score; no exception for smaller cities",
    "note": "Re-cut to the single floor on 2026-12-26, all six sub-scores read live: 0 rows out, 0 in."
+  },
+  {
+   "city": "Èze",
+   "state": "",
+   "country": "France",
+   "file": "eze.json",
+   "rows": 3,
+   "kind": "hotel",
+   "areas": 1,
+   "depth": "quick",
+   "wide_pass": true
   },
   {
    "city": "Łódź",
