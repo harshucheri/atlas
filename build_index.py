@@ -54,12 +54,32 @@ IDX = os.path.join(CITY_DIR, 'idx')
 STOP = {'the','a','an','le','la','les','el','il','los','las','de','der','die','das','al','un','une','of','and'}
 AREA_WORDS = re.compile(r'\b(road|rd|street|st|avenue|ave|lane|ln|highway|nh|sh|block|sector|phase|floor|shop|mall|plot|near|opp|behind|building|complex|tower|nagar extension)\b', re.I)
 
-def shard_key(name):
-    for w in re.findall(r'[a-z0-9]+', str(name or '').lower()):
-        if w in STOP:
-            continue
-        return w[:3] if len(w) >= 3 else None
-    return None
+def shard_keys(name):
+    """Every key this name answers to.
+
+    A name is filed under the first three letters of every word in it, not only
+    the first: "Sierra Leone Peace Museum" is in sie, leo, pea and mus, so a
+    search that starts at the second word still finds it, and one shard per
+    query is still all the app fetches.
+
+    A word shorter than three letters cannot be a key, so it is skipped rather
+    than ending the name; "O Rueiro" files under rue. A name with no qualifying
+    word at all - "B&B", "Ola" - files under the first three letters of its
+    letters run together, so it is findable instead of vanishing. The app's
+    shardKey does exactly the same, and the two must not drift.
+    """
+    words = [w for w in re.findall(r'[a-z0-9]+', str(name or '').lower()) if w not in STOP]
+    keys = []
+    for w in words:
+        if len(w) >= 3:
+            k = w[:3]
+            if k not in keys:
+                keys.append(k)
+    if not keys:
+        joined = ''.join(re.findall(r'[a-z0-9]+', str(name or '').lower()))
+        if joined:
+            keys.append(joined[:3])
+    return keys
 
 def shard_letter(s):
     c = str(s or '').strip().lower()[:1]
@@ -123,8 +143,7 @@ def main():
             rec = [name, area_of(r), i, kind, r.get('rating'), r.get('review_count'), cat]
             packed.append(rec)
             counts[kind] += 1
-            k = shard_key(name)
-            if k:
+            for k in shard_keys(name):
                 q[k][slug].append(rec)
             a = rec[1]
             if a and plausible(a):
