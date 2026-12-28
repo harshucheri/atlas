@@ -3,6 +3,16 @@
  "note": "Cities searched for hotels that produced no publishable row. Kept for the record only: none of these has an entry in index.json, so none gets a Hotels tab. The reason line is what stops the same search being run again next month.",
  "cities": [
   {
+   "city": "Bangui",
+   "state": "",
+   "country": "Central African Republic",
+   "file": "bangui.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Booking lists six properties in Bangui, the most-reviewed Hotel Ledger Plaza on 64 reviews at 7.0."
+  },
+  {
    "city": "Banjul",
    "state": "",
    "country": "Gambia",
@@ -21,6 +31,46 @@
    "places": 46,
    "depth": "quick",
    "reason": "No Booking hotel in Bhopal clears 8.3 with 500+ reviews. Best is Radisson Bhopal at 8.6 from 492 reviews. Searched 72 properties rated 8.0 or better."
+  },
+  {
+   "city": "Bobo-Dioulasso",
+   "state": "",
+   "country": "Burkina Faso",
+   "file": "bobo-dioulasso.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Booking lists four properties in Bobo-Dioulasso, the most-reviewed Oasis Lawafossi on 51 reviews at 7.4."
+  },
+  {
+   "city": "Bouake",
+   "state": "",
+   "country": "Cote d'Ivoire",
+   "file": "bouake.json",
+   "rows": 0,
+   "places": 3,
+   "depth": "quick",
+   "reason": "Booking lists ten properties in Bouake, the most-reviewed La Residence Du Fromager on 23 reviews at 7.0."
+  },
+  {
+   "city": "Bujumbura",
+   "state": "",
+   "country": "Burundi",
+   "file": "bujumbura.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Nothing in Bujumbura clears the bar for 15 January. The most-reviewed is Hotel Safari Gate on 284 reviews at 7.9, and Hotel Club du Lac Tanganyika has 182 at 8.3."
+  },
+  {
+   "city": "Bukavu",
+   "state": "",
+   "country": "Democratic Republic of the Congo",
+   "file": "bukavu.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Booking lists a single guesthouse in Bukavu, with one review, so there is nothing to judge."
   },
   {
    "city": "Cap-Haitien",
@@ -43,6 +93,16 @@
    "reason": "Booking does not sell Cienfuegos: the search returns no properties at all, which matches the rest of Cuba on this site."
   },
   {
+   "city": "Conakry",
+   "state": "",
+   "country": "Guinea",
+   "file": "conakry.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Nothing in Conakry clears the bar for 15 January, and here the reviews are there: Noom Hotel has 721, ONOMO 605 and Souare Premium 505. All three score 7.0 to 7.7."
+  },
+  {
    "city": "Dehradun",
    "state": "Uttarakhand",
    "country": "India",
@@ -51,6 +111,16 @@
    "places": 47,
    "depth": "quick",
    "reason": "No Booking hotel in Dehradun clears 8.3 with 500+ reviews. Best is Hyatt Regency Dehradun Resort and Spa at 9 from 352 reviews. Read 114 of the 225 properties rated 8.0 or better; Booking stopped loading more when the list was scrolled to the end."
+  },
+  {
+   "city": "Djibouti City",
+   "state": "",
+   "country": "Djibouti",
+   "file": "djibouti-city.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Nothing in Djibouti City clears the bar for 15 January. JANO HOUSE scores 8.7 but on 316 reviews; the next most-reviewed are the Sheraton on 182 and Escale International on 181."
   },
   {
    "city": "Gjakova",
@@ -81,6 +151,16 @@
    "places": 2,
    "depth": "quick",
    "reason": "Nothing in Kasane clears the bar for 15 January. The only property past it, Elephant Trail at 8.7 on 767 reviews, is a backpackers hostel - its own gallery carries the Elephant Trail Backpackers logo - so it is cut."
+  },
+  {
+   "city": "Kisangani",
+   "state": "",
+   "country": "Democratic Republic of the Congo",
+   "file": "kisangani.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Booking does not list Kisangani: the search returns no properties at all."
   },
   {
    "city": "Lubumbashi",
@@ -119,6 +199,16 @@
    "rows": 0,
    "reason": "Booking.com returned 0 properties for Moscow on 15-16 Jan 2027 for this account, so there is nothing to pick from; not a score-bar result.",
    "source": "stub file 2026-12-26"
+  },
+  {
+   "city": "N'Djamena",
+   "state": "",
+   "country": "Chad",
+   "file": "n-djamena.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Booking lists four properties in N'Djamena. The Radisson Blu is the most-reviewed on 145 reviews at 6.2, so nothing comes near the bar."
   },
   {
    "city": "Ouidah",
@@ -200,6 +290,16 @@
    "reason": "No Booking hotel in Surat clears 8.3 with 500+ reviews. Best is Surat Marriott Hotel at 8.8 from 493 reviews. Searched 37 properties rated 8.0 or better."
   },
   {
+   "city": "Takoradi",
+   "state": "",
+   "country": "Ghana",
+   "file": "takoradi.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Nothing in Takoradi clears the bar for 15 January. The most-reviewed is The Palms on 135 reviews at 7.7, and Red Mango Hotel on 113 at 8.4."
+  },
+  {
    "city": "Vadodara",
    "state": "Gujarat",
    "country": "India",
@@ -220,5 +320,5 @@
    "reason": "No Booking hotel in Visakhapatnam clears 8.3 with 500+ reviews. Best is Novotel Visakhapatnam Varun Beach at 8.3 from 468 reviews. Searched 87 properties rated 8.0 or better."
   }
  ],
- "count": 22
+ "count": 32
 }
