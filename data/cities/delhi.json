@@ -13743,7 +13743,7 @@
     "dish": "Tomato Shakshuka",
     "price": 750,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -13751,7 +13751,7 @@
     "dish": "Optional poached egg or burrata",
     "price": 899,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -13847,7 +13847,7 @@
     "dish": "Fried egg - sunny side up",
     "price": 485,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -13863,7 +13863,7 @@
     "dish": "Adbidetchodniaiesc Spicy chicken sausage & cheese omelette",
     "price": 480,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -14015,7 +14015,7 @@
     "dish": "Egg Sandwich",
     "price": 740,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -14287,7 +14287,7 @@
     "dish": "Lemon Glazed Tea Cake ( Eggless)",
     "price": 430,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -14303,7 +14303,7 @@
     "dish": "Berry Cheesecake (Sugarfree/ Eggless)",
     "price": 450,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -14319,7 +14319,7 @@
     "dish": "S Chocolate Rocher (Eggless)",
     "price": 465,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -14327,7 +14327,7 @@
     "dish": "S Chocolate Hazelnut Cake 1/2 kg (Eggless)",
     "price": 1699,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -14423,7 +14423,7 @@
     "dish": "1/2 kg (Eggless) Iced Vietnamese Coffee",
     "price": 340,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -14891,7 +14891,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 0
  },
  {
   "name": "Rustique Cafe and Bar",
@@ -16713,7 +16714,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 1
  },
  {
   "name": "Kheer",
@@ -16895,7 +16897,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 2
  },
  {
   "name": "Viva All Day Dining",
@@ -17189,7 +17192,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 3
  },
  {
   "name": "AnnaMaya",
@@ -18691,7 +18695,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 4
  },
  {
   "name": "Anardana",
@@ -19825,7 +19830,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 5
  },
  {
   "name": "Delilah's Cafe",
@@ -20463,7 +20469,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 6
  },
  {
   "name": "Maestro",
@@ -22133,7 +22140,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 7
  },
  {
   "name": "Sana - Di - Ge",
@@ -22389,7 +22397,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 8
  },
  {
   "name": "Sevilla - The Claridges",
@@ -22523,7 +22532,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 9
  },
  {
   "name": "Bukhara",
@@ -22689,7 +22699,10 @@
   },
   "has_menu": 0,
   "lat": 28.5968564,
-  "lng": 77.1733641
+  "lng": 77.1733641,
+  "i": 10,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "Cafe De Flora",
@@ -22903,7 +22916,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 11
  },
  {
   "name": "Amour Bistro",
@@ -23253,7 +23267,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 12
  },
  {
   "name": "Fig at Malcha",
@@ -23496,7 +23511,10 @@
   },
   "has_menu": 0,
   "lat": 28.6533043,
-  "lng": 77.2323475
+  "lng": 77.2323475,
+  "i": 14,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "Mount Fuji Japanese Pan Asian Restaurant & Bar",
@@ -23862,7 +23880,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 15
  },
  {
   "name": "38 Barracks",
@@ -24132,7 +24151,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 16
  },
  {
   "name": "QBA",
@@ -24674,7 +24694,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 17
  },
  {
   "name": "Kwality",
@@ -25372,7 +25393,7 @@
     "dish": "AKURI EGGS",
     "price": 575,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -25496,7 +25517,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 18
  },
  {
   "name": "Tamra",
@@ -27206,7 +27228,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 19
  },
  {
   "name": "Shang Palace",
@@ -28548,7 +28571,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 20
  },
  {
   "name": "Wenger's",
@@ -29210,7 +29234,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 21
  },
  {
   "name": "Kikli",
@@ -29824,7 +29849,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 22
  },
  {
   "name": "Brewtally Honest Brewery",
@@ -30526,7 +30552,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 23
  },
  {
   "name": "Openhouse Cafe",
@@ -32780,7 +32807,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 24
  },
  {
   "name": "Caffe Tonino",
@@ -33294,7 +33322,7 @@
     "dish": "Egg Potato Ravioli e Truffle Butter",
     "price": 1499,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -33794,7 +33822,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 25
  },
  {
   "name": "Plum Coffee and Cocktails",
@@ -34132,7 +34161,7 @@
     "dish": "cracker Fried Egg, Chicken Satay on Guiry",
     "price": 285,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -34640,7 +34669,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 26
  },
  {
   "name": "Cafe Sandoz",
@@ -34870,7 +34900,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 27
  },
  {
   "name": "Lord Of The Drinks",
@@ -36904,7 +36935,7 @@
     "dish": "LOD'S Biryani (veg/ Egg/ Chicken}",
     "price": 825,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -36912,7 +36943,7 @@
     "dish": "Fried Rice (veg/ Egg/ Chicken)",
     "price": 395,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -36920,7 +36951,7 @@
     "dish": "Noodles (veg/ Egg/ Chicker}",
     "price": 525,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -37004,7 +37035,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 28
  },
  {
   "name": "Ministry Of Beer",
@@ -38386,7 +38418,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 29
  },
  {
   "name": "Cé La Vie Kitchen & Bar",
@@ -40360,7 +40393,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 30
  },
  {
   "name": "Drama, Connaught Place",
@@ -42422,7 +42456,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 31
  },
  {
   "name": "Cafe Connaught ClubHouse",
@@ -44268,7 +44303,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 32
  },
  {
   "name": "Cedar House",
@@ -46410,7 +46446,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 33
  },
  {
   "name": "Warehouse Cafe",
@@ -47232,7 +47269,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 34
  },
  {
   "name": "Local, Connaught Place",
@@ -48518,7 +48556,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 35
  },
  {
   "name": "Chelvies Coffee",
@@ -48884,7 +48923,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 36
  },
  {
   "name": "The Turkey Project",
@@ -49136,7 +49176,7 @@
     "dish": "8 BUS Beryl. nat 4 SHAKSHUKA",
     "price": 670,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -49276,7 +49316,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 37
  },
  {
   "name": "Drool Brew House",
@@ -50290,7 +50331,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 38
  },
  {
   "name": "Elito Coffee Eatery",
@@ -50808,7 +50850,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 39
  },
  {
   "name": "Unbound Cafe",
@@ -51598,7 +51641,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 40
  },
  {
   "name": "Cafe Uncover",
@@ -51884,7 +51928,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 41
  },
  {
   "name": "Dwarka Social",
@@ -52154,7 +52199,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 42
  },
  {
   "name": "The Big Tree",
@@ -52448,7 +52494,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 43
  },
  {
   "name": "Fairytales",
@@ -52558,7 +52605,10 @@
   },
   "has_menu": 0,
   "lat": 28.5697796,
-  "lng": 77.0642068
+  "lng": 77.0642068,
+  "i": 44,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "Mayfair",
@@ -53892,7 +53942,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 45
  },
  {
   "name": "Esak",
@@ -55914,7 +55965,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 46
  },
  {
   "name": "Vertigo - Rooftop Restro Bar",
@@ -56408,7 +56460,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 47
  },
  {
   "name": "KANDY Rooftop Cafe",
@@ -57226,7 +57279,7 @@
     "dish": "e] EGG FRIED RICE #",
     "price": 495,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -57378,7 +57431,7 @@
     "dish": "e) PANEER BHURJI",
     "price": 625,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "veg",
     "sec": "Food"
    },
    {
@@ -57998,7 +58051,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 48
  },
  {
   "name": "Barcode",
@@ -58996,7 +59050,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 49
  },
  {
   "name": "Punter House Cafe Reloaded",
@@ -59830,7 +59885,7 @@
     "dish": "Egg Curry",
     "price": 358,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -60006,7 +60061,7 @@
     "dish": "Fried rice (veg/Egg/Chicken)",
     "price": 394,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -60306,7 +60361,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 50
  },
  {
   "name": "Amaltas - Indian Tapas & Bar",
@@ -61056,7 +61112,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 51
  },
  {
   "name": "NAO - Next Asian Outing",
@@ -61226,7 +61283,7 @@
     "dish": "Kimchi Fried Rice (Veg/Chicken & Egg/Pork)-dj",
     "price": 445,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -61766,7 +61823,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 52
  },
  {
   "name": "Deja Brew",
@@ -62556,7 +62614,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 53
  },
  {
   "name": "Miss Doozy",
@@ -62774,7 +62833,7 @@
     "dish": "MASALA AKURI:«",
     "price": 345,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -62782,7 +62841,7 @@
     "dish": "MASALA CHEESE OMELETTE «",
     "price": 345,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -63006,7 +63065,7 @@
     "dish": "NOODLES VEG / EGG / CHICKEN «",
     "price": 495,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -63014,7 +63073,7 @@
     "dish": "FRIED RICE VEG / EGG / CHICKEN",
     "price": 495,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -63154,7 +63213,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 54
  },
  {
   "name": "Kiara Soul Kitchen",
@@ -63816,7 +63876,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 55
  },
  {
   "name": "YouMee",
@@ -65158,7 +65219,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 56
  },
  {
   "name": "Staple Bar And Bistro",
@@ -65724,7 +65786,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 57
  },
  {
   "name": "Music & Mountains - Hillside Cafe and Cocktail Garden",
@@ -66746,7 +66809,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 58
  },
  {
   "name": "Sidecar",
@@ -67256,7 +67320,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 59
  },
  {
   "name": "Melt House",
@@ -67394,7 +67459,7 @@
     "dish": "Omelette / Scrambled / sunny side up",
     "price": 525,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -67942,7 +68007,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 60
  },
  {
   "name": "Gastronomica Kitchen & Bar",
@@ -69556,7 +69622,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 61
  },
  {
   "name": "Wafflesome - Gourmet Waffles & Coffee",
@@ -69776,7 +69843,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 62
  },
  {
   "name": "Libertario Coffee Co. & Roasters",
@@ -69899,7 +69967,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 63
  },
  {
   "name": "Cafe Amudham",
@@ -70447,7 +70516,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 64
  },
  {
   "name": "Coast Cafe",
@@ -70625,7 +70695,7 @@
     "dish": "KUTTU PARATHA EGG ® © ©",
     "price": 440,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -71037,7 +71107,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 65
  },
  {
   "name": "Fort City Brew Pub",
@@ -71417,7 +71488,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 66
  },
  {
   "name": "Cafe Pink",
@@ -71997,7 +72069,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 67
  },
  {
   "name": "The Potbelly Bihari Kitchen & Bar",
@@ -72417,7 +72490,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 68
  },
  {
   "name": "Quick Brown Fox",
@@ -72612,7 +72686,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 69
  },
  {
   "name": "Spezia Bistro, Hudson Lane",
@@ -72936,7 +73011,8 @@
     "sec": "Special"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 70
  },
  {
   "name": "Big Yellow Door",
@@ -74164,7 +74240,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 71
  },
  {
   "name": "Sambookas",
@@ -74688,7 +74765,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 72
  },
  {
   "name": "Cantino",
@@ -74988,7 +75066,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 73
  },
  {
   "name": "Havemore",
@@ -75404,7 +75483,7 @@
     "dish": "Keema Matar/Egg",
     "price": 955,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -75508,7 +75587,7 @@
     "dish": "Egg Curry",
     "price": 625,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -76752,7 +76831,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 74
  },
  {
   "name": "Roslyn Coffee",
@@ -76964,7 +77044,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 75
  },
  {
   "name": "Cafe Delhi Heights",
@@ -77296,7 +77377,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 76
  },
  {
   "name": "Cafe Another Day",
@@ -78376,7 +78458,7 @@
     "dish": "NOODLES HAKKA/ CHILLI GARLIC (Veg/ Egg/ Chicken)",
     "price": 329,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -78384,7 +78466,7 @@
     "dish": "BURNT GARLIC FRIED RICE (Veg/ Egg/ Chicken)",
     "price": 329,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -78724,7 +78806,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 77
  },
  {
   "name": "Kartoon Cafe",
@@ -78856,7 +78939,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 78
  },
  {
   "name": "Sky Rozo",
@@ -79276,7 +79360,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 79
  },
  {
   "name": "Blue Tokai Coffee Roasters - Origins",
@@ -79595,7 +79680,7 @@
     "dish": "a Me ss ‘) MUSHROOM SCRAMBLED EGGS",
     "price": 360,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -79615,7 +79700,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 80
  },
  {
   "name": "Juggernaut",
@@ -80243,7 +80329,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 81
  },
  {
   "name": "Nukkad Cafe & Bar",
@@ -80567,7 +80654,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 82
  },
  {
   "name": "Kiyan - The Roseate",
@@ -80763,7 +80851,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 83
  },
  {
   "name": "Breakin' Brew",
@@ -81607,7 +81696,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 84
  },
  {
   "name": "Kutumbh",
@@ -81851,7 +81941,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 85
  },
  {
   "name": "Privya",
@@ -83615,7 +83706,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 86
  },
  {
   "name": "Yum Yum Cha",
@@ -84203,7 +84295,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 87
  },
  {
   "name": "Colocal Indian Origin Chocolates",
@@ -84611,7 +84704,7 @@
     "dish": "Egg Benedict",
     "price": 2250,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -84619,7 +84712,7 @@
     "dish": "Egg Florentine",
     "price": 235,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -84675,7 +84768,7 @@
     "dish": "Boiled Egg Salad",
     "price": 225,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -84739,7 +84832,7 @@
     "dish": "Boiled Eggs",
     "price": 2350,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -84955,7 +85048,7 @@
     "dish": "Vanilla (Contains Egg)",
     "price": 325,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -85271,7 +85364,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 88
  },
  {
   "name": "ABB - Andrea's Bar & Brasserie",
@@ -85495,7 +85589,7 @@
     "dish": "Poached Eggs",
     "price": 295,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -85535,7 +85629,7 @@
     "dish": "8 Fried Egg, served with Hand-cut Fries",
     "price": 845,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -85731,7 +85825,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 89
  },
  {
   "name": "Daisy Mae - Cantina",
@@ -86087,7 +86182,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 90
  },
  {
   "name": "Fat Lulu's Cafe & Bar",
@@ -86267,7 +86363,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 91
  },
  {
   "name": "Yellow Brick Road - Ambassador",
@@ -86289,7 +86386,10 @@
   "imgs": [
    "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh07_fnD6ggIQ4KOzBR6F7V_Bfoqh3TuYeX9ixrPwBgZ9yY3D0-HSV_UwIC8jSk9Lis_-JdZPHCNPPlQAWKJDM1n_OMsTSG-GAXL33h4NXVfsC5-fjRHpfyrrYu5bn2FvP9dC0=w800",
    "https://lh3.googleusercontent.com/grass-cs/AL4_8WgE5n_753g_t3B_FaTlDtLEx_VRx6vkZnsRZUJBOe9svPTC7h-UVuL1O_MpC8C3KESvN2Ru7uAdQ5b5TzzW3fnu4fjcB94VqIqWlzKi5N8N4E78_DFnyKBKDE1faSamAABzc6NJVyPXWgCC=w800"
-  ]
+  ],
+  "i": 92,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "Sizzling Shack 24Hrs Bistro & Bar",
@@ -86729,7 +86829,7 @@
     "dish": "Classic Masala Omelette %",
     "price": 599,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -86737,7 +86837,7 @@
     "dish": "Masala Bun Omelette %",
     "price": 599,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -86745,7 +86845,7 @@
     "dish": "Anda Bhurji Pav %",
     "price": 599,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -87101,7 +87201,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 93
  },
  {
   "name": "Refections Cafe",
@@ -87265,7 +87366,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 94
  },
  {
   "name": "Zaffran By Kasbah",
@@ -88565,7 +88667,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 95
  },
  {
   "name": "Ping's Cafe Orient",
@@ -88737,7 +88840,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 96
  },
  {
   "name": "Jamun",
@@ -90117,7 +90221,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 97
  },
  {
   "name": "Devan's",
@@ -90240,7 +90345,10 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 98,
+  "rating": null,
+  "review_count": null
  },
  {
   "name": "AMA Cafe",
@@ -90416,7 +90524,7 @@
     "dish": "HIMALAYAN BREAKFAST (VEG/EGG)",
     "price": 285,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90480,7 +90588,7 @@
     "dish": "AMA EGGS BENEDICT 8 @",
     "price": 385,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90504,7 +90612,7 @@
     "dish": "ENGLISH BREAKFAST (VEG/EGG)",
     "price": 380,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90592,7 +90700,7 @@
     "dish": "AMA SPECIAL EGGLESS PANCAKES WITH WHIPPED GREAM",
     "price": 310,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -90648,7 +90756,7 @@
     "dish": "AVOCADO EGG TOAST 8",
     "price": 345,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90688,7 +90796,7 @@
     "dish": "CREAMY MUSHROOM & SCRAMBLED EGG TOAST 8",
     "price": 276,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90720,7 +90828,7 @@
     "dish": "BOILED EGGS",
     "price": 38,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90728,7 +90836,7 @@
     "dish": "FRIED EGGS",
     "price": 110,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90744,7 +90852,7 @@
     "dish": "PLAIN OMELETTE",
     "price": 46,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90752,7 +90860,7 @@
     "dish": "SCRAMBLED EGGS",
     "price": 120,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90768,7 +90876,7 @@
     "dish": "ITALIAN SEASONED OMELETTE",
     "price": 145,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90776,7 +90884,7 @@
     "dish": "CHEESE OMELETTE",
     "price": 145,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90792,7 +90900,7 @@
     "dish": "SPINACH & MUSHROOM OMELETTE",
     "price": 160,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90816,7 +90924,7 @@
     "dish": "SIKKIM HOT DALLE OMELETTE",
     "price": 148,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -90824,7 +90932,7 @@
     "dish": "PERI-PERI CHICKEN OMELETTE",
     "price": 180,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -91072,7 +91180,7 @@
     "dish": "FRIED EGG MUSHROOM OPEN SANDWICH §",
     "price": 335,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -92260,7 +92368,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 99
  },
  {
   "name": "Plats",
@@ -92888,7 +92997,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 100
  },
  {
   "name": "Indy by Qla",
@@ -93068,7 +93178,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 101
  },
  {
   "name": "Rose Cafe",
@@ -93692,7 +93803,7 @@
     "dish": "Bacon & Egg Pancakes %",
     "price": 720,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93876,7 +93987,7 @@
     "dish": "Turkish Eggs %",
     "price": 500,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93884,7 +93995,7 @@
     "dish": "Eggs Benedict %",
     "price": 640,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93892,7 +94003,7 @@
     "dish": "Truffie Scrambled Eggs %",
     "price": 600,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93900,7 +94011,7 @@
     "dish": "Pepperoni & Cheddar Scrambled Eggs %",
     "price": 650,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93908,7 +94019,7 @@
     "dish": "Fried Eggs on a Chilli-Garlic %",
     "price": 550,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93916,7 +94027,7 @@
     "dish": "Fried Eggs Crusted with %",
     "price": 500,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -93924,7 +94035,7 @@
     "dish": "Chorizo Baked Eggs =",
     "price": 700,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -94976,7 +95087,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 102
  },
  {
   "name": "Manam Chocolate",
@@ -95293,7 +95405,7 @@
     "dish": "4 Cacao Butter Fried Eggs # ©",
     "price": 525,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -95301,7 +95413,7 @@
     "dish": "wo 4 Country Egg Omelette # ©",
     "price": 550,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -95309,7 +95421,7 @@
     "dish": "a a Spinach Ros Omelette ©",
     "price": 550,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -95317,7 +95429,7 @@
     "dish": "a a Turkish Eggs # 4 ©",
     "price": 500,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -95485,7 +95597,7 @@
     "dish": "a Egg Salad Croissant # fi ©",
     "price": 450,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -95541,7 +95653,7 @@
     "dish": "4 Egg Salad # fi ©",
     "price": 575,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -95777,7 +95889,10 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 103,
+  "rating": null,
+  "review_count": null
  },
  {
   "name": "BrewIQ Coffee Co.",
@@ -95886,7 +96001,10 @@
   "photo_source": "District venue page",
   "has_menu": 0,
   "lat": 28.6083818,
-  "lng": 77.2946762
+  "lng": 77.2946762,
+  "i": 104,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "Bo Tai",
@@ -96098,7 +96216,8 @@
     "sec": "Christmas menu"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 105
  },
  {
   "name": "The Grammar Room",
@@ -96630,7 +96749,8 @@
     "sec": "Special menu"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 106
  },
  {
   "name": "Olive Bar & Kitchen",
@@ -98114,7 +98234,8 @@
     "sec": "Lunch & dinner menu"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 107
  },
  {
   "name": "Cortasso",
@@ -98533,7 +98654,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 108
  },
  {
   "name": "Qla",
@@ -98857,7 +98979,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 109
  },
  {
   "name": "Aban by Thai High",
@@ -100085,7 +100208,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 110
  },
  {
   "name": "Zylo By Kakapo",
@@ -100801,7 +100925,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 111
  },
  {
   "name": "Bomba Pizzeria & Taqueria",
@@ -101061,7 +101186,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 112
  },
  {
   "name": "Kibou Skydeck",
@@ -101621,7 +101747,7 @@
     "dish": "EGG",
     "price": 45,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -101697,7 +101823,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 113
  },
  {
   "name": "Asur Microbrewery",
@@ -102033,7 +102160,7 @@
     "dish": "folded into flufy eggs. Krrse Zr 7a",
     "price": 695,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -102413,7 +102540,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 114
  },
  {
   "name": "FIO Cookhouse and Bar",
@@ -103177,7 +103305,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 115
  },
  {
   "name": "The Chatter House",
@@ -103517,7 +103646,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 116
  },
  {
   "name": "Birch By Romeo Lane",
@@ -105289,7 +105419,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 117
  },
  {
   "name": "Suprasaad - Swaad South Ka",
@@ -105757,7 +105888,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 118
  },
  {
   "name": "BeeYoung Brewgarden",
@@ -106401,7 +106533,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 119
  },
  {
   "name": "Ivorry Cafe & Bar",
@@ -106741,7 +106874,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 120
  },
  {
   "name": "FO - Food Overloaded",
@@ -106921,7 +107055,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 121
  },
  {
   "name": "Good Food Cafe",
@@ -107041,7 +107176,7 @@
     "dish": "A @ PLAIN OMELETTE",
     "price": 229,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -107049,7 +107184,7 @@
     "dish": "a aad MASALA OMELETTE",
     "price": 269,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -107057,7 +107192,7 @@
     "dish": "oe = :y } CHEESE OMELETTE KET®",
     "price": 329,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -107065,7 +107200,7 @@
     "dish": "s. = es SPANISH OMELETTE",
     "price": 349,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -107281,7 +107416,7 @@
     "dish": "EGG FRIED RICE",
     "price": 349,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -107365,7 +107500,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 122
  },
  {
   "name": "Cafe Lota",
@@ -107477,7 +107613,10 @@
   "lat": 28.6131374,
   "lng": 77.2423595,
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/search/Cafe+Lota+Pragati+Maidan+New+Delhi?hl=en"
+  "image_source": "https://www.google.com/maps/search/Cafe+Lota+Pragati+Maidan+New+Delhi?hl=en",
+  "i": 123,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "The Salt Cafe Kitchen & Bar",
@@ -108785,7 +108924,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 124
  },
  {
   "name": "Meraak",
@@ -109621,7 +109761,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 125
  },
  {
   "name": "Cabaana Kitchen & Bar",
@@ -110361,7 +110502,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 126
  },
  {
   "name": "The Dine Room",
@@ -111161,7 +111303,7 @@
     "dish": "HIGHWAY EGG CURRY (2 PCS) [2]",
     "price": 599,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -111565,7 +111707,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 127
  },
  {
   "name": "The Sunday House",
@@ -111761,7 +111904,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 128
  },
  {
   "name": "Zurii Delhi",
@@ -112021,7 +112165,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 129
  },
  {
   "name": "Echoes",
@@ -112297,7 +112442,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 130
  },
  {
   "name": "Miss Nora",
@@ -113133,7 +113279,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 131
  },
  {
   "name": "Ikk Panjab",
@@ -114145,7 +114292,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 132
  },
  {
   "name": "Cecilia's Pizzeria",
@@ -114297,7 +114445,7 @@
     "dish": "Eggs Della Casa oo",
     "price": 550,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -114693,7 +114841,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 133
  },
  {
   "name": "Elia Kitchen & Bar",
@@ -116097,7 +116246,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 134
  },
  {
   "name": "Delhi Club House",
@@ -117725,7 +117875,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 135
  },
  {
   "name": "Dine House",
@@ -118633,7 +118784,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 136
  },
  {
   "name": "Seventh Sense",
@@ -119073,7 +119225,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 137
  },
  {
   "name": "The Piano Man Jazz Club",
@@ -119253,7 +119406,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 138
  },
  {
   "name": "Cafe Saka",
@@ -120305,7 +120459,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 139
  },
  {
   "name": "Pa Pa Ya",
@@ -121823,7 +121978,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 140
  },
  {
   "name": "VietNom",
@@ -122957,7 +123113,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 141
  },
  {
   "name": "Andrea's Eatery",
@@ -123141,7 +123298,7 @@
     "dish": "8 Fried Egg, served with Hand-cut Fries",
     "price": 845,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -123393,7 +123550,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 142
  },
  {
   "name": "Effingut",
@@ -123949,7 +124107,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 143
  },
  {
   "name": "EBISU Fine Japanese Cuisine",
@@ -124153,7 +124312,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 144
  },
  {
   "name": "Flow Brew & Dine",
@@ -124821,7 +124981,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 145
  },
  {
   "name": "Call Chotu All Day Diner & Bar",
@@ -125089,7 +125250,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 146
  },
  {
   "name": "Laidback Cafe",
@@ -126677,7 +126839,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 147
  },
  {
   "name": "Perch Wine & Coffee Bar",
@@ -126796,7 +126959,7 @@
     "dish": "Omelette",
     "price": 445,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -126804,7 +126967,7 @@
     "dish": "OSkillet-baked eggs",
     "price": 575,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -126812,7 +126975,7 @@
     "dish": "OBaked egg shakshouka",
     "price": 545,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -126820,7 +126983,7 @@
     "dish": "OTurkish Eggs",
     "price": 575,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -128400,7 +128563,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 148
  },
  {
   "name": "Harajuku Tokyo Cafe",
@@ -128868,7 +129032,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 149
  },
  {
   "name": "Kenangan Coffee",
@@ -129051,7 +129216,7 @@
     "dish": "Creamy Scrambled Egg Bagel @Q/)",
     "price": 7229,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -129327,7 +129492,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 150
  },
  {
   "name": "IKVITI Coffee Roasters & Gourmet Kitchen",
@@ -129462,7 +129628,7 @@
     "dish": "f] Pro-teen (Chicken & egg)",
     "price": 320,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -129470,7 +129636,7 @@
     "dish": "Masala Omelette ey 3 Eggs your way",
     "price": 295,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -129794,7 +129960,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 151
  },
  {
   "name": "Spaced Out Cafe",
@@ -130077,7 +130244,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 152
  },
  {
   "name": "Shack Coffee Co.",
@@ -130098,7 +130266,12 @@
    "https://lh3.googleusercontent.com/grass-cs/AL4_8WifkVPEU6MmcenTYnhtT4VKvJaEV3MAOwN62NY3gZnVc393CRKK9-pOmqQclnlMxqzUlrIsc1RgM9QhVCCj6zjkdYAc7asUqbi3PcsNhyxI-7aZSUsQFbtMH2RVJpI5m16KsYT6wNcXCII=w800",
    "https://lh3.googleusercontent.com/grass-cs/AL4_8WjF9xLWtDK1Yh73kK1s9gKpQ9HeC0o95YjYWJTPFkQt7qVGHL0Ig9l4D6pUhn_wW6byQSh8EijeTrbkC2Y5_dmKI-sk1UTEs8EOx3HHbpw5-Sa6F1nkgBbOYVtVN-dUslR4Yswak0FnNfD6=w800"
   ],
-  "key": "name"
+  "key": "name",
+  "i": 153,
+  "rating": null,
+  "review_count": null,
+  "menu": [],
+  "no_menu_reason": "no menu page found for this venue"
  },
  {
   "name": "USCO",
@@ -130319,11 +130492,14 @@
     "dish": "Eggs to Order with a Croissant (",
     "price": 245,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 154,
+  "rating": null,
+  "review_count": null
  },
  {
   "name": "Cafe Wink",
@@ -130475,7 +130651,7 @@
     "dish": "CLASSIC OMELETTE & TOAST & =",
     "price": 295,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -130491,7 +130667,7 @@
     "dish": "EGG BHURII PAV a",
     "price": 295,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -130655,7 +130831,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 155
  },
  {
   "name": "House Of Boho",
@@ -131459,7 +131636,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 156
  },
  {
   "name": "Diggin",
@@ -131959,7 +132137,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 157
  },
  {
   "name": "Vasant Kunj Social",
@@ -132459,7 +132638,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 158
  },
  {
   "name": "Home",
@@ -132679,7 +132859,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 159
  },
  {
   "name": "Monkey Bar",
@@ -132859,7 +133040,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 160
  },
  {
   "name": "Smoke House Deli",
@@ -133179,7 +133361,7 @@
     "dish": "Akuri Bun Maska 303g",
     "price": 485,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "unknown",
     "sec": "Food"
    },
    {
@@ -133459,7 +133641,7 @@
     "dish": "Fried Egg, Bacon & Hollandaise 338g|993kcal 2H}",
     "price": 410,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -133527,7 +133709,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 161
  },
  {
   "name": "Limitless",
@@ -135355,7 +135538,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 162
  },
  {
   "name": "Coba",
@@ -136487,7 +136671,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 163
  },
  {
   "name": "Khi Khi",
@@ -136919,7 +137104,8 @@
   "credit": "Google Maps contributor",
   "image_source": "https://www.google.com/maps/search/Khi+Khi+Delhi?hl=en",
   "image_license": "",
-  "note": "Was a bowl of kheer; now the dining room with the painted face mural, tables and stools, room reads."
+  "note": "Was a bowl of kheer; now the dining room with the painted face mural, tables and stools, room reads.",
+  "i": 164
  },
  {
   "name": "Greenr Cafe",
@@ -137029,7 +137215,10 @@
   },
   "has_menu": 0,
   "lat": 28.5578342,
-  "lng": 77.1646264
+  "lng": 77.1646264,
+  "i": 165,
+  "menu": [],
+  "no_menu_reason": "District page carries no menu images"
  },
  {
   "name": "PCO",
@@ -137321,7 +137510,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 166
  },
  {
   "name": "Red",
@@ -138277,7 +138467,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 167
  },
  {
   "name": "Chard Burgers Grill & Bar",
@@ -138893,7 +139084,7 @@
     "dish": "FRIED EGG 55",
     "price": 55,
     "currency": "INR",
-    "veg": "egg",
+    "veg": "non-veg",
     "sec": "Food"
    },
    {
@@ -139153,7 +139344,8 @@
     "sec": "Beverages"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 168
  },
  {
   "name": "Call Me Ten",
@@ -139349,7 +139541,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 169
  },
  {
   "name": "Miss Pinto",
@@ -140217,7 +140410,8 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 170
  },
  {
   "name": "Gonzo Pan Asian Kitchen",
@@ -140549,7 +140743,8 @@
     "sec": "Food"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 171
  },
  {
   "name": "Leo's Artisan Pizza",
@@ -141001,6 +141196,7 @@
     "sec": "Bar"
    }
   ],
-  "menu_from": "district menu images, OCR"
+  "menu_from": "district menu images, OCR",
+  "i": 172
  }
 ]
