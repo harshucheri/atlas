@@ -2987,7 +2987,11 @@ function prettyWindow(pair) {
   return `${o} \u2013 ${cl}`;
 }
 
-function areaKey(r) { return String((r && (r.area_clean || r.area)) || '').trim(); }
+/* A row's area, best source first: the cleaned area, then the area, then the
+   area_group the source also carries. Reading only the first two put every row
+   whose area field was blank into an "Other" bucket even when the row knew its
+   locality in area_group - which is what Harsh saw on the Delhi tab. */
+function areaKey(r) { return String((r && (r.area_clean || r.area || r.area_group)) || '').trim(); }
 
 /* The source gives some hotels a district that is only the city again (Sofia,
    Catania), so the page can end up saying it twice. Say it once. */
@@ -3638,7 +3642,9 @@ async function renderCity(slug, tab, area) {
   /* Every area in this city as a picker that stays on screen. The counts come
      from the same rows the grid draws on the tab he is on, so the chip and the
      list can never disagree. */
-  function areaLabel(r) { return areaKey(r) || 'Other'; }
+  /* A row with no locality anywhere is the exception, and the chip says so
+     rather than filing it under a category called "Other". */
+  function areaLabel(r) { return areaKey(r) || 'Area not listed'; }
 
   function drawPicker(items, total) {
     const keep = picker.scrollLeft;
