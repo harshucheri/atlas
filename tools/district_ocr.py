@@ -2,28 +2,43 @@
 """Read a District menu page image the way it is printed.
 
 The rules, in the order they are applied:
-  1. Find the column gutter from the ink profile of the page.
+  1. Find the column gutter from the ink profile of the page, ignoring the
+     full-width rules and borders that would otherwise fill the gutter, and
+     ignoring empty bands at the edge of the search window.
   2. OCR each column on its own, never the page as one run of text.
   3. Rebuild lines from tesseract's word boxes by position, so two columns can
      never interleave.
-  4. Strip the leading icon token: the printed veg / non-veg mark, which OCR
-     reads as letters or punctuation ("S, @, <, "=).
-  5. Cut the name at the menu's own '//' separator or at the first price.
-  6. Refuse any name that still starts lowercase, with a digit, or with a
-     symbol, and re-read that venue instead of storing it.
+  4. A line is a dish only when the printed line carries a price. Description
+     paragraphs, section headings and the legend footer carry none, so they
+     never become dishes. Some templates print the price at the end of the
+     description instead of on the name line; that price is handed back to the
+     name line above it.
+  5. Take the price off the right of the line, then strip the printed veg /
+     non-veg icon glyph run wherever it sits: District prints the icon after
+     the name on most templates and in front of it on some, so both ends are
+     stripped. A trailing nutrition figure ('291g/603kcal') is not part of a
+     name and comes off too.
+  6. Cut the name at the menu's own '//' separator.
+  7. Refuse any name that still starts lowercase, with a digit, or with a
+     symbol, or that still carries a glyph run. A name the OCR read entirely in
+     lower case is a casing artifact of the font and takes a capital; a name
+     that starts lower case among capitalised words is a truncated word and is
+     refused, not patched.
 
-The veg mark is NOT inferred from dish words. Where the printed icon is a
-colour block it can be read as a mark; where it is monochrome the mark stays
-unknown. That path is not enabled until it is calibrated per menu template.
+The veg mark is read from the printed icon only: a green block is veg, a red
+block is non-veg, and a line carrying both is a dish offered either way, so it
+stays unknown. Where no icon can be read the mark stays empty. It is never
+inferred from dish words.
 
 Usage: python3 tools/district_ocr.py <page-image.jpg> [...]
-Prints JSON: [{img, col, mark, name}]
+Prints JSON: [{img, col, mark, name, price}]
 """
 import json
 import os
 import re
 import subprocess
 import sys
+import tempfile
 
 from PIL import Image
 
@@ -32,15 +47,40 @@ RED = lambda r, g, b: r > 110 and r > g + 60 and r > b + 45
 YELLOW = lambda r, g, b: r > 150 and g > 120 and b < 110
 
 
+def row_ink(g):
+    """Ink count per sampled row, used to drop the rules and borders that run
+    the full width of the page."""
+    w, h = g.size
+    px = g.load()
+    step = max(1, w // 400)
+    out = []
+    for y in range(0, h, 2):
+        c = 0
+        for x in range(0, w, step):
+            if px[x, y] < 128:
+                c += 1
+        out.append((y, c))
+    return out
+
+
 def ink_profile(im):
+    """Ink count per column, skipping the rows that are rules or borders.
+
+    A page with a printed border puts a pixel or two of ink in every column,
+    including the gutter, so a plain threshold finds no gutter at all. Rows
+    that are mostly ink are rules, not text, and are left out."""
     g = im.convert('L')
     w, h = g.size
     px = g.load()
+    rows = row_ink(g)
+    limit = w * 0.55
+    keep = [y for y, c in rows if c <= limit]
+    if len(keep) < 20:
+        keep = [y for y, _ in rows]
     prof = [0] * w
-    step = max(1, h // 400)
     for x in range(w):
         c = 0
-        for y in range(0, h, step):
+        for y in keep:
             if px[x, y] < 128:
                 c += 1
         prof[x] = c
@@ -53,9 +93,10 @@ def column_split(im):
     prof = ink_profile(im)
     w = len(prof)
     lo, hi = int(w * 0.25), int(w * 0.75)
+    floor = max(1, int(len(prof) * 0.002))
     best, run, start = (0, None, None), 0, None
     for x in range(lo, hi):
-        if prof[x] <= 1:
+        if prof[x] <= floor:
             if run == 0:
                 start = x
             run += 1
@@ -65,15 +106,27 @@ def column_split(im):
             run = 0
     if run > best[0]:
         best = (run, start, hi)
-    if best[0] >= max(8, int(w * 0.01)):
+    # A band that reaches the edge of the search window is the empty margin of
+    # a single-column page, not a gutter between two columns.
+    if best[1] is not None and (best[1] <= lo + 2 or best[2] >= hi - 2):
+        return None
+    if best[0] >= max(8, int(w * 0.008)):
         return (best[1] + best[2]) // 2
     return None
 
 
 def ocr_tsv(im):
-    im.save('/tmp/_ocr.png')
-    out = subprocess.run(['tesseract', '/tmp/_ocr.png', '-', '--psm', '6', 'tsv'],
-                         capture_output=True, text=True)
+    fd, path = tempfile.mkstemp(suffix='.png')
+    os.close(fd)
+    try:
+        im.save(path)
+        out = subprocess.run(['tesseract', path, '-', '--psm', '6', 'tsv'],
+                             capture_output=True, text=True)
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
     rows = []
     for line in out.stdout.split('\n')[1:]:
         p = line.split('\t')
@@ -125,87 +178,102 @@ def find_blobs(im):
                     nx, ny = cx + dx, cy + dy
                     if 0 <= nx < W and 0 <= ny < H and (nx, ny) not in seen:
                         stack.append((nx, ny))
-            if n >= 12 and (maxx - minx) <= 24 and (maxy - miny) <= 24:
+            if n >= 20 and (maxx - minx) <= 40 and (maxy - miny) <= 40:
                 blobs.append((minx, miny, maxx - minx, maxy - miny, kind))
     return blobs
 
 
-def blob_mark(blobs, word):
-    """The icon for a line sits to its left, on its line."""
-    cy = word['y'] + word['h'] / 2
-    best = None
-    for bx, by, bw, bh, kind in blobs:
-        if bx + bw <= word['x'] - 1 and bx >= word['x'] - 34 and abs((by + bh / 2) - cy) <= max(8, word['h'] * 0.45):
-            if best is None or bx > best[0]:
-                best = (bx, kind)
-    return best[1] if best else ''
-
-
-def icon_mark(im, word):
-    """Sample the ink just left of a line's first word: green is veg, red is
-    non-veg, yellow is egg. Nothing readable stays unknown."""
-    px = im.convert('RGB').load()
-    x0 = max(0, word['x'] - 42)
-    x1 = max(0, word['x'] - 1)
-    y0, y1 = max(0, word['y'] - 2), word['y'] + word['h'] + 2
-    g = r = yl = tot = 0
-    for x in range(x0, x1):
-        for y in range(y0, y1):
-            try:
-                pr, pg, pb = px[x, y]
-            except IndexError:
-                continue
-            tot += 1
-            if GREEN(pr, pg, pb):
-                g += 1
-            elif RED(pr, pg, pb):
-                r += 1
-            elif YELLOW(pr, pg, pb):
-                yl += 1
-    if tot == 0:
+def mark_for(blobs, name_words):
+    """The icon for a line sits beside the name, on its line: after the last
+    name word on most templates, before the first on some. Two different icons
+    on one line mean the dish is offered both ways, so the mark is unknown."""
+    if not name_words:
         return ''
-    if g >= 25 and g > 2 * r:
-        return 'veg'
-    if r >= 25 and r > 2 * g:
-        return 'non-veg'
-    if yl >= 40 and yl > 2 * g and yl > 2 * r:
-        return 'egg'
+    top = min(w['y'] for w in name_words)
+    bot = max(w['y'] + w['h'] for w in name_words)
+    cy = (top + bot) / 2
+    left = min(w['x'] for w in name_words)
+    right = max(w['x'] + w['w'] for w in name_words)
+    tall = max(12, (bot - top) * 0.8)
+    found = set()
+    for bx, by, bw, bh, kind in blobs:
+        if bw < 4 or bh < 4:
+            continue
+        if abs((by + bh / 2) - cy) > tall:
+            continue
+        if bx >= left - 46 and bx + bw <= right + 46:
+            found.add(kind)
+    if len(found) == 1:
+        return found.pop()
     return ''
 
 
 LEAD = re.compile(r'^(?:[^A-Za-z0-9]+\s*)+')
-LEAD_LETTER = re.compile(r'^[A-Za-z]\s+(?=[A-Z0-9])')
-LEAD_GLUE = re.compile(r'^[Ss](?=[A-Z][a-z])')
-PRICE = re.compile(r'^(?:rs\.?|₹|inr)?\s*[0-9][0-9,./ ]*$', re.I)
+PRICE_HEAD = re.compile(r'^(?:rs\.?|inr|mrp)$', re.I)
+PRICE_ONE = re.compile(r'^(?:rs\.?|₹|inr)?\s*(\d[\d,]*(?:\.\d+)?)'
+                       r'(?:\s*/\s*\d[\d,]*)*\s*$', re.I)
+NUTRITION = re.compile(r'^\d+\s*g(?:ms?)?\s*[/|]\s*\d+\s*k?cal$|^\d+\s*k?cal$|^\(?\d+%\)?$', re.I)
+GLYPH = re.compile(r'[\[\]{}<>@|\\^`~®™]')
+JUNK = re.compile(r'^(?:[^\w]+|[a-z]{0,2}[\]\)\}]+|[®™©]+)$')
+NOISE = re.compile(r'^(gst|all prices|kindly|served with|best enjoyed|note|taxes|'
+                   r'prices|can be made|chef recommended|time taking|applicable|'
+                   r'please|veg\b|non-?veg\b|jain)', re.I)
 
 
-def clean(words):
-    """Join a line's words, cut at the menu's own '//' separator or the first
-    price, and strip the icon token the OCR read as letters."""
-    text = ' '.join(w['text'] for w in words)
+def take_price(words):
+    """Split a printed line into its name words and its price.
+
+    The price is a trailing number, optionally a run of prices for the sizes of
+    one dish ('295/315/345'), optionally preceded by a currency word. Small
+    glyph tokens after the price (a chef hat, a registered mark, a stray
+    bracket) are skipped. A calorie or gram figure ('330g/677kcal') is not a
+    price."""
+    toks = [w['text'] for w in words]
+    i = len(toks) - 1
+    while i >= 0 and (len(toks[i].strip('.,;:')) <= 2 or JUNK.match(toks[i].strip('.,;:'))):
+        i -= 1
+    if i < 1:
+        return words, None
+    m = PRICE_ONE.match(toks[i].strip('.,;:'))
+    if not m:
+        return words, None
+    value = int(float(m.group(1).replace(',', '')))
+    if value < 10 or value > 100000:
+        return words, None
+    cut = i
+    if cut >= 1 and PRICE_HEAD.match(toks[cut - 1].strip('.,;:')):
+        cut -= 1
+    return words[:cut], value
+
+
+def strip_glyphs(toks):
+    """Drop the icon token the OCR read as letters, at either end of the name,
+    and any nutrition figure left inside it."""
+    while toks and (GLYPH.search(toks[0]) or not re.search(r'[A-Za-z0-9]{2}', toks[0])):
+        toks = toks[1:]
+    while toks and (GLYPH.search(toks[-1]) or not re.search(r'[A-Za-z0-9]{2}', toks[-1])):
+        toks = toks[:-1]
+    return [t for t in toks if not NUTRITION.match(t.strip('.,;:'))]
+
+
+def clean(name_words):
+    text = ' '.join(w['text'] for w in name_words)
     text = text.split('//')[0]
-    toks = text.split()
-    keep = []
-    for t in toks:
-        if PRICE.match(t) and len(keep) >= 2:
-            break
-        keep.append(t)
-    text = ' '.join(keep)
+    toks = strip_glyphs(text.split())
+    text = ' '.join(toks)
     text = LEAD.sub('', text).strip()
-    text = LEAD_LETTER.sub('', text).strip()
-    text = LEAD_GLUE.sub('', text).strip()
     text = re.sub(r'\s+', ' ', text).strip(' -–—.,;:~')
-    text = re.sub(r'\s+Rs\.?$', '', text).strip()
     return text
 
 
-NOISE = re.compile(r'^(gst|all prices|kindly|served with|best enjoyed|note|taxes|prices)', re.I)
-
-
 def sane(name):
-    if len(name) < 3:
+    if len(name) < 3 or len(name) > 90:
         return False
-    if name.endswith(')') or name.endswith(':'):
+    if GLYPH.search(name):
+        return False
+    if name.endswith(':'):
+        return False
+    if name.count('(') != name.count(')'):
         return False
     if NOISE.match(name):
         return False
@@ -215,9 +283,51 @@ def sane(name):
         return False
     if not re.search(r'[A-Za-z]{2}', name):
         return False
-    if not name[0].isupper() and not name[0].isdigit():
+    first = name[0]
+    if first.isdigit():
+        return False
+    if first.islower():
+        # All lower case is the font's casing; a lower-case start among
+        # capitalised words is a word whose opening letters were never read.
+        if name == name.lower():
+            return True
+        return False
+    if not first.isupper():
         return False
     return True
+
+
+def finish(name):
+    if name == name.lower():
+        name = name[0].upper() + name[1:]
+    return name
+
+
+def group_lines(words):
+    words = sorted(words, key=lambda w: (w['y'], w['x']))
+    lines, cur = [], []
+    for w in words:
+        if not cur:
+            cur = [w]
+            continue
+        cy = w['y'] + w['h'] / 2
+        ly = cur[0]['y'] + cur[0]['h'] / 2
+        if abs(cy - ly) <= max(10, cur[0]['h'] * 0.6):
+            cur.append(w)
+        else:
+            lines.append(cur)
+            cur = [w]
+    if cur:
+        lines.append(cur)
+    return [sorted(ln, key=lambda w: w['x']) for ln in lines]
+
+
+def is_description(ln):
+    first = ln[0]['text']
+    if first.startswith('('):
+        return True
+    letters = [c for c in first if c.isalpha()]
+    return bool(letters) and letters[0].islower() and len(ln) > 3
 
 
 def read_image(path):
@@ -232,29 +342,31 @@ def read_image(path):
         crop = im.crop((x0, 0, x1, H))
         blobs = find_blobs(crop)
         words = ocr_tsv(crop)
-        # group words into lines by their vertical centre
-        words.sort(key=lambda w: (w['y'], w['x']))
-        lines, cur = [], []
-        for w in words:
-            if not cur:
-                cur = [w]
+        pending = None
+        for ln in group_lines(words):
+            name_words, price = take_price(ln)
+            if price is None:
+                name = clean(ln)
+                if sane(name):
+                    pending = (ln, name)
                 continue
-            cy = w['y'] + w['h'] / 2
-            ly = cur[0]['y'] + cur[0]['h'] / 2
-            if abs(cy - ly) <= max(10, cur[0]['h'] * 0.6):
-                cur.append(w)
-            else:
-                lines.append(cur)
-                cur = [w]
-        if cur:
-            lines.append(cur)
-        for ln in lines:
-            ln.sort(key=lambda w: w['x'])
-            name = clean(ln)
+            if is_description(ln) or name_words is ln:
+                # The price belongs to the name line printed above it.
+                if pending and not is_description(pending[0]):
+                    ln0, name0 = pending
+                    out.append({'img': os.path.basename(path), 'col': i,
+                                'mark': mark_for(blobs, ln0),
+                                'name': finish(name0), 'price': price})
+                    pending = None
+                continue
+            name = clean(name_words)
             if not sane(name):
+                pending = None
                 continue
             out.append({'img': os.path.basename(path), 'col': i,
-                        'mark': blob_mark(blobs, ln[0]), 'name': name})
+                        'mark': mark_for(blobs, name_words),
+                        'name': finish(name), 'price': price})
+            pending = None
     return out
 
 

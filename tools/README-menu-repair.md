@@ -34,14 +34,52 @@ Chicken` (two dishes fused).
    need a read of the page structure, not an OCR pass. Example venue: **Indigo
    Spice** (Mumbai), 160 broken of 212 dishes, zero menu images on the page.
 
-The route is set on first load: menu image URLs present means the OCR route,
-absent means the DOM route. `tools/broken-menus.json` carries `route` per venue,
-with `unchecked` where no page has been opened yet.
+The route is set on first load: any menu section carrying a `pages` array means
+the OCR route, absent means the DOM route. Do not test for one CDN path: District
+serves menu pages from both `data/menus/<brand>/<venue>/<hash>.jpg` (Family Tree,
+Cafe Tesu) and `data/dining_catalog/<hash>/<file>.jpeg` (Indigo Spice, The Big
+Chill). Testing only the first path reports "no images" on half the image menus.
+`tools/broken-menus.json` carries `route` per venue, with `unchecked` where no
+page has been opened yet.
+
+## What the parser does with a page (revised 2026-12-28)
+
+The first version of this parser reproduced the damage instead of repairing it.
+Measured on Indigo Spice (212 dishes): 474 rows out, 112 of them byte-identical
+to the stored broken names, 187 still carrying icon glyphs, 96 description
+paragraphs emitted as dishes, and no veg mark read at all. Three faults, all
+fixed in the committed parser:
+
+1. **The icon is printed after the name, not in front of it.** On Indigo Spice,
+   By The Mekong, Smoke House Deli, YouMee and The Dine Room the veg / non-veg
+   mark sits to the right of the dish name, before the price. Stripping only a
+   leading token left the glyph inside the name (`Chicken Kadai [4]`) and left
+   the mark unread. The parser now strips glyph runs at either end and reads the
+   mark on both sides of the name.
+2. **A line is a dish only when the printed line carries a price.** Section
+   headings, description paragraphs and the legend footer carry none. This is
+   what removes the prose. Where a template prints the price at the end of the
+   description instead of on the name line (The Dine Room), the price is handed
+   back to the name line above it.
+3. **The temp file was a fixed path.** `/tmp/_ocr.png` meant two pages OCR'd at
+   once overwrote each other, and a parallel run silently returns one page's
+   rows for another. Now unique per page, so pages can run in parallel.
+
+Also stripped: trailing nutrition figures (`291g/603kcal`), trailing `®`/`™`,
+and a price printed as a run of sizes (`295/315/345`) now yields the first
+number, which is the figure the stored menus already carry.
+
+## What it still cannot read
+
+Illustrated poster menus are beyond it. The Big Chill Noida prints its burgers
+page as decorative script on a painted background and tesseract returns one
+mangled row for thirteen dishes. Those venues are reported, not half-written.
 
 ## Rules that are not negotiable
 
 - Re-read the venue. Do not try to repair stored names with regexes: no regex
   recovers letters the parser never captured.
+- Run the parser on the page images, never on a stored name.
 - Never store a name that still fails the sanity check. A venue that cannot be
   read cleanly stays as it is and is reported, rather than half-written.
 - The veg mark comes from the printed icon, not from dish words. Where the icon
