@@ -1323,21 +1323,22 @@ const BAND_LABEL = {
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
 /* His bars, from 28 Dec: somewhere to eat needs 4.5 with 700 ratings, a sight
-   4.1 with 500, an activity 4.3 with 300. Hotels and anything else carry no
+   4.1 with 500, an activity above 4.2 with 150. Hotels and anything else carry no
    floor. The rows stay in the data; this decides only what is drawn, and no
    filter setting can drop below it. */
 const KIND_FLOOR = {
   eat: { rating: 4.5, reviews: 700 },
   sight: { rating: 4.1, reviews: 500 },
-  activity: { rating: 4.3, reviews: 300 }
+  activity: { rating: 4.2, reviews: 150, strictRating: true }
 };
 function meetsFloor(r) {
   const f = KIND_FLOOR[canonKind(r && r.kind)];
   if (!f) return true;
   const rating = Number(r && r.rating);
   const reviews = Number(r && r.review_count);
-  return Number.isFinite(rating) && Number.isFinite(reviews) &&
-    rating >= f.rating && reviews >= f.reviews;
+  if (!Number.isFinite(rating) || !Number.isFinite(reviews)) return false;
+  const clearsRating = f.strictRating ? rating > f.rating : rating >= f.rating;
+  return clearsRating && reviews >= f.reviews;
 }
 
 function passes(r) {
