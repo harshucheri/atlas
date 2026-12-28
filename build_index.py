@@ -120,6 +120,10 @@ def main():
             for kind in ('eat', 'sight', 'activity'):
                 e[kind] = counts.get(kind, 0)
             e['areas'] = len({a for a in (area_of(r) for r in rows or []) if a and plausible(a)})
+            # photo is the number of rows carrying a frame: a pushed photo_file or
+            # a remote imgs[0]. It used to be an ingest leftover that never moved.
+            e['photo'] = sum(1 for r in rows or []
+                             if (r.get('photo_file') or '') != '' or (r.get('imgs') or []))
 
     # write the shards
     for d in ('q', 'places', 'areas', 'attr'):
