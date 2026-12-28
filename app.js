@@ -4471,8 +4471,42 @@ function menuFor(row) {
   return null;
 }
 
+/* A dish name that survived the District OCR is not always a dish name. The
+   same check the repair agent uses, applied here so the page never prints it:
+   a name that starts lowercase (it began mid-word), starts with a digit or a
+   symbol, is under three characters, or carries a glyph run, is not a name.
+   Nothing is repaired here - the menu is either shown without those lines or,
+   where too much of it is unreadable, not shown at all. */
+function dishNameOk(name) {
+  const n = String(name || '').trim().replace(/[\s~/\\\-–—.,;:·|]+$/, '');
+  if (n.length < 3) return false;
+  if (!/^[A-Za-z0-9]/.test(n)) return false;
+  if (/^[a-z]/.test(n)) return false;
+  if (/^[0-9]/.test(n)) return false;
+  if (/^[A-Za-z]\s+[A-Z0-9]/.test(n)) return false;
+  if (/[§©®=<>\[\]{}|^`_]/.test(n)) return false;
+  if (/[^\w\s'&().,\-/]{2,}/.test(n)) return false;
+  return true;
+}
+
+/* How much of this menu is unreadable decides what to do with it: a fifth or
+   more of the names bad hides the whole menu, because a list that is one part
+   garbage cannot be read with confidence; fewer than that drops just the bad
+   lines. Under three clean dishes is not a menu either. */
+function menuGate(raw) {
+  const total = raw.length;
+  if (!total) return { show: false, keep: [] };
+  const keep = raw.filter(m => dishNameOk(m && m.item));
+  const bad = total - keep.length;
+  if (bad / total >= 0.2 || keep.length < 3) return { show: false, keep: [], bad, total };
+  return { show: true, keep, bad, total };
+}
+
 function menuBlock(row) {
-  const raw = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
+  const rawAll = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
+  const gate = menuGate(rawAll);
+  if (rawAll.length && !gate.show) return null;
+  const raw = gate.show ? gate.keep : rawAll;
   const link = (row.menu_link || '').trim();
   const src = String(row.menu_source || '').trim();
   const delivery = /swiggy|zomato|delivery|takeaway/i.test(src);
