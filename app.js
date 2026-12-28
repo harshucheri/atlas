@@ -1346,21 +1346,43 @@ const BAND_LABEL = {
 };
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
-/* His bars, from 28 Dec: somewhere to eat needs 4.5 with 700 ratings, a sight
-   4.1 with 500, an activity above 4.2 with 150. Hotels and anything else carry no
-   floor. The rows stay in the data; this decides only what is drawn, and no
-   filter setting can drop below it. */
+/* His bars, from 28 Dec. A sight needs 4.1 with 500 ratings, an activity more
+   than 4.2 with 150. Hotels and anything else carry no floor. The rows stay in
+   the data; this decides only what is drawn, and no filter setting can drop
+   below it.
+
+   Dining is a sliding line, in his words a "number line range": below 700
+   ratings nothing gets in; at 700 it needs 4.7; the requirement falls in a
+   straight line to 4.2 at 1,000 ratings; above 1,000 it stays at 4.2. So 850
+   ratings needs 4.45. The formula is written out in eatFloorRating below and
+   nothing rounds it. */
 const KIND_FLOOR = {
-  eat: { rating: 4.5, reviews: 700 },
+  eat: { sliding: true, reviewsMin: 700, ratingHigh: 4.7, ratingLow: 4.2, reviewsHigh: 1000 },
   sight: { rating: 4.1, reviews: 500 },
   activity: { rating: 4.2, reviews: 150, strictRating: true }
 };
+
+/* The dining line, exactly as he stated it:
+     reviews < 700                  -> no entry
+     700 <= reviews <= 1000         -> 4.7 - (reviews - 700) / 300 * 0.5
+     reviews > 1000                 -> 4.2
+   A rating exactly on the line clears it. */
+function eatFloorRating(reviews) {
+  const f = KIND_FLOOR.eat;
+  if (!(reviews >= f.reviewsMin)) return Infinity;
+  if (reviews >= f.reviewsHigh) return f.ratingLow;
+  return f.ratingHigh - (reviews - f.reviewsMin) / (f.reviewsHigh - f.reviewsMin) * (f.ratingHigh - f.ratingLow);
+}
 function meetsFloor(r) {
   const f = KIND_FLOOR[canonKind(r && r.kind)];
   if (!f) return true;
   const rating = Number(r && r.rating);
   const reviews = Number(r && r.review_count);
   if (!Number.isFinite(rating) || !Number.isFinite(reviews)) return false;
+  if (f.sliding) {
+    const need = eatFloorRating(reviews);
+    return Number.isFinite(need) && rating >= need;
+  }
   const clearsRating = f.strictRating ? rating > f.rating : rating >= f.rating;
   return clearsRating && reviews >= f.reviews;
 }
@@ -3600,9 +3622,13 @@ async function renderCity(slug, tab, area) {
     const total = all.filter(r => canonKind(r.kind) === kind).length;
     const kept = countOf(kind);
     if (!total || total === kept) return '';
-    const bar = f.strictRating
-      ? `above ${f.rating} with ${num(f.reviews)} ratings`
-      : `${f.rating} with ${num(f.reviews)} ratings`;
+    /* The dining line is a range, so it is said as one: the requirement at the
+       bottom of the range, sliding to the requirement at the top. */
+    const bar = f.sliding
+      ? `${f.ratingHigh} at ${num(f.reviewsMin)} ratings, sliding to ${f.ratingLow} at ${num(f.reviewsHigh)}`
+      : f.strictRating
+        ? `above ${f.rating} with ${num(f.reviews)} ratings`
+        : `${f.rating} with ${num(f.reviews)} ratings`;
     return `${num(kept)} of ${num(total)} clear ${bar}.`;
   };
   const floorNote = h('p', { class: 'floornote', style: 'margin:6px 0 0;font-size:12.5px;color:rgba(0,0,0,.55)' }, floorLine());
