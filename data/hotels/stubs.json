@@ -3,6 +3,16 @@
  "note": "Cities searched for hotels that produced no publishable row. Kept for the record only: none of these has an entry in index.json, so none gets a Hotels tab. The reason line is what stops the same search being run again next month.",
  "cities": [
   {
+   "city": "Banfora",
+   "state": "",
+   "country": "Burkina Faso",
+   "file": "banfora.json",
+   "rows": 0,
+   "places": 0,
+   "depth": "quick",
+   "reason": "Booking lists a single property in Banfora, with one review."
+  },
+  {
    "city": "Bangui",
    "state": "",
    "country": "Central African Republic",
@@ -153,6 +163,16 @@
    "reason": "Nothing in Francistown clears the bar for 15 January, by a tenth of a point. Diggers Inn has the volume at 535 reviews but scores 8.2; Cresta Marang Gardens is on 404 at 8.1."
   },
   {
+   "city": "Ghadames",
+   "state": "",
+   "country": "Libya",
+   "file": "ghadames.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Booking does not list Ghadames: the search returns no properties at all."
+  },
+  {
    "city": "Gjakova",
    "state": "",
    "country": "Kosovo",
@@ -173,6 +193,16 @@
    "reason": "Nothing in Grand-Bassam clears the bar for 15 January. Hotel La Madrague leads on 108 reviews at 8.1."
   },
   {
+   "city": "Jacmel",
+   "state": "",
+   "country": "Haiti",
+   "file": "jacmel.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Booking lists a single property in Jacmel, and it has two reviews, so there is nothing to judge."
+  },
+  {
    "city": "Kasane",
    "state": "",
    "country": "Botswana",
@@ -183,6 +213,16 @@
    "reason": "Nothing in Kasane clears the bar for 15 January. The only property past it, Elephant Trail at 8.7 on 767 reviews, is a backpackers hostel - its own gallery carries the Elephant Trail Backpackers logo - so it is cut."
   },
   {
+   "city": "Keren",
+   "state": "",
+   "country": "Eritrea",
+   "file": "keren.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Booking does not list Keren: the search returns no properties at all."
+  },
+  {
    "city": "Kisangani",
    "state": "",
    "country": "Democratic Republic of the Congo",
@@ -191,6 +231,16 @@
    "places": 1,
    "depth": "quick",
    "reason": "Booking does not list Kisangani: the search returns no properties at all."
+  },
+  {
+   "city": "Kribi",
+   "state": "",
+   "country": "Cameroon",
+   "file": "kribi.json",
+   "rows": 0,
+   "places": 2,
+   "depth": "quick",
+   "reason": "Nothing in Kribi clears the bar for 15 January. Les Gites de Kribi scores 8.8 but on 278 reviews; the next most-reviewed is SKY KENAKO Hotel on 134 at 7.8."
   },
   {
    "city": "Lubumbashi",
@@ -223,6 +273,16 @@
    "reason": "Nothing addressed in Manzini itself clears the bar for 15 January. Booking's Manzini search returns Matsapha, Ezulwini and Lobamba properties: the best is Summerfield Botanical Garden in Matsapha at 8.8 on 866 reviews, and the Ezulwini ones are already listed under Ezulwini."
   },
   {
+   "city": "Massawa",
+   "state": "",
+   "country": "Eritrea",
+   "file": "massawa.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Booking does not list Massawa: the search returns no properties at all."
+  },
+  {
    "city": "Milos",
    "state": "South Aegean",
    "country": "Greece",
@@ -232,6 +292,16 @@
    "reason": "No Milos property reaches the 500-review floor: the five read sit at 9.2-9.7 but the highest review count is 338 (Santa Maria Village Resort & Spa), then Milo Milo Suites 245, Portiani Suites 231, Solus Suites 194 and Milos Breeze 166."
   },
   {
+   "city": "Mir",
+   "state": "",
+   "country": "Belarus",
+   "file": "mir.json",
+   "rows": 0,
+   "places": 1,
+   "depth": "quick",
+   "reason": "Booking has no listing for Mir itself. The search falls through to unrelated US properties in Holland, Michigan, so there is nothing to list for the town."
+  },
+  {
    "city": "Moscow",
    "state": "Moscow",
    "country": "Russia",
@@ -239,6 +309,16 @@
    "rows": 0,
    "reason": "Booking.com returned 0 properties for Moscow on 15-16 Jan 2027 for this account, so there is nothing to pick from; not a score-bar result.",
    "source": "stub file 2026-12-26"
+  },
+  {
+   "city": "Moundou",
+   "state": "",
+   "country": "Chad",
+   "file": "moundou.json",
+   "rows": 0,
+   "places": 0,
+   "depth": "quick",
+   "reason": "Booking does not list Moundou: the search returns no properties at all."
   },
   {
    "city": "N'Djamena",
@@ -410,5 +490,5 @@
    "reason": "Nothing in Yamoussoukro clears the bar for 15 January. Booking lists eighteen properties and the most-reviewed, ONYX Hotel, is on 128 reviews at 6.0."
   }
  ],
- "count": 41
+ "count": 49
 }
