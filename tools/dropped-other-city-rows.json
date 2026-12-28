@@ -1,0 +1,31 @@
+{
+  "note": "Rows removed from a city file because the place sits in another city that has no file in the atlas yet. Re-file these into the named city if its file is ever built. Kept so a drop is not a loss.",
+  "rows": [
+    {
+      "name": "Chester Zoo",
+      "kind": "sight",
+      "category": "Zoo",
+      "belongs_in": "Chester",
+      "country": "United Kingdom",
+      "dropped_from": "manchester",
+      "dropped_on": "2026-12-28",
+      "reason": "Zoo in Chester, not Manchester; no chester.json in the atlas to re-file into.",
+      "link": "https://www.google.com/maps/search/?api=1&query=Chester+Zoo&query_place_id=ChIJ5y9LfJ3dekgRJ-MkcFu1WBQ",
+      "place_id": "ChIJ5y9LfJ3dekgRJ-MkcFu1WBQ",
+      "source_commit": "6ce797ef"
+    },
+    {
+      "name": "Lancashire Canal Cruises",
+      "kind": "activity",
+      "category": "Canal cruise",
+      "belongs_in": "Ormskirk",
+      "country": "United Kingdom",
+      "dropped_from": "manchester",
+      "dropped_on": "2026-12-28",
+      "reason": "Canal cruises run from Ormskirk, not Manchester; no ormskirk.json in the atlas to re-file into.",
+      "link": "https://www.google.com/maps/search/?api=1&query=Lancashire+Canal+Cruises&query_place_id=ChIJ_0wXMcYWe0gR_pe_nt3A2oo",
+      "place_id": "ChIJ_0wXMcYWe0gR_pe_nt3A2oo",
+      "source_commit": "6ce797ef"
+    }
+  ]
+}
