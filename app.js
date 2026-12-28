@@ -1322,10 +1322,18 @@ const BAND_LABEL = {
 };
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
-/* His floor, from 28 Dec: nothing with fewer than 700 ratings is drawn
-   anywhere in the app. The rows stay in the data, untouched; this decides
-   only what is shown, and no filter setting can drop below it. */
-const MIN_REVIEWS = 700;
+/* His dining bar, from 28 Dec: a place to eat is shown only at 4.7 or above
+   AND 700 or more ratings. Sights and activities are untouched. The rows
+   stay in the data; this decides only what is drawn, and no filter setting
+   can drop below it. */
+const DINING_MIN_RATING = 4.7;
+const DINING_MIN_REVIEWS = 700;
+function meetsDiningFloor(r) {
+  const rating = Number(r && r.rating);
+  const reviews = Number(r && r.review_count);
+  return Number.isFinite(rating) && Number.isFinite(reviews) &&
+    rating >= DINING_MIN_RATING && reviews >= DINING_MIN_REVIEWS;
+}
 
 function passes(r) {
   const f = state.filters;
@@ -1340,7 +1348,8 @@ function passes(r) {
      worth of nothing, and every city was short by its unrated rows. It is
      listed now and ranked under the rated ones; the card leaves the rating line
      off instead of the row leaving the page. */
-  if ((r.review_count || 0) < Math.max(MIN_REVIEWS, f.minReviews)) return false;
+  if (canonKind(r.kind) === 'eat' && !meetsDiningFloor(r)) return false;
+  if ((r.review_count || 0) < f.minReviews) return false;
   if (f.cats.size && !f.cats.has(catLabelFor(r))) return false;
   if (!dietMatches(r)) return false;
   if (f.priceBand !== 'any' && priceBand(r) !== f.priceBand) return false;
@@ -2000,7 +2009,8 @@ async function dailyPick() {
       const r = rows[i];
       if (!(r.img || '').trim()) continue;
       if (canonKind(r.kind) === 'hotel') continue;
-      if (r.rating == null || (r.review_count || 0) < MIN_REVIEWS) continue;
+      if (r.rating == null || (r.review_count || 0) < 40) continue;
+      if (canonKind(r.kind) === 'eat' && !meetsDiningFloor(r)) continue;
       const line = usefulDesc(r);
       if (!line || line.length < 40) continue;
       ok.push({ row: r, i, line });
@@ -3066,7 +3076,7 @@ function paintResults(q) {
   const words = foldWords(q);
   const rows = attr ? (state.search.attrRows || []) : state.search.rows;
   for (const row of rows) {
-    if ((Number(row.reviews) || 0) < MIN_REVIEWS) continue;
+    if (canonKind(row.kind) === 'eat' && !meetsDiningFloor({ rating: row.rating, review_count: row.reviews })) continue;
     const cityName = row.cityName;
     if (!attr && words.length && !wordsScore(foldWords(row.name + ' ' + row.area + ' ' + cityName), words)) continue;
     if (row.id == null) continue;
@@ -3369,8 +3379,8 @@ async function renderCity(slug, tab, area) {
   /* Every row in the file is drawable, so the tab's number is the file's
      number. */
   /* A tab's number follows the same floor as the list under it, so the count
-     never promises rows the page will not draw. */
-  const drawable = r => (Number(r && r.review_count) || 0) >= MIN_REVIEWS;
+     never promises rows the page will not draw. Only dining has a floor. */
+  const drawable = r => canonKind(r.kind) !== 'eat' || meetsDiningFloor(r);
   const countOf = kind => all.filter(r => canonKind(r.kind) === kind && drawable(r)).length;
   let kind = tabToKind(tab);
   if (!kinds.includes(kind) || !countOf(kind)) {
@@ -3680,7 +3690,9 @@ async function renderCity(slug, tab, area) {
       rail.innerHTML = ''; rail.hidden = true;
       list.append(h('div', { class: 'empty' },
         h('h2', null, `No ${label} here yet`),
-        h('p', null, `Nothing in ${entry.city} has ${num(MIN_REVIEWS)} or more ratings yet, and nothing below that is shown.`)));
+        h('p', null, canonKind(kind) === 'eat'
+          ? `No place to eat in ${entry.city} reaches ${DINING_MIN_RATING} with ${num(DINING_MIN_REVIEWS)} ratings yet, and nothing below that is shown.`
+          : `Nothing in ${entry.city} has cleared the bar for ${label} yet.`)));
       return;
     }
     if (!shown.length) {
@@ -4983,7 +4995,7 @@ function renderSaved() {
   view.classList.add('is-entering');
 
   const items = Object.values(state.saved)
-    .filter(it => (Number(it.review_count) || 0) >= MIN_REVIEWS)
+    .filter(it => canonKind(it.kind) !== 'eat' || meetsDiningFloor(it))
     .sort((a, b) => (b.at || 0) - (a.at || 0));
   view.append(h('div', { class: 'pagehead' },
     h('a', { class: 'backbtn', href: '#/', style: 'margin-left:0' }, icon('back'), 'Cities'),
