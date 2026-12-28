@@ -1273,8 +1273,24 @@ function hasNonVeg(r) {
   if (v !== null) return v;
   return typeof r.nonveg_dishes === 'number' ? r.nonveg_dishes > 0 : null;
 }
+/* His three marks, read from the menu itself: veg, egg, non-veg. Unknown dishes
+   say nothing either way. A row with no menu has no marks and is kept, so a
+   city nobody has read yet behaves as it always did. */
+function menuMarks(r) {
+  const m = Array.isArray(r && r.menu) ? r.menu : null;
+  if (!m || !m.length) return null;
+  let veg = false, egg = false, nonveg = false;
+  for (const d of m) {
+    const v = String((d && d.veg) || '').toLowerCase();
+    if (v === 'veg') veg = true;
+    else if (v === 'egg') egg = true;
+    else if (v === 'non-veg' || v === 'nonveg') nonveg = true;
+  }
+  if (!veg && !egg && !nonveg) return null;
+  return { veg, egg, nonveg };
+}
 function dietDataPresent(rows) {
-  return rows.some(r => hasVeg(r) !== null || hasNonVeg(r) !== null);
+  return rows.some(r => menuMarks(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
 }
 
 /* Veg keeps a place when its menu has a veg dish, and keeps every place whose
@@ -1284,14 +1300,24 @@ function dietDataPresent(rows) {
    still answers, so a city that has not been patched behaves as it did. */
 function dietKeep(r, diet, dataPresent) {
   if (diet === 'all') return true;
+  const marks = menuMarks(r);
+  if (marks) {
+    /* Veg shows veg. Veg + egg shows both, which is what he eats. Non-veg
+       shows everything, so it keeps every row. */
+    if (diet === 'veg') return marks.veg;
+    if (diet === 'egg') return marks.veg || marks.egg;
+    return true;
+  }
   if (dataPresent) {
     if (diet === 'veg') return hasVeg(r) !== false;
+    if (diet === 'egg') return hasVeg(r) !== false;
     if (diet === 'nonveg') return hasNonVeg(r) !== false;
     return true;
   }
   const c = vegClass(r);
   if (!c) return true;
   if (diet === 'veg') return c !== 'nonveg';
+  if (diet === 'egg') return c !== 'nonveg';
   if (diet === 'nonveg') return c !== 'veg';
   return true;
 }
@@ -1409,7 +1435,7 @@ function anyFilter() { return activeFilterCount() > 0; }
 function readDiet() {
   try {
     const v = localStorage.getItem('atlas.diet');
-    if (v === 'veg' || v === 'nonveg' || v === 'all') return v;
+    if (v === 'veg' || v === 'egg' || v === 'nonveg' || v === 'all') return v;
     return localStorage.getItem('gp.vegonly') === '1' ? 'veg' : 'all';
   } catch (e) { return 'all'; }
 }
@@ -3649,9 +3675,12 @@ async function renderCity(slug, tab, area) {
 
     const vegRows = tabRows.filter(r => vegClass(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
     if (vegRows.length) {
-      toggles.append(tog('Veg', f.diet === 'veg', () => {
-        f.diet = f.diet === 'veg' ? 'all' : 'veg';
+      /* One chip, three states, in the order he eats: veg, then veg with egg,
+         then everything. It reads as the same control at each step. */
+      toggles.append(tog(f.diet === 'veg' ? 'Veg' : f.diet === 'egg' ? 'Veg + egg' : 'All diets', f.diet !== 'all', () => {
+        f.diet = f.diet === 'all' ? 'veg' : f.diet === 'veg' ? 'egg' : 'all';
         writeDiet(f.diet);
+        paint();
       }));
     }
     const secs = tabRows.map(r => (r.menu ? menuSections(r) : String(r.serves || '')));
