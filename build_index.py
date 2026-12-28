@@ -68,7 +68,14 @@ def shard_keys(name):
     letters run together, so it is findable instead of vanishing. The app's
     shardKey does exactly the same, and the two must not drift.
     """
-    words = [w for w in re.findall(r'[a-z0-9]+', str(name or '').lower()) if w not in STOP]
+    # The fold has to be the app's fold, or the two disagree on accented names:
+    # "DEPOR MUSEO" filed under "por" while the app asks for "dep", which made
+    # every accented name unfindable. Diacritics come off first, then anything
+    # that is not a letter or digit becomes a space.
+    folded = unicodedata.normalize('NFD', str(name or ''))
+    folded = ''.join(c for c in folded if not unicodedata.combining(c))
+    folded = re.sub(r'[^a-z0-9\s]+', ' ', folded.lower())
+    words = [w for w in folded.split() if w not in STOP]
     keys = []
     for w in words:
         if len(w) >= 3:
@@ -76,7 +83,7 @@ def shard_keys(name):
             if k not in keys:
                 keys.append(k)
     if not keys:
-        joined = ''.join(re.findall(r'[a-z0-9]+', str(name or '').lower()))
+        joined = ''.join(folded.split())
         if joined:
             keys.append(joined[:3])
     return keys
