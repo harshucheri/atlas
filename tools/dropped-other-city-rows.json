@@ -587,6 +587,30 @@
    "reason": "Address is N12 Avenue Mohamed V, Midelt 54350, about 200 km north of Merzouga, and its place id resolves to Midelt. No midelt city file exists, so the row stays in merzouga.json with no photo: its gallery frame is a Midelt shopfront and would be a shopfront from 200 km away on a desert town's page.",
    "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Merzouga&query_place_id=ChIJHzLff3G_mA0RqA9mTsKZmB0",
    "place_id": "ChIJHzLff3G_mA0RqA9mTsKZmB0"
+  },
+  {
+   "name": "Pendjari National Park",
+   "kind": "sight",
+   "category": "Park",
+   "belongs_in": "northern Benin",
+   "country": "Benin",
+   "kept_blank_in": "ouidah",
+   "recorded_on": "2026-12-29",
+   "reason": "In northern Benin, 700 km from Ouidah. Niamey and Ouagadougou are nearer in kilometres but in other countries, and a Benin park is not owned by a Nigerien or Burkinabe city file, so the row stays in ouidah.json with a distance note. A candidate for a northern Benin file if one is ever built.",
+   "link": "https://www.google.com/maps/search/?api=1&query=Pendjari+National+Park&query_place_id=ChIJ5SnxP8oM0xERcUCsdkE5R_8",
+   "place_id": "ChIJ5SnxP8oM0xERcUCsdkE5R_8"
+  },
+  {
+   "name": "W National Park",
+   "kind": "sight",
+   "category": "Park",
+   "belongs_in": "northern Benin",
+   "country": "Benin",
+   "kept_blank_in": "ouidah",
+   "recorded_on": "2026-12-29",
+   "reason": "In northern Benin, 800 km from Ouidah. Niamey and Ouagadougou are nearer in kilometres but in other countries, and a Benin park is not owned by a Nigerien or Burkinabe city file, so the row stays in ouidah.json with a distance note. A candidate for a northern Benin file if one is ever built.",
+   "link": "https://www.google.com/maps/search/?api=1&query=W+National+Park&query_place_id=ChIJVY02n7c40xERYRuIEcBrd3s",
+   "place_id": "ChIJVY02n7c40xERYRuIEcBrd3s"
   }
  ],
  "rule": "A misfiled row that has nowhere better to go gets a distance note and stays in the file it is in. A misfiled row that has a real city file to move to gets moved. This list is the record of which is which, not a delete queue.",
