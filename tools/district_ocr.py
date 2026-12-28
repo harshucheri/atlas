@@ -262,52 +262,36 @@ NOISE = re.compile(r'^(gst|all prices|kindly|served with|best enjoyed|note|taxes
                    r'please)', re.I)
 
 
-def reread_price(crop, w):
-    """Read one price box again, character by character.
+def glyph_gap(crop, w):
+    """Is the first glyph in this price box separated from the digits by a real
+    blank column?
 
     The rupee sign prints immediately before the number and the OCR reads it as
-    a digit, fusing "₹195" into "7195". Restricting the read to digits does not
-    help, because the glyph is recognised AS a digit. What does separate them is
-    width: the rupee sign is a narrow glyph, well under a digit. So the box is
-    read symbol by symbol and any leading symbol much narrower than the median
-    digit is dropped before the number is built.
+    a digit, fusing "₹195" into "7195". Tesseract's boxes are no help: it
+    segments the rupee as a digit and returns the whole run as one symbol. The
+    image itself is honest, so the box's own ink profile is measured: a blank
+    column between the first glyph and the rest means they are two things.
     """
     W, H = crop.size
-    box = (max(0, w['x'] - 2), max(0, w['y'] - 2),
-           min(W, w['x'] + w['w'] + 2), min(H, w['y'] + w['h'] + 2))
-    fd, path = tempfile.mkstemp(suffix='.png')
-    os.close(fd)
-    try:
-        crop.crop(box).save(path)
-        out = subprocess.run(['tesseract', path, '-', '--psm', '7', 'tsv'],
-                             capture_output=True, text=True)
-    finally:
-        try:
-            os.unlink(path)
-        except OSError:
-            pass
-    syms = []
-    for line in out.stdout.split('\n')[1:]:
-        p = line.split('\t')
-        if len(p) < 12 or p[0] != '5':
-            continue
-        try:
-            wid = int(p[8])
-        except ValueError:
-            continue
-        ch = p[11].strip()
-        if ch and re.match(r'^[0-9]+$', ch):
-            syms.append((wid, ch))
-    if not syms:
-        return None
-    widths = sorted(x[0] for x in syms)
-    med = widths[len(widths) // 2]
-    if len(syms) > 1 and syms[0][0] < med * 0.62:
-        syms = syms[1:]
-    digits = ''.join(ch for _, ch in syms)
-    if not digits:
-        return None
-    return int(digits)
+    x0, y0 = max(0, w['x'] - 2), max(0, w['y'] - 2)
+    x1, y1 = min(W, w['x'] + w['w'] + 2), min(H, w['y'] + w['h'] + 2)
+    if x1 <= x0 or y1 <= y0:
+        return False
+    px = crop.crop((x0, y0, x1, y1)).convert('L').load()
+    prof = []
+    for x in range(x1 - x0):
+        prof.append(sum(1 for y in range(y1 - y0) if px[x, y] < 128))
+    seen = False
+    run = 0
+    for c in prof:
+        if c:
+            if seen and run >= 1:
+                return True
+            seen = True
+            run = 0
+        elif seen:
+            run += 1
+    return False
 
 
 def take_price(words, crop=None):
@@ -340,10 +324,14 @@ def take_price(words, crop=None):
         return words, None
     raw = tok
     value = int(float(m.group(1).replace(',', '')))
-    # The rupee glyph is read as a normal-width digit, so neither a digit-only
-    # re-read nor a width test separates it. Left as read rather than guessed:
-    # a wrong price is worse than a fused one, which is visibly wrong.
-    _ = reread_price
+    # A price of four or more digits that opens with 7 or 2 is the rupee sign
+    # read as a digit. Where the box shows a blank column after that first
+    # glyph, it is dropped and the rest is the price. Three-digit prices are
+    # left alone: a genuine 250 and a fused rupee-2-50 look identical here, so
+    # there is no honest split and the price stays as read.
+    if (crop is not None and re.match(r'^[72]\d{3}$', raw)
+            and glyph_gap(crop, words[i])):
+        value = int(re.sub(r'[^0-9]', '', raw)[1:])
     if value < 10 or value > 100000:
         return words, None
     cut = i

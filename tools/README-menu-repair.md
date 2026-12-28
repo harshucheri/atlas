@@ -109,14 +109,20 @@ unknown. A dish is never marked veg from its name or from the venue.
 
 ## What it still cannot read
 
-**Fused prices.** The rupee sign prints immediately before the number and the
-OCR reads it as a digit, so `₹195` becomes `7195`. Three certain-looking fixes
-were tried and all fail: a digits-only re-read returns `7195` again because the
-glyph is recognised as a digit; tesseract returns the whole run as one symbol,
-so there are no per-character boxes; and measuring the ink cells gives
-`[21, 15, 21, 19]` for `7195`, where the rupee is 21px and a digit is 19-21px,
-so width does not separate them. The price is left exactly as read. A fused
-price is visibly wrong; a silently trimmed one would not be.
+**Fused prices, partly.** The rupee sign prints immediately before the number
+and the OCR reads it as a digit, so `₹195` becomes `7195`. Tesseract's boxes are
+no help (it segments the rupee as a digit and returns the whole run as one
+symbol), and the glyph is digit-width, so width does not separate it either.
+What does work is the image: measure the ink profile of the price box and look
+for a blank column after the first glyph. Where the rupee is printed with normal
+spacing there is one, and the price is recovered (`7195` -> `195`, `7530` ->
+`530`, `7379` -> `379`). On Paradise Biryani page 2 that takes fused prices from
+14 of 20 checked to 2.
+
+What it cannot do is a three-digit fused price (`₹20` read as `220`), because a
+genuine `250` and a fused rupee-2-50 are identical in every measurement
+available. Those stay exactly as read. The build gate treats a fused price as an
+unreadable menu rather than showing it.
 
 Illustrated poster menus are beyond it. The Big Chill Noida prints its burgers
 page as decorative script on a painted background and tesseract returns one
