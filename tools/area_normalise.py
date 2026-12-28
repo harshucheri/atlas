@@ -27,7 +27,15 @@ GENERIC = re.compile(
     r'united kingdom|england|france|spain|italy|portugal|germany|netherlands|'
     r'belgium|austria|greece|japan|china|thailand|indonesia|uae|united arab emirates)$',
     re.I)
-SUBUNIT = re.compile(r'^(?:block|sector|phase|plot|shop|unit|floor)\b', re.I)
+SUBUNIT = re.compile(r'^(?:block|phase|plot|shop|unit|floor)\b', re.I)
+# A sub-block is a place inside a locality, not a locality: a circle, a block, a
+# building, a mall. Those come off the front; everything else is kept, because
+# "Basant Lok, Vasant Vihar" is Basant Lok and "Hudson Lane, GTB Nagar" is
+# Hudson Lane - the first locality named, not the last.
+SUBBLOCK = re.compile(
+    r'^(?:(?:middle|inner|outer)\s+circle|block\s+[a-z0-9]+|[a-z0-9]\s*block|'
+    r'.*\b(?:building|house|tower|mall|complex|plaza|arcade|centre|center|'
+    r'market|showroom)\b.*)$', re.I)
 
 
 def normalise(label, city='', state='', country=''):
@@ -44,7 +52,14 @@ def normalise(label, city='', state='', country=''):
             parts.pop()
             continue
         break
-    return parts[-1] if parts else s
+    while len(parts) > 1 and SUBBLOCK.match(parts[0]):
+        parts.pop(0)
+    if not parts:
+        return s
+    first = parts[0]
+    if first.lower() in drop or GENERIC.match(first):
+        return parts[-1]
+    return first
 
 
 if __name__ == '__main__':
