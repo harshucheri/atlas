@@ -571,5 +571,6 @@
       "moved_on": "2026-12-29",
       "reason": "Row was filed in Lalibela, Ethiopia, but its address is Vienna, Austria. A city file exists for its real city, so it moved rather than staying blank."
     }
-  ]
+  ],
+  "duplicate_check_rule": "Before deleting a row as a duplicate, check the target file at the commit BEFORE the move. A check run after the move finds the row you just put there and calls it the original - that is how two real restaurants in Perth and Vienna were nearly deleted from Lalibela on 29 Dec. A real duplicate has both place ids visible in both files at the same commit."
 }
