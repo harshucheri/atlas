@@ -5,7 +5,8 @@
 "price": 325,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "QO 499 499",
@@ -13,7 +14,8 @@
 "price": 499,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Le 325 345",
@@ -21,7 +23,8 @@
 "price": 345,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Almond Milk",
@@ -29,111 +32,125 @@
 "price": 95,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Walter Jr's Breakfast 825 Mike’s Diner Breakfast",
 "dish": "Walter Jr's Breakfast 825 Mike’s Diner Breakfast",
 "price": 725,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Ehrmantraut Cheese Melt 475 Walter Jr’s Breakfast",
 "dish": "Ehrmantraut Cheese Melt 475 Walter Jr’s Breakfast",
 "price": 825,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tiramisu French Toast 475 Avocado Toast",
 "dish": "Tiramisu French Toast 475 Avocado Toast",
 "price": 575,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Dharamshala Paneer Chilli",
 "dish": "Dharamshala Paneer Chilli",
 "price": 475,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Vegetable Momos Tiramisu French Toast",
 "dish": "Vegetable Momos Tiramisu French Toast",
 "price": 475,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Truffle Enoki Burrata Toast",
 "dish": "Truffle Enoki Burrata Toast",
 "price": 475,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Marie's +i Chilli = Garlic = Noodles",
 "dish": "Marie's +i Chilli = Garlic = Noodles",
 "price": 475,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Veg Chinese Sizzler 895 Belgian Chocolate Pancake",
 "dish": "Veg Chinese Sizzler 895 Belgian Chocolate Pancake",
 "price": 525,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Nutella Chocochip Pancake",
 "dish": "Nutella Chocochip Pancake",
 "price": 545,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Paneer Butter Masala Platter",
 "dish": "Paneer Butter Masala Platter",
 "price": 825,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Burrito ; Bowl (veg/non-veg)",
 "dish": "Burrito ; Bowl (veg/non-veg)",
 "price": 625,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Thai Curry with Rice (green/ red)",
 "dish": "Thai Curry with Rice (green/ red)",
 "price": 695,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "The Roof Margherita",
 "dish": "The Roof Margherita",
 "price": 725,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Grilled Fish Plate",
@@ -141,55 +158,62 @@
 "price": 825,
 "currency": "INR",
 "veg": "non-veg",
-"sec": "Food"
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Burrata Pizza",
 "dish": "Burrata Pizza",
 "price": 875,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Los Pollos Burger",
 "dish": "Los Pollos Burger",
 "price": 675,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cream of Mushroom",
 "dish": "Cream of Mushroom",
 "price": 325,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Hakka Noodles (veg/chicken) 475/575 Hot & Sour (veg/chicken)",
 "dish": "Hakka Noodles (veg/chicken) 475/575 Hot & Sour (veg/chicken)",
 "price": 35,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Hector’s Fried Rice (veg/chicken) 475/575 Manchow (ved/chicken)_di",
 "dish": "Hector’s Fried Rice (veg/chicken) 475/575 Manchow (ved/chicken)_di",
 "price": 325,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pan Fried Noodles (veg/chicken) 595/645 Khao",
 "dish": "Pan Fried Noodles (veg/chicken) 595/645 Khao",
 "price": 305,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Dan Dan Noodles",
@@ -197,23 +221,26 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chilli Paneer Bowl B2o a Eee aRra aC hae",
 "dish": "Chilli Paneer Bowl B2o a Eee aRra aC hae",
 "price": 219,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chilli Chicken Bowl",
 "dish": "Chilli Chicken Bowl",
 "price": 575,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Dahi Kebab",
@@ -221,15 +248,17 @@
 "price": 575,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Suske ° ie Tandoori Chicken",
 "dish": "Suske ° ie Tandoori Chicken",
 "price": 575,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Asparagus Paragu Tempura pura",
@@ -237,7 +266,8 @@
 "price": 445,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chicken t Tikka ; (la/-mirch/malai)",
@@ -245,23 +275,26 @@
 "price": 625,
 "currency": "INR",
 "veg": "non-veg",
-"sec": "Food"
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Fish Tikka (lal-mirch/malai)",
 "dish": "Fish Tikka (lal-mirch/malai)",
 "price": 695,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Truffle Mushroom Roll",
 "dish": "Truffle Mushroom Roll",
 "price": 445,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Tandoori Broccoli",
@@ -269,7 +302,8 @@
 "price": 575,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Spicy Avocado Cheese",
@@ -277,103 +311,116 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Dynamite Shrimp Roll",
 "dish": "Dynamite Shrimp Roll",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken Katsu",
 "dish": "Chicken Katsu",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Teriyaki Chicken Avocado",
 "dish": "Teriyaki Chicken Avocado",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Veg Sushi Platter",
 "dish": "Veg Sushi Platter",
 "price": 195,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Non Veg Sushi Platter",
 "dish": "Non Veg Sushi Platter",
 "price": 1295,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Kale Caeser Salad 445 Shashlik (cottage cheese/ chicken)",
 "dish": "Kale Caeser Salad 445 Shashlik (cottage cheese/ chicken)",
 "price": 845,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Mushroom/ bordelaise sauce",
 "dish": "Mushroom/ bordelaise sauce",
 "price": 510,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Veg 9 Chinese Sizzler",
 "dish": "Veg 9 Chinese Sizzler",
 "price": 895,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Crispy Corn Salad",
 "dish": "Crispy Corn Salad",
 "price": 525,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Citrus Burrata Salad __ 725 Tandoori Veg Platter",
 "dish": "Citrus Burrata Salad __ 725 Tandoori Veg Platter",
 "price": 1325,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Quinoa Salad 525 Tandoori Non Veg Platter",
 "dish": "Quinoa Salad 525 Tandoori Non Veg Platter",
 "price": 1525,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Hummus Pita & Falafel",
 "dish": "Hummus Pita & Falafel",
 "price": 595,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Goat Cheese Mousse Salad",
@@ -381,7 +428,8 @@
 "price": 525,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cheeses and fillings",
@@ -389,23 +437,26 @@
 "price": 645,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Falafel Tahini Wra",
 "dish": "Falafel Tahini Wra",
 "price": 595,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Plain Salted French Fries",
 "dish": "Plain Salted French Fries",
 "price": 425,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Arancini Balls",
@@ -413,7 +464,8 @@
 "price": 545,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Jalapeno Cheese Cigar Rolls",
@@ -421,7 +473,8 @@
 "price": 495,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Truffle Ricotta Cheese with",
@@ -429,7 +482,8 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Avocado Puchka",
@@ -437,7 +491,8 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Rigatoni AllaVodka",
@@ -445,15 +500,17 @@
 "price": 595,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Truffle Mushroom",
 "dish": "Truffle Mushroom",
 "price": 825,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Farfalle al Pesto",
@@ -461,7 +518,8 @@
 "price": 595,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Piccante 795 Chili oil er & Burrata Rigatoni",
@@ -469,7 +527,8 @@
 "price": 675,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Trifecta 775 Aglio 5 e olio",
@@ -477,7 +536,8 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Baked Lasagne",
@@ -485,15 +545,17 @@
 "price": 675,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Loaded mozzarella, Chicken chicken Pizza al & tikka 875 Spaghetti ae limone",
 "dish": "Loaded mozzarella, Chicken chicken Pizza al & tikka 875 Spaghetti ae limone",
 "price": 675,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Stroganoff",
@@ -501,7 +563,8 @@
 "price": 675,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Gnocchi with Creamy Pesto",
@@ -509,7 +572,8 @@
 "price": 675,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cheese Garlic Breadsticks",
@@ -517,23 +581,26 @@
 "price": 475,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fresh Dough Garlic Bread",
 "dish": "Fresh Dough Garlic Bread",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Old School Chilli Potato",
 "dish": "Old School Chilli Potato",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Diablo Sandwich",
@@ -541,7 +608,8 @@
 "price": 545,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Spring Roll",
@@ -549,7 +617,8 @@
 "price": 525,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Peri Peri Tikka Sandwich",
@@ -557,23 +626,26 @@
 "price": 575,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Dragon Chilli Paneer",
 "dish": "Dragon Chilli Paneer",
 "price": 545,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chilli Chicken",
 "dish": "Chilli Chicken",
 "price": 625,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Palla di Burrata Sandwich",
@@ -581,31 +653,35 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Mix Veg Butter Garlic Momos",
 "dish": "Mix Veg Butter Garlic Momos",
 "price": 425,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken I Black",
 "dish": "Chicken I Black",
 "price": 625,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Spicy picy Peri Peri Chicken Momos",
 "dish": "Spicy picy Peri Peri Chicken Momos",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Nyc Cheese Burger",
@@ -613,7 +689,8 @@
 "price": 575,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Heisen-Burger",
@@ -621,15 +698,17 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Jhol Momo (veg/chicken)",
 "dish": "Jhol Momo (veg/chicken)",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Cream Cheese Chili Dimsum",
@@ -637,47 +716,53 @@
 "price": 425,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Truffle Mushroom Spinach Dimsum",
 "dish": "Truffle Mushroom Spinach Dimsum",
 "price": 425,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken Chili Oil Dimsum",
 "dish": "Chicken Chili Oil Dimsum",
 "price": 525,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Yellow Dal Tadka 575 served with biryani rice, two baby laccha/ naan, salad & papad",
 "dish": "Yellow Dal Tadka 575 served with biryani rice, two baby laccha/ naan, salad & papad",
 "price": 795,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Dum Aaloo 645 Fish Curry",
 "dish": "Dum Aaloo 645 Fish Curry",
 "price": 895,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Kadhai Paneer",
 "dish": "Kadhai Paneer",
 "price": 645,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Rice . (plain/jeera/lemon)",
@@ -685,15 +770,17 @@
 "price": 375,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Amritsari Chole",
 "dish": "Amritsari Chole",
 "price": 595,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Classic punjabi delicacy curry made with soaked",
@@ -701,62 +788,70 @@
 "price": 195,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Kadhai Mushroom",
 "dish": "Kadhai Mushroom",
 "price": 625,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Laccha Paratha",
 "dish": "Laccha Paratha",
 "price": 135,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Stuffed Soya Masala 645 Garlic Basil Naan",
 "dish": "Stuffed Soya Masala 645 Garlic Basil Naan",
 "price": 155,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken Tikka Masala",
 "dish": "Chicken Tikka Masala",
 "price": 95,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Keema Chicken",
 "dish": "Keema Chicken",
 "price": 695,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Kadhai Chicken",
 "dish": "Kadhai Chicken",
 "price": 695,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Fish Curry",
 "dish": "Fish Curry",
 "price": 695,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 }
 ]

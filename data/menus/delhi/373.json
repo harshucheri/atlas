@@ -5,7 +5,8 @@
 "price": 1650,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Charcuterie",
@@ -13,7 +14,8 @@
 "price": 1750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Sun-dried Tomatoes & Orange",
@@ -21,7 +23,8 @@
 "price": 1650,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Shrimps & Chilies",
@@ -29,7 +32,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chermoula & Florets",
@@ -37,31 +41,35 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chermoula & Chicken",
 "dish": "Chermoula & Chicken",
 "price": 1750,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Vegetarian",
 "dish": "Vegetarian",
 "price": 850,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Non Vegetarian",
 "dish": "Non Vegetarian",
 "price": 3050,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pesto & Zarai",
@@ -69,7 +77,8 @@
 "price": 1650,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Prosciutto & Zarai",
@@ -77,7 +86,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fresh Truffle & Zarai",
@@ -85,7 +95,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Margherita",
@@ -93,23 +104,26 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "With Tailor Made Vegetarian Toppings",
 "dish": "With Tailor Made Vegetarian Toppings",
 "price": 50,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "With Tailor Made Non-vegetarian Toppings",
 "dish": "With Tailor Made Non-vegetarian Toppings",
 "price": 150,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Levantine Avocado Toast",
@@ -117,7 +131,8 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "French Onion Tartine",
@@ -125,7 +140,8 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Panuozzo Melanzanne",
@@ -133,7 +149,8 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Yam Gyros",
@@ -141,7 +158,8 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tblt Toast 60",
@@ -149,15 +167,17 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Ham & Cheese Tartine",
 "dish": "Ham & Cheese Tartine",
 "price": 1250,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Goat Meatball Panuozzo",
@@ -165,15 +185,17 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Duck Gyros",
 "dish": "Duck Gyros",
 "price": 1250,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "White PEA& Pesto",
@@ -181,15 +203,17 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Skillet Bread & Salsa",
 "dish": "Skillet Bread & Salsa",
 "price": 850,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Beetroot & Sea Buckthorn",
@@ -197,7 +221,8 @@
 "price": 1350,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Mahua Creme Caramel",
@@ -205,7 +230,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Slow-baked cararrel pudding",
@@ -213,7 +239,8 @@
 "price": 250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Basque Cheesecake",
@@ -221,7 +248,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Soft-centered burnt cheesecake baked with pine nut cake",
@@ -229,7 +257,8 @@
 "price": 220,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Baklava 860",
@@ -237,7 +266,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Phyllo pastry, layered with pistachio mousse and pistachio praline",
@@ -245,7 +275,8 @@
 "price": 225,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Pina Colada % PO",
@@ -253,7 +284,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Ganache of coco and cacao",
@@ -261,7 +293,8 @@
 "price": 195,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Souffle 50",
@@ -269,7 +302,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Hot cloud cake with single-origin chocolate from West Godavari",
@@ -277,7 +311,8 @@
 "price": 220,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tortino € 60",
@@ -285,7 +320,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "An Italian pudding made with single-origin chocolate from Idduki",
@@ -293,7 +329,8 @@
 "price": 220,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "AN Italian Picnic",
@@ -301,7 +338,8 @@
 "price": 1250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chikkamagaluru coffee tiramisu",
@@ -309,7 +347,8 @@
 "price": 320,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Almond Cake",
@@ -317,7 +356,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Custard créme",
@@ -325,7 +365,8 @@
 "price": 1000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Lemon Meringue Cake",
@@ -333,7 +374,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Burnt meringue",
@@ -341,7 +383,8 @@
 "price": 1000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cheesecake",
@@ -349,7 +392,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Baked vanilla cheesecake with fresh seasonal berries and honey comb",
@@ -357,7 +401,8 @@
 "price": 1000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Red Velvet 50",
@@ -365,7 +410,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fluffy red velvet cake layered with wild berry cream cheese frosting",
@@ -373,7 +419,8 @@
 "price": 1000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Dark Chocolate",
@@ -381,7 +428,8 @@
 "price": 3000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Mousse and glaze",
@@ -389,7 +437,8 @@
 "price": 1000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tomatoes IN Fenugreek",
@@ -397,7 +446,8 @@
 "price": 1350,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Beetroot IN Seabuckthorn",
@@ -405,7 +455,8 @@
 "price": 1350,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Almonds & Apricots",
@@ -413,7 +464,8 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Morels & Mountain Gruyere",
@@ -421,15 +473,17 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chicken Liver & Guntur Chillies",
 "dish": "Chicken Liver & Guntur Chillies",
 "price": 1650,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Bone Marrow & Yellow Chillies",
@@ -437,7 +491,8 @@
 "price": 1650,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Mahua & Pumpkin",
@@ -445,7 +500,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Nduja & Pici O68",
@@ -453,7 +509,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Nappa Cabbage & Red",
@@ -461,7 +518,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Sea-bass & Sunchoke § O",
@@ -469,7 +527,8 @@
 "price": 4250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Souffle 0",
@@ -477,7 +536,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Heirloom tomatoes in fenugreek passionfruit dressing",
@@ -485,7 +545,8 @@
 "price": 295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Pomelo IN Timur Pepper",
@@ -493,7 +554,8 @@
 "price": 1350,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Hemp sunflower seeds",
@@ -501,7 +563,8 @@
 "price": 370,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Nigella seed-pickled beetroot in seabuckthorn dressing",
@@ -509,7 +572,8 @@
 "price": 360,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Amla IN Aam-aada",
@@ -517,7 +581,8 @@
 "price": 1450,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Salted amla and pickled green mango in aam-aada dressing",
@@ -525,7 +590,8 @@
 "price": 315,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Burrata & Pineapple",
@@ -533,7 +599,8 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fresh burrata heart and glazed pineapple, in balsamic agro dolce dressing",
@@ -541,7 +608,8 @@
 "price": 315,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Romaine IN Anchovies",
@@ -549,15 +617,17 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Romaine leaves in Parmesan anchovy dressing",
 "dish": "Romaine leaves in Parmesan anchovy dressing",
 "price": 360,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Whipped almond ricotta on Bhavnagri chillies",
@@ -565,7 +635,8 @@
 "price": 380,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Burnt Aubergine & Guntur Chillies",
@@ -573,7 +644,8 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Flame-burnt aubergine on black wheat lavash",
@@ -581,7 +653,8 @@
 "price": 361,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Avocado & Sea Asparagus",
@@ -589,7 +662,8 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fresh Avocado tartare and beer-battered sea asparagus fritters",
@@ -597,7 +671,8 @@
 "price": 375,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chevre & Green Mango",
@@ -605,7 +680,8 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Baked chevre and caramelized onion in barquette (boat shaped) tart",
@@ -613,7 +689,8 @@
 "price": 375,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Zarai & Jamun",
@@ -621,7 +698,8 @@
 "price": 1550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Double-baked Zarai cheese soufflé",
@@ -629,15 +707,17 @@
 "price": 251,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Parsley mushroom duxelles (salsa) stuffed morel heads",
 "dish": "Parsley mushroom duxelles (salsa) stuffed morel heads",
 "price": 375,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Fresh Black Truffle Canape Platter fi",
@@ -645,31 +725,35 @@
 "price": 3950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Duck & Leh Berry",
 "dish": "Duck & Leh Berry",
 "price": 1650,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Confit Muscovy duck leg rillette on sourdough toast",
 "dish": "Confit Muscovy duck leg rillette on sourdough toast",
 "price": 325,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Tenderloin & Tuna",
 "dish": "Tenderloin & Tuna",
 "price": 1650,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pepper-crusted smoked tenderloin carpaccio",
@@ -677,47 +761,53 @@
 "price": 245,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chicken Liver & Guntur Chillies 90",
 "dish": "Chicken Liver & Guntur Chillies 90",
 "price": 1650,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Smoked corn-fed chicken liver paté on honey-toasted croissant",
 "dish": "Smoked corn-fed chicken liver paté on honey-toasted croissant",
 "price": 345,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Jumbo Prawn & School Shrimps",
 "dish": "Jumbo Prawn & School Shrimps",
 "price": 1650,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Jumbo prawn cocktail in Mundu chilli Marie Rose sauce",
 "dish": "Jumbo prawn cocktail in Mundu chilli Marie Rose sauce",
 "price": 245,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "House-matured, mustard-dressed, jumbo lump crab tart",
 "dish": "House-matured, mustard-dressed, jumbo lump crab tart",
 "price": 245,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Squids & Gondhraj",
@@ -725,7 +815,8 @@
 "price": 1650,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Slow-cooked chunky squids in Gondhraj lime beurre blanc emulsion",
@@ -733,7 +824,8 @@
 "price": 295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Yellow chilli harissa molasses-glazed bone marrow",
@@ -741,15 +833,17 @@
 "price": 245,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Molten egg yolk-filled fried chicken wings",
 "dish": "Molten egg yolk-filled fried chicken wings",
 "price": 305,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Leeks & Dates",
@@ -757,7 +851,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Turkish style mantis of burnt leek chermoula and cream cheese",
@@ -765,15 +860,17 @@
 "price": 305,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Brussels Sprouts & Potato",
 "dish": "Brussels Sprouts & Potato",
 "price": 1850,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Polish-style pierogi of Brussels sprout and sour cheese",
@@ -781,7 +878,8 @@
 "price": 295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Emilan-style tortelli of roast pumpkin and goat's cheese",
@@ -789,7 +887,8 @@
 "price": 295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Ricotta & Truffle O68",
@@ -797,7 +896,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fried spinach fritters",
@@ -805,7 +905,8 @@
 "price": 324,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tartufungo",
@@ -813,15 +914,17 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cooked with truffled mushroom paste",
 "dish": "Cooked with truffled mushroom paste",
 "price": 350,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Jackfruit & Couscous",
@@ -829,7 +932,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Berbere-spiced pearl couscous cooked with tender jackfruit",
@@ -837,23 +941,26 @@
 "price": 350,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Duck & Fig",
 "dish": "Duck & Fig",
 "price": 1950,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Smoked duck leg-stuffed pappardelle",
 "dish": "Smoked duck leg-stuffed pappardelle",
 "price": 360,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Nduja & Pici O8",
@@ -861,7 +968,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Frutti DI Mare",
@@ -869,7 +977,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tomato seafood bisque",
@@ -877,7 +986,8 @@
 "price": 335,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "And smoked almond",
@@ -885,7 +995,8 @@
 "price": 335,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "ADD: Fresh black truffle",
@@ -893,7 +1004,8 @@
 "price": 1500,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Asparagus & Dill",
@@ -901,7 +1013,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Caper butter-braised white and green asparagus",
@@ -909,23 +1022,26 @@
 "price": 450,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Market Fish & Dill",
 "dish": "Market Fish & Dill",
 "price": 4250,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Potato scale-crusted caper butter-braised market fish fillet",
 "dish": "Potato scale-crusted caper butter-braised market fish fillet",
 "price": 450,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Zucchini & Chevre",
@@ -933,7 +1049,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Ratatouille roulade of roasted zucchini",
@@ -941,7 +1058,8 @@
 "price": 300,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Butternut Squash & Pumpkin",
@@ -949,7 +1067,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Moroccan roast of harissa molasses burnt pumpkin",
@@ -957,7 +1076,8 @@
 "price": 300,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Halloumi & Scarlet Beans",
@@ -965,7 +1085,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Portobello & Cheddar",
@@ -973,15 +1094,17 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Mushroom-stuffed portobello",
 "dish": "Mushroom-stuffed portobello",
 "price": 410,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Artichoke & Sunchoke",
@@ -989,7 +1112,8 @@
 "price": 1950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "With chives ricotta",
@@ -997,31 +1121,35 @@
 "price": 415,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Nappa Cabbage & Red Skin Potato",
 "dish": "Nappa Cabbage & Red Skin Potato",
 "price": 1950,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Coal-charred curry of confit nappa cabbage and red skin potato pave",
 "dish": "Coal-charred curry of confit nappa cabbage and red skin potato pave",
 "price": 415,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Steak & Frites",
 "dish": "Steak & Frites",
 "price": 750,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Rooster Leg & Pumpkin",
@@ -1029,15 +1157,17 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Moroccan roast of harissa molasses burnt country chicken",
 "dish": "Moroccan roast of harissa molasses burnt country chicken",
 "price": 325,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Goat Shanks & Fava",
@@ -1045,23 +1175,26 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Pork Chops & Jamun",
 "dish": "Pork Chops & Jamun",
 "price": 750,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pressure-braised pork chops glazed with red wine and mustard jus",
 "dish": "Pressure-braised pork chops glazed with red wine and mustard jus",
 "price": 495,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Sea-bass & Sunchoke",
@@ -1069,7 +1202,8 @@
 "price": 4250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Tahini-briilée Chilean sea-bass",
@@ -1077,7 +1211,8 @@
 "price": 420,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Rock Lobster & Vadouvan",
@@ -1085,7 +1220,8 @@
 "price": 4250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "French au gratin of rock lobster tail baked with vadouvan cheese emulsion",
@@ -1093,23 +1229,26 @@
 "price": 420,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Almonds & Greens",
 "dish": "Almonds & Greens",
 "price": 550,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Lemon thyme creamed winter greens",
 "dish": "Lemon thyme creamed winter greens",
 "price": 255,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Sesame & Beans",
@@ -1117,7 +1256,8 @@
 "price": 550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Burnt sesame sautéed fresh haricots vert",
@@ -1125,7 +1265,8 @@
 "price": 255,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Sage & Mash",
@@ -1133,7 +1274,8 @@
 "price": 550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Creamy mash finished with sage butter",
@@ -1141,7 +1283,8 @@
 "price": 255,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Aglioeolio",
@@ -1149,7 +1292,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cooked in olive oil emulsion with fresh red chili, garliand flat-leaf parsley",
@@ -1157,7 +1301,8 @@
 "price": 400,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cacioe Pepe",
@@ -1165,7 +1310,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Cooked in three peppercorns and fresh oregano-spiked four cheese béchamel",
@@ -1173,7 +1319,8 @@
 "price": 255,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Pomodoro",
@@ -1181,7 +1328,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Primavera",
@@ -1189,7 +1337,8 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Bolognaise",
@@ -1197,15 +1346,17 @@
 "price": 1850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Add : shrimp salsa, chicken meatballs, or bacon salsa to any pasta",
 "dish": "Add : shrimp salsa, chicken meatballs, or bacon salsa to any pasta",
 "price": 350,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Cassata €40",
@@ -1213,7 +1364,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Slow-baked cararel pudding",
@@ -1221,7 +1373,8 @@
 "price": 250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Baklava ji",
@@ -1229,7 +1382,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Pina Colada",
@@ -1237,7 +1391,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "An Italian pudding made with single-origin chocolate fronidduki",
@@ -1245,7 +1400,8 @@
 "price": 220,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Red Velvet if",
@@ -1253,7 +1409,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fluffy red velvet cake, layered with wild berry cream cheese frosting",
@@ -1261,7 +1418,8 @@
 "price": 1000,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Spice Spice BABY!",
@@ -1269,7 +1427,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Bloody MOON!",
@@ -1277,7 +1436,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Tango",
@@ -1285,7 +1445,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Smooth Black",
@@ -1293,7 +1454,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Cold Brew & Ginger Ale",
@@ -1301,7 +1463,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Cafe Con Leche",
@@ -1309,7 +1472,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Espresso",
@@ -1317,7 +1481,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Americano",
@@ -1325,7 +1490,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Latte",
@@ -1333,7 +1499,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Cappuccino",
@@ -1341,7 +1508,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Macchiato",
@@ -1349,7 +1517,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Flat White",
@@ -1357,7 +1526,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Cortado",
@@ -1365,7 +1535,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Iced Americano",
@@ -1373,7 +1544,8 @@
 "price": 375,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Iced Latte",
@@ -1381,7 +1553,8 @@
 "price": 375,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Cold Coffee",
@@ -1389,7 +1562,8 @@
 "price": 475,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Upgrade to Oat or Almond Milk",
@@ -1397,7 +1571,8 @@
 "price": 125,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "English Breakfast",
@@ -1405,7 +1580,8 @@
 "price": 250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Classic Green",
@@ -1413,7 +1589,8 @@
 "price": 250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Darjeeling First Flush",
@@ -1421,7 +1598,8 @@
 "price": 295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Lavender & Lemongrass First Flush",
@@ -1429,7 +1607,8 @@
 "price": 325,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Oolong With Indian Flowers & Spice",
@@ -1437,7 +1616,8 @@
 "price": 325,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Awaken Your ZEN!",
@@ -1445,7 +1625,8 @@
 "price": 325,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Breathe",
@@ -1453,7 +1634,8 @@
 "price": 495,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Berry",
@@ -1461,7 +1643,8 @@
 "price": 495,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Iced-tea",
@@ -1469,7 +1652,8 @@
 "price": 325,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Coco Loco",
@@ -1477,7 +1661,8 @@
 "price": 350,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Juice OF The Day",
@@ -1485,7 +1670,8 @@
 "price": 395,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Fever Tree Indian Tonic Water",
@@ -1493,7 +1679,8 @@
 "price": 295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Schweppes",
@@ -1501,7 +1688,8 @@
 "price": 275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Himalayan Still Mineral Water 750m!",
@@ -1509,7 +1697,8 @@
 "price": 250,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Red Bull Energy Drink",
@@ -1517,7 +1706,8 @@
 "price": 325,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Perrier Sparkling Water 70m!",
@@ -1525,7 +1715,8 @@
 "price": 495,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "The Olive",
@@ -1533,7 +1724,8 @@
 "price": 725,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Parisian Bling",
@@ -1541,7 +1733,8 @@
 "price": 795,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Chocolate Old Fashioned",
@@ -1549,7 +1742,8 @@
 "price": 850,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Burn HONEY, BURN!",
@@ -1557,7 +1751,8 @@
 "price": 895,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Bobby Burns, a classic cocktail from the Savoy hotel of",
@@ -1565,7 +1760,8 @@
 "price": 1930,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Cable Car",
@@ -1573,7 +1769,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Paloma Paloma",
@@ -1581,7 +1778,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Holding Hands",
@@ -1589,7 +1787,8 @@
 "price": 990,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Mad Men",
@@ -1597,7 +1796,8 @@
 "price": 1090,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Tripoli Punch Serves",
@@ -1605,7 +1805,8 @@
 "price": 1295,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Tonic water",
@@ -1613,7 +1814,8 @@
 "price": 895,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Rose and lime cordial",
@@ -1621,7 +1823,8 @@
 "price": 895,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Syrup, lime, spicy sauce",
@@ -1629,7 +1832,8 @@
 "price": 895,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Sangria",
@@ -1637,7 +1841,8 @@
 "price": 725,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Espresso Martini",
@@ -1645,7 +1850,8 @@
 "price": 795,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Southside",
@@ -1653,7 +1859,8 @@
 "price": 795,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Negroni",
@@ -1661,7 +1868,8 @@
 "price": 845,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Paper Plane",
@@ -1669,7 +1877,8 @@
 "price": 895,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Jack Rose",
@@ -1677,7 +1886,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Picante",
@@ -1685,7 +1895,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Tropic Like Its Hot",
@@ -1693,7 +1904,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "After",
@@ -1701,7 +1913,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Coco Jumbo",
@@ -1709,7 +1922,8 @@
 "price": 790,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Gin & Giggles",
@@ -1717,7 +1931,8 @@
 "price": 790,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "What The ZEST!?",
@@ -1725,7 +1940,8 @@
 "price": 890,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Dolin Dry / Rouge 60m",
@@ -1733,7 +1949,8 @@
 "price": 445,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Campari",
@@ -1741,7 +1958,8 @@
 "price": 450,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Aperol",
@@ -1749,7 +1967,8 @@
 "price": 450,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Otto’s Athens Vermouth 60mi",
@@ -1757,7 +1976,8 @@
 "price": 625,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Jose Silver",
@@ -1765,7 +1985,8 @@
 "price": 550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Jose Reposado",
@@ -1773,7 +1994,8 @@
 "price": 550,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Maya Pistola Reposado",
@@ -1781,7 +2003,8 @@
 "price": 695,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Corralejo Blanco",
@@ -1789,7 +2012,8 @@
 "price": 875,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Don Julio Blanco",
@@ -1797,7 +2021,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Corralejo Reposado",
@@ -1805,7 +2030,8 @@
 "price": 1095,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Don Julio Reposado",
@@ -1813,7 +2039,8 @@
 "price": 1095,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Patron El Cielo",
@@ -1821,7 +2048,8 @@
 "price": 1275,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Codigo Blanco",
@@ -1829,7 +2057,8 @@
 "price": 1450,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Corralejo Anejo",
@@ -1837,7 +2066,8 @@
 "price": 1475,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Codigo Rosa Blanco",
@@ -1845,7 +2075,8 @@
 "price": 1750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Don Julio 1942 Anejo",
@@ -1853,7 +2084,8 @@
 "price": 750,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Komos Tequila",
@@ -1861,7 +2093,8 @@
 "price": 950,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Codigo Anejo",
@@ -1869,7 +2102,8 @@
 "price": 3150,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Gordon's Gin",
@@ -1877,7 +2111,8 @@
 "price": 450,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Tanqueray",
@@ -1885,7 +2120,8 @@
 "price": 575,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Hapusa",
@@ -1893,7 +2129,8 @@
 "price": 595,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Bombay Sapphire",
@@ -1901,7 +2138,8 @@
 "price": 595,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Jaisalmer",
@@ -1909,7 +2147,8 @@
 "price": 645,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Sipsmith Gin",
@@ -1917,7 +2156,8 @@
 "price": 725,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Gin Mare Gin",
@@ -1925,7 +2165,8 @@
 "price": 725,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Drumshanbo Gunpowder Irish Gin",
@@ -1933,7 +2174,8 @@
 "price": 725,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Hendrick’s",
@@ -1941,7 +2183,8 @@
 "price": 745,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Roku",
@@ -1949,7 +2192,8 @@
 "price": 775,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Dewar's",
@@ -1957,7 +2201,8 @@
 "price": 12,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Glenmorangie",
@@ -1965,7 +2210,8 @@
 "price": 10,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "The Singleton",
@@ -1973,7 +2219,8 @@
 "price": 12,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "The Singleton",
@@ -1981,7 +2228,8 @@
 "price": 15,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "The Dalmore",
@@ -1989,7 +2237,8 @@
 "price": 15,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Aberfeldy",
@@ -1997,7 +2246,8 @@
 "price": 21,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Glenmorangie",
@@ -2005,7 +2255,8 @@
 "price": 18,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Glenfiddich",
@@ -2013,7 +2264,8 @@
 "price": 12,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "The Balvenie",
@@ -2021,7 +2273,8 @@
 "price": 12,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Glenfiddich",
@@ -2029,7 +2282,8 @@
 "price": 15,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "The Balvenie",
@@ -2037,7 +2291,8 @@
 "price": 14,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Glenfiddich",
@@ -2045,7 +2300,8 @@
 "price": 18,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Jura",
@@ -2053,7 +2309,8 @@
 "price": 10,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Jura",
@@ -2061,7 +2318,8 @@
 "price": 12,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 },
 {
 "item": "Lagavulin",
@@ -2069,6 +2327,7 @@
 "price": 16,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Bar"
+"sec": "Bar",
+"veg_source": ""
 }
 ]

@@ -5,7 +5,8 @@
 "price": 385,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Fun Bottles",
@@ -13,15 +14,17 @@
 "price": 385,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Beverages"
+"sec": "Beverages",
+"veg_source": ""
 },
 {
 "item": "Non veg",
 "dish": "Non veg",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Cheung Fun 8pcs",
@@ -29,7 +32,8 @@
 "price": 685,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Bao 2pcs",
@@ -37,7 +41,8 @@
 "price": 585,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Takoyaki 6pcs",
@@ -45,7 +50,8 @@
 "price": 485,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Sushi Rolls half roll 885, full roll",
@@ -53,15 +59,17 @@
 "price": 1585,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Veg Sushi Rolls half roll 785, full roll",
 "dish": "Veg Sushi Rolls half roll 785, full roll",
 "price": 1285,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Nigiri Sushi 4 pieces",
@@ -69,7 +77,8 @@
 "price": 685,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Sashimi 4 pieces",
@@ -77,7 +86,8 @@
 "price": 885,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Carpaccio 9 pieces",
@@ -85,7 +95,8 @@
 "price": 885,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Japanese Pizza 8 slices",
@@ -93,7 +104,8 @@
 "price": 885,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Unagi, Peanut, Sesame 585",
@@ -101,39 +113,44 @@
 "price": 685,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fragrant lemon & coriander",
 "dish": "Fragrant lemon & coriander",
 "price": 745,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Prawn vegetables",
 "dish": "Prawn vegetables",
 "price": 685,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken",
 "dish": "Chicken",
 "price": 945,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Vegetables",
 "dish": "Vegetables",
 "price": 885,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Su ramen",
@@ -141,15 +158,17 @@
 "price": 1185,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Prawn",
 "dish": "Prawn",
 "price": 745,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Half portion",
@@ -157,7 +176,8 @@
 "price": 285,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Full portion",
@@ -165,103 +185,116 @@
 "price": 485,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Prawn+peanut+corn+tofu+chestnut",
 "dish": "Prawn+peanut+corn+tofu+chestnut",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pork+peanut+corn+tofu+chestnut",
 "dish": "Pork+peanut+corn+tofu+chestnut",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken+peanut+corn+tofu+chestnut",
 "dish": "Chicken+peanut+corn+tofu+chestnut",
 "price": 945,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Mushroom+peanut+corn+tofu+chestnut",
 "dish": "Mushroom+peanut+corn+tofu+chestnut",
 "price": 885,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Prawn+onion+chives+chestnut+peppers",
 "dish": "Prawn+onion+chives+chestnut+peppers",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pork+onion+chives+chestnut+peppers",
 "dish": "Pork+onion+chives+chestnut+peppers",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken+onion+chives+chestnut+peppers",
 "dish": "Chicken+onion+chives+chestnut+peppers",
 "price": 945,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Mushroom+onion+chives+chestnut+peppers",
 "dish": "Mushroom+onion+chives+chestnut+peppers",
 "price": 885,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Prawn+onion+chives+chestnut+peppers+peanut",
 "dish": "Prawn+onion+chives+chestnut+peppers+peanut",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pork+onion+chives+chestnut+peppers+peanut",
 "dish": "Pork+onion+chives+chestnut+peppers+peanut",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken+onion+chives+chestnut+peppers+peanut",
 "dish": "Chicken+onion+chives+chestnut+peppers+peanut",
 "price": 945,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Mushroom+onion+chives+chestnut+peppers+peanut",
 "dish": "Mushroom+onion+chives+chestnut+peppers+peanut",
 "price": 885,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Tenderloint+onion+chives+chestnut+peppers",
@@ -269,79 +302,89 @@
 "price": 985,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Prawn+chives+corn+tofu+peppers",
 "dish": "Prawn+chives+corn+tofu+peppers",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pork+chives+corn+tofu+peppers",
 "dish": "Pork+chives+corn+tofu+peppers",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken+chives+corn+tofu+peppers",
 "dish": "Chicken+chives+corn+tofu+peppers",
 "price": 945,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Mushroom+chives+corn+tofu+peppers",
 "dish": "Mushroom+chives+corn+tofu+peppers",
 "price": 885,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Tenderloin+chives+corn+tofu+peppers",
 "dish": "Tenderloin+chives+corn+tofu+peppers",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Prawn+chives+peanut+chestnut+pepper",
 "dish": "Prawn+chives+peanut+chestnut+pepper",
 "price": 985,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken+chives+peanut+chestnut+pepper",
 "dish": "Chicken+chives+peanut+chestnut+pepper",
 "price": 945,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Mushroom+chives+peanut+chestnut+pepper",
 "dish": "Mushroom+chives+peanut+chestnut+pepper",
 "price": 885,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Spicy Long beans thai style basil steamed chinese",
 "dish": "Spicy Long beans thai style basil steamed chinese",
 "price": 285,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Pieces, 485/1 piece",
@@ -349,39 +392,44 @@
 "price": 285,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Veg",
 "dish": "Veg",
 "price": 585,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Vegetarian Sushi Rolls",
 "dish": "Vegetarian Sushi Rolls",
 "price": 785,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Chicken,asparagus",
 "dish": "Chicken,asparagus",
 "price": 685,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Prawn 985 prawn 985 basmati",
 "dish": "Prawn 985 prawn 985 basmati",
 "price": 245,
 "currency": "INR",
-"veg": "unknown",
-"sec": "Food"
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Pieces",
@@ -389,6 +437,7 @@
 "price": 485,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 }
 ]

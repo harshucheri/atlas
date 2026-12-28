@@ -1,1 +1,218 @@
-[{"item": "BBQ PULLED CHICKEN", "dish": "BBQ PULLED CHICKEN", "price": 2445, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "CLASSIC CHICKEN TIKKA PIZZA", "dish": "CLASSIC CHICKEN TIKKA PIZZA", "price": 2445, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "PERI PERI CHICKEN PIZZA", "dish": "PERI PERI CHICKEN PIZZA", "price": 2445, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "CHICKEN TRIO LOADED PIZZA", "dish": "CHICKEN TRIO LOADED PIZZA", "price": 2445, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "Be VEGETARIAN 2355", "dish": "Be VEGETARIAN 2355", "price": 2395, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] MUSHROOM MELT", "dish": "2] MUSHROOM MELT", "price": 2285, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "e] SPICY PANEER TIKKA BURGER", "dish": "e] SPICY PANEER TIKKA BURGER", "price": 2285, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "e] PERI PERI GRILLED CHICKEN BURGER", "dish": "e] PERI PERI GRILLED CHICKEN BURGER", "price": 2295, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "e] CRIPSY KOREAN CHICKEN BURGER", "dish": "e] CRIPSY KOREAN CHICKEN BURGER", "price": 2325, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] GRILLED VEG SANDWICH", "dish": "2] GRILLED VEG SANDWICH", "price": 2295, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "eo] SPICY PERI-PERI CHICKEN SANDWICH =", "dish": "eo] SPICY PERI-PERI CHICKEN SANDWICH =", "price": 315, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] CHICKEN TIKKA SANDWICH", "dish": "2] CHICKEN TIKKA SANDWICH", "price": 3325, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] SPRING ROLL", "dish": "2] SPRING ROLL", "price": 2285, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "2] ONION RINGS", "dish": "2] ONION RINGS", "price": 2285, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "2] CRISPY LOTUS STEM HONEY CHILLI", "dish": "2] CRISPY LOTUS STEM HONEY CHILLI", "price": 2295, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "2] PANEER ON FIRE", "dish": "2] PANEER ON FIRE", "price": 8315, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "2] STUFFED MUSHROOMS AU GRATIN", "dish": "2] STUFFED MUSHROOMS AU GRATIN", "price": 2315, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "2] HARISSA BHURJI CROSTINI", "dish": "2] HARISSA BHURJI CROSTINI", "price": 2345, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "PERI-PERI CHICKEN POPPE", "dish": "PERI-PERI CHICKEN POPPE", "price": 2345, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] PAN-TOSSED HONEY CHICKEN", "dish": "2] PAN-TOSSED HONEY CHICKEN", "price": 2345, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] THA! LEMONGRASS CHICKEN SKEWE", "dish": "2] THA! LEMONGRASS CHICKEN SKEWE", "price": 2345, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "e] IRIS WINGS", "dish": "e] IRIS WINGS", "price": 2345, "currency": "INR", "veg": "unknown", "sec": "Food"}, {"item": "2] PAN-TOSSED SPICY PRAWNS", "dish": "2] PAN-TOSSED SPICY PRAWNS", "price": 2385, "currency": "INR", "veg": "non-veg", "sec": "Food"}, {"item": "2] FISH FINGE", "dish": "2] FISH FINGE", "price": 2385, "currency": "INR", "veg": "non-veg", "sec": "Food"}]
+[
+{
+"item": "BBQ PULLED CHICKEN",
+"dish": "BBQ PULLED CHICKEN",
+"price": 2445,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "CLASSIC CHICKEN TIKKA PIZZA",
+"dish": "CLASSIC CHICKEN TIKKA PIZZA",
+"price": 2445,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "PERI PERI CHICKEN PIZZA",
+"dish": "PERI PERI CHICKEN PIZZA",
+"price": 2445,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "CHICKEN TRIO LOADED PIZZA",
+"dish": "CHICKEN TRIO LOADED PIZZA",
+"price": 2445,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Be VEGETARIAN",
+"dish": "Be VEGETARIAN",
+"price": 2355,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] MUSHROOM MELT",
+"dish": "2] MUSHROOM MELT",
+"price": 2285,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "e] SPICY PANEER TIKKA BURGER",
+"dish": "e] SPICY PANEER TIKKA BURGER",
+"price": 2285,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "e] PERI PERI GRILLED CHICKEN BURGER",
+"dish": "e] PERI PERI GRILLED CHICKEN BURGER",
+"price": 2295,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "e] CRIPSY KOREAN CHICKEN BURGER",
+"dish": "e] CRIPSY KOREAN CHICKEN BURGER",
+"price": 2325,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] GRILLED VEG SANDWICH",
+"dish": "2] GRILLED VEG SANDWICH",
+"price": 2295,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "eo] SPICY PERI-PERI CHICKEN SANDWICH =",
+"dish": "eo] SPICY PERI-PERI CHICKEN SANDWICH =",
+"price": 315,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] CHICKEN TIKKA SANDWICH",
+"dish": "2] CHICKEN TIKKA SANDWICH",
+"price": 3325,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] SPRING ROLL",
+"dish": "2] SPRING ROLL",
+"price": 2285,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "2] ONION RINGS",
+"dish": "2] ONION RINGS",
+"price": 2285,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "2] CRISPY LOTUS STEM HONEY CHILLI",
+"dish": "2] CRISPY LOTUS STEM HONEY CHILLI",
+"price": 2295,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] PANEER ON FIRE",
+"dish": "2] PANEER ON FIRE",
+"price": 8315,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] STUFFED MUSHROOMS AU GRATIN",
+"dish": "2] STUFFED MUSHROOMS AU GRATIN",
+"price": 2315,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "2] HARISSA BHURJI CROSTINI",
+"dish": "2] HARISSA BHURJI CROSTINI",
+"price": 2345,
+"currency": "INR",
+"veg": "egg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "PERI-PERI CHICKEN POPPE",
+"dish": "PERI-PERI CHICKEN POPPE",
+"price": 2345,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] PAN-TOSSED HONEY CHICKEN",
+"dish": "2] PAN-TOSSED HONEY CHICKEN",
+"price": 2345,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] THA! LEMONGRASS CHICKEN SKEWE",
+"dish": "2] THA! LEMONGRASS CHICKEN SKEWE",
+"price": 2345,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "e] IRIS WINGS",
+"dish": "e] IRIS WINGS",
+"price": 2345,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "2] PAN-TOSSED SPICY PRAWNS",
+"dish": "2] PAN-TOSSED SPICY PRAWNS",
+"price": 2385,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "2] FISH FINGE",
+"dish": "2] FISH FINGE",
+"price": 2385,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+}
+]

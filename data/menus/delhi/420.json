@@ -5,7 +5,8 @@
 "price": 175,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Iced Boba Americano",
@@ -13,7 +14,8 @@
 "price": 195,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fresh Coconut Coffee",
@@ -21,7 +23,8 @@
 "price": 245,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Sweet Lime Juice (Mosambi Juice)",
@@ -29,7 +32,8 @@
 "price": 145,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Fresh Coconut Water",
@@ -37,7 +41,8 @@
 "price": 145,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Anandini Tea",
@@ -45,7 +50,8 @@
 "price": 95,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Regular Masala Chai",
@@ -53,7 +59,8 @@
 "price": 95,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Masala Chai Latte",
@@ -61,7 +68,8 @@
 "price": 195,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Chilli Cheese Toast",
@@ -69,7 +77,8 @@
 "price": 175,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Corn Chilli Cheese Toast",
@@ -77,7 +86,8 @@
 "price": 195,
 "currency": "INR",
 "veg": "veg",
-"sec": "Food"
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Regular Fries/ Peri Peri Fries",
@@ -85,7 +95,8 @@
 "price": 195,
 "currency": "INR",
 "veg": "veg",
-"sec": "Food"
+"sec": "Food",
+"veg_source": "guessed"
 },
 {
 "item": "Marble Cake by Sugar Daddy Bakes",
@@ -93,7 +104,8 @@
 "price": 145,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Bakery",
@@ -101,14 +113,16 @@
 "price": 145,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food"
+"sec": "Food",
+"veg_source": ""
 },
 {
 "item": "Eggs to Order with a Croissant (",
 "dish": "Eggs to Order with a Croissant (",
 "price": 245,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food"
+"veg": "egg",
+"sec": "Food",
+"veg_source": "guessed"
 }
 ]

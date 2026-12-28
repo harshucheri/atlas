@@ -80,7 +80,10 @@ def main():
             print('row mismatch at %s: patch says %r, file has %r' % (
                 idx, v.get('venue'), (row or {}).get('name')), file=sys.stderr)
             continue
-        mp = os.path.join(REPO, 'data', 'menus', city, str(i) + '.json')
+        if i != idx:
+            print('note: patch i %r differs from row %r; the app fetches <row>.json, '
+                  'so the row index wins' % (i, idx))
+        mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
         if a.apply:
             os.makedirs(os.path.dirname(mp), exist_ok=True)
             open(mp, 'w').write(json.dumps(menu, ensure_ascii=False, indent=0) + '\n')
@@ -90,7 +93,13 @@ def main():
         print('%-40s row %s i %s  dishes %d (printed %d, guessed %d, unknown %d)' % (
             v.get('venue'), idx, i, len(menu), printed, guessed, unknown))
     if a.apply and applied:
-        open(city_path, 'w').write(json.dumps(rows, ensure_ascii=False, indent=1) + '\n')
+        # Keep the city file's own shape: these files are compact in most
+        # cities, and a reformat would bury the real change in the diff.
+        with open(city_path) as fh:
+            was_compact = '\n' not in fh.read()
+        body = (json.dumps(rows, ensure_ascii=False, separators=(',', ':'))
+                if was_compact else json.dumps(rows, ensure_ascii=False, indent=1) + '\n')
+        open(city_path, 'w').write(body)
     print(json.dumps({'applied': applied, 'of': len(venues), 'wrote': bool(a.apply)}, indent=1))
     return 0
 
