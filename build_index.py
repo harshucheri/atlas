@@ -161,6 +161,16 @@ def main():
             e['photo'] = sum(1 for r in rows or []
                              if (r.get('photo_file') or '') != '' or (r.get('imgs') or []))
 
+    # A city with no rows is a promise the app cannot keep: it opens to an empty
+    # page. Its file stays (the scan may fill it later, and it comes back then);
+    # the entry leaves the list, and the build says which ones left.
+    empty = [e for e in index['index'] if not (e.get('rows') or 0)]
+    if empty:
+        print('dropping %d empty cities: %s' % (
+            len(empty), ', '.join('%s (%s)' % (e.get('city'), e.get('file')) for e in empty)))
+        index['index'] = [e for e in index['index'] if (e.get('rows') or 0) > 0]
+        entries = {e['file']: e for e in index['index']}
+
     # write the shards
     for d in ('q', 'places', 'areas', 'attr'):
         os.makedirs(os.path.join(IDX, d), exist_ok=True)
@@ -198,14 +208,16 @@ def main():
     stamp = time.strftime('%Y%m%d-%H%M', time.gmtime())
     area_total = sum(1 for c in areas.values() for _k, n in c.items() if n >= 2)
     attrs = len(os.listdir(os.path.join(IDX, 'attr')))
-    manifest = {'cut': stamp + ' / %d rows live' % rows_total, 'cities': len(places),
+    # The city count is the list the app draws, not the number of files on disk:
+    # an empty file is not a city on the front page.
+    manifest = {'cut': stamp + ' / %d rows live' % rows_total, 'cities': len(index['index']),
                 'rows': rows_total, 'areas': area_total, 'attrs': attrs, 'cats': len(cats)}
     with open(os.path.join(IDX, 'manifest.json'), 'w') as fh:
         json.dump(manifest, fh, ensure_ascii=False, separators=(',', ':'))
 
     # the data stamp: every client refetches when this moves
     index['generated'] = time.strftime('%Y-%m-%dT%H%M', time.gmtime())
-    index['cities'] = len(places)
+    index['cities'] = len(index['index'])
     index['rows'] = rows_total
     with open(index_path, 'w') as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)

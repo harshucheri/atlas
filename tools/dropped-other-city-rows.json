@@ -169,6 +169,54 @@
       "link": "https://www.google.com/maps/search/?api=1&query=The+Fort+Cuisine+of+India&query_place_id=ChIJQdH-7GgDU4cRGVai-rHffgQ",
       "place_id": "ChIJQdH-7GgDU4cRGVai-rHffgQ",
       "source_commit": "adbb0740"
+    },
+    {
+      "name": "Joddayem Forest",
+      "kind": "sight",
+      "category": "Park",
+      "belongs_in": "Az Zawiyah, Libya",
+      "country": "Libya",
+      "dropped_from": "ghadames",
+      "dropped_on": "2026-12-29",
+      "reason": "Joddayem Forest is at Az Zawiyah, 432 km from Ghadames; the row's own area says Az-Zawiyah and no az-zawiyah file exists.",
+      "link": "https://www.google.com/maps/search/?api=1&query=Joddayem+Forest&query_place_id=ChIJDRiz4xbgqBMR170RlzsZzHE",
+      "place_id": "ChIJDRiz4xbgqBMR170RlzsZzHE"
+    },
+    {
+      "name": "Badagry Slave Museum, Badagry Town",
+      "kind": "sight",
+      "category": "Museum",
+      "belongs_in": "Badagry, Nigeria",
+      "country": "Nigeria",
+      "dropped_from": "agadez",
+      "dropped_on": "2026-12-29",
+      "reason": "Badagry museum, 1,299 km from Agadez and in another country; the row left agadez.json before this record was written, so it is recorded here without its link rather than with a guessed one.",
+      "link": "",
+      "place_id": ""
+    },
+    {
+      "name": "Mobee Royal Family Slave Relics Museum Badagry",
+      "kind": "sight",
+      "category": "Museum",
+      "belongs_in": "Badagry, Nigeria",
+      "country": "Nigeria",
+      "dropped_from": "agadez",
+      "dropped_on": "2026-12-29",
+      "reason": "Badagry museum, 1,299 km from Agadez and in another country; the row left agadez.json before this record was written, so it is recorded here without its link rather than with a guessed one.",
+      "link": "",
+      "place_id": ""
+    },
+    {
+      "name": "Aberdare National Park",
+      "kind": "sight",
+      "category": "Park",
+      "belongs_in": "Nyeri / Nyahururu area, Kenya",
+      "country": "Kenya",
+      "dropped_from": "eldoret",
+      "dropped_on": "2026-12-29",
+      "reason": "Aberdare National Park is about 200 km from Eldoret, over the day-trip line, and no nyeri file exists.",
+      "link": "https://www.google.com/maps/search/?api=1&query=Aberdare+National+Park&query_place_id=ChIJvw6e0P5dKBgRHnTVRO6tJqo",
+      "place_id": "ChIJvw6e0P5dKBgRHnTVRO6tJqo"
     }
   ],
   "removed_operators": [
