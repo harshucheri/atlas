@@ -106,13 +106,30 @@ def column_split(im):
             run = 0
     if run > best[0]:
         best = (run, start, hi)
-    # A band that reaches the edge of the search window is the empty margin of
-    # a single-column page, not a gutter between two columns.
-    if best[1] is not None and (best[1] <= lo + 2 or best[2] >= hi - 2):
+    # Every empty band wide enough to be a gutter is a candidate. The gutter
+    # between the page's two halves is the one nearest the centre; a wide gap
+    # between a name column and its own price column sits off-centre and must
+    # not win, or the two halves of a four-column page are cut in the wrong
+    # place.
+    floor_w = max(8, int(w * 0.008))
+    bands, run, start = [], 0, None
+    for x in range(lo, hi):
+        if prof[x] <= floor:
+            if run == 0:
+                start = x
+            run += 1
+        else:
+            if run >= floor_w:
+                bands.append((start, x))
+            run = 0
+    if run >= floor_w:
+        bands.append((start, hi))
+    bands = [b for b in bands if b[0] > lo + 2 and b[1] < hi - 2]
+    if not bands:
         return None
-    if best[0] >= max(8, int(w * 0.008)):
-        return (best[1] + best[2]) // 2
-    return None
+    bands.sort(key=lambda b: (abs((b[0] + b[1]) / 2 - w / 2), -(b[1] - b[0])))
+    b = bands[0]
+    return (b[0] + b[1]) // 2
 
 
 def ocr_tsv(im):
@@ -210,11 +227,13 @@ def mark_for(blobs, name_words):
 
 LEAD = re.compile(r'^(?:[^A-Za-z0-9]+\s*)+')
 PRICE_HEAD = re.compile(r'^(?:rs\.?|inr|mrp)$', re.I)
-PRICE_ONE = re.compile(r'^(?:rs\.?|₹|inr)?\s*(\d[\d,]*(?:\.\d+)?)'
-                       r'(?:\s*/\s*\d[\d,]*)*\s*$', re.I)
+PRICE_ONE = re.compile(r'(?:rs\.?|₹|inr)?\s*(\d[\d,]*(?:\.\d+)?)'
+                       r'(?:\s*/\s*\d[\d,]*)*', re.I)
+MRP = re.compile(r'^[^a-z]*mrp[^a-z]*$', re.I)
 NUTRITION = re.compile(r'^\d+\s*g(?:ms?)?\s*[/|]\s*\d+\s*k?cal$|^\d+\s*k?cal$|^\(?\d+%\)?$', re.I)
 GLYPH = re.compile(r'[\[\]{}<>@|\\^`~®™]')
 JUNK = re.compile(r'^(?:[^\w]+|[a-z]{0,2}[\]\)\}]+|[®™©]+)$')
+DESC = re.compile(r'\(\s*\d+\s*(?:calorie|kcal|ml|g)\b|\bquantity\b', re.I)
 NOISE = re.compile(r'^(gst|all prices|kindly|served with|best enjoyed|note|taxes|'
                    r'prices|can be made|chef recommended|time taking|applicable|'
                    r'please|veg\b|non-?veg\b|jain)', re.I)
@@ -230,11 +249,16 @@ def take_price(words):
     price."""
     toks = [w['text'] for w in words]
     i = len(toks) - 1
-    while i >= 0 and (len(toks[i].strip('.,;:')) <= 2 or JUNK.match(toks[i].strip('.,;:'))):
+    while i >= 0 and not re.search(r'[A-Za-z0-9]', toks[i]):
         i -= 1
-    if i < 1:
+    if i < 0:
         return words, None
-    m = PRICE_ONE.match(toks[i].strip('.,;:'))
+    tok = toks[i].strip('.,;:')
+    if MRP.match(tok):
+        return words[:i], 'MRP'
+    if re.search(r'[A-Za-z]', tok):
+        return words, None
+    m = PRICE_ONE.search(tok)
     if not m:
         return words, None
     value = int(float(m.group(1).replace(',', '')))
@@ -343,12 +367,75 @@ def read_image(path):
         blobs = find_blobs(crop)
         words = ocr_tsv(crop)
         pending = None
-        for ln in group_lines(words):
+        lines = group_lines(words)
+        # Some templates print the price on a baseline a little above or below
+        # the name, so the two never share a line, and the dotted leader
+        # between them is the only thing joining them. On those pages the list
+        # is printed in order: the k-th name in a column owns the k-th price.
+        # A heading is a line set in a larger face than the dishes, so it is
+        # not counted as a name.
+        heights = [w['h'] for ln in lines for w in ln]
+        med = sorted(heights)[len(heights) // 2] if heights else 0
+        names, prices = [], []
+        for ln in lines:
+            nw, pr = take_price(ln)
+            if pr is not None and not clean(nw).strip():
+                prices.append((ln, pr))
+            elif pr is None:
+                nm = clean(ln)
+                if not sane(nm):
+                    continue
+                big = max(w['h'] for w in ln) > med * 1.35
+                if big:
+                    continue
+                # A description line is set smaller than the dish names; it is
+                # not a name and must never take a price.
+                if med and max(w['h'] for w in ln) < med * 0.85:
+                    continue
+                names.append((ln, nm))
+        paired = {}
+        if prices and len(prices) == len(names):
+            # The list is printed in order: the k-th name owns the k-th price.
+            for (nln, nm), (pln, pv) in zip(names, prices):
+                paired[id(nln)] = pv
+        elif prices:
+            # Prices on their own baseline: give each to the nearest name line
+            # above or below it, and only when that name is unambiguous.
+            used = {}
+            for pln, pv in prices:
+                pcy = (min(w['y'] for w in pln) + max(w['y'] + w['h'] for w in pln)) / 2
+                px = min(w['x'] for w in pln)
+                cand = []
+                for nln, nm in names:
+                    if id(nln) in used:
+                        continue
+                    right = max(w['x'] + w['w'] for w in nln)
+                    if px < right - 10:
+                        continue
+                    ncy = (min(w['y'] for w in nln) + max(w['y'] + w['h'] for w in nln)) / 2
+                    dy = abs(pcy - ncy)
+                    if dy <= 60:
+                        cand.append((dy, id(nln), nln, pv))
+                cand.sort()
+                if len(cand) == 1 or (len(cand) > 1 and cand[1][0] - cand[0][0] > 6):
+                    used[cand[0][1]] = cand[0][3]
+            paired = used
+        last_bottom = None
+        for ln in lines:
             name_words, price = take_price(ln)
-            if price is None:
+            if id(ln) in paired:
                 name = clean(ln)
                 if sane(name):
-                    pending = (ln, name)
+                    out.append({'img': os.path.basename(path), 'col': i,
+                                'mark': mark_for(blobs, ln),
+                                'name': finish(name), 'price': paired[id(ln)]})
+                    last_bottom = max(w['y'] + w['h'] for w in ln)
+                continue
+            if price is None:
+                name = clean(ln)
+                if not sane(name):
+                    continue
+                pending = (ln, name)
                 continue
             if is_description(ln) or name_words is ln:
                 # The price belongs to the name line printed above it.
@@ -363,9 +450,14 @@ def read_image(path):
             if not sane(name):
                 pending = None
                 continue
+            # A line carrying a printed calorie or quantity parenthetical is
+            # the dish's description, not another dish.
+            if DESC.search(' '.join(w['text'] for w in ln)):
+                continue
             out.append({'img': os.path.basename(path), 'col': i,
                         'mark': mark_for(blobs, name_words),
                         'name': finish(name), 'price': price})
+            last_bottom = max(w['y'] + w['h'] for w in ln)
             pending = None
     return out
 

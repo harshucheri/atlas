@@ -19,28 +19,26 @@ Typical stored values: `4 "S Truffle Sweet Potato Fries`, `tary Whee ee
 Bruschetta`, `A L A ) § -<SKaffir Lime`, `Prawn Tempura Roll ®@ Sumac Grilled
 Chicken` (two dishes fused).
 
-## Two routes, decided by one page load
+## One route: the menu is a page image
 
-1. **Image menu (OCR route).** If the venue page carries
-   `data/menus/<brand>/<venue>/<hash>` URLs, the menu is a scanned page. Download
-   those images and run `tools/district_ocr.py`. It finds the column gutter from
-   the ink profile, OCRs each column separately, rebuilds lines from tesseract
-   word boxes by position, strips the leading icon token, cuts the name at `//`
-   or the first price, and refuses any name still starting lowercase, with a
-   digit, or with a symbol. Example venues: **Cafe Tesu** (Delhi) and **Family
-   Tree** (Mumbai).
-2. **Text menu (DOM route).** Some venues have no menu images at all; their menu
-   is District's own markup, so its broken names came from a different path and
-   need a read of the page structure, not an OCR pass. Example venue: **Indigo
-   Spice** (Mumbai), 160 broken of 212 dishes, zero menu images on the page.
+Every venue in the repair queue serves its menu as page images, so there is one
+route and no branch to choose between. If the venue page carries a menu section
+with a `pages` array, or menu image URLs, download those images and run
+`tools/district_ocr.py`: it finds the column gutter from the ink profile, OCRs
+each column separately, rebuilds lines from tesseract word boxes by position,
+keeps a line as a dish only when it carries a price, hands a description-line
+price back to the name above it, takes the price off the right, strips the
+printed veg / non-veg icon glyph run from both ends, and refuses any name still
+starting lowercase, with a digit, or with a symbol.
 
-The route is set on first load: any menu section carrying a `pages` array means
-the OCR route, absent means the DOM route. Do not test for one CDN path: District
-serves menu pages from both `data/menus/<brand>/<venue>/<hash>.jpg` (Family Tree,
-Cafe Tesu) and `data/dining_catalog/<hash>/<file>.jpeg` (Indigo Spice, The Big
-Chill). Testing only the first path reports "no images" on half the image menus.
-`tools/broken-menus.json` carries `route` per venue, with `unchecked` where no
-page has been opened yet.
+Do not test for one CDN path. District serves menu pages from both
+`data/menus/<brand>/<venue>/<hash>.jpg` (Family Tree, Cafe Tesu) and
+`data/dining_catalog/<hash>/<file>.jpeg` (Indigo Spice, The Big Chill); testing
+only the first path reports "no images" on half the image menus. Example venues:
+**Cafe Tesu** (Delhi), **Family Tree** (Mumbai), **Indigo Spice** (Mumbai, 212
+stored / 161 broken, now 197 read and 0 broken).
+`tools/broken-menus.json` carries `route` per venue; the repair agent's route
+table is complete at 1,000 of 1,000 image menus.
 
 ## What the parser does with a page (revised 2026-12-28)
 
@@ -64,6 +62,20 @@ fixed in the committed parser:
 3. **The temp file was a fixed path.** `/tmp/_ocr.png` meant two pages OCR'd at
    once overwrote each other, and a parallel run silently returns one page's
    rows for another. Now unique per page, so pages can run in parallel.
+
+Two more faults, found on real Hyderabad menus (2026-12-28):
+
+4. **A token skip that dropped anything two characters or shorter ate every
+   two-digit price.** `Fresh Lime Water 55` lost its price and then its dish.
+   Skip only tokens with no letter and no digit.
+5. **A price printed on its own baseline.** Some pages set the price slightly
+   above or below the name, so the two never share a line. The list is printed
+   in order, so the k-th name owns the k-th price; where the counts differ (an
+   MRP item has no number) each price line goes to the nearest name line above
+   or below, only when that name is unambiguous. A price of `MRP` is kept as
+   MRP, never as a number.
+   A line carrying a printed calorie or quantity parenthetical
+   (`(180 Calories, 250 ml Quantity )`) is a description, not a dish.
 
 Also stripped: trailing nutrition figures (`291g/603kcal`), trailing `®`/`™`,
 and a price printed as a run of sizes (`295/315/345`) now yields the first
