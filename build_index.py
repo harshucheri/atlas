@@ -193,6 +193,12 @@ def main():
             # a remote imgs[0]. It used to be an ingest leftover that never moved.
             e['photo'] = sum(1 for r in rows or []
                              if (r.get('photo_file') or '') != '' or (r.get('imgs') or []))
+            # hours is the number of rows carrying a week table, which is what the
+            # city card and the hours census count. It was being carried over from
+            # an older file and never recomputed, so Riga read 0 with 123 tables in
+            # its rows and Zaragoza read 0 with 77.
+            e['hours'] = sum(1 for r in rows or []
+                             if isinstance(r.get('hours_week'), dict) and r['hours_week'])
 
     if added_cities:
         # Said out loud: a city coming back to the list is a change to the front
