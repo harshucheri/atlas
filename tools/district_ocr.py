@@ -659,6 +659,72 @@ def _agree(first, second):
     return len(sa & sb) / len(sa) >= 0.75
 
 
+def pair_across_parts(im, parts, path):
+    """Pair names on one side of a false gutter with prices on the other.
+
+    Some pages print the dish name at the left margin and the whole price
+    column far enough right that the ink profile finds a gutter between them.
+    Read on their own, the name column carries no price and the price column
+    carries no name, so the page yields nothing. Here the two sides are paired
+    on their baselines, one price per name, and only when one side really is a
+    price column: it must hold at least three numbers and no names.
+    """
+    W, H = im.size
+    sides = []
+    for i, x0, words in parts:
+        if not words:
+            continue
+        lines = group_lines(words)
+        names, prices = [], []
+        for ln in lines:
+            nw, pr = take_price(ln)
+            if pr is not None and not clean(nw).strip():
+                prices.append((ln, pr))
+                continue
+            if pr is not None:
+                nm = clean(nw)
+                if sane(nm) and not is_description(ln):
+                    names.append((ln, nm, pr))
+                continue
+            nm = clean(ln)
+            if sane(nm) and not is_description(ln):
+                names.append((ln, nm, None))
+        sides.append({'i': i, 'x0': x0, 'names': names, 'prices': prices,
+                      'crop': im.crop((x0, 0, x0 + max(
+                          w['x'] + w['w'] for w in words) + 24, H))})
+    price_sides = [s for s in sides if len(s['prices']) >= 3 and not s['names']]
+    name_sides = [s for s in sides if len(s['names']) >= 3]
+    if not price_sides or not name_sides:
+        return []
+    out = []
+    for ps in price_sides:
+        for ns in name_sides:
+            if ns['i'] == ps['i']:
+                continue
+            used = {}
+            for ln, pv in ps['prices']:
+                pcy = min(w['y'] for w in ln)
+                pick = None
+                for k, (nln, nm, own) in enumerate(ns['names']):
+                    if k in used or own is not None:
+                        continue
+                    dy = abs(min(w['y'] for w in nln) - pcy)
+                    if dy > 34:
+                        continue
+                    if pick is None or dy < pick[0]:
+                        pick = (dy, k)
+                if pick:
+                    used[pick[1]] = pv
+            for k, pv in used.items():
+                nln, nm, _ = ns['names'][k]
+                out.append({'img': os.path.basename(path), 'col': ns['i'],
+                            'mark': mark_for(ns['crop'], nln),
+                            'name': finish(nm), 'price': pv, 'gutter': 1})
+    if len(out) < 3:
+        return []
+    return out
+
+
 def read_bare_prices(im, parts, path):
     """Read a page whose price column carries no per-line currency mark.
 
@@ -969,6 +1035,10 @@ def read_image(path):
     # rows from the normal read (a footer number, a stray glyph pair). Anything
     # under three rows is not a menu, so the bare-price pass gets the page and
     # wins when it can read a real column.
+    if len(out) < 3:
+        across = pair_across_parts(im, partwords, path)
+        if len(across) >= 3:
+            out = across
     if len(out) < 3:
         bare = read_bare_prices(im, partwords, path)
         if len(bare) >= 3:
