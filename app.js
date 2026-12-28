@@ -1359,7 +1359,13 @@ const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed'
 const KIND_FLOOR = {
   eat: { sliding: true, reviewsMin: 700, ratingHigh: 4.7, ratingLow: 4.2, reviewsHigh: 1000 },
   sight: { rating: 4.1, reviews: 500 },
-  activity: { rating: 4.2, reviews: 150, strictRating: true }
+  activity: { rating: 4.2, reviews: 150, strictRating: true },
+  /* His words, 26 Dec: "hotels at 8.3 or above on the 10-point Booking scale,
+     at least 500 reviews, and they have to look good." The scale is stated on
+     the row itself (rating_scale "10", source Booking.com), so 8.3 is 8.3 and
+     nothing is converted. needsShot is the beauty half: a hotel with no
+     photograph of itself does not render. */
+  hotel: { rating: 8.3, reviews: 500, scale: 10, needsShot: true }
 };
 
 /* The dining line, exactly as he stated it:
@@ -1382,6 +1388,11 @@ function meetsFloor(r) {
   if (f.sliding) {
     const need = eatFloorRating(reviews);
     return Number.isFinite(need) && rating >= need;
+  }
+  if (f.needsShot) {
+    const shot = r.photo || (Array.isArray(r.photos) && r.photos.length) || r.photo_file ||
+      (Array.isArray(r.imgs) && r.imgs.length);
+    if (!shot) return false;
   }
   const clearsRating = f.strictRating ? rating > f.rating : rating >= f.rating;
   return clearsRating && reviews >= f.reviews;
@@ -3630,7 +3641,9 @@ async function renderCity(slug, tab, area) {
        bottom of the range, sliding to the requirement at the top. */
     const bar = f.sliding
       ? `${f.ratingHigh} at ${num(f.reviewsMin)} ratings, sliding to ${f.ratingLow} at ${num(f.reviewsHigh)}`
-      : f.strictRating
+      : f.scale === 10
+        ? `${f.rating} on the 10-point scale with ${num(f.reviews)} reviews`
+        : f.strictRating
         ? `above ${f.rating} with ${num(f.reviews)} ratings`
         : `${f.rating} with ${num(f.reviews)} ratings`;
     return `${num(kept)} of ${num(total)} clear ${bar}.`;

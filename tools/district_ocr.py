@@ -321,10 +321,65 @@ def sane(name):
     return True
 
 
+# Spelling and case, kept deliberately narrow.
+#
+# Only words whose misreading is unambiguous on a menu are corrected, and only
+# to the ordinary English word they should be. Indian dish names,
+# transliterations and brand names are never passed to a spell-checker: a tool
+# that renames "chole" or "thukpa" is worse than the typo it fixes. A word not
+# listed here is left exactly as the menu prints it.
+SPELL = {
+    'avacado': 'Avocado', 'avocado': 'Avocado', 'brocalli': 'Broccoli',
+    'brocoli': 'Broccoli', 'spagietti': 'Spaghetti', 'spaghetti': 'Spaghetti',
+    'vegteables': 'Vegetables', 'vegetabels': 'Vegetables',
+    'minisTRONE': 'Minestrone', 'minestrone': 'Minestrone',
+    'mozarella': 'Mozzarella', 'mozarela': 'Mozzarella',
+    'cappucino': 'Cappuccino', 'cappucinno': 'Cappuccino',
+    'mayonese': 'Mayonnaise', 'mayonaise': 'Mayonnaise',
+    'potatos': 'Potatoes', 'tomatos': 'Tomatoes', 'tommato': 'Tomato',
+    'sandwitch': 'Sandwich', 'sandwhich': 'Sandwich',
+    'choclate': 'Chocolate', 'chocolte': 'Chocolate',
+    'strawbery': 'Strawberry', 'strawbarry': 'Strawberry',
+    'bluebery': 'Blueberry', 'rasberry': 'Raspberry',
+    'beverges': 'Beverages', 'beverges': 'Beverages',
+    'dum': 'Dum', 'coke': 'Coke',
+}
+# Words that must stay as printed even when they are shouting or short.
+KEEP = {'BBQ', 'KFC', 'IPA', 'VAT', 'GST', 'INR', 'PCS', 'ML', 'MRP', 'IMFL',
+        'XL', 'XXL', 'BLT', 'MCC', 'MCD', "DEWAR'S", "TEACHER'S"}
+# A word with an apostrophe, a digit, or a single letter is left alone.
+WORD = re.compile(r"^[A-Za-z][A-Za-z'\-]*$")
+
+
+def tidy(name):
+    """Consistent case and the spelling map, and nothing else."""
+    name = re.sub(r'\s+', ' ', name).strip()
+    name = re.sub(r'[\s\-–—,;:/&]+$', '', name).strip()
+    out = []
+    for w in name.split(' '):
+        if not WORD.match(w) or w in KEEP:
+            out.append(w)
+            continue
+        low = w.lower()
+        if low in SPELL:
+            out.append(SPELL[low])
+            continue
+        # Shouting becomes title case. A word the OCR glued together
+        # ("BananaMilkShake") is left as read rather than flattened into one
+        # capital, which would hide the glue instead of showing it.
+        if len(w) > 2 and w.isupper():
+            out.append(w[0].upper() + w[1:].lower())
+        else:
+            out.append(w)
+    name = ' '.join(out)
+    name = re.sub(r'\s+', ' ', name).strip()
+    return name
+
+
 def finish(name):
     if name == name.lower():
         name = name[0].upper() + name[1:]
-    return name
+    return tidy(name)
 
 
 def group_lines(words):

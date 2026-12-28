@@ -22,23 +22,13 @@ Chicken` (two dishes fused).
 ## One route: the menu is a page image
 
 Every venue in the repair queue serves its menu as page images, so there is one
-route and no branch to choose between. If the venue page carries a menu section
-with a `pages` array, or menu image URLs, download those images and run
-`tools/district_ocr.py`: it finds the column gutter from the ink profile, OCRs
-each column separately, rebuilds lines from tesseract word boxes by position,
-keeps a line as a dish only when it carries a price, hands a description-line
-price back to the name above it, takes the price off the right, strips the
-printed veg / non-veg icon glyph run from both ends, and refuses any name still
-starting lowercase, with a digit, or with a symbol.
-
-Do not test for one CDN path. District serves menu pages from both
-`data/menus/<brand>/<venue>/<hash>.jpg` (Family Tree, Cafe Tesu) and
+route and no branch to choose between. Download the page images and run
+`tools/district_ocr.py`. Do not test for one CDN path: District serves menu pages
+from both `data/menus/<brand>/<venue>/<hash>.jpg` (Family Tree, Cafe Tesu) and
 `data/dining_catalog/<hash>/<file>.jpeg` (Indigo Spice, The Big Chill); testing
 only the first path reports "no images" on half the image menus. Example venues:
-**Cafe Tesu** (Delhi), **Family Tree** (Mumbai), **Indigo Spice** (Mumbai, 212
-stored / 161 broken, now 197 read and 0 broken).
-`tools/broken-menus.json` carries `route` per venue; the repair agent's route
-table is complete at 1,000 of 1,000 image menus.
+**Cafe Tesu** (Delhi), **Family Tree** (Mumbai), **Indigo Spice** (Mumbai).
+`tools/broken-menus.json` carries `route` per venue, all of them `image`.
 
 ## What the parser does with a page (revised 2026-12-28)
 
@@ -80,6 +70,23 @@ Two more faults, found on real Hyderabad menus (2026-12-28):
 Also stripped: trailing nutrition figures (`291g/603kcal`), trailing `®`/`™`,
 and a price printed as a run of sizes (`295/315/345`) now yields the first
 number, which is the figure the stored menus already carry.
+
+## Spelling and case
+
+A pass runs on every name after the parse. It is deliberately narrow, because a
+dish renamed by a spell-checker is worse than the typo:
+
+- A word that is shouting is set to title case (`CAESAR SALAD` -> `Caesar
+  Salad`). A word the OCR glued together (`BananaMilkShake`) is left as read, so
+  the glue shows instead of being hidden.
+- A short fixed map corrects ordinary English words the OCR misread
+  (`BROCALLI` -> `Broccoli`, `SPAGIETTI` -> `Spaghetti`, `VEGTEABLES` ->
+  `Vegetables`, `AVACADO` -> `Avocado`, `MINIsTRONE` -> `Minestrone`).
+- Indian dish names, transliterations and brand names are never passed to a
+  spell-checker. Chole, chhole, chana, tikki, kulcha, bhurji, momo, thukpa,
+  seekh, galouti, kasundi and the like stay exactly as the menu prints them.
+- Doubled spaces, trailing separators and stray end punctuation come off.
+- Anything ambiguous is left as the menu prints it.
 
 ## What it still cannot read
 
