@@ -69,6 +69,18 @@ const KIND_FOLD = {
   stay: 'hotel', lodging: 'hotel', guesthouse: 'hotel', hostel: 'hotel', resort: 'hotel'
 };
 
+/* The same hotel can arrive from the city file and from the hotels layer with
+   booking parameters on one link and not the other, so compare the link
+   itself with its query and fragment stripped, and use the place id when the
+   link carries one. */
+function rowLinkKey(row) {
+  const link = String((row && row.link) || '').trim();
+  const pid = /(?:query_)?place_id[:=]([A-Za-z0-9_-]+)/.exec(link);
+  if (pid) return 'p:' + pid[1];
+  if (!link) return '';
+  return 'l:' + link.split('#')[0].split('?')[0].replace(/\/+$/, '').toLowerCase();
+}
+
 function canonKind(kind) {
   const k = String(kind || '').toLowerCase().trim();
   return KIND_FOLD[k] || k;
@@ -3301,7 +3313,19 @@ async function renderCity(slug, tab, area) {
   if (token !== routeToken) return;
 
   let all = allRows(entry);
-  for (let j = 0; j < hotels.length; j++) { if (!hotels[j]._i) hotels[j]._i = 'h' + j; all.push(hotels[j]); }
+  /* A city can keep its hotels in its own file and in the hotels layer at the
+     same time (Granada, Spain is both). Both lists are wanted, but one hotel
+     must not be drawn twice, so a layer row is skipped when the city file
+     already holds the same link. Duplicates inside one source are left alone. */
+  const cityLinks = new Set();
+  for (let i = 0; i < all.length; i++) { const k = rowLinkKey(all[i]); if (k) cityLinks.add(k); }
+  for (let j = 0; j < hotels.length; j++) {
+    const k = rowLinkKey(hotels[j]);
+    if (k && cityLinks.has(k)) continue;
+    if (!hotels[j]._i) hotels[j]._i = 'h' + j;
+    if (k) cityLinks.add(k);
+    all.push(hotels[j]);
+  }
   /* An area is the same screen with the list narrowed to one neighbourhood. */
   if (area) all = all.filter(r => areaKey(r).toLowerCase() === area.toLowerCase());
   /* Whether this city's menus say anything about veg at all. Where they do
