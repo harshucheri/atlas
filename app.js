@@ -122,7 +122,7 @@ const state = {
   photoLoading: new Map(),
   menus: new Map(),
   menuLoading: new Map(),
-  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: readDiet(), menuVeg: readMenuVeg(), cats: new Set(), serves: new Set(), openNow: false },
+  filters: { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuDiet: readMenuDiet(), cats: new Set(), serves: new Set(), openNow: false },
   search: { q: '', rows: null, loading: false, error: null, areaIndex: null,
             attr: null, attrId: null, attrRows: null, attrSet: null, attrLoading: null },
   suggest: { list: null, started: false, rows: null, rowsLoading: null },
@@ -1232,6 +1232,13 @@ function vegState(r) {
 }
 /* Read during the first tick, before this file's own consts are initialised,
    so the key is written out rather than referenced. */
+function readMenuDiet() {
+  try {
+    const v = localStorage.getItem('atlas.menudiet');
+    return ['veg', 'egg', 'non', 'unknown'].indexOf(v) >= 0 ? v : 'all';
+  } catch (e) { return 'all'; }
+}
+function writeMenuDiet(v) { try { localStorage.setItem('atlas.menudiet', v); } catch (e) { } }
 function readMenuVeg() {
   try { return localStorage.getItem('atlas.menuveg') === '1'; } catch (e) { return false; }
 }
@@ -1435,7 +1442,7 @@ function writeDiet(v) {
 }
 
 function resetFilters() {
-  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuVeg: state.filters.menuVeg, cats: new Set(), serves: new Set(), openNow: false };
+  state.filters = { minRating: 4, minReviews: 0, priceBand: 'any', diet: 'all', menuDiet: state.filters.menuDiet, cats: new Set(), serves: new Set(), openNow: false };
 }
 
 /* The page a stalled phone can be asked to open: what the app was doing, how
@@ -3664,16 +3671,8 @@ async function renderCity(slug, tab, area) {
       toggles.append(tog('Open now', f.openNow, () => { f.openNow = !f.openNow; }));
     }
 
-    const vegRows = tabRows.filter(r => menuMarks(r) || vegClass(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
-    if (vegRows.length) {
-      /* One chip, three states, in the order he eats: veg, then veg with egg,
-         then everything. It reads as the same control at each step. */
-      toggles.append(tog(f.diet === 'veg' ? 'Veg' : f.diet === 'egg' ? 'Veg + egg' : 'All diets', f.diet !== 'all', () => {
-        f.diet = f.diet === 'all' ? 'veg' : f.diet === 'veg' ? 'egg' : 'all';
-        writeDiet(f.diet);
-        paint();
-      }));
-    }
+    /* No diet chip here: he filters veg at the menu of the place he is
+       reading, not across a city list. Nothing leaves a list for diet. */
     const secs = tabRows.map(r => (r.menu ? menuSections(r) : String(r.serves || '')));
     for (const [key, label] of [['drinks', 'Drinks'], ['alcohol', 'Alcohol'], ['dessert', 'Desserts']]) {
       const n = tabRows.filter((r, j) => (r.serves ? String(r.serves).indexOf(SERVE_LETTER[key]) >= 0 : (secs[j] && SERVES[key].test(secs[j])))).length;
@@ -4521,7 +4520,16 @@ function menuBlock(row) {
       const seen = new Set();
       const dishes = [];
       for (const m of bySection.get(sec)) {
-        if (state.filters.menuVeg && dishVeg(m) === 'non') continue;
+        const md = state.filters.menuDiet || 'all';
+        if (md !== 'all') {
+          const dv = dishVeg(m);
+          /* Unknown stays unknown: a dish nobody marked is its own state, not
+             a quiet non-veg. */
+          if (md === 'veg' && dv !== 'veg') continue;
+          if (md === 'egg' && !(dv === 'veg' || dv === 'egg')) continue;
+          if (md === 'non' && dv !== 'non') continue;
+          if (md === 'unknown' && dv) continue;
+        }
         const key = dishKey(m);
         if (seen.has(key)) continue;
         seen.add(key);
@@ -4540,25 +4548,45 @@ function menuBlock(row) {
           h('span', { class: 'menuprice' }, anyPrice ? dishPrice(m.price) : '')));
       }
     }
-    if (!list.children.length && state.filters.menuVeg) {
-      list.append(h('p', { class: 'menu-sub' }, 'No veg dishes are listed here. Turn this off to see the rest.'));
+    if (!list.children.length && (state.filters.menuDiet || 'all') !== 'all') {
+      list.append(h('p', { class: 'menu-sub' }, 'No dishes with that mark are listed here. Choose All to see the rest.'));
     }
     };
     /* The filter sits with the menu it filters, above the first section. It
        hides dishes, never the place: a restaurant with no veg dish left still
        stands, it simply has nothing to show here. */
-    if (raw.some(m => dishVeg(m) === 'non')) {
-      const vegBtn = h('button', {
-        class: 'chipbtn vegtoggle menuveg', type: 'button',
-        'aria-pressed': String(state.filters.menuVeg),
-        onclick: () => {
-          state.filters.menuVeg = !state.filters.menuVeg;
-          writeMenuVeg(state.filters.menuVeg);
-          vegBtn.setAttribute('aria-pressed', String(state.filters.menuVeg));
-          buildList();
-        }
-      }, h('span', { class: 'veg-mark' }), 'Veg dishes only');
-      box.append(vegBtn);
+    {
+      /* His marks, on the dishes of this one menu. Veg, veg with egg, non-veg
+         and the dishes nobody has marked, each with its own count so the row
+         says what is there before he taps it. */
+      const counts = { all: 0, veg: 0, egg: 0, non: 0, unknown: 0 };
+      for (const m of raw) {
+        const v = dishVeg(m);
+        counts.all++;
+        if (v === 'veg') { counts.veg++; counts.egg++; }
+        else if (v === 'egg') counts.egg++;
+        else if (v === 'non') counts.non++;
+        else counts.unknown++;
+      }
+      const opts = [['all', 'All'], ['veg', 'Veg'], ['egg', 'Veg + egg'], ['non', 'Non-veg'], ['unknown', 'Unknown']];
+      const row = h('div', { class: 'menudiet' });
+      const btns = new Map();
+      for (const [mode, label] of opts) {
+        if (mode !== 'all' && !counts[mode]) continue;
+        const b = h('button', {
+          class: 'chipbtn menudietbtn', type: 'button',
+          'aria-pressed': String((state.filters.menuDiet || 'all') === mode),
+          onclick: () => {
+            state.filters.menuDiet = mode;
+            writeMenuDiet(mode);
+            for (const [mm, bb] of btns) bb.setAttribute('aria-pressed', String(mm === mode));
+            buildList();
+          }
+        }, label, h('span', { class: 'menudietn' }, ' ' + counts[mode]));
+        btns.set(mode, b);
+        row.append(b);
+      }
+      box.append(row);
     if (cur !== priceCur && anyPrice) {
       box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));
     }
@@ -5414,16 +5442,15 @@ function openSheet(entry, kind) {
      own group with its own wording. It never removes a place from the list. */
   if (tabRows.some(r => canonKind(r.kind) === 'eat')) {
     const dishSeg = h('div', { class: 'segmented' });
-    const dishOpts = [['any', 'Any dish'], ['veg', 'Veg dishes only']];
+    const dishOpts = [['all', 'Any dish'], ['veg', 'Veg'], ['egg', 'Veg + egg'], ['non', 'Non-veg'], ['unknown', 'Unknown']];
     const dishBtns = new Map();
     for (const [mode, label] of dishOpts) {
-      const on = mode === 'veg' ? f.menuVeg : !f.menuVeg;
       const btn = h('button', {
-        class: 'seg', type: 'button', 'aria-pressed': String(on),
+        class: 'seg', type: 'button', 'aria-pressed': String((f.menuDiet || 'all') === mode),
         onclick: () => {
-          f.menuVeg = mode === 'veg';
-          writeMenuVeg(f.menuVeg);
-          for (const [m, b] of dishBtns) b.setAttribute('aria-pressed', String(m === 'veg' ? f.menuVeg : !f.menuVeg));
+          f.menuDiet = mode;
+          writeMenuDiet(mode);
+          for (const [m, b] of dishBtns) b.setAttribute('aria-pressed', String(m === mode));
           onChange();
         }
       }, label);
@@ -5431,7 +5458,7 @@ function openSheet(entry, kind) {
       dishSeg.append(btn);
     }
     body.append(group('In menus', dishSeg));
-    body.append(h('p', { class: 'fnote' }, 'Hides non-veg dishes inside a menu. Egg dishes stay, marked. No place leaves the list.'));
+    body.append(h('p', { class: 'fnote' }, 'Filters the dishes inside one place\'s menu. No place leaves the list.'));
   } else if (f.diet !== 'all') {
     /* the control cannot be offered here, so it cannot be left filtering */
     f.diet = 'all';
