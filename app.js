@@ -1298,30 +1298,21 @@ function dietDataPresent(rows) {
    unread rows, so the two overlap there: they are different questions, not
    opposites. Where the menu fields have not arrived yet, the older veg flag
    still answers, so a city that has not been patched behaves as it did. */
-function dietKeep(r, diet, dataPresent) {
+function dietKeep(r, diet) {
   if (diet === 'all') return true;
   const marks = menuMarks(r);
-  if (marks) {
-    /* Veg shows veg. Veg + egg shows both, which is what he eats. Non-veg
-       shows everything, so it keeps every row. */
-    if (diet === 'veg') return marks.veg;
-    if (diet === 'egg') return marks.veg || marks.egg;
-    return true;
-  }
-  if (dataPresent) {
-    if (diet === 'veg') return hasVeg(r) !== false;
-    if (diet === 'egg') return hasVeg(r) !== false;
-    if (diet === 'nonveg') return hasNonVeg(r) !== false;
-    return true;
-  }
-  const c = vegClass(r);
-  if (!c) return true;
-  if (diet === 'veg') return c !== 'nonveg';
-  if (diet === 'egg') return c !== 'nonveg';
-  if (diet === 'nonveg') return c !== 'veg';
+  /* Unknown is not non-veg. A row whose menu nobody has read stays in every
+     diet, so an unread city behaves as it always did and an older count of
+     zero never stands in for evidence. Only a menu that was read and shows
+     no veg dish takes a place out of the veg filter. */
+  if (!marks) return true;
+  /* Veg shows veg. Veg + egg shows both, which is what he eats. Non-veg
+     shows everything, so it keeps every row. */
+  if (diet === 'veg') return marks.veg;
+  if (diet === 'egg') return marks.veg || marks.egg;
   return true;
 }
-function dietMatches(r) { return dietKeep(r, state.filters.diet, !!state.dietData); }
+function dietMatches(r) { return dietKeep(r, state.filters.diet); }
 
 /* A field that should be text but arrived as a structure must not throw. Hours
    come as a week map on every row that carries a menu, so "(row.hours || '')"
@@ -3673,7 +3664,7 @@ async function renderCity(slug, tab, area) {
       toggles.append(tog('Open now', f.openNow, () => { f.openNow = !f.openNow; }));
     }
 
-    const vegRows = tabRows.filter(r => vegClass(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
+    const vegRows = tabRows.filter(r => menuMarks(r) || vegClass(r) || hasVeg(r) !== null || hasNonVeg(r) !== null);
     if (vegRows.length) {
       /* One chip, three states, in the order he eats: veg, then veg with egg,
          then everything. It reads as the same control at each step. */
