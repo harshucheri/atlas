@@ -551,5 +551,25 @@
       "place_id": "ChIJOzOUWMNVrhcRfPECMAizVG8"
     }
   ],
-  "rule": "A misfiled row that has nowhere better to go gets a distance note and stays in the file it is in. A misfiled row that has a real city file to move to gets moved. This list is the record of which is which, not a delete queue."
+  "rule": "A misfiled row that has nowhere better to go gets a distance note and stays in the file it is in. A misfiled row that has a real city file to move to gets moved. This list is the record of which is which, not a delete queue.",
+  "moved_to_their_own_city": [
+    {
+      "name": "Lalibela Ethiopian Restaurant and Cafe",
+      "moved_from": "lalibela",
+      "moved_to": "perth",
+      "city": "Perth",
+      "area": "Westminster",
+      "moved_on": "2026-12-29",
+      "reason": "Row was filed in Lalibela, Ethiopia, but its address is Westminster, Western Australia. A city file exists for its real city, so it moved rather than staying blank."
+    },
+    {
+      "name": "Ethiopian Restaurant - Cafe Lalibela",
+      "moved_from": "lalibela",
+      "moved_to": "vienna",
+      "city": "Vienna",
+      "area": "",
+      "moved_on": "2026-12-29",
+      "reason": "Row was filed in Lalibela, Ethiopia, but its address is Vienna, Austria. A city file exists for its real city, so it moved rather than staying blank."
+    }
+  ]
 }
