@@ -1,0 +1,21 @@
+{
+  "note": "Rows deleted from a city file because they were a second listing of a place the file already carries. One row per place: keep the listing with the better photograph and the stronger record, delete the other. Re-file nothing; if the keeper is ever removed, look here first.",
+  "rows": [
+    {
+      "city": "genoa",
+      "kept": "K Kaiseki Sushi Restaurant",
+      "deleted": "K Kaiseki Sushi Restaurant - Genova",
+      "deleted_on": "2026-12-29",
+      "reason": "Same restaurant, same place id 0x12d3435579838599:0x7fd54bfde8fc, two link forms. Google served both the same gallery.",
+      "deleted_link": "https://www.google.com/maps/place/K+Kaiseki+Sushi+Restaurant+-+Genova"
+    },
+    {
+      "city": "kano",
+      "kept": "Kano Zoo",
+      "deleted": "Kano Zoological Garden",
+      "deleted_on": "2026-12-29",
+      "reason": "One zoo under two listings. The garden page's address block reads 'Located in: Kano Zoo', the pins are 330 m apart on Zoo Road, and the name is used interchangeably. Kano Zoo is the main listing: 5,146 ratings and the state government website, against 686 for the garden row. Kano Zoo also carries the better frame, the entrance arch in daylight, against giraffes shot through reflective glass.",
+      "deleted_link": "https://www.google.com/maps/search/?api=1&query=Kano+Zoological+Garden&query_place_id=ChIJkWIiSbWBrhERKXdBEtOrJMA"
+    }
+  ]
+}
