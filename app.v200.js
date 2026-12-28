@@ -3368,7 +3368,9 @@ async function renderCity(slug, tab, area) {
      never show 68 and made the whole list look like it was losing rows. */
   /* Every row in the file is drawable, so the tab's number is the file's
      number. */
-  const drawable = () => true;
+  /* A tab's number follows the same floor as the list under it, so the count
+     never promises rows the page will not draw. */
+  const drawable = r => (Number(r && r.review_count) || 0) >= MIN_REVIEWS;
   const countOf = kind => all.filter(r => canonKind(r.kind) === kind && drawable(r)).length;
   let kind = tabToKind(tab);
   if (!kinds.includes(kind) || !countOf(kind)) {
