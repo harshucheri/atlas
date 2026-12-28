@@ -93,6 +93,13 @@ def main():
                   'geo.json', 'url-only.json', 'url-only-sources.json'}
     files = sorted(f for f in glob.glob(os.path.join(CITY_DIR, '*.json'))
                    if os.path.basename(f) not in NOT_A_CITY)
+    # A city whose file was removed - folded into another city, say - must leave
+    # the list with it. The counts below are refreshed per file, so an entry with
+    # no file would otherwise sit on the front page pointing at a 404.
+    present = {os.path.basename(f) for f in files}
+    if any(e.get('file') not in present for e in index['index']):
+        index['index'] = [e for e in index['index'] if e.get('file') in present]
+        entries = {e['file']: e for e in index['index']}
     for path in files:
         base = os.path.basename(path)
         data = json.load(open(path))
