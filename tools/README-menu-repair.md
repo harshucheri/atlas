@@ -131,3 +131,11 @@ The display side, when the field first appears in the city files:
 
 Do not render the field before it is in the data. Nothing in the app changes
 until a city file carries it.
+
+Pending, next to the marks change (ruled 29 Dec, not built yet):
+
+- where a dish carries two prices and a veg mark, say once on the sheet that the
+  mark applies to the first price: the first price is the veg version and the
+  second belongs to the non-veg one. The same place as the other heading note.
+- Do not build it until `price_nonveg` is actually in a city file. Until then
+  the case cannot arise. As of 29 Dec no city file carries the field.
