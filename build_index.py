@@ -150,7 +150,17 @@ def main():
             rec = [name, area_of(r), i, kind, r.get('rating'), r.get('review_count'), cat]
             packed.append(rec)
             counts[kind] += 1
-            for k in shard_keys(name):
+            # A row that carries a Latin alias is filed under that too, so a
+            # foreigner typing "Canton Tower" finds 广州塔. Nothing is
+            # transliterated: if the data has no Latin form, the row keeps only
+            # the keys its own name can make.
+            keys = shard_keys(name)
+            alias = r.get('alias')
+            if isinstance(alias, str) and alias.strip():
+                for k in shard_keys(alias):
+                    if k not in keys:
+                        keys.append(k)
+            for k in keys:
                 q[k][slug].append(rec)
             a = rec[1]
             if a and plausible(a):
