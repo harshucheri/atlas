@@ -3568,7 +3568,21 @@ async function renderCity(slug, tab, area) {
     crumb.hidden = !parts.length;
   };
   paintCrumb();
-  view.append(h('div', { class: 'stickybar' }, viewSwitch, crumb, tabs, picker, bar), list);
+  /* His bars, said plainly under the tabs: a thin tab is a bar being applied,
+     not rows going missing. The line only appears where the numbers differ. */
+  const floorLine = () => {
+    const f = KIND_FLOOR[canonKind(kind)];
+    if (!f) return '';
+    const total = all.filter(r => canonKind(r.kind) === kind).length;
+    const kept = countOf(kind);
+    if (!total || total === kept) return '';
+    const bar = f.strictRating
+      ? `above ${f.rating} with ${num(f.reviews)} ratings`
+      : `${f.rating} with ${num(f.reviews)} ratings`;
+    return `${num(kept)} of ${num(total)} clear ${bar}.`;
+  };
+  const floorNote = h('p', { class: 'floornote', style: 'margin:6px 0 0;font-size:12.5px;color:rgba(0,0,0,.55)' }, floorLine());
+  view.append(h('div', { class: 'stickybar' }, viewSwitch, crumb, tabs, picker, bar, floorNote), list);
   document.body.append(toTop);
 
   /* Every area in this city as a picker that stays on screen. The counts come
