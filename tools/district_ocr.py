@@ -517,12 +517,166 @@ def is_description(ln):
     return bool(letters) and letters[0].islower() and len(ln) > 3
 
 
+# The plausible band for a bare price on a page whose currency mark is printed
+# once, in the column header. The caller sets it from the prices already known
+# for the city, so a column of 2, 4, 8 (page numbers, calories, item indexes)
+# cannot pass as prices.
+CITY_PRICE_RANGE = [60, 3000]
+
+
+def set_city_price_range(lo, hi):
+    CITY_PRICE_RANGE[:] = [lo, hi]
+
+
+def read_bare_prices(im, parts, path):
+    """Read a page whose price column carries no per-line currency mark.
+
+    Some templates print the rupee sign once, in the header of the price
+    column, and then a bare number on every dish line. The price-anchored read
+    above sees no currency and returns nothing, so this pass is the only way in.
+
+    It is deliberately narrow. It runs only when the normal read found nothing,
+    and it writes nothing unless: at least three bare numbers share one
+    right-hand x band; a non-price token sits above them near that band, which
+    is the column header carrying the currency; the median number is a price a
+    person pays in this city; and at least three of those numbers pair one to
+    one with distinct name lines to their left. Fewer than three pairs is not a
+    menu, and it writes nothing at all.
+    """
+    W, H = im.size
+    nums = []
+    for i, x0, words in parts:
+        for w in words:
+            t = w['text'].strip('.,;:')
+            if re.fullmatch(r'\d{2,5}', t):
+                nums.append({'x': x0 + w['x'], 'y': w['y'],
+                             'v': int(t), 'part': i})
+    if len(nums) < 3:
+        return []
+    # The band is the densest cluster of numbers in x; prices in a column are
+    # right-aligned, so they share an x within a few pixels.
+    best = []
+    for n in nums:
+        band = [m for m in nums if abs(m['x'] - n['x']) <= 40]
+        if len(band) > len(best):
+            best = band
+    band = sorted(best, key=lambda n: n['y'])
+    uniq = []
+    for n in band:
+        if uniq and n['y'] - uniq[-1]['y'] < 14:
+            continue
+        uniq.append(n)
+    band = uniq
+    if len(band) < 3:
+        return []
+    vals = sorted(n['v'] for n in band)
+    med = vals[len(vals) // 2]
+    lo, hi = CITY_PRICE_RANGE
+    if not (lo <= med <= hi):
+        return []
+    bandx = min(n['x'] for n in band)
+    top = band[0]['y']
+    # The column header: a token above the first price and near the band that
+    # is not itself a price. That is where the currency mark is printed.
+    # The currency mark is a small glyph that tesseract often drops entirely,
+    # so the header is read from the page's own pixels: a little ink above the
+    # first price, inside the price column, and no more than a glyph's worth of
+    # it. A column of numbers with nothing printed above it fails this, which
+    # is what keeps page numbers and item indexes out.
+    header = False
+    for i, x0, words in parts:
+        for w in words:
+            if (w['y'] + w['h'] < top - 8
+                    and abs(x0 + w['x'] - bandx) <= 150
+                    and not re.fullmatch(r'\d{2,5}', w['text'].strip('.,;:'))):
+                header = True
+    if not header:
+        grey = im.convert('L')
+        box = grey.crop((max(0, bandx - 45), max(0, top - 120),
+                         min(W, bandx + 65), max(0, top - 10)))
+        px = list(box.get_flattened_data()) if hasattr(box, 'get_flattened_data') else list(box.getdata())
+        if px:
+            dark = sum(1 for v in px if v < 200) / len(px)
+            if 0.004 <= dark <= 0.08:
+                header = True
+    if not header:
+        return []
+    # Candidate name lines: every line printed left of the price band.
+    cand = []
+    crops = {}
+    for i, x0, words in parts:
+        if not words:
+            continue
+        if x0 >= bandx:
+            continue
+        crops[i] = im.crop((x0, 0, x0 + max(w['x'] + w['w'] for w in words) + 24, H))
+        for ln in group_lines(words):
+            right = max(w['x'] + w['w'] for w in ln)
+            if x0 + right >= bandx - 8:
+                continue
+            # The printed icon beside a name is often taller than the letters,
+            # so the line's face size is taken from its words that carry text.
+            # Reading the tallest box would make an ordinary dish line look
+            # like a heading and throw the dish away.
+            hs = sorted(w['h'] for w in ln
+                        if len(re.findall(r'[A-Za-z0-9]', w['text'])) >= 2) or \
+                 [w['h'] for w in ln]
+            cand.append({'i': i, 'ln': ln,
+                         'y': min(w['y'] for w in ln),
+                         'bot': max(w['y'] + w['h'] for w in ln),
+                         'h': hs[len(hs) // 2]})
+    if len(cand) < 3:
+        return []
+    heights = sorted(c['h'] for c in cand)
+    medh = heights[len(heights) // 2]
+    # Nearest line wins, one price per line, and the two must sit on the same
+    # baseline within a tolerance. A description line is closer to the name
+    # above it than to any price, so it does not take one.
+    used = {}
+    for n in band:
+        pcy = n['y']
+        pick = None
+        for c in cand:
+            if id(c) in used:
+                continue
+            dy = abs(c['y'] - pcy)
+            if dy > 34:
+                continue
+            if pick is None or dy < pick[0]:
+                pick = (dy, c)
+        if pick:
+            used[id(pick[1])] = n['v']
+    rows = []
+    for c in cand:
+        if id(c) not in used:
+            continue
+        ln = c['ln']
+        # A heading is set in a larger face than the dishes; it is not a dish.
+        # The tolerance is wide because a name printed beside a tall icon reads
+        # as a bigger line than it is, and a heading is already kept out by
+        # having no price on its own baseline.
+        if medh and c['h'] > medh * 1.9:
+            continue
+        if is_description(ln):
+            continue
+        name = clean(ln)
+        if not sane(name):
+            continue
+        rows.append({'img': os.path.basename(path), 'col': c['i'],
+                     'mark': mark_for(crops[c['i']], ln),
+                     'name': finish(name), 'price': used[id(c)], 'bare': 1})
+    if len(rows) < 3:
+        return []
+    return rows
+
+
 def read_image(path):
     im = Image.open(path)
     W, H = im.size
     cut = column_split(im)
     parts = [(0, cut), (cut, W)] if cut else [(0, W)]
     out = []
+    partwords = []
     for i, (x0, x1) in enumerate(parts):
         if x1 - x0 < 80:
             continue
@@ -531,6 +685,7 @@ def read_image(path):
         # blob scan it replaced built a visited set over every pixel and could
         # exhaust a small machine on a large page image.
         words = ocr_tsv(crop)
+        partwords.append((i, x0, words))
         pending = None
         lines = group_lines(words)
         # Some templates print the price on a baseline a little above or below
@@ -624,6 +779,14 @@ def read_image(path):
                         'name': finish(name), 'price': price})
             last_bottom = max(w['y'] + w['h'] for w in ln)
             pending = None
+    # A page in the header-currency layout can still yield one or two junk
+    # rows from the normal read (a footer number, a stray glyph pair). Anything
+    # under three rows is not a menu, so the bare-price pass gets the page and
+    # wins when it can read a real column.
+    if len(out) < 3:
+        bare = read_bare_prices(im, partwords, path)
+        if len(bare) >= 3:
+            out = bare
     return out
 
 
