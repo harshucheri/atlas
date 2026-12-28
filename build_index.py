@@ -86,8 +86,13 @@ def main():
     areas = collections.defaultdict(lambda: collections.Counter())
     cats = set()
     rows_total = 0
+    # Not city files, though they live beside them: geo is a lookup table and the
+    # url-only pair are harvest ledgers. Counting them as cities put 1,589 on the
+    # front of the app when there are 1,586.
+    NOT_A_CITY = {'index.json', 'search.json', 'suggest.json',
+                  'geo.json', 'url-only.json', 'url-only-sources.json'}
     files = sorted(f for f in glob.glob(os.path.join(CITY_DIR, '*.json'))
-                   if os.path.basename(f) not in ('index.json', 'search.json', 'suggest.json'))
+                   if os.path.basename(f) not in NOT_A_CITY)
     for path in files:
         base = os.path.basename(path)
         data = json.load(open(path))
