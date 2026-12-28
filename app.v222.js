@@ -3549,13 +3549,7 @@ async function renderCity(slug, tab, area) {
      the chip and the heading can never disagree: both say how many of the
      current tab's places are in that area. */
   const rail = h('div', { class: 'arearail cityareas' });
-  /* Twelve tiles is what a phone can scroll past without losing the list; past
-     that the tail is only reachable by dragging and might as well not exist. So
-     the rail shows the twelve biggest and, where there are more, one last tile
-     that says how many there really are and opens them in place. A city with
-     twelve or fewer draws exactly as it always did: no cap, no extra tile. */
-  const AREA_CAP = 12;
-  const drawRail = (groups, expanded) => {
+  const drawRail = groups => {
     /* With an area picked the picker already says where he is, and the tiles
        only push the list he asked for further down the screen. */
     if (area || state.areaPick) { rail.innerHTML = ''; rail.hidden = true; return; }
@@ -3567,9 +3561,7 @@ async function renderCity(slug, tab, area) {
     if (items.length < 2) { rail.innerHTML = ''; rail.hidden = true; return; }
     rail.hidden = false;
     rail.innerHTML = '';
-    const all = items.length;
-    const shown = (expanded || all <= AREA_CAP) ? items : items.slice(0, AREA_CAP);
-    for (const [name, rows] of shown) {
+    for (const [name, rows] of items) {
       const href = `#/area/${entry.slug}/${encodeURIComponent(name)}`;
       /* An area has no photograph of its own, so the tile carries the best one
          from inside it: the highest rated place in that area that has a
@@ -3633,19 +3625,6 @@ async function renderCity(slug, tab, area) {
         art,
         h('span', { class: 'areatile-name' }, name),
         h('span', { class: 'areatile-n' }, `${num(rows.length)} place${rows.length === 1 ? '' : 's'}`)));
-    }
-    /* The count in the label is the real number of areas, not the number on
-       screen: the tile is a door, and the door should say how big the room is. */
-    if (!expanded && all > AREA_CAP) {
-      rail.append(h('button', {
-        class: 'areatile areatile-all', type: 'button',
-        'aria-label': `Show all ${all} areas`,
-        onclick: () => drawRail(groups, true)
-      },
-        h('span', { class: 'areatile-art', style: 'display:flex;align-items:center;justify-content:center;background:var(--tile, rgba(127,127,127,.14));' },
-          h('span', { style: 'font-weight:650;font-size:15px;letter-spacing:.01em;' }, `All ${all}`)),
-        h('span', { class: 'areatile-name' }, `All ${all} areas`),
-        h('span', { class: 'areatile-n' }, 'tap to show every area')));
     }
   };
 
@@ -3712,9 +3691,20 @@ async function renderCity(slug, tab, area) {
      under All areas and nowhere else, and no placeholder stands in for it. */
   function areaLabel(r) { return areaKey(r); }
 
+  /* Past twelve areas the row stops being a menu and becomes a drag: the
+     twelve biggest stay and one last chip says how many there really are and
+     opens the rest in place. A city with twelve or fewer draws exactly as it
+     always did, with no extra chip. */
+  const AREA_ROW_CAP = 12;
+  let areaRowOpen = false;
+  let pickerItems = [];
+  let pickerTotal = 0;
+
   function drawPicker(items, total) {
     const keep = picker.scrollLeft;
     picker.innerHTML = '';
+    pickerItems = items;
+    pickerTotal = total;
     /* A second tap on the chosen chip clears it, the same state as All areas:
        the way out of a filter is the thing that put it there. Clearing drops
        ?a= from the URL too, so back and forward cannot land on an area the
@@ -3724,7 +3714,24 @@ async function renderCity(slug, tab, area) {
       onclick: () => setAreaPick(on || name === 'All areas' ? null : name)
     }, name, h('span', { class: 'pickchip-n' }, num(n)));
     picker.append(pick('All areas', total, !state.areaPick));
-    for (const [name, list] of items) picker.append(pick(name, list.length, state.areaPick === name));
+    const capped = !areaRowOpen && items.length > AREA_ROW_CAP;
+    let shown = capped ? items.slice(0, AREA_ROW_CAP) : items;
+    /* The picked area is never one of the hidden ones: a chip the reader
+       cannot see is a filter he cannot clear. */
+    if (state.areaPick && !shown.some(([n]) => n === state.areaPick)) {
+      const picked = items.find(([n]) => n === state.areaPick);
+      if (picked) shown = shown.concat([picked]);
+    }
+    for (const [name, list] of shown) picker.append(pick(name, list.length, state.areaPick === name));
+    if (capped) {
+      /* The count is the real number of areas, not the number on screen: the
+         chip is a door, and the door should say how big the room is. */
+      picker.append(h('button', {
+        class: 'pickchip pickchip-more', type: 'button',
+        'aria-label': `Show all ${items.length} areas`,
+        onclick: () => { areaRowOpen = true; drawPicker(pickerItems, pickerTotal); }
+      }, `All ${items.length} areas`, h('span', { class: 'pickchip-n' }, '\u203A')));
+    }
     picker.scrollLeft = keep;
     /* A page opened on a chosen area has to show which one it is, not leave the
        answer off the right-hand edge. */
