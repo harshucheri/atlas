@@ -4751,7 +4751,7 @@ function menuBlock(row) {
          printed icon on a menu we actually saw. He should know what he is
          looking at without having to ask. */
       if (raw.some(m => String((m && m.veg_source) || '').toLowerCase() === 'guessed')) {
-        box.append(h('p', { class: 'menu-sub' }, 'Veg marks are read from the dish names, not from the printed icons.'));
+        box.append(h('p', { class: 'menu-sub' }, 'Veg marks are read from dish names, not printed icons.'));
       }
     if (cur !== priceCur && anyPrice) {
       box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));

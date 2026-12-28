@@ -2060,5 +2060,5 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
    icon, so it does not get the same dot: the hatched fill says "worked out",
    the solid fill says "printed". The line under the menu says it in words. */
 .vegmark.guessed::after {
-  background: repeating-linear-gradient(45deg, currentColor 0 1px, transparent 1px 2.6px);
+  background: repeating-linear-gradient(45deg, currentColor 0 1.6px, transparent 1.6px 3.2px);
 }
