@@ -113,3 +113,21 @@ check: trim trailing `~`, `//` and dashes first (the menus print them), then
 flag a name under three characters, starting lowercase (mid-word), starting with
 a digit, starting with a non-alphanumeric character, a stray single letter before
 a capitalised word, or containing glyph runs.
+
+## Two printed prices per dish (agreed 29 Dec, not yet in the data)
+
+Some District pages print a veg price and a non-veg price on the same line, as
+`140 / 180`. The menus lane will write `price` as the first printed price - the
+veg one on those rows - and `price_nonveg` only where a second is printed.
+
+The display side, when the field first appears in the city files:
+
+- show both when both exist, in the order the page prints them;
+- show one when there is one;
+- never average them, never pick one silently, and never split a dish into two
+  rows to carry both prices, because that doubles the dish in every count and in
+  search;
+- a row with no `price_nonveg` renders exactly as it does today.
+
+Do not render the field before it is in the data. Nothing in the app changes
+until a city file carries it.
