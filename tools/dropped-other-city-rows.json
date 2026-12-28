@@ -596,6 +596,34 @@
    "area": "",
    "moved_on": "2026-12-29",
    "reason": "Row was filed in Lalibela, Ethiopia, but its address is Vienna, Austria. A city file exists for its real city, so it moved rather than staying blank."
+  },
+  {
+   "name": "Bandjoun Station",
+   "kind": "sight",
+   "category": "Art centre",
+   "moved_from": "limbe",
+   "moved_to": "bafoussam",
+   "city": "Bafoussam",
+   "area": "Bandjoun",
+   "moved_on": "2026-12-29",
+   "reason": "Filed in Limbe, Cameroon, but its address is B.P 52, Bandjoun, West Region, about 250 km from Limbe. Bandjoun has no city file; Bafoussam does and is 30 km from it, inside the day-trip line, so it moved there rather than staying blank.",
+   "link": "https://www.google.com/maps/search/?api=1&query=Bandjoun+Station&query_place_id=ChIJl1RAXjeQXxARLdq7kKTfTfM",
+   "place_id": "ChIJl1RAXjeQXxARLdq7kKTfTfM",
+   "source_commit": "20c7931f1"
+  },
+  {
+   "name": "Bamun Sultan Palace",
+   "kind": "sight",
+   "category": "Palace",
+   "moved_from": "limbe",
+   "moved_to": "bafoussam",
+   "city": "Bafoussam",
+   "area": "Foumban",
+   "moved_on": "2026-12-29",
+   "reason": "Filed in Limbe, Cameroon, but its address is PWM2+6H7, Foumban, about 300 km from Limbe. Foumban has no city file; Bafoussam does and is 60 km from it, inside the day-trip line, so it moved there rather than staying blank.",
+   "link": "https://www.google.com/maps/search/?api=1&query=Bamun+Sultan+Palace&query_place_id=ChIJDYhg0WeZ9RARviEP6jN9tU4",
+   "place_id": "ChIJDYhg0WeZ9RARviEP6jN9tU4",
+   "source_commit": "20c7931f1"
   }
  ],
  "duplicate_check_rule": "Before deleting a row as a duplicate, check the target file at the commit BEFORE the move. A check run after the move finds the row you just put there and calls it the original - that is how two real restaurants in Perth and Vienna were nearly deleted from Lalibela on 29 Dec. A real duplicate has both place ids visible in both files at the same commit."
