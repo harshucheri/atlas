@@ -524,5 +524,19 @@
       "link": "https://www.google.com/maps/search/?api=1&query=Ljubljana+Free+Tour&query_place_id=ChIJabFMSWItZUcRVHTV1EVHTOg",
       "place_id": "ChIJabFMSWItZUcRVHTV1EVHTOg"
     }
+  ],
+  "blank_filing_faults": [
+    {
+      "name": "Bale Mountains National Park",
+      "kind": "sight",
+      "category": "Park",
+      "belongs_in": "Rira (Bale zone)",
+      "country": "Ethiopia",
+      "kept_blank_in": "gondar",
+      "recorded_on": "2026-12-29",
+      "reason": "Address is Rira, in Bale zone about 700 km south of Gondar. The row stays in gondar.json with no photo rather than being dropped, and is not framed from a wrong-city gallery.",
+      "link": "https://www.google.com/maps/search/?api=1&query=Bale+Mountains+National+Park&query_place_id=ChIJFzr6JsI4thcR7BzEfxBOjjk",
+      "place_id": "ChIJFzr6JsI4thcR7BzEfxBOjjk"
+    }
   ]
 }
