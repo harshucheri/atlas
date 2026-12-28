@@ -104,6 +104,32 @@
       "link": "https://www.google.com/maps/search/?api=1&query=Cross+River+National+Park&query_place_id=ChIJRaD05NymXRAR07InCVZA_rg",
       "place_id": "ChIJRaD05NymXRAR07InCVZA_rg",
       "source_commit": "351cf36f"
+    },
+    {
+      "name": "Olduvai Gorge Museum",
+      "kind": "sight",
+      "category": "Museum",
+      "belongs_in": "Ngorongoro Conservation Area",
+      "country": "Tanzania",
+      "dropped_from": "dodoma",
+      "dropped_on": "2026-12-29",
+      "reason": "not in Dodoma; no city file for Ngorongoro Conservation Area",
+      "link": "https://www.google.com/maps/search/?api=1&query=Olduvai+Gorge+Museum&query_place_id=ChIJDxJPE3yGMxgR_zfbhGcowII",
+      "place_id": "ChIJDxJPE3yGMxgR_zfbhGcowII",
+      "source_commit": "pending"
+    },
+    {
+      "name": "Gombe National Park",
+      "kind": "sight",
+      "category": "Park",
+      "belongs_in": "Kigoma",
+      "country": "Tanzania",
+      "dropped_from": "dodoma",
+      "dropped_on": "2026-12-29",
+      "reason": "not in Dodoma; no city file for Kigoma",
+      "link": "https://www.google.com/maps/search/?api=1&query=Gombe+National+Park&query_place_id=ChIJwUvFEicbvxkR7rLQ9TMyFX8",
+      "place_id": "ChIJwUvFEicbvxkR7rLQ9TMyFX8",
+      "source_commit": "pending"
     }
   ],
   "removed_operators": [
