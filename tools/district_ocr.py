@@ -527,7 +527,9 @@ def read_image(path):
         if x1 - x0 < 80:
             continue
         crop = im.crop((x0, 0, x1, H))
-        blobs = find_blobs(crop)
+        # The mark is read from the icon's own box in mark_for(); the page-wide
+        # blob scan it replaced built a visited set over every pixel and could
+        # exhaust a small machine on a large page image.
         words = ocr_tsv(crop)
         pending = None
         lines = group_lines(words)
