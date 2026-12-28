@@ -1,0 +1,1226 @@
+{
+ "note": "Name-based misfile scan over every city file, 2026-12-29. A row is flagged when its description or area names a place that is also an atlas city. Almost every pair here is a district or neighbourhood that shares a name with a city file (Bali/Ubud, Madrid/Salamanca, Delhi/Dwarka, Algiers/Hydra), not a misfile: a city file does not store the row address, so names alone cannot settle it. Kept as the false-positive list so the next name-based scan starts from a known baseline. Real misfiles are found by reading the address on the place page, which is why the photo lanes flag them as they go.",
+ "rows_scanned": 88121,
+ "flagged_rows": 679,
+ "pairs": [
+  {
+   "city": "bali",
+   "city_country": "Indonesia",
+   "name_that_matched": "ubud",
+   "that_name_is_city": "ubud",
+   "that_city_country": "Indonesia",
+   "rows": 81,
+   "examples": [
+    "Monkey Cave Espresso Ubud",
+    "Rice Fields Walk",
+    "Subak Juwuk Manis Rice fields walk"
+   ]
+  },
+  {
+   "city": "bali",
+   "city_country": "Indonesia",
+   "name_that_matched": "seminyak",
+   "that_name_is_city": "seminyak",
+   "that_city_country": "Indonesia",
+   "rows": 73,
+   "examples": [
+    "Potato Head Sunset Park",
+    "OCEAN GRAND BEACH BALI",
+    "Uma Garden Bali"
+   ]
+  },
+  {
+   "city": "santiago-de-compostela",
+   "city_country": "Spain",
+   "name_that_matched": "a coruña",
+   "that_name_is_city": "a-coruna",
+   "that_city_country": "Spain",
+   "rows": 58,
+   "examples": [
+    "Miradoiro da Catedral",
+    "Cathedral of Santiago de Compostela",
+    "Parque da Alameda"
+   ]
+  },
+  {
+   "city": "sitges",
+   "city_country": "Spain",
+   "name_that_matched": "barcelona",
+   "that_name_is_city": "barcelona",
+   "that_city_country": "Spain",
+   "rows": 37,
+   "examples": [
+    "Cinema El Retiro Sitges",
+    "Tanto Gusto (menjar amb amor)",
+    "Casinet Sitges"
+   ]
+  },
+  {
+   "city": "madrid",
+   "city_country": "Spain",
+   "name_that_matched": "salamanca",
+   "that_name_is_city": "salamanca",
+   "that_city_country": "Spain",
+   "rows": 36,
+   "examples": [
+    "National Museum of Archaeology",
+    "Lázaro Galdiano Museum",
+    "Sweet Space Museum"
+   ]
+  },
+  {
+   "city": "scottsdale",
+   "city_country": "United States",
+   "name_that_matched": "phoenix",
+   "that_name_is_city": "phoenix",
+   "that_city_country": "United States",
+   "rows": 29,
+   "examples": [
+    "Phoenix Zoo",
+    "Tovrea Castle at Carraro Heights",
+    "Musical Instrument Museum"
+   ]
+  },
+  {
+   "city": "delhi",
+   "city_country": "India",
+   "name_that_matched": "dwarka",
+   "that_name_is_city": "dwarka",
+   "that_city_country": "India",
+   "rows": 28,
+   "examples": [
+    "ISKCON Temple Dwarka Delhi",
+    "Swami Shraddhanad Park",
+    "Dwarka Kalibari"
+   ]
+  },
+  {
+   "city": "jerez-de-la-frontera",
+   "city_country": "Spain",
+   "name_that_matched": "cádiz",
+   "that_name_is_city": "cadiz",
+   "that_city_country": "Spain",
+   "rows": 22,
+   "examples": [
+    "Restaurante Tuga",
+    "Mantúa | Israel Ramos | Restaurante Jerez de la Frontera",
+    "Tabankino Tabanco Gourmet"
+   ]
+  },
+  {
+   "city": "bali",
+   "city_country": "Indonesia",
+   "name_that_matched": "denpasar",
+   "that_name_is_city": "denpasar",
+   "that_city_country": "Indonesia",
+   "rows": 21,
+   "examples": [
+    "YUME 夢 l Japanese Dining",
+    "Lava Gastrobar & Grill",
+    "AHK DIMSUM l 中式点心"
+   ]
+  },
+  {
+   "city": "ronda",
+   "city_country": "Spain",
+   "name_that_matched": "málaga",
+   "that_name_is_city": "malaga",
+   "that_city_country": "Spain",
+   "rows": 20,
+   "examples": [
+    "Puente Nuevo. Centro de Interpretación",
+    "Jardines De Cuenca",
+    "Restaurante Las Tablas"
+   ]
+  },
+  {
+   "city": "marbella",
+   "city_country": "Spain",
+   "name_that_matched": "málaga",
+   "that_name_is_city": "malaga",
+   "that_city_country": "Spain",
+   "rows": 19,
+   "examples": [
+    "Team4you Outdoor Adventure Activities",
+    "Luini Seaview",
+    "Koi Marbella"
+   ]
+  },
+  {
+   "city": "ayia-napa",
+   "city_country": "Cyprus",
+   "name_that_matched": "famagusta",
+   "that_name_is_city": "famagusta",
+   "that_city_country": "Cyprus",
+   "rows": 11,
+   "examples": [
+    "Water Sports Landa Beach",
+    "Fantasy boat Party",
+    "Monument of Peace"
+   ]
+  },
+  {
+   "city": "mauritius",
+   "city_country": "Mauritius",
+   "name_that_matched": "belle mare",
+   "that_name_is_city": "belle-mare",
+   "that_city_country": "Mauritius",
+   "rows": 11,
+   "examples": [
+    "Ambre",
+    "LUX Belle Mare",
+    "Sunshine Fusion Restaurant"
+   ]
+  },
+  {
+   "city": "pune",
+   "city_country": "India",
+   "name_that_matched": "lonavala",
+   "that_name_is_city": "lonavala",
+   "that_city_country": "India",
+   "rows": 11,
+   "examples": [
+    "Imagicaa Theme Park",
+    "Fiori",
+    "Fiori"
+   ]
+  },
+  {
+   "city": "gurgaon",
+   "city_country": "India",
+   "name_that_matched": "dwarka",
+   "that_name_is_city": "dwarka",
+   "that_city_country": "India",
+   "rows": 10,
+   "examples": [
+    "Hanuman Ji Temple Sector 23 Dwarka New Delhi",
+    "Jain Mandir sector 10 dwarka",
+    "ISKCON Temple Dwarka Delhi"
+   ]
+  },
+  {
+   "city": "mauritius",
+   "city_country": "Mauritius",
+   "name_that_matched": "flic en flac",
+   "that_name_is_city": "flic-en-flac",
+   "that_city_country": "Mauritius",
+   "rows": 9,
+   "examples": [
+    "Créole Shack",
+    "PizzArt",
+    "Pakbo Restaurant"
+   ]
+  },
+  {
+   "city": "cairo",
+   "city_country": "Egypt",
+   "name_that_matched": "giza",
+   "that_name_is_city": "giza",
+   "that_city_country": "Egypt",
+   "rows": 8,
+   "examples": [
+    "Soul Pyramids View",
+    "Soul Pyramids View",
+    "PANORAMA view pyramids"
+   ]
+  },
+  {
+   "city": "chennai",
+   "city_country": "India",
+   "name_that_matched": "mahabalipuram",
+   "that_name_is_city": "mahabalipuram",
+   "that_city_country": "India",
+   "rows": 8,
+   "examples": [
+    "Marmoris Beach Lounge",
+    "Marmoris Beach Lounge",
+    "The Wharf 2.0 - Radisson BLU Templebay"
+   ]
+  },
+  {
+   "city": "mauritius",
+   "city_country": "Mauritius",
+   "name_that_matched": "port louis",
+   "that_name_is_city": "port-louis",
+   "that_city_country": "Mauritius",
+   "rows": 8,
+   "examples": [
+    "KFC VUT Port-Louis",
+    "Riva Waterfront Restaurant & Lounge",
+    "Ocean Basket Port Louis"
+   ]
+  },
+  {
+   "city": "salamanca",
+   "city_country": "Spain",
+   "name_that_matched": "madrid",
+   "that_name_is_city": "madrid",
+   "that_city_country": "Spain",
+   "rows": 8,
+   "examples": [
+    "CURRY & CANELA RESTAURANTE HINDU, INDIO, NEPALI",
+    "Brunch & Cake",
+    "Restaurante Italiano Florencia"
+   ]
+  },
+  {
+   "city": "mauritius",
+   "city_country": "Mauritius",
+   "name_that_matched": "grand baie",
+   "that_name_is_city": "grand-baie",
+   "that_city_country": "Mauritius",
+   "rows": 7,
+   "examples": [
+    "Zaka",
+    "Restaurant Coolen Chez Ram",
+    "La Rougaille Creole"
+   ]
+  },
+  {
+   "city": "umhlanga",
+   "city_country": "South Africa",
+   "name_that_matched": "durban",
+   "that_name_is_city": "durban",
+   "that_city_country": "South Africa",
+   "rows": 7,
+   "examples": [
+    "Mugg & Bean Umhlanga Sands",
+    "Butcher Boys uMhlanga",
+    "The Chefs' Table"
+   ]
+  },
+  {
+   "city": "boston",
+   "city_country": "United States",
+   "name_that_matched": "cambridge",
+   "that_name_is_city": "cambridge",
+   "that_city_country": "United Kingdom",
+   "rows": 6,
+   "examples": [
+    "The Harvard Museum of Natural History",
+    "Great Dome",
+    "Harvard Square"
+   ]
+  },
+  {
+   "city": "cali",
+   "city_country": "Colombia",
+   "name_that_matched": "san pedro",
+   "that_name_is_city": "san-pedro",
+   "that_city_country": "Belize",
+   "rows": 6,
+   "examples": [
+    "Piropo Restaurante",
+    "Los Santos Food Trucks",
+    "Bulevar del Río Cali"
+   ]
+  },
+  {
+   "city": "cartagena",
+   "city_country": "Colombia",
+   "name_that_matched": "san diego",
+   "that_name_is_city": "san-diego",
+   "that_city_country": "United States",
+   "rows": 6,
+   "examples": [
+    "Walls of Cartagena",
+    "Los Tacos del Gordo",
+    "La Cevichería"
+   ]
+  },
+  {
+   "city": "fethiye",
+   "city_country": "Turkey",
+   "name_that_matched": "tuzla",
+   "that_name_is_city": "tuzla",
+   "that_city_country": "Bosnia and Herzegovina",
+   "rows": 6,
+   "examples": [
+    "Trio Cafe (Fethiye Kahvaltı ve Pizza)",
+    "Sahil Lokantaları 1",
+    "İzmir Balık Pişiricisi"
+   ]
+  },
+  {
+   "city": "protaras",
+   "city_country": "Cyprus",
+   "name_that_matched": "famagusta",
+   "that_name_is_city": "famagusta",
+   "that_city_country": "Cyprus",
+   "rows": 6,
+   "examples": [
+    "Fig Tree",
+    "Fig Tree Bay",
+    "Turtle Beach"
+   ]
+  },
+  {
+   "city": "cape-town",
+   "city_country": "South Africa",
+   "name_that_matched": "victoria",
+   "that_name_is_city": "victoria-2",
+   "that_city_country": "Malta",
+   "rows": 5,
+   "examples": [
+    "Grand Africa Café & Beach",
+    "Cape Town Diamond Museum",
+    "Two Oceans Aquarium"
+   ]
+  },
+  {
+   "city": "cordoba-2",
+   "city_country": "Spain",
+   "name_that_matched": "sur",
+   "that_name_is_city": "sur",
+   "that_city_country": "Oman",
+   "rows": 5,
+   "examples": [
+    "Roman Bridge of Córdoba",
+    "Torre de la Calahorra",
+    "Statue of St. Archangel Raphael"
+   ]
+  },
+  {
+   "city": "hurghada",
+   "city_country": "Egypt",
+   "name_that_matched": "el gouna",
+   "that_name_is_city": "el-gouna",
+   "that_city_country": "Egypt",
+   "rows": 5,
+   "examples": [
+    "Sea Cinema El Gouna",
+    "Cook’s Club El Gouna (Adults Only)",
+    "Cook’s Club El Gouna (Adults Only)"
+   ]
+  },
+  {
+   "city": "cali",
+   "city_country": "Colombia",
+   "name_that_matched": "granada",
+   "that_name_is_city": "granada-es",
+   "that_city_country": "Spain",
+   "rows": 4,
+   "examples": [
+    "Storia D'Amore Granada",
+    "Platillos Voladores",
+    "Odiseo Bistro"
+   ]
+  },
+  {
+   "city": "cuenca",
+   "city_country": "Ecuador",
+   "name_that_matched": "cuenca",
+   "that_name_is_city": "cuenca-2",
+   "that_city_country": "Spain",
+   "rows": 4,
+   "examples": [
+    "Plaza El Otorongo",
+    "Hotel Posada del Rey",
+    "Hotel Boutique Santa Lucia"
+   ]
+  },
+  {
+   "city": "protaras",
+   "city_country": "Cyprus",
+   "name_that_matched": "ayia napa",
+   "that_name_is_city": "ayia-napa",
+   "that_city_country": "Cyprus",
+   "rows": 4,
+   "examples": [
+    "Cpt Marko Cruises",
+    "Discovery Cruises Cyprus",
+    "Nelia Gardens"
+   ]
+  },
+  {
+   "city": "ferrara",
+   "city_country": "Italy",
+   "name_that_matched": "bologna",
+   "that_name_is_city": "bologna",
+   "that_city_country": "Italy",
+   "rows": 3,
+   "examples": [
+    "Bologna Cooking Class",
+    "Cook Italy Cooking Classes",
+    "Cooking Class in Bologna | COOKING ITALY"
+   ]
+  },
+  {
+   "city": "los-angeles",
+   "city_country": "United States",
+   "name_that_matched": "venice",
+   "that_name_is_city": "venice",
+   "that_city_country": "Italy",
+   "rows": 3,
+   "examples": [
+    "Cafe Gratitude",
+    "The Butcher's Daughter",
+    "Gjelina"
+   ]
+  },
+  {
+   "city": "pune",
+   "city_country": "India",
+   "name_that_matched": "nanded",
+   "that_name_is_city": "nanded",
+   "that_city_country": "India",
+   "rows": 3,
+   "examples": [
+    "Butterfly Trampoline Park | Sinhgad Road",
+    "Silver Fitness and Sports Club | Dhayari",
+    "Silver Fitness and Sports Club | Dhayari"
+   ]
+  },
+  {
+   "city": "santiago-de-los-caballeros",
+   "city_country": "Dominican Republic",
+   "name_that_matched": "santiago",
+   "that_name_is_city": "santiago",
+   "that_city_country": "Chile",
+   "rows": 3,
+   "examples": [
+    "Orion Wellness",
+    "Casa de Arte",
+    "Casa de Arte"
+   ]
+  },
+  {
+   "city": "sintra",
+   "city_country": "Portugal",
+   "name_that_matched": "cascais",
+   "that_name_is_city": "cascais",
+   "that_city_country": "Portugal",
+   "rows": 3,
+   "examples": [
+    "Four Adventures Boat Tours",
+    "Dolphin Explorers",
+    "Katerina Boat"
+   ]
+  },
+  {
+   "city": "stellenbosch",
+   "city_country": "South Africa",
+   "name_that_matched": "cape town",
+   "that_name_is_city": "cape-town",
+   "that_city_country": "South Africa",
+   "rows": 3,
+   "examples": [
+    "Stellenbosch wine tractor",
+    "Vredenheim Big Cats Park",
+    "Tokara Wine Estate"
+   ]
+  },
+  {
+   "city": "algiers",
+   "city_country": "Algeria",
+   "name_that_matched": "hydra",
+   "that_name_is_city": "hydra",
+   "that_city_country": "Greece",
+   "rows": 2,
+   "examples": [
+    "Heycat Coffee Shop - Coffee & Brunch",
+    "Érudit Connect lounge"
+   ]
+  },
+  {
+   "city": "baie-sainte-anne",
+   "city_country": "Seychelles",
+   "name_that_matched": "grand anse",
+   "that_name_is_city": "grand-anse",
+   "that_city_country": "Grenada",
+   "rows": 2,
+   "examples": [
+    "Anse Georgette",
+    "Anse St. Jose"
+   ]
+  },
+  {
+   "city": "boston",
+   "city_country": "United States",
+   "name_that_matched": "brighton",
+   "that_name_is_city": "brighton",
+   "that_city_country": "United Kingdom",
+   "rows": 2,
+   "examples": [
+    "In House Cafe",
+    "The Stockyard Restaurant"
+   ]
+  },
+  {
+   "city": "bran",
+   "city_country": "Romania",
+   "name_that_matched": "brașov",
+   "that_name_is_city": "brasov",
+   "that_city_country": "Romania",
+   "rows": 2,
+   "examples": [
+    "Inchirieri ATV Moieciu - Buggy",
+    "Club Vila Bran"
+   ]
+  },
+  {
+   "city": "canberra",
+   "city_country": "Australia",
+   "name_that_matched": "kingston",
+   "that_name_is_city": "kingston",
+   "that_city_country": "Jamaica",
+   "rows": 2,
+   "examples": [
+    "East Hotel and Apartments",
+    "East Hotel and Apartments"
+   ]
+  },
+  {
+   "city": "cartagena",
+   "city_country": "Colombia",
+   "name_that_matched": "marbella",
+   "that_name_is_city": "marbella",
+   "that_city_country": "Spain",
+   "rows": 2,
+   "examples": [
+    "Bondo Hometel",
+    "Bondo Hometel"
+   ]
+  },
+  {
+   "city": "colombo",
+   "city_country": "Sri Lanka",
+   "name_that_matched": "galle",
+   "that_name_is_city": "galle",
+   "that_city_country": "Sri Lanka",
+   "rows": 2,
+   "examples": [
+    "The Manhattan Fish Market",
+    "Nuga Gama"
+   ]
+  },
+  {
+   "city": "florianopolis",
+   "city_country": "Brazil",
+   "name_that_matched": "campeche",
+   "that_name_is_city": "campeche",
+   "that_city_country": "Mexico",
+   "rows": 2,
+   "examples": [
+    "Hotel Natur Campeche",
+    "Hotel Natur Campeche"
+   ]
+  },
+  {
+   "city": "guadalajara",
+   "city_country": "Mexico",
+   "name_that_matched": "victoria",
+   "that_name_is_city": "victoria-2",
+   "that_city_country": "Malta",
+   "rows": 2,
+   "examples": [
+    "Mr. Pampas Guadalajara",
+    "Pizza Clandestina"
+   ]
+  },
+  {
+   "city": "hong-kong",
+   "city_country": "Hong Kong",
+   "name_that_matched": "aberdeen",
+   "that_name_is_city": "aberdeen",
+   "that_city_country": "United Kingdom",
+   "rows": 2,
+   "examples": [
+    "Water World Ocean Park Hong Kong",
+    "Ocean Park"
+   ]
+  },
+  {
+   "city": "lagos",
+   "city_country": "Nigeria",
+   "name_that_matched": "lagos",
+   "that_name_is_city": "lagos-2",
+   "that_city_country": "Portugal",
+   "rows": 2,
+   "examples": [
+    "Badagry Slave Museum, Badagry Town",
+    "Mobee Royal Family Slave Relics Museum Badagry"
+   ]
+  },
+  {
+   "city": "lusail",
+   "city_country": "Qatar",
+   "name_that_matched": "doha",
+   "that_name_is_city": "doha",
+   "that_city_country": "Qatar",
+   "rows": 2,
+   "examples": [
+    "Divan Lusail Boulevard",
+    "Royal Cup Restaurant & Speciality Coffee"
+   ]
+  },
+  {
+   "city": "mexico-city",
+   "city_country": "Mexico",
+   "name_that_matched": "santa fe",
+   "that_name_is_city": "santa-fe",
+   "that_city_country": "United States",
+   "rows": 2,
+   "examples": [
+    "Casa Prime Santa Fe",
+    "Texas Roadhouse Santa Fe"
+   ]
+  },
+  {
+   "city": "nesebar",
+   "city_country": "Bulgaria",
+   "name_that_matched": "burgas",
+   "that_name_is_city": "burgas",
+   "that_city_country": "Bulgaria",
+   "rows": 2,
+   "examples": [
+    "Pirates of the Caribbean - mini waterpark",
+    "Nesebar"
+   ]
+  },
+  {
+   "city": "palm-beach",
+   "city_country": "Aruba",
+   "name_that_matched": "oranjestad",
+   "that_name_is_city": "oranjestad",
+   "that_city_country": "Aruba",
+   "rows": 2,
+   "examples": [
+    "Lola Taqueria",
+    "Quinta del Carmen"
+   ]
+  },
+  {
+   "city": "phuket",
+   "city_country": "Thailand",
+   "name_that_matched": "krabi",
+   "that_name_is_city": "krabi",
+   "that_city_country": "Thailand",
+   "rows": 2,
+   "examples": [
+    "Chinpracha House",
+    "Blue Elephant Phuket Cooking School & Restaurant"
+   ]
+  },
+  {
+   "city": "sopot",
+   "city_country": "Poland",
+   "name_that_matched": "gdańsk",
+   "that_name_is_city": "gdansk",
+   "that_city_country": "Poland",
+   "rows": 2,
+   "examples": [
+    "Jelitkowo Beach",
+    "Wieża widokowa na wzgórzu Pachołek"
+   ]
+  },
+  {
+   "city": "toronto",
+   "city_country": "Canada",
+   "name_that_matched": "scarborough",
+   "that_name_is_city": "scarborough",
+   "that_city_country": "Trinidad and Tobago",
+   "rows": 2,
+   "examples": [
+    "Toronto Zoo",
+    "Northern Smokes"
+   ]
+  },
+  {
+   "city": "valletta",
+   "city_country": "Malta",
+   "name_that_matched": "st julian's",
+   "that_name_is_city": "st-julian-s",
+   "that_city_country": "Malta",
+   "rows": 2,
+   "examples": [
+    "Bianco's Pizza & Burgers",
+    "Asian Kingdom - Spinola"
+   ]
+  },
+  {
+   "city": "alkmaar",
+   "city_country": "Netherlands",
+   "name_that_matched": "bergen",
+   "that_name_is_city": "bergen",
+   "that_city_country": "Norway",
+   "rows": 1,
+   "examples": [
+    "Museum Kranenburgh"
+   ]
+  },
+  {
+   "city": "bacalar",
+   "city_country": "Mexico",
+   "name_that_matched": "sur",
+   "that_name_is_city": "sur",
+   "that_city_country": "Oman",
+   "rows": 1,
+   "examples": [
+    "Bacalar Beach Club"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "city_country": "India",
+   "name_that_matched": "varanasi",
+   "that_name_is_city": "varanasi",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Bengaluru Shooterz Sports Arena"
+   ]
+  },
+  {
+   "city": "boston",
+   "city_country": "United States",
+   "name_that_matched": "charlestown",
+   "that_name_is_city": "charlestown",
+   "that_city_country": "Saint Kitts and Nevis",
+   "rows": 1,
+   "examples": [
+    "USS Constitution"
+   ]
+  },
+  {
+   "city": "buenos-aires",
+   "city_country": "Argentina",
+   "name_that_matched": "montevideo",
+   "that_name_is_city": "montevideo",
+   "that_city_country": "Uruguay",
+   "rows": 1,
+   "examples": [
+    "La Reverde parrillita vegana"
+   ]
+  },
+  {
+   "city": "cape-town",
+   "city_country": "South Africa",
+   "name_that_matched": "boston",
+   "that_name_is_city": "boston",
+   "that_city_country": "United States",
+   "rows": 1,
+   "examples": [
+    "Jack Muller & Danie Uys District Park"
+   ]
+  },
+  {
+   "city": "chennai",
+   "city_country": "India",
+   "name_that_matched": "kovalam",
+   "that_name_is_city": "kovalam",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Surf Turf"
+   ]
+  },
+  {
+   "city": "cuenca",
+   "city_country": "Ecuador",
+   "name_that_matched": "santa ana",
+   "that_name_is_city": "santa-ana",
+   "that_city_country": "El Salvador",
+   "rows": 1,
+   "examples": [
+    "Quebrada Oscura"
+   ]
+  },
+  {
+   "city": "darbhanga",
+   "city_country": "India",
+   "name_that_matched": "patna",
+   "that_name_is_city": "patna",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Timezone City Centre Mall | Patna"
+   ]
+  },
+  {
+   "city": "dehradun",
+   "city_country": "India",
+   "name_that_matched": "raipur",
+   "that_name_is_city": "raipur",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Khalanga War Memorial"
+   ]
+  },
+  {
+   "city": "durban",
+   "city_country": "South Africa",
+   "name_that_matched": "windermere",
+   "that_name_is_city": "windermere",
+   "that_city_country": "United Kingdom",
+   "rows": 1,
+   "examples": [
+    "People's Park"
+   ]
+  },
+  {
+   "city": "famagusta",
+   "city_country": "Cyprus",
+   "name_that_matched": "tuzla",
+   "that_name_is_city": "tuzla",
+   "that_city_country": "Bosnia and Herzegovina",
+   "rows": 1,
+   "examples": [
+    "Saint Barnabas Monastery"
+   ]
+  },
+  {
+   "city": "gaya",
+   "city_country": "India",
+   "name_that_matched": "patna",
+   "that_name_is_city": "patna",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Timezone City Centre Mall | Patna"
+   ]
+  },
+  {
+   "city": "george-town-2",
+   "city_country": "Cayman Islands",
+   "name_that_matched": "savannah",
+   "that_name_is_city": "savannah",
+   "that_city_country": "United States",
+   "rows": 1,
+   "examples": [
+    "Pedro St. James, National Historic Site"
+   ]
+  },
+  {
+   "city": "glasgow",
+   "city_country": "United Kingdom",
+   "name_that_matched": "alexandria",
+   "that_name_is_city": "alexandria",
+   "that_city_country": "Egypt",
+   "rows": 1,
+   "examples": [
+    "Loch Lomond & The Trossachs National Park"
+   ]
+  },
+  {
+   "city": "haridwar",
+   "city_country": "India",
+   "name_that_matched": "dehradun",
+   "that_name_is_city": "dehradun",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Blaaze | Dehradun"
+   ]
+  },
+  {
+   "city": "havana",
+   "city_country": "Cuba",
+   "name_that_matched": "san ignacio",
+   "that_name_is_city": "san-ignacio",
+   "that_city_country": "Belize",
+   "rows": 1,
+   "examples": [
+    "Old Town Square"
+   ]
+  },
+  {
+   "city": "jakarta",
+   "city_country": "Indonesia",
+   "name_that_matched": "kota",
+   "that_name_is_city": "kota",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Belly Bandit Menteng"
+   ]
+  },
+  {
+   "city": "johannesburg",
+   "city_country": "South Africa",
+   "name_that_matched": "la rochelle",
+   "that_name_is_city": "la-rochelle",
+   "that_city_country": "France",
+   "rows": 1,
+   "examples": [
+    "James Hall Museum of Transport"
+   ]
+  },
+  {
+   "city": "kralendijk",
+   "city_country": "Bonaire",
+   "name_that_matched": "rincon",
+   "that_name_is_city": "rincon",
+   "that_city_country": "Puerto Rico",
+   "rows": 1,
+   "examples": [
+    "Cultural Park Mangazina di Rei"
+   ]
+  },
+  {
+   "city": "lonavala",
+   "city_country": "India",
+   "name_that_matched": "nanded",
+   "that_name_is_city": "nanded",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Butterfly Trampoline Park | Sinhgad Road"
+   ]
+  },
+  {
+   "city": "los-angeles",
+   "city_country": "United States",
+   "name_that_matched": "valencia",
+   "that_name_is_city": "valencia",
+   "that_city_country": "Spain",
+   "rows": 1,
+   "examples": [
+    "Six Flags Magic Mountain"
+   ]
+  },
+  {
+   "city": "los-angeles",
+   "city_country": "United States",
+   "name_that_matched": "san marino",
+   "that_name_is_city": "san-marino",
+   "that_city_country": "San Marino",
+   "rows": 1,
+   "examples": [
+    "The Huntington Library, Art Museum, and Botanical Gardens"
+   ]
+  },
+  {
+   "city": "mdina",
+   "city_country": "Malta",
+   "name_that_matched": "rabat",
+   "that_name_is_city": "rabat",
+   "that_city_country": "Morocco",
+   "rows": 1,
+   "examples": [
+    "The Wignacourt Museum"
+   ]
+  },
+  {
+   "city": "medellin",
+   "city_country": "Colombia",
+   "name_that_matched": "las palmas",
+   "that_name_is_city": "las-palmas",
+   "that_city_country": "Spain",
+   "rows": 1,
+   "examples": [
+    "Sancho Paisa - Las Palmas"
+   ]
+  },
+  {
+   "city": "mexico-city",
+   "city_country": "Mexico",
+   "name_that_matched": "granada",
+   "that_name_is_city": "granada-es",
+   "that_city_country": "Spain",
+   "rows": 1,
+   "examples": [
+    "Museo Soumaya"
+   ]
+  },
+  {
+   "city": "muzaffarpur",
+   "city_country": "India",
+   "name_that_matched": "patna",
+   "that_name_is_city": "patna",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Timezone City Centre Mall | Patna"
+   ]
+  },
+  {
+   "city": "nanded",
+   "city_country": "India",
+   "name_that_matched": "pune",
+   "that_name_is_city": "pune",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Nanded City Eco Park"
+   ]
+  },
+  {
+   "city": "newcastle-upon-tyne",
+   "city_country": "United Kingdom",
+   "name_that_matched": "stanley",
+   "that_name_is_city": "stanley",
+   "that_city_country": "Falkland Islands",
+   "rows": 1,
+   "examples": [
+    "Beamish - The Living Museum of the North"
+   ]
+  },
+  {
+   "city": "noida",
+   "city_country": "India",
+   "name_that_matched": "greater noida",
+   "that_name_is_city": "greater-noida",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Superco – Gaming & Entertainment Arena | Greater Noida"
+   ]
+  },
+  {
+   "city": "praia",
+   "city_country": "Cabo Verde",
+   "name_that_matched": "santa maria",
+   "that_name_is_city": "santa-maria",
+   "that_city_country": "Cabo Verde",
+   "rows": 1,
+   "examples": [
+    "Art Kafé, Cabo Verde"
+   ]
+  },
+  {
+   "city": "puebla",
+   "city_country": "Mexico",
+   "name_that_matched": "la paz",
+   "that_name_is_city": "la-paz",
+   "that_city_country": "Bolivia",
+   "rows": 1,
+   "examples": [
+    "La Estancia Argentina"
+   ]
+  },
+  {
+   "city": "puerto-varas",
+   "city_country": "Chile",
+   "name_that_matched": "san juan",
+   "that_name_is_city": "san-juan",
+   "that_city_country": "Puerto Rico",
+   "rows": 1,
+   "examples": [
+    "Puerto Varas Plaza de Armas"
+   ]
+  },
+  {
+   "city": "quito",
+   "city_country": "Ecuador",
+   "name_that_matched": "cuenca",
+   "that_name_is_city": "cuenca-2",
+   "that_city_country": "Spain",
+   "rows": 1,
+   "examples": [
+    "Basilica and Convent of San Francisco"
+   ]
+  },
+  {
+   "city": "rabat",
+   "city_country": "Morocco",
+   "name_that_matched": "hassan",
+   "that_name_is_city": "hassan",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Arts Villa"
+   ]
+  },
+  {
+   "city": "ramallah",
+   "city_country": "Palestine",
+   "name_that_matched": "jerusalem",
+   "that_name_is_city": "jerusalem",
+   "that_city_country": "Israel",
+   "rows": 1,
+   "examples": [
+    "Castalita Restaurant"
+   ]
+  },
+  {
+   "city": "rishikesh",
+   "city_country": "India",
+   "name_that_matched": "dehradun",
+   "that_name_is_city": "dehradun",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Blaaze | Dehradun"
+   ]
+  },
+  {
+   "city": "saharanpur",
+   "city_country": "India",
+   "name_that_matched": "dehradun",
+   "that_name_is_city": "dehradun",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Blaaze | Dehradun"
+   ]
+  },
+  {
+   "city": "san-diego",
+   "city_country": "United States",
+   "name_that_matched": "cardiff",
+   "that_name_is_city": "cardiff",
+   "that_city_country": "United Kingdom",
+   "rows": 1,
+   "examples": [
+    "Pacific Coast Grill"
+   ]
+  },
+  {
+   "city": "santiago-de-compostela",
+   "city_country": "Spain",
+   "name_that_matched": "santiago",
+   "that_name_is_city": "santiago",
+   "that_city_country": "Chile",
+   "rows": 1,
+   "examples": [
+    "Paseo del río Sarela"
+   ]
+  },
+  {
+   "city": "st-george-s-2",
+   "city_country": "Grenada",
+   "name_that_matched": "constantine",
+   "that_name_is_city": "constantine",
+   "that_city_country": "Algeria",
+   "rows": 1,
+   "examples": [
+    "Grand Étang National Park"
+   ]
+  },
+  {
+   "city": "thiruvananthapuram",
+   "city_country": "India",
+   "name_that_matched": "kovalam",
+   "that_name_is_city": "kovalam",
+   "that_city_country": "India",
+   "rows": 1,
+   "examples": [
+    "Grove Beach"
+   ]
+  },
+  {
+   "city": "tripoli",
+   "city_country": "Lebanon",
+   "name_that_matched": "tripoli",
+   "that_name_is_city": "tripoli-2",
+   "that_city_country": "Libya",
+   "rows": 1,
+   "examples": [
+    "Samad Tours"
+   ]
+  },
+  {
+   "city": "veracruz",
+   "city_country": "Mexico",
+   "name_that_matched": "zaragoza",
+   "that_name_is_city": "zaragoza",
+   "that_city_country": "Spain",
+   "rows": 1,
+   "examples": [
+    "Mardel"
+   ]
+  }
+ ]
+}
