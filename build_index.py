@@ -179,18 +179,20 @@ def main():
     # v184 packed the shards this way and the app has read them this way since.
     # A build that wrote one file per key instead left q/s.json missing and the
     # app saying "the search index did not load" for every query.
-    qb = collections.defaultdict(dict)
-    for k, by_city in q.items():
-        qb[k[0] if 'a' <= k[0] <= 'z' else '_'][k] = by_city
+    # One file per three-letter key: q/res.json -> {k: {res: {slug: rows}}},
+    # and the app asks for exactly the key it needs. A letter file was one
+    # download for every query in that letter - 623 KB for s - while the median
+    # key is 0.3 KB and the worst, res, is 160 KB.
     old_q = set(os.listdir(os.path.join(IDX, 'q')))
-    for letter, keys in qb.items():
-        with open(os.path.join(IDX, 'q', letter + '.json'), 'w') as fh:
-            json.dump({'k': keys}, fh, ensure_ascii=False, separators=(',', ':'))
-        old_q.discard(letter + '.json')
-    # Stale three-letter shards are left in place: harmless, nothing reads them,
-    # and deleting four thousand files on this volume takes minutes.
-    for stale in ():
-        os.remove(os.path.join(IDX, 'q', stale))
+    for k, by_city in q.items():
+        with open(os.path.join(IDX, 'q', k + '.json'), 'w') as fh:
+            json.dump({'k': {k: by_city}}, fh, ensure_ascii=False, separators=(',', ':'))
+        old_q.discard(k + '.json')
+    # The letter files the app used to ask for are dead weight now: 24 MB of
+    # them. Only those 27 go; the key files stay put.
+    for stale in sorted(old_q):
+        if len(stale) == 6 and stale.endswith('.json'):
+            os.remove(os.path.join(IDX, 'q', stale))
     for slug, payload in places.items():
         with open(os.path.join(IDX, 'places', slug + '.json'), 'w') as fh:
             json.dump(payload, fh, ensure_ascii=False, separators=(',', ':'))

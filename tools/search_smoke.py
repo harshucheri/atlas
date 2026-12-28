@@ -42,13 +42,13 @@ def shard_key(s):
     return joined[:3] if joined else None
 
 
-def load_letter(letter, live):
+def load_key(key, live):
     if live:
         import urllib.request
-        url = 'https://harshucheri.github.io/atlas/data/cities/idx/q/%s.json' % letter
+        url = 'https://harshucheri.github.io/atlas/data/cities/idx/q/%s.json' % key
         with urllib.request.urlopen(url + '?cb=smoke') as fh:
             return json.load(fh)
-    path = os.path.join(IDX, 'q', letter + '.json')
+    path = os.path.join(IDX, 'q', key + '.json')
     if not os.path.exists(path):
         raise SystemExit('missing shard %s: the app asks for this file and would say '
                          '"the search index did not load"' % path)
@@ -63,16 +63,15 @@ def main():
         key = shard_key(query)
         if not key:
             print('FAIL  %-26r no key at all (%s)' % (query, why)); bad += 1; continue
-        letter = key[0] if 'a' <= key[0] <= 'z' else '_'
         try:
-            shard = load_letter(letter, live)
+            shard = load_key(key, live)
         except SystemExit as e:
             print('FAIL  %-26r %s' % (query, e)); bad += 1; continue
         rows = (shard.get('k') or {}).get(key) or {}
         names = [r[0] for city in rows.values() for r in city]
         hit = any(fold(want) == fold(n) for n in names)
-        print('%s  %-26r key %-4s shard %s  %d names  want %r' % (
-            'ok  ' if hit else 'FAIL', query, key, letter, len(names), want))
+        print('%s  %-26r key %-4s %d names  want %r' % (
+            'ok  ' if hit else 'FAIL', query, key, len(names), want))
         if not hit:
             bad += 1
     print('%d of %d cases found%s' % (len(CASES) - bad, len(CASES),
