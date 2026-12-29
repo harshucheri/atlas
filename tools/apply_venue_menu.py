@@ -18,23 +18,34 @@ rows = doc['rows'] if isinstance(doc, dict) else doc
 
 
 def layouts(d):
+    # Six shapes, not four: row-per-line and compact each with or without a
+    # trailing newline, and indent 1 or 2 each with or without one. Toronto and
+    # Mumbai are indent 1 with no newline; Delhi is indent 1 with one.
     out = []
     if isinstance(d, list):
-        out.append(('rowperline', '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in d) + ']'))
-    out.append(('compact', json.dumps(d, ensure_ascii=False, separators=(',', ':'))))
-    out.append(('indent1', json.dumps(d, ensure_ascii=False, indent=1) + '\n'))
+        body = '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in d) + ']'
+        for tail in ('', '\n'):
+            out.append(('rowperline' + ('_nl' if tail else ''), body + tail))
+    flat = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+    for tail in ('', '\n'):
+        out.append(('compact' + ('_nl' if tail else ''), flat + tail))
+    for ind in (1, 2):
+        for tail in ('', '\n'):
+            out.append(('indent%d%s' % (ind, '_nl' if tail else ''), json.dumps(d, ensure_ascii=False, indent=ind) + tail))
     return out
 
 
 dump = None
 for name, text in layouts(doc):
     if text == raw:
-        if name == 'rowperline':
-            dump = lambda d: '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in d) + ']'
-        elif name == 'compact':
-            dump = lambda d: json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+        tail = '\n' if name.endswith('_nl') else ''
+        if name.startswith('rowperline'):
+            dump = lambda d, tail=tail: '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in d) + ']' + tail
+        elif name.startswith('compact'):
+            dump = lambda d, tail=tail: json.dumps(d, ensure_ascii=False, separators=(',', ':')) + tail
         else:
-            dump = lambda d: json.dumps(d, ensure_ascii=False, indent=1) + '\n'
+            ind = int(name[6])
+            dump = lambda d, ind=ind, tail=tail: json.dumps(d, ensure_ascii=False, indent=ind) + tail
         print('layout:', name)
         break
 if dump is None:

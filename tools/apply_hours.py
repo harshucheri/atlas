@@ -12,6 +12,16 @@ def detect(raw,d):
     flat=json.dumps(d,ensure_ascii=False,separators=(',',':'))
     for tail in ('\n',''):
         if flat+tail==raw: return (lambda doc,tail=tail: json.dumps(doc,ensure_ascii=False,separators=(',',':'))+tail)
+    # 29 Dec, after the has_menu pass: there are six shapes, not four. Toronto and
+    # Mumbai are indent 1 with no trailing newline; Delhi is indent 1 with one;
+    # 485 files are one compact row per line with a trailing newline.
+    if isinstance(d,list):
+        for tail in ('\n',''):
+            if body+tail==raw: return (lambda doc,tail=tail: body_of(doc)+tail)
+    for ind in (1,2):
+        for tail in ('','\n'):
+            if json.dumps(d,ensure_ascii=False,indent=ind)+tail==raw:
+                return (lambda doc,ind=ind,tail=tail: json.dumps(doc,ensure_ascii=False,indent=ind)+tail)
     for ind in (1,2):
         s=json.dumps(d,ensure_ascii=False,indent=ind)
         for tail in ('\n',''):

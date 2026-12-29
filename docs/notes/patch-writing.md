@@ -127,3 +127,19 @@ The consequence is that some cities now resolve to zero where they used to
 resolve a handful. That is correct rather than a regression, and the resolver
 writes `weak_box_note` into the patch so the file says why without anyone having
 to reconstruct this argument.
+
+## Six shapes, not four
+
+City files come in six layouts, and a detector that knows four skips a third of
+the corpus without saying so:
+
+    one compact row per line, with or without a trailing newline   (485 files have the newline)
+    one compact line, with or without a trailing newline           (Riyadh)
+    indent 1, with or without a trailing newline                   (Toronto and Mumbai have no newline; Delhi has one)
+    indent 2, with or without a trailing newline
+
+On 29 Dec the has_menu pass silently skipped every city it could not reproduce
+and reported ten changed rows instead of 693; the only reason it wrote nothing is
+that it counts before it writes. Every applier now refuses on a shape it cannot
+reproduce rather than guessing, and `tools/apply_hours.py`,
+`tools/apply_venue_menu.py` and `tools/apply_links.py` all know the six.
