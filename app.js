@@ -1596,7 +1596,7 @@ function renderLicences() {
     entry('Wikimedia Commons',
       'The free library. A photograph comes under the licence printed beside it: CC BY and CC BY-SA allow reuse and modification as long as the credit and the licence travel with the picture; CC0, public domain and no-known-restrictions place no conditions on reuse.'),
     entry('Google Maps place galleries',
-      'Most cards are illustrated from the place\u2019s own Google Maps gallery. Those pictures identify the place and are not licensed to the guide for reuse.'),
+      'Most cards are illustrated from the place\u2019s own Google Maps gallery. Those pictures identify the place and are not licensed to the guide for reuse. That covers the pictures we host as well as the ones a card falls back to when no frame has been curated for that venue: those are hotlinked from the gallery, so they can change or vanish, and they carry the same rights position as the rest.'),
     entry('Booking.com',
       'Hotel photographs come from the property\u2019s Booking.com listing. They are the property\u2019s own pictures, shown to identify the hotel, not licensed for reuse.'),
     entry('Venue websites',

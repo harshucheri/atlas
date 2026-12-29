@@ -103,3 +103,7 @@ So the verification line for a batch reads "built to a 1000 px long edge, none
 upscaled", and the check is tools/frame_size_check.py <city>, which reports anything
 under 1000 on the long edge and exits non-zero. Older frames from the base ingest
 (before the re-encode work) can be smaller; they are reported, not rewritten.
+
+## Hotlinked frames are photographs too
+
+A row with no curated `photo_file` still draws a picture: `rowImages()` falls back to `imgs`, then `img`, then `photo`, all hotlinked from the place's Google gallery. Those rows count as framed for a reader, and they sit in the weakest rights position in the atlas - no licence, and a URL we do not control that can rot. Any licensing question about the atlas photographs covers these rows as well as the curated frames we host.
