@@ -333,6 +333,24 @@ contradiction, because it says nothing about the venue either way. A contradicti
 is a title that names a different business: Gurgaon row 179, "Reflex - Bar,
 Brewery, Dining", whose own district page now serves "Porche Brewpub | Sector 66".
 
+**A listing page is a pointer, not an identity, so a confirmation has to be
+re-tested.** On 29 December 2026 the district page for Reflex - Bar, Brewery,
+Dining at Sector 50 began serving Porche Brewpub at Sector 66: same URL, another
+business, and the menu on our row had silently become someone else's. In a random
+sample of 221 district-linked live menus that was 1 case, 0.5 per cent. That rate
+is why `tools/menu_basis_recheck.py` exists and why it runs on a cadence -
+quarterly to start - over every row whose basis is a listing page's title. It
+writes what no longer matches to `tools/menu/basis-review-queue.json` and changes
+nothing itself: a person reads the queue, because a title that has changed may mean
+a closed venue, a repointed page or a wrong row, and only a person can tell those
+apart. The 0.5 per cent is the figure that justifies the cadence and it will move,
+so it is recorded with its date rather than as a fact about the corpus.
+
+A row whose link is a google listing is unconfirmable by this test and is recorded
+that way - tested, and the page cannot answer - rather than skipped. On 29 December
+that was paris 39, dubai 35 and singapore 23, every one of them a page whose title
+is only "Google Maps".
+
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
