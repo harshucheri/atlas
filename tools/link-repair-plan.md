@@ -177,6 +177,12 @@ and Hatta Heritage Village went in on clean name matches under the wider box. Th
 a documented exclave, not a loosened rule: the name rule and the duplicate guard still
 apply unchanged.
 
+### The third route: an identical token set (owner's rule, 2026-12-29)
+
 A name whose tokens are identical in a different order is the same name - "Theatre of
 Digital Art (TODA)" and "TODA - Theatre of Digital Art" - and is accepted where the
-first-token test would otherwise reject it.
+first-token test would otherwise reject it. The condition is exact: the two token sets
+must be equal, not merely overlapping, and the row must still pass the city box.
+
+So there are three routes, each narrow enough that a wrong place cannot slip through on
+it: name prefix or suffix, an exact rating-and-count match, and an identical token set.
