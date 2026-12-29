@@ -5814,7 +5814,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Villino+Favaloro-Di+Stefano/data=!4m7!3m6!1s0x1319ef5c9886222d:0x1729eaa16820c40b!8m2!3d38.1236917!4d13.3484874!16s%2Fg%2F122hcw5_!19sChIJLSKGmFzvGRMRC8QgaKHqKRc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/villino-favaloro-di-stefano-centro-storico.webp",
@@ -5828,7 +5828,41 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJLSKGmFzvGRMRC8QgaKHqKRc"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJLSKGmFzvGRMRC8QgaKHqKRc",
+  "hours_week": {
+   "tue": [
+    [
+     "08:30",
+     "13:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "13:30"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "13:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "13:30"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "13:30"
+    ]
+   ],
+   "mon": [],
+   "sun": []
+  }
  },
  {
   "name": "Foro Italico",
@@ -5878,7 +5912,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Parco+d%27Orleans/data=!4m7!3m6!1s0x1319ef64b3957e35:0x3a8108586fac21d8!8m2!3d38.109146!4d13.3526179!16s%2Fg%2F121_4t69!19sChIJNX6Vs2TvGRMR2CGsb1gIgTo",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/parco-d-orleans-centro-storico.webp",
@@ -5890,7 +5924,71 @@
    "photos/palermo/parco-d-orleans-centro-storico-4.webp",
    "photos/palermo/parco-d-orleans-centro-storico-5.webp"
   ],
-  "area_clean": "Centro Storico"
+  "area_clean": "Centro Storico",
+  "hours_week": {
+   "tue": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "16:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "16:30"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "16:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "16:30"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "16:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "16:30"
+    ]
+   ],
+   "mon": []
+  },
+  "hours_note": "Two windows a day are the park gate’s opening hours, not a venue’s service hours."
  },
  {
   "name": "Ponte dell'Ammiraglio",
@@ -5940,7 +6038,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Torre+di+San+Nicol%C3%B2/data=!4m7!3m6!1s0x1319e589f19a6cbf:0xdff82f51b175fd25!8m2!3d38.1116487!4d13.3598161!16s%2Fg%2F11bw8m2nsm!19sChIJv2ya8YnlGRMRJf11sVEv-N8",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Tower of the church of San Nicolo on the Cassaro.",
   "state": "Sicily",
   "photo_file": "photos/palermo/torre-di-san-nicolo-centro-storico.webp",
@@ -5954,7 +6052,22 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJv2ya8YnlGRMRJf11sVEv-N8"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJv2ya8YnlGRMRJf11sVEv-N8",
+  "hours_week": {
+   "thu": [
+    [
+     "19:30",
+     "20:30"
+    ]
+   ],
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "hours_note": "One printed window a week, Thursday 19:30-20:30: the page states it plainly and a tower with a single volunteer opening is a schedule rather than a parse, so it ships as printed."
  },
  {
   "name": "Palazzo Alliata Villafranca",
@@ -5973,7 +6086,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Palazzo+Alliata+Villafranca/data=!4m7!3m6!1s0x1319e58a5e0cd6c1:0x913235dca049474d!8m2!3d38.1145137!4d13.3602049!16s%2Fg%2F121bk87y!19sChIJwdYMXorlGRMRTUdJoNw1MpE",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/palazzo-alliata-villafranca-centro-storico.webp",
@@ -5987,7 +6100,37 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJwdYMXorlGRMRTUdJoNw1MpE"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJwdYMXorlGRMRTUdJoNw1MpE",
+  "hours_week": {
+   "mon": [
+    [
+     "10:30",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:30",
+     "17:30"
+    ]
+   ],
+   "sat": [
+    [
+     "10:30",
+     "17:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:30",
+     "17:30"
+    ]
+   ],
+   "tue": [],
+   "wed": [],
+   "thu": []
+  },
+  "hours_note": "Open Friday to Monday 10:30-17:30; Tuesday, Wednesday and Thursday are printed Closed and ship as closed days."
  },
  {
   "name": "Palazzo Forcella De Seta",
