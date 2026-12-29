@@ -1,0 +1,3778 @@
+{
+ "generated": "2026-12-30",
+ "what": "Live menus with no basis, checked against the page they came from: the listing page title against the row name, whole name first (accents folded, ampersands and apostrophes normalised), tokens of four letters or more only after. confirmed = the page names the venue; contradicted = it names a different business; unconfirmable = the page title is only the platform name.",
+ "totals": {
+  "confirmed": 363,
+  "contradicted": 1,
+  "unconfirmable": 101
+ },
+ "by_city": {
+  "bangkok": {
+   "unconfirmable": 4
+  },
+  "bengaluru": {
+   "confirmed": 82
+  },
+  "delhi": {
+   "confirmed": 81
+  },
+  "dubai": {
+   "unconfirmable": 35
+  },
+  "faridabad": {
+   "confirmed": 13
+  },
+  "ghaziabad": {
+   "confirmed": 10
+  },
+  "greater-noida": {
+   "confirmed": 8
+  },
+  "gurgaon": {
+   "confirmed": 49,
+   "contradicted": 1
+  },
+  "hyderabad": {
+   "confirmed": 50
+  },
+  "noida": {
+   "confirmed": 70
+  },
+  "paris": {
+   "unconfirmable": 39
+  },
+  "singapore": {
+   "unconfirmable": 23
+  }
+ },
+ "contradicted": [
+  {
+   "city": "gurgaon",
+   "row": 179,
+   "name": "Reflex - Bar, Brewery, Dining",
+   "why": "the page title reads: Porche Brewpub | Sector 66, Gurgaon | Book Table"
+  }
+ ],
+ "rows": [
+  {
+   "city": "bengaluru",
+   "row": 648,
+   "name": "Copper Chimney",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Copper Chimney | Mahadevapura, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 483,
+   "name": "Chelvies Coffee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Chelvies Coffee | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 441,
+   "name": "Asia Alive - DoubleTree Suites By Hilton",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries asia, alive, doubletree, suites, hilton"
+  },
+  {
+   "city": "bengaluru",
+   "row": 384,
+   "name": "Mainland China",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mainland China | Church Street, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 706,
+   "name": "Jamavar - The Leela Palace",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries jamavar, leela, palace"
+  },
+  {
+   "city": "bengaluru",
+   "row": 764,
+   "name": "Gladia Brewery & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries gladia, brewery"
+  },
+  {
+   "city": "bengaluru",
+   "row": 646,
+   "name": "Biergarten",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Biergarten | Mahadevapura, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 548,
+   "name": "Onesta",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Onesta | JP Nagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 546,
+   "name": "Harley's Fine Baking",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Harley's Fine Baking | JP Nagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 355,
+   "name": "Mangroove Taproom and Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mangroove Taproom and Kitchen | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 663,
+   "name": "Shao- Radisson Blu Outer Ring Road",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries shao, radisson, outer, ring, road"
+  },
+  {
+   "city": "bengaluru",
+   "row": 736,
+   "name": "Green Onion",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Green Onion | Residency Road, Bangalore | Chinese Restaurant"
+  },
+  {
+   "city": "bengaluru",
+   "row": 672,
+   "name": "Helen's Place",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Helen's Place | Marathahalli, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 366,
+   "name": "boCHE & Shakesbierre - Brewpub & Club",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries boche, shakesbierre, brewpub, club"
+  },
+  {
+   "city": "bengaluru",
+   "row": 703,
+   "name": "Ranch",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ranch | Nelamangala Town, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 682,
+   "name": "Rim Naam - The Oberoi",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries naam, oberoi"
+  },
+  {
+   "city": "bengaluru",
+   "row": 713,
+   "name": "Maayaa",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Maayaa | Race Course Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 489,
+   "name": "Element3",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Element3 | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 428,
+   "name": "Arogya Ahaara",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Arogya Ahaara | HSR, Bangalore | South Indian Restaurant"
+  },
+  {
+   "city": "bengaluru",
+   "row": 718,
+   "name": "Pari",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Pari | Rajajinagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 758,
+   "name": "Roxie",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Roxie | Sarjapur Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 784,
+   "name": "Nandhini Deluxe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Nandhini Deluxe | St. Marks Road, Bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 564,
+   "name": "Gnome",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Gnome | Kadubeesanahalli, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 368,
+   "name": "Cahoots",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cahoots | Brigade Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 755,
+   "name": "Founders Brewery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Founders Brewery | Sanjay Nagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 665,
+   "name": "Ironhill Bengaluru",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ironhill Bengaluru | Marathahalli, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 328,
+   "name": "Saffron Vegetarian Cuisine",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Saffron Vegetarian Cuisine | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 438,
+   "name": "Broadway - The Gourmet Theatre",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries broadway, gourmet, theatre"
+  },
+  {
+   "city": "bengaluru",
+   "row": 733,
+   "name": "Alchemy",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Alchemy | Residency Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 789,
+   "name": "Night Owl Sky Lounge",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Night Owl Sky Lounge | Ulsoor, Bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 439,
+   "name": "Sichuan",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sichuan | HSR, Bangalore | Chinese Restaurant | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 638,
+   "name": "Oz by Kebapci",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Oz by Kebapci | Lavelle Road, Bangalore | Turkish Restaurant"
+  },
+  {
+   "city": "bengaluru",
+   "row": 451,
+   "name": "Mūru Mūru",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mūru Mūru | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 361,
+   "name": "Communiti",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Communiti | Brigade Road, Bangalore | Continental Restaurant"
+  },
+  {
+   "city": "bengaluru",
+   "row": 772,
+   "name": "Hoot Craftwork 2.0",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Hoot Craftwork 2.0 | Sarjapur Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 511,
+   "name": "Maya",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Maya | Jayanagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 390,
+   "name": "Molly's Courtyard",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Molly's Courtyard | Cunningham Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 660,
+   "name": "PAUL",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: PAUL | Malleshwaram, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 794,
+   "name": "Nusa Tropical Brewvilla",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Nusa Tropical Brewvilla | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 626,
+   "name": "Drunken Daddy",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Drunken Daddy | Koramangala 7th Block, Bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 506,
+   "name": "Kahani - Craft Bar And Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries kahani, craft"
+  },
+  {
+   "city": "bengaluru",
+   "row": 533,
+   "name": "Ambedo Restaurant & Cocktail Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries ambedo, cocktail"
+  },
+  {
+   "city": "delhi",
+   "row": 334,
+   "name": "Havemore",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Havemore - Bikaner House | New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 395,
+   "name": "Delhi Club House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Delhi Club House | R K Puram, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 299,
+   "name": "Elito Coffee Eatery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Elito Coffee Eatery | New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 335,
+   "name": "Roslyn Coffee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Roslyn Coffee | Janakpuri, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 422,
+   "name": "Limitless",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Limitless | Vasant Kunj, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 324,
+   "name": "Cafe Amudham",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Amudham | Green Park, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 350,
+   "name": "Daisy Mae - Cantina",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries daisy, cantina"
+  },
+  {
+   "city": "delhi",
+   "row": 430,
+   "name": "Miss Pinto",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Miss Pinto | Vasant Vihar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 333,
+   "name": "Cantino",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cantino | Delhi University-GTB Nagar, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 463,
+   "name": "Nanking",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Nanking | Vasant Kunj, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 464,
+   "name": "Guppy",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Guppy | Lodhi Colony, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 359,
+   "name": "AMA Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: AMA Cafe | Majnu ka Tila, New Delhi | Continental Restaurant"
+  },
+  {
+   "city": "delhi",
+   "row": 363,
+   "name": "Manam Chocolate",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Manam Chocolate | Malviya Nagar, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 484,
+   "name": "Dana Choga",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Dana Choga | Sarita Vihar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 432,
+   "name": "Leo's Artisan Pizza",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries leos"
+  },
+  {
+   "city": "delhi",
+   "row": 366,
+   "name": "The Grammar Room",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Grammar Room | Mehrauli, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 316,
+   "name": "YouMee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: YouMee | Greater Kailash 2 (GK2), New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 296,
+   "name": "Chelvies Coffee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Chelvies Coffee | Connaught Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 301,
+   "name": "Cafe Uncover",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Uncover | Sector 12, Dwarka, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 266,
+   "name": "Delilah's Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Delilah's Cafe | Anand Vihar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 391,
+   "name": "Miss Nora",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Miss Nora | Rajouri Garden, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 408,
+   "name": "Perch Wine & Coffee Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries perch, wine, coffee"
+  },
+  {
+   "city": "delhi",
+   "row": 344,
+   "name": "Breakin' Brew",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Breakin' Brew | Karkardooma, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 399,
+   "name": "Cafe Saka",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Saka | Safdarjung, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 278,
+   "name": "Kwality",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Kwality | Connaught Place, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 298,
+   "name": "Drool Brew House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Drool Brew House | Sector 13, Dwarka, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 349,
+   "name": "ABB - Andrea's Bar & Brasserie",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries andreas, brasserie"
+  },
+  {
+   "city": "delhi",
+   "row": 389,
+   "name": "Zurii Delhi",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Zurii Delhi | Punjabi Bagh, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 294,
+   "name": "Warehouse Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Warehouse Cafe | Connaught Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 311,
+   "name": "Amaltas - Indian Tapas & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries amaltas, indian, tapas"
+  },
+  {
+   "city": "delhi",
+   "row": 419,
+   "name": "Home",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Home | Vasant Kunj, New Delhi | Japanese Restaurant"
+  },
+  {
+   "city": "delhi",
+   "row": 382,
+   "name": "Good Food Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Good Food Cafe | Pitampura, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 384,
+   "name": "The Salt Cafe Kitchen & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries salt"
+  },
+  {
+   "city": "delhi",
+   "row": 369,
+   "name": "Qla",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Qla | Mehrauli, New Delhi | Italian Restaurant | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 320,
+   "name": "Melt House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Melt House | Greater Kailash 2 (GK2), New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 341,
+   "name": "Juggernaut",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Juggernaut | Kailash Colony, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 313,
+   "name": "Deja Brew",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Deja Brew | Greater Kailash 2 (GK2), New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 420,
+   "name": "Monkey Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Monkey Bar | Vasant Kunj, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 364,
+   "name": "BrewIQ Coffee Co.",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: BrewIQ Coffee Co. | New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 303,
+   "name": "The Big Tree",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Big Tree | Sector 20, Dwarka, New Delhi | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 81,
+   "name": "Bon Amigos Euro & Pan-Asian Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries amigos, euro, asian"
+  },
+  {
+   "city": "noida",
+   "row": 74,
+   "name": "Yuvan Cafe & Restro",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries yuvan, restro"
+  },
+  {
+   "city": "noida",
+   "row": 121,
+   "name": "Coffee Bond",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Coffee Bond | Sector 29, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 136,
+   "name": "The Beer Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Beer Cafe | Sector 62, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 131,
+   "name": "Balloch",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Balloch | Sector 49, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 143,
+   "name": "Dutchman Portz",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Dutchman Portz | Sector 75, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 127,
+   "name": "Time Machine",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Time Machine | Sector 38, Noida | Italian Restaurant"
+  },
+  {
+   "city": "noida",
+   "row": 106,
+   "name": "KOKOY",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: KOKOY | Noida | Sector 144, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 137,
+   "name": "Maltt & Myths",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries maltt, myths"
+  },
+  {
+   "city": "noida",
+   "row": 82,
+   "name": "The Salt Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Salt Cafe | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 141,
+   "name": "The Flying Dutchman",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Flying Dutchman | Sector 63, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 130,
+   "name": "Club Encore by Vatavaran",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Club Encore by Vatavaran | Sector 38, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 107,
+   "name": "Camo Modern Cookhouse",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Camo Modern Cookhouse | Sector 144, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 140,
+   "name": "Moti Mahal Fine Dining & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries moti, mahal, fine, dining"
+  },
+  {
+   "city": "noida",
+   "row": 117,
+   "name": "Adige Dosa House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Adige Dosa House | Sector 18, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 144,
+   "name": "Noidawery, Sector 90",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries noidawery"
+  },
+  {
+   "city": "noida",
+   "row": 146,
+   "name": "One8 Commune",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: One8 Commune | Sector 94, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 77,
+   "name": "Habidade",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Habidade | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 115,
+   "name": "The Irish House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Irish House | Sector 18, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 113,
+   "name": "The Big Chill",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Big Chill | Sector 18, Noida | Italian Restaurant"
+  },
+  {
+   "city": "noida",
+   "row": 95,
+   "name": "The Lhasa Lounge, Sector 104",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries lhasa, lounge, sector"
+  },
+  {
+   "city": "noida",
+   "row": 93,
+   "name": "Minerals Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Minerals Cafe | Sector 104, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 98,
+   "name": "Saulé",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Saulé | Sector 128, Noida | Asian Restaurant | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 149,
+   "name": "The Sky High",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Sky High | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 99,
+   "name": "Anardana, Sector 129",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries anardana, sector"
+  },
+  {
+   "city": "noida",
+   "row": 78,
+   "name": "Chelvies Coffee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Chelvies Coffee | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 91,
+   "name": "Mamma Rose",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mamma Rose | Sector 104, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 90,
+   "name": "Cafe Delhi Heights",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Delhi Heights | Sector 104, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 100,
+   "name": "Chica Loca By Sunny Leone",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Chica Loca By Sunny Leone | Sector 129, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 88,
+   "name": "Maamouche's Alchemy Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Maamouche's Alchemy Bar | Sector 110, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 118,
+   "name": "Dosa Coffee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Dosa Coffee | Sector 18, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 120,
+   "name": "Kaffiiaa - The Italian Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries kaffiiaa, italian"
+  },
+  {
+   "city": "noida",
+   "row": 110,
+   "name": "The Ninth Casa",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Ninth Casa | Sector 144, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 92,
+   "name": "Big Yellow Door",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Big Yellow Door | Sector 104, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 94,
+   "name": "Khameera - Artisanal Pizzas",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries khameera, artisanal, pizzas"
+  },
+  {
+   "city": "noida",
+   "row": 134,
+   "name": "Barrack 62 The Gastro Pub",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Barrack 62 The Gastro Pub | Sector 62, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 126,
+   "name": "Sutra Gastropub",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sutra Gastropub | Sector 38, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 123,
+   "name": "Skyhouse",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Skyhouse | Sector 32, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 111,
+   "name": "Jalisco Brews & Bites",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries jalisco, brews, bites"
+  },
+  {
+   "city": "gurgaon",
+   "row": 125,
+   "name": "Clock Tower",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Clock Tower | Golf Course Road, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 177,
+   "name": "Harajuku Tokyo Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Harajuku Tokyo Cafe | Sector 66, Gurgaon"
+  },
+  {
+   "city": "gurgaon",
+   "row": 170,
+   "name": "Auren",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Auren | Sector 65, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 138,
+   "name": "The Piano Man",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Piano Man | Sector 15, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 111,
+   "name": "OLLY - Olive's All Day Cafe & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries olly, olives"
+  },
+  {
+   "city": "gurgaon",
+   "row": 146,
+   "name": "Open Tap 29",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Open Tap 29 | Sector 29, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 181,
+   "name": "Under The Neem",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Under The Neem | Sector 83, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 151,
+   "name": "The Brewhouse - Radisson",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries brewhouse, radisson"
+  },
+  {
+   "city": "gurgaon",
+   "row": 142,
+   "name": "Asper",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Asper | Sector 26, Gurgaon | Thai Restaurant | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 163,
+   "name": "Encanto - A Mexi-Italian Social House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries encanto, mexi, italian, social, house"
+  },
+  {
+   "city": "gurgaon",
+   "row": 188,
+   "name": "Coffee Island",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Coffee Island | Sushant Lok, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 176,
+   "name": "One8 Commune",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: One8 Commune | Sector 66, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 169,
+   "name": "La Vie Douce",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: La Vie Douce | Sector 65, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 173,
+   "name": "Houz Cafe & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries houz"
+  },
+  {
+   "city": "gurgaon",
+   "row": 189,
+   "name": "Cafe Aurika",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Aurika | Sector 43, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 147,
+   "name": "Roots - Cafe In The Park",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries roots, park"
+  },
+  {
+   "city": "gurgaon",
+   "row": 132,
+   "name": "The Big Tree",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Big Tree | Golf Course Road, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 152,
+   "name": "The Ivy",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Ivy | Sector 50, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 135,
+   "name": "Pastiche",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Pastiche | Sector 15, Gurgaon | Italian Restaurant"
+  },
+  {
+   "city": "gurgaon",
+   "row": 136,
+   "name": "Mala - Akbari",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries mala, akbari"
+  },
+  {
+   "city": "gurgaon",
+   "row": 158,
+   "name": "Baba's",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Baba's | Sector 56, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 166,
+   "name": "Cafe Dori",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Dori | Sector 59, Gurgaon | Continental Restaurant"
+  },
+  {
+   "city": "gurgaon",
+   "row": 144,
+   "name": "Raifu - Japanese Restaurant",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries raifu, japanese"
+  },
+  {
+   "city": "gurgaon",
+   "row": 175,
+   "name": "Folks Pub and Brewery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Folks Pub and Brewery | Sector 66, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 143,
+   "name": "EasyTiger by Boraan",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: EasyTiger by Boraan | Sector 26, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 183,
+   "name": "F2 Brewery & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries brewery"
+  },
+  {
+   "city": "gurgaon",
+   "row": 167,
+   "name": "Bean Brew & Beyond",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries bean, brew, beyond"
+  },
+  {
+   "city": "gurgaon",
+   "row": 159,
+   "name": "Bellagio",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bellagio | Sector 56, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 185,
+   "name": "Open Tap",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Open Tap Sohna Road | Sector 49, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 140,
+   "name": "My Secret Place",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: My Secret Place | Sector 23, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 179,
+   "name": "Reflex - Bar, Brewery, Dining",
+   "host": "www.district.in",
+   "verdict": "contradicted",
+   "why": "the page title reads: Porche Brewpub | Sector 66, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 156,
+   "name": "The Bikers Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Bikers Cafe | Sector 54, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 172,
+   "name": "The Beer Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Beer Cafe | Sector 65, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 137,
+   "name": "RYU Rooftop Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: RYU Rooftop Bar | Sector 15, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 174,
+   "name": "Bahce",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bahce | Sector 65, Gurgaon | Italian Restaurant | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 139,
+   "name": "KOKOY, Sector 23",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries kokoy, sector"
+  },
+  {
+   "city": "gurgaon",
+   "row": 178,
+   "name": "Porche Brewpub",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Porche Brewpub | Sector 66, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 164,
+   "name": "Avatar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Avatar | Sector 58, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 148,
+   "name": "Kogai - Fine Japanese Dining",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries kogai, fine, japanese, dining"
+  },
+  {
+   "city": "gurgaon",
+   "row": 160,
+   "name": "Pepper Pot - The Terrace Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries pepper, terrace"
+  },
+  {
+   "city": "gurgaon",
+   "row": 182,
+   "name": "Zythos Loft Bar & Brew",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries zythos, loft, brew"
+  },
+  {
+   "city": "gurgaon",
+   "row": 180,
+   "name": "Molecule Air Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Molecule Air Bar | Sector 66, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 141,
+   "name": "Hamoni Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Hamoni Cafe | Sector 23, Gurgaon | Italian Restaurant"
+  },
+  {
+   "city": "gurgaon",
+   "row": 171,
+   "name": "Striker Privè",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Striker Privè | Sector 65, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 157,
+   "name": "Libertario Coffee Roasters",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Libertario Coffee Roasters | Sector 54, Gurgaon"
+  },
+  {
+   "city": "gurgaon",
+   "row": 131,
+   "name": "Marièta",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Marièta | Golf Course Road, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 124,
+   "name": "Comorin",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Comorin | Golf Course Road, Gurgaon | Mughlai Restaurant"
+  },
+  {
+   "city": "gurgaon",
+   "row": 121,
+   "name": "Sorbo",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sorbo | DLF Phase 5, Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 154,
+   "name": "EBISU Fine Japanese Cuisine",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: EBISU Fine Japanese Cuisine | Gurgaon | Book Table"
+  },
+  {
+   "city": "gurgaon",
+   "row": 153,
+   "name": "Cafe Sandoz",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Sandoz | Sector 51, Gurgaon | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 284,
+   "name": "PaPaYa - Modern Asian Bistro",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries papaya, modern, asian, bistro"
+  },
+  {
+   "city": "hyderabad",
+   "row": 239,
+   "name": "Saffron Soul - Marigold Hotel",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries saffron, soul, marigold, hotel"
+  },
+  {
+   "city": "hyderabad",
+   "row": 259,
+   "name": "Levant",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Levant | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 271,
+   "name": "Mekong",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mekong | Begumpet, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 242,
+   "name": "Elsewhere Lounge & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries elsewhere, lounge"
+  },
+  {
+   "city": "hyderabad",
+   "row": 270,
+   "name": "Masala Republic By Dadu's",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Masala Republic By Dadu's | Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 250,
+   "name": "Tre-Forni Restaurant And Bar - Park Hyatt",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries forni, park, hyatt"
+  },
+  {
+   "city": "hyderabad",
+   "row": 249,
+   "name": "Ocean's Basket",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ocean's Basket | Banjara Hills, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 296,
+   "name": "Big Star Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Big Star Cafe | Financial District, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 283,
+   "name": "The Sanctuary Bar & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries sanctuary"
+  },
+  {
+   "city": "hyderabad",
+   "row": 263,
+   "name": "The Dining Room - Park Hyatt",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries dining, room, park, hyatt"
+  },
+  {
+   "city": "hyderabad",
+   "row": 255,
+   "name": "Angry Sardar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Angry Sardar | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 276,
+   "name": "Roast N Toast",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Roast N Toast | Chanda Nagar, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 260,
+   "name": "Onesta",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Onesta | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 278,
+   "name": "Pista House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Pista House | Charminar, Hyderabad | North Indian Restaurant"
+  },
+  {
+   "city": "hyderabad",
+   "row": 291,
+   "name": "Firewater Neo",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Firewater Neo | Financial District, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 247,
+   "name": "Hummus House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Hummus House | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 248,
+   "name": "Lamakaan",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Lamakaan | Banjara Hills, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 288,
+   "name": "The Fisherman's Wharf",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Fisherman's Wharf | Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 257,
+   "name": "Roast CCx",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Roast CCx | Banjara Hills, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 282,
+   "name": "MOB",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: MOB | Film Nagar, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 256,
+   "name": "Habitat Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Habitat Cafe | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 290,
+   "name": "Zega - Sheraton Hyderabad Hotel",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries zega, sheraton, hyderabad, hotel"
+  },
+  {
+   "city": "hyderabad",
+   "row": 264,
+   "name": "The Joint Bar & Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries joint"
+  },
+  {
+   "city": "hyderabad",
+   "row": 275,
+   "name": "Guntur Kaaram",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Guntur Kaaram | Chanda Nagar, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 268,
+   "name": "Cafe Bahar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Bahar | Basheer Bagh, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 286,
+   "name": "Mamalola Penthouse Bar & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries mamalola, penthouse"
+  },
+  {
+   "city": "hyderabad",
+   "row": 252,
+   "name": "Kebapci",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Kebapci | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 246,
+   "name": "Habibo",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Habibo | Ameerpet, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 297,
+   "name": "Soul Of South - Kitchen & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries soul, south"
+  },
+  {
+   "city": "hyderabad",
+   "row": 279,
+   "name": "Pista House Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Pista House Cafe | Charminar, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 251,
+   "name": "Bakelore",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bakelore | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 285,
+   "name": "45th Avenue",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: 45th Avenue | Film Nagar, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 261,
+   "name": "Bikanervala",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bikanervala | Banjara Hills, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 273,
+   "name": "Ohri's Eatmor",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ohri's Eatmor | Begumpet, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 289,
+   "name": "MOAI",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: MOAI | Financial District, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 287,
+   "name": "Onegolf Brewery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Onegolf Brewery | Financial District, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 253,
+   "name": "Moyaaah!",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Moyaaah! | Banjara Hills, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 269,
+   "name": "Ohri's Gufaa",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ohri's Gufaa | Basheer Bagh, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 245,
+   "name": "Rayalaseema Ruchulu",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Rayalaseema Ruchulu | Ameerpet, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 241,
+   "name": "Telusa Telugu Kitchen and Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Telusa Telugu Kitchen and Bar | Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 240,
+   "name": "The Glass House- Progressive Kitchen & Cocktail Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries glass, house, progressive, cocktail"
+  },
+  {
+   "city": "hyderabad",
+   "row": 267,
+   "name": "Ohri's Ming's Court",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ohri's Ming's Court | Basheer Bagh, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 266,
+   "name": "Sarvi Restaurant",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sarvi Restaurant | Banjara Hills, Hyderabad"
+  },
+  {
+   "city": "hyderabad",
+   "row": 293,
+   "name": "Komatose",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Komatose | Financial District, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 274,
+   "name": "Smaaash | C2H5OH",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries smaaash, c2h5oh"
+  },
+  {
+   "city": "hyderabad",
+   "row": 244,
+   "name": "The Camp",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Camp | Abids, Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 258,
+   "name": "Spice 6 - Global Dining",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries spice, global, dining"
+  },
+  {
+   "city": "hyderabad",
+   "row": 292,
+   "name": "AnTeRa Courtyard",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: AnTeRa Courtyard | Hyderabad | Book Table"
+  },
+  {
+   "city": "hyderabad",
+   "row": 281,
+   "name": "Aaromale",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Aaromale | Film Nagar, Hyderabad | Coffee Restaurant"
+  },
+  {
+   "city": "paris",
+   "row": 284,
+   "name": "Kodawari Ramen (Yokochō)",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 300,
+   "name": "Roger La Grenouille",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 296,
+   "name": "Le Bistro des Augustins",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 280,
+   "name": "Le George",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 285,
+   "name": "La Coupole",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 321,
+   "name": "Il Forno di Napoli",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 333,
+   "name": "Benoît",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 338,
+   "name": "Le Relais de l’Entrecôte",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 163,
+   "name": "SUPER DÖNER KEBAB & GRILLADE",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 173,
+   "name": "Brasserie des Prés",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 315,
+   "name": "L'Atelier de Joël Robuchon Étoile",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 198,
+   "name": "Il était un burger...",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 256,
+   "name": "GEMÜSE - Berliner Kebap",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 293,
+   "name": "Pastamore",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 320,
+   "name": "Chez Fernand Christine",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 289,
+   "name": "Tata Burger",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 139,
+   "name": "B.Better",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 307,
+   "name": "Le Trumilou",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 257,
+   "name": "Santa Carne",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 270,
+   "name": "Le Violon d'Ingres",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 188,
+   "name": "Crispy Soul",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 233,
+   "name": "SMASH BURGER PARIS",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 112,
+   "name": "Kafkaf - Paris 3",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 190,
+   "name": "L'Osteria Paris Chatelet",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 151,
+   "name": "Café Marlette",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 278,
+   "name": "Opium, La Cabane",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 205,
+   "name": "One & One Paris",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 118,
+   "name": "Passionné",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 105,
+   "name": "Immersion Vendôme - Brunch & Coffee",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 103,
+   "name": "Gros Bao",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 204,
+   "name": "Moghol",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 286,
+   "name": "La Maison de l'Aubrac",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 327,
+   "name": "Café de la Paix",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 317,
+   "name": "Huguette",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 127,
+   "name": "La Padellina",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 264,
+   "name": "Les Grillades de Buenos Aires",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 282,
+   "name": "Restaurant Le Gabriel",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 121,
+   "name": "Sacrée Fleur Montmartre",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "paris",
+   "row": 326,
+   "name": "Angelina",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 369,
+   "name": "Bosporus Turkish Cuisine - The Beach (JBR)",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 258,
+   "name": "Shabestan Restaurant",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 438,
+   "name": "ZouZou Turkish & Lebanese Restaurant | Jumeirah 1 Opposite Lamer",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 355,
+   "name": "AlSafadi Restaurant DIFC",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 478,
+   "name": "Jones the Grocer, The Palm Jumeirah (Dubai)",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 467,
+   "name": "Seaview Restaurant",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 451,
+   "name": "Lana Lusa",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 256,
+   "name": "Nando's City Centre Deira",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 236,
+   "name": "Mama'esh Business Bay",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 420,
+   "name": "Nola Eatery & Social House",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 459,
+   "name": "Mimi Kakushi",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 330,
+   "name": "Ritzi Italian Restaurant Dubai Marina",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 345,
+   "name": "Cargo Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 319,
+   "name": "Atmosphere Burj Khalifa",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 312,
+   "name": "Thiptara",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 414,
+   "name": "Bait Maryam - Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 265,
+   "name": "Hikāri Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 299,
+   "name": "Bosporus Turkish Cuisine - The Dubai Mall",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 200,
+   "name": "Tom&Serg.",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 434,
+   "name": "Roasters Specialty Coffee House Al Wasl",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 248,
+   "name": "Al Safadi Restaurant Rigga",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 325,
+   "name": "Nando's The Walk at JBR",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 294,
+   "name": "RASPOUTINE Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 203,
+   "name": "Window Live Fire Cuisine (Al Serkal)",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 186,
+   "name": "Peshwa Restaurant",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 183,
+   "name": "SPICY CAFE MANDI & GRILL KARAMA",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 293,
+   "name": "Sexy Fish Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 291,
+   "name": "Clap Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 276,
+   "name": "View By Dusit",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 435,
+   "name": "Khun Chai Thai Restaurant -Jumeira3- مطعم كون شاي تاي-جميرا ٣",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 310,
+   "name": "The GrilllShack",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 233,
+   "name": "Moshi Business Bay",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 314,
+   "name": "Di MARE Restaurant and Cafe",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 335,
+   "name": "wagamama dubai marina mall",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "dubai",
+   "row": 218,
+   "name": "Arabian Tea House Restaurant & Cafe - Al Fahidi, Dubai",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 90,
+   "name": "Yi Xin Vegetarian",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 101,
+   "name": "Good Bites",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 71,
+   "name": "Botanico at The Summerhouse",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 120,
+   "name": "Burnt Ends",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 137,
+   "name": "Dusk @ Mount Faber Peak",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 86,
+   "name": "iO Italian Osteria - HillV2 (Singapore)",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 107,
+   "name": "Golden Mile Food Centre",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 74,
+   "name": "Enjoy Eating House and Bar",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 67,
+   "name": "QQ Cats & Cafe",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 85,
+   "name": "MERCI MARCEL ORCHARD",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 51,
+   "name": "Adam Food Centre",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 97,
+   "name": "Fat Prince",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 47,
+   "name": "Candlenut",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 105,
+   "name": "Wildseed Cafe At The Garage",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 79,
+   "name": "Lux Cove Seafood",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 127,
+   "name": "The BOILER @ Esplanade | Best Crabs & Lobsters | Singapore",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 109,
+   "name": "Hong Lim Market & Food Centre",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 130,
+   "name": "Roland Restaurant",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 88,
+   "name": "Chinatown Food Street",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 124,
+   "name": "Whole Earth",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 92,
+   "name": "VEGANBURG Jalan Eunos",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 66,
+   "name": "Sufood",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "singapore",
+   "row": 111,
+   "name": "ABC Brickworks Market & Food Centre",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "bengaluru",
+   "row": 609,
+   "name": "Sharief Bhai Biryani",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sharief Bhai Biryani | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 601,
+   "name": "Buff Buffet Buff",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Buff Buffet Buff | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 457,
+   "name": "Chowman",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Chowman | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 455,
+   "name": "Miso Sexy",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Miso Sexy | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 610,
+   "name": "Nagarjuna - Since 1984",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries nagarjuna, since, 1984"
+  },
+  {
+   "city": "bengaluru",
+   "row": 558,
+   "name": "Continuum",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Continuum | JP Nagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 674,
+   "name": "Melange- Radisson Blu Outer Ring Road",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries melange, radisson, outer, ring, road"
+  },
+  {
+   "city": "bengaluru",
+   "row": 642,
+   "name": "Sanchez",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sanchez | Lavelle Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 754,
+   "name": "Plaka By Chef Ajay Chopra",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Plaka By Chef Ajay Chopra | Sahakara Nagar, Bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 419,
+   "name": "Roto by Loop",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Roto by Loop | Hennur, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 391,
+   "name": "NH7 Refuel",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: NH7 Refuel | Devanahalli, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 654,
+   "name": "Horizon",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Horizon | Malleshwaram, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 503,
+   "name": "Quattro - The Leela Bhartiya City Bengaluru",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries quattro, leela, bhartiya, city, bengaluru"
+  },
+  {
+   "city": "bengaluru",
+   "row": 350,
+   "name": "Nom Nom Asian Bar & Eatery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries asian, eatery"
+  },
+  {
+   "city": "bengaluru",
+   "row": 661,
+   "name": "Barbecue By Punjab Grill",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Barbecue By Punjab Grill | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 829,
+   "name": "Cha Hong Kong Eating House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cha Hong Kong Eating House | Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 467,
+   "name": "Phobidden Fruit",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Phobidden Fruit | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 393,
+   "name": "Murphy's Brewhouse - The Paul Bangalore",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries murphys, brewhouse, paul, bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 666,
+   "name": "AB's - Absolute Barbecues",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries absolute, barbecues"
+  },
+  {
+   "city": "bengaluru",
+   "row": 838,
+   "name": "Finca- Cocktails & Culinary Craft",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries finca, cocktails, culinary, craft"
+  },
+  {
+   "city": "bengaluru",
+   "row": 728,
+   "name": "Ivory By The Lake Craft kitchen and Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ivory By The Lake Craft kitchen and Bar | Bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 812,
+   "name": "Punjab Grill",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Punjab Grill | Whitefield, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 568,
+   "name": "Nook - Aloft Bengaluru Outer Ring Road",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries nook, aloft, bengaluru, outer, ring, road"
+  },
+  {
+   "city": "bengaluru",
+   "row": 497,
+   "name": "Dindigul Thalappakatti — Since 1957",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries dindigul, thalappakatti, since, 1957"
+  },
+  {
+   "city": "bengaluru",
+   "row": 549,
+   "name": "Jollygunj",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Jollygunj | JP Nagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 512,
+   "name": "RNR Biryani - Taste Of 1953",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries biryani, taste, 1953"
+  },
+  {
+   "city": "bengaluru",
+   "row": 517,
+   "name": "Moai",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Moai | Jayanagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 543,
+   "name": "Kalpaney",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Kalpaney | JP Nagar, Bangalore | North Indian Restaurant"
+  },
+  {
+   "city": "bengaluru",
+   "row": 679,
+   "name": "Imperial Restaurant - Since 1954",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries imperial, since, 1954"
+  },
+  {
+   "city": "bengaluru",
+   "row": 386,
+   "name": "Oh! Calcutta",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries calcutta"
+  },
+  {
+   "city": "bengaluru",
+   "row": 809,
+   "name": "Poco A Poco - Global Food & Music",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries poco, poco, global, food, music"
+  },
+  {
+   "city": "bengaluru",
+   "row": 494,
+   "name": "Rumi",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Rumi | Indiranagar, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 670,
+   "name": "Long Boat Brewing Co.",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Long Boat Brewing Co. | Marathahalli, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 575,
+   "name": "Singapore Street",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Singapore Street | Kammanahalli, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 435,
+   "name": "Oyster Bar & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries oyster"
+  },
+  {
+   "city": "bengaluru",
+   "row": 385,
+   "name": "Muro",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Muro | Church Street, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 557,
+   "name": "Iris Cafe & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries iris"
+  },
+  {
+   "city": "bengaluru",
+   "row": 580,
+   "name": "Botanica",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Botanica | Kanakapura Road, Bangalore | Book Table"
+  },
+  {
+   "city": "bengaluru",
+   "row": 367,
+   "name": "Just BLR Arena",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Just BLR Arena | Brigade Road, Bangalore"
+  },
+  {
+   "city": "bengaluru",
+   "row": 445,
+   "name": "Light Of Italy",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Light Of Italy | HSR, Bangalore | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 415,
+   "name": "Cafe Wink",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Wink | Anand Vihar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 367,
+   "name": "Olive Bar & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries olive"
+  },
+  {
+   "city": "delhi",
+   "row": 390,
+   "name": "Echoes",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Echoes | Rajouri Garden, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 286,
+   "name": "Plum Coffee and Cocktails",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Plum Coffee and Cocktails | New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 426,
+   "name": "PCO",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: PCO | Vasant Vihar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 276,
+   "name": "38 Barracks",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: 38 Barracks | Connaught Place, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 411,
+   "name": "IKVITI Coffee Roasters & Gourmet Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries ikviti, coffee, roasters, gourmet"
+  },
+  {
+   "city": "delhi",
+   "row": 425,
+   "name": "Greenr Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Greenr Cafe | Vasant Vihar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 277,
+   "name": "QBA",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: QBA | Connaught Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 330,
+   "name": "Spezia Bistro, Hudson Lane",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries spezia, bistro"
+  },
+  {
+   "city": "delhi",
+   "row": 336,
+   "name": "Cafe Delhi Heights",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Delhi Heights | Janakpuri, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 372,
+   "name": "Bomba Pizzeria & Taqueria",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries bomba, pizzeria, taqueria"
+  },
+  {
+   "city": "delhi",
+   "row": 308,
+   "name": "KANDY Rooftop Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: KANDY Rooftop Cafe | New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 401,
+   "name": "VietNom",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: VietNom | Saket, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 376,
+   "name": "The Chatter House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Chatter House | Nehru Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 285,
+   "name": "Caffe Tonino",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Caffe Tonino | Connaught Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 275,
+   "name": "Mount Fuji Japanese Pan Asian Restaurant & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries mount, fuji, japanese, asian"
+  },
+  {
+   "city": "delhi",
+   "row": 431,
+   "name": "Gonzo Pan Asian Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries gonzo, asian"
+  },
+  {
+   "city": "delhi",
+   "row": 375,
+   "name": "FIO Cookhouse and Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: FIO Cookhouse and Bar | Nehru Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 293,
+   "name": "Cedar House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cedar House | Connaught Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 396,
+   "name": "Dine House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Dine House | Rohini, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 393,
+   "name": "Cecilia's Pizzeria",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cecilia's Pizzeria | Rajouri Garden, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 287,
+   "name": "Cafe Sandoz",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Sandoz | Connaught Place, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 321,
+   "name": "Gastronomica Kitchen & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries gastronomica"
+  },
+  {
+   "city": "delhi",
+   "row": 312,
+   "name": "NAO - Next Asian Outing",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries next, asian, outing"
+  },
+  {
+   "city": "delhi",
+   "row": 309,
+   "name": "Barcode",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Barcode | Sector 9, Dwarka, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 317,
+   "name": "Staple Bar And Bistro",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Staple Bar And Bistro | New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 483,
+   "name": "Mahabelly",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mahabelly | Saket, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 297,
+   "name": "The Turkey Project",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Turkey Project - Pizzeria And Sangria Bar | New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 337,
+   "name": "Cafe Another Day",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Another Day | Janakpuri, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 295,
+   "name": "Local, Connaught Place",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries local, connaught, place"
+  },
+  {
+   "city": "delhi",
+   "row": 271,
+   "name": "Cafe De Flora",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe De Flora | Chanakyapuri, New Delhi"
+  },
+  {
+   "city": "delhi",
+   "row": 400,
+   "name": "Pa Pa Ya",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Pa Pa Ya | Saket, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 379,
+   "name": "BeeYoung Brewgarden",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: BeeYoung Brewgarden | Malviya Nagar, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 339,
+   "name": "Sky Rozo",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Sky Rozo | Janakpuri, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 412,
+   "name": "Spaced Out Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Spaced Out Cafe | Shahpur Jat, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 405,
+   "name": "Flow Brew & Dine",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries flow, brew, dine"
+  },
+  {
+   "city": "delhi",
+   "row": 354,
+   "name": "Refections Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Refections Cafe | Lajpat Nagar 2, New Delhi | Book Table"
+  },
+  {
+   "city": "delhi",
+   "row": 351,
+   "name": "Fat Lulu's Cafe & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries lulus"
+  },
+  {
+   "city": "delhi",
+   "row": 353,
+   "name": "Sizzling Shack 24Hrs Bistro & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries sizzling, shack, 24hrs, bistro"
+  },
+  {
+   "city": "delhi",
+   "row": 261,
+   "name": "Rustique Cafe and Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries rustique"
+  },
+  {
+   "city": "noida",
+   "row": 83,
+   "name": "Baba's",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Baba's | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 132,
+   "name": "Spezia Bistro, Sector 62",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries spezia, bistro, sector"
+  },
+  {
+   "city": "noida",
+   "row": 135,
+   "name": "Oak Bistro",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Oak Bistro | Sector 62, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 148,
+   "name": "Peach",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Peach | Sector 98, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 129,
+   "name": "Ministry Of Sound",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ministry Of Sound | Sector 38, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 97,
+   "name": "Adige Dosa House, Sector 120",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries adige, dosa, house, sector"
+  },
+  {
+   "city": "noida",
+   "row": 128,
+   "name": "Lord Of The Drinks",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Lord Of The Drinks | Sector 38, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 86,
+   "name": "Buona Sera",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Buona Sera | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 89,
+   "name": "Colocal Indian Origin Chocolates",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Colocal Indian Origin Chocolates | Sector 110, Noida"
+  },
+  {
+   "city": "noida",
+   "row": 133,
+   "name": "Downtown Noida - Alfresco Pub & Brewery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries downtown, noida, alfresco, brewery"
+  },
+  {
+   "city": "noida",
+   "row": 124,
+   "name": "Dearie - Bar. Brewery. Kitchen.",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries dearie, brewery"
+  },
+  {
+   "city": "noida",
+   "row": 112,
+   "name": "The Big Chill Cakery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Big Chill Cakery | Sector 18, Noida"
+  },
+  {
+   "city": "noida",
+   "row": 119,
+   "name": "Made In Punjab",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Made In Punjab | Sector 18, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 84,
+   "name": "Alma Bakery & Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries alma, bakery"
+  },
+  {
+   "city": "noida",
+   "row": 125,
+   "name": "Local, Sector 38",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries local, sector"
+  },
+  {
+   "city": "noida",
+   "row": 87,
+   "name": "Theos",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Theos | Sector 110, Noida | Italian Restaurant | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 108,
+   "name": "Curry Crown",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Curry Crown | Sector 144, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 80,
+   "name": "Tamarind Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Tamarind Kitchen | Hajipur, Noida | North Indian Restaurant"
+  },
+  {
+   "city": "noida",
+   "row": 76,
+   "name": "Spezia Bistro, Sector 104",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries spezia, bistro"
+  },
+  {
+   "city": "noida",
+   "row": 75,
+   "name": "Cafe Athyeka 2.0",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Athyeka 2.0 | Hajipur, Noida | South Indian Restaurant"
+  },
+  {
+   "city": "noida",
+   "row": 105,
+   "name": "Roastery Coffee House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Roastery Coffee House | Sector 144, Noida"
+  },
+  {
+   "city": "noida",
+   "row": 102,
+   "name": "The Chocolate Room",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Chocolate Room | Sector 142, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 145,
+   "name": "CAD Techbar & Brewery",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries techbar, brewery"
+  },
+  {
+   "city": "noida",
+   "row": 114,
+   "name": "Noida Social",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Noida Social | Sector 18, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 147,
+   "name": "Molecule Air Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Molecule Air Bar | Hajipur, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 96,
+   "name": "The Autumn House",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Autumn House | Sector 72, Noida"
+  },
+  {
+   "city": "noida",
+   "row": 142,
+   "name": "Osteria Authentic Italian Pizzeria",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries osteria, authentic, italian, pizzeria"
+  },
+  {
+   "city": "noida",
+   "row": 122,
+   "name": "Cafe Bean & Basil",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries bean, basil"
+  },
+  {
+   "city": "noida",
+   "row": 101,
+   "name": "House of Migo",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: House of Migo | Sector 135, Noida | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 79,
+   "name": "Tahia",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Tahia | Hajipur, Noida | Continental Restaurant | Book Table"
+  },
+  {
+   "city": "noida",
+   "row": 116,
+   "name": "Baby Dragon Multi Cuisine Bar & Restaurant",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries baby, dragon, multi, cuisine"
+  },
+  {
+   "city": "faridabad",
+   "row": 167,
+   "name": "Cravory Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cravory Cafe | Sector 35, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 170,
+   "name": "Buho - Culinary Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries buho, culinary"
+  },
+  {
+   "city": "faridabad",
+   "row": 160,
+   "name": "YouMee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: YouMee | NIT, Faridabad | Chinese Restaurant | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 166,
+   "name": "Anardana",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Anardana | Sector 20, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 163,
+   "name": "Cafe Parmesan",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe Parmesan | Sector 15, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 162,
+   "name": "Mr Ohashi",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Mr Ohashi | Sector 14, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 172,
+   "name": "Molecule Air Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Molecule Air Bar | Suraj Kund, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 171,
+   "name": "Indian Origin",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Indian Origin | Sector 81, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 164,
+   "name": "Big Yellow Door",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Big Yellow Door | Sector 16, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 169,
+   "name": "The Sky Patio",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Sky Patio | Sector 81, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 165,
+   "name": "Tama Brewery & World Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries tama, brewery, world"
+  },
+  {
+   "city": "faridabad",
+   "row": 161,
+   "name": "Bata Chowk Social",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bata Chowk Social | Sector 12, Faridabad | Book Table"
+  },
+  {
+   "city": "faridabad",
+   "row": 168,
+   "name": "Bistro 57",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bistro 57 | Sector 81, Faridabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 217,
+   "name": "The Flying Dutchman",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Flying Dutchman | Indirapuram, Ghaziabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 223,
+   "name": "The Soho Garden",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Soho Garden | Vaishali, Ghaziabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 221,
+   "name": "The Walk",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: The Walk | Raj Nagar, Ghaziabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 214,
+   "name": "Adige Dosa House, Indirapuram",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries adige, dosa, house, indirapuram"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 216,
+   "name": "Yanny's",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Yanny's | Indirapuram, Ghaziabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 220,
+   "name": "Cafe ElleBee",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Cafe ElleBee | Raj Nagar, Ghaziabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 218,
+   "name": "Rooftop - The View",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries rooftop, view"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 219,
+   "name": "Rebound - Cafe Lounge & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries rebound, lounge"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 215,
+   "name": "Ministry Of Beer",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Ministry Of Beer | Indirapuram, Ghaziabad | Book Table"
+  },
+  {
+   "city": "ghaziabad",
+   "row": 222,
+   "name": "Tasa Kitchen Bar & Terrace",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries tasa, terrace"
+  },
+  {
+   "city": "greater-noida",
+   "row": 122,
+   "name": "The Establishment - Clubhouse & Kitchen",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries establishment, clubhouse"
+  },
+  {
+   "city": "greater-noida",
+   "row": 126,
+   "name": "16th Affair",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: 16th Affair | Amrapali Golf Homes, Noida | Book Table"
+  },
+  {
+   "city": "greater-noida",
+   "row": 119,
+   "name": "Noidawery, Alpha 2",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries noidawery, alpha"
+  },
+  {
+   "city": "greater-noida",
+   "row": 125,
+   "name": "Adige Dosa House, Omega 1",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries adige, dosa, house, omega"
+  },
+  {
+   "city": "greater-noida",
+   "row": 124,
+   "name": "Black Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Black Cafe | Gaur City 1, Greater Noida | Book Table"
+  },
+  {
+   "city": "greater-noida",
+   "row": 123,
+   "name": "Bekal Cafe",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Bekal Cafe | Greater Noida | Book Table"
+  },
+  {
+   "city": "greater-noida",
+   "row": 121,
+   "name": "Tathastu Clubstraunt & Bar",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title carries tathastu, clubstraunt"
+  },
+  {
+   "city": "greater-noida",
+   "row": 120,
+   "name": "Namaste Punjab",
+   "host": "www.district.in",
+   "verdict": "confirmed",
+   "why": "the page title names the venue: Namaste Punjab | Greater Noida | Book Table"
+  },
+  {
+   "city": "bangkok",
+   "row": 148,
+   "name": "Kope Hya Tai Kee",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "bangkok",
+   "row": 145,
+   "name": "Lazy Daisy Brunch and Bar",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "bangkok",
+   "row": 135,
+   "name": "Lek Seafood",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  },
+  {
+   "city": "bangkok",
+   "row": 99,
+   "name": "RONGROS",
+   "host": "www.google.com",
+   "verdict": "unconfirmable",
+   "why": "the page title is only the platform name (google maps), which says nothing about the venue"
+  }
+ ]
+}
