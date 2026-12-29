@@ -3443,5 +3443,24 @@
    "b_photo": false,
    "metres_apart": null
   }
- ]
+ ],
+ "tier2_split": {
+  "both_place_ids_differ_branch": 203,
+  "one_side_has_no_place_id_needs_a_read": 28,
+  "neither_has_a_place_id_needs_a_read": 16,
+  "same_place_id": 0,
+  "note": "A row whose link is a /maps/search/?api=1 URL carries no coordinates, so the distance test cannot run from the files alone. Where both rows carry a place_id and the ids differ, they are different places by Google's own id space: branches, not duplicates, and the answer is to leave both and make sure each carries its area. The 44 pairs with a missing id need a coordinate read before anyone decides.",
+  "pairs_needing_a_read_by_city": {
+   "chandigarh": 10,
+   "lucknow": 10,
+   "indore": 5,
+   "bhopal": 3,
+   "surat": 3,
+   "visakhapatnam": 2,
+   "bengaluru": 1,
+   "canillo": 1,
+   "delhi": 1,
+   "diani-beach": 1
+  }
+ }
 }
