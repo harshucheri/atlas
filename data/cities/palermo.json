@@ -6152,7 +6152,8 @@
    "photos/palermo/maqueda-bistrot-ballaro-4.webp",
    "photos/palermo/maqueda-bistrot-ballaro-5.webp"
   ],
-  "area_clean": "Ballaro"
+  "area_clean": "Ballaro",
+  "hours_note": "The place page prints no hours table at all, so the row carries no week and makes no closed claim. Read 2026-12-29."
  },
  {
   "name": "Bisso Bistrot",
@@ -7476,7 +7477,8 @@
    "photos/palermo/enosteria-sicula-centro-storico-4.webp",
    "photos/palermo/enosteria-sicula-centro-storico-5.webp"
   ],
-  "area_clean": "Centro Storico"
+  "area_clean": "Centro Storico",
+  "hours_note": "The page prints 18:30-20:00 every day, a ninety minute day identical seven days a week on a wine bar with a kitchen - implausible on its face as a parse before it is a schedule, so no week is shown until the page is read again. Read 2026-12-29."
  },
  {
   "name": "Basile Focacceria del Massimo",
@@ -8660,7 +8662,8 @@
    "photos/palermo/da-bacco-kalsa-4.webp",
    "photos/palermo/da-bacco-kalsa-5.webp"
   ],
-  "area_clean": "Kalsa"
+  "area_clean": "Kalsa",
+  "hours_note": "The place page prints no hours table at all, so the row carries no week and makes no closed claim. Read 2026-12-29."
  },
  {
   "name": "Osteria Pane e Alivi",
@@ -11814,7 +11817,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Mastunicola/data=!4m7!3m6!1s0x1319e556e9ddcecf:0x4f2f883d58dbb5dd!8m2!3d38.1173988!4d13.3608794!16s%2Fg%2F11g_y5k51x!19sChIJz87d6VblGRMR3bXbWD2IL08",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza restaurant in Vucciria.",
   "state": "Sicily",
   "photo_file": "photos/palermo/mastunicola-vucciria.webp",
@@ -11826,7 +11829,51 @@
    "photos/palermo/mastunicola-vucciria-4.webp",
    "photos/palermo/mastunicola-vucciria-5.webp"
   ],
-  "area_clean": "Vucciria"
+  "area_clean": "Vucciria",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "19:00",
+     "23:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Capocollo",
@@ -11845,7 +11892,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Capocollo/data=!4m7!3m6!1s0x1319e5e274dc0363:0x630d2f9f5ddbf4c6!8m2!3d38.1162915!4d13.3609648!16s%2Fg%2F11rqzfzfq2!19sChIJYwPcdOLlGRMRxvTbXZ8vDWM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Fast food restaurant in Vucciria.",
   "state": "Sicily",
   "photo_file": "photos/palermo/capocollo-vucciria.webp",
@@ -11857,7 +11904,51 @@
    "photos/palermo/capocollo-vucciria-4.webp",
    "photos/palermo/capocollo-vucciria-5.webp"
   ],
-  "area_clean": "Vucciria"
+  "area_clean": "Vucciria",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ]
+  }
  },
  {
   "name": "La Martorana",
@@ -11938,7 +12029,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Vucciria+Alcolisti+per+Passione/data=!4m7!3m6!1s0x1319e50723203cc1:0xb797f6c822d5659b!8m2!3d38.1179977!4d13.3632367!16s%2Fg%2F11qh4xnrz7!19sChIJwTwgIwflGRMRm2XVIsj2l7c",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant in Vucciria.",
   "state": "Sicily",
   "photo_file": "photos/palermo/vucciria-alcolisti-per-passione-vucciria.webp",
@@ -11950,7 +12041,51 @@
    "photos/palermo/vucciria-alcolisti-per-passione-vucciria-4.webp",
    "photos/palermo/vucciria-alcolisti-per-passione-vucciria-5.webp"
   ],
-  "area_clean": "Vucciria"
+  "area_clean": "Vucciria",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  }
  },
  {
   "name": "SciùRum - Pizza, Sicilian Restaurant, Steakhouse & Cocktail bar",
@@ -11969,7 +12104,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sci%C3%B9Rum+-+Pizza,+Sicilian+Restaurant,+Steakhouse+%26+Cocktail+bar/data=!4m7!3m6!1s0x1319e58ae6f452ed:0xb8d4759d6e67a9b5!8m2!3d38.1180698!4d13.3594548!16s%2Fg%2F11c76md58y!19sChIJ7VL05orlGRMRtalnbp111Lg",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza restaurant in Vucciria.",
   "state": "Sicily",
   "photo_file": "photos/palermo/sciurum-pizza-sicilian-restaurant-steakhouse-cocktail-bar-vucciria.webp",
@@ -11981,7 +12116,51 @@
    "photos/palermo/sciurum-pizza-sicilian-restaurant-steakhouse-cocktail-bar-vucciria-4.webp",
    "photos/palermo/sciurum-pizza-sicilian-restaurant-steakhouse-cocktail-bar-vucciria-5.webp"
   ],
-  "area_clean": "Vucciria"
+  "area_clean": "Vucciria",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "02:00"
+    ]
+   ]
+  }
  },
  {
   "name": "La Majolica",
@@ -12000,7 +12179,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/La+Majolica/data=!4m7!3m6!1s0x1319ef600c8efbf1:0x23d28f7791f5df6f!8m2!3d38.1174461!4d13.357434!16s%2Fg%2F11bzs4z_52!19sChIJ8fuODGDvGRMRb9_1kXeP0iM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Sandwich shop in Zisa.",
   "state": "Sicily",
   "photo_file": "photos/palermo/la-majolica-zisa.webp",
@@ -12012,7 +12191,51 @@
    "photos/palermo/la-majolica-zisa-4.webp",
    "photos/palermo/la-majolica-zisa-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "15:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ]
+  }
  },
  {
   "name": "The Delights of Piana degli Albanesi",
@@ -12031,7 +12254,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/The+Delights+of+Piana+degli+Albanesi/data=!4m7!3m6!1s0x1319ef001c99f065:0x768fa9762bbedbab!8m2!3d38.1141409!4d13.3379445!16s%2Fg%2F11vwx4kg1k!19sChIJZfCZHADvGRMRq9u-K3apj3Y",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Fast food restaurant in Zisa.",
   "state": "Sicily",
   "photo_file": "photos/palermo/the-delights-of-piana-degli-albanesi-zisa.webp",
@@ -12043,7 +12266,51 @@
    "photos/palermo/the-delights-of-piana-degli-albanesi-zisa-4.webp",
    "photos/palermo/the-delights-of-piana-degli-albanesi-zisa-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "23:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Trattoria Familiare da Michele & Jolanda",
@@ -12062,7 +12329,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Trattoria+Familiare+da+Michele+%26+Jolanda/data=!4m7!3m6!1s0x1319ef65af266e57:0x9bdfd0e780f1ccb4!8m2!3d38.1112269!4d13.3491852!16s%2Fg%2F11b77cmxv6!19sChIJV24mr2XvGRMRtMzxgOfQ35s",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Italian restaurant in Zisa.",
   "state": "Sicily",
   "photo_file": "photos/palermo/trattoria-familiare-da-michele-jolanda-zisa.webp",
@@ -12074,7 +12341,46 @@
    "photos/palermo/trattoria-familiare-da-michele-jolanda-zisa-4.webp",
    "photos/palermo/trattoria-familiare-da-michele-jolanda-zisa-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "12:30",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:30",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "19:00"
+    ]
+   ],
+   "sun": []
+  }
  },
  {
   "name": "Beccafico",
@@ -12093,7 +12399,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Beccafico/data=!4m7!3m6!1s0x1319ef5d67972c0d:0xfa1c6085421beb5b!8m2!3d38.119364!4d13.3486474!16s%2Fg%2F11f2k5h99n!19sChIJDSyXZ13vGRMRW-sbQoVgHPo",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Seafood restaurant in Zisa.",
   "state": "Sicily",
   "photo_file": "photos/palermo/beccafico-zisa.webp",
@@ -12105,7 +12411,79 @@
    "photos/palermo/beccafico-zisa-4.webp",
    "photos/palermo/beccafico-zisa-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Kus-Kus",
