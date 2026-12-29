@@ -1083,6 +1083,15 @@ def read_image(path):
 
 
 if __name__ == '__main__':
+    # Nothing reads a page without the guard: two failures on 29 December both
+    # produced patches that looked like reads - a mark sampler reading a red
+    # panel instead of an icon, and a page returning five rows against 3,364
+    # characters of text. ocr_guard.py runs this file with OCR_GUARD=1 after it
+    # has checked the page.
+    if os.environ.get('OCR_GUARD') != '1':
+        print('refusing to read pages directly: run tools/ocr_guard.py, which checks the '
+              'page background and the row density before calling this reader.', file=sys.stderr)
+        sys.exit(3)
     rows = []
     for p in sys.argv[1:]:
         try:

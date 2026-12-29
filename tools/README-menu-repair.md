@@ -122,6 +122,21 @@ Tomato Soup"`). Two consequences, both fixed:
   tokens come off before a line is judged, and a line with an icon in front of
   it is a dish line however the rest of it reads.
 
+**A colour is never a mark on its own.** An icon becomes a veg mark only when the
+page's own legend or its section headings say what it means, and where a page
+explains its marks in words, the words win. A mark we cannot name is not a mark.
+Two cases from 29 December 2026, one an anecdote and one a rule:
+
+- The Big Chill, Noida: the dessert pages print red and green dots, and a printed
+  sentence on the page defines them as egg and eggless. The icon pass read the red
+  dot as a veg mark and wrote 26 dessert rows as non-veg - every one a dessert the
+  reader can eat, marked in a way that tells him not to.
+- Cafe Delhi Heights, Janakpuri: the pages are printed on red and pink panels and
+  the same sampler read the panel as a red icon, marking almost the whole deck
+  non-veg. Its foot legend is an allergen and nutrition set - Gluten, Dairy, Soy,
+  Spicy, Nuts, Fish, Power House - not a veg legend at all, so the deck has no
+  printed diet mark anywhere and every row takes a derived one.
+
 The rule stays: a green block is veg, a red block is non-veg, two icons mean the
 dish is offered both ways and stays unknown, and no clear colour block stays
 unknown. Where an icon is printed, the icon decides and a derived reading never
@@ -149,6 +164,19 @@ What it cannot do is a three-digit fused price (`₹20` read as `220`), because 
 genuine `250` and a fused rupee-2-50 are identical in every measurement
 available. Those stay exactly as read. The build gate treats a fused price as an
 unreadable menu rather than showing it.
+
+**A coloured background, and a deck the parser cannot be trusted on.** Where the
+page is printed on a saturated panel, the mark sampler reads the panel and every
+mark it returns is worthless; where the parser also returns far fewer rows than
+the page visibly holds, the deck is unread rather than partially read. Cafe Delhi
+Heights is both: 20 pages gave 61 rows against several hundred printed, and the
+marks were almost all non-veg. A deck in that state should refuse to produce a
+patch rather than produce one, and the guard is `tools/ocr_guard.py` - it drops
+every mark on a page whose background is more than half saturated, and refuses a
+page whose row count falls below one row per 400 characters of OCR text (that
+deck's page 3 carries 3,364 characters and five rows). Where the guard cannot
+decide, the judgement is a person's: row count against what the pages visibly
+hold.
 
 Illustrated poster menus are beyond it. The Big Chill Noida prints its burgers
 page as decorative script on a painted background and tesseract returns one
