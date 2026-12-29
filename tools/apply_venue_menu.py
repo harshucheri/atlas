@@ -67,7 +67,13 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             # without it pushes the fact into a basis string where nothing reads
             # it. Main, 30 Dec: a boolean beside jain, vegan and gluten_free,
             # stored where the page prints it and empty where it does not.
-            'egg'}
+            'egg',
+            # A per-row qualifier: what the page said about this line that is not
+            # its dish, price or mark ("Single / Pitcher of 4", "printed only on
+            # the Happy Price Menu page"). The applier had no such field, so the
+            # lane parked 79 of them in a top-level row_notes block where the app
+            # cannot see them and a reader of the menu file sees none of it.
+            'note'}
 
 # The layout vocabulary lives in menurow.py, shared with the gate: two copies of
 # one enum is how the gate came to refuse a value the applier had just accepted.
@@ -124,6 +130,8 @@ for e in patch['rows']:
     # the reading rather than take it.
     if e.get('veg_basis'):
         items[-1]['veg_basis'] = e['veg_basis']
+    if e.get('note'):
+        items[-1]['note'] = e['note']
     for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free', 'egg'):
         if e.get(tag):
             items[-1][tag] = True
@@ -169,9 +177,6 @@ if sourceless:
           'file that does not record its deck cannot be attributed later'
           % (len(sourceless), len(items), sourceless[0]), file=sys.stderr)
     sys.exit(3)
-if not apply:
-    print('dry run; pass --apply to write')
-    sys.exit(0)
 
 old_by_name = {}
 for it in (row.get('menu') or []):
@@ -181,6 +186,28 @@ for it in (row.get('menu') or []):
 items = [merge_item(old_by_name.get((i.get('printed_name') or i.get('dish') or '').strip().lower()), i)
          for i in items]
 row['menu'] = items
+# The lane's row_notes block: qualifiers it recorded against a dish, its price and
+# its page while the applier had no field to carry them. Matched on all four, so a
+# note cannot land on the wrong line, and an entry that matches nothing or more
+# than one row is a refusal rather than a skip.
+_notes = (patch.get('row_notes') or {}).get('entries') or []
+_note_hits = 0
+_unmatched = []
+for _e in _notes:
+    _cand = [it for it in items
+             if it.get('dish') == _e.get('dish') and it.get('price') == _e.get('price')
+             and it.get('page') == _e.get('page_index') and it.get('sec') == _e.get('sec')]
+    if len(_cand) != 1:
+        _unmatched.append('%s (matched %d rows)' % (_e.get('dish'), len(_cand)))
+        continue
+    _cand[0]['note'] = _e.get('note')
+    _note_hits += 1
+if _unmatched:
+    print('REFUSING: %d row note(s) match no single row: %s'
+          % (len(_unmatched), '; '.join(_unmatched[:8])), file=sys.stderr)
+    sys.exit(3)
+if _notes:
+    print('row_notes: %d of %d landed on their row' % (_note_hits, len(_notes)))
 row['menu_marks'] = marks
 # A venue-level note about its menu, in the field the corpus already uses for
 # them (121 rows carry one: withheld menus, an excluded party deck, a second price
@@ -210,6 +237,11 @@ row['menu_checked'] = '2026-12-29'
 # 29 Dec, Main's ruling: has_menu 1 means the venue has a menu in either form,
 # 0 means it has none. A venue we just wrote a menu for has one.
 row['has_menu'] = 1
+# The dry run stops here rather than before the items are built, so that every
+# count it reports - marks, sections, row_notes - is the count the write would make.
+if not apply:
+    print('dry run; nothing written')
+    sys.exit(0)
 cityfile.write(city_path, doc, dump, expected=len(items), changed=len(items))
 mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
 os.makedirs(os.path.dirname(mp), exist_ok=True)
