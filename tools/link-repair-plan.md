@@ -85,3 +85,25 @@ Do not loosen these to make one row pass. A looser rule - any shared token, or a
 accepts both wrong-venue cases above, and the whole point of the rule is that it refuses them.
 If a row will not pass, it goes to left_named with the reason, which is a visible gap; a wrong venue
 is an invisible error.
+
+## The merge guard (2026-12-29)
+
+A merge is refused outright when both rows carry a real place_id and the two ids differ. Google
+assigns one id per place, so two ids are two places - branches of a chain, or two shops in one mall.
+No name similarity and no coordinate proximity overrides it. `tools/merge_dupes.py` implements it and
+raises MergeRefused rather than writing anything.
+
+The guard exists because a bad merge shipped once: three Mbabane hotels became one row, because their
+image_source carried the literal string `place_id:NONE` and a naive reader treated "NONE" as an id.
+`tools/place_id.py` is the single reader now, and it rejects NONE, NULL, undefined and empty.
+
+Two more rules from the same pass: the union is carried (hours, photo, area move to the survivor when
+only the retired row had them, and what moved is recorded per merge), and where the stored name
+contradicts the place - a name saying "Sector 67" over a place URL for "Bumble Tumble 83" - the link
+is right and the name is corrected. That is a different repair from a wrong link with a right name.
+
+## Rows with no usable link
+
+Four rows carry `place_id:NONE` (three in Mbabane, one in Maun). They are the same defect as an empty
+link and get repaired in the link-repair pass, not left as they are: every sweep that reads them
+treats them as duplicates of each other until they are fixed.
