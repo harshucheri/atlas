@@ -35,5 +35,26 @@
   "a_delete": "the target city file already carries that venue: remove the row from the source file, and check the target row before removing anything",
   "a_move": "the target city has no such venue: move the row, keeping its link and its address city",
   "check": "the resolver mis-assigned at least one target city before the box-and-nearest fix (The Game Palacio went to a city called phoenix because the address segment matched Phoenix Palladium), so verify the target city on every entry rather than trusting the recorded one"
+ },
+ "checked": {
+  "when": "2026-12-29, read-only pass over the five source files at 36c793aec",
+  "target_rows": {
+   "confirmed_at_recorded_index": 39,
+   "index_moved_name_found": 0,
+   "no_such_row": 0,
+   "note": "a delete keyed to an index that has shifted removes the wrong row, so every target is re-checked by name before the pass runs"
+  },
+  "source_rows": {
+   "confirmed_at_recorded_index": 53,
+   "index_moved_name_found": 0,
+   "no_such_row": 0
+  },
+  "counts_after_check": {
+   "misfiled_rows": 53,
+   "deletes": 39,
+   "moves": 14,
+   "note": "unchanged: every target row still exists at the recorded index with a matching name, so no delete became a move"
+  },
+  "main_ruling": "Main, 29 Dec: the file's numbers win over numbers added up from messages. 53 rows, 39 deletes, 14 moves."
  }
 }
