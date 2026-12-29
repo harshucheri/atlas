@@ -6,7 +6,7 @@
   "same_name": 247,
   "near_name_and_place": 7,
   "same_place_id": 11,
-  "patch_flagged": 1
+  "patch_flagged": 2
  },
  "cities": 121,
  "pairs": [
@@ -3459,6 +3459,22 @@
    "a_row": 73,
    "b_row": 5,
    "note": "flagged by the mumbai hours patch as two rows for the same caves; keyed on link so both were written. Not merged here: needs a coordinate look like every other pair."
+  },
+  {
+   "city": "mumbai",
+   "tier": "patch_flagged",
+   "a": "Bandra Worli Sealink View Point",
+   "b": "Sea link view point",
+   "a_source": "beauty_index",
+   "b_source": "beauty_index",
+   "a_hours": false,
+   "b_hours": false,
+   "a_photo": true,
+   "b_photo": true,
+   "metres_apart": null,
+   "a_row": 59,
+   "b_row": 88,
+   "note": "flagged by the mumbai hours patches as two rows for the sealink view point; both print no week. Not merged here: needs a coordinate look like every other pair."
   }
  ],
  "tier2_split": {
