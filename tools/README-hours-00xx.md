@@ -1,0 +1,26 @@
+# The 00:00 signature list (hours-suspect-00xx.json)
+
+**This list is not a verdict.** It is a candidate list, and it cannot tell the two things it collects apart.
+
+## How it was built
+
+A scan of `hours_week` across every city file for any window that opens at exactly 00:00 and closes within two hours. 346 rows, 1,986 windows.
+
+## Why it over-counts
+
+Two flaws, both in the scan itself:
+
+1. A correct midnight tail looks identical to a lost opening. A place open noon to 00:30 is stored as `[["00:00","00:30"],["12:00","23:59"]]` — the tail is a real window. The two-hour cap and the 00:00 opening catch it exactly as they catch a false one.
+2. The file stores only the flagged windows, never the day's other windows. So it cannot distinguish a tail from a lost opening even in principle, from its own contents.
+
+## What the recount found
+
+Re-reading every city file for the narrow signature — a day whose *only* window opens 00:00, excluding single 00:00-23:59/24:00 rows — gives **135 windows on 34 rows in 15 cities**: Delhi 41 windows / 7 rows, Faridabad 39 / 8, Gurgaon 32 / 6, Kolkata 7 / 1, Budapest 5 / 1, Rome 2, and one row each in Ahmedabad, Bangkok, Bologna, Krakow, Lucknow, Madrid, Malaga, New York City, Tallinn. One of those 34 is in this list.
+
+That defect is not the noon parser. It is a source that printed a closing time and no opening, which the parser defaulted to midnight: Smaaash Dwarka reads mon 00:00-23:30 against sat 10:00-23:30. Those 34 rows are fixed by blanking the day rather than inferring an opening.
+
+A literal reading of the narrow rule also flags 6,004 windows that are single-window days opening 00:00 and closing 23:59 or 24:00 (Goa 386, Istanbul 321, Faridabad 288, Dubai 280, Rome 273). Those are 24-hour places and are correct; they are excluded above.
+
+## City files and the `hours` key
+
+The week table lives under `hours_week`, and the app reads `hours_week` first and falls back to `hours` only when that is absent (app.v236.js `hoursWeek()`). Many city files also carry an `hours` key that is an empty string, so counting `hours` alone shows a city as having no hours when it has them: Noida 151 rows / 103 with `hours_week`, Gurgaon 197 / 121, Jaipur 289 / 118, Udaipur 75 / 34.

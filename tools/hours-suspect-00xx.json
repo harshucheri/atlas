@@ -1,5 +1,5 @@
 {
- "note": "Rows whose week table has a window opening at exactly 00:00 and closing within two hours. This is the signature the noon parser bug left: \"12 PM-12:30 AM\" stored as 00:00-00:30. Candidate, not finding: a venue genuinely open from midnight for an hour would look the same. Re-read the raw day rows before changing any of these.",
+ "note": "CANDIDATE LIST, NOT A VERDICT. Rows whose week table has a window opening at exactly 00:00 and closing within two hours. A correct midnight tail (noon to 00:30 stored as 00:00-00:30 beside 12:00-23:59) looks identical to a lost opening, and this file stores only the flagged windows, never the day's other windows, so it cannot tell the two apart even in principle. Re-read the day's full rows before changing any of these. The narrow recount (a day whose only window opens 00:00) is 135 windows on 34 rows in 15 cities and those are fixed; see tools/README-hours-00xx.md.",
  "count": 346,
  "rows": [
   {
