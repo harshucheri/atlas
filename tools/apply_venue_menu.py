@@ -182,6 +182,16 @@ items = [merge_item(old_by_name.get((i.get('printed_name') or i.get('dish') or '
          for i in items]
 row['menu'] = items
 row['menu_marks'] = marks
+# A venue-level note about its menu, in the field the corpus already uses for
+# them (121 rows carry one: withheld menus, a file that 404s). A patch may state
+# it, and --venue-note carries one the operator supplies for a fact the patch
+# describes in its notes but does not put on the row.
+_vn = patch.get('menu_note')
+for _i, _a in enumerate(sys.argv):
+    if _a == '--venue-note' and _i + 1 < len(sys.argv):
+        _vn = sys.argv[_i + 1]
+if _vn:
+    row['menu_note'] = _vn
 row['menu_checked'] = '2026-12-29'
 # 29 Dec, Main's ruling: has_menu 1 means the venue has a menu in either form,
 # 0 means it has none. A venue we just wrote a menu for has one.
