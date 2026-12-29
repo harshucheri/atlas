@@ -5440,7 +5440,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Museo+Palazzo+Branciforte/data=!4m7!3m6!1s0x1319e5f437492867:0x928508e99b7f8eab!8m2!3d38.1213457!4d13.3622618!16s%2Fg%2F120yrqwf!19sChIJZyhJN_TlGRMRq45_m-kIhZI",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/museo-palazzo-branciforte-centro-storico.webp",
@@ -5454,7 +5454,44 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJZyhJN_TlGRMRq45_m-kIhZI"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJZyhJN_TlGRMRq45_m-kIhZI",
+  "hours_week": {
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "mon": []
+  },
+  "hours_note": "Thursday prints a Holiday hours annotation beside a real range, which ships as printed. Friday reads 'Closed, Holiday hours', which is not a closed day, so Friday is recorded as unknown.",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  }
  },
  {
   "name": "Fontana Marina",
@@ -5473,7 +5510,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Fontana+Marina/data=!4m7!3m6!1s0x1319e5bb684c2be5:0xa7bb8a8525f5077e!8m2!3d38.1235844!4d13.3691718!16s%2Fg%2F11vf9wz8d4!19sChIJ5StMaLvlGRMRfgf1JYWKu6c",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Fountain near the port in Palermo.",
   "state": "Sicily",
   "photo_file": "photos/palermo/fontana-marina-centro-storico.webp",
@@ -5487,7 +5524,52 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ5StMaLvlGRMRfgf1JYWKu6c"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ5StMaLvlGRMRfgf1JYWKu6c",
+  "hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_note": "A 19:00-21:00 window on a fountain is a show slot, not opening hours: the fountain runs its evening display in that window and is dry the rest of the day."
  },
  {
   "name": "Palazzo Comitini",
@@ -5506,7 +5588,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Palazzo+Comitini/data=!4m7!3m6!1s0x1319e58be9c7b545:0x5db22b377627aaab!8m2!3d38.1126583!4d13.3633377!16s%2Fg%2F120l2vns!19sChIJRbXH6YvlGRMRq6ondjcrsl0",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/palazzo-comitini-centro-storico.webp",
@@ -5521,7 +5603,61 @@
   "area_clean": "Centro Storico",
   "credit": "Dagos",
   "image_license": "CC BY-SA 3.0",
-  "image_source": "https://commons.wikimedia.org/wiki/File:Palazzo_Comitini_antico_torciere.JPG"
+  "image_source": "https://commons.wikimedia.org/wiki/File:Palazzo_Comitini_antico_torciere.JPG",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "16:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "16:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "16:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "16:00"
+    ]
+   ],
+   "sat": [],
+   "sun": []
+  }
  },
  {
   "name": "Chiesa del Carmine Maggiore",
@@ -5540,7 +5676,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Chiesa+del+Carmine+Maggiore/data=!4m7!3m6!1s0x1319e5899d937679:0x1d014c195469b403!8m2!3d38.1110355!4d13.3614095!16s%2Fg%2F1218cqm8!19sChIJeXaTnYnlGRMRA7RpVBlMAR0",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "alias": "Carmine Maggiore, Palermo",
@@ -5552,7 +5688,52 @@
    "photos/palermo/chiesa-del-carmine-maggiore-centro-storico-3.webp",
    "photos/palermo/chiesa-del-carmine-maggiore-centro-storico-4.webp"
   ],
-  "area_clean": "Centro Storico"
+  "area_clean": "Centro Storico",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "16:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "15:30"
+    ]
+   ]
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Palazzo Pretorio",
