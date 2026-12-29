@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 17,
+ "count": 19,
  "pairs": [
   {
    "city": "hyderabad",
@@ -344,6 +344,50 @@
    "how": "La Martorana and the Church of Saint Mary 'dell'Ammiraglio' are the same church under two links, rows 75 and 226; both rows now carry a note saying so (found by the hours lane, Palermo 18). A third row, Ponte dell'Ammiraglio at 105, is a bridge and not part of this pair - it was caught by a substring match on the first pass and removed.",
    "established_on": "2026-12-29",
    "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "delhi",
+   "rows": [
+    {
+     "city": "delhi",
+     "row": 74,
+     "name": "KidZania | Delhi NCR",
+     "link": "https://www.google.com/maps/place/KidZania+Delhi+NCR/data=!4m7!3m6!1s0x390ce449d7e1892d:0xd9db967cc5c462bf!8m2!3d28.5642714!4d77.3242121!16s%2Fg%2F11clzfprcm",
+     "kind": "activity"
+    },
+    {
+     "city": "delhi",
+     "row": 256,
+     "name": "KidZania Open House Delhi NCR",
+     "link": "https://www.google.com/maps/place/KidZania+Delhi+NCR/data=!4m7!3m6!1s0x390ce449d7e1892d:0xd9db967cc5c462bf!8m2!3d28.5642714!4d77.3242121!16s%2Fg%2F11clzfprcm",
+     "kind": "activity"
+    }
+   ],
+   "how": "delhi 74 and 256 now share a place page - two KidZania rows resolving to one venue",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "noida + faridabad",
+   "rows": [
+    {
+     "city": "noida",
+     "row": 71,
+     "name": "Glued Supercharged",
+     "link": "https://www.google.com/maps/place/Glued+Supercharged/data=!4m7!3m6!1s0x390ce515b1ffadc9:0x90ba70027b1660ef!8m2!3d28.5414207!4d77.3468127!16s%2Fg%2F11v51dm04c",
+     "kind": "activity"
+    },
+    {
+     "city": "faridabad",
+     "row": 35,
+     "name": "Glued Supercharged",
+     "link": "https://www.google.com/maps/place/Glued+Supercharged/data=!4m7!3m6!1s0x390ce515b1ffadc9:0x90ba70027b1660ef!8m2!3d28.5414207!4d77.3468127!16s%2Fg%2F11v51dm04c",
+     "kind": "activity"
+    }
+   ],
+   "how": "both rows are \"Glued Supercharged\" and now share one place page; this is a cross-city pair, so the decision is which city the venue is actually in rather than which row survives",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision on the city"
   }
  ]
 }
