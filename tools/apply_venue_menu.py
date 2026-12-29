@@ -183,15 +183,29 @@ items = [merge_item(old_by_name.get((i.get('printed_name') or i.get('dish') or '
 row['menu'] = items
 row['menu_marks'] = marks
 # A venue-level note about its menu, in the field the corpus already uses for
-# them (121 rows carry one: withheld menus, a file that 404s). A patch may state
-# it, and --venue-note carries one the operator supplies for a fact the patch
-# describes in its notes but does not put on the row.
+# them (121 rows carry one: withheld menus, an excluded party deck, a second price
+# set the deck prints). Three cases, and the report says which one happened,
+# because a note is the one thing on a row that nothing else can reconstruct:
+#   the patch states it      -> the patch's words land, replacing any older note
+#   the patch states none    -> the row keeps the note it already has, so a
+#                               reissue cannot silently lose one
+#   the patch states ""      -> the note is cleared on purpose
 _vn = patch.get('menu_note')
-for _i, _a in enumerate(sys.argv):
-    if _a == '--venue-note' and _i + 1 < len(sys.argv):
-        _vn = sys.argv[_i + 1]
+_note_state = 'stated by the patch'
+if _vn is None:
+    _note_state = None
+    for _i, _a in enumerate(sys.argv):
+        if _a == '--venue-note' and _i + 1 < len(sys.argv):
+            _vn = sys.argv[_i + 1]
+            _note_state = 'given on the command line'
+    if _vn is None:
+        _vn = row.get('menu_note')
+        _note_state = 'carried from the row' if _vn else 'none on the row'
 if _vn:
     row['menu_note'] = _vn
+elif 'menu_note' in patch and 'menu_note' in row:
+    row.pop('menu_note')
+    _note_state = 'cleared by the patch'
 row['menu_checked'] = '2026-12-29'
 # 29 Dec, Main's ruling: has_menu 1 means the venue has a menu in either form,
 # 0 means it has none. A venue we just wrote a menu for has one.
@@ -221,4 +235,5 @@ if not record.get('layout'):
     record['layout'] = 'mixed' if len(layouts) > 1 else (layouts.pop() if layouts else 'single')
 json.dump(record, open(pr, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open(pr, 'a', encoding='utf-8').write('\n')
+print('menu_note: %s' % _note_state)
 print('wrote %s (%d items) and %s' % (mp, len(json.load(open(mp))), pr))
