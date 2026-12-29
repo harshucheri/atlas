@@ -76,7 +76,12 @@
    "kind": "activity",
    "category": "Bird watching area",
    "address_city": "mumbai",
-   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Essel world Amusement Park,Global Pagoda Road Gorai Village, Borivali West, Mumbai, Maharashtra 400091, India"
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Essel world Amusement Park,Global Pagoda Road Gorai Village, Borivali West, Mumbai, Maharashtra 400091, India",
+   "target_city_has_row": {
+    "found": true,
+    "row": 15,
+    "name": "Essel World Bird Park"
+   }
   },
   {
    "city": "bhiwandi",
@@ -85,7 +90,12 @@
    "kind": "activity",
    "category": "Children's amusement center",
    "address_city": "mumbai",
-   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Lower Ground Floor, Anjali Building, AR Rangnekar Rd, next to French Bridge, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra 400004, India"
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Lower Ground Floor, Anjali Building, AR Rangnekar Rd, next to French Bridge, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra 400004, India",
+   "target_city_has_row": {
+    "found": true,
+    "row": 24,
+    "name": "Jungle Adventure Park"
+   }
   },
   {
    "city": "bhiwandi",
@@ -94,7 +104,12 @@
    "kind": "activity",
    "category": "Adventure sports center",
    "address_city": "mumbai",
-   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Pali Chowk Rd, Bhayandar, Dongri, Uttan, Mumbai, Mira Bhayandar, Maharashtra 401106, India"
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Pali Chowk Rd, Bhayandar, Dongri, Uttan, Mumbai, Mira Bhayandar, Maharashtra 401106, India",
+   "target_city_has_row": {
+    "found": true,
+    "row": 55,
+    "name": "Juice Adventures"
+   }
   },
   {
    "city": "palermo",
@@ -103,6 +118,244 @@
    "kind": "sight",
    "category": "Market",
    "note": "the old market quarter, a district rather than a venue, so it takes no hours at all; belongs with the neighbourhood rows rather than the sights. Named in hours-palermo-24 as mis_filed."
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 2,
+   "name": "Play2Grow",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 1,
+    "name": "Play2Grow"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 5-8-653, Nampally Station Rd, Chirag Ali Lane, Abids, Hyderabad, Telangana 500001, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 3,
+   "name": "Laser Shooter| Enter the Battlefield | Suncity",
+   "kind": "activity",
+   "category": "Laser tag center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 5th floor, ZONAH Neptune, SVM Mall, Road No. 36, Near Peddhama Temple, CBI Colony, Jubilee Hills, Hyderabad, Telangana 500033, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 4,
+   "name": "Play Street Gaming Zone",
+   "kind": "activity",
+   "category": "Amusement center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 2nd floor Vantage Line Mall, Peeramcheru, Kalimandir Main Rd, above WestSide, Bandlaguda Jagir, Hyderabad, Telangana 500091, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 5,
+   "name": "Escape Time - Mystery Games | Suncity",
+   "kind": "activity",
+   "category": "Escape room center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 2nd Floor, Vantage Line Mall, Suncity Rd, Kalimandir, Bandlaguda Jagir, Hyderabad, Telangana 500091, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 7,
+   "name": "Gamers Guild Banjara Hills",
+   "kind": "activity",
+   "category": "Internet cafe",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 5,
+    "name": "Gamers Guild Banjara Hills"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: Municipal No, 8-2-618/2A, 5th Floor, Block A, Delta Seacon Building, Rd Number 11, Banjara Hills, Hyderabad, Telangana 500034, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 16,
+   "name": "Gallivant Gaming & Bowling | Sun City",
+   "kind": "activity",
+   "category": "Bowling alley",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 25,
+    "name": "Gallivant Gaming & Bowling | Sun City"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 3rd Floor, Suncity Rd, above Ratnadeep select, Bhagya Nagar Colony, Hydershakote, Hyderabad, Bandlaguda Jagir, Telangana 500091, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 17,
+   "name": "The Game Room | Arcade. Alley. Bar | Jubilee Hills",
+   "kind": "activity",
+   "category": "Bowling alley",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 27,
+    "name": "The Game Room | Arcade. Alley. Bar | Jubilee Hills"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: Metro Pillar No. 1634, 3rd Floor, Near, Road No. 36, below Ministry of Kids, Jubilee Hills, Hyderabad, Telangana 500033, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 18,
+   "name": "The Kidz Land - Playzone",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 28,
+    "name": "The Kidz Land - Playzone"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 1630, Road No. 36, Jawahar Colony, Jubilee Hills, Hyderabad, Telangana 500033, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 19,
+   "name": "Gallivant Bowling & Gaming",
+   "kind": "activity",
+   "category": "Bowling alley",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 25,
+    "name": "Gallivant Gaming & Bowling | Sun City"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: Preston Prime Mall, Bio Diversity road, opp. Care Hospital, Lumbini Avenue, Gachibowli, Hyderabad, Telangana 500032, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 20,
+   "name": "Ministry Of Kids | Kids Play | Jubilee Hills",
+   "kind": "activity",
+   "category": "Indoor playground",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 30,
+    "name": "Ministry Of Kids | Kids Play | Jubilee Hills"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 4th Floor, Road No. 36, below Air Live, Jubilee Hills, Hyderabad, Telangana 500033, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 22,
+   "name": "Pitstop Go Karting",
+   "kind": "activity",
+   "category": "Entertainer",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 36,
+    "name": "Pitstop Go Karting"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: CF87+QXV, PV Narasimha Rao Marg, Raj Nagar, Khairtabad, Hyderabad, Telangana 500082, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 23,
+   "name": "Gravityzip",
+   "kind": "activity",
+   "category": "Skydiving center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 38,
+    "name": "Gravityzip"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: GravityZip, CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY, College, Kokapet, Gandipet, Hyderabad, Telangana 500075, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 25,
+   "name": "World of Neon | Sharath City Capital Mall",
+   "kind": "activity",
+   "category": "Amusement center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: Sarath City Capital Mall, 6th Floor, 40, Gachibowli - Miyapur Rd Whitefields, Kothaguda, Kondapur, Hyderabad, Telangana 500084, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 28,
+   "name": "Node Zero VR Arena",
+   "kind": "activity",
+   "category": "Game store",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 2nd floor, 7-90/5, Gandipet Main Rd, Manchirevula, Hyderabad, Telangana 500075, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 29,
+   "name": "The Kidz Land - Financial District",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: Third Floor, PNP Towers Rd, Financial District, Manikonda, Hyderabad, Telangana 500032, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 33,
+   "name": "Kids Play Zone | Merry Go Round Playland",
+   "kind": "activity",
+   "category": "Indoor playground",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 2nd Floor, S&S Arcade, BRC SRI HEMADURGA SIVAHILLS, Narsingi - Puppalaguda Main Rd, above Cult Gym, Alkapur Twp, Puppalguda, Hyderabad, Telangana 500089, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 34,
+   "name": "VR Gaming Hub",
+   "kind": "activity",
+   "category": "Game store",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 60,
+    "name": "VR Gaming Hub"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: 2nd Floor, Al Quraishi Plex, 9-8-147, Maruthi Nagar, New Santoshnagar, Santosh Nagar, Hyderabad, Telangana 500059, India"
+  },
+  {
+   "city": "mahbubnagar",
+   "row": 35,
+   "name": "Escape Water Park | Shamshabad",
+   "kind": "activity",
+   "category": "Water park",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": true,
+    "row": 63,
+    "name": "Escape Water Park | Shamshabad"
+   },
+   "note": "the row sits in the mahbubnagar file and its own place page prints an address in hyderabad: Address: Siddulagutta Rd, beside Fort Grand, Shamshabad, Hyderabad, Telangana 501218, India"
   }
  ]
 }

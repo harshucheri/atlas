@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 19,
+ "count": 20,
  "pairs": [
   {
    "city": "hyderabad",
@@ -388,6 +388,22 @@
    "how": "both rows are \"Glued Supercharged\" and now share one place page; this is a cross-city pair, so the decision is which city the venue is actually in rather than which row survives",
    "established_on": "2026-12-29",
    "status": "recorded, not merged - needs a decision on the city"
+  },
+  {
+   "city": "mahbubnagar",
+   "rows": [
+    {
+     "row": 16,
+     "name": "Gallivant Gaming & Bowling | Sun City"
+    },
+    {
+     "row": 19,
+     "name": "Gallivant Bowling & Gaming"
+    }
+   ],
+   "how": "the resolver flagged the same venue under two rows - Gallivant Gaming & Bowling at Sun City, both rows resolving into Hyderabad",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
   }
  ]
 }
