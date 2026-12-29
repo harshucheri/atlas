@@ -27,13 +27,6 @@ assert dump, 'layout not reproduced for '+p
 by={r.get('link'):r for r in rows}
 applied=changed_days=closures=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]
 for pr in d['rows']:
-    r=by.get(pr['link'])
-    if r is None:
-        cand=[x for x in rows if x.get('name')==pr['name']]
-        if cand: r=cand[0]
-        else: missing.append(pr['name']); continue
-    if r.get('name')!=pr['name']:
-        renamed.append(pr['name']); r['name']=pr['name']
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
     # ignored for three Palermo batches before anyone noticed the rows were bare.
@@ -41,6 +34,14 @@ for pr in d['rows']:
     if unknown:
         raise SystemExit('%s: patch carries keys this applier does not consume: %s - refusing rather than dropping them'
                          % (pr.get('name'), ', '.join(sorted(unknown))))
+
+    r=by.get(pr['link'])
+    if r is None:
+        cand=[x for x in rows if x.get('name')==pr['name']]
+        if cand: r=cand[0]
+        else: missing.append(pr['name']); continue
+    if r.get('name')!=pr['name']:
+        renamed.append(pr['name']); r['name']=pr['name']
     old=norm(r.get('hours_week')); new=norm(pr['hours_week'])
     changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
     if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
