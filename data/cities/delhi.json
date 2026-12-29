@@ -1118,7 +1118,8 @@
   },
   "area_clean": "East of Kailash",
   "note": "The source printed no opening time for Mon, Tue, Wed, Thu, Fri, Sat, Sun; left blank rather than shown as open from midnight.",
-  "image_source": "https://www.google.com/maps/place/Infinity+Arcade+Delhi+%7C+Laser+Tag+%26+Gaming+Zone/@28.5579153,77.2462625,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce19d2f75e23d:0x358c8ee283d27516!8m2!3d28.5579153!4d77.2462625!16s%2Fg%2F11w8jpxf_y"
+  "image_source": "https://www.google.com/maps/place/Infinity+Arcade+Delhi+%7C+Laser+Tag+%26+Gaming+Zone/@28.5579153,77.2462625,17z/data=!3m1!4b1!4m6!3m5!1s0x390ce19d2f75e23d:0x358c8ee283d27516!8m2!3d28.5579153!4d77.2462625!16s%2Fg%2F11w8jpxf_y",
+  "photo_note": "Frame built and held, not shipped. This row's link is a search-form place URL with no place id in it, so the provenance field cannot be filled with a working image_source. The picture is good - the arcade frontage - and it goes out the moment a place id exists for the row."
  },
  {
   "name": "CodeBreak 60",
@@ -1694,7 +1695,8 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in event listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Rage Room | Delhi",
@@ -1995,21 +1997,15 @@
   "review_count": 11052,
   "veg": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:00-21:00; Tue 11:00-21:00; Wed 11:00-21:00; Thu 11:00-21:00; Fri 11:00-21:00; Sat 11:00-21:00; Sun 11:00-21:00",
   "link": "https://www.google.com/maps/place/Snow+World/data=!4m7!3m6!1s0x390ce44627372cfb:0xeb3abf021c483c31!8m2!3d28.5741631!4d77.3545436!16s%2Fg%2F11cls975lc!19sChIJ-yw3J0bkDDkRMTxIHAK_Ous?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Indoor snow park with snow slides and a snow play area.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Delhi",
   "hours_week": {
-   "sun": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
    "mon": [
     [
      "11:00",
@@ -2045,9 +2041,20 @@
      "11:00",
      "21:00"
     ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "21:00"
+    ]
    ]
   },
-  "area_clean": "Mayur Vihar"
+  "area_clean": "Mayur Vihar",
+  "photo_file": "photos/delhi/snow-world.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ-yw3J0bkDDkRMTxIHAK_Ous"
  },
  {
   "name": "Rackonnect Exclusive Padel Pickle Park (REPPP)",
@@ -2172,10 +2179,10 @@
   "review_count": 2291,
   "veg": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:00-21:00; Tue 11:00-21:00; Wed 11:00-21:00; Thu 11:00-21:00; Fri 11:00-21:00; Sat 11:00-21:00; Sun 11:00-21:00",
   "link": "https://www.google.com/maps/place/Codebreak+60+-+Room+Escape+Games/data=!4m7!3m6!1s0x390cfd8f95555555:0xf3236b05c2e7a34b!8m2!3d28.682982!4d77.201916!16s%2Fg%2F11cpj07tyg!19sChIJVVVVlY_9DDkRS6PnwgVrI_M?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Room escape games in Model Town.",
   "veg_flag": "",
   "veg_level": "",
@@ -2183,12 +2190,6 @@
   "lat": 28.682982,
   "lng": 77.201916,
   "hours_week": {
-   "sun": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
    "mon": [
     [
      "11:00",
@@ -2224,9 +2225,20 @@
      "11:00",
      "21:00"
     ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "21:00"
+    ]
    ]
   },
-  "area_clean": "Model Town"
+  "area_clean": "Model Town",
+  "photo_file": "photos/delhi/codebreak-60-room-escape-games.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJVVVVlY_9DDkRS6PnwgVrI_M"
  },
  {
   "name": "NxGT Gaming Lounge",
@@ -2394,7 +2406,8 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in play-slot listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Vortex Gaming Cafe",
@@ -2630,7 +2643,8 @@
   "description": "Pickleball courts at Dirty Good in Netaji Nagar.",
   "state": "Delhi",
   "area_clean": "Netaji Nagar",
-  "source_detail": "Delhi: things to do"
+  "source_detail": "Delhi: things to do",
+  "photo_note": "Frameless. The harvest for this row landed on a Google results list rather than a place page, so it stays blank until it is re-harvested rather than judged on the wrong page."
  },
  {
   "name": "PlayAll | South Ex-1",
@@ -3668,7 +3682,8 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in event listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Challenge Rooms",
@@ -4546,10 +4561,10 @@
   "review_count": 118,
   "veg": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 13:00-00:30; Tue 13:00-00:30; Wed 13:00-00:30; Thu 13:00-00:30; Fri 13:00-00:30; Sat 13:00-00:30; Sun 13:00-00:30",
   "link": "https://www.google.com/maps/place/Strikerz+Gaming+Zone/data=!4m7!3m6!1s0x390d1d4a743eb0c1:0xaa93d5f267e9d43c!8m2!3d28.5609566!4d77.1943803!16s%2Fg%2F11hf7jqk2k!19sChIJwbA-dEodDTkRPNTpZ_LVk6o?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Arcade and gaming zone in Safdarjung Enclave.",
   "veg_flag": "",
   "veg_level": "",
@@ -4557,12 +4572,6 @@
   "lat": 28.5609566,
   "lng": 77.1943803,
   "hours_week": {
-   "sun": [
-    [
-     "13:00",
-     "00:30"
-    ]
-   ],
    "mon": [
     [
      "13:00",
@@ -4598,9 +4607,20 @@
      "13:00",
      "00:30"
     ]
+   ],
+   "sun": [
+    [
+     "13:00",
+     "00:30"
+    ]
    ]
   },
-  "area_clean": "Safdarjung Enclave"
+  "area_clean": "Safdarjung Enclave",
+  "photo_file": "photos/delhi/strikerz-gaming-zone.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJwbA-dEodDTkRPNTpZ_LVk6o"
  },
  {
   "name": "EIEIO | More Than Just Play",
@@ -4831,20 +4851,14 @@
   "veg_flag": "",
   "veg_source": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:00-20:30; Tue 11:00-20:30; Wed 11:00-20:30; Thu 11:00-20:30; Fri 11:00-20:30; Sat 11:00-20:30; Sun 11:00-20:30",
   "link": "https://www.google.com/maps/search/?api=1&query=Fun2sh+kids+play+zone&query_place_id=ChIJMw5QOwDdDDkRluKSXPFdEs0",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Kids play zone with slides and soft play in Sector 10.",
   "state": "Delhi",
   "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9IOCM2Hlhch9gbWNfZRK05eSWbuCEHBP2jOwyoYOSbuH_ZxFbe2sZ0l_Ky25GA59HUeOZuRQ0SBHeZl9Pyau3xoR34IoESavrKu4roEzPwBKxZftuUgszPcNgZ12y7_3IxFfc=w1200-h900-k-no",
   "hours_week": {
-   "sun": [
-    [
-     "11:00",
-     "20:30"
-    ]
-   ],
    "mon": [
     [
      "11:00",
@@ -4880,9 +4894,20 @@
      "11:00",
      "20:30"
     ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "20:30"
+    ]
    ]
   },
-  "area_clean": ""
+  "area_clean": "",
+  "photo_file": "photos/delhi/fun2sh-kids-play-zone.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJMw5QOwDdDDkRluKSXPFdEs0"
  },
  {
   "name": "Trumpy Adventure & Trampoline Park",
@@ -5022,7 +5047,8 @@
     ]
    ]
   },
-  "note": "Hours read from the place page on 2026-12-29."
+  "note": "Hours read from the place page on 2026-12-29.",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in play-slot listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Manav Rachna Sports Academy",
@@ -8532,10 +8558,15 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Purnagiri+Temple&query_place_id=ChIJH_N5KHn7DDkRXvxd4zkcAWk",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Place of worship in Delhi.",
   "state": "Delhi",
-  "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLWuYViODdmQaTZ-uM_-wDCIHHMckBYq4XYsMqHgv73a0F99Y4EGL64OzAbLKMwVH_t9ZiUjkEE9ZrWv2De8XShWCrXTdVW6U5kcslrGB9dJVIQFV4PcQkeLY_OvMw8PS0Z63D=w1200-h900-k-no"
+  "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLWuYViODdmQaTZ-uM_-wDCIHHMckBYq4XYsMqHgv73a0F99Y4EGL64OzAbLKMwVH_t9ZiUjkEE9ZrWv2De8XShWCrXTdVW6U5kcslrGB9dJVIQFV4PcQkeLY_OvMw8PS0Z63D=w1200-h900-k-no",
+  "photo_file": "photos/delhi/purnagiri-temple.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJH_N5KHn7DDkRXvxd4zkcAWk"
  },
  {
   "name": "Buddha Jayanti Park",
@@ -17277,7 +17308,8 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in event listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "file": "delhi.json",
@@ -17733,7 +17765,8 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in event listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Cafe Tesu",
@@ -101209,7 +101242,8 @@
    "guessed": 1,
    "unknown": 5
   },
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in dining listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "AMA Cafe",
@@ -173535,7 +173569,8 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "The Potbelly",
@@ -173642,7 +173677,8 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Begam",
@@ -173713,7 +173749,8 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a district.in dining listing, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Nobby's Cafe",
@@ -173828,7 +173865,8 @@
    ]
   },
   "serves": "ds",
-  "has_menu": 0
+  "has_menu": 0,
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Gung The Palace",
@@ -173991,7 +174029,8 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Honey and Dough",
@@ -174098,7 +174137,8 @@
      "00:45"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "The One - Le Meridien",
@@ -174205,7 +174245,8 @@
      "24:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Radina's Bar And Brasserie",
@@ -174312,7 +174353,8 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "The Blue Door Cafe",
@@ -174419,7 +174461,8 @@
      "23:30"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Zoea Courtyard",
@@ -174526,7 +174569,8 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Chica",
@@ -174633,7 +174677,8 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Kahani Indian Fine Dining",
@@ -174654,7 +174699,8 @@
   "veg_level": "",
   "description": "Restaurant in Paschim Vihar, ₹1,300 for two.",
   "state": "Delhi",
-  "hours_week": null
+  "hours_week": null,
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Indyaki - Radisson Blu",
@@ -174769,7 +174815,8 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Karma By Cafe Louise",
@@ -174790,7 +174837,8 @@
   "veg_level": "",
   "description": "Bar in Pitampura, ₹900 for two.",
   "state": "Delhi",
-  "hours_week": null
+  "hours_week": null,
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "The Dom Lounge Dine and Bar",
@@ -174897,7 +174945,8 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "TEO - Lounge & Bar",
@@ -175004,7 +175053,8 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "The Tummy Section",
@@ -175111,7 +175161,8 @@
      "01:00"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Patiaala House",
@@ -175218,7 +175269,8 @@
      "23:45"
     ]
    ]
-  }
+  },
+  "photo_note": "Frameless, and not a photo gap: this row links to a swiggy restaurant page, which has no venue gallery to harvest. Recorded as a listing page, not converted."
  },
  {
   "name": "Lazer Crazer Delhi | Laser Tag & Cafe Myles",
@@ -175231,14 +175283,63 @@
   "review_count": 4776,
   "veg": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:00-22:00; Tue 11:00-22:00; Wed 11:00-22:00; Thu 11:00-22:00; Fri 11:00-22:00; Sat 11:00-22:00; Sun 11:00-22:00",
   "link": "https://www.google.com/maps/place/Lazer+Crazer+Delhi+%7C+Laser+Tag+%26+Cafe+Myles/data=!4m7!3m6!1s0x390d1d2c164bf017:0x18d363ef330ba8b6!8m2!3d28.5546928!4d77.1949178!16s%2Fg%2F11hdz035gr!19sChIJF_BLFiwdDTkRtqgLM-9j0xg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Laser tag arena with a cafe in Safdarjung Enclave.",
   "veg_flag": "",
   "veg_level": "",
-  "state": "Delhi"
+  "state": "Delhi",
+  "photo_file": "photos/delhi/lazer-crazer-delhi.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJF_BLFiwdDTkRtqgLM-9j0xg",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Play Laser Tag",
@@ -175251,14 +175352,63 @@
   "review_count": 1872,
   "veg": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 11:00-21:00; Tue 11:00-21:00; Wed 11:00-21:00; Thu 11:00-21:00; Fri 11:00-21:00; Sat 11:00-21:00; Sun 11:00-21:00",
   "link": "https://www.google.com/maps/place/Play+Laser+Tag/data=!4m7!3m6!1s0x390d1d122c8bdcf1:0xb90cce3cf4682023!8m2!3d28.5533975!4d77.1945134!16s%2Fg%2F11pc9ms9rh!19sChIJ8dyLLBIdDTkRIyBo9DzODLk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Laser tag arena in Safdarjung Enclave.",
   "veg_flag": "",
   "veg_level": "",
-  "state": "Delhi"
+  "state": "Delhi",
+  "photo_file": "photos/delhi/play-laser-tag.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ8dyLLBIdDTkRIyBo9DzODLk",
+  "hours_week": {
+   "mon": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Gaming Arcade",
@@ -175279,6 +175429,7 @@
   "veg_flag": "",
   "veg_level": "",
   "state": "Delhi",
-  "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifSEQlf1j_M1YqEy4bUBSearJa2XLGl6ZY9xBRuFvmpVc27ZvLP3fvO9emTgYhH1ex8hNDBKCYzO2Rx6m0SJCAVwNNnCvPuQgr7udgF01nD6dxXXHDfQRq7tAww58xljuTbAFQUxcOcIcd=w1200-h900-k-no"
+  "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifSEQlf1j_M1YqEy4bUBSearJa2XLGl6ZY9xBRuFvmpVc27ZvLP3fvO9emTgYhH1ex8hNDBKCYzO2Rx6m0SJCAVwNNnCvPuQgr7udgF01nD6dxXXHDfQRq7tAww58xljuTbAFQUxcOcIcd=w1200-h900-k-no",
+  "photo_note": "Frameless. This row was queued for harvest but the run ended before its turn, so it stays blank rather than being judged on nothing. First row to harvest next pass."
  }
 ]
