@@ -31,6 +31,14 @@ row = rows[idx]
 old_items = len(row.get('menu') or [])
 print('row %d %s: stored items %d' % (idx, row['name'], old_items))
 
+# The keys this applier consumes. A patch row carrying anything else is a
+# failure, not a skip: a field nobody reads is a field the lane thinks landed.
+CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis',
+            'sec', 'page_index', 'page_id', 'page_url', 'printed_name', 'block'}
+seen = set()
+for e in patch['rows']:
+    seen |= set(e)
+
 items = []
 for e in patch['rows']:
     veg = str(e.get('veg') or '').strip().lower()
@@ -39,6 +47,15 @@ for e in patch['rows']:
                   'veg': veg or 'unknown',
                   'veg_source': str(e.get('veg_source') or ''),
                   'sec': e.get('sec'), 'page': e.get('page_index')})
+    # A derived mark carries the words that produced it, so a reader can check
+    # the reading rather than take it.
+    if e.get('veg_basis'):
+        items[-1]['veg_basis'] = e['veg_basis']
+unknown_keys = sorted(seen - CONSUMED)
+print('keys consumed: %s' % ', '.join(sorted(seen & CONSUMED)))
+if unknown_keys:
+    print('REFUSING: patch rows carry keys this applier does not consume: %s' % ', '.join(unknown_keys), file=sys.stderr)
+    sys.exit(3)
 marks = {'printed': sum(1 for i in items if i['veg_source'] == 'printed'),
          'guessed': sum(1 for i in items if i['veg_source'] == 'guessed'),
          'unknown': sum(1 for i in items if i['veg_source'] in ('', 'none'))}
