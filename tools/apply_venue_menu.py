@@ -73,7 +73,12 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             # the Happy Price Menu page"). The applier had no such field, so the
             # lane parked 79 of them in a top-level row_notes block where the app
             # cannot see them and a reader of the menu file sees none of it.
-            'note'}
+            'note',
+            # Two names for the same fact, and one page-level mark worth keeping:
+            # row_note is this lane's name for a per-row qualifier, and
+            # printed_mark records what the page actually printed (veg, non-veg,
+            # or none at all) separately from the veg value the row ends up with.
+            'row_note', 'printed_mark'}
 
 # The layout vocabulary lives in menurow.py, shared with the gate: two copies of
 # one enum is how the gate came to refuse a value the applier had just accepted.
@@ -103,6 +108,8 @@ for n, e in enumerate(patch['rows']):
     if alts is not None:
         if not (isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)):
             problems.append('%s: price_alts is not a list of {label, price}' % label)
+    if e.get('printed_mark') not in (None, 'none', 'veg', 'non-veg'):
+        problems.append('%s: printed_mark is %r, not none, veg or non-veg' % (label, e.get('printed_mark')))
     for flag in ('jain', 'vegan', 'gluten_free', 'egg', 'retail', 'seasonal'):
         if e.get(flag) not in (None, True, False):
             problems.append('%s: %s is %r, not a boolean' % (label, flag, e.get(flag)))
@@ -132,6 +139,10 @@ for e in patch['rows']:
         items[-1]['veg_basis'] = e['veg_basis']
     if e.get('note'):
         items[-1]['note'] = e['note']
+    if e.get('row_note'):
+        items[-1]['note'] = e['row_note']
+    if e.get('printed_mark') and e['printed_mark'] != 'none':
+        items[-1]['printed_mark'] = e['printed_mark']
     for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free', 'egg'):
         if e.get(tag):
             items[-1][tag] = True
@@ -227,23 +238,33 @@ if _notes:
 # drop would leave the row looking arbitrary.
 _carried = 0
 _lost = []
+_lost_notes = []
 for _d, _p, _sec, _n in _old_notes:
     _cand = [it for it in items
              if it.get('dish') == _d and it.get('price') == _p and it.get('sec') == _sec]
     if len(_cand) != 1:
         _lost.append('%s (%s, %s): matched %d rows' % (_d, _p, _sec, len(_cand)))
+        _lost_notes.append({'dish': _d, 'price': _p, 'sec': _sec, 'note': _n})
         continue
     if _cand[0].get('note'):
         continue          # the patch states its own note for this row; it wins
     _cand[0]['note'] = _n
     _carried += 1
+# A whole-menu replacement retires every stored row, so every stored note becomes
+# unmatched by design. That is still a decision rather than a default: the operator
+# says so with --notes-retired-with-stored-rows, and the notes move into the read
+# record under retired_notes, so the reasoning leaves the row and is not lost.
+_retire_notes = '--notes-retired-with-stored-rows' in sys.argv
 if _lost:
-    print('REFUSING: %d note(s) on the stored menu match no single row in this patch, '
-          'and nothing in the patch replaces them: %s'
-          % (len(_lost), '; '.join(_lost[:8])), file=sys.stderr)
-    print('REFUSING: nothing was written. State the note in the patch, or drop the row '
-          'deliberately, and say which.', file=sys.stderr)
-    sys.exit(3)
+    if not _retire_notes:
+        print('REFUSING: %d note(s) on the stored menu match no single row in this patch, '
+              'and nothing in the patch replaces them: %s'
+              % (len(_lost), '; '.join(_lost[:8])), file=sys.stderr)
+        print('REFUSING: nothing was written. State the note in the patch, drop the row '
+              'deliberately, or pass --notes-retired-with-stored-rows to move them onto '
+              'the read record as retired notes.', file=sys.stderr)
+        sys.exit(3)
+    print('notes retired with their stored rows: %d, moved to the read record' % len(_lost_notes))
 if _old_notes:
     print('notes carried: %d of %d stored notes, %d replaced by the patch'
           % (_carried, len(_old_notes), len(_old_notes) - _carried))
@@ -304,6 +325,8 @@ record.setdefault('dishes_matched', len(items))
 if not record.get('layout'):
     layouts = {it.get('price_layout') for it in items if it.get('price_layout')}
     record['layout'] = 'mixed' if len(layouts) > 1 else (layouts.pop() if layouts else 'single')
+if _lost_notes:
+    record['retired_notes'] = _lost_notes
 json.dump(record, open(pr, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open(pr, 'a', encoding='utf-8').write('\n')
 print('menu_note: %s' % _note_state)
