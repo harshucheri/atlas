@@ -1,0 +1,967 @@
+[
+ {
+  "index": 0,
+  "stored_item": "Movie Night Shake",
+  "stored_price": 3275,
+  "stored_veg": "unknown",
+  "matched_handread_name": "MOVIE NIGHT SHAKE",
+  "handread_price": 325,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 1,
+  "stored_item": "Lotus Biscoff Shake",
+  "stored_price": 3275,
+  "stored_veg": "unknown",
+  "matched_handread_name": "LOTUS BISCOFF SHAKE",
+  "handread_price": 325,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 2,
+  "stored_item": "Triple Chocolate Shake",
+  "stored_price": 3275,
+  "stored_veg": "unknown",
+  "matched_handread_name": "TRIPLE CHOCOLATE SHAKE",
+  "handread_price": 295,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 3,
+  "stored_item": "Strawberry Oreo Shake",
+  "stored_price": 275,
+  "stored_veg": "unknown",
+  "matched_handread_name": "STRAWBERRY OREO SHAKE",
+  "handread_price": 295,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 4,
+  "stored_item": "Mango Shake %",
+  "stored_price": 275,
+  "stored_veg": "unknown",
+  "matched_handread_name": "MANGO SHAKE",
+  "handread_price": 295,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 5,
+  "stored_item": "Berry Mix Kombucha",
+  "stored_price": 250,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BERRY MIX KOMBUCHA",
+  "handread_price": 250,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 6,
+  "stored_item": "Blended With Greek Yogurt Mango Kombucha",
+  "stored_price": 250,
+  "stored_veg": "veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of MANGO PEACH SMOOTHIE with the name of MANGO KOMBUCHA. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 7,
+  "stored_item": "Double Espresso With Hot Water \\",
+  "stored_price": 200,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text is the printed description of AMERICANO (Double Espresso With Hot Water) at its printed 200, not a dish name; the read row AMERICANO carries the dish."
+ },
+ {
+  "index": 8,
+  "stored_item": "Espresso With Steamed Milk & Microfoam ee",
+  "stored_price": 200,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text is the printed description of FLAT WHITE at a price of 200, which is Americano's printed price, so neither the name nor the price belongs to one printed line."
+ },
+ {
+  "index": 9,
+  "stored_item": "F mayne Earl Grey Tea =",
+  "stored_price": 200,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name EARL GREY TEA; that printed line is a separate read row."
+ },
+ {
+  "index": 10,
+  "stored_item": "Classic Cold Brew",
+  "stored_price": 200,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CLASSIC COLD BREW",
+  "handread_price": 270,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 11,
+  "stored_item": "Tropical Cold Brew",
+  "stored_price": 290,
+  "stored_veg": "unknown",
+  "matched_handread_name": "TROPICAL COLD BREW",
+  "handread_price": 290,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 12,
+  "stored_item": "Hazelnut Syrup",
+  "stored_price": 240,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Hazelnut Syrup at Rs 50 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows. The 240 it carries is the printed Iced Latte price from the next column."
+ },
+ {
+  "index": 13,
+  "stored_item": "Double Espresso, Ice & Water Cucumber Ice",
+  "stored_price": 240,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of ICED AMERICANO with the name of CUCUMBER ICE TEA. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 14,
+  "stored_item": "Iced Cappuccino",
+  "stored_price": 240,
+  "stored_veg": "unknown",
+  "matched_handread_name": "ICED CAPPUCCINO",
+  "handread_price": 240,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 15,
+  "stored_item": "BANOFFEE Latte =",
+  "stored_price": 280,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BANOFFEE LATTE",
+  "handread_price": 290,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 16,
+  "stored_item": "Italian Tiramisu Latte",
+  "stored_price": 275,
+  "stored_veg": "unknown",
+  "matched_handread_name": "ITALIAN TIRAMISU LATTE",
+  "handread_price": 290,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 17,
+  "stored_item": "e] Full English Breakfast =",
+  "stored_price": 550,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name FULL ENGLISH BREAKFAST; that printed line is a separate read row. The page prices that dish twice, Rs 430 in the printed CHICKEN column and Rs 550 in the printed PORK column, so the read rows are FULL ENGLISH BREAKFAST CHICKEN and FULL ENGLISH BREAKFAST PORK."
+ },
+ {
+  "index": 18,
+  "stored_item": "2] BANOFFEE Monty Royale =",
+  "stored_price": 480,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BANOFFEE MONTY ROYALE",
+  "handread_price": 480,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 19,
+  "stored_item": "9] King's Legacy =",
+  "stored_price": 430,
+  "stored_veg": "unknown",
+  "matched_handread_name": "KING'S LEGACY",
+  "handread_price": 430,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 20,
+  "stored_item": "e] French Breakfast =",
+  "stored_price": 370,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name FRENCH BREAKFAST; that printed line is a separate read row."
+ },
+ {
+  "index": 21,
+  "stored_item": "Persian Breakfast =",
+  "stored_price": 370,
+  "stored_veg": "unknown",
+  "matched_handread_name": "PERSIAN BREAKFAST",
+  "handread_price": 370,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 22,
+  "stored_item": "Italian Sausage Breakfast =",
+  "stored_price": 330,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "ITALIAN SAUSAGE BREAKFAST",
+  "handread_price": 330,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 23,
+  "stored_item": "9] Canadian Breakfast =",
+  "stored_price": 500,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CANADIAN BREAKFAST",
+  "handread_price": 500,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 24,
+  "stored_item": "2] Godfather's Breakfast =",
+  "stored_price": 1200,
+  "stored_veg": "unknown",
+  "matched_handread_name": "GODFATHER'S BREAKFAST",
+  "handread_price": 1200,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 25,
+  "stored_item": "Belgian Breakfast =",
+  "stored_price": 370,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BELGIAN BREAKFAST",
+  "handread_price": 370,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 26,
+  "stored_item": "Eggs On The Beach =",
+  "stored_price": 330,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "EGGS ON THE BEACH",
+  "handread_price": 330,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 27,
+  "stored_item": "fe] Thursday Breakfast =",
+  "stored_price": 380,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name THURSDAY BREAKFAST; that printed line is a separate read row."
+ },
+ {
+  "index": 28,
+  "stored_item": "fe} BANOFFEE Shakshuka \" , =",
+  "stored_price": 450,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name BANOFFEE SHAKSHUKA; that printed line is a separate read row."
+ },
+ {
+  "index": 29,
+  "stored_item": "2] Southern Sunrise Feast ole =",
+  "stored_price": 450,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name SOUTHERN SUNRISE FEAST; that printed line is a separate read row."
+ },
+ {
+  "index": 30,
+  "stored_item": "e] Mexican Breakfast =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name MEXICAN BREAKFAST; that printed line is a separate read row."
+ },
+ {
+  "index": 31,
+  "stored_item": "Pork Bacon =",
+  "stored_price": 180,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "An add-on, not a dish: the page prints Pork Bacon at Rs 180 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows."
+ },
+ {
+  "index": 32,
+  "stored_item": "Pork Sausage =",
+  "stored_price": 80,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "An add-on, not a dish: the page prints Pork Sausage at Rs 140 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows. The 80 it carries is the neighbouring Mashed Potato price."
+ },
+ {
+  "index": 33,
+  "stored_item": "Chicken Bacon =120 @ Hash Brown =",
+  "stored_price": 80,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Pork Bacon with the name of the ADD ONS cell Hash Brown. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 34,
+  "stored_item": "Chicken Sausage =120 8] Sauteed Mushroom =",
+  "stored_price": 80,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Chicken Sausage with the name of the ADD ONS cell Sauteed Mushroom. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 35,
+  "stored_item": "Scrambled Egg =80 2] Toasted Brown Bread",
+  "stored_price": 40,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Scrambled Egg with the name of the ADD ONS cell Toasted Brown Bread & Butter. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 36,
+  "stored_item": "Fried Egg =40 8] Toasted Sourdough Bread",
+  "stored_price": 80,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Fried Egg with the name of the ADD ONS cell Toasted Sourdough Bread & Butter. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 37,
+  "stored_item": "2) Avocado Sourdough Toast =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "matched_handread_name": "AVOCADO SOURDOUGH TOAST",
+  "handread_price": 350,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 38,
+  "stored_item": "Scrambled Egg Sourdough Toast =",
+  "stored_price": 230,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "SCRAMBLED EGG SOURDOUGH TOAST",
+  "handread_price": 230,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 39,
+  "stored_item": "Is] Mushroom Sourdough Toast =",
+  "stored_price": 250,
+  "stored_veg": "veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name MUSHROOM SOURDOUGH TOAST; that printed line is a separate read row."
+ },
+ {
+  "index": 40,
+  "stored_item": "f=} Hummus Sourdough Toast =",
+  "stored_price": 280,
+  "stored_veg": "veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name HUMMUS SOURDOUGH TOAST; that printed line is a separate read row."
+ },
+ {
+  "index": 41,
+  "stored_item": "Peanut Butter & Banana Sourdough Toast =",
+  "stored_price": 230,
+  "stored_veg": "unknown",
+  "matched_handread_name": "PEANUT BUTTER & BANANA SOURDOUGH TOAST",
+  "handread_price": 230,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 42,
+  "stored_item": "8] Chocolate & Strawberry Sourdough Toast =",
+  "stored_price": 250,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CHOCOLATE & STRAWBERRY SOURDOUGH TOAST",
+  "handread_price": 250,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 43,
+  "stored_item": "Masala Omelette =",
+  "stored_price": 230,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "MASALA OMELETTE",
+  "handread_price": 230,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 44,
+  "stored_item": "Mushroom Spinach & Cheese Omelette =",
+  "stored_price": 270,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "MUSHROOM SPINACH & CHEESE OMELETTE",
+  "handread_price": 270,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 45,
+  "stored_item": "Jalapeno Corn & Cheese Omelette",
+  "stored_price": 250,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "JALAPENO CORN & CHEESE OMELETTE",
+  "handread_price": 250,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 46,
+  "stored_item": "Grilled Chicken Omelette =",
+  "stored_price": 280,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "GRILLED CHICKEN OMELETTE",
+  "handread_price": 280,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 47,
+  "stored_item": "Bacon Temptation Omelette =",
+  "stored_price": 350,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "BACON TEMPTATION OMELETTE",
+  "handread_price": 350,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 48,
+  "stored_item": "2) Cowboy Omelette =",
+  "stored_price": 380,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "COWBOY OMELETTE",
+  "handread_price": 380,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 49,
+  "stored_item": "Classic French Toast =",
+  "stored_price": 230,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CLASSIC FRENCH TOAST",
+  "handread_price": 230,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 50,
+  "stored_item": "Strawberry & Banana French Toast =",
+  "stored_price": 300,
+  "stored_veg": "unknown",
+  "matched_handread_name": "STRAWBERRY & BANANA FRENCH TOAST",
+  "handread_price": 300,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 51,
+  "stored_item": "Chocolate French Toast =",
+  "stored_price": 270,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CHOCOLATE FRENCH TOAST",
+  "handread_price": 270,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 52,
+  "stored_item": "Peanut Butter Crunch French Toast =",
+  "stored_price": 270,
+  "stored_veg": "unknown",
+  "matched_handread_name": "PEANUT BUTTER CRUNCH FRENCH TOAST",
+  "handread_price": 270,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 53,
+  "stored_item": "Tiramisu French Toast =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "matched_handread_name": "TIRAMISU FRENCH TOAST",
+  "handread_price": 350,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 54,
+  "stored_item": "Bacon & Cheese French Toast =",
+  "stored_price": 350,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "BACON & CHEESE FRENCH TOAST",
+  "handread_price": 350,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 55,
+  "stored_item": "9] The OG Buttermilk Pancake =",
+  "stored_price": 230,
+  "stored_veg": "veg",
+  "matched_handread_name": "THE OG BUTTERMILK PANCAKE",
+  "handread_price": 230,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 56,
+  "stored_item": "s] Blueberry Pancake =",
+  "stored_price": 300,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name BLUEBERRY PANCAKE; that printed line is a separate read row."
+ },
+ {
+  "index": 57,
+  "stored_item": "8] Berry Noir Pancake =",
+  "stored_price": 300,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BERRY NOIR PANCAKE",
+  "handread_price": 300,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 58,
+  "stored_item": "3] BANOFFEE Pancake =",
+  "stored_price": 270,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BANOFFEE PANCAKE",
+  "handread_price": 270,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 59,
+  "stored_item": "f®) Nutella Pancake Ee oS =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name NUTELLA PANCAKE; that printed line is a separate read row."
+ },
+ {
+  "index": 60,
+  "stored_item": "Lotus Biscoff Pancake NS =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name LOTUS BISCOFF PANCAKE; that printed line is a separate read row."
+ },
+ {
+  "index": 61,
+  "stored_item": "Caramelised Banana z",
+  "stored_price": 50,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Caramelised Banana at Rs 40 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows. The 50 it carries is the neighbouring Honey price."
+ },
+ {
+  "index": 62,
+  "stored_item": "Choco Chips =",
+  "stored_price": 50,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Choco Chips at Rs 40 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows. The 50 it carries is a neighbouring add-on price."
+ },
+ {
+  "index": 63,
+  "stored_item": "Maple Syrup =",
+  "stored_price": 60,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Maple Syrup at Rs 80 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows. The 60 it carries is the neighbouring Ice Cream price."
+ },
+ {
+  "index": 64,
+  "stored_item": "is) Honey =50 fe] Ice Cream =",
+  "stored_price": 60,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Honey with the name of the ADD ONS cell Ice Cream. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 65,
+  "stored_item": "fl) New York Style Bagel =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name NEW YORK STYLE BAGEL; that printed line is a separate read row."
+ },
+ {
+  "index": 66,
+  "stored_item": "8] Cream Cheese Bagel =",
+  "stored_price": 250,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CREAM CHEESE BAGEL",
+  "handread_price": 250,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 67,
+  "stored_item": "8] Avocado Smash Bagel =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "matched_handread_name": "AVOCADO SMASH BAGEL",
+  "handread_price": 350,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 68,
+  "stored_item": "8] Caramelised Onion & Mushroom Bagel =",
+  "stored_price": 270,
+  "stored_veg": "veg",
+  "matched_handread_name": "CARAMELISED ONION & MUSHROOM BAGEL",
+  "handread_price": 270,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 69,
+  "stored_item": "8] Chicken & Cheese Melt Bagel =",
+  "stored_price": 270,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "CHICKEN & CHEESE MELT BAGEL",
+  "handread_price": 270,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 70,
+  "stored_item": "9] The Sloppy Joe Bagel =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "matched_handread_name": "THE SLOPPY JOE BAGEL",
+  "handread_price": 330,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 71,
+  "stored_item": "fs) Roast Pumpkin Soup %",
+  "stored_price": 230,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name ROAST PUMPKIN SOUP; that printed line is a separate read row."
+ },
+ {
+  "index": 72,
+  "stored_item": "Broccoli Almond Soup =",
+  "stored_price": 230,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BROCCOLI ALMOND SOUP",
+  "handread_price": 230,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 73,
+  "stored_item": "Is) Chicken Clear Soup =",
+  "stored_price": 250,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name CHICKEN CLEAR SOUP; that printed line is a separate read row."
+ },
+ {
+  "index": 74,
+  "stored_item": "Cream Of Chicken Soup =",
+  "stored_price": 250,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "CREAM OF CHICKEN SOUP",
+  "handread_price": 250,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 75,
+  "stored_item": "fe] Waldrof Salad =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text is a misspelling of the printed name WALDORF SALAD, so the names are not equal; that printed line is a separate read row."
+ },
+ {
+  "index": 76,
+  "stored_item": "8] Cottage Cheese Salad =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "matched_handread_name": "COTTAGE CHEESE SALAD",
+  "handread_price": 350,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 77,
+  "stored_item": "Egg Salad =",
+  "stored_price": 330,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "EGG SALAD",
+  "handread_price": 330,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 78,
+  "stored_item": "8] King Caesar Salad =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "matched_handread_name": "KING CAESAR SALAD",
+  "handread_price": 350,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 79,
+  "stored_item": "fe] Hummus & Pita =",
+  "stored_price": 350,
+  "stored_veg": "veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name HUMMUS & PITA; that printed line is a separate read row."
+ },
+ {
+  "index": 80,
+  "stored_item": "8} Spinach Corn & Cheese Tarlets =",
+  "stored_price": 350,
+  "stored_veg": "veg",
+  "why_no_name_match": "The stored text is a misspelling of the printed name SPINACH CORN & CHEESE TARTLETS, so the names are not equal; that printed line is a separate read row."
+ },
+ {
+  "index": 81,
+  "stored_item": "8] Formaggio De Patate =",
+  "stored_price": 270,
+  "stored_veg": "unknown",
+  "matched_handread_name": "FORMAGGIO DE PATATE",
+  "handread_price": 270,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 82,
+  "stored_item": "8] Cottage Cheese Crunchettes =",
+  "stored_price": 270,
+  "stored_veg": "unknown",
+  "matched_handread_name": "COTTAGE CHEESE CRUNCHETTES",
+  "handread_price": 270,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 83,
+  "stored_item": "8] Peppercorn Crisps =",
+  "stored_price": 250,
+  "stored_veg": "unknown",
+  "matched_handread_name": "PEPPERCORN CRISPS",
+  "handread_price": 250,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 84,
+  "stored_item": "Cheese Garlic Bread - =",
+  "stored_price": 250,
+  "stored_veg": "veg",
+  "matched_handread_name": "CHEESE GARLIC BREAD",
+  "handread_price": 250,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 85,
+  "stored_item": "9] Mozzarella Sticks =",
+  "stored_price": 300,
+  "stored_veg": "unknown",
+  "matched_handread_name": "MOZZARELLA STICKS",
+  "handread_price": 300,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 86,
+  "stored_item": "fe] Jalapeno Cheese Poppers =",
+  "stored_price": 270,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name JALAPENO CHEESE POPPERS; that printed line is a separate read row."
+ },
+ {
+  "index": 87,
+  "stored_item": "Garlic Butter Eggs =",
+  "stored_price": 250,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "GARLIC BUTTER EGGS",
+  "handread_price": 250,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 88,
+  "stored_item": "e] Chicken Satay =",
+  "stored_price": 350,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name CHICKEN SATAY; that printed line is a separate read row."
+ },
+ {
+  "index": 89,
+  "stored_item": "9] Dragon Roll =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "matched_handread_name": "DRAGON ROLL",
+  "handread_price": 350,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 90,
+  "stored_item": "9] Panko Chicken =",
+  "stored_price": 350,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "PANKO CHICKEN",
+  "handread_price": 350,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 91,
+  "stored_item": "fs) BANOFFEE Got Wings (Peri Peri /BBQ)",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name BANOFFEE GOT WINGS (PERI PERI / BBQ); that printed line is a separate read row."
+ },
+ {
+  "index": 92,
+  "stored_item": "fe] Fish & Chips =",
+  "stored_price": 450,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name FISH & CHIPS; that printed line is a separate read row."
+ },
+ {
+  "index": 93,
+  "stored_item": "Fiery Grilled Fish =",
+  "stored_price": 450,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "FIERY GRILLED FISH",
+  "handread_price": 450,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 94,
+  "stored_item": "Butter Garlic Prawns IE? 3 Se ‘",
+  "stored_price": 480,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name BUTTER GARLIC PRAWNS; that printed line is a separate read row."
+ },
+ {
+  "index": 95,
+  "stored_item": "Dynamite Prawn . as 6 ; y",
+  "stored_price": 480,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name DYNAMITE PRAWN; that printed line is a separate read row."
+ },
+ {
+  "index": 96,
+  "stored_item": "BANOFFEE Nachos Grande =330 %380 %",
+  "stored_price": 430,
+  "stored_veg": "veg",
+  "why_no_name_match": "The stored row fuses the printed QUESADILLA prices into the BANOFFEE NACHOS GRANDE line: 330 is the printed Veg price and 380 the printed Chicken price, while 430 is the printed Beef price of the nachos. The read rows are BANOFFEE NACHOS GRANDE VEG 330, BANOFFEE NACHOS GRANDE CHICKEN 380 and BANOFFEE NACHOS GRANDE BEEF 430."
+ },
+ {
+  "index": 97,
+  "stored_item": "Quesadilla =270 =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored row fuses the printed QUESADILLA prices: 270 is the printed Veg price and 330 the printed Chicken price. The read rows are QUESADILLA VEG 270 and QUESADILLA CHICKEN 330."
+ },
+ {
+  "index": 98,
+  "stored_item": "e]} Caprese Sandwich =",
+  "stored_price": 300,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name CAPRESE SANDWICH; that printed line is a separate read row."
+ },
+ {
+  "index": 99,
+  "stored_item": "Spinach Corn & Cheese Sandwich =",
+  "stored_price": 250,
+  "stored_veg": "veg",
+  "matched_handread_name": "SPINACH CORN & CHEESE SANDWICH",
+  "handread_price": 250,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 100,
+  "stored_item": "8] Cottage Cheese Sandwich =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "matched_handread_name": "COTTAGE CHEESE SANDWICH",
+  "handread_price": 330,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 101,
+  "stored_item": "Mushroom Melt Sandwich =",
+  "stored_price": 280,
+  "stored_veg": "veg",
+  "matched_handread_name": "MUSHROOM MELT SANDWICH",
+  "handread_price": 280,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 102,
+  "stored_item": "Sriracha Egg Sandwich =",
+  "stored_price": 280,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "SRIRACHA EGG SANDWICH",
+  "handread_price": 280,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 103,
+  "stored_item": "Smoked Paprika Chicken Sandwich =",
+  "stored_price": 330,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "SMOKED PAPRIKA CHICKEN SANDWICH",
+  "handread_price": 330,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 104,
+  "stored_item": "fe] BLT Sandwich =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name BLT SANDWICH; that printed line is a separate read row."
+ },
+ {
+  "index": 105,
+  "stored_item": "f®] Philly Cheese Sandwich fF =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name PHILLY CHEESE SANDWICH; that printed line is a separate read row."
+ },
+ {
+  "index": 106,
+  "stored_item": "2] All American Cheese Burger",
+  "stored_price": 400,
+  "stored_veg": "unknown",
+  "matched_handread_name": "ALL AMERICAN CHEESE BURGER",
+  "handread_price": 400,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 107,
+  "stored_item": "Tex-Mex Burger =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "matched_handread_name": "TEX-MEX BURGER",
+  "handread_price": 330,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 108,
+  "stored_item": "e] Chipotle Cottage Cheese Burger =",
+  "stored_price": 350,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name CHIPOTLE COTTAGE CHEESE BURGER; that printed line is a separate read row."
+ },
+ {
+  "index": 109,
+  "stored_item": "fs] The Mighty Shroom Burger =",
+  "stored_price": 330,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name THE MIGHTY SHROOM BURGER; that printed line is a separate read row."
+ },
+ {
+  "index": 110,
+  "stored_item": "BANOFFEE Chicken Burger =",
+  "stored_price": 330,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "BANOFFEE CHICKEN BURGER",
+  "handread_price": 330,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 111,
+  "stored_item": "fe] Sweet Onion Lamb Burger =",
+  "stored_price": 550,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name SWEET ONION LAMB BURGER; that printed line is a separate read row."
+ },
+ {
+  "index": 112,
+  "stored_item": "f®] Eggcellent Bacon Burger =",
+  "stored_price": 400,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as characters in front of the name, so it is not equal to the printed name EGGCELLENT BACON BURGER; that printed line is a separate read row."
+ },
+ {
+  "index": 113,
+  "stored_item": "8] The El Diablo Burger =",
+  "stored_price": 430,
+  "stored_veg": "unknown",
+  "matched_handread_name": "THE EL DIABLO BURGER",
+  "handread_price": 430,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 114,
+  "stored_item": "Fries =60 (s} Jalapeno =",
+  "stored_price": 40,
+  "stored_veg": "veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Fries with the name of the ADD ONS cell Jalapeno. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 115,
+  "stored_item": "2] Cheese Slice =40 fe] Gherkins =",
+  "stored_price": 40,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Cheese Slice with the name of the ADD ONS cell Gherkins. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 116,
+  "stored_item": "9] Cheese Sauce =40 [8] Sundried Tomato",
+  "stored_price": 40,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Cheese Sauce with the name of the ADD ONS cell Sundried Tomato. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 117,
+  "stored_item": "9] Chipotle Dip",
+  "stored_price": 40,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Chipotle Dip at Rs 40 in its ADD ONS box, and this stored row carries it fused with a neighbouring cell. Add-ons are recorded in the page note rather than as rows."
+ },
+ {
+  "index": 118,
+  "stored_item": "9] Caramelised Onion =40 i] Pork Bacon",
+  "stored_price": 180,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the description of the ADD ONS cell Caramelised Onion with the name of the ADD ONS cell Pork Bacon. Both printed lines are separate read rows and no single name match is claimed."
+ }
+]
