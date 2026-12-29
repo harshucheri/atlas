@@ -11,46 +11,13 @@ city = patch['city']
 venue = patch['venue']
 idx_hint = (patch.get('venue_key') or {}).get('index')
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cityfile  # noqa: E402
+
 city_path = os.path.join(REPO, 'data', 'cities', city + '.json')
-raw = open(city_path, encoding='utf-8').read()
-doc = json.loads(raw)
-rows = doc['rows'] if isinstance(doc, dict) else doc
-
-
-def layouts(d):
-    # Six shapes, not four: row-per-line and compact each with or without a
-    # trailing newline, and indent 1 or 2 each with or without one. Toronto and
-    # Mumbai are indent 1 with no newline; Delhi is indent 1 with one.
-    out = []
-    if isinstance(d, list):
-        body = '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in d) + ']'
-        for tail in ('', '\n'):
-            out.append(('rowperline' + ('_nl' if tail else ''), body + tail))
-    flat = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
-    for tail in ('', '\n'):
-        out.append(('compact' + ('_nl' if tail else ''), flat + tail))
-    for ind in (1, 2):
-        for tail in ('', '\n'):
-            out.append(('indent%d%s' % (ind, '_nl' if tail else ''), json.dumps(d, ensure_ascii=False, indent=ind) + tail))
-    return out
-
-
-dump = None
-for name, text in layouts(doc):
-    if text == raw:
-        tail = '\n' if name.endswith('_nl') else ''
-        if name.startswith('rowperline'):
-            dump = lambda d, tail=tail: '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in d) + ']' + tail
-        elif name.startswith('compact'):
-            dump = lambda d, tail=tail: json.dumps(d, ensure_ascii=False, separators=(',', ':')) + tail
-        else:
-            ind = int(name[6])
-            dump = lambda d, ind=ind, tail=tail: json.dumps(d, ensure_ascii=False, indent=ind) + tail
-        print('layout:', name)
-        break
-if dump is None:
-    print('LAYOUT NOT REPRODUCED - refusing', file=sys.stderr)
-    sys.exit(2)
+doc, rows, dump, shape = cityfile.load(city_path)
+print('layout:', shape)
+expected = len(patch['rows'])
 
 matches = [i for i, r in enumerate(rows) if r.get('name') == venue]
 print('rows named %r: %d' % (venue, len(matches)))
@@ -88,7 +55,7 @@ row['menu_checked'] = '2026-12-29'
 # 29 Dec, Main's ruling: has_menu 1 means the venue has a menu in either form,
 # 0 means it has none. A venue we just wrote a menu for has one.
 row['has_menu'] = 1
-open(city_path, 'w', encoding='utf-8').write(dump(doc))
+cityfile.write(city_path, doc, dump, expected=len(items), changed=len(items))
 mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
 os.makedirs(os.path.dirname(mp), exist_ok=True)
 open(mp, 'w', encoding='utf-8').write(json.dumps(items, ensure_ascii=False, indent=0) + '\n')

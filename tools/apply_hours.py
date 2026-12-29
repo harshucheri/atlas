@@ -1,4 +1,6 @@
-import json,sys,zipfile,re
+import json,os,sys,zipfile,re
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cityfile
 TODAY='2026-12-29'
 def detect(raw,d):
     # returns dump(doc) -> text reproducing raw
@@ -35,11 +37,8 @@ city=sys.argv[1]; zp=sys.argv[2]
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
 assert any(c.endswith(f'{city}.json') for c in d.get('cities',[])),(city,d.get('cities'))
 p=f'data/cities/{city}.json'
-raw=open(p,encoding='utf-8').read()
-doc=json.loads(raw)
-rows=doc['rows'] if isinstance(doc,dict) else doc
-dump=detect(raw,doc)
-assert dump, 'layout not reproduced for '+p
+doc,rows,dump,shape=cityfile.load(p)
+print('layout:',shape)
 by={r.get('link'):r for r in rows}
 applied=changed_days=closures=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]
 for pr in d['rows']:
@@ -85,5 +84,5 @@ for pr in d['rows']:
     if any(v==[] for v in new.values()): closures+=1
     r['last_checked']=TODAY
     applied+=1
-open(p,'w',encoding='utf-8').write(dump(doc))
+cityfile.write(p,doc,dump,expected=len(d['rows']),changed=applied)
 print(f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")

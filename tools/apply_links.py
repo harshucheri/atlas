@@ -1,41 +1,13 @@
 import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cityfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 city = sys.argv[1]
 patch_path = sys.argv[2]
 path = f'{REPO}/data/cities/{city}.json'
-raw = open(path, encoding='utf-8').read()
-doc = json.loads(raw)
-rows = doc['rows'] if isinstance(doc, dict) else doc
-
-
-def rowperline(d):
-    rows = d['rows'] if isinstance(d, dict) else d
-    return '[' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows) + ']'
-
-
-def candidates(d):
-    out = []
-    if isinstance(d, list):
-        for tail in ('', '\n'):
-            out.append((rowperline(d) + tail, 'rowperline', tail))
-    for kw in (dict(separators=(',', ':')), dict(indent=1)):
-        for tail in ('', '\n'):
-            out.append((json.dumps(d, ensure_ascii=False, **kw) + tail, kw, tail))
-    return out
-
-
-dump = None
-for text, kw, tail in candidates(doc):
-    if text == raw:
-        if kw == 'rowperline':
-            dump = (lambda d, tail=tail: rowperline(d) + tail)
-        else:
-            dump = (lambda d, kw=kw, tail=tail: json.dumps(d, ensure_ascii=False, **kw) + tail)
-        break
-if dump is None:
-    print('LAYOUT NOT REPRODUCED - refusing', file=sys.stderr)
-    sys.exit(2)
+doc, rows, dump, shape = cityfile.load(path)
+print('layout:', shape)
 
 patch = json.load(open(patch_path, encoding='utf-8'))
 resolved = patch['resolved']
@@ -83,5 +55,5 @@ for x in refused:
 if refused or changed != len(resolved):
     print('REFUSING TO WRITE', file=sys.stderr)
     sys.exit(3)
-open(path, 'w', encoding='utf-8').write(dump(doc))
+cityfile.write(path, doc, dump, expected=len(resolved), changed=changed)
 print('written')
