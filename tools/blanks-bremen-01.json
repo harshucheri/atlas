@@ -1,0 +1,44 @@
+{
+ "city": "bremen",
+ "batch": "bremen-01",
+ "generated": "2026-12-29",
+ "note": "Rows read and left frameless; none is a removal and re-reading the same gallery is wasted work.",
+ "frame_width_px": 1000,
+ "frame_width_note": "Built at 1000 wide. Above the 800 floor - do not 'fix' the width in a later pass.",
+ "count": 6,
+ "rows": [
+  {
+   "name": "Bremen Roland",
+   "link": "https://www.google.com/maps/search/?api=1&query=Bremen+Roland&query_place_id=ChIJ7eOMbRoosUcRfRbQSyjYwGo",
+   "reason": "gallery is the market square, the cathedral, the Rathaus and an emoji-overlaid statue shot; no clean frame of the Roland itself"
+  },
+  {
+   "name": "Dunia Restaurant",
+   "link": "https://www.google.com/maps/search/?api=1&query=Dunia+Restaurant&query_place_id=ChIJHZ_BuAMpsUcRpAA8ou8lpwI",
+   "reason": "gallery is plated dishes and a table setting; no room frame"
+  },
+  {
+   "name": "Melek's Grill Hatay Dürüm",
+   "link": "https://www.google.com/maps/search/?api=1&query=Melek%27s+Grill+Hatay+D%C3%BCr%C3%BCm&query_place_id=ChIJtarIyTgrsUcRjYshFnVozt8",
+   "reason": "gallery is dish close-ups plus a night front with a lit sign; no room frame"
+  },
+  {
+   "name": "Restaurant Shalimar",
+   "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Shalimar&query_place_id=ChIJMWZ_uRcosUcR5rKIa-kjDhE",
+   "reason": "gallery is dishes, a curry close-up and a night front with neon; no room frame"
+  },
+  {
+   "name": "Köz Antep Urfa Kebaphaus",
+   "link": "https://www.google.com/maps/search/?api=1&query=K%C3%B6z+Antep+Urfa+Kebaphaus&query_place_id=ChIJ8__cZgkpsUcRaUXuorVsALY",
+   "reason": "gallery is dish close-ups plus a night front; no room frame"
+  },
+  {
+   "name": "Sakura Sushi 3",
+   "link": "https://www.google.com/maps/search/?api=1&query=Sakura+Sushi+3&query_place_id=ChIJPxOF9xYosUcR_zSHK5UfsTw",
+   "reason": "gallery is a buffet spread, a plate and a frontage carrying another shop sign; no room frame"
+  }
+ ],
+ "hours_no_table": [
+  "7 of the 9 rows without a week table rendered no table on two reads and must not be written as 'publishes no hours'; 2 genuinely publish none. The 9 carry no hours_week key at all."
+ ]
+}
