@@ -182,3 +182,34 @@ the neighbouring column, no estimate. The read record's notes name each blank ro
 and which column was empty, so the absence is on the record rather than left to be
 read as an oversight. Same rule as MRP in the other direction: a page that prints
 no number has not printed a number.
+
+## Diff a correction as a multiset, never by name
+
+A deck prints the same dish name more than once - the same mojito in the body list
+and again on a happy-price page, the same paneer tikka at two prices. So a dict keyed
+on the dish name keeps whichever occurrence it saw last, and comparing a correction
+patch against the applied menu that way reports differences that are not there.
+
+On 30 December the Open Tap correction was checked by name first and reported six
+changed rows; compared as a multiset of dish, price and section it was two, which is
+what the lane said it was. The four extra were duplicate names whose second
+occurrence had been read as a change.
+
+The comparison that works: build a Counter of (printed name, price, section) for both
+sides. Rows only in one side are additions or removals; equal counts mean nothing
+moved. Then compare the fields that matter on the rows that match - veg, price_flag,
+note - and report those separately. A name-keyed diff is fine for a first look and
+wrong for a count.
+
+## A note survives a reissue unless the patch replaces it
+
+The same rule as merge_item: a fact on a row survives unless something explicitly
+replaces it. Notes are carried across a rebuild keyed on dish, price and section -
+not on the name, for the duplicate-name reason above - and the patch's own note wins
+where it states one.
+
+A stored note that matches no single row in the patch is a refusal, not a drop: the
+row is gone or its price moved, and either way the judgement call recorded in that
+note needs a person to say what happened to it. The apply log prints how many notes
+were carried and how many the patch replaced, so the count is on the record rather
+than assumed.

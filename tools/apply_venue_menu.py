@@ -178,6 +178,18 @@ if sourceless:
           % (len(sourceless), len(items), sourceless[0]), file=sys.stderr)
     sys.exit(3)
 
+# A note is often the only place a judgement call is recorded, so it must survive a
+# reissue unless the patch replaces it. merge_item carries it by dish name, which is
+# the imprecise key: the same dish name appears twice on a deck at two prices, and a
+# note would ride to the wrong line. So the notes are taken off the old items here,
+# merge runs without them, and they are put back below keyed on dish, price and
+# section - the same three fields row_notes matching uses.
+_old_notes = []
+for _it in (row.get('menu') or []):
+    if _it.get('note'):
+        _old_notes.append((_it.get('dish'), _it.get('price'), _it.get('sec'), _it['note']))
+        _it.pop('note', None)
+
 old_by_name = {}
 for it in (row.get('menu') or []):
     k = (it.get('printed_name') or it.get('dish') or '').strip().lower()
@@ -208,6 +220,33 @@ if _unmatched:
     sys.exit(3)
 if _notes:
     print('row_notes: %d of %d landed on their row' % (_note_hits, len(_notes)))
+
+# Put the carried notes back, keyed on dish, price and section. A note whose row is
+# gone, or whose row now has a different price so two lines could claim it, is a
+# refusal: the operator decides what happened to that judgement call, and a silent
+# drop would leave the row looking arbitrary.
+_carried = 0
+_lost = []
+for _d, _p, _sec, _n in _old_notes:
+    _cand = [it for it in items
+             if it.get('dish') == _d and it.get('price') == _p and it.get('sec') == _sec]
+    if len(_cand) != 1:
+        _lost.append('%s (%s, %s): matched %d rows' % (_d, _p, _sec, len(_cand)))
+        continue
+    if _cand[0].get('note'):
+        continue          # the patch states its own note for this row; it wins
+    _cand[0]['note'] = _n
+    _carried += 1
+if _lost:
+    print('REFUSING: %d note(s) on the stored menu match no single row in this patch, '
+          'and nothing in the patch replaces them: %s'
+          % (len(_lost), '; '.join(_lost[:8])), file=sys.stderr)
+    print('REFUSING: nothing was written. State the note in the patch, or drop the row '
+          'deliberately, and say which.', file=sys.stderr)
+    sys.exit(3)
+if _old_notes:
+    print('notes carried: %d of %d stored notes, %d replaced by the patch'
+          % (_carried, len(_old_notes), len(_old_notes) - _carried))
 row['menu_marks'] = marks
 # A venue-level note about its menu, in the field the corpus already uses for
 # them (121 rows carry one: withheld menus, an excluded party deck, a second price
