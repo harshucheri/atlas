@@ -4905,7 +4905,6 @@ function menuBlock(row) {
               const ours = src === 'inferred' || src === 'guessed';
               return h('span', {
                 class: 'vegmark ' + veg + (ours ? ' inferred' : ''),
-                style: ours ? 'opacity:.55' : null,
                 'aria-label': (veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian')
                   + (ours ? ', our reading from the name or heading, not a printed mark' : '')
               });
