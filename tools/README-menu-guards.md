@@ -135,12 +135,26 @@ block are a fused glyph or a mis-read column. No price-band shortcut is safe,
 which is why the band decides nothing on its own.
 
 **Check page resolution before trusting a rebuild.** Nanking's 19 rows out of 126
-came from reading pages that had been served at a smaller size than the deck.
-District will not serve a larger page either: the same image at q=90&w=1400
-returns the same 650 by 720 at a larger file size and the same nine rows. For a
-small-page venue there is no mechanical read at any setting, because the pixels
-are not there, and every menu from one of those was read by eye. A low row count
-is a fact about the corpus, not a small menu, and it is not a bug to fix.
+came from reading pages that had been served at a smaller size than the deck, and
+Nanking's pages stay 650 by 720 whatever is asked of them - the same nine rows at
+q=90&w=1400, at a larger file size.
+
+Page size varies per page, not per venue. Some assets serve at 2500 or more with a
+quality and width parameter and some do not move at all. And where a page does
+serve large, the parser reads more of it but still fuses portion prefixes and
+loses names, so a large fetch improves a read without making it a read.
+
+Olive Garden's page 8 at 2554 by 4504 unmasked returns twelve rows: six of the
+page's eleven printed prices correct, five missed including both Calamari
+portions, and one invented - 70680, fused out of the printed "Full portion 995
+Half portion 695". A number that could not exist, produced from a page that was
+perfectly legible.
+
+So resolution is necessary and not sufficient, the mask alone does not fix it,
+and the eye remains the only certifying instrument. What a large fetch buys is a
+legible page for a person to read, which matters because Kofuku's pages run as
+small as 490 pixels. A low row count is a fact about that page's pixels, not a
+small menu, and it is not a bug to fix.
 The signature finds all three. The page read is the only thing that says which.
 
 ## A fourth cause: the veg icon run read as a number
