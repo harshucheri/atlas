@@ -42,3 +42,27 @@ what "12 PM-12:30 AM" became when the noon repair fired on an unambiguous time.
 346 rows across 26 cities carry it; the list is in hours-suspect-00xx.json.
 Candidate, not finding: a venue genuinely open from midnight for an hour looks
 the same, so re-read the raw day rows first.
+
+## Which test decides where a row belongs
+
+Main's ruling, 29 Dec: coordinates first, address second, name matching only
+where neither settles it.
+
+So a row inside its city's box is kept even when its postal address names another
+city, and the address city is written on the row so a reader sees the postal city
+without the venue moving. Hosur's SAR Fantasy Water Park, KIDZTOPIAA and
+Racepace Go-Karting all print Bengaluru while their coordinates fall inside the
+Hosur box, which is what a state-line town looks like.
+
+The other direction is the misfile: a row outside the box whose place page names
+a different city, when the row's own name does not carry that city either. A row
+whose name does carry it - "KidZania | Mumbai" in Bhiwandi's file - is
+corroborated rather than misfiled, and keeps its place page.
+
+## Two thin-edge files, one move pass
+
+29 Dec: Mahbubnagar's file holds Hyderabad's venues, 60 to 100 km away - 18 of
+its rows - and Hosur's holds Bengaluru's, 11 of them. The misfiled list in
+misfiled-area-rows.json is now the input to a single move pass across every
+thin-edge file rather than a per-city chore, and each entry carries the target
+city and, where the target file already has that venue, its row and name.
