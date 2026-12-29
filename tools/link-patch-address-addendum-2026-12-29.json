@@ -1,0 +1,63 @@
+{
+ "generated": "2026-12-29",
+ "what": "Addendum: rows outside the city box admitted on the address test. Only the link field changes.",
+ "resolved": [
+  {
+   "row": 113,
+   "name": "Riverland Dubai",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Riverland%20Dubai%20Parks%20and%20Resorts",
+   "seen": "The World of Riverland",
+   "cat": "Tourist attraction",
+   "coords": [
+    24.9207145,
+    55.0082055
+   ],
+   "ftid": "0x3e5f0f77736ed54b:0x543e42ffccccb188",
+   "new_link": "https://www.google.com/maps/place/The+World+of+Riverland/data=!4m7!3m6!1s0x3e5f0f77736ed54b:0x543e42ffccccb188!8m2!3d24.9207145!4d55.0082055!16s%2Fg%2F11d_d0f0kf",
+   "name_match": "head-name (suffix)",
+   "route": "direct",
+   "address_city_match": "Address: Sheikh Zayed Rd - Saih Shuaib 1 - Dubai - United Arab Emirates",
+   "city": "dubai"
+  },
+  {
+   "row": 48,
+   "name": "Mount Batur",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Mount+Batur+Bali",
+   "seen": "Mt Batur",
+   "cat": "Volcano",
+   "coords": [
+    -8.2401299,
+    115.3774944
+   ],
+   "ftid": "0x2dd1f403c8e8ee3f:0xd38045afa18670b4",
+   "new_link": "https://www.google.com/maps/place/Mt+Batur/data=!4m7!3m6!1s0x2dd1f403c8e8ee3f:0xd38045afa18670b4!8m2!3d-8.2401299!4d115.3774944",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_city_match": "Address: South Batur, Kintamani, Bangli Regency, Bali, Indonesia",
+   "city": "bali"
+  },
+  {
+   "row": 49,
+   "name": "Besakih Temple",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Besakih+Temple+Bali",
+   "seen": "Besakih Great Temple",
+   "cat": "Hindu temple",
+   "coords": [
+    -8.3739976,
+    115.4525567
+   ],
+   "ftid": "0x2dd21cbe3748b2b7:0xbfc39798cd1bb4a",
+   "new_link": "https://www.google.com/maps/place/Besakih+Great+Temple/data=!4m7!3m6!1s0x2dd21cbe3748b2b7:0xbfc39798cd1bb4a!8m2!3d-8.3739976!4d115.4525567",
+   "name_match": "first token + jaccard 0.67",
+   "route": "direct",
+   "address_city_match": "Address: Besakih, Rendang, Karangasem Regency, Bali 80863, Indonesia",
+   "city": "bali"
+  }
+ ],
+ "counts": {
+  "resolved": 3
+ }
+}
