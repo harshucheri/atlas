@@ -1,0 +1,23 @@
+{
+ "note": "Rows the search-link repair pass opened and did not rewrite, with the reason. Not a delete queue and not a to-do list for this pass.",
+ "left_named": [
+  {
+   "city": "delhi",
+   "name": "The Pickle Club | Dirty Good",
+   "link": "https://www.google.com/maps/search/?api=1&query=The+Pickle+Club+%7C+Dirty+Good+Netaji+Nagar+Delhi",
+   "reason": "no result's page title matches the row name; the result list offered Dirty Good, Lets Pickle - The Pickle Ball Club, Dirty Jungle and PickleJoy. The name looks like two names joined by a pipe.",
+   "checked": "2026-12-29"
+  }
+ ],
+ "area_corrections": [
+  {
+   "city": "delhi",
+   "name": "Vortex Gaming Cafe",
+   "row": 37,
+   "area_on_row": "Moti Bagh",
+   "place_at": "28.5883032,77.1685442",
+   "reason": "title matches exactly and no second Vortex Gaming Cafe exists in Moti Bagh; the place sits west of the row's area, so the area label is what is wrong. Link fixed, area left alone for the area-chips work.",
+   "checked": "2026-12-29"
+  }
+ ]
+}
