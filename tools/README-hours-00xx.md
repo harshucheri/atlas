@@ -45,3 +45,9 @@ A hours read can resolve to a different business with a similar name. Each of th
 The last three are the first catches made by the kind of business rather than the name, and two of them were also in the wrong country - a cheaper test than any name rule, and the one to run first.
 
 The country test is not only a catch, it is the fix. Mumbai's first batch after country pinning went in carried three American pages in eleven records; the next carried none in eleven.
+
+## The implausibility test
+
+Some pages parse cleanly into a week that cannot be true. Nothing ships on those - the row is named empty with the reason, because a week that looks plausible on the page is exactly what a reader cannot check.
+
+Six catches so far: two Wroclaw restaurants, a museum and a market in Mumbai, a temple, and Wet n Joy's water park printing 13:00-15:00 every day. The venue decides what is implausible, not the duration: thirty minutes on a fountain is a real show slot, two hours on a water park is a parse of the wrong block.
