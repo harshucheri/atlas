@@ -1599,6 +1599,8 @@ function renderLicences() {
       'Most cards are illustrated from the place\u2019s own Google Maps gallery. Those pictures identify the place and are not licensed to the guide for reuse.'),
     entry('Booking.com',
       'Hotel photographs come from the property\u2019s Booking.com listing. They are the property\u2019s own pictures, shown to identify the hotel, not licensed for reuse.'),
+    entry('Venue websites',
+      'Some photographs come from the venue\u2019s own site. They are the venue\u2019s picture, used here to identify the place; the rights stay with the venue, and nothing is claimed over them.'),
     entry('District and Swiggy listings',
       'Venue photographs from a District or Swiggy listing are the listing\u2019s own images, shown to identify the venue, not licensed for reuse.'),
     h('p', { class: 'fnote', style: 'margin-top:22px' },
@@ -4695,8 +4697,14 @@ function viewerCredit(shot, row) {
   /* The licence is the part a reader is owed, and the library is named beside
      it: a reader who lands on the page cold should not have to find the
      licences page to know where the picture came from and what it allows. */
-  const commons = src === 'wikimedia-commons' || /^Wikimedia Commons/i.test(String((row && row.photo_source) || '').trim());
-  const where = commons ? ['Wikimedia Commons', lic].filter(Boolean).join(' \u00b7 ') : lic;
+  const source = String((row && row.photo_source) || '').trim();
+  const commons = src === 'wikimedia-commons' || /^Wikimedia Commons/i.test(source);
+  /* A photograph from the venue's own site is a different rights position from
+     a contributor's gallery picture, and the line says which it is. */
+  const ownSite = /^venue[- ]?website$/i.test(source) || /venue'?s? own (site|website)/i.test(source);
+  const where = commons ? ['Wikimedia Commons', lic].filter(Boolean).join(' \u00b7 ')
+    : ownSite ? ["the venue's own site", lic].filter(Boolean).join(' \u00b7 ')
+    : lic;
   return 'Photo: ' + [who, where].filter(Boolean).join(' \u00b7 ');
 }
 
