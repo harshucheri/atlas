@@ -1,5 +1,5 @@
 {
- "note": "Rows the search-link repair pass opened and did not rewrite, with the reason. Not a delete queue and not a to-do list for this pass.",
+ "note": "Rows the search-link repair pass opened and did not rewrite, or rewrote with a caveat. Three lists, kept apart on purpose: left_named (no page title matched, so the link was left alone), area_corrections (the link is right and the row's area label is wrong), and wrong_city (the place sits in a different city than the file it is in - a misfile, worse than a label). None of these is a delete queue and none is a to-do list for this pass.",
  "left_named": [
   {
    "city": "delhi",
@@ -18,14 +18,17 @@
    "place_at": "28.5883032,77.1685442",
    "reason": "title matches exactly and no second Vortex Gaming Cafe exists in Moti Bagh; the place sits west of the row's area, so the area label is what is wrong. Link fixed, area left alone for the area-chips work.",
    "checked": "2026-12-29"
-  },
+  }
+ ],
+ "wrong_city": [
   {
-   "city": "delhi",
+   "city_file": "delhi",
    "name": "Vclub",
    "row": 79,
    "area_on_row": "(blank)",
    "place_at": "28.4063985,77.0381085",
-   "reason": "the place is V Club at Sector 48, Gurgaon, and the row carries no area at all, so there was no locality to cross-check. Link fixed; the row belongs in the area work because a Gurgaon venue sits in delhi.json with a blank area.",
+   "actual_city": "gurgaon",
+   "reason": "the place is V Club at Sector 48, Gurgaon, roughly 30 km from Delhi's centre and inside Gurgaon. A Delhi row shows a Gurgaon venue on the Delhi tab - a misfile, not a missing area label. Not moved: moving rows changes counts, indexes and may duplicate a venue already in gurgaon.json.",
    "checked": "2026-12-29"
   }
  ]
