@@ -4698,7 +4698,7 @@ function viewerCredit(shot, row) {
      it: a reader who lands on the page cold should not have to find the
      licences page to know where the picture came from and what it allows. */
   const source = String((row && row.photo_source) || '').trim();
-  const commons = src === 'wikimedia-commons' || /^Wikimedia Commons/i.test(source);
+  const commons = src === 'wikimedia-commons' || /^wikimedia-commons$/i.test(source) || /^Wikimedia Commons/i.test(source);
   /* A photograph from the venue's own site is a different rights position from
      a contributor's gallery picture, and the line says which it is. */
   const ownSite = /^venue[- ]?website$/i.test(source) || /venue'?s? own (site|website)/i.test(source);
