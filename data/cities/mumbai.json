@@ -333648,81 +333648,90 @@
     "dish": "FIT ME",
     "price": 365,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "WAKE ME",
     "dish": "WAKE ME",
     "price": 375,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "FILL ME",
     "dish": "FILL ME",
     "price": 375,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "MUMBAI MASALA",
     "dish": "MUMBAI MASALA",
     "price": 365,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "CHEF'S SHAKSHUKA",
     "dish": "CHEF'S SHAKSHUKA",
     "price": 375,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "THE SULTAN'S EGGS",
     "dish": "THE SULTAN'S EGGS",
     "price": 375,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "egg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: egg word."
    },
    {
     "item": "BOMBAY BHURJI",
     "dish": "BOMBAY BHURJI",
     "price": 365,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "CHEF'S BENEDICT",
     "dish": "CHEF'S BENEDICT",
     "price": 395,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "TRUFFLE SCRAMBLE",
     "dish": "TRUFFLE SCRAMBLE",
     "price": 395,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "KAPOOR'S CLASSIC",
@@ -333731,7 +333740,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "KHAN'S KEEMA PAO",
@@ -333740,7 +333750,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "SOY STORY PAO",
@@ -333749,7 +333760,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "KEFI GLOW BOWL",
@@ -333758,16 +333770,18 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "FARMER'S MILLET CREPES",
     "dish": "FARMER'S MILLET CREPES",
     "price": 365,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "EDAMAME TOAST",
@@ -333776,7 +333790,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "AVOCADO TOAST",
@@ -333785,7 +333800,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "CREAMY CHICK",
@@ -333794,7 +333810,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "TRUFFLE TROUBLE",
@@ -333812,7 +333829,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GREEN GLOW",
@@ -333821,16 +333839,18 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "CHAAT BEAT",
     "dish": "CHAAT BEAT",
     "price": 365,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "MEDI-TERRANEO",
@@ -333857,7 +333877,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "TOMATINA",
@@ -333866,7 +333887,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "GREEN DREAM",
@@ -333875,7 +333897,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "SLURPY THERAPY",
@@ -333920,7 +333943,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "KEFI HOUSE FRIED CHICKEN",
@@ -333929,7 +333953,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "CHILLI GARLIC MASH-UP WEDGES",
@@ -333947,7 +333972,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "DIP IT BABE",
@@ -333956,7 +333982,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "FALAFEL",
@@ -333965,7 +333992,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "FIERY PANEER",
@@ -333974,7 +334002,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "WING IT SAUCY CHICKEN WINGS",
@@ -333983,7 +334012,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "BUTTER BLISS PRAWNS",
@@ -333992,7 +334022,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "CHICKEN POPCORN CLASSIC",
@@ -334001,7 +334032,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "CHICKEN POPCORN PERI PERI",
@@ -334010,7 +334042,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "CHICKEN POPCORN TRUFFLE",
@@ -334019,7 +334052,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "VEGAN PROTEIN KEBABS",
@@ -334028,7 +334062,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "KASHMIRI KARMA MUSHROOM",
@@ -334046,7 +334081,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GHEE ROAST MUSHROOM",
@@ -334064,7 +334100,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GHEE ROAST PRAWNS",
@@ -334073,7 +334110,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "FRIES CLASSIC",
@@ -334100,7 +334138,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "FRIES TRUFFLE",
@@ -334118,7 +334157,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "TACO FISH",
@@ -334127,7 +334167,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "TACO CHICKEN",
@@ -334136,16 +334177,18 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "TACO JACKFRUIT",
     "dish": "TACO JACKFRUIT",
     "price": 345,
     "currency": "INR",
-    "veg": "veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: ambiguous form."
    },
    {
     "item": "MINI MARVELS MUTTON KEEMA",
@@ -334154,7 +334197,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "MINI MARVELS CHEESY CHICKEN",
@@ -334163,7 +334207,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "NACHOS VEG",
@@ -334172,7 +334217,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "NACHOS CHICKEN",
@@ -334181,7 +334227,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "NACHOS MUTTON KEEMA",
@@ -334190,16 +334237,18 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "CLUCKIN' GOOD CLUB",
     "dish": "CLUCKIN' GOOD CLUB",
     "price": 365,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "THE HULK",
@@ -334217,7 +334266,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "CREAM CHEESE AVO",
@@ -334235,7 +334285,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "BOMBAE GRILLED SANDWICH",
@@ -334244,7 +334295,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "SPICE HUB CHICKEN",
@@ -334253,7 +334305,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "SPICE HUB PANEER",
@@ -334262,7 +334315,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "SPICE HUB TOFU",
@@ -334271,7 +334325,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "FALAFEL FUN",
@@ -334280,7 +334335,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "CHEESY CHICKEN WRAP",
@@ -334289,7 +334345,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "MUSHROOM MELT",
@@ -334316,7 +334373,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GRILL THRILL PANEER",
@@ -334325,7 +334383,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "GRILL THRILL TOFU",
@@ -334334,7 +334393,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "MARGHERITA MAGIC",
@@ -334343,7 +334403,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "GARDEN GODDESS",
@@ -334379,7 +334440,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "ALFREDO AFFAIR",
@@ -334388,7 +334450,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "ARRABBIATA HEAT",
@@ -334397,7 +334460,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "PINK SAUCE AFFAIR",
@@ -334442,7 +334506,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "KEFI GRILLED STEAK PANEER",
@@ -334451,7 +334516,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "KEFI GRILLED STEAK CHICKEN",
@@ -334460,7 +334526,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "KEFI GRILLED STEAK SALMON",
@@ -334469,7 +334536,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "STROGANOFF DUO MUSHROOM",
@@ -334487,7 +334555,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "DESI CURRY",
@@ -334505,7 +334574,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "BUTTER MASALA & PARATHA CHICKEN",
@@ -334514,7 +334584,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "RAJMA CHAWAL",
@@ -334523,7 +334594,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "LEBANESE SOUL BOWL VEG KEBABS",
@@ -334532,7 +334604,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "LEBANESE SOUL BOWL CHICKEN",
@@ -334541,7 +334614,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "ASIAN RICE BOWL VEG",
@@ -334550,7 +334624,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "ASIAN RICE BOWL CHICKEN",
@@ -334559,7 +334634,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "THAI CURRY TEMPTATION VEG",
@@ -334568,7 +334644,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "THAI CURRY TEMPTATION CHICKEN",
@@ -334577,7 +334654,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "BRUNCH NOODLES VEG",
@@ -334586,7 +334664,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "BRUNCH NOODLES CHICKEN",
@@ -334595,7 +334674,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "BURRITO BOWL VEG",
@@ -334604,7 +334684,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "printed",
+    "veg_basis": "The page prints (V) for vegan or (J) for Jain after the dish, and the deck's own line says Jain (J) and Vegan (V) options available. Both mean vegetarian, so the diet is read from that legend rather than from a veg glyph."
    },
    {
     "item": "BURRITO BOWL CHICKEN",
@@ -334613,16 +334694,18 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GOAN SEAFOOD CURRY",
     "dish": "GOAN SEAFOOD CURRY",
     "price": 445,
     "currency": "INR",
-    "veg": "non-veg",
+    "veg": "unknown",
     "sec": "Food",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: no word."
    },
    {
     "item": "DARK DESIRE",
@@ -334802,7 +334885,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Christmas menu",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GOLDEN SWEET POTATO FRIES",
@@ -334820,7 +334904,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Christmas menu",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "FESTIVE FEAST PIZZA VEG",
@@ -334829,7 +334914,8 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Christmas menu",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: veg word."
    },
    {
     "item": "FESTIVE FEAST PIZZA CHICKEN",
@@ -334838,7 +334924,8 @@
     "currency": "INR",
     "veg": "non-veg",
     "sec": "Christmas menu",
-    "veg_source": "printed"
+    "veg_source": "guessed",
+    "veg_basis": "No symbol is printed beside this dish - Kefi's deck marks only its vegan and Jain dishes - so the earlier non-veg mark was the absence of a letter rather than a printed mark. The diet is derived from the dish name and marked as our reading. Rule: meat word."
    },
    {
     "item": "GINGERBREAD LATTE",
@@ -334894,9 +334981,9 @@
   "no_menu_reason": "not read yet",
   "area_clean": "Versova",
   "menu_marks": {
-   "printed": 83,
-   "guessed": 0,
-   "unknown": 88
+   "printed": 21,
+   "guessed": 66,
+   "unknown": 95
   },
   "has_menu": 1,
   "menu_note": "a seasonal Christmas menu exists (2 pages, 11 rows) and was excluded: a seasonal page goes stale within weeks and the city file has no expiry",
