@@ -49,7 +49,17 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             'sec', 'page_index', 'page_id', 'page_url', 'printed_name', 'block',
             # Coffee Island tags retail packs and seasonal items on the row; the
             # tag is the deck's own, so it is carried rather than dropped.
-            'retail', 'seasonal'}
+            'retail', 'seasonal',
+            # Facts a page prints that are not the dish or its single price:
+            # a named alternative price (half portion, cup/pot/pack, glass and
+            # pitcher), a flag where one price stands above a group, and the
+            # printed diet letters J, V and gluten free.
+            'price_alts', 'price_flag', 'jain', 'vegan', 'gluten_free', 'price_layout'}
+
+# How a page laid out its prices. A portion column gets its own value rather than
+# being recorded as something nearly true: a field that lies is worse than an
+# empty one.
+PRICE_LAYOUTS = {'single', 'two_column_portion', 'section_header'}
 seen = set()
 for e in patch['rows']:
     seen |= set(e)
@@ -72,9 +82,28 @@ for e in patch['rows']:
     # the reading rather than take it.
     if e.get('veg_basis'):
         items[-1]['veg_basis'] = e['veg_basis']
-    for tag in ('retail', 'seasonal'):
+    for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free'):
         if e.get(tag):
             items[-1][tag] = True
+    if e.get('price_alts'):
+        items[-1]['price_alts'] = e['price_alts']
+    if e.get('price_flag'):
+        items[-1]['price_flag'] = e['price_flag']
+    if e.get('price_layout'):
+        items[-1]['price_layout'] = e['price_layout']
+bad_layout = sorted({e.get('price_layout') for e in patch['rows']
+                    if e.get('price_layout') and e.get('price_layout') not in PRICE_LAYOUTS})
+if bad_layout:
+    print('REFUSING: price_layout values not in the enum: %s (known: %s)'
+          % (', '.join(bad_layout), ', '.join(sorted(PRICE_LAYOUTS))), file=sys.stderr)
+    sys.exit(3)
+for e in patch['rows']:
+    alts = e.get('price_alts')
+    if alts is not None:
+        ok = isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)
+        if not ok:
+            print('REFUSING: price_alts on %r is not a list of {label, price}' % e.get('dish'), file=sys.stderr)
+            sys.exit(3)
 unknown_keys = sorted(seen - CONSUMED)
 print('keys consumed: %s' % ', '.join(sorted(seen & CONSUMED)))
 if unknown_keys:

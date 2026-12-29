@@ -394,6 +394,29 @@ and why the 42 files whose page no longer serves a deck sit at 0 in
   on Burma Burma's row - a teetotal Burmese restaurant with a wine list.
 - One page load per venue is expected. Correct beats fast.
 
+## Facts a page prints that are not the dish or its price
+
+`tools/apply_venue_menu.py` carries five more per-row facts onto the item, verbatim
+from the patch, and refuses a patch row carrying any other key:
+
+- `price_alts` - a list of `{"label", "price"}`, for a page that prints a named
+  alternative: half portion, tea by cup, pot and pack, a cooler by glass and
+  pitcher. Never a guessed portion; only what the page names.
+- `price_flag` - a short string where one price stands above a group of rows rather
+  than beside each one.
+- `jain`, `vegan`, `gluten_free` - the printed letters, as booleans. J is Jain-able,
+  V is vegan, and gluten free is a word with a badge; all three are the page's own
+  claim, not our reading, so they are stored as printed rather than as `veg_source`.
+- `price_layout` - how the page laid its prices out, from a closed set: `single`,
+  `two_column_portion` (full and half, or any other portion column), or
+  `section_header`. A portion column gets `two_column_portion`; it is never recorded
+  as something nearly true such as a container shape. A value outside the set is
+  refused rather than stored.
+
+These survive a reissue through `tools/menurow.py`'s `merge_item`, which carries
+every key the patch does not mention. The render does not draw them yet; storing
+them now keeps the page's facts from being lost while the drawing is built.
+
 ## Counting
 
 `tools/broken-menus.json` is generated from the city files with the same sanity
