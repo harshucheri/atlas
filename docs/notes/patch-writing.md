@@ -23,3 +23,13 @@ City files come in at least four shapes: one line, one compact row per line,
 re-serialising the parsed file and comparing it to the raw text before touching
 anything, then write back in that same shape. Rewriting in the wrong shape
 turns a one-row change into a whole-file diff.
+
+## Keying a patch on a Google Maps link
+
+Read the ftid out of the full link on the row, not out of an excerpt printed
+somewhere else. A Maps link carries a pair after `!1s` (the hex id) and `:`
+(the second half); half a pair opens an empty place page, and an empty place
+page looks exactly like a missing venue. The same link can also carry query
+params after the ftid (`?authuser=`, `hl=`, `g_ep=`, `rclk=`) that a printed
+copy often drops, so match on the place id or on an exact name with a single
+match, and assert that one link is a prefix of the other before writing.
