@@ -1,0 +1,4751 @@
+{
+ "city": "noida",
+ "generated": "2026-12-28",
+ "keyed_to": "current row index in data/cities/noida.json",
+ "rule": "every dish passes the sanity check, at least 3 dishes, no confirmed fused price",
+ "venues": [
+  {
+   "row": 113,
+   "i": 39,
+   "venue": "The Big Chill",
+   "has_menu": 1,
+   "before": {
+    "dishes": 218,
+    "broken": 201
+   },
+   "after": {
+    "dishes": 36,
+    "broken": 0
+   },
+   "pages": 31,
+   "marks": {
+    "veg": 0,
+    "non-veg": 8,
+    "unknown": 28
+   },
+   "veg_provenance": [
+    "",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "printed",
+    "",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "printed",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "menu": [
+    {
+     "item": "Fresh Lime Soda/Water_",
+     "dish": "Fresh Lime Soda/Water_",
+     "price": 215,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Clually, ey. YSCene",
+     "dish": "Clually, ey. YSCene",
+     "price": 34,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Sais Chih Bage",
+     "dish": "Sais Chih Bage",
+     "price": 525,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tomato and Basil Soup",
+     "dish": "Tomato and Basil Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Minestrone Soup",
+     "dish": "Minestrone Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Wild Mushroom Soup",
+     "dish": "Wild Mushroom Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Leek & Garlic Soup",
+     "dish": "Leek & Garlic Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Minestrone with Chicken",
+     "dish": "Minestrone with Chicken",
+     "price": 440,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken & Mushroom Soup",
+     "dish": "Chicken & Mushroom Soup",
+     "price": 440,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Pot Pie . Soup",
+     "dish": "Pot Pie . Soup",
+     "price": 450,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sundried Tomatoes and Parmesan",
+     "dish": "Sundried Tomatoes and Parmesan",
+     "price": 500,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "With fillings",
+     "dish": "With fillings",
+     "price": 415,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Sas, Fusilli con Verdura Mista",
+     "dish": "Sas, Fusilli con Verdura Mista",
+     "price": 670,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Vis, Penne Chicken with Mushrooms and Sundried",
+     "dish": "Vis, Penne Chicken with Mushrooms and Sundried",
+     "price": 730,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pasta stuffed with chicken and cheese tossed with",
+     "dish": "Pasta stuffed with chicken and cheese tossed with",
+     "price": 760,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Roasted . Corn & Paprika Pizza",
+     "dish": "Roasted . Corn & Paprika Pizza",
+     "price": 705,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sage and Mascarpone sauce",
+     "dish": "Sage and Mascarpone sauce",
+     "price": 860,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Parsley white wine sauce",
+     "dish": "Parsley white wine sauce",
+     "price": 935,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Porcini Mushroom Sauce",
+     "dish": "Porcini Mushroom Sauce",
+     "price": 925,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mushroom Crepes",
+     "dish": "Mushroom Crepes",
+     "price": 820,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chocolate Mud Cake",
+     "dish": "Chocolate Mud Cake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Devil’s Food Cake",
+     "dish": "Devil’s Food Cake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mixed Berry Trifle",
+     "dish": "Mixed Berry Trifle",
+     "price": 415,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Anniversary",
+     "dish": "Anniversary",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tangy, low fat and irresistible",
+     "dish": "Tangy, low fat and irresistible",
+     "price": 215,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Vanilla Blueberry Swirl",
+     "dish": "Vanilla Blueberry Swirl",
+     "price": 270,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Coffee",
+     "dish": "Coffee",
+     "price": 235,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Belgian Chocolate",
+     "dish": "Belgian Chocolate",
+     "price": 235,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Super-thick Shakes",
+     "dish": "Super-thick Shakes",
+     "price": 445,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Vanilla Blueberry Swirl Shake",
+     "dish": "Vanilla Blueberry Swirl Shake",
+     "price": 470,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Coffee Shake",
+     "dish": "Coffee Shake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Belgian Chocolate Shake",
+     "dish": "Belgian Chocolate Shake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Fresh Fruit Smoothies",
+     "dish": "Fresh Fruit Smoothies",
+     "price": 405,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Super-thick Shakes",
+     "dish": "Super-thick Shakes",
+     "price": 405,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Malts",
+     "dish": "Malts",
+     "price": 405,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Fresh Lime Soda/Water",
+     "dish": "Fresh Lime Soda/Water",
+     "price": 215,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    }
+   ]
+  },
+  {
+   "row": 112,
+   "i": 38,
+   "venue": "The Big Chill Cakery",
+   "has_menu": 1,
+   "before": {
+    "dishes": 195,
+    "broken": 172
+   },
+   "after": {
+    "dishes": 35,
+    "broken": 0
+   },
+   "pages": 26,
+   "marks": {
+    "veg": 0,
+    "non-veg": 10,
+    "unknown": 25
+   },
+   "veg_provenance": [
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "",
+    "printed",
+    "",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "printed",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "menu": [
+    {
+     "item": "ZIP” Mewelus Mushoom Buager",
+     "dish": "ZIP” Mewelus Mushoom Buager",
+     "price": 510,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Souingtious Chicken Bungen",
+     "dish": "Souingtious Chicken Bungen",
+     "price": 525,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Luscious, Lamb Buigen",
+     "dish": "Luscious, Lamb Buigen",
+     "price": 560,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tomato and Basil Soup",
+     "dish": "Tomato and Basil Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Minestrone Soup",
+     "dish": "Minestrone Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Wild Mushroom Soup",
+     "dish": "Wild Mushroom Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Leek & Garlic Soup",
+     "dish": "Leek & Garlic Soup",
+     "price": 420,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Minestrone with Chicken",
+     "dish": "Minestrone with Chicken",
+     "price": 440,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken & Mushroom Soup",
+     "dish": "Chicken & Mushroom Soup",
+     "price": 440,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Pot Pie . Soup",
+     "dish": "Pot Pie . Soup",
+     "price": 450,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sundried Tomatoes and Parmesan",
+     "dish": "Sundried Tomatoes and Parmesan",
+     "price": 500,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "With fillings",
+     "dish": "With fillings",
+     "price": 415,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Sas, Fusilli con Verdura Mista",
+     "dish": "Sas, Fusilli con Verdura Mista",
+     "price": 670,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Vis, Penne Chicken with Mushrooms and Sundried",
+     "dish": "Vis, Penne Chicken with Mushrooms and Sundried",
+     "price": 730,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pasta stuffed with chicken and cheese tossed with",
+     "dish": "Pasta stuffed with chicken and cheese tossed with",
+     "price": 760,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Roasted . Corn & Paprika Pizza",
+     "dish": "Roasted . Corn & Paprika Pizza",
+     "price": 705,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sage and Mascarpone sauce",
+     "dish": "Sage and Mascarpone sauce",
+     "price": 860,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Parsley white wine sauce",
+     "dish": "Parsley white wine sauce",
+     "price": 935,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Porcini Mushroom Sauce",
+     "dish": "Porcini Mushroom Sauce",
+     "price": 925,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mushroom Crepes",
+     "dish": "Mushroom Crepes",
+     "price": 820,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chocolate Mud Cake",
+     "dish": "Chocolate Mud Cake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Devil’s Food Cake",
+     "dish": "Devil’s Food Cake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mixed Berry Trifle",
+     "dish": "Mixed Berry Trifle",
+     "price": 415,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tangy, low fat and irresistible",
+     "dish": "Tangy, low fat and irresistible",
+     "price": 215,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Vanilla Blueberry Swirl",
+     "dish": "Vanilla Blueberry Swirl",
+     "price": 270,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Coffee",
+     "dish": "Coffee",
+     "price": 235,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Belgian Chocolate",
+     "dish": "Belgian Chocolate",
+     "price": 235,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Super-thick Shakes",
+     "dish": "Super-thick Shakes",
+     "price": 445,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Vanilla Blueberry Swirl Shake",
+     "dish": "Vanilla Blueberry Swirl Shake",
+     "price": 470,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Coffee Shake",
+     "dish": "Coffee Shake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Belgian Chocolate Shake",
+     "dish": "Belgian Chocolate Shake",
+     "price": 415,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Fresh Fruit Smoothies",
+     "dish": "Fresh Fruit Smoothies",
+     "price": 405,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Super-thick Shakes",
+     "dish": "Super-thick Shakes",
+     "price": 405,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Malts",
+     "dish": "Malts",
+     "price": 405,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Fresh Lime Soda/Water",
+     "dish": "Fresh Lime Soda/Water",
+     "price": 215,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    }
+   ]
+  },
+  {
+   "row": 120,
+   "i": 46,
+   "venue": "Kaffiiaa - The Italian Kitchen",
+   "has_menu": 1,
+   "before": {
+    "dishes": 104,
+    "broken": 61
+   },
+   "after": {
+    "dishes": 121,
+    "broken": 0
+   },
+   "pages": 23,
+   "marks": {
+    "veg": 5,
+    "non-veg": 114,
+    "unknown": 2
+   },
+   "veg_provenance": [
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed"
+   ],
+   "menu": [
+    {
+     "item": "Mushy Mushroom Soup",
+     "dish": "Mushy Mushroom Soup",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Broccoli Almond Spinach",
+     "dish": "Broccoli Almond Spinach",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Quinoa Avocado Salad",
+     "dish": "Quinoa Avocado Salad",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Couscous Salad",
+     "dish": "Couscous Salad",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Beetroot Smash Slider",
+     "dish": "Beetroot Smash Slider",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Turmeric Slider With Soya Keema",
+     "dish": "Turmeric Slider With Soya Keema",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Turmeric base slider bun stuffed with protien rich soya keema making it a must",
+     "dish": "Turmeric base slider bun stuffed with protien rich soya keema making it a must",
+     "price": 399,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Healthy Quinoa Sandwich",
+     "dish": "Healthy Quinoa Sandwich",
+     "price": 399,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Buddha Bowl",
+     "dish": "Buddha Bowl",
+     "price": 429,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Avocado Toastado Bruschetta",
+     "dish": "Avocado Toastado Bruschetta",
+     "price": 429,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Moroccan Lamb Bruschetta",
+     "dish": "Moroccan Lamb Bruschetta",
+     "price": 399,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mince Chicken Quesadilla",
+     "dish": "Mince Chicken Quesadilla",
+     "price": 429,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Manchow Soup (Veg / Chicken)",
+     "dish": "Manchow Soup (Veg / Chicken)",
+     "price": 279,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Greek Salad",
+     "dish": "Greek Salad",
+     "price": 329,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Ceaser Salad (Veg / Chicken)",
+     "dish": "Ceaser Salad (Veg / Chicken)",
+     "price": 329,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled Chicken Salad",
+     "dish": "Grilled Chicken Salad",
+     "price": 379,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Honey Chilli Potato",
+     "dish": "Honey Chilli Potato",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Cheese & Onion Rings",
+     "dish": "Cheese & Onion Rings",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Hummus With Falafal",
+     "dish": "Hummus With Falafal",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Cheesy Nachos",
+     "dish": "Cheesy Nachos",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Spring Roll",
+     "dish": "Spring Roll",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Dry Manchurian",
+     "dish": "Dry Manchurian",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled Pesto Chicken",
+     "dish": "Grilled Pesto Chicken",
+     "price": 429,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Strips of chicken flavoured with fresh pesto on satay sticks",
+     "dish": "Strips of chicken flavoured with fresh pesto on satay sticks",
+     "price": 429,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilly Chicken",
+     "dish": "Chilly Chicken",
+     "price": 429,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Adana Kebab",
+     "dish": "Chicken Adana Kebab",
+     "price": 449,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sauce",
+     "dish": "Sauce",
+     "price": 599,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Soya Keema Kulcha",
+     "dish": "Soya Keema Kulcha",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer Tikka Roll",
+     "dish": "Paneer Tikka Roll",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Keema Kulcha",
+     "dish": "Keema Kulcha",
+     "price": 399,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Amritsari Seeekh Over Kulcha",
+     "dish": "Amritsari Seeekh Over Kulcha",
+     "price": 379,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Malabari Chicken Seekh Roll",
+     "dish": "Malabari Chicken Seekh Roll",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Malabari Mutton Roll",
+     "dish": "Malabari Mutton Roll",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Dimsum",
+     "dish": "Veg Dimsum",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Cheese Dimsum",
+     "dish": "Cheese Dimsum",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Dimsum",
+     "dish": "Chicken Dimsum",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Lebanese Mezze Platter",
+     "dish": "Lebanese Mezze Platter",
+     "price": 599,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pan Asian Veg Platter",
+     "dish": "Pan Asian Veg Platter",
+     "price": 599,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Snack Platter",
+     "dish": "Chicken Snack Platter",
+     "price": 599,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sea Food Platter",
+     "dish": "Sea Food Platter",
+     "price": 699,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Arabic Platter",
+     "dish": "Arabic Platter",
+     "price": 649,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Kibbeh, Turkish Adana Kebab and Lebanese Chicken Kebab",
+     "dish": "Chicken Kibbeh, Turkish Adana Kebab and Lebanese Chicken Kebab",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Hot Cheese Fries",
+     "dish": "Hot Cheese Fries",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crispy french fries topped two types of melted cheese and fresh herbs",
+     "dish": "Crispy french fries topped two types of melted cheese and fresh herbs",
+     "price": 379,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Med Veg Bruschetta",
+     "dish": "Med Veg Bruschetta",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled Chicken Bruschetta",
+     "dish": "Grilled Chicken Bruschetta",
+     "price": 329,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken & Egg Sandwich",
+     "dish": "Chicken & Egg Sandwich",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Moroccan Pizza",
+     "dish": "Moroccan Pizza",
+     "price": 449,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "La Margrita Pizza",
+     "dish": "La Margrita Pizza",
+     "price": 449,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer Tikka Pizza",
+     "dish": "Paneer Tikka Pizza",
+     "price": 479,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Signature Vodka Pizza Veg",
+     "dish": "Signature Vodka Pizza Veg",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Med Veg Turkish Pide",
+     "dish": "Med Veg Turkish Pide",
+     "price": 449,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Pizza",
+     "dish": "Chicken Pizza",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Old chicken pizza",
+     "dish": "Old chicken pizza",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Tikka Pizza",
+     "dish": "Chicken Tikka Pizza",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pepperoni Pizza",
+     "dish": "Pepperoni Pizza",
+     "price": 539,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Shish Chicken Turkish Pide",
+     "dish": "Shish Chicken Turkish Pide",
+     "price": 449,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Zucchini, Bell",
+     "dish": "Zucchini, Bell",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Lasagne",
+     "dish": "Chicken Lasagne",
+     "price": 549,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Red Wine Risotto",
+     "dish": "Red Wine Risotto",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Broccoli Cheddar Risotto",
+     "dish": "Broccoli Cheddar Risotto",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mediterranean vegetables cooked in Spicy Piri Piri sauce served with Rice",
+     "dish": "Mediterranean vegetables cooked in Spicy Piri Piri sauce served with Rice",
+     "price": 499,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled Breast of Chicken in Demi Glaze Sauce",
+     "dish": "Grilled Breast of Chicken in Demi Glaze Sauce",
+     "price": 549,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Wild Chicken in Spicy Arabita Sauce",
+     "dish": "Wild Chicken in Spicy Arabita Sauce",
+     "price": 549,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled Fish in Lemon Buttter Sauce",
+     "dish": "Grilled Fish in Lemon Buttter Sauce",
+     "price": 599,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Florentine Chicken",
+     "dish": "Florentine Chicken",
+     "price": 549,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken fillets stuffed with spinach n mushroom, cheddar cheese, simmered in",
+     "dish": "Chicken fillets stuffed with spinach n mushroom, cheddar cheese, simmered in",
+     "price": 549,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pon Asion",
+     "dish": "Pon Asion",
+     "price": 499,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Green Thai Curry with Rice",
+     "dish": "Veg Green Thai Curry with Rice",
+     "price": 499,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilly Chicken Gravy with Choice of Rice / Noodles",
+     "dish": "Chilly Chicken Gravy with Choice of Rice / Noodles",
+     "price": 54,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Red Thai Curry with Rice",
+     "dish": "Chicken Red Thai Curry with Rice",
+     "price": 54,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Bee ie aa Rte",
+     "dish": "Bee ie aa Rte",
+     "price": 40,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Espresso",
+     "dish": "Espresso",
+     "price": 149,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Americano",
+     "dish": "Americano",
+     "price": 179,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Cappuccino",
+     "dish": "Cappuccino",
+     "price": 199,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Café Latte",
+     "dish": "Café Latte",
+     "price": 199,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Hazel In My Cup",
+     "dish": "Hazel In My Cup",
+     "price": 229,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Café Mocha",
+     "dish": "Café Mocha",
+     "price": 229,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Melted Chocolates",
+     "dish": "Melted Chocolates",
+     "price": 229,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Banana Caramel Smoothie",
+     "dish": "Banana Caramel Smoothie",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Red Velvet Cake Shake",
+     "dish": "Red Velvet Cake Shake",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Strawberry Island",
+     "dish": "Strawberry Island",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Cold Coffee",
+     "dish": "Cold Coffee",
+     "price": 229,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Iced Latte",
+     "dish": "Iced Latte",
+     "price": 229,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Frappe",
+     "dish": "Frappe",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Frappe Caramello",
+     "dish": "Frappe Caramello",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Kaffiiaa Blast",
+     "dish": "Kaffiiaa Blast",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Aerated Drink",
+     "dish": "Aerated Drink",
+     "price": 149,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Fresh Lime Water (Sweet / Salted / Mix)",
+     "dish": "Fresh Lime Water (Sweet / Salted / Mix)",
+     "price": 179,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Fresh Lime Soda (Sweet / Salted / Mix)",
+     "dish": "Fresh Lime Soda (Sweet / Salted / Mix)",
+     "price": 199,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tropical Memories",
+     "dish": "Tropical Memories",
+     "price": 229,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Watermelon Kaipiroshka",
+     "dish": "Watermelon Kaipiroshka",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Lime Mint Kaipiroshka",
+     "dish": "Lime Mint Kaipiroshka",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Masala Tea",
+     "dish": "Masala Tea",
+     "price": 149,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Green Tea / Kashmiri Kawa Kaffiiaa Style",
+     "dish": "Green Tea / Kashmiri Kawa Kaffiiaa Style",
+     "price": 149,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Butter N Blueberry Cream",
+     "dish": "Butter N Blueberry Cream",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Masala Tea",
+     "dish": "Masala Tea",
+     "price": 179,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Green Tea / Kashmiri Kawa Kaffiiaa Style",
+     "dish": "Green Tea / Kashmiri Kawa Kaffiiaa Style",
+     "price": 179,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "PeroM aCe Lemon Cm Rou / OR Peach CL Crt Iced Tea mmm Ler cra ie",
+     "dish": "PeroM aCe Lemon Cm Rou / OR Peach CL Crt Iced Tea mmm Ler cra ie",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Fizzy Ice Tea",
+     "dish": "Fizzy Ice Tea",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Cold Coffee",
+     "dish": "Cold Coffee",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Iced Latte",
+     "dish": "Iced Latte",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Frappe Caramello",
+     "dish": "Frappe Caramello",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Kaffiiaa Blast",
+     "dish": "Kaffiiaa Blast",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Aerated Drink",
+     "dish": "Aerated Drink",
+     "price": 179,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Fresh Lime Water (Sweet / Salted / Mix)",
+     "dish": "Fresh Lime Water (Sweet / Salted / Mix)",
+     "price": 199,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Tropical Memories",
+     "dish": "Tropical Memories",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Watermelon Kaipiroshka",
+     "dish": "Watermelon Kaipiroshka",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Lime Mint Kaipiroshka",
+     "dish": "Lime Mint Kaipiroshka",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Red Bull",
+     "dish": "Red Bull",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Mineral Water",
+     "dish": "Mineral Water",
+     "price": "MRP",
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Espresso",
+     "dish": "Espresso",
+     "price": 179,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Americano",
+     "dish": "Americano",
+     "price": 199,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Cappuccino",
+     "dish": "Cappuccino",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Café Latte",
+     "dish": "Café Latte",
+     "price": 249,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Hazel In My Cup",
+     "dish": "Hazel In My Cup",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Café Mocha",
+     "dish": "Café Mocha",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Melted Chocolates",
+     "dish": "Melted Chocolates",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Smoothies are thick, creamy beverages usually blended from puréed",
+     "dish": "Smoothies are thick, creamy beverages usually blended from puréed",
+     "price": 279,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Chocolate Truffle Cake Shake",
+     "dish": "Chocolate Truffle Cake Shake",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Kaffiiaa Mega Shake",
+     "dish": "Kaffiiaa Mega Shake",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Beverages"
+    }
+   ]
+  },
+  {
+   "row": 99,
+   "i": 25,
+   "venue": "Anardana, Sector 129",
+   "has_menu": 1,
+   "before": {
+    "dishes": 122,
+    "broken": 58
+   },
+   "after": {
+    "dishes": 94,
+    "broken": 0
+   },
+   "pages": 15,
+   "marks": {
+    "veg": 0,
+    "non-veg": 23,
+    "unknown": 71
+   },
+   "veg_provenance": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "printed",
+    "",
+    "printed",
+    "",
+    "",
+    "printed",
+    "printed",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "menu": [
+    {
+     "item": "Tequila & tangy blackcurrant kala khatta, inspired by Delhi’s street-side chuski",
+     "dish": "Tequila & tangy blackcurrant kala khatta, inspired by Delhi’s street-side chuski",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Thyme-infused whisky with maple & lavender, finished with a curl of smoke",
+     "dish": "Thyme-infused whisky with maple & lavender, finished with a curl of smoke",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Tequila, grapefruit, orange-spiced syrup & a dash of bitters",
+     "dish": "Tequila, grapefruit, orange-spiced syrup & a dash of bitters",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Tequila, tangy kokum, coriander & a sneaky jalapefio kick",
+     "dish": "Tequila, tangy kokum, coriander & a sneaky jalapefio kick",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Our pomegranate shrub with gin botanicals & a squeeze of lime",
+     "dish": "Our pomegranate shrub with gin botanicals & a squeeze of lime",
+     "price": 795,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Temptation",
+     "dish": "Temptation",
+     "price": 795,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Brandy or rum with fiery ginger, zesty lemon & slow-steeped spices, served hot",
+     "dish": "Brandy or rum with fiery ginger, zesty lemon & slow-steeped spices, served hot",
+     "price": 795,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Tequila, lemon & orange liqueur, shaken and served in a salt-rimmed glass",
+     "dish": "Tequila, lemon & orange liqueur, shaken and served in a salt-rimmed glass",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Whisky, sugar & bitters, stirred slow - the original is still the best",
+     "dish": "Whisky, sugar & bitters, stirred slow - the original is still the best",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Bourbon, fresh lemon & simple syrup, shaken and served over ice",
+     "dish": "Bourbon, fresh lemon & simple syrup, shaken and served over ice",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Our Liit with Jagermeister, blue curagao & Red Bull",
+     "dish": "Our Liit with Jagermeister, blue curagao & Red Bull",
+     "price": 985,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Five white spirits, topped up with cola - born in the Prohibition era",
+     "dish": "Five white spirits, topped up with cola - born in the Prohibition era",
+     "price": 965,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Masala lemonade with five white spirits, topped up with cola",
+     "dish": "Masala lemonade with five white spirits, topped up with cola",
+     "price": 965,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Jagerbomb",
+     "dish": "Jagerbomb",
+     "price": 765,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Bar"
+    },
+    {
+     "item": "Vodka, lime & sugar",
+     "dish": "Vodka, lime & sugar",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenfiddich 15 YO 925 Don Julio Blanco",
+     "dish": "Glenfiddich 15 YO 925 Don Julio Blanco",
+     "price": 1095,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Indri Trini 845 Patrén Afiejo",
+     "dish": "Indri Trini 845 Patrén Afiejo",
+     "price": 985,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenfiddich 12 YO",
+     "dish": "Glenfiddich 12 YO",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Aberfeldy 12 YO",
+     "dish": "Aberfeldy 12 YO",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Belvedere",
+     "dish": "Belvedere",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Grey Goose",
+     "dish": "Grey Goose",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Monkey Shoulder",
+     "dish": "Monkey Shoulder",
+     "price": 795,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Chivas Regal 12 YO 705 Hendrick’s",
+     "dish": "Chivas Regal 12 YO 705 Hendrick’s",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Tanqueray",
+     "dish": "Tanqueray",
+     "price": 485,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Bombay Sapphire",
+     "dish": "Bombay Sapphire",
+     "price": 465,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Suntory Toki",
+     "dish": "Suntory Toki",
+     "price": 765,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Jameson Irish 545 Bacardi White",
+     "dish": "Jameson Irish 545 Bacardi White",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Bacardi Black",
+     "dish": "Bacardi Black",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Morpheus",
+     "dish": "Morpheus",
+     "price": 875,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Hoegaarden",
+     "dish": "Hoegaarden",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Corona",
+     "dish": "Corona",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Kingfisher Ultra",
+     "dish": "Kingfisher Ultra",
+     "price": 655,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Red Wine: Glass",
+     "dish": "Red Wine: Glass",
+     "price": 895,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "White Wine - Glass",
+     "dish": "White Wine - Glass",
+     "price": 895,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Red Wine - Bottle 4475",
+     "dish": "Red Wine - Bottle 4475",
+     "price": 3805,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "White Wine - Bottle 4475",
+     "dish": "White Wine - Bottle 4475",
+     "price": 3805,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Red Wine: Glass 915",
+     "dish": "Red Wine: Glass 915",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "White Wine - Glass 915",
+     "dish": "White Wine - Glass 915",
+     "price": 815,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Alphonso mango purée, pineapple, coconut cream & lime",
+     "dish": "Alphonso mango purée, pineapple, coconut cream & lime",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Peach & strawberry purée, lime & cranberry, topped up with soda",
+     "dish": "Peach & strawberry purée, lime & cranberry, topped up with soda",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Spicy mango & lime, topped up with soda",
+     "dish": "Spicy mango & lime, topped up with soda",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Bold cola, fierce masala, zero apologies",
+     "dish": "Bold cola, fierce masala, zero apologies",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Rich, smooth hot chocolate",
+     "dish": "Rich, smooth hot chocolate",
+     "price": 355,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Ferrero chocolate, peanut butter, chocolate syrup & frappé",
+     "dish": "Ferrero chocolate, peanut butter, chocolate syrup & frappé",
+     "price": 465,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "KitKat or Oreo, milk, frappé & chocolate syrup",
+     "dish": "KitKat or Oreo, milk, frappé & chocolate syrup",
+     "price": 375,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Coffee, milk & frappé",
+     "dish": "Coffee, milk & frappé",
+     "price": 375,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Lemon/peach/passion fruit and strawberry",
+     "dish": "Lemon/peach/passion fruit and strawberry",
+     "price": 355,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Sparkling Water",
+     "dish": "Sparkling Water",
+     "price": 375,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Energy Drink",
+     "dish": "Energy Drink",
+     "price": 375,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Fresh Lime Soda / Water",
+     "dish": "Fresh Lime Soda / Water",
+     "price": 245,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Aerated Drinks",
+     "dish": "Aerated Drinks",
+     "price": 245,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Mineral Water",
+     "dish": "Mineral Water",
+     "price": 235,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Berry-chili pani",
+     "dish": "Berry-chili pani",
+     "price": 435,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Wir agave chutneys, crunchy sev and jewel-like pomegranate",
+     "dish": "Wir agave chutneys, crunchy sev and jewel-like pomegranate",
+     "price": 435,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Wee",
+     "dish": "Wee",
+     "price": 595,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Robust garlic-ginger broth brimming with crisp vegetables and",
+     "dish": "Robust garlic-ginger broth brimming with crisp vegetables and",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Aromatic slow-roasted tomato & fresh basil soup, consistent",
+     "dish": "Aromatic slow-roasted tomato & fresh basil soup, consistent",
+     "price": 355,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tangy finish",
+     "dish": "Tangy finish",
+     "price": 695,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Nawabi beetroot-mawa seekh kebabs, melt-in-mouth",
+     "dish": "Nawabi beetroot-mawa seekh kebabs, melt-in-mouth",
+     "price": 645,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Makhani spices, char-grilled to smoky tenderness",
+     "dish": "Makhani spices, char-grilled to smoky tenderness",
+     "price": 655,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer cubes marinated in yogurt and anardana spice mix",
+     "dish": "Paneer cubes marinated in yogurt and anardana spice mix",
+     "price": 655,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken marinated with fermented black garlic and warm spices",
+     "dish": "Chicken marinated with fermented black garlic and warm spices",
+     "price": 795,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Creamy chicken morsels marinated in yogurt and malai",
+     "dish": "Creamy chicken morsels marinated in yogurt and malai",
+     "price": 765,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Fis a tangy chutneys",
+     "dish": "Fis a tangy chutneys",
+     "price": 1395,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crispy paneer cubes stir-fried with peppers in a smoky chili sauce",
+     "dish": "Crispy paneer cubes stir-fried with peppers in a smoky chili sauce",
+     "price": 535,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mall 2 chili glaze, bursting with sweet heat",
+     "dish": "Mall 2 chili glaze, bursting with sweet heat",
+     "price": 545,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Al a cheese that melts at first bite",
+     "dish": "Al a cheese that melts at first bite",
+     "price": 645,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Stir-fried noodles with garlic and red chili, sharp heat",
+     "dish": "Stir-fried noodles with garlic and red chili, sharp heat",
+     "price": 525,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Carrying simple, soulful flavor",
+     "dish": "Carrying simple, soulful flavor",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Arich makhani sauce base topped with paneer tikka, peppers",
+     "dish": "Arich makhani sauce base topped with paneer tikka, peppers",
+     "price": 745,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tomato sauce spread with mozzarella and fresh basil, baked",
+     "dish": "Tomato sauce spread with mozzarella and fresh basil, baked",
+     "price": 655,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Arrabbiata Alfredo (creamy penne comfort) (fiery tang)",
+     "dish": "Arrabbiata Alfredo (creamy penne comfort) (fiery tang)",
+     "price": 645,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Seasonal veggies, capsicum and beans simmered in a rich yogurt",
+     "dish": "Seasonal veggies, capsicum and beans simmered in a rich yogurt",
+     "price": 645,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Richness in every bite",
+     "dish": "Richness in every bite",
+     "price": 655,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Gravy and finished with fenugreek for balance",
+     "dish": "Gravy and finished with fenugreek for balance",
+     "price": 745,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Juicy mushrooms sauteed with spring onions, earthy",
+     "dish": "Juicy mushrooms sauteed with spring onions, earthy",
+     "price": 685,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Offering an indulgent, soothing experience",
+     "dish": "Offering an indulgent, soothing experience",
+     "price": 765,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Punjabi . . Mutton Rara",
+     "dish": "Punjabi . . Mutton Rara",
+     "price": 925,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Aromatic yellow lentils tempered with cumin, garlic and ghee",
+     "dish": "Aromatic yellow lentils tempered with cumin, garlic and ghee",
+     "price": 625,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Black lentils slow-cooked overnight with butter and cream",
+     "dish": "Black lentils slow-cooked overnight with butter and cream",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Aromatic basmati rice infused with cumin, carrying a warm aroma",
+     "dish": "Aromatic basmati rice infused with cumin, carrying a warm aroma",
+     "price": 355,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Sides with rustic charm",
+     "dish": "Sides with rustic charm",
+     "price": 345,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Golden potato fries, lightly salted for a timeless",
+     "dish": "Golden potato fries, lightly salted for a timeless",
+     "price": 375,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Whole wheat roti, light and wholesome in every bite",
+     "dish": "Whole wheat roti, light and wholesome in every bite",
+     "price": 135,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tandoor",
+     "dish": "Tandoor",
+     "price": 165,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Truffle & Cheese Naan",
+     "dish": "Truffle & Cheese Naan",
+     "price": 325,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Meee hoe Missi Roti",
+     "dish": "Meee hoe Missi Roti",
+     "price": 155,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tandoor heat",
+     "dish": "Tandoor heat",
+     "price": 155,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Layered fine flour paratha, flaky and golden",
+     "dish": "Layered fine flour paratha, flaky and golden",
+     "price": 245,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Kulcha stuffed with seasonal vegetables and spices, warm and",
+     "dish": "Kulcha stuffed with seasonal vegetables and spices, warm and",
+     "price": 245,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Traditional kulfis in seasonal flavors, creamy and",
+     "dish": "Traditional kulfis in seasonal flavors, creamy and",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Crisp kunafa pastry layered with cream and nuts, golden",
+     "dish": "Crisp kunafa pastry layered with cream and nuts, golden",
+     "price": 595,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Velvety cheesecake balanced with the sweetness of boondi",
+     "dish": "Velvety cheesecake balanced with the sweetness of boondi",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Kulfi with sweetened milk, rose syrup, falooda sev and nuts",
+     "dish": "Kulfi with sweetened milk, rose syrup, falooda sev and nuts",
+     "price": 595,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    }
+   ]
+  },
+  {
+   "row": 137,
+   "i": 63,
+   "venue": "Maltt & Myths",
+   "has_menu": 1,
+   "before": {
+    "dishes": 94,
+    "broken": 50
+   },
+   "after": {
+    "dishes": 142,
+    "broken": 0
+   },
+   "pages": 34,
+   "marks": {
+    "veg": 15,
+    "non-veg": 12,
+    "unknown": 115
+   },
+   "veg_provenance": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed"
+   ],
+   "menu": [
+    {
+     "item": "Standard serving measure",
+     "dish": "Standard serving measure",
+     "price": 30,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenlivet",
+     "dish": "Glenlivet",
+     "price": 18,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenfiddich",
+     "dish": "Glenfiddich",
+     "price": 18,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenfiddich",
+     "dish": "Glenfiddich",
+     "price": 15,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenlivet",
+     "dish": "Glenlivet",
+     "price": 15,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Talisker",
+     "dish": "Talisker",
+     "price": 10,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Laphroaig",
+     "dish": "Laphroaig",
+     "price": 10,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenlivet",
+     "dish": "Glenlivet",
+     "price": 12,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenmorangie",
+     "dish": "Glenmorangie",
+     "price": 10,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Glenfiddich",
+     "dish": "Glenfiddich",
+     "price": 12,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Royal Salute",
+     "dish": "Royal Salute",
+     "price": 21,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Chivas Regal",
+     "dish": "Chivas Regal",
+     "price": 18,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Chivas Regal",
+     "dish": "Chivas Regal",
+     "price": 12,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Standard wine pour",
+     "dish": "Standard wine pour",
+     "price": 150,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Jacob's Creek",
+     "dish": "Jacob's Creek",
+     "price": 725,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Fratelli",
+     "dish": "Fratelli",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Noi Prosecco",
+     "dish": "Noi Prosecco",
+     "price": 76695,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Corona",
+     "dish": "Corona",
+     "price": 625,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Hoegaarden",
+     "dish": "Hoegaarden",
+     "price": 625,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Carlsberg (Smooth & Elephant)",
+     "dish": "Carlsberg (Smooth & Elephant)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Kingfisher Ultra",
+     "dish": "Kingfisher Ultra",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Budweiser",
+     "dish": "Budweiser",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Carlsberg (Smooth & Elephant)",
+     "dish": "Carlsberg (Smooth & Elephant)",
+     "price": 480,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Tuborg (Strong & Classic)",
+     "dish": "Tuborg (Strong & Classic)",
+     "price": 480,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Kingfisher Ultra Max",
+     "dish": "Kingfisher Ultra Max",
+     "price": 480,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Budweiser Magnum",
+     "dish": "Budweiser Magnum",
+     "price": 480,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Bacardi Breezer",
+     "dish": "Bacardi Breezer",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Myths Berry",
+     "dish": "Myths Berry",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Vodka + Tabasco + Raspberry + Lime Juice",
+     "dish": "Vodka + Tabasco + Raspberry + Lime Juice",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Bottoms Up",
+     "dish": "Bottoms Up",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Bourbon + Aperol",
+     "dish": "Bourbon + Aperol",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Hibiki",
+     "dish": "Hibiki",
+     "price": 1275,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Yamazaki",
+     "dish": "Yamazaki",
+     "price": 175,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Suntory Toki",
+     "dish": "Suntory Toki",
+     "price": 475,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Jack Daniel’s",
+     "dish": "Jack Daniel’s",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Jameson",
+     "dish": "Jameson",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Jim Beam",
+     "dish": "Jim Beam",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Ballantine's Finest",
+     "dish": "Ballantine's Finest",
+     "price": 465,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Black Dog 12 Yr",
+     "dish": "Black Dog 12 Yr",
+     "price": 465,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Teacher's 50",
+     "dish": "Teacher's 50",
+     "price": 465,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Black Dog 8 Yr",
+     "dish": "Black Dog 8 Yr",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Teacher’s Highland Cream",
+     "dish": "Teacher’s Highland Cream",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Bar"
+    },
+    {
+     "item": "Ruby's Hazelnut Latte",
+     "dish": "Ruby's Hazelnut Latte",
+     "price": 300,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Coconut Latte",
+     "dish": "Coconut Latte",
+     "price": 300,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Oat Latte",
+     "dish": "Oat Latte",
+     "price": 300,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Date Sweetened Oat Latte",
+     "dish": "Date Sweetened Oat Latte",
+     "price": 4692,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Iced Coconut Vietnamese",
+     "dish": "Iced Coconut Vietnamese",
+     "price": 9660,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Americano",
+     "dish": "Americano",
+     "price": 200,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Reinvented Espresso",
+     "dish": "Reinvented Espresso",
+     "price": 180,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "South Indian Filter",
+     "dish": "South Indian Filter",
+     "price": 200,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Reinvented Espresso",
+     "dish": "Reinvented Espresso",
+     "price": 150,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Ruby's Cold Brew Icoldi GO00",
+     "dish": "Ruby's Cold Brew Icoldi GO00",
+     "price": 200,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Latte",
+     "dish": "Latte",
+     "price": 200,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Flat White",
+     "dish": "Flat White",
+     "price": 200,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Cappuccino",
+     "dish": "Cappuccino",
+     "price": 40,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Mocha",
+     "dish": "Mocha",
+     "price": 442,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Ruby's Cold Coffee",
+     "dish": "Ruby's Cold Coffee",
+     "price": 6642,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Date Sweetened Iced Latte",
+     "dish": "Date Sweetened Iced Latte",
+     "price": 250,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Browned Butter Latte",
+     "dish": "Browned Butter Latte",
+     "price": 250,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Cinnamon Latte",
+     "dish": "Cinnamon Latte",
+     "price": 250,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "After Eight",
+     "dish": "After Eight",
+     "price": 250,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Mini Vanilla Cappuccino",
+     "dish": "Mini Vanilla Cappuccino",
+     "price": 200,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Beverages"
+    },
+    {
+     "item": "Avocado Bhel",
+     "dish": "Avocado Bhel",
+     "price": 499,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Crunchy Mushroom",
+     "dish": "Crunchy Mushroom",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Vietnamese Garden Roll",
+     "dish": "Vietnamese Garden Roll",
+     "price": 399,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Idly Manchurian",
+     "dish": "Idly Manchurian",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Masala Corn",
+     "dish": "Masala Corn",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Spring Roll",
+     "dish": "Veg Spring Roll",
+     "price": 395,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Salt And Pepper",
+     "dish": "Veg Salt And Pepper",
+     "price": 399,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer Roulade",
+     "dish": "Paneer Roulade",
+     "price": 475,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Beetroot Croquettes",
+     "dish": "Beetroot Croquettes",
+     "price": 485,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Asian Chilli Paneer",
+     "dish": "Asian Chilli Paneer",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Kaju Masala",
+     "dish": "Kaju Masala",
+     "price": 499,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mezze Platter",
+     "dish": "Mezze Platter",
+     "price": 625,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Pasta Arabiata 445 Tandoori Chicken Pizza",
+     "dish": "Pasta Arabiata 445 Tandoori Chicken Pizza",
+     "price": 645,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pasta Mix Sauce",
+     "dish": "Pasta Mix Sauce",
+     "price": 445,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Aglio Oilo Pasta 445 Peri Peri Chicken Pizza",
+     "dish": "Aglio Oilo Pasta 445 Peri Peri Chicken Pizza",
+     "price": 645,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pepperoni And Sausage Pizza",
+     "dish": "Pepperoni And Sausage Pizza",
+     "price": 725,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Green Goddess Pizza",
+     "dish": "Green Goddess Pizza",
+     "price": 625,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Margherita Pizza",
+     "dish": "Margherita Pizza",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tandoori Paneer Tikka Pizza",
+     "dish": "Tandoori Paneer Tikka Pizza",
+     "price": 595,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "French Mushroom",
+     "dish": "French Mushroom",
+     "price": 595,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mediterranean Pizza",
+     "dish": "Mediterranean Pizza",
+     "price": 595,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mushroom Bun (CI d Bun)",
+     "dish": "Mushroom Bun (CI d Bun)",
+     "price": 445,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "See Tibetan oes Soup tee/r a 9 325",
+     "dish": "See Tibetan oes Soup tee/r a 9 325",
+     "price": 375,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tomato Shorba",
+     "dish": "Tomato Shorba",
+     "price": 295,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mushroom Soup 375 e Asparagus Bao",
+     "dish": "Mushroom Soup 375 e Asparagus Bao",
+     "price": 445,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sushi ri (Apcs/8pcs)",
+     "dish": "Sushi ri (Apcs/8pcs)",
+     "price": 475,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Avocado Explosion Roll 415",
+     "dish": "Avocado Explosion Roll 415",
+     "price": 745,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "California Dream Veg Roll 445",
+     "dish": "California Dream Veg Roll 445",
+     "price": 725,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crazy Spicy Salmon Roll 475",
+     "dish": "Crazy Spicy Salmon Roll 475",
+     "price": 825,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Cream Cheese Dimsum 295 485 e Seasonal Garden Momo",
+     "dish": "Cream Cheese Dimsum 295 485 e Seasonal Garden Momo",
+     "price": 403,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Spicy Sizzle Chicken Momo",
+     "dish": "Spicy Sizzle Chicken Momo",
+     "price": 435,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Green Tea Truffle Mushroom Dimsum ; 295",
+     "dish": "Green Tea Truffle Mushroom Dimsum ; 295",
+     "price": 485,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Virat's Googly Mushroom Dimsum 275",
+     "dish": "Virat's Googly Mushroom Dimsum 275",
+     "price": 455,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Spicy Vegetable Chives Dimsum 275",
+     "dish": "Spicy Vegetable Chives Dimsum 275",
+     "price": 455,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Cha Cha Dimsum 295",
+     "dish": "Cha Cha Dimsum 295",
+     "price": 485,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Basil Chicken Dimsum 275",
+     "dish": "Basil Chicken Dimsum 275",
+     "price": 455,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Smokey Pepper Chicken Dimsum 275",
+     "dish": "Smokey Pepper Chicken Dimsum 275",
+     "price": 455,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Spicy Pork Dumpling 345",
+     "dish": "Spicy Pork Dumpling 345",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Salt And Pepper Prawns",
+     "dish": "Salt And Pepper Prawns",
+     "price": 799,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Prawn Dry Fry",
+     "dish": "Prawn Dry Fry",
+     "price": 635,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Texas Chicken Wings",
+     "dish": "Texas Chicken Wings",
+     "price": 545,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Fricasse",
+     "dish": "Chicken Fricasse",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilli Lime Chicken",
+     "dish": "Chilli Lime Chicken",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Terminator",
+     "dish": "Chicken Terminator",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chipotle Chicken Lollipop",
+     "dish": "Chipotle Chicken Lollipop",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Fiery Chicken Wings",
+     "dish": "Fiery Chicken Wings",
+     "price": 495,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Volcano Lollipop",
+     "dish": "Volcano Lollipop",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilli Chicken",
+     "dish": "Chilli Chicken",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Peri Peri Roasted Chicken",
+     "dish": "Peri Peri Roasted Chicken",
+     "price": 525,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mexican Mutton Tacos",
+     "dish": "Mexican Mutton Tacos",
+     "price": 535,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Fish And Chips",
+     "dish": "Fish And Chips",
+     "price": 599,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Mutton Ghee Roast",
+     "dish": "Mutton Ghee Roast",
+     "price": 635,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Prawn Chilli",
+     "dish": "Prawn Chilli",
+     "price": 645,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Prawn Tempura",
+     "dish": "Prawn Tempura",
+     "price": 799,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Shahi Paneer Tikka 565 & Mutton Galouti",
+     "dish": "Shahi Paneer Tikka 565 & Mutton Galouti",
+     "price": 635,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Tan & Joojeh Kebab",
+     "dish": "Tan & Joojeh Kebab",
+     "price": 555,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Reshmi Kebab",
+     "dish": "Reshmi Kebab",
+     "price": 555,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Afghani . Soya Chaap",
+     "dish": "Afghani . Soya Chaap",
+     "price": 465,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Dahi Ke Kebab 475 Mexican ; Chicken . Tikka",
+     "dish": "Dahi Ke Kebab 475 Mexican ; Chicken . Tikka",
+     "price": 555,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Chi Satay",
+     "dish": "Chicken Chi Satay",
+     "price": 495,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled 3 Chicken : Breast",
+     "dish": "Grilled 3 Chicken : Breast",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grilled Prawn",
+     "dish": "Grilled Prawn",
+     "price": 775,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tawa",
+     "dish": "Tawa",
+     "price": 37,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Garlic Mayo,Hummus, Spicy",
+     "dish": "Garlic Mayo,Hummus, Spicy",
+     "price": 485,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Shawarma Chicken P Wrap",
+     "dish": "Shawarma Chicken P Wrap",
+     "price": 525,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tawa Chicken Sausages",
+     "dish": "Tawa Chicken Sausages",
+     "price": 465,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Falafel Wrap 425 © Tawa Masala Mutton",
+     "dish": "Falafel Wrap 425 © Tawa Masala Mutton",
+     "price": 645,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crispy Cottage Cheese Wrap",
+     "dish": "Crispy Cottage Cheese Wrap",
+     "price": 455,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer & Mushroom Dum Biryani",
+     "dish": "Paneer & Mushroom Dum Biryani",
+     "price": 475,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mutton Dum Biryani",
+     "dish": "Mutton Dum Biryani",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Sss Sooo Coconut Icecream (Eggless)",
+     "dish": "Sss Sooo Coconut Icecream (Eggless)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Masala Fries",
+     "dish": "Masala Fries",
+     "price": 235,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Peri-Peri Be Fries ces 265 ee Mango 8 Gulab Jamun Oreo Cheese Cake",
+     "dish": "Peri-Peri Be Fries ces 265 ee Mango 8 Gulab Jamun Oreo Cheese Cake",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Cheesy Fries 345 & e Chocolate Dome (Eggless)",
+     "dish": "Cheesy Fries 345 & e Chocolate Dome (Eggless)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Red Velvet Tres Leche (Eggless)",
+     "dish": "Red Velvet Tres Leche (Eggless)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Add On Veggies 145 e Chocolate Brownie With Ice Cream",
+     "dish": "Add On Veggies 145 e Chocolate Brownie With Ice Cream",
+     "price": 395,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Add On Grilled Chicken",
+     "dish": "Add On Grilled Chicken",
+     "price": 155,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Add On Cheese",
+     "dish": "Add On Cheese",
+     "price": 136,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Add On Egg",
+     "dish": "Add On Egg",
+     "price": 95,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Add On Any Extra Sauce And Condiments",
+     "dish": "Add On Any Extra Sauce And Condiments",
+     "price": 135,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    }
+   ]
+  },
+  {
+   "row": 95,
+   "i": 21,
+   "venue": "The Lhasa Lounge, Sector 104",
+   "has_menu": 1,
+   "before": {
+    "dishes": 93,
+    "broken": 48
+   },
+   "after": {
+    "dishes": 83,
+    "broken": 0
+   },
+   "pages": 15,
+   "marks": {
+    "veg": 35,
+    "non-veg": 43,
+    "unknown": 5
+   },
+   "veg_provenance": [
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed",
+    "printed"
+   ],
+   "menu": [
+    {
+     "item": "Preparation time: 25 minutes. Food packaging charges",
+     "dish": "Preparation time: 25 minutes. Food packaging charges",
+     "price": 45,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Exotic Steam Momo (Veg/Chicken/Mutton)",
+     "dish": "Exotic Steam Momo (Veg/Chicken/Mutton)",
+     "price": 375,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Fried Momo (Veg/Chicken/Mutton)",
+     "dish": "Fried Momo (Veg/Chicken/Mutton)",
+     "price": 395,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Kothey Momo (Veg/Chicken/Mutton)",
+     "dish": "Kothey Momo (Veg/Chicken/Mutton)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Jhol Momo (Veg/Chicken/Mutton)",
+     "dish": "Jhol Momo (Veg/Chicken/Mutton)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mustang Momo (Veg/Chicken/Mutton)",
+     "dish": "Mustang Momo (Veg/Chicken/Mutton)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilli Momo (Veg/Chicken/Mutton)",
+     "dish": "Chilli Momo (Veg/Chicken/Mutton)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Durkha Momo (Veg/Chicken)",
+     "dish": "Durkha Momo (Veg/Chicken)",
+     "price": 425,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Thukpa (Veg/Chicken)",
+     "dish": "Thukpa (Veg/Chicken)",
+     "price": 495,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Laphing Thukpa (Veg/Chicken)",
+     "dish": "Laphing Thukpa (Veg/Chicken)",
+     "price": 495,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mokthuk (Veg/Chicken)",
+     "dish": "Mokthuk (Veg/Chicken)",
+     "price": 495,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Thenthuk (Veg/Chioken)",
+     "dish": "Thenthuk (Veg/Chioken)",
+     "price": 495,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Khow-Suey (Veg/Chicken)",
+     "dish": "Khow-Suey (Veg/Chicken)",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Yellow Wai Wai Veg Laphing",
+     "dish": "Yellow Wai Wai Veg Laphing",
+     "price": 249,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Yellow Wai Wai Chicken Laphing",
+     "dish": "Yellow Wai Wai Chicken Laphing",
+     "price": 349,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Thai Herb (Veg/Chicken)",
+     "dish": "Thai Herb (Veg/Chicken)",
+     "price": 495,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crunchy Vegetables Dumpling",
+     "dish": "Crunchy Vegetables Dumpling",
+     "price": 475,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken delightful Szechuan texture with every Dumpling bite",
+     "dish": "Chicken delightful Szechuan texture with every Dumpling bite",
+     "price": 475,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Classic Bao Served with peanut dip",
+     "dish": "Classic Bao Served with peanut dip",
+     "price": 425,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilli Paneer Bao _& served with peanut dip",
+     "dish": "Chilli Paneer Bao _& served with peanut dip",
+     "price": 455,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Fiery Chicken Bao _# Served with peanut dip",
+     "dish": "Fiery Chicken Bao _# Served with peanut dip",
+     "price": 475,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tempura Fried Asparagus",
+     "dish": "Tempura Fried Asparagus",
+     "price": 695,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Spicy Avocado Roll",
+     "dish": "Spicy Avocado Roll",
+     "price": 695,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crunchy Yasai",
+     "dish": "Crunchy Yasai",
+     "price": 695,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg California",
+     "dish": "Veg California",
+     "price": 695,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Ebi Tempura",
+     "dish": "Ebi Tempura",
+     "price": 795,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Tempura",
+     "dish": "Chicken Tempura",
+     "price": 795,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crispy Dragon Prawn, Prawn Cucumber, Avocado",
+     "dish": "Crispy Dragon Prawn, Prawn Cucumber, Avocado",
+     "price": 795,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Katsu Chicken",
+     "dish": "Katsu Chicken",
+     "price": 795,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Vegetables Tempura with Sweet Chilli Sauce",
+     "dish": "Vegetables Tempura with Sweet Chilli Sauce",
+     "price": 525,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Manchurian Dry",
+     "dish": "Veg Manchurian Dry",
+     "price": 525,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "HotChilliPotato Crispy fried potato wedges 4 tossed in a flavorful mixture of hot chilli",
+     "dish": "HotChilliPotato Crispy fried potato wedges 4 tossed in a flavorful mixture of hot chilli",
+     "price": 395,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Classic French Fries",
+     "dish": "Classic French Fries",
+     "price": 345,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Korean Fried Chicken",
+     "dish": "Korean Fried Chicken",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Shapta Dry",
+     "dish": "Chicken Shapta Dry",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken drumette fried to perfection and coated ina flavourful, fiery sauce",
+     "dish": "Chicken drumette fried to perfection and coated ina flavourful, fiery sauce",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Crispy, Chicken golden Manchurian Dry in a sweet savoury glaze",
+     "dish": "Crispy, Chicken golden Manchurian Dry in a sweet savoury glaze",
+     "price": 545,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chilli err Garlic E Prawns",
+     "dish": "Chilli err Garlic E Prawns",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Prawns Tempura",
+     "dish": "Prawns Tempura",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pan Fried Chilli Prawns",
+     "dish": "Pan Fried Chilli Prawns",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Honey Chilli Lemongrass Fish",
+     "dish": "Honey Chilli Lemongrass Fish",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "ChilliFish",
+     "dish": "ChilliFish",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Stir Fried Vegetables Asian Green",
+     "dish": "Stir Fried Vegetables Asian Green",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer Shapta Gravy",
+     "dish": "Paneer Shapta Gravy",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Paneer ChilliGarlic With Peppers Paneer & Onion in / Chilli Garlic Sauce",
+     "dish": "Paneer ChilliGarlic With Peppers Paneer & Onion in / Chilli Garlic Sauce",
+     "price": 625,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Exotic Chilli Garlic/Szechuan/Black Vegetables In Bean/Butter Choice Of Garlic Sauce Sauce",
+     "dish": "Exotic Chilli Garlic/Szechuan/Black Vegetables In Bean/Butter Choice Of Garlic Sauce Sauce",
+     "price": 625,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Fried veggie Manchurian balls simmered Gravy in spicy, tangy Chinese-style gravy",
+     "dish": "Veg Fried veggie Manchurian balls simmered Gravy in spicy, tangy Chinese-style gravy",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Veg Served Thai with steamed Curry rice (Green/Red)",
+     "dish": "Veg Served Thai with steamed Curry rice (Green/Red)",
+     "price": 675,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Manchurian Gravy",
+     "dish": "Chicken Manchurian Gravy",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "ChilliGarlic Chicken",
+     "dish": "ChilliGarlic Chicken",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Thai Curry (Green/Red)",
+     "dish": "Chicken Thai Curry (Green/Red)",
+     "price": 725,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Stir Fried Chicken",
+     "dish": "Stir Fried Chicken",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Kung-Pao",
+     "dish": "Chicken Kung-Pao",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chicken Shapta Gravy",
+     "dish": "Chicken Shapta Gravy",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Prawns in Choice of Sauce",
+     "dish": "Prawns in Choice of Sauce",
+     "price": 725,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Thai Curry Prawns (Green/Red)",
+     "dish": "Thai Curry Prawns (Green/Red)",
+     "price": 775,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Steamed Fish in Choice of Sauce",
+     "dish": "Steamed Fish in Choice of Sauce",
+     "price": 725,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Nasi Goreng Fried Rice (Veg)",
+     "dish": "Nasi Goreng Fried Rice (Veg)",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Nasi Goreng Fried Rice (Non-veg)",
+     "dish": "Nasi Goreng Fried Rice (Non-veg)",
+     "price": 675,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Steamed Rice",
+     "dish": "Steamed Rice",
+     "price": 325,
+     "currency": "INR",
+     "veg": "unknown",
+     "sec": "Food"
+    },
+    {
+     "item": "Ema Datshi",
+     "dish": "Ema Datshi",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Kewa Datshi",
+     "dish": "Kewa Datshi",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mushroom Datshi",
+     "dish": "Mushroom Datshi",
+     "price": 625,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Tingmo (1 Piece)",
+     "dish": "Tingmo (1 Piece)",
+     "price": 125,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Oreo Shake",
+     "dish": "Oreo Shake",
+     "price": 345,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Kit Kat Shake",
+     "dish": "Kit Kat Shake",
+     "price": 345,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Chocolate Shake",
+     "dish": "Chocolate Shake",
+     "price": 345,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Strawberry Shake",
+     "dish": "Strawberry Shake",
+     "price": 345,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Brown Cobbler Shake",
+     "dish": "Brown Cobbler Shake",
+     "price": 345,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Of The Spoon Tiramisu",
+     "dish": "Of The Spoon Tiramisu",
+     "price": 345,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Virgin Mojito",
+     "dish": "Virgin Mojito",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Grace Pina Colada yourself with universal favourite blend of vanilla cream",
+     "dish": "Grace Pina Colada yourself with universal favourite blend of vanilla cream",
+     "price": 299,
+     "currency": "INR",
+     "veg": "non-veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Blue Lagoon",
+     "dish": "Blue Lagoon",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Italian Smooch",
+     "dish": "Italian Smooch",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Mango Avalanche",
+     "dish": "Mango Avalanche",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Jamun Crush",
+     "dish": "Jamun Crush",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Pure Verde",
+     "dish": "Pure Verde",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Watermelon Mojito",
+     "dish": "Watermelon Mojito",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Passion Fruit Mojito",
+     "dish": "Passion Fruit Mojito",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "The Lhasa Magic",
+     "dish": "The Lhasa Magic",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Lemon/Peach Iced Tea",
+     "dish": "Lemon/Peach Iced Tea",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Watermelon Iced Tea",
+     "dish": "Watermelon Iced Tea",
+     "price": 299,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    },
+    {
+     "item": "Fresh Lime Soda",
+     "dish": "Fresh Lime Soda",
+     "price": 249,
+     "currency": "INR",
+     "veg": "veg",
+     "sec": "Food"
+    }
+   ]
+  }
+ ]
+}
