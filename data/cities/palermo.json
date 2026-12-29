@@ -3228,7 +3228,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Museo+Diocesano/data=!4m7!3m6!1s0x1319ef61769cf047:0x1054628f64d9df4d!8m2!3d38.1137695!4d13.3555584!16s%2Fg%2F120m0rm8!19sChIJR_CcdmHvGRMRTd_ZZI9iVBA",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Sicily",
   "alias": "Diocesan museum",
@@ -3241,7 +3241,51 @@
    "photos/palermo/museo-diocesano-4.webp",
    "photos/palermo/museo-diocesano-5.webp"
   ],
-  "area_clean": "Centro Storico"
+  "area_clean": "Centro Storico",
+  "hours_week": {
+   "mon": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Città delle illusioni",
@@ -3260,7 +3304,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Citt%C3%A0+delle+illusioni/data=!4m7!3m6!1s0x1319ef002a1abbf5:0xefa24f71223eae5a!8m2!3d38.10989!4d13.3542288!16s%2Fg%2F11vwgmv_02!19sChIJ9bsaKgDvGRMRWq4-InFPou8",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Science museum.",
   "state": "Sicily",
   "alias": "City of Illusions",
@@ -3275,7 +3319,70 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ9bsaKgDvGRMRWq4-InFPou8"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ9bsaKgDvGRMRWq4-InFPou8",
+  "hours_week": {
+   "tue": [
+    [
+     "10:00",
+     "12:40"
+    ],
+    [
+     "15:00",
+     "17:40"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "12:40"
+    ],
+    [
+     "15:00",
+     "17:40"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "12:40"
+    ],
+    [
+     "15:00",
+     "17:40"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "12:40"
+    ],
+    [
+     "15:00",
+     "17:40"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "18:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "18:30"
+    ]
+   ],
+   "mon": []
+  }
  },
  {
   "name": "Eurostars Centrale Palace",
@@ -3327,7 +3434,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Palazzo+Riso/data=!4m7!3m6!1s0x1319e58a8b606313:0xf820246a10538801!8m2!3d38.1151392!4d13.3599483!16s%2Fm%2F0g9x62c!19sChIJE2Ngi4rlGRMRAYhTEGokIPg",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Modern art museum.",
   "state": "Sicily",
   "photo_file": "photos/palermo/palazzo-riso.webp",
@@ -3339,7 +3446,46 @@
    "photos/palermo/palazzo-riso-4.webp",
    "photos/palermo/palazzo-riso-5.webp"
   ],
-  "area_clean": "Centro Storico"
+  "area_clean": "Centro Storico",
+  "hours_week": {
+   "tue": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "12:30"
+    ]
+   ],
+   "mon": []
+  }
  },
  {
   "name": "Oratorio dei Bianchi",
@@ -3358,7 +3504,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Oratorio+dei+Bianchi/data=!4m7!3m6!1s0x1319e592c601e5d9:0xb40bb141e9eed16e!8m2!3d38.1156017!4d13.3716974!16s%2Fg%2F120scnd2!19sChIJ2eUBxpLlGRMRbtHu6UGxC7Q",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Sicily",
   "photo_file": "photos/palermo/oratorio-dei-bianchi.webp",
@@ -3370,7 +3516,62 @@
    "photos/palermo/oratorio-dei-bianchi-4.webp",
    "photos/palermo/oratorio-dei-bianchi-5.webp"
   ],
-  "area_clean": "Kalsa"
+  "area_clean": "Kalsa",
+  "hours_week": {
+   "tue": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "14:30",
+     "17:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "13:30"
+    ]
+   ],
+   "mon": []
+  }
  },
  {
   "name": "Mercato Ballarò",
@@ -3389,7 +3590,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Mercato+Ballar%C3%B2/data=!4m7!3m6!1s0x1319e5002a185d1b:0x87d28ad4f22cfb82!8m2!3d38.1104928!4d13.3636907!16s%2Fg%2F11wfr5rjbr!19sChIJG10YKgDlGRMRgvss8tSK0oc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Market in Ballaro.",
   "state": "Sicily",
   "photo_file": "photos/palermo/mercato-ballaro-ballaro.webp",
@@ -3404,7 +3605,51 @@
   "area_clean": "Ballaro",
   "credit": "GJo",
   "image_license": "CC BY-SA 3.0",
-  "image_source": "https://commons.wikimedia.org/wiki/File:Palermo-Stemma_segnale_mercato_Ballar%C3%B2.jpg"
+  "image_source": "https://commons.wikimedia.org/wiki/File:Palermo-Stemma_segnale_mercato_Ballar%C3%B2.jpg",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "14:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Guida Turistica - Palermo in Tour",
@@ -3485,7 +3730,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/L%E2%80%99albero+dei+150+anni+dell%E2%80%99Unit%C3%A0+d%E2%80%99Italia+%28Ficus+Macrophylla+Subsp+Columnaris%29/data=!4m7!3m6!1s0x1319e5f2c39e6609:0x6f5ed7f49f8529f0!8m2!3d38.1175779!4d13.3695493!16s%2Fg%2F11hbt74hc_!19sChIJCWaew_LlGRMR8CmFn_TXXm8",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Giant Moreton Bay fig in the centre, planted for the 1861 unification.",
   "state": "Sicily",
   "photo_file": "photos/palermo/lalbero-dei-150-anni-dellunita-ditalia-ficus-macrophylla-subsp-columnaris-centro-storico.webp",
@@ -3499,7 +3744,51 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJCWaew_LlGRMR8CmFn_TXXm8"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJCWaew_LlGRMR8CmFn_TXXm8",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Palazzo Drago Ajroldi di Santacolomba",
@@ -3518,7 +3807,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Palazzo+Drago+Ajroldi+di+Santacolomba/data=!4m7!3m6!1s0x1319e58a6319392f:0xaacaff171b7b2516!8m2!3d38.1147217!4d13.3592318!16s%2Fg%2F11f16q5w7f!19sChIJLzkZY4rlGRMRFiV7Gxf_yqo",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/palazzo-drago-ajroldi-di-santacolomba-centro-storico.webp",
@@ -3532,7 +3821,46 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJLzkZY4rlGRMRFiV7Gxf_yqo"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJLzkZY4rlGRMRFiV7Gxf_yqo",
+  "hours_week": {
+   "tue": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "mon": []
+  }
  },
  {
   "name": "Church of Jesus of Casa Professa",
@@ -3551,7 +3879,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Church+of+Jesus+of+Casa+Professa/data=!4m7!3m6!1s0x1319e58a371a2535:0xb5f6e006041cf961!8m2!3d38.113144!4d13.3613697!16s%2Fm%2F0gl01tw!19sChIJNSUaN4rlGRMRYfkcBAbg9rU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "",
   "state": "Sicily",
   "photo_file": "photos/palermo/church-of-jesus-of-casa-professa-centro-storico.webp",
@@ -3565,7 +3893,26 @@
   ],
   "area_clean": "Centro Storico",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJNSUaN4rlGRMRYfkcBAbg9rU"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJNSUaN4rlGRMRYfkcBAbg9rU",
+  "hours_week": {
+   "sun": [
+    [
+     "11:30",
+     "12:30"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": []
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Murale Falcone e Borsellino",
