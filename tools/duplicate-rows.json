@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 8,
+ "count": 9,
  "pairs": [
   {
    "city": "hyderabad",
@@ -159,6 +159,27 @@
     }
    ],
    "how": "the same museum twice, once as sight and once as activity; the sight row is the one carrying the week, so nothing is lost by keeping that one",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "mumbai",
+   "kind": "needs_a_decision",
+   "rows": [
+    {
+     "row": 18,
+     "name": "Midnight Cycling Mumbai - Treks and Trails",
+     "kind": "activity",
+     "hours": true
+    },
+    {
+     "row": 58,
+     "name": "Midnight Cycling Mumbai | Wheelofit",
+     "kind": "activity",
+     "hours": true
+    }
+   ],
+   "how": "two rows for the same ride - one may be the operator and the other a listing; if they are the same thing only one should carry hours",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
   }
