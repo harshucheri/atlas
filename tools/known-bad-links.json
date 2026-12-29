@@ -8,6 +8,25 @@
    "served": "district.in shell, document title empty, page body reads \"Sorry, we couldn't find what you're looking for / We are working on it.\", zero listing images",
    "recorded_on": "2026-12-29",
    "note": "the row still points at this URL; it needs a new link or a blank"
+  },
+  {
+   "city": "mumbai",
+   "name": "Shamiana The Taj Mahal Palace",
+   "link": "https://www.district.in/dining/mumbai/shamiana-the-taj-mahal-palace-colaba",
+   "served": "HTTP 404",
+   "recorded_on": "2026-12-29",
+   "note": "real restaurant with a Google place page; the resolver should replace this link rather than blank the row"
+  },
+  {
+   "city": "hyderabad",
+   "name": "Adaa - Taj Falaknuma Palace",
+   "link": "https://www.district.in/dining/hyderabad/adaa-taj-falaknuma-palace-falaknuma",
+   "served": "HTTP 404",
+   "recorded_on": "2026-12-29",
+   "note": "real restaurant with a Google place page; the resolver should replace this link rather than blank the row"
   }
- ]
+ ],
+ "pattern": "Every dead district.in link found so far is a restaurant inside a Taj hotel: Wasabi By Morimoto and Shamiana at the Taj Mahal Palace in Mumbai, Adaa at Taj Falaknuma Palace in Hyderabad. That reads as the hotel group pulling its district.in listings rather than random rot, so the remaining district.in links look fine (100 of 100 in the second sample) and the Taj rows are the ones to check.",
+ "how_checked": "Fetched with a browser user-agent. A dead row answers a real HTTP 404, confirmed against the Wasabi URL, so the test is status-based and is not fooled by a 200 carrying an error page.",
+ "count": 3
 }
