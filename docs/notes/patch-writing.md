@@ -158,3 +158,27 @@ Key on the row's link, or on its exact name when the patch carries no link, and
 assert one and only one match before writing. Every patch that has gone in clean
 since 29 December keyed on the link. The one that addressed rows by position is the
 one that would have been wrong on every row.
+
+## Two marks on one dish is not a veg dish
+
+A deck that prints a legend in words (Openhouse Cafe, 30 December: a green leaf in
+a circle = Veg, a red mark = Non-Veg) prints some dishes twice over: a veg mark and
+a non-veg mark against the same line, because the kitchen offers the dish both
+ways. Eight rows on that deck do it - Asian Soups, the Schnitzel Caesar Salad, Old
+School Honey Chilli, the Loaded Hummus Platter, Bianco Parmesan, Paneer/Chicken
+Kadhai Wala, Paneer 65 / Chicken 65 Biryani, Thai Curry with Steamed Rice.
+
+Those go in as `veg: unknown` with `veg_source: printed` and a basis saying both
+marks are printed. Neither mark is the answer, and picking the green one because it
+is first is the same mistake as guessing. `unknown` here does not mean unread: the
+basis names what the page printed.
+
+## A blank column is not a zero
+
+The same deck prints six rows with one column empty: Penfolds 389 with no glass
+price, five premium whiskies with a blank 25-shots column. The row carries the
+price that is printed and nothing is invented for the blank - no zero, no copy of
+the neighbouring column, no estimate. The read record's notes name each blank row
+and which column was empty, so the absence is on the record rather than left to be
+read as an oversight. Same rule as MRP in the other direction: a page that prints
+no number has not printed a number.

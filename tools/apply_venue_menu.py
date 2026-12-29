@@ -130,6 +130,14 @@ for e in patch['rows']:
         items[-1].setdefault('price_flag', 'not_printed')
     if e.get('price_layout'):
         items[-1]['price_layout'] = e['price_layout']
+# A patch that names a layout outside PATCH_LAYOUTS is refused, not skipped: the
+# gate reads the record's layout, so an unknown value there would either fail
+# later or, worse, pass as a claim about pages nobody read that way.
+if patch.get('layout') and patch['layout'] not in PATCH_LAYOUTS:
+    print('REFUSING: patch names layout %r, which is not patch-legal (legal: %s; known: %s)'
+          % (patch['layout'], ', '.join(sorted(PATCH_LAYOUTS)), ', '.join(sorted(LAYOUTS))),
+          file=sys.stderr)
+    sys.exit(2)
 bad_layout = sorted({e.get('price_layout') for e in patch['rows']
                     if e.get('price_layout') and e.get('price_layout') not in PRICE_LAYOUTS})
 if bad_layout:
