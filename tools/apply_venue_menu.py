@@ -22,6 +22,17 @@ expected = len(patch['rows'])
 
 matches = [i for i, r in enumerate(rows) if r.get('name') == venue]
 print('rows named %r: %d' % (venue, len(matches)))
+if len(matches) > 1:
+    # Two outlets of one chain share a name. The patch says which page it was read
+    # from, so the link settles it - never the index, which moves.
+    src = ((patch.get('venue_key') or {}).get('menu_source') or '').strip()
+    if src:
+        narrowed = [i for i in matches if (rows[i].get('link') or '').strip() == src]
+        print('disambiguated by menu_source: %d of %d' % (len(narrowed), len(matches)))
+        matches = narrowed
+    if len(matches) != 1:
+        print('REFUSING: %d rows named %r and the link does not settle which one' % (len(matches), venue), file=sys.stderr)
+        sys.exit(3)
 if len(matches) != 1:
     print('REFUSING: need exactly one row by exact name', file=sys.stderr)
     sys.exit(3)
@@ -51,6 +62,12 @@ for e in patch['rows']:
                   'veg': veg or 'unknown',
                   'veg_source': str(e.get('veg_source') or ''),
                   'sec': e.get('sec'), 'page': e.get('page_index')})
+    # The page the item was read from is what makes the file attributable later,
+    # so it is carried onto the item rather than only being consumed here.
+    if e.get('page_url'):
+        items[-1]['page_url'] = e['page_url']
+    if e.get('page_id'):
+        items[-1]['page_id'] = e['page_id']
     # A derived mark carries the words that produced it, so a reader can check
     # the reading rather than take it.
     if e.get('veg_basis'):
