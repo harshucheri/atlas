@@ -2080,7 +2080,9 @@ function hotelCard(entry, row) {
   const inner = [
     art,
     h('div', { class: 'hotel-body' },
-      h('h3', { class: 'hotel-name' }, row.name),
+      /* Two lines, with the whole name in the title attribute: a three-line name
+         pushed its rating below the fold and gave the row uneven baselines. */
+      h('h3', { class: 'hotel-name', title: row.name }, row.name),
       metaKids.length ? h('p', { class: 'hotel-line' }, metaKids) : null,
       meta,
       txt(row.price_note).trim() ? h('p', { class: 'hotel-price' }, priceText(row.price_note)) : null)

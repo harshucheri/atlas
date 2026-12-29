@@ -339,6 +339,10 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 .hotel-name {
   font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: -.014em;
   line-height: 1.2; margin: 0;
+  /* Two lines, never three: a long name pushed its rating below the fold and gave
+     the row uneven baselines. The full name stays in the title attribute. */
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .hotel-line { margin: 4px 0 0; font-size: 13px; color: var(--ink3); }
 .hotel-line .sep { margin: 0 4px; }

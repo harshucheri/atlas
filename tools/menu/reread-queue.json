@@ -340,5 +340,6 @@
    "reason": "source page no longer serves a deck; re-read needed",
    "page_why": "no menu image on the page"
   }
- ]
+ ],
+ "cadence": "One sweep a quarter, not a worklist. A page that has stopped serving a deck rarely starts again, so these rows are correctly at 0 with the reason on the row; the queue exists so a later pass can see what was tried and why, and to catch the rare page that comes back."
 }
