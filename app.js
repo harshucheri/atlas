@@ -3153,6 +3153,12 @@ function openState(row, now) {
   return { open, until };
 }
 
+/* A day whose whole span is midnight to midnight. */
+function isAllDay(list) {
+  const w = (list || []).filter(p => Array.isArray(p) && p.length >= 2);
+  return w.length === 1 && clockMins(w[0][0]) === 0 && clockMins(w[0][1]) === 1440;
+}
+
 function prettyWindow(pair) {
   const [o, cl] = pair;
   /* A window that runs from midnight to midnight is the whole day, and nobody
@@ -5314,10 +5320,15 @@ async function renderPlace(slug, rawIdx) {
         (!closed && !week && !hours) ? h('p', { class: 'detail-hours' },
           h('span', null, 'Hours not printed for this place')) : null,
         (!closed && week) ? h('details', { class: 'weekhours' },
+          /* An all-day venue says it once: the dot carries the state and the
+             line says "Open 24 hours". "Open now Open 24 hours" says open
+             twice in six words, and a place open all day is never closed, so
+             the badge word adds nothing. Every other row keeps its badge. */
           h('summary', null,
             h('span', { class: 'open-dot' + (openNow && openNow.open ? ' live' : '') }),
-            h('span', { class: 'wh-v' + (openNow && openNow.open ? ' is-open' : '') },
-              (openNow ? (openNow.open ? 'Open now' : 'Closed now') : 'Hours')),
+            isAllDay(todayHours) ? null
+              : h('span', { class: 'wh-v' + (openNow && openNow.open ? ' is-open' : '') },
+                  (openNow ? (openNow.open ? 'Open now' : 'Closed now') : 'Hours')),
             h('span', { class: 'wh-today' }, todayHours == null ? ''
               : (todayHours.length ? sortedWindows(todayHours).map(prettyWindow).join(', ') : 'closed today'))),
           h('div', { class: 'wh-list' }, DAY_KEYS.map(k => h('div', { class: 'wh-row' },
