@@ -5265,6 +5265,11 @@ async function renderHotel(slug, idx) {
 /* ---------- one place ---------- */
 
 function mapsURL(entry, row) {
+  /* Where we hold the venue's own place page, the Maps button goes straight to
+     it: an exact page beats a search that can land on a neighbour. Rows without
+     one keep the search, which is what every row used before. */
+  const place = String((row && row.place_link) || '').trim();
+  if (place) return place;
   const q = [row.name, row.area, entry.city, entry.country].filter(Boolean).join(', ');
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
 }
