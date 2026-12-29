@@ -10184,10 +10184,60 @@
   "hours": "Mon 12pm-10pm; Tue 12pm-10:30pm; Wed 12pm-10:30pm; Thu closed; Fri 12pm-10pm; Sat 12pm-11pm; Sun 12pm-10pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Flat+Iron+Southbank&query_place_id=ChIJVcKB318FdkgRWs0bMikftQs",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Steakhouse in London SE1 8XX.",
   "state": "England",
   "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "menu_checked": "2026-12-26",
+  "no_menu_reason": "no menu with prices found on the venue site or listings",
+  "photo_file": "photos/london/flat-iron-southbank-london-se1-8xx.jpg",
+  "photo_source": "Google Maps place gallery",
+  "area_clean": "",
+  "google_hours_week": {
    "mon": [
     [
      "12:00",
@@ -10226,12 +10276,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps",
-  "menu_checked": "2026-12-26",
-  "no_menu_reason": "no menu with prices found on the venue site or listings",
-  "photo_file": "photos/london/flat-iron-southbank-london-se1-8xx.jpg",
-  "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "hours_note": "flatironsteak.co.uk/restaurant/southbank: SUN-MON 12:00-22:00; TUE-WED 12:00-22:30; THU-SAT 12:00-23:00 (Thursday closure on Google contradicted by the venue own site; only Thursday replaced, other days untouched)"
  },
  {
   "name": "OMA",
@@ -13040,10 +13085,71 @@
   "hours": "Mon 1pm-9:30pm; Tue 12pm-3pm, 6pm-10:30pm; Wed 12pm-9:30pm; Thu closed; Fri 12pm-4pm, 6pm-10:30pm; Sat 1pm-9:30pm; Sun 1pm-9:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Chisou+Sushi+and+Izakaya+%F0%9F%8D%B6%F0%9F%8D%B1&query_place_id=ChIJA2F7oSwFdkgRVkmQrSL-ok8",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Japanese in London W1C 2AR restaurant.",
   "state": "England",
   "hours_week": {
+   "mon": [
+    [
+     "13:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:45"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "13:00",
+     "21:30"
+    ]
+   ],
+   "sun": [
+    [
+     "13:00",
+     "21:30"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "menu_checked": "2026-12-26",
+  "no_menu_reason": "no menu with prices found on the venue site or listings",
+  "photo_file": "photos/london/chisou-sushi-and-izakaya-london-w1c-2ar.jpg",
+  "photo_source": "Google Maps place gallery",
+  "google_hours_week": {
    "mon": [
     [
      "13:00",
@@ -13090,11 +13196,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps",
-  "menu_checked": "2026-12-26",
-  "no_menu_reason": "no menu with prices found on the venue site or listings",
-  "photo_file": "photos/london/chisou-sushi-and-izakaya-london-w1c-2ar.jpg",
-  "photo_source": "Google Maps place gallery"
+  "hours_note": "chisourestaurant.com/locations: MON-FRI 12pm-3:45pm, 6:00pm-10:30pm; SAT 12:30pm-10:30pm; SUN 1:00pm-9:30pm (Thursday closure on Google contradicted by the venue own site; only Thursday replaced, other days untouched)"
  },
  {
   "name": "Boom Battle Bar Oxford Street",

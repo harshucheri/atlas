@@ -21758,13 +21758,89 @@
   "hours": "Mon 12pm-3pm, 7pm-11pm; Tue 12pm-3pm, 7pm-11pm; Wed 12pm-3pm, 7pm-11pm; Thu closed; Fri 12pm-3pm, 7pm-11pm; Sat 12pm-3pm, 7pm-11pm; Sun 12pm-3pm, 7pm-11pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Iovine%27s&query_place_id=ChIJzfyImSNu5kcRngbon-Wm2II",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza restaurant.",
   "state": "Île-de-France",
   "menu_checked": "2026-12-26",
   "menu_source": "https://www.pagesjaunes.fr/pros/56235923",
   "menu_currency": "EUR",
   "hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "serves": "",
+  "photo_file": "photos/paris/pizzeria-iovine-s.jpg",
+  "photo_source": "Google Maps place gallery",
+  "google_hours_week": {
    "mon": [
     [
      "12:00",
@@ -21827,10 +21903,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps",
-  "serves": "",
-  "photo_file": "photos/paris/pizzeria-iovine-s.jpg",
-  "photo_source": "Google Maps place gallery"
+  "hours_note": "iovines.com: Du lundi au vendredi 12:00-15:00, 19:00-23:00 (the page also carries a summary line: du lundi au dimanche 12:00-15:00 19:00-23:00) (Thursday closure on Google contradicted by the venue own site; only Thursday replaced, other days untouched)"
  },
  {
   "name": "Atelier Izakaya",
@@ -22012,7 +22085,7 @@
   "hours": "Mon 11:45am-10:30pm; Tue 11:45am-10:30pm; Wed 11:45am-10:30pm; Thu closed; Fri 11:45am-10:30pm; Sat 11:45am-10:30pm; Sun 11:45am-10:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Le+Ruisseau&query_place_id=ChIJt7qAnhxu5kcRCsnMLu7JTtc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Burgers restaurant.",
   "state": "Île-de-France",
   "price": "",
@@ -22020,6 +22093,54 @@
   "menu_source": "https://www.leruisseauburger.com/paris18-menu",
   "menu_currency": "EUR",
   "hours_week": {
+   "mon": [
+    [
+     "11:45",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:45",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:45",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "11:45",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:45",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:45",
+     "22:30"
+    ]
+   ],
+   "sun": [
+    [
+     "11:45",
+     "22:30"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "serves": "",
+  "photo_file": "photos/paris/le-ruisseau.jpg",
+  "photo_source": "Google Maps place gallery",
+  "google_hours_week": {
    "mon": [
     [
      "11:45",
@@ -22058,10 +22179,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps",
-  "serves": "",
-  "photo_file": "photos/paris/le-ruisseau.jpg",
-  "photo_source": "Google Maps place gallery"
+  "hours_note": "leruisseauburger.com/paris18: DU LUNDI au VENDREDI : 11h45 - 23H; DU SAMEDI au DIMANCHE : 11H30 - 23H (Thursday closure on Google contradicted by the venue own site; only Thursday replaced, other days untouched)"
  },
  {
   "name": "Zen",
