@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 5,
+ "count": 6,
  "pairs": [
   {
    "city": "hyderabad",
@@ -104,6 +104,25 @@
     }
    ],
    "how": "the same water park twice under two names, with the same week; flagged by the hours lane",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "pune",
+   "kind": "needs_a_decision",
+   "rows": [
+    {
+     "row": 40,
+     "name": "Wet n Joy | Glow Garden, Water Park & Amusement Park",
+     "link": "https://www.google.com/maps/search/?api=1&query=Wet+n+Joy+%7C+Glow+Garden%2C+Water+Park+%26+Amusement+Park+Old"
+    },
+    {
+     "row": 41,
+     "name": "Wet’nJoy Glow Garden – A Magical World of Lights & Wonders",
+     "link": "https://www.google.com/maps/search/?api=1&query=Wet%E2%80%99nJoy+Glow+Garden+%E2%80%93+A+Magical+World+of+Ligh"
+    }
+   ],
+   "how": "both rows resolve to the same Wet n Joy page; a park and a glow garden inside one park may be two real things with one page, so this needs a decision rather than a merge",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
   }
