@@ -9,7 +9,7 @@
     "target_row_present": 18
    },
    "nalgonda": {
-    "misfiled": 18,
+    "misfiled": 19,
     "target_row_present": 16
    },
    "vijayapura": {
@@ -24,13 +24,13 @@
     "misfiled": 11,
     "target_row_present": 8
    },
-   "tumakuru": {
-    "misfiled": 9,
-    "target_row_present": 9
-   },
    "bhiwadi": {
     "misfiled": 12,
     "target_row_present": 8
+   },
+   "tumakuru": {
+    "misfiled": 9,
+    "target_row_present": 9
    },
    "lonavala": {
     "misfiled": 8,
@@ -43,12 +43,20 @@
    "bhiwandi": {
     "misfiled": 6,
     "target_row_present": 5
+   },
+   "ajman": {
+    "misfiled": 3,
+    "target_row_present": 3
+   },
+   "sharjah": {
+    "misfiled": 3,
+    "target_row_present": 3
    }
   },
-  "misfiled_rows": 126,
-  "target_row_present_deletes": 91,
-  "moves": 35,
-  "note": "counts read from tools/misfiled-area-rows.json at this commit; Bhiwadi added 12 and Rohtak 13, neither with a resolved row to write"
+  "misfiled_rows": 133,
+  "target_row_present_deletes": 97,
+  "moves": 36,
+  "note": "counts read from tools/misfiled-area-rows.json at this commit; Ajman added 3, Sharjah 3 (held, not applied) and Nalgonda gained Wonderla"
  },
  "do_not_run_tonight": "Main, 29 Dec: the pass touches two city files per row. It runs with tools/photo_refs_gate.py and tools/safe_commit.sh in front of it, in daylight.",
  "method": {
@@ -80,5 +88,7 @@
  "accounting_rule": "A patch reconciles resolved + left + misfiled against attempted, per city. The resolver found rows vanishing from all three lists on 29 Dec - Bhiwandi short 3, Mahbubnagar 10, Nalgonda 5 - so a patch that does not reconcile is refused the way the applier refuses an unknown key.",
  "pattern": "Ten finished files in a row were mostly their neighbour metro: Mahbubnagar and Nalgonda hold Hyderabad, Hosur, Vijayapura and Tumakuru hold Bengaluru, Lonavala holds Pune and Mumbai, Bhiwandi holds Mumbai and Navi Mumbai, Sonipat, Bhiwadi and Rohtak sit on Delhi and Gurgaon's edge. The same names - Turbo Track, ISKATE, Tickle Wickle, Zooper, Blaaze, Infinity Arcade, Funky Island, SkyJumper - now appear in three or four city files, which says something about how the thin-edge files were built. 126 rows is a property of the atlas, not a run of bad luck.",
  "empty_files": "Tumakuru contributes one resolved row and nine deletes: its entire useful content is Arena 53 Gokarting. A file like this is a decision for the pass, not a cleanup - a reader searching Tumakuru should get an empty result rather than a page of Bengaluru venues, so the file may still be right to keep.",
- "weak_box_rule": "A box resting on fewer than five coordinate rows is not evidence, it is an artefact of the sample. Bhiwadi's box came from three rows and spanned 30 km, so seven Gurgaon and Aerocity venues passed it at 28.42-28.50N, 77.08-77.12E. The resolver now treats such a city as having no box at all and admits a row only on an address that names the city. This is the coordinate-free principle with a different trigger, and cities resolving to zero under it is correct rather than a regression. Bhiwadi's patch carries weak_box_note so the file itself says why."
+ "weak_box_rule": "A box resting on fewer than five coordinate rows is not evidence, it is an artefact of the sample. Bhiwadi's box came from three rows and spanned 30 km, so seven Gurgaon and Aerocity venues passed it at 28.42-28.50N, 77.08-77.12E. The resolver now treats such a city as having no box at all and admits a row only on an address that names the city. This is the coordinate-free principle with a different trigger, and cities resolving to zero under it is correct rather than a regression. Bhiwadi's patch carries weak_box_note so the file itself says why.",
+ "distance_rule": "Main, 29 Dec: a resolved row far from its city centre is refused only where the name is generic - a single token, or two words with no qualifier. Exact and distinctive names are kept with the distance disclosed on the row (km_from_city_centre). A hard distance refusal would have dropped the three Hosur border rows, and Imagicaa Theme Park is Imagicaa wherever it sits. 25 resolved rows across the twelve files sit past 25 km; the ones that matter are the generic ones: Adventure Zone 42.6, BluThunder 65.6, Meco Kartopia 55.2.",
+ "box_width_finding": "Box width is a property of the sample the box was drawn from, not of the city. Ajman's box spans 37 km of longitude and Sharjah's 61, and the same three Dubai Mall venues misfile from Ajman and resolve from Sharjah - neither file is obviously wrong from the inside. The resolver now makes the name rule outrank the box for this case, and the distance field is what makes it visible."
 }

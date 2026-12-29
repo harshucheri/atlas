@@ -1782,6 +1782,107 @@
     "name": "BLAAZE - PACIFIC TAGORE GARDEN"
    },
    "note": "the row sits in the rohtak file and its own place page prints an address in delhi: Address: Shop no. 6/3rd F, Pacific Mall Community Center, Najafgarh Rd, Block 6, Tilak Nagar, New Delhi, Delhi, 110018, India"
+  },
+  {
+   "city": "ajman",
+   "row": 4,
+   "name": "Trampo Extreme | Dubai Mall",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "dubai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 4,
+    "name": "Trampo Extreme | Dubai Mall"
+   },
+   "note": "the row sits in the ajman file and its own place page prints an address in dubai: Address: The Dubai Mall, Near Reel Cinema, Parking Level 10 - Dubai - United Arab Emirates"
+  },
+  {
+   "city": "ajman",
+   "row": 11,
+   "name": "Kidzania Dubai",
+   "kind": "activity",
+   "category": "Tourist attraction",
+   "address_city": "dubai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 11,
+    "name": "Kidzania Dubai"
+   },
+   "note": "the row sits in the ajman file and its own place page prints an address in dubai: Address: Kidzania®، The Dubai Mall - Financial Ctr St - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates"
+  },
+  {
+   "city": "ajman",
+   "row": 14,
+   "name": "Dubai Ice Rink",
+   "kind": "activity",
+   "category": "Ice skating rink",
+   "address_city": "dubai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 14,
+    "name": "Dubai Ice Rink"
+   },
+   "note": "the row sits in the ajman file and its own place page prints an address in dubai: Address: Dubai Mall - Unit GF - 207 - Financial Ctr St - next to Ice Rink - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates"
+  },
+  {
+   "city": "sharjah",
+   "row": 4,
+   "name": "Trampo Extreme | Dubai Mall",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "dubai",
+   "target_city_has_row": {
+    "found": true,
+    "row": null,
+    "name": "Trampo Extreme | Dubai Mall",
+    "note": "the dubai file carries this venue; the sharjah patch resolved it because its box spans 61 km of longitude"
+   },
+   "note": "the sharjah patch resolved this row, but a Dubai Mall venue is in Dubai whichever emirate file is looking at it; held rather than applied, and told to the resolver to make the name rule outrank the box",
+   "km_from_city_centre": 28.4
+  },
+  {
+   "city": "sharjah",
+   "row": 11,
+   "name": "Kidzania Dubai",
+   "kind": "activity",
+   "category": "Tourist attraction",
+   "address_city": "dubai",
+   "target_city_has_row": {
+    "found": true,
+    "row": null,
+    "name": "Kidzania Dubai",
+    "note": "the dubai file carries this venue; the sharjah patch resolved it because its box spans 61 km of longitude"
+   },
+   "note": "the sharjah patch resolved this row, but a Dubai Mall venue is in Dubai whichever emirate file is looking at it; held rather than applied, and told to the resolver to make the name rule outrank the box",
+   "km_from_city_centre": 28.6
+  },
+  {
+   "city": "sharjah",
+   "row": 14,
+   "name": "Dubai Ice Rink",
+   "kind": "activity",
+   "category": "Ice skating rink",
+   "address_city": "dubai",
+   "target_city_has_row": {
+    "found": true,
+    "row": null,
+    "name": "Dubai Ice Rink",
+    "note": "the dubai file carries this venue; the sharjah patch resolved it because its box spans 61 km of longitude"
+   },
+   "note": "the sharjah patch resolved this row, but a Dubai Mall venue is in Dubai whichever emirate file is looking at it; held rather than applied, and told to the resolver to make the name rule outrank the box",
+   "km_from_city_centre": 28.5
+  },
+  {
+   "city": "nalgonda",
+   "row": 16,
+   "name": "Wonderla Amusement Park | Hyderabad",
+   "kind": "activity",
+   "address_city": "hyderabad",
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "outside the nalgonda box and its own name names Hyderabad, so it misfiles to Hyderabad rather than being left unresolved"
   }
  ]
 }
