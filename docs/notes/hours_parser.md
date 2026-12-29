@@ -55,3 +55,26 @@ Red Fort, Qutb Minar and Humayun's Tomb (and the class they stand for) return a 
 - "Open 24 hours", "Closed - Opens 9 AM" - and no week table. That is not hours. Writing a week
 from a status line is the same guess as writing 05:30 for 17:30. These rows stay empty until
 official monument timings are sourced from somewhere other than Google.
+
+## A whole day is written 00:00-24:00
+One form across the atlas, chosen because 00:00-24:00 reads as a whole day to a person while
+00:00-23:59 reads as a day that closes one minute early. The live rows are being normalised to
+the same form; the parser emits it.
+
+## Conclusion of the live audit (2026-12-29)
+The four parser defects did not reach the cities built before this pass. 101 Google-sourced rows
+sampled across nine cities, 13 differing, none showing a twelve-hour shift, a dropped day or a
+rounded minute; every difference traced to a schedule that has moved since the row was built.
+
+Two facts about the data, neither of them the parser's:
+- staleness: roughly one row in eight carries hours its page no longer shows.
+- wrong venue: about one in twenty rows in any sampling route that matches on name alone, which
+  is why the venue check requires one leading name token in the landed page title.
+- source: a city built from District or Zomato (Bengaluru: 398 District, 106 Zomato) disagrees
+  with a Google page by construction. Split by source before counting anything.
+
+## What a refresh would cost, and why none runs
+Measured during the 2026-12-29 audit, so the next person does not have to derive it again:
+a full refresh of every live hours row costs about 24 hours of browser time; a quarter of the
+corpus costs about six. That price is the reason there is no standing refresh cycle. Work is
+spent where a row is being read anyway, or where a sampled error names it, not on a sweep.

@@ -24,7 +24,7 @@ def parse_day(t):
     """Parse a day's text into ordered ranges. Ambiguous starts (no AM/PM) are chosen
     so each range begins after the previous one ends - a second service is 17:30, not 05:30."""
     t=t.strip()
-    if re.search(r'open\s*24\s*hours',t,re.I): return [['00:00','23:59']]
+    if re.search(r'open\s*24\s*hours',t,re.I): return [['00:00','24:00']]  # one form for a whole day, as the atlas writes it
     if re.match(r'^closed\b',t,re.I): return []
     # split on every comma: a trailing annotation (", Holiday hours") is its own segment
     # and is dropped by the range match below instead of swallowing the day's ranges
