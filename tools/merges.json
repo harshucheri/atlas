@@ -1,0 +1,111 @@
+{
+ "what": "Rows retired by a merge, with the full row so the merge can be undone.",
+ "generated": "2026-12-29",
+ "merges": [
+  {
+   "city": "gurgaon",
+   "retired_row_index": 14,
+   "retired_place_id": null,
+   "kept_row_index": 75,
+   "kept_name": "MadhavGarh Farms",
+   "kept_place_id": "a6642bc58917a272",
+   "why": "duplicate venue: same place as the survivor; carried no hours, photo or area",
+   "retired_row": {
+    "name": "Day Outing at Madhavgarh Farms..!!",
+    "city": "Gurgaon",
+    "country": "India",
+    "area": "Badshapur",
+    "kind": "activity",
+    "category": "Day outing",
+    "rating": 4.4,
+    "review_count": 12487,
+    "veg": "",
+    "price_note": "₹599",
+    "link": "https://www.google.com/maps/search/?api=1&query=Day+Outing+at+Madhavgarh+Farms..%21%21+Near+Badshapur+Gurgaon",
+    "source": "google_maps",
+    "last_checked": "2026-12-25",
+    "veg_flag": "",
+    "veg_level": "",
+    "description": "Farm day outing near Badshapur with village games, rides and food, ₹599.",
+    "state": "Haryana",
+    "area_clean": "Badshapur",
+    "note": "Hours not printed: the page publishes no weekday schedule.",
+    "source_detail": "Gurgaon: things to do"
+   }
+  },
+  {
+   "city": "gurgaon",
+   "retired_row_index": 33,
+   "retired_place_id": null,
+   "kept_row_index": 19,
+   "kept_name": "The Hidden Hour Gurugram (MGF Metropolis Mall)",
+   "kept_place_id": "844ac38cf264299a",
+   "why": "duplicate venue: same place as the survivor; both rows carried the identical week",
+   "retired_row": {
+    "name": "The Hidden Hour | MGF Metropolis Gurugram",
+    "city": "Gurgaon",
+    "country": "India",
+    "area": "",
+    "kind": "activity",
+    "category": "Adventure",
+    "rating": 4.7,
+    "review_count": 4099,
+    "veg": "",
+    "price_note": "₹500",
+    "hours": "",
+    "link": "https://www.google.com/maps/search/?api=1&query=The+Hidden+Hour+%7C+MGF+Metropolis+Gurugram+Sector+28+Gurgaon",
+    "source": "google_maps",
+    "last_checked": "2026-12-25",
+    "veg_flag": "",
+    "veg_level": "",
+    "description": "Escape rooms at MGF Metropolis, Sector 28, ₹500.",
+    "state": "Haryana",
+    "hours_week": {
+     "sun": [
+      [
+       "10:30",
+       "21:30"
+      ]
+     ],
+     "mon": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "tue": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "wed": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "thu": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "fri": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "sat": [
+      [
+       "10:30",
+       "21:30"
+      ]
+     ]
+    },
+    "source_detail": "Gurgaon: things to do"
+   }
+  }
+ ]
+}
