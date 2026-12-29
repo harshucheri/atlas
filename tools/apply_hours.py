@@ -35,7 +35,8 @@ def detect(raw,d):
 def body_of(doc):
     return '['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in doc)+']'
 def norm(hw): return {k:[list(x) for x in v] for k,v in (hw or {}).items()}
-KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','unknown_days','why','source','source_url','source_quote','kind'}
+KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','hours_source',
+            'unknown_days','why','source','source_url','source_quote','kind'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -69,6 +70,10 @@ for pr in d['rows']:
         r['google_hours_week']=old
     r['hours_week']=new
     if pr.get('source'): r['hours_source']=pr['source']
+    # A patch may name the source field directly. Frankfurt and Granada, 30 Dec,
+    # rebuilt with a source on every row and used this key; the applier would have
+    # refused the patch outright, which is the right failure but not the right end.
+    if pr.get('hours_source'): r['hours_source']=pr['hours_source']
     if pr.get('source_url'):
         note=f"{pr['source_url']}: {pr.get('source_quote','')}".strip()
         if pr.get('why'): note+=f" ({pr['why']})"
