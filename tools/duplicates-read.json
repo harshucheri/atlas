@@ -1,0 +1,129 @@
+{
+ "note": "Verdicts for the 24 duplicate pairs that needed a read (2026-12-29). Two evidence routes: a coordinate read on google maps, or the retired row's own page naming the same venue (booking.com hotel page, district.in branch page). Pairs are recorded by name, not by row index, because indices move as rows retire.",
+ "merged": [
+  [
+   "indore",
+   "Little Monk",
+   "same coordinates (0 m)"
+  ],
+  [
+   "indore",
+   "The Village By Maa Ki Rasoi",
+   "same coordinates (0 m)"
+  ],
+  [
+   "indore",
+   "Berlin - Haus de Gourmet",
+   "same coordinates (0 m)"
+  ],
+  [
+   "bhopal",
+   "Mantar Restaurant",
+   "same coordinates (0 m)"
+  ],
+  [
+   "canillo",
+   "HOTEL ROC MELER",
+   "retired row is the booking.com page hotel-roc-meler; kept row has the place_id; kept row renamed Hotel Roc Meler"
+  ],
+  [
+   "diani-beach",
+   "Jacaranda Indian Ocean Beach Resort",
+   "booking.com page jacaranda-indian-ocean-beach-resort"
+  ],
+  [
+   "lecce",
+   "Palazzo San Lazzaro - Jacuzzi Rooms & Suites | Lecce Selection",
+   "booking.com page palazzo-san-lazzaro-lecce1"
+  ],
+  [
+   "lviv",
+   "Masoch. Hotel & Cafe",
+   "booking.com page masoch-amp-cafe"
+  ],
+  [
+   "rovinj",
+   "Grand Park Hotel Rovinj by Maistra Collection",
+   "booking.com page grand-park-rovinj"
+  ],
+  [
+   "sigulda",
+   "Hotel Sigulda",
+   "booking.com page sigulda"
+  ],
+  [
+   "vik",
+   "Hótel Kría",
+   "booking.com page kria"
+  ],
+  [
+   "hyderabad",
+   "Shri Jagannath Temple",
+   "both rows Banjara Hills; kept row has the place_id"
+  ],
+  [
+   "bengaluru",
+   "Snow City Bengaluru",
+   "retired row is the district.in ticket page for the same venue in J.C.Nagar"
+  ]
+ ],
+ "branches_not_merged": [
+  [
+   "surat",
+   "Spice Petals",
+   "district branch pages vesu and pal-gam"
+  ],
+  [
+   "surat",
+   "GAG Coffee Co.",
+   "district branch pages vesu and anand-park"
+  ],
+  [
+   "surat",
+   "The Bungalow Cafe",
+   "district branch pages adajan-gam and vesu"
+  ],
+  [
+   "visakhapatnam",
+   "Zeeshan Restaurant - Apna Hyderabadi Food",
+   "district branch pages Jagadamba Junction and Gajuwaka"
+  ],
+  [
+   "visakhapatnam",
+   "Varun's Eat",
+   "district branch pages maharani-peta and rushikonda"
+  ],
+  [
+   "bhopal",
+   "Naveen's Bapu Ki Kutia",
+   "district branch pages gulmohar and maharana"
+  ],
+  [
+   "bhopal",
+   "Manohar Dairy And Restaurant",
+   "district branch pages mah and pee"
+  ],
+  [
+   "indore",
+   "Bhopal Bake House And Cafe",
+   "district branch pages manik-bagh-road and 2-old-palasia"
+  ],
+  [
+   "delhi",
+   "Cafe Delhi Heights",
+   "district branch pages janakpuri-new-delhi and sector-104-noida; the noida branch is filed under delhi"
+  ]
+ ],
+ "left_open": [
+  [
+   "jericoacoara",
+   "BECO DO MAR JERI",
+   "the booking.com page is ronco-do-mar-jeri, a different name from Beco do Mar; not merged on a slug that disagrees"
+  ],
+  [
+   "indore",
+   "The HighGarden Cafe",
+   "kept row is Ravindra Nagar, the other row's district page is old-palasia; the place_id 3d68f1d6937299b5 did not resolve to coordinates, so no distance could be read"
+  ]
+ ]
+}
