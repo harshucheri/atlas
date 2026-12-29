@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 11,
+ "count": 12,
  "pairs": [
   {
    "city": "hyderabad",
@@ -218,6 +218,26 @@
    "how": "two rows naming Ramoji Film City; the second is titled Fundustan, so it may be a park and a show inside it rather than the same venue twice",
    "established_on": "2026-12-29",
    "status": "recorded, not merged - needs a decision on whether these are one place or two"
+  },
+  {
+   "city": "ghaziabad",
+   "rows": [
+    {
+     "row": 9,
+     "name": "Drizzling Land",
+     "link": "https://www.google.com/maps/search/?api=1&query=Drizzling+Land&query_place_id=ChIJwQcqDVjxDDkRE1P2nBQDC4I",
+     "kind": "activity"
+    },
+    {
+     "row": 46,
+     "name": "Drizzling Land",
+     "link": "https://www.google.com/maps/place/Drizzling+Land/data=!4m7!3m6!1s0x390cf1580d2a07c1:0x820b03149cf65313!8m2!3d28.7261111!4d77.4697222!16s%2Fg%2F1hm3rbdty!19sChIJwQcqDVjxDDkRE1P2nBQDC4I?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+     "kind": "sight"
+    }
+   ],
+   "how": "one row carries a Maps search link and one a place link for the same park (flagged by the photo lane, Ghaziabad batch)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
   }
  ]
 }

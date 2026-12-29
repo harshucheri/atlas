@@ -2959,26 +2959,8 @@
    "min_lon": 78.14423,
    "points": 15,
    "weak": false
-  },
-  "barcelona": {
-   "max_lat": 41.52355,
-   "max_lon": 2.3386,
-   "min_lat": 41.25405,
-   "min_lon": 1.9794,
-   "points": 0,
-   "weak": true,
-   "basis": "city centroid from data/geo.json, 15 km pad - no row coordinates exist in the city file, so this is a centroid box and not a point-derived one"
-  },
-  "thane": {
-   "max_lat": 19.33175,
-   "max_lon": 73.10618,
-   "min_lat": 19.06225,
-   "min_lon": 72.82082,
-   "points": 0,
-   "weak": true,
-   "basis": "city centroid from data/geo.json, 15 km pad - no row coordinates exist in the city file, so this is a centroid box and not a point-derived one"
   }
  },
  "generated": "2026-12-29",
- "what": "Derived city bounding boxes for the link-repair coordinate guard. Built from the coordinates already in each city's rows; pad 5 km, or 15 km where a city has fewer than 8 such rows (weak). Barcelona and thane were added on 29 Dec from the city centroid in data/geo.json with the 15 km pad, because neither city file carries a single row coordinate; their points count is 0 and their basis field says so."
+ "what": "Derived city bounding boxes for the link-repair coordinate guard. Built from the coordinates already in each city's rows; pad 5 km, or 15 km where a city has fewer than 8 such rows (weak). Barcelona and thane have no box: a guessed centroid box was added on 29 Dec and removed the same evening on Main's ruling, because a box that admits a neighbouring city's venue is worse than a city that refuses."
 }
