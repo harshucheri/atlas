@@ -1261,13 +1261,15 @@ function writeMenuVeg(on) {
 function dishVeg(m) {
   const v = String((m && m.veg) || '').trim().toLowerCase();
   const src = String((m && m.veg_source) || '').trim().toLowerCase();
-  /* A mark is a fact only when the restaurant said it: a square printed beside
-     the dish, or the menu's own section heading over the block. A mark inferred
-     from the dish name is not shown at all and counts as unknown, because a
-     green square read out of the word "paneer" is not the same claim as one the
-     kitchen printed, and the person reading it is the one who cannot afford the
-     difference. His ruling, 29 Dec. */
-  if (src !== 'printed' && src !== 'section') return '';
+  /* A mark is a fact when the restaurant said it - a square printed beside the
+     dish, or the menu's own section heading over the block - and a reading when
+     we made it from the name or the heading. Both are shown, because a menu a
+     vegetarian cannot use is the failure the marks exist to prevent; but the
+     reading is drawn lighter and the line above the dishes says it is ours, so
+     nobody mistakes our inference for the kitchen's claim. His ruling, 29 Dec,
+     revised the same day: the inference was hidden, and hiding it left a page of
+     question marks. */
+  if (src !== 'printed' && src !== 'section' && src !== 'inferred' && src !== 'guessed') return '';
   if (!v) return '';
   if (/egg/.test(v)) return 'egg';
   if (/non|no[n-]?veg|chicken|mutton|fish|prawn|meat/.test(v)) return 'non';
@@ -4898,7 +4900,16 @@ function menuBlock(row) {
         const veg = dishVeg(m);
         list.append(h('div', { class: 'menuitem' },
           h('span', { class: 'menudish' },
-            veg ? h('span', { class: 'vegmark ' + veg + (String(m.veg_source || '').toLowerCase() === 'guessed' ? ' guessed' : ''), 'aria-label': (veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian') + (String(m.veg_source || '').toLowerCase() === 'guessed' ? ', read from the dish name' : '') }) : null,
+            veg ? (() => {
+              const src = String(m.veg_source || '').toLowerCase();
+              const ours = src === 'inferred' || src === 'guessed';
+              return h('span', {
+                class: 'vegmark ' + veg + (ours ? ' inferred' : ''),
+                style: ours ? 'opacity:.55' : null,
+                'aria-label': (veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian')
+                  + (ours ? ', our reading from the name or heading, not a printed mark' : '')
+              });
+            })() : null,
             dishName(m), note ? h('span', { class: 'menunote' }, ' ' + note) : null),
           h('span', { class: 'menudots' }),
           h('span', { class: 'menuprice' }, anyPrice ? dishPrice(m.price) : '')));
@@ -4962,6 +4973,11 @@ function menuBlock(row) {
       }
       if (raw.some(m => String((m && m.veg_source) || '').toLowerCase() === 'section')) {
         box.append(h('p', { class: 'menu-sub' }, "Veg marks here follow the menu's own section headings."));
+      }
+      /* The lighter marks are our reading, and the line says so once, above the
+         dishes, rather than every dot pretending to be a printed square. */
+      if (raw.some(m => ['inferred', 'guessed'].includes(String((m && m.veg_source) || '').toLowerCase()))) {
+        box.append(h('p', { class: 'menu-sub' }, 'The lighter marks are our reading of the dish name or the block heading, not a printed mark.'));
       }
     if (cur !== priceCur && anyPrice) {
       box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));
