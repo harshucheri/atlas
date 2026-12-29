@@ -107,3 +107,10 @@ is right and the name is corrected. That is a different repair from a wrong link
 Four rows carry `place_id:NONE` (three in Mbabane, one in Maun). They are the same defect as an empty
 link and get repaired in the link-repair pass, not left as they are: every sweep that reads them
 treats them as duplicates of each other until they are fixed.
+
+## Commit log note (2026-12-29)
+
+Commit `bae938f00` is mislabelled: it says eight Chandigarh duplicates were merged, but it carried
+only the index rebuild. The merge script failed before touching the city file because its input JSON
+was in the wrong box. The real merge is `3f5e86b7c`. One merge, two commits, and the log reads as if
+there were two - corrected here rather than by rewriting a pushed message.
