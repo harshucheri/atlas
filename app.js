@@ -5022,8 +5022,13 @@ function menuBlock(row) {
       /* His marks, on the dishes of this one menu. Veg, veg with egg, non-veg
          and the dishes nobody has marked, each with its own count so the row
          says what is there before he taps it. */
+      /* Main, 29 Dec: count the file, not the render. A count taken from what
+         rendered changes when a filter changes and reads as a claim about the
+         menu that the menu never made - it is how "All 74" appeared above 84
+         rows. rawAll is the file's dish list; the list itself still renders the
+         gate's keep. */
       const counts = { all: 0, veg: 0, egg: 0, non: 0, unknown: 0 };
-      for (const m of raw) {
+      for (const m of rawAll) {
         const v = dishVeg(m);
         counts.all++;
         if (v === 'veg') { counts.veg++; counts.egg++; }
