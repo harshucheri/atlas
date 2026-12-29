@@ -320,6 +320,23 @@ def main():
         print('adding %d cities with rows and no entry: %s' % (
             len(added_cities), ', '.join(added_cities)))
 
+    # A thin city is the same promise one step further on: a file that holds a
+    # handful of rows which are not really its own reads as a place with a list
+    # when it is a spillover from the metro next door. Main's ruling, 29 Dec:
+    # if the app cannot show a thin city honestly, it comes out of the city list
+    # and stays reachable by search only. The file stays and its rows stay in the
+    # shards; only the list entry goes, and the build says which.
+    THIN = {
+        'mahbubnagar.json': 'three real rows after the move pass - Pillalamarri, '
+                            'KCR ECO Urban Park and Srinivasa Colony; the other 39 were Hyderabad',
+    }
+    thin = [e for e in index['index'] if e.get('file') in THIN]
+    if thin:
+        print('dropping %d thin cities from the list, keeping the file and its rows: %s' % (
+            len(thin), ', '.join('%s (%s)' % (e.get('city'), THIN[e.get('file')]) for e in thin)))
+        index['index'] = [e for e in index['index'] if e.get('file') not in THIN]
+        entries = {e['file']: e for e in index['index']}
+
     # A city with no rows is a promise the app cannot keep: it opens to an empty
     # page. Its file stays (the scan may fill it later, and it comes back then);
     # the entry leaves the list, and the build says which ones left.

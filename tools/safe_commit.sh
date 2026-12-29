@@ -18,6 +18,10 @@ while read -r f; do
   [ -n "$f" ] || continue
   changed_files=$((changed_files+1))
   case "$f" in
+    # 29 Dec: bash case lets * cross a slash, so data/cities/idx/*.json matched
+    # the city-file pattern and the row count died on a shard with no rows key.
+    # Shards are generated from the city files; they carry no rows to count.
+    data/cities/idx/*) ;;
     data/cities/*.json)
       n=$(python3 - "$f" <<'PY'
 import json, subprocess, sys
