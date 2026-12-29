@@ -163,22 +163,40 @@ mangled row for thirteen dishes. Those venues are reported, not half-written.
   "do not infer veg from paneer, soya or tofu":
 
   * a printed `veg` / `non-veg` / `n-veg` word in the name outranks everything
-  * a meat, fish or seafood word marks non-veg - chicken, mutton, lamb, murgh,
+  * a meat, fish or seafood word marks non-veg - chicken, murgh, mutton, lamb,
     gosht, keema, prawn, fish, seabass, crab, pork, beef, bacon, ham, anchovy,
     squid, calamari, duck, sausage, steak, mince
-  * an egg word marks egg, which is kept apart from both, because he eats eggs
-  * a veg word marks veg unless a meat word is present - paneer, dal, aloo,
-    gobi, mushroom, corn, spinach, palak, cheese, cream, tofu, soya, rajma,
-    chana, bhindi, baingan, kadhi
+  * an egg word, or an omelette, marks egg - kept apart from veg and non-veg,
+    because he eats eggs
+  * a strong veg word marks veg - paneer, dal, aloo, gobi, mushroom, spinach,
+    palak, tofu, soya, rajma, chana, bhindi, baingan, kadhi
+  * a weak one - cheese, cream, corn, curd, makhani - marks veg only when the
+    dish is not an ambiguous form
+  * the ambiguous forms are pasta, pizza, burger, sandwich, wrap, roll, soup,
+    salad, noodles, ramen, risotto, toast, omelette, maggi, quesadilla, taco,
+    sushi, dim sum, fried rice, manchurian. A dish that is one of those and
+    carries no meat word and no strong veg word is unknown, because the stock
+    and the cheese are the question. `Paneer Tikka Pizza` is veg; `Penne
+    Alfredo` is unknown
   * neither leaves it unknown, and unknown stays unknown
   * `eggplant`, `eggless`, `brinjal` and `aubergine` are not egg words, and
     `goat cheese` and `cottage cheese steak` are not meat
 
-  Measured against the 1,293 rows whose marks a menu printed: the rule marks
-  893 (69%) and is right on 869 of those (97.3%), counting an egg dish printed
-  non-veg as right. The errors that matter are 16 rows where a dish printed
-  non-veg carries only a veg word - mostly pasta and omelettes a venue prints
-  non-veg as a house rule - and 8 the other way.
+  Measured on the 1,293 stored rows whose marks a menu actually printed:
+
+  | rule | marked | right of those | non-veg dish marked veg |
+  |------|--------|----------------|--------------------------|
+  | meat / veg words | 893 (69%) | 869 (97.3%) | 16 (1.80% of marks) |
+  | + the ambiguous forms as written | 891 (69%) | 870 (97.6%) | 16 (1.80%) |
+  | + omelette as egg, weak veg word losing to an ambiguous form | 876 (68%) | 860 (98.2%) | 10 (1.14%) |
+
+  The ambiguous list on its own changed nothing, because every one of the 16
+  bad rows also carried a veg word and the veg word outranked the form. What
+  moved the number was making an omelette an egg dish and letting an ambiguous
+  form outrank a weak veg word. Nine of the ten that remain are desserts at one
+  Noida venue - cheesecakes, waffles, a tiramisu - printed non-veg, which reads
+  as the venue's own mark being wrong rather than the rule's; the tenth is a
+  mushroom pasta a venue prints non-veg as a house rule.
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
