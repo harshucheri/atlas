@@ -1915,11 +1915,10 @@
    "address_city": "dubai",
    "target_city_has_row": {
     "found": true,
-    "row": null,
-    "name": "Trampo Extreme | Dubai Mall",
-    "note": "the dubai file carries this venue; the sharjah patch resolved it because its box spans 61 km of longitude"
+    "row": 4,
+    "name": "Trampo Extreme | Dubai Mall"
    },
-   "note": "the sharjah patch resolved this row, but a Dubai Mall venue is in Dubai whichever emirate file is looking at it; held rather than applied, and told to the resolver to make the name rule outrank the box",
+   "note": "the row sits in the sharjah file and its own place page prints an address in dubai: Address: The Dubai Mall, Near Reel Cinema, Parking Level 10 - Dubai - United Arab Emirates",
    "km_from_city_centre": 28.4
   },
   {
@@ -1931,11 +1930,10 @@
    "address_city": "dubai",
    "target_city_has_row": {
     "found": true,
-    "row": null,
-    "name": "Kidzania Dubai",
-    "note": "the dubai file carries this venue; the sharjah patch resolved it because its box spans 61 km of longitude"
+    "row": 11,
+    "name": "Kidzania Dubai"
    },
-   "note": "the sharjah patch resolved this row, but a Dubai Mall venue is in Dubai whichever emirate file is looking at it; held rather than applied, and told to the resolver to make the name rule outrank the box",
+   "note": "the row sits in the sharjah file and its own place page prints an address in dubai: Address: Kidzania®، The Dubai Mall - Financial Ctr St - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates",
    "km_from_city_centre": 28.6
   },
   {
@@ -1947,11 +1945,10 @@
    "address_city": "dubai",
    "target_city_has_row": {
     "found": true,
-    "row": null,
-    "name": "Dubai Ice Rink",
-    "note": "the dubai file carries this venue; the sharjah patch resolved it because its box spans 61 km of longitude"
+    "row": 14,
+    "name": "Dubai Ice Rink"
    },
-   "note": "the sharjah patch resolved this row, but a Dubai Mall venue is in Dubai whichever emirate file is looking at it; held rather than applied, and told to the resolver to make the name rule outrank the box",
+   "note": "the row sits in the sharjah file and its own place page prints an address in dubai: Address: Dubai Mall - Unit GF - 207 - Financial Ctr St - next to Ice Rink - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates",
    "km_from_city_centre": 28.5
   },
   {
@@ -1964,6 +1961,398 @@
     "found": false
    },
    "note": "outside the nalgonda box and its own name names Hyderabad, so it misfiles to Hyderabad rather than being left unresolved"
+  },
+  {
+   "city": "dewas",
+   "row": 0,
+   "name": "Snow City | Indore",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 0,
+    "name": "SNOW CITY"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: Mumbai - Agra National Highway Bicholi mardana Snow city, bypass road, beside Binjaliya resort, Bicholi Mardana, Indore, Madhya Pradesh 452016, India"
+  },
+  {
+   "city": "dewas",
+   "row": 1,
+   "name": "Safari Adventure Park | Indore",
+   "kind": "activity",
+   "category": "Adventure sports center",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 2,
+    "name": "Safari Adventure Park | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: Lasudia Parmar, MSJ Estate, 9, Dakachya, Indore, Madhya Pradesh 453771, India"
+  },
+  {
+   "city": "dewas",
+   "row": 3,
+   "name": "Clicktra | Gamezone | Indore",
+   "kind": "activity",
+   "category": "Amusement center",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 4,
+    "name": "Clicktra | Gamezone | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: G47/48, Ground Floor, Phoenix Pride of India MR 10 Rd, Junction, Indore, Madhya Pradesh 452016, India"
+  },
+  {
+   "city": "dewas",
+   "row": 4,
+   "name": "Republic Of Karting | Indore",
+   "kind": "activity",
+   "category": "Go-karting venue",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 5,
+    "name": "Republic Of Karting | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: Roof Top, Phoenix Pride of India, MR 10 Rd, Junction, Indore, Madhya Pradesh 452016, India"
+  },
+  {
+   "city": "dewas",
+   "row": 5,
+   "name": "Timezone | Phoenix Citadel Mall - Indore",
+   "kind": "activity",
+   "category": "Amusement center",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 6,
+    "name": "Timezone | Phoenix Citadel Mall - Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: MR 10 Rd, Junction, Indore, Madhya Pradesh 452016, India"
+  },
+  {
+   "city": "dewas",
+   "row": 6,
+   "name": "Outdoor Play Arena | Indore",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 7,
+    "name": "Outdoor Play Arena | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: next to shishukunj school & empire metro, Jhalariya, Madhya Pradesh 452016, India"
+  },
+  {
+   "city": "dewas",
+   "row": 7,
+   "name": "Zingdom | The Kingdom Of Play | Indore",
+   "kind": "activity",
+   "category": "Indoor playground",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 8,
+    "name": "Zingdom | The Kingdom Of Play | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: 88, Main Road, in front of Shimla Park, Deep Palace Colony, Tulsi Nagar, Nipania, Indore, Madhya Pradesh 452010, India"
+  },
+  {
+   "city": "dewas",
+   "row": 8,
+   "name": "BattleVerse | The Ultimate PaintBall Experience | Indore",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 9,
+    "name": "BattleVerse | The Ultimate PaintBall Experience | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: Flying Rabbit Rd, TT Nagar, Pipliya Kumar, Indore, Madhya Pradesh 452010, India"
+  },
+  {
+   "city": "dewas",
+   "row": 9,
+   "name": "Flying Rabbit Trampoline & Adventure Park | Indore",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 10,
+    "name": "Flying Rabbit Trampoline & Adventure Park | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: 5/21, 5/22, near bharat pp, TT Nagar, Pipliya Kumar, Indore, Madhya Pradesh 452010, India"
+  },
+  {
+   "city": "dewas",
+   "row": 10,
+   "name": "X-Fun Games Zone | Indore",
+   "kind": "activity",
+   "category": "Bowling alley",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 11,
+    "name": "X-Fun Games Zone | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: 3rd Floor, C-21 Mall, AB Rd, P.U-4, Scheme 54 PU4, Indore, Madhya Pradesh 452010, India"
+  },
+  {
+   "city": "dewas",
+   "row": 11,
+   "name": "Snow Kingdom | Indore",
+   "kind": "activity",
+   "category": "Theme park",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 12,
+    "name": "Snow Kingdom | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: 3rd Floor, Nexus, Indore Central Mall, RNT Marg, opp. Ravindra Natya Grah, Flim Colony, South Tukoganj, Indore, Madhya Pradesh 452001, India"
+  },
+  {
+   "city": "dewas",
+   "row": 13,
+   "name": "Wiggly World Kids Play | Indore",
+   "kind": "activity",
+   "category": "Indoor playground",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 14,
+    "name": "Wiggly World Kids Play | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: 2334, Sudama Nagar Main Rd, beside Yashlok Hospital, Sector E, Sudama Nagar, Indore, Madhya Pradesh 452009, India"
+  },
+  {
+   "city": "dewas",
+   "row": 14,
+   "name": "Aqua Imagicaa | Indore",
+   "kind": "activity",
+   "category": "Water park",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 15,
+    "name": "Aqua Imagicaa | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: Plot no- 619-623, Near Lemon city - Village - Paliya Haidar, Tehsil, Indore, Madhya Pradesh 453111, India"
+  },
+  {
+   "city": "dewas",
+   "row": 15,
+   "name": "Jumping Jiggles Kids Play | Indore",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "indore",
+   "target_city_has_row": {
+    "found": true,
+    "row": 16,
+    "name": "Jumping Jiggles Kids Play | Indore"
+   },
+   "note": "the row sits in the dewas file and its own place page prints an address in indore: Address: Plot no. 174, near Kanak Hospital, Scheme Number 78, Vijay Nagar, Part II, Scheme 78, Vijay Nagar, Indore, Madhya Pradesh 452010, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 4,
+   "name": "Water Kingdom | Mumbai",
+   "kind": "activity",
+   "category": "Water park",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 14,
+    "name": "Water Kingdom | Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Global Pagoda Road, Essel world Amusement Park, Borivali West, Mumbai, Maharashtra 400091, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 11,
+   "name": "Play 'N' Learn - R City Mall Ghatkopar | Mumbai",
+   "kind": "activity",
+   "category": "Indoor playground",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 237,
+    "name": "Play 'N' Learn - R City Mall Ghatkopar | Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: UNIT NO. F, R CITY MALL, UNIT NO. F-18, A 1,2 & 3, FIRST FLOOR, R CITY MALL First Floor, 18, A 1, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 12,
+   "name": "Jus Jumpin | R City Mall | Mumbai",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 20,
+    "name": "Jus Jumpin | R City Mall | Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: 2nd Floor, R CITY MALL, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 13,
+   "name": "Snow Kingdom | Mumbai",
+   "kind": "activity",
+   "category": "Indoor snowcenter",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 21,
+    "name": "Snow Kingdom | Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: R City Mall, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 14,
+   "name": "KidZania | Mumbai",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 22,
+    "name": "KidZania | Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: 3rd Floor, North Wing, R City Mall, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 15,
+   "name": "KidZania Mumbai Open House",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 23,
+    "name": "KidZania Mumbai Open House"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: 3rd Floor, North Wing, R City Mall, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 17,
+   "name": "SHOTT | NESCO Mumbai",
+   "kind": "activity",
+   "category": "Bowling alley",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 25,
+    "name": "SHOTT | NESCO Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Gate 2, Western Express Hwy, NESCO, Goregaon East, Mumbai, Maharashtra 400063, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 19,
+   "name": "Monteria Village",
+   "kind": "activity",
+   "category": null,
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in None: Address: Kalote mokashi, Khalapur, Maharashtra 410202, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 23,
+   "name": "BOUNCE Inc | Mumbai",
+   "kind": "activity",
+   "category": "Amusement park",
+   "address_city": "mumbai",
+   "target_city_has_row": {
+    "found": true,
+    "row": 40,
+    "name": "BOUNCE Inc | Mumbai"
+   },
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: 4th, Mahaavir Ratan, Link Rd, Malad, Mindspace, Malad West, Mumbai, Maharashtra 400064, India"
+  },
+  {
+   "city": "hosur",
+   "row": 5,
+   "name": "KIDZTOPIAA",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the hosur file and its own place page prints an address in None: Address: After Shell Petrol Bunk, Sarjapur - Marathahalli Rd, near kodathi Gate, beside Renault Car Showroom, Sulikunte Colony, Karnataka 562125, India"
+  },
+  {
+   "city": "hosur",
+   "row": 13,
+   "name": "Raceway Gokarting",
+   "kind": "activity",
+   "category": "Go-karting venue",
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the hosur file and its own place page prints an address in None: Address: Survey No. 24, Kanakapura Main Rd, Pattreddy palya, Kaggalipura, Karnataka 560116, India"
+  },
+  {
+   "city": "hosur",
+   "row": 24,
+   "name": "Meco Kartopia",
+   "kind": "activity",
+   "category": "Go-karting venue",
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the hosur file and its own place page prints an address in None: Address: 49, 51, 53/1-2-3, Hennur Bagalur Road, Chaggalagatti Village, Bengaluru, Chagalahatti, Karnataka 562149, India"
+  },
+  {
+   "city": "lonavala",
+   "row": 0,
+   "name": "Flying Gokaarts",
+   "kind": "activity",
+   "category": "Go-karting venue",
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the lonavala file and its own place page prints an address in None: Address: theme park, Katraj Rd, near Flying panda, opposite abhinav college, Janaki Nagar, Raghav Nagar, Ambegaon Budruk, Pune, Maharashtra 411046, India"
+  },
+  {
+   "city": "sonipat",
+   "row": 11,
+   "name": "Tingaland - A Planet of Adventure",
+   "kind": "activity",
+   "category": "Indoor playground",
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the sonipat file and its own place page prints an address in None: Address: 1st Floor, Sports Building, above Gymnasium, Punjabi Bagh, Club, New Delhi, Delhi, 110026, India"
+  },
+  {
+   "city": "sonipat",
+   "row": 19,
+   "name": "Blaaze | Tagore Garden",
+   "kind": "activity",
+   "category": "Amusement center",
+   "address_city": null,
+   "target_city_has_row": {
+    "found": false
+   },
+   "note": "the row sits in the sonipat file and its own place page prints an address in None: Address: Shop no. 6/3rd F, Pacific Mall Community Center, Najafgarh Rd, Block 6, Tilak Nagar, New Delhi, Delhi, 110018, India"
   }
  ]
 }

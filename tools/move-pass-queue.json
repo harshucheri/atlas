@@ -6,57 +6,75 @@
   "source_files": {
    "mahbubnagar": {
     "misfiled": 28,
-    "target_row_present": 18
+    "target_row_present": 18,
+    "done": 27
    },
    "nalgonda": {
     "misfiled": 19,
-    "target_row_present": 16
+    "target_row_present": 16,
+    "done": 0
    },
    "vijayapura": {
     "misfiled": 13,
-    "target_row_present": 11
+    "target_row_present": 11,
+    "done": 0
    },
    "rohtak": {
     "misfiled": 13,
-    "target_row_present": 7
+    "target_row_present": 7,
+    "done": 0
    },
    "hosur": {
-    "misfiled": 11,
-    "target_row_present": 8
+    "misfiled": 14,
+    "target_row_present": 8,
+    "done": 0
    },
    "bhiwadi": {
     "misfiled": 12,
-    "target_row_present": 8
+    "target_row_present": 8,
+    "done": 0
    },
    "tumakuru": {
     "misfiled": 9,
-    "target_row_present": 9
+    "target_row_present": 9,
+    "done": 0
    },
    "lonavala": {
-    "misfiled": 8,
-    "target_row_present": 6
+    "misfiled": 9,
+    "target_row_present": 6,
+    "done": 0
    },
    "sonipat": {
-    "misfiled": 8,
-    "target_row_present": 3
+    "misfiled": 10,
+    "target_row_present": 3,
+    "done": 0
    },
    "bhiwandi": {
-    "misfiled": 6,
-    "target_row_present": 5
+    "misfiled": 15,
+    "target_row_present": 13,
+    "done": 0
    },
    "ajman": {
     "misfiled": 3,
-    "target_row_present": 3
+    "target_row_present": 3,
+    "done": 0
    },
    "sharjah": {
     "misfiled": 3,
-    "target_row_present": 3
+    "target_row_present": 3,
+    "done": 0
+   },
+   "dewas": {
+    "misfiled": 14,
+    "target_row_present": 14,
+    "done": 0
    }
   },
-  "misfiled_rows": 133,
-  "target_row_present_deletes": 97,
-  "moves": 36,
-  "note": "counts read from tools/misfiled-area-rows.json at this commit; Ajman added 3, Sharjah 3 (held, not applied) and Nalgonda gained Wonderla"
+  "misfiled_rows": 162,
+  "target_row_present_deletes": 119,
+  "moves": 43,
+  "still_open_after_mahbubnagar": 135,
+  "note": "counts read from tools/misfiled-area-rows.json at this commit; Mahbubnagar has been run (29 rows out) and its entries carry action moved or deleted"
  },
  "do_not_run_tonight": "Main, 29 Dec: the pass touches two city files per row. It runs with tools/photo_refs_gate.py and tools/safe_commit.sh in front of it, in daylight.",
  "method": {
