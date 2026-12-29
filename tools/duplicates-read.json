@@ -125,5 +125,52 @@
    "The HighGarden Cafe",
    "kept row is Ravindra Nagar, the other row's district page is old-palasia; the place_id 3d68f1d6937299b5 did not resolve to coordinates, so no distance could be read"
   ]
- ]
+ ],
+ "tier3_near_name": {
+  "note": "All seven near-name pairs inside 269 m carry two different real place_ids, so the merge guard refuses every one of them. No coordinate read and no merge.",
+  "pairs": [
+   [
+    "agrigento",
+    "Valle dei Templi Biglietteria",
+    "Valle dei Templi",
+    "8 m; the ticket office and the archaeological park are two places"
+   ],
+   [
+    "bardhaman",
+    "Bardhaman Science Centre Garden",
+    "Bardhaman Science Centre",
+    "83 m; the garden and the centre are two places"
+   ],
+   [
+    "cortina-d-ampezzo",
+    "Croda da Lago",
+    "Croda da Lago / Palmieri",
+    "269 m; two ids"
+   ],
+   [
+    "milan",
+    "Teatro alla Scala Museum",
+    "Teatro alla Scala",
+    "20 m; the museum and the theatre are two places, and only the museum carries hours"
+   ],
+   [
+    "rome",
+    "Osteria da Fortunata - Cancelleria",
+    "Osteria da Fortunata",
+    "37 m; two ids, chain branches"
+   ],
+   [
+    "rome",
+    "Osteria da Fortunata - Navona",
+    "Osteria da Fortunata",
+    "254 m; two ids, chain branches"
+   ],
+   [
+    "varanasi",
+    "Shri Kashi Vishwanath Jyotirlinga Mandir, (Varanasi)",
+    "Shri kashi Vishwanath Jyotirlinga, (Varanasi)",
+    "199 m; two ids"
+   ]
+  ]
+ }
 }
