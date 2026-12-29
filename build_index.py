@@ -199,8 +199,12 @@ def main():
             e['areas'] = len({a for a in (area_of(r) for r in rows or []) if a and plausible(a)})
             # photo is the number of rows carrying a frame: a pushed photo_file or
             # a remote imgs[0]. It used to be an ingest leftover that never moved.
+            # A frame can arrive three ways: the pushed photo_file, imgs, or
+            # the older photo/photos pair that Washington DC still carries. A
+            # photo_file-only check reads a whole city as unframed.
             e['photo'] = sum(1 for r in rows or []
-                             if (r.get('photo_file') or '') != '' or (r.get('imgs') or []))
+                             if (r.get('photo_file') or '') != '' or (r.get('imgs') or [])
+                             or (r.get('photo') or '') != '' or (r.get('photos') or []))
             # hours is the number of rows carrying a week table, which is what the
             # city card and the hours census count. It was being carried over from
             # an older file and never recomputed, so Riga read 0 with 123 tables in
