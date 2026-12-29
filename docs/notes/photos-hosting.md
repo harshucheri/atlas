@@ -88,3 +88,18 @@ The only parts that are not ours:
 - confirm the bucket's public base URL once it exists.
 
 Everything else - upload, base-URL change, verification, the cooling-off period - is agent work.
+
+## Frame size: a 1000 px long edge, never upscaled (2026-12-29)
+
+The standard for a new frame is a 1000 px LONG EDGE, not a 1000 px width. A portrait
+at 750x1000 is correct. Forcing it to 1000 wide would upscale it or crop the place out
+of the picture, and both are worse than the frame we already have.
+
+A frame whose source is smaller than 1000 on its long edge is REPORTED, never enlarged:
+upscaling invents pixels and turns a small photograph into a bad one, which is a worse
+lie than a smaller frame.
+
+So the verification line for a batch reads "built to a 1000 px long edge, none
+upscaled", and the check is tools/frame_size_check.py <city>, which reports anything
+under 1000 on the long edge and exits non-zero. Older frames from the base ingest
+(before the re-encode work) can be smaller; they are reported, not rewritten.
