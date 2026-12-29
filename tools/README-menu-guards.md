@@ -141,3 +141,25 @@ returns the same 650 by 720 at a larger file size and the same nine rows. For a
 small-page venue there is no mechanical read at any setting, because the pixels
 are not there, and every menu from one of those was read by eye. A low row count
 is a fact about the corpus, not a small menu, and it is not a bug to fix.
+The signature finds all three. The page read is the only thing that says which.
+
+## A fourth cause: the veg icon run read as a number
+
+Olive Garden, Delhi, page 8. The stored row reads Calamari 3000; the page prints
+Calamari 995 full / 695 half. The same page's OCR reads "Bruschetta SOO" and
+"Fritto Misto 3O@", so what produced 3000 was not the price at all: it was the
+coloured veg and non-veg icon block printed after each dish name, read as digits,
+with the real price further right and lost.
+
+This is the same family as the rupee sign read as a leading digit - a symbol
+becoming a number - but it is not the same fix. The rupee case needs a digit rule
+on a glyph in front of the price; this one needs the icon block masked before OCR,
+because the icon sits between the name and the price and the price is what gets
+dropped.
+
+Four causes, four fixes:
+
+1. rupee sign read as a leading digit    digit rule at the price
+2. a genuine four-digit price            nothing, it is right
+3. a second price column fused with INR  pick the rupee column
+4. an icon run read as the price         mask the icon block before OCR
