@@ -365,6 +365,22 @@ refuses to write an item without a `page_url` or `page_id`, why
 and why the 42 files whose page no longer serves a deck sit at 0 in
 `tools/menu/reread-queue.json` rather than live with a menu nobody can re-read.
 
+- A patch keys on a stable identifier - the venue's link, or its name resolved
+  against the city file at build time - and never on a row index. Row indices
+  move every time a venue is inserted, dropped or moved between files, and a
+  patch that addresses rows by position lands on whatever venue now holds that
+  position. The 27-29 Dec veg and egg passes are the worked example: their 169
+  Delhi entries were keyed by index, and two days later not one of those
+  indices held the same venue - the file's 271 was Anardana, while 271 in the
+  live file is Cafe De Flora. Applied, it would have written Anardana's menu
+  onto Cafe De Flora's row and done the same 168 more times. The same files
+  also said "every veg_source is guessed", which would have overwritten the
+  printed marks at every venue that prints a real symbol.
+- A patch that misdescribes itself is worse than a patch that is late. Those
+  files carried the note "dish set identical to live" and, by name, 315 of
+  their venues no longer matched the live dish set - the note was true when it
+  was written and the corpus moved underneath it. State what a patch was built
+  against, with the commit, so the next reader can tell staleness from a lie.
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
