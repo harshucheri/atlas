@@ -19,6 +19,19 @@ import json, os, re, subprocess, sys, time, glob, collections, unicodedata
 # to it must not reach a build without the fixed regression set passing, so the
 # build runs it first and stops on the first disagreement. The checker names the
 # row, the raw text, what it wanted and what it got, and exits non-zero.
+# The move pass deletes rows from two city files per row, and its transfer branch
+# has no instance in the corpus to be checked against - so its fixtures run here,
+# with the hours set, so the branch cannot rot silently.
+_MOVE_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'transfer_check.py')
+if os.path.exists(_MOVE_GATE):
+    _m = subprocess.run([sys.executable, _MOVE_GATE], capture_output=True, text=True)
+    sys.stderr.write(_m.stderr)
+    if _m.stdout.strip():
+        sys.stderr.write(_m.stdout)
+    if _m.returncode != 0:
+        sys.stderr.write('\nbuild stopped: the move-pass transfer check failed.\n')
+        sys.exit(1)
+
 _HOURS_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'hours_regression_check.py')
 if os.path.exists(_HOURS_GATE):
     _r = subprocess.run([sys.executable, _HOURS_GATE], capture_output=True, text=True)
