@@ -14933,7 +14933,7 @@
   "veg_dishes": 89,
   "nonveg_dishes": 28,
   "has_veg": true,
-  "menu_checked": "2026-12-26",
+  "menu_checked": "2026-12-29",
   "menu_currency": "INR",
   "menu_source": "Swiggy delivery menu (dish prices and veg flags from Swiggy)",
   "photo_file": "photos/hyderabad/manam-chocolate.webp",
@@ -14985,8 +14985,10 @@
   },
   "i": 15,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
-  "area_clean": "Banjara Hills"
+  "area_clean": "Banjara Hills",
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read"
  },
  {
   "name": "Angry Sardar",
@@ -23753,8 +23755,11 @@
   "photo_source": "Google Maps place gallery",
   "i": 26,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
-  "area_clean": "Banjara Hills"
+  "area_clean": "Banjara Hills",
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "Sarvi Restaurant",
@@ -29824,7 +29829,7 @@
   "veg_dishes": 63,
   "nonveg_dishes": 0,
   "has_veg": true,
-  "menu_checked": "2026-12-26",
+  "menu_checked": "2026-12-29",
   "menu_currency": "INR",
   "menu_source": "Swiggy delivery menu (dish prices and veg flags from Swiggy)",
   "photo_file": "photos/hyderabad/ohri-s-jiva.webp",
@@ -29904,8 +29909,10 @@
   },
   "i": 33,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
-  "area_clean": "Begumpet"
+  "area_clean": "Begumpet",
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read"
  },
  {
   "name": "Ohri's Eatmor",
@@ -37791,8 +37798,9 @@
   "photo_source": "Google Maps place gallery",
   "i": 41,
   "menu": [],
-  "no_menu_reason": "District page not reachable (no menu page found)",
-  "area_clean": "Falaknuma"
+  "no_menu_reason": "the only pointer is a google listing page, which cannot be the source of a menu deck, so the source is not recoverable from the record",
+  "area_clean": "Falaknuma",
+  "has_menu": 0
  },
  {
   "name": "Aaromale",
@@ -45929,7 +45937,7 @@
   "veg_dishes": 43,
   "nonveg_dishes": 31,
   "has_veg": true,
-  "menu_checked": "2026-12-26",
+  "menu_checked": "2026-12-29",
   "menu_currency": "INR",
   "menu_source": "Swiggy delivery menu (dish prices and veg flags from Swiggy)",
   "photo_file": "photos/hyderabad/asie.webp",
@@ -46009,8 +46017,10 @@
   },
   "i": 55,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
-  "area_clean": "Financial District"
+  "area_clean": "Financial District",
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read"
  },
  {
   "name": "Cravery Cafe",
@@ -47378,8 +47388,11 @@
   "photo_source": "Google Maps place gallery",
   "i": 59,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
-  "area_clean": "Financial District"
+  "area_clean": "Financial District",
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "California Burrito",

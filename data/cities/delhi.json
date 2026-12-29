@@ -23860,14 +23860,16 @@
     ]
    ]
   },
-  "has_menu": 0,
+  "has_menu": 1,
   "lat": 28.5968564,
   "lng": 77.1733641,
   "i": 10,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
   "area_clean": "ITC Maurya",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "Cafe De Flora",
@@ -25903,7 +25905,8 @@
   "photo_file": "photos/delhi/fig-at-malcha-malcha-marg.webp",
   "photo_source": "Google Maps place gallery",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/Fig+at+Malcha/@28.6024754,77.186413,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1d1cf3637b0b:0xe7fbd524429258a!8m2!3d28.6024754!4d77.186413!16s%2Fg%2F11rvbkz54y"
+  "image_source": "https://www.google.com/maps/place/Fig+at+Malcha/@28.6024754,77.186413,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1d1cf3637b0b:0xe7fbd524429258a!8m2!3d28.6024754!4d77.186413!16s%2Fg%2F11rvbkz54y",
+  "no_menu_reason": "the only pointer is a google listing page, which cannot be the source of a menu deck, so the source is not recoverable from the record"
  },
  {
   "name": "Haveli Dharampura (Lakhori)",
@@ -26123,14 +26126,16 @@
     ]
    ]
   },
-  "has_menu": 0,
+  "has_menu": 1,
   "lat": 28.6533043,
   "lng": 77.2323475,
   "i": 14,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
   "area_clean": "",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "Mount Fuji Japanese Pan Asian Restaurant & Bar",
@@ -63213,14 +63218,16 @@
     ]
    ]
   },
-  "has_menu": 0,
+  "has_menu": 1,
   "lat": 28.5697796,
   "lng": 77.0642068,
   "i": 44,
   "menu": [],
-  "no_menu_reason": "District page carries no menu images",
   "area_clean": "Dwarka",
-  "source_detail": "district venue page, read directly"
+  "source_detail": "district venue page, read directly",
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "Mayfair",
@@ -167973,7 +167980,9 @@
    ]
   },
   "serves": "d",
-  "has_menu": 0
+  "has_menu": 0,
+  "no_menu_reason": "file holds 3 items, re-read needed",
+  "menu_identity": "not read"
  },
  {
   "name": "Farmer's Basket",
@@ -168045,7 +168054,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "Olive Garden",
@@ -168117,7 +168130,11 @@
      "23:30"
     ]
    ]
-  }
+  },
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read",
+  "menu_checked": "2026-12-29"
  },
  {
   "name": "Bell Pepperz",
@@ -168139,7 +168156,7 @@
   "description": "Restaurant in Ashok Vihar Phase 2, ₹1,500 for two.",
   "state": "Delhi",
   "menu_source": "Swiggy delivery menu (dish prices and veg flags from Swiggy)",
-  "menu_checked": "2026-12-26",
+  "menu_checked": "2026-12-29",
   "menu_currency": "INR",
   "veg_dishes": 226,
   "nonveg_dishes": 0,
@@ -168191,7 +168208,9 @@
    ]
   },
   "serves": "ds",
-  "has_menu": 0
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read"
  },
  {
   "name": "Too Mikkii Tapas",
@@ -169411,7 +169430,7 @@
   "description": "Restaurant in Chanakyapuri, ₹5,000 for two.",
   "state": "Delhi",
   "menu_source": "Swiggy delivery menu (dish prices and veg flags from Swiggy)",
-  "menu_checked": "2026-12-26",
+  "menu_checked": "2026-12-29",
   "menu_currency": "INR",
   "veg_dishes": 50,
   "nonveg_dishes": 39,
@@ -169463,7 +169482,9 @@
    ]
   },
   "serves": "s",
-  "has_menu": 0
+  "has_menu": 1,
+  "menu_basis": "attributed from the row's listing link, no file-level source recorded",
+  "menu_identity": "not read"
  },
  {
   "name": "Shekaza",
