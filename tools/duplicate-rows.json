@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 4,
+ "count": 5,
  "pairs": [
   {
    "city": "hyderabad",
@@ -85,6 +85,25 @@
     }
    ],
    "how": "two SkyJumper branches (Metro World Mall and M3M Broadway) resolve to the same brand place page; the branch evidence is the gallery title each row returned, so this is a shared source rather than one venue twice",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "mumbai",
+   "kind": "same_venue",
+   "rows": [
+    {
+     "row": 14,
+     "name": "Water Kingdom | Mumbai",
+     "link": "https://www.google.com/maps/search/?api=1&query=Water+Kingdom+%7C+Mumbai+Borivali+West+Mumbai"
+    },
+    {
+     "row": 99,
+     "name": "Water Kingdom by EsselWorld",
+     "link": "https://www.google.com/maps/search/?api=1&query=Water+Kingdom+by+EsselWorld+Borivali+West+Mumbai"
+    }
+   ],
+   "how": "the same water park twice under two names, with the same week; flagged by the hours lane",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
   }
