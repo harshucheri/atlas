@@ -4888,6 +4888,17 @@ function menuGate(raw) {
   return { show: true, keep, bad, total };
 }
 
+/* How much of a menu was actually read off the page. The record lives on the
+   row as menu_verified {covered, total}; absent means nothing is claimed. */
+function menuCoverage(row) {
+  const v = row && row.menu_verified;
+  if (!v || typeof v !== 'object') return '';
+  const covered = Number(v.covered), total = Number(v.total);
+  if (!(covered >= 0) || !(total > 0)) return '';
+  if (covered >= total) return '';
+  return 'Dishes checked against the menu pages: ' + covered + ' of ' + total + '. The rest are listed as the menu was stored and have not been read yet.';
+}
+
 function menuBlock(row) {
   const rawAll = Array.isArray(row.menu) ? row.menu.filter(m => m && m.item) : [];
   const gate = menuGate(rawAll);
@@ -4899,7 +4910,12 @@ function menuBlock(row) {
   const box = h('div', { class: 'menu' },
     h('p', { class: 'menu-head' }, delivery ? 'Delivery menu' : 'Menu'),
     delivery ? h('p', { class: 'menu-sub' }, 'Prices as the delivery app lists them, not the price at the table.') : null,
-    pricesSuspect ? h('p', { class: 'menu-sub' }, 'Prices on this menu are being checked against the printed page and are not shown until they are.') : null);
+    pricesSuspect ? h('p', { class: 'menu-sub' }, 'Prices on this menu are being checked against the printed page and are not shown until they are.') : null,
+    /* A menu read in part is not a menu read. Seventeen dishes checked against a
+       page that holds a hundred and fifty-two is a real check on a fraction, and
+       a reader who is not told will take the whole list as verified. The line
+       says how much was read, in the same voice as the price note. */
+    menuCoverage(row) ? h('p', { class: 'menu-sub' }, menuCoverage(row)) : null);
 
   if (raw.length) {
     const cur = row.menu_currency || 'INR';
