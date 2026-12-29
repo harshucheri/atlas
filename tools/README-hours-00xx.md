@@ -24,3 +24,16 @@ A literal reading of the narrow rule also flags 6,004 windows that are single-wi
 ## City files and the `hours` key
 
 The week table lives under `hours_week`, and the app reads `hours_week` first and falls back to `hours` only when that is absent (app.v237.js `hoursWeek()`). Many city files also carry an `hours` key that is an empty string, so counting `hours` alone shows a city as having no hours when it has them: Noida 151 rows / 103 with `hours_week`, Gurgaon 197 / 121, Jaipur 289 / 118, Udaipur 75 / 34.
+
+## Wrong-venue resolutions
+
+A hours read can resolve to a different business with a similar name. Each of these was named empty instead of shipped, and they are kept here because the shape matters more than the count.
+
+- Hanging Garden, Mumbai -> Osaka Garden. Distinctive-word test.
+- Bhuleshwar Market, Mumbai -> BMC Market. Distinctive-word test.
+- Zaveri Bazaar, Mumbai -> Zaveri Bazaar Jewelers. Same name, different kind of place; caught by the extra-word test, not the distinctive-word one.
+- MUMBAI MARKET, Mumbai -> "Mumbai Market Indian Pakistani Grocery". A shop whose name contains every word of the row, so no name test can catch it; caught by reading the page title against the row's kind.
+- National Gallery of Modern Art, Mumbai -> National Gallery of Art East Building, Washington.
+- Sunset Point, Mumbai -> "360 CHICAGO", a Chicago observation deck, because the row's link is a text search rather than a place id.
+- Fashion Street, Mumbai -> Men's Wearhouse, United States.
+- Fort George, Mumbai -> Fort George Brewery. The distinctive word matched; only the extra word in the title gave it away.
