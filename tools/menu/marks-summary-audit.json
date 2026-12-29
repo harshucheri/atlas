@@ -588,5 +588,6 @@
     "unknown": 98
    }
   }
- ]
+ ],
+ "note": "Before the fix: these rows carried a marks summary that disagreed with their own items. The summary is now derived from the rows at build time by tools/menu_marks.py, and the build fails if a second derivation pass would change anything, so this file is the record of what was wrong rather than a worklist."
 }

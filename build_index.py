@@ -45,6 +45,19 @@ if os.path.exists(_KEYS_GATE):
 # A menu file with no page_url and no page_id cannot be attributed, and on 29 Dec
 # that was true of all 1,215 of them. The gate freezes that list and fails only on
 # a new file that adds to it.
+# The marks summary is derived from the rows, not stored beside them: a number
+# that is computed cannot disagree with what it counts. This runs the derivation,
+# then runs it again and fails if a second pass would change anything.
+_MARKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools', 'menu_marks.py')
+if os.path.exists(_MARKS):
+    _m1 = subprocess.run([sys.executable, _MARKS], capture_output=True, text=True)
+    sys.stderr.write(_m1.stdout)
+    _m2 = subprocess.run([sys.executable, _MARKS], capture_output=True, text=True)
+    if ' 0 corrected' not in _m2.stdout:
+        sys.stderr.write(_m2.stdout)
+        sys.stderr.write('\nbuild stopped: a marks summary still disagrees with its own rows.\n')
+        sys.exit(1)
+
 _SRC_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools', 'menu_sources_gate.py')
 if os.path.exists(_SRC_GATE):
     _s = subprocess.run([sys.executable, _SRC_GATE], capture_output=True, text=True)
