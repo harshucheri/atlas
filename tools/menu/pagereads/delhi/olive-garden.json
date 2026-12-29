@@ -1,0 +1,16 @@
+{
+ "venue": "Olive Garden",
+ "city": "delhi",
+ "layout": "single",
+ "evidence": "Page 8, APPETIZERS. Verified: Toasted Chicken Ravioli 695, Meatballs Parmigiana 825, Shrimp Fritto Misto 1095 full / 725 half, Sicilian Shrimp Scampi 925, Calamari 995 full / 695 half, Baked Italian Chicken Wings 545, Non-Vegetarian Sampler 825, Bruschetta 415. The page prints one price per line; the veg and non-veg icons sit after each name in colour.",
+ "images": [
+  "/tmp/menu/probe/olive-garden_p8.jpeg"
+ ],
+ "dishes_matched": 8,
+ "rows_in_menu": 0,
+ "rows_covered": 8,
+ "band_row_cause": "icon glyph - the stored 3000 is not a price. The page's own OCR reads 'Calamari 3000 Baked Italian Chicken Wings 3000' and 'Bruschetta SOO', 'Fritto Misto 3O@' on the same page: the coloured veg and non-veg icon runs are being read as digits, and the real price further right (695, 545, 415) is lost. Fourth shape in the family, and the first one where the icon run rather than the rupee sign supplies the digits.",
+ "note": "A fourth cause for the guards note: a symbol run read as a number. Different fix from the rupee sign - it needs the icon block masked before OCR, not a digit rule.",
+ "stability_check": "29 Dec, second route: the same page fetched with a quality and width parameter returns 2554x4504 where the plain URL returns 807x1424, and prints the same prices - Calamari 995 full / 695 half, Baked Italian Chicken Wings 545 - with the icon blocks where the parser read 3000. The cause is stable across routes. Image /tmp/menu/probe/olive_garden_p8_hi.jpeg",
+ "resolution_note": "Page sizes vary per page, not per venue: this page 807 plain and 2554 with ?q=95&w=1600; Cafe De Flora 1606 plain; Kofuku 490x746 to 902x1274; Nanking 650 and unchanged by any parameter. Resolution is partly recoverable and must be checked per page."
+}
