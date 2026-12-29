@@ -43,3 +43,5 @@ A hours read can resolve to a different business with a similar name. Each of th
 - Main Market, Mumbai -> a US supermarket chain. Caught by the kind test.
 
 The last three are the first catches made by the kind of business rather than the name, and two of them were also in the wrong country - a cheaper test than any name rule, and the one to run first.
+
+The country test is not only a catch, it is the fix. Mumbai's first batch after country pinning went in carried three American pages in eleven records; the next carried none in eleven.
