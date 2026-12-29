@@ -4,7 +4,11 @@
      this file to .github/workflows/pages.yml with a token that has the
      scope, then set the repository variable PAGES_VIA_ACTIONS to true and
      switch Settings, Pages, Source to GitHub Actions. Until both happen
-     the branch builder keeps publishing and this file does nothing. -->
+     the branch builder keeps publishing and this file does nothing.
+
+     One property is GitHub's, not ours, and is unproven until the first real
+     red run: that a failed deployment leaves the last good one live. Whoever
+     flips the switch should watch that run rather than assume it. -->
 
 # Publish the atlas through a build that can refuse.
 #
