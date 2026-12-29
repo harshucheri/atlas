@@ -1,0 +1,47 @@
+{
+ "generated": "2026-12-29",
+ "city": "amman",
+ "what": "What the Amman photo pass recorded beyond the patch: the two failure classes that are properties of the city, and the three name matches that were flagged and settled.",
+ "failure_classes": [
+  {
+   "class": "no-venue-frame",
+   "rows": 6,
+   "note": "activity rows that are travel and tour operators: galleries are desert camps, jeeps and people, with no office or venue frame anywhere. Read, and there is no frame to take."
+  },
+  {
+   "class": "dish-photography",
+   "rows": 5,
+   "note": "eat rows whose gallery is dishes only. Read, and there is no room frame."
+  }
+ ],
+ "flagged_name_matches": [
+  {
+   "venue": "Pleasure Travel and Tourism",
+   "title": "a desert glamping dome",
+   "outcome": "blanked anyway - the title names a camp, not the agency"
+  },
+  {
+   "venue": "KOW CO. BBQ",
+   "title": "KOW CO. exterior and entrance",
+   "outcome": "front frame kept"
+  },
+  {
+   "venue": "Pachi Abdali",
+   "title": "contributor caption \"Dining area\" reached by place id",
+   "outcome": "dining room kept"
+  }
+ ],
+ "held": [
+  {
+   "row": 132,
+   "name": "Wild Jordan House (formerly Wild Jordan Center)",
+   "why": "a potted tree against a wall with a lamp - nothing identifies the venue"
+  },
+  {
+   "row": 148,
+   "name": "Sufra Restaurant",
+   "why": "a dark canopy edge, a plant, paving"
+  }
+ ],
+ "index_note": "the lane named these rows 92 and 108; in data/cities/amman.json they are 132 and 148. Matched by name and link, not by index."
+}
