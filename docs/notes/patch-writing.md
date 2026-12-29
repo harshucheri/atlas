@@ -74,3 +74,4 @@ At 7246e64 that gave Mumbai 86 and Jaipur 55, which is what the resolver
 reported. The 82 and 54 were the same predicate run after 71 and 53 rows had been
 applied. Same test, later commit - and the only way to tell the difference is to
 say which commit the number belongs to.
+
