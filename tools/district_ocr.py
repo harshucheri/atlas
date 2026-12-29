@@ -294,7 +294,7 @@ def clean(name_words):
 # and short, and the rule below exists to catch fragments like "Y BAKED" or
 # "ee CHEESE". Adding a name here is a claim that a person read it off the page;
 # it does not weaken the rule for anything else.
-PRINTED_SHORT = {'COKE', 'NAAN', 'PAAN', 'NOI', 'B-52'}
+PRINTED_SHORT = {'COKE', 'NAAN', 'PAAN', 'NOI', 'B-52', 'SPICY CHICKEN 65', 'CHIVAS REGAL 12YRS', "DEWAR'S 12YEARS", 'GLENLIVET 18YRS'}
 
 
 def sane(name):

@@ -1,0 +1,5928 @@
+{
+ "city": "delhi",
+ "row": 299,
+ "venue": "Local, Connaught Place",
+ "replaced_on": "2026-12-29",
+ "reason": "full menu replacement: the stored rows are the worst OCR in the set, with retail and six-pint prices glued into bottle names",
+ "menu_source": "https://www.district.in/dining/ncr/local-connaught-place-new-delhi",
+ "new_rows": 305,
+ "retired_rows": 236,
+ "count_note": "the covering message said row 301 and 236 stored rows; row 301 is The Turkey Project, the venue row is 299, and it held 234 stored rows. Every one of the 234 appears in the retired set, which carries 2 more than the live file did.",
+ "retired_stored_rows": [
+  {
+   "index": 0,
+   "stored_item": "Ice Tea",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "category or heading word, not a dish name; the page prints the variants as separate rows"
+  },
+  {
+   "index": 1,
+   "stored_item": "Cold Coffee",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "category or heading word, not a dish name; the page prints the variants as separate rows"
+  },
+  {
+   "index": 2,
+   "stored_item": "Local Milk Shakes",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "category or heading word, not a dish name; the page prints the variants as separate rows"
+  },
+  {
+   "index": 3,
+   "stored_item": "Khatta Fresh MINT, Pudina Orange With Sweet & Sour",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 4,
+   "stored_item": "Masala Soda",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MASALA SODA"
+  },
+  {
+   "index": 5,
+   "stored_item": "Classic Aam Panna",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CLASSIC AAM PANNA"
+  },
+  {
+   "index": 6,
+   "stored_item": "Spicy Guava Mary",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SPICY GUAVA MARY"
+  },
+  {
+   "index": 7,
+   "stored_item": "Virgin Mojito",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": "VIRGIN MOJITO"
+  },
+  {
+   "index": 8,
+   "stored_item": "Fresh Lime Soda",
+   "stored_price": 255,
+   "stored_veg": "unknown",
+   "matched_handread_name": "FRESH LIME SODA"
+  },
+  {
+   "index": 9,
+   "stored_item": "Energy DRINK: Red Bull",
+   "stored_price": 325,
+   "stored_veg": "unknown",
+   "matched_handread_name": "REDBULL ENERGY DRINK"
+  },
+  {
+   "index": 10,
+   "stored_item": "Aerated Beverages",
+   "stored_price": 125,
+   "stored_veg": "unknown",
+   "matched_handread_name": "AERATED BEVERAGES"
+  },
+  {
+   "index": 11,
+   "stored_item": "Diet Coke",
+   "stored_price": 145,
+   "stored_veg": "unknown",
+   "matched_handread_name": "DIET COKE"
+  },
+  {
+   "index": 12,
+   "stored_item": "Tonic Water",
+   "stored_price": 125,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TONIC WATER"
+  },
+  {
+   "index": 13,
+   "stored_item": "Perrier",
+   "stored_price": 165,
+   "stored_veg": "unknown",
+   "matched_handread_name": "PERRIER"
+  },
+  {
+   "index": 14,
+   "stored_item": "Mineral Water",
+   "stored_price": 95,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MINERAL WATER"
+  },
+  {
+   "index": 15,
+   "stored_item": "Local Tea",
+   "stored_price": 95,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LOCAL TEA"
+  },
+  {
+   "index": 16,
+   "stored_item": "Local Coffee",
+   "stored_price": 125,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LOCAL COFFEE"
+  },
+  {
+   "index": 17,
+   "stored_item": "Green Tea (reEcommeNDED)",
+   "stored_price": 295,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GREEN TEA"
+  },
+  {
+   "index": 18,
+   "stored_item": "Redbull Energy Drink",
+   "stored_price": 325,
+   "stored_veg": "unknown",
+   "matched_handread_name": "REDBULL ENERGY DRINK"
+  },
+  {
+   "index": 19,
+   "stored_item": "Redbull Sugarfree",
+   "stored_price": 325,
+   "stored_veg": "unknown",
+   "matched_handread_name": "REDBULL SUGARFREE"
+  },
+  {
+   "index": 20,
+   "stored_item": "Redbull Tropical Edition",
+   "stored_price": 325,
+   "stored_veg": "unknown",
+   "matched_handread_name": "REDBULL TROPICAL EDITION"
+  },
+  {
+   "index": 21,
+   "stored_item": "Redbull Twist",
+   "stored_price": 325,
+   "stored_veg": "unknown",
+   "matched_handread_name": "REDBULL TWIST"
+  },
+  {
+   "index": 22,
+   "stored_item": "SPAGHETTI WITH PARWNS AND SPINACH",
+   "stored_price": 675,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 23,
+   "stored_item": "SPAGHETTI AGLIO E OLIO PEPPERONCINO",
+   "stored_price": 475,
+   "stored_veg": "veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 24,
+   "stored_item": "SUN DRIED TOMATO,EXTRA VIRGIN OLIVE OIL,GARLIC FRESH CHILLIES AND FRESH HERBS",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 25,
+   "stored_item": "TOSSED IN CREAMY WHITE SAUCE WITH SPRING VEGGIES AND PARMESAN CHEESE",
+   "stored_price": 65,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 26,
+   "stored_item": "PENNE PASTA TOSSED IN SPICY HOME MADE TOMATO SAUCE",
+   "stored_price": 45,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 27,
+   "stored_item": "GARDEN VEGETABLES MAC N CHEESE",
+   "stored_price": 495,
+   "stored_veg": "veg",
+   "matched_handread_name": "GARDEN VEGETABLES MAC N CHEESE"
+  },
+  {
+   "index": 28,
+   "stored_item": "TIKKA MASALA MAC N CHEESE",
+   "stored_price": 525,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "TIKKA MASALA MAC N CHEESE"
+  },
+  {
+   "index": 29,
+   "stored_item": "ROASTED TOMATO AND BASIL SOUP",
+   "stored_price": 295,
+   "stored_veg": "veg",
+   "matched_handread_name": "ROASTED TOMATO AND BASIL SOUP"
+  },
+  {
+   "index": 30,
+   "stored_item": "VEGETABLE MANCHOW SOUP",
+   "stored_price": 295,
+   "stored_veg": "veg",
+   "matched_handread_name": "VEGETABLE MANCHOW SOUP"
+  },
+  {
+   "index": 31,
+   "stored_item": "HOT AND SPICY SOUP WITH CRISPY NOODLES",
+   "stored_price": 345,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 32,
+   "stored_item": "THICK PEPPERY,SPICY SOUP WITH SHREDDED CHICKEN",
+   "stored_price": 355,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 33,
+   "stored_item": "THAI TOM YUM",
+   "stored_price": 295,
+   "stored_veg": "unknown",
+   "matched_handread_name": "THAI TOM YUM (VEG)"
+  },
+  {
+   "index": 34,
+   "stored_item": "FATTOUSH SALAD",
+   "stored_price": 425,
+   "stored_veg": "veg",
+   "matched_handread_name": "FATTOUSH SALAD"
+  },
+  {
+   "index": 35,
+   "stored_item": "TRADITIONAL MIDDLE EASTERN GREENS TOPPED WITH CRISPY BREADT",
+   "stored_price": 445,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 36,
+   "stored_item": "PLAIN NACHOS WITH TOMATO SALSA",
+   "stored_price": 375,
+   "stored_veg": "veg",
+   "matched_handread_name": "PLAIN NACHOS WITH TOMATO SALSA"
+  },
+  {
+   "index": 37,
+   "stored_item": "FALAFEL WITH HUMMUS AND WARM PITA",
+   "stored_price": 475,
+   "stored_veg": "veg",
+   "matched_handread_name": "FALAFEL WITH HUMMUS AND WARM PITA"
+  },
+  {
+   "index": 38,
+   "stored_item": "CRISPY CORN SALT AND PEPPER",
+   "stored_price": 475,
+   "stored_veg": "veg",
+   "matched_handread_name": "CRISPY CORN SALT AND PEPPER"
+  },
+  {
+   "index": 39,
+   "stored_item": "STIR FRY MUSHROOMS,FRESH CHILLI AND PEPPERS",
+   "stored_price": 475,
+   "stored_veg": "veg",
+   "matched_handread_name": "STIR FRY MUSHROOMS, FRESH CHILLI AND PEPPERS"
+  },
+  {
+   "index": 40,
+   "stored_item": "CURLS-CHILLI PANEER",
+   "stored_price": 515,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 41,
+   "stored_item": "TOMATO SALSA AND SOUR CREAM (crer's spEciAL)",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "garbled stored text, not a readable dish name"
+  },
+  {
+   "index": 42,
+   "stored_item": "BULLET CHIILES CHILLI CHICKEN",
+   "stored_price": 545,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 43,
+   "stored_item": "AND SPICY SAUCE",
+   "stored_price": 545,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 44,
+   "stored_item": "BEER BATTERED FISH FINGERS ,GARLIC AIOLI",
+   "stored_price": 625,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "BEER BATTERED FISH FINGERS, GARLIC AIOLI"
+  },
+  {
+   "index": 45,
+   "stored_item": "DAHI GARAM PUCHKA",
+   "stored_price": 195,
+   "stored_veg": "veg",
+   "matched_handread_name": "DAHI GARAM PUCHKA"
+  },
+  {
+   "index": 46,
+   "stored_item": "KAROL BAGH WALE CHOLE BHATURE",
+   "stored_price": 275,
+   "stored_veg": "veg",
+   "matched_handread_name": "KAROL BAGH WALE CHOLE BHATURE"
+  },
+  {
+   "index": 47,
+   "stored_item": "MAKHAAN WALI PAV BHAJI",
+   "stored_price": 275,
+   "stored_veg": "veg",
+   "matched_handread_name": "MAKHAAN WALI PAV BHAJI"
+  },
+  {
+   "index": 48,
+   "stored_item": "WITH GREEN CHUTNEY",
+   "stored_price": 205,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 49,
+   "stored_item": "PALAK PATTA & KURKURI BHINDI",
+   "stored_price": 295,
+   "stored_veg": "veg",
+   "matched_handread_name": "PALAK PATTA & KURKURI BHINDI"
+  },
+  {
+   "index": 50,
+   "stored_item": "AND HOMEMADE CHUTNEY",
+   "stored_price": 295,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 51,
+   "stored_item": "INDIAN RAILWAYS BREAD OMLETTE",
+   "stored_price": 245,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "INDIAN RAILWAYS BREAD OMLETTE"
+  },
+  {
+   "index": 52,
+   "stored_item": "CALCUTTA CHOWMEIN",
+   "stored_price": 325,
+   "stored_veg": "veg",
+   "matched_handread_name": "CALCUTTA CHOWMEIN"
+  },
+  {
+   "index": 53,
+   "stored_item": "TUTTI FRUTTI BUN MASKA PAO",
+   "stored_price": 175,
+   "stored_veg": "veg",
+   "matched_handread_name": "TUTTI FRUTTI BUN MASKA PAO"
+  },
+  {
+   "index": 54,
+   "stored_item": "VADA PAV",
+   "stored_price": 195,
+   "stored_veg": "veg",
+   "matched_handread_name": "VADA PAV"
+  },
+  {
+   "index": 55,
+   "stored_item": "LEBANESSE VEG MEZZE JUMBO PLATTER",
+   "stored_price": 1795,
+   "stored_veg": "veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 56,
+   "stored_item": "TANDOORI VEG GRILL PLATTER",
+   "stored_price": 1695,
+   "stored_veg": "veg",
+   "matched_handread_name": "TANDOORI VEG GRILL PLATTER"
+  },
+  {
+   "index": 57,
+   "stored_item": "LEBANESSE NON VEG MEZZE PLATTER",
+   "stored_price": 1995,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 58,
+   "stored_item": "TANDOORI NON VEG GRILL PLATTER",
+   "stored_price": 1895,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "TANDOORI NON VEG GRILL PLATTER"
+  },
+  {
+   "index": 59,
+   "stored_item": "BURNT GARLIC FRIED RICE",
+   "stored_price": 275,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BURNT GARLIC FRIED RICE (VEG)"
+  },
+  {
+   "index": 60,
+   "stored_item": "HOME STYLE COOKED,INSPIRED FROM STREETS OF DELHI",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 61,
+   "stored_item": "DHABA CHICKEN CURRY",
+   "stored_price": 575,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "DHABA CHICKEN CURRY"
+  },
+  {
+   "index": 62,
+   "stored_item": "CHICKEN COOKED IN HOME STYLE ONION TOMATO CURRY",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 63,
+   "stored_item": "CREAMY BUTTER TOMATO SAUCE",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 64,
+   "stored_item": "COTTAGE CHEESE CUBES,DICE CAPSICUM ONION TOSSED IN MASALA GRAVY",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 65,
+   "stored_item": "COTTAGE CHEESE SIMMERED AND FINISHED INRICH CREAMY TOMATO GRAVY",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 66,
+   "stored_item": "COTTAGE CUBES COOKED IN ONION AND TOMATO GRAVY",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 67,
+   "stored_item": "SOYA CHUNKS COOKED IN HOME MADE TAWA MASALA",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 68,
+   "stored_item": "WITH INDIAN SPICES CREAM AND BUTTER",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 69,
+   "stored_item": "MUSHROOMS STIR FRIED WITH CAPSICUM,ONION,CARROTS AND INDIAN SPICES",
+   "stored_price": 455,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 70,
+   "stored_item": "SPICES FINSIHED WITH CREAM, BUTTER",
+   "stored_price": 425,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 71,
+   "stored_item": "SKILLET JAMBALAYA",
+   "stored_price": 425,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SKILLET JAMBALAYA (COTTAGE CHEESE)"
+  },
+  {
+   "index": 72,
+   "stored_item": "PANKO CRUMBED FISH N CHIPS",
+   "stored_price": 695,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "PANKO CRUMBED FISH N CHIPS"
+  },
+  {
+   "index": 73,
+   "stored_item": "ALL ORIENTAL MAIN COURSE SERVED WITH STEAM RICE",
+   "stored_price": 575,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 74,
+   "stored_item": "STIR FRY CHINESE GREENS VEGETABLES",
+   "stored_price": 595,
+   "stored_veg": "veg",
+   "matched_handread_name": "STIR FRY CHINESE GREENS VEGETABLES"
+  },
+  {
+   "index": 75,
+   "stored_item": "BABY PAK CHOI WITH ROASTED GARLIC",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 76,
+   "stored_item": "GUNG BAO CHICKEN WITH RED ONION AND CASHEWNUT",
+   "stored_price": 5595,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "GUNG BAO CHICKEN WITH RED ONION AND CASHEWNUT"
+  },
+  {
+   "index": 77,
+   "stored_item": "FAMOUS THAI CURRY",
+   "stored_price": 575,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 78,
+   "stored_item": "RED CHICKEN THAI CURRY",
+   "stored_price": 595,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "RED CHICKEN THAI CURRY"
+  },
+  {
+   "index": 79,
+   "stored_item": "HARA BHARA CHEESE KEBAB",
+   "stored_price": 495,
+   "stored_veg": "veg",
+   "matched_handread_name": "HARA BHARA CHEESE KEBAB"
+  },
+  {
+   "index": 80,
+   "stored_item": "SPICES AND STUFFED WITH CHEESE",
+   "stored_price": 495,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 81,
+   "stored_item": "MASALA SOYA CHAAP",
+   "stored_price": 475,
+   "stored_veg": "veg",
+   "matched_handread_name": "MASALA SOYA CHAAP"
+  },
+  {
+   "index": 82,
+   "stored_item": "MARINATED WITH TANDOORI MASALA,COOKED IN CLAY OVEN",
+   "stored_price": 525,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 83,
+   "stored_item": "ACHARI PANEER TIKKA",
+   "stored_price": 525,
+   "stored_veg": "veg",
+   "matched_handread_name": "ACHARI PANEER TIKKA"
+  },
+  {
+   "index": 84,
+   "stored_item": "WITH CHARGRILLED PEPPERS AND ONIONS",
+   "stored_price": 565,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 85,
+   "stored_item": "CHICKEN MARINATED IN CREAMY PASTE AND INDIAN SPICES COOKED IN TANDOOR",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 86,
+   "stored_item": "BANJARA CHICKEN TIKKA",
+   "stored_price": 565,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "BANJARA CHICKEN TIKKA"
+  },
+  {
+   "index": 87,
+   "stored_item": "CHICKEN MORSELS MARINATED IN INDIAN SPICES,COOKED IN CLAY OVEN",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 88,
+   "stored_item": "MINCED MUTTON MIXED WITH INDIAN SPICES COOKED ON A SKEWER",
+   "stored_price": 695,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 89,
+   "stored_item": "ROOMALI ROTI KATHI ROLLS",
+   "stored_price": 345,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 90,
+   "stored_item": "ZATAR CHICKEN PITA SHAWARMA",
+   "stored_price": 425,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "ZATAR CHICKEN PITA SHAWARMA"
+  },
+  {
+   "index": 91,
+   "stored_item": "TENDER CHICKEN ,CRISPY VEG SALAD AND HUMMUS",
+   "stored_price": 375,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 92,
+   "stored_item": "VEGGIES AND CHEESE QUESADILLAS",
+   "stored_price": 425,
+   "stored_veg": "veg",
+   "matched_handread_name": "VEGGIES AND CHEESE QUESADILLAS"
+  },
+  {
+   "index": 93,
+   "stored_item": "CHIPOTLE CHICKEN",
+   "stored_price": 475,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "CHIPOTLE CHICKEN"
+  },
+  {
+   "index": 94,
+   "stored_item": "AND CHILIES SERRANO AND MELTED CHEESE",
+   "stored_price": 445,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 95,
+   "stored_item": "CHIPOTLE RICE AND LOTS OF CHEESE",
+   "stored_price": 475,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 96,
+   "stored_item": "BA ery BS uN",
+   "stored_price": 214,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "garbled stored text, not a readable dish name"
+  },
+  {
+   "index": 97,
+   "stored_item": "Traditional Margherita",
+   "stored_price": 645,
+   "stored_veg": "veg",
+   "matched_handread_name": "TRADITIONAL MARGHERITA"
+  },
+  {
+   "index": 98,
+   "stored_item": "Garden Vegetable",
+   "stored_price": 655,
+   "stored_veg": "veg",
+   "matched_handread_name": "GARDEN VEGETABLE"
+  },
+  {
+   "index": 99,
+   "stored_item": "Mexican Salsa",
+   "stored_price": 675,
+   "stored_veg": "veg",
+   "matched_handread_name": "MEXICAN SALSA"
+  },
+  {
+   "index": 100,
+   "stored_item": "Local Super Greens",
+   "stored_price": 675,
+   "stored_veg": "veg",
+   "matched_handread_name": "LOCAL SUPER GREENS"
+  },
+  {
+   "index": 101,
+   "stored_item": "Chicken Tikka Masala",
+   "stored_price": 675,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "CHICKEN TIKKA MASALA"
+  },
+  {
+   "index": 102,
+   "stored_item": "Chipotle Spicy Chicken",
+   "stored_price": 675,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "CHIPOTLE SPICY CHICKEN"
+  },
+  {
+   "index": 103,
+   "stored_item": "Original Five Vegetable",
+   "stored_price": 425,
+   "stored_veg": "veg",
+   "matched_handread_name": "ORIGINAL FIVE VEGETABLE"
+  },
+  {
+   "index": 104,
+   "stored_item": "Crystal Vegetable Pan Fried Dumpling",
+   "stored_price": 425,
+   "stored_veg": "veg",
+   "matched_handread_name": "CRYSTAL VEGETABLE PAN FRIED DUMPLING"
+  },
+  {
+   "index": 105,
+   "stored_item": "With Chilli Oil",
+   "stored_price": 445,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 106,
+   "stored_item": "And Spring Onion",
+   "stored_price": 445,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "fragment of the printed description line, not a dish name"
+  },
+  {
+   "index": 107,
+   "stored_item": "Lamb Dum Biryani",
+   "stored_price": 575,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "LAMB DUM BIRYANI"
+  },
+  {
+   "index": 108,
+   "stored_item": "Spicy Chicken 65",
+   "stored_price": 495,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "SPICY CHICKEN 65"
+  },
+  {
+   "index": 109,
+   "stored_item": "Subz Biryani",
+   "stored_price": 455,
+   "stored_veg": "veg",
+   "matched_handread_name": "SUBZ BIRYANI"
+  },
+  {
+   "index": 110,
+   "stored_item": "ROTI-TANDOORI/BUTTER/HARI Mirch",
+   "stored_price": 75,
+   "stored_veg": "veg",
+   "matched_handread_name": "TANDOORI ROTI"
+  },
+  {
+   "index": 111,
+   "stored_item": "NAAN-PLAIN/BUTTER/GARLIC",
+   "stored_price": 105,
+   "stored_veg": "veg",
+   "matched_handread_name": "PLAIN NAAN"
+  },
+  {
+   "index": 112,
+   "stored_item": "PARATHA-LACCHA/PUDINA/HARI MIRCH/AJWAINI",
+   "stored_price": 105,
+   "stored_veg": "veg",
+   "matched_handread_name": "LACCHA PARATHA"
+  },
+  {
+   "index": 113,
+   "stored_item": "KULCHA-ONION/ALOO/PANEER",
+   "stored_price": 105,
+   "stored_veg": "veg",
+   "matched_handread_name": "ONION KULCHA"
+  },
+  {
+   "index": 114,
+   "stored_item": "Roomali Roti",
+   "stored_price": 85,
+   "stored_veg": "veg",
+   "matched_handread_name": "ROOMALI ROTI"
+  },
+  {
+   "index": 115,
+   "stored_item": "Steam Rice",
+   "stored_price": 225,
+   "stored_veg": "veg",
+   "matched_handread_name": "STEAM RICE"
+  },
+  {
+   "index": 116,
+   "stored_item": "French Fries",
+   "stored_price": 295,
+   "stored_veg": "veg",
+   "matched_handread_name": "FRENCH FRIES"
+  },
+  {
+   "index": 117,
+   "stored_item": "Sautee Vegetables",
+   "stored_price": 345,
+   "stored_veg": "veg",
+   "matched_handread_name": "SAUTEE VEGETABLES"
+  },
+  {
+   "index": 118,
+   "stored_item": "Masala Papad",
+   "stored_price": 225,
+   "stored_veg": "veg",
+   "matched_handread_name": "MASALA PAPAD"
+  },
+  {
+   "index": 119,
+   "stored_item": "Baked Cheese Cake With Fruit Compote",
+   "stored_price": 425,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BAKED CHEESE CAKE WITH FRUIT COMPOTE"
+  },
+  {
+   "index": 120,
+   "stored_item": "Walnut Chocolate Brownie",
+   "stored_price": 455,
+   "stored_veg": "unknown",
+   "matched_handread_name": "WALNUT CHOCOLATE BROWNIE"
+  },
+  {
+   "index": 121,
+   "stored_item": "Local Tea Punch (MUST TRY)",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LOCAL TEA PUNCH (MUST TRY)"
+  },
+  {
+   "index": 122,
+   "stored_item": "Desi Gin Collins",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "DESI GIN COLLINS"
+  },
+  {
+   "index": 123,
+   "stored_item": "Punjabi Old Fashion",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "PUNJABI OLD FASHION"
+  },
+  {
+   "index": 124,
+   "stored_item": "MY Local Cocktail",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MY LOCAL COCKTAIL"
+  },
+  {
+   "index": 125,
+   "stored_item": "Parsi COCKTAIL(MUST TRY)",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "PARSI COCKTAIL(MUST TRY)"
+  },
+  {
+   "index": 126,
+   "stored_item": "Green Park COLLINS(MUST TRY)",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GREEN PARK COLLINS(MUST TRY)"
+  },
+  {
+   "index": 127,
+   "stored_item": "Smash",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CP SMASH"
+  },
+  {
+   "index": 128,
+   "stored_item": "Refreshing Pan Cosmo",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "REFRESHING PAN COSMO"
+  },
+  {
+   "index": 129,
+   "stored_item": "Spicy Guava MARGARITA(MUST TRY)",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SPICY GUAVA MARGARITA(MUST TRY)"
+  },
+  {
+   "index": 130,
+   "stored_item": "Summer Water Cooler",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SUMMER WATER COOLER"
+  },
+  {
+   "index": 131,
+   "stored_item": "Whiskey Sour",
+   "stored_price": 615,
+   "stored_veg": "unknown",
+   "matched_handread_name": "WHISKEY SOUR"
+  },
+  {
+   "index": 132,
+   "stored_item": "Moscow Mule",
+   "stored_price": 615,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MOSCOW MULE"
+  },
+  {
+   "index": 133,
+   "stored_item": "MAMIE TAYLOR",
+   "stored_price": 615,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MAMIE TAYLOR"
+  },
+  {
+   "index": 134,
+   "stored_item": "MARTINI (CLASSIC/DRY/DIRTY)",
+   "stored_price": 615,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CLASSIC MARTINI"
+  },
+  {
+   "index": 135,
+   "stored_item": "COSMOPOLITAN",
+   "stored_price": 615,
+   "stored_veg": "unknown",
+   "matched_handread_name": "COSMOPOLITAN"
+  },
+  {
+   "index": 136,
+   "stored_item": "LONG ISLAND VARIATIONS (ICE TEA/ BEACH TEA/ TROPICAL TEA/ ELECTRIC TEA)",
+   "stored_price": 755,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LONG ISLAND ICE TEA"
+  },
+  {
+   "index": 137,
+   "stored_item": "TUTTY FRUITY LIIT",
+   "stored_price": 695,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TUTTY FRUITY LIT"
+  },
+  {
+   "index": 138,
+   "stored_item": "VODKA MASALA SODA",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "VODKA MASALA SODA"
+  },
+  {
+   "index": 139,
+   "stored_item": "AAM PANNA MOJITO",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "AAM PANNA MOJITO"
+  },
+  {
+   "index": 140,
+   "stored_item": "LOCAL RED/WHITE WINE SANGRIA",
+   "stored_price": 695,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LOCAL RED WINE SANGRIA"
+  },
+  {
+   "index": 141,
+   "stored_item": "Kingfisher 335 1895",
+   "stored_price": 3595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "KINGFISHER"
+  },
+  {
+   "index": 142,
+   "stored_item": "Kingfisher Ultra 435 2495",
+   "stored_price": 4795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "KINGFISHER ULTRA"
+  },
+  {
+   "index": 143,
+   "stored_item": "Kingfisher Ultra Max 455 2585",
+   "stored_price": 4845,
+   "stored_veg": "unknown",
+   "matched_handread_name": "KINGFISHER ULTRA MAX"
+  },
+  {
+   "index": 144,
+   "stored_item": "Budweiser 435 2495",
+   "stored_price": 4795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BUDWEISER"
+  },
+  {
+   "index": 145,
+   "stored_item": "Budweiser Magnum 455 2585",
+   "stored_price": 4845,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BUDWEISER MAGNUM"
+  },
+  {
+   "index": 146,
+   "stored_item": "Bira White 435 2495",
+   "stored_price": 4795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BIRA WHITE"
+  },
+  {
+   "index": 147,
+   "stored_item": "Bira Blond 355 1995",
+   "stored_price": 3795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BIRA BLOND"
+  },
+  {
+   "index": 148,
+   "stored_item": "Miller 385 2195",
+   "stored_price": 4195,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MILLER"
+  },
+  {
+   "index": 149,
+   "stored_item": "Corona 525 2995",
+   "stored_price": 5795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CORONA"
+  },
+  {
+   "index": 150,
+   "stored_item": "Hoegarden 525 2995",
+   "stored_price": 5795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "HOEGARDEN"
+  },
+  {
+   "index": 151,
+   "stored_item": "Erdinger 525 2995",
+   "stored_price": 5795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ERDINGER"
+  },
+  {
+   "index": 152,
+   "stored_item": "Bira nse White",
+   "stored_price": 415,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "BIRA WHITE (DRAUGHT)"
+  },
+  {
+   "index": 153,
+   "stored_item": "Blue Label — 23095",
+   "stored_price": 46095,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JW BLUE LABEL"
+  },
+  {
+   "index": 154,
+   "stored_item": "Royal Salute 1575 16535",
+   "stored_price": 31500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ROYAL SALUTE"
+  },
+  {
+   "index": 155,
+   "stored_item": "Platinum 885 9295",
+   "stored_price": 17700,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JW PLATINUM"
+  },
+  {
+   "index": 156,
+   "stored_item": "Gold Label 885 9295",
+   "stored_price": 17700,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JW GOLD LABEL"
+  },
+  {
+   "index": 157,
+   "stored_item": "Double Black 625 6565",
+   "stored_price": 12500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JW DOUBLE BLACK"
+  },
+  {
+   "index": 158,
+   "stored_item": "Monkey Shoulder 595 6195",
+   "stored_price": 11895,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MONKEY SHOULDER"
+  },
+  {
+   "index": 159,
+   "stored_item": "Chivas XY 595 6195",
+   "stored_price": 11895,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CHIVAS XY"
+  },
+  {
+   "index": 160,
+   "stored_item": "Black Label 575 5825",
+   "stored_price": 11500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JW BLACK LABEL"
+  },
+  {
+   "index": 161,
+   "stored_item": "Chivas Regal 12YRS 575 5825",
+   "stored_price": 11500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CHIVAS REGAL 12YRS"
+  },
+  {
+   "index": 162,
+   "stored_item": "DEWAR’S 12YEARS 445 4895",
+   "stored_price": 9545,
+   "stored_veg": "unknown",
+   "matched_handread_name": "DEWAR'S 12YEARS"
+  },
+  {
+   "index": 163,
+   "stored_item": "Rare 375 4095",
+   "stored_price": 795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "J & B RARE"
+  },
+  {
+   "index": 164,
+   "stored_item": "J.W.RED Label 375 4095",
+   "stored_price": 795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JW RED LABEL"
+  },
+  {
+   "index": 165,
+   "stored_item": "Ballantine Finest 375 4095",
+   "stored_price": 795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BALLANTINE FINEST"
+  },
+  {
+   "index": 166,
+   "stored_item": "Glenlivet 18YRS 885 9295",
+   "stored_price": 17700,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GLENLIVET 18YRS"
+  },
+  {
+   "index": 167,
+   "stored_item": "Glenlivet 15YRS 745 9125",
+   "stored_price": 16995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GLENLIVET 15YRS"
+  },
+  {
+   "index": 168,
+   "stored_item": "Glenlivet 12YRS 595 6195",
+   "stored_price": 11895,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GLENLIVET 12YRS"
+  },
+  {
+   "index": 169,
+   "stored_item": "Glenfiddich 18YRS 1095 11095",
+   "stored_price": 22095,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GLENFIDDICH 18YRS"
+  },
+  {
+   "index": 170,
+   "stored_item": "Glenfiddich 15YRS 845 9295",
+   "stored_price": 16995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GLENFIDDICH 15YRS"
+  },
+  {
+   "index": 171,
+   "stored_item": "Glenfiddich 12YRS 595 6195",
+   "stored_price": 11895,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GLENFIDDICH 12YRS"
+  },
+  {
+   "index": 172,
+   "stored_item": "Lagavulin 16YRS 885 9295",
+   "stored_price": 17700,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LAGAVULIN 16YRS"
+  },
+  {
+   "index": 173,
+   "stored_item": "Talisker 10 YR 725 7615",
+   "stored_price": 14500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TALISKER 10 YR"
+  },
+  {
+   "index": 174,
+   "stored_item": "Laphroaig 10 YR 725 7615",
+   "stored_price": 14500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LAPHROAIG 10 YR"
+  },
+  {
+   "index": 175,
+   "stored_item": "Singleton OF Glenord 12YRS 595 6245",
+   "stored_price": 11900,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SINGLETON OF GLENORD 12YRS"
+  },
+  {
+   "index": 176,
+   "stored_item": "Bowmore 12YRS 565 5935",
+   "stored_price": 16995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BOWMORE 12YRS"
+  },
+  {
+   "index": 177,
+   "stored_item": "The Ardmore Legacy 565 5935",
+   "stored_price": 11300,
+   "stored_veg": "unknown",
+   "matched_handread_name": "THE ARDMORE LEGACY"
+  },
+  {
+   "index": 178,
+   "stored_item": "Woodford Reserve 695 7295",
+   "stored_price": 13900,
+   "stored_veg": "unknown",
+   "matched_handread_name": "WOODFORD RESERVE"
+  },
+  {
+   "index": 179,
+   "stored_item": "Jack Daniels Silver Select 615 6455",
+   "stored_price": 12300,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACK DANIELS SILVER SELECT"
+  },
+  {
+   "index": 180,
+   "stored_item": "Jack Daniels Single Barrel Select 595 6245",
+   "stored_price": 1900,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACK DANIELS SINGLE BARREL SELECT"
+  },
+  {
+   "index": 181,
+   "stored_item": "Jack Daniels 525 5895",
+   "stored_price": 10795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACK DANIELS"
+  },
+  {
+   "index": 182,
+   "stored_item": "Jameson Caskmates 375 3995",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JAMESON CASKMATES"
+  },
+  {
+   "index": 183,
+   "stored_item": "Jameson 355 3895",
+   "stored_price": 95,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JAMESON"
+  },
+  {
+   "index": 184,
+   "stored_item": "Black & White 345 3395",
+   "stored_price": 6395,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BLACK & WHITE"
+  },
+  {
+   "index": 185,
+   "stored_item": "Teachers Origin 355 3725",
+   "stored_price": 100,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TEACHERS ORIGIN"
+  },
+  {
+   "index": 186,
+   "stored_item": "Black Dog Triple Gold Reserve 355 3725",
+   "stored_price": 6995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BLACK DOG TRIPLE GOLD RESERVE"
+  },
+  {
+   "index": 187,
+   "stored_item": "Teachers 50 355 3725",
+   "stored_price": 6995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TEACHERS 50"
+  },
+  {
+   "index": 188,
+   "stored_item": "Jim Beam 315 2895",
+   "stored_price": 5295,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JIM BEAM"
+  },
+  {
+   "index": 189,
+   "stored_item": "Black Dog Black Reserve 335 2995",
+   "stored_price": 5495,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BLACK DOG BLACK RESERVE"
+  },
+  {
+   "index": 190,
+   "stored_item": "Teachers Highland Cream 355 2995",
+   "stored_price": 5495,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TEACHERS HIGHLAND CREAM"
+  },
+  {
+   "index": 191,
+   "stored_item": "Grants Triple Gold 335 2995",
+   "stored_price": 5495,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GRANTS TRIPLE GOLD"
+  },
+  {
+   "index": 192,
+   "stored_item": "Dewars White Label 335 2995",
+   "stored_price": 5495,
+   "stored_veg": "unknown",
+   "matched_handread_name": "DEWARS WHITE LABEL"
+  },
+  {
+   "index": 193,
+   "stored_item": "Ciroc 595 5895",
+   "stored_price": 10795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CIROC"
+  },
+  {
+   "index": 194,
+   "stored_item": "Grey Goose 595 5895",
+   "stored_price": 10795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GREY GOOSE"
+  },
+  {
+   "index": 195,
+   "stored_item": "Belvedere 595 5895",
+   "stored_price": 10795,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BELVEDERE"
+  },
+  {
+   "index": 196,
+   "stored_item": "Absolut 415 4095",
+   "stored_price": 995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ABSOLUT"
+  },
+  {
+   "index": 197,
+   "stored_item": "Ketel One 415 4095",
+   "stored_price": 995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "KETEL ONE"
+  },
+  {
+   "index": 198,
+   "stored_item": "Smirnoff 315 2995",
+   "stored_price": 5295,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SMIRNOFF"
+  },
+  {
+   "index": 199,
+   "stored_item": "Artic 315 2995",
+   "stored_price": 5295,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ARTIC"
+  },
+  {
+   "index": 200,
+   "stored_item": "Tanqueray 10 395 4145",
+   "stored_price": 900,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TANQUERAY 10"
+  },
+  {
+   "index": 201,
+   "stored_item": "Tanqueray 405 3995",
+   "stored_price": 395,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TANQUERAY"
+  },
+  {
+   "index": 202,
+   "stored_item": "Bombay Saphire 425 4645",
+   "stored_price": 8500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BOMBAY SAPHIRE"
+  },
+  {
+   "index": 203,
+   "stored_item": "Gordons 355 3725",
+   "stored_price": 100,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GORDONS"
+  },
+  {
+   "index": 204,
+   "stored_item": "Beefeater 315 3305",
+   "stored_price": 6300,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BEEFEATER"
+  },
+  {
+   "index": 205,
+   "stored_item": "Local Gin 295 2395",
+   "stored_price": 4495,
+   "stored_veg": "unknown",
+   "matched_handread_name": "LOCAL GIN"
+  },
+  {
+   "index": 206,
+   "stored_item": "Hendricks 455 4895",
+   "stored_price": 9195,
+   "stored_veg": "unknown",
+   "matched_handread_name": "HENDRICKS"
+  },
+  {
+   "index": 207,
+   "stored_item": "Corralejo Anejo 750 3935",
+   "stored_price": 500,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CORRALEJO ANEJO"
+  },
+  {
+   "index": 208,
+   "stored_item": "Corralejo Reposado 595 3125",
+   "stored_price": 5950,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CORRALEJO REPOSADO"
+  },
+  {
+   "index": 209,
+   "stored_item": "Corralejo Blanco 575 3015",
+   "stored_price": 5750,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CORRALEJO BLANCO"
+  },
+  {
+   "index": 210,
+   "stored_item": "Sauza 355 1865",
+   "stored_price": 3550,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SAUZA"
+  },
+  {
+   "index": 211,
+   "stored_item": "Camino 345 1795",
+   "stored_price": 3395,
+   "stored_veg": "unknown",
+   "matched_handread_name": "CAMINO"
+  },
+  {
+   "index": 212,
+   "stored_item": "Lachica 31S 1655",
+   "stored_price": 3150,
+   "stored_veg": "unknown",
+   "matched_handread_name": null,
+   "why_no_name_match": "no read row carries this name: either the page prints the dish under a different name or the stored name is a typo of a printed one; the row is retired either way"
+  },
+  {
+   "index": 213,
+   "stored_item": "Bacardi 275 2495",
+   "stored_price": 47195,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "BACARDI"
+  },
+  {
+   "index": 214,
+   "stored_item": "Old Monk 275 2395",
+   "stored_price": 4495,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "OLD MONK"
+  },
+  {
+   "index": 215,
+   "stored_item": "Local Brandy",
+   "stored_price": 325,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "LOCAL BRANDY"
+  },
+  {
+   "index": 216,
+   "stored_item": "Hennessy Vsop",
+   "stored_price": 495,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "HENNESSY VSOP"
+  },
+  {
+   "index": 217,
+   "stored_item": "Hennessy VS",
+   "stored_price": 455,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "HENNESSY VS"
+  },
+  {
+   "index": 218,
+   "stored_item": "Jagermeister 625 3395",
+   "stored_price": 6695,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JAGERMEISTER"
+  },
+  {
+   "index": 219,
+   "stored_item": "Fire 445 2495",
+   "stored_price": 4895,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JD FIRE"
+  },
+  {
+   "index": 220,
+   "stored_item": "Baileys 455 2595",
+   "stored_price": 4995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BAILEYS"
+  },
+  {
+   "index": 221,
+   "stored_item": "Sambuca 455 2595",
+   "stored_price": 4995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SAMB UCA"
+  },
+  {
+   "index": 222,
+   "stored_item": "Jack Daniels Honey 455 2595",
+   "stored_price": 4995,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACK DANIELS HONEY"
+  },
+  {
+   "index": 223,
+   "stored_item": "Mateus 7385",
+   "stored_price": 3735,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "MATEUS"
+  },
+  {
+   "index": 224,
+   "stored_item": "Pedrera 655",
+   "stored_price": 35,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "PEDRERA"
+  },
+  {
+   "index": 225,
+   "stored_item": "Jacobs Creek Chardonnay 775",
+   "stored_price": 4115,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACOBS CREEK CHARDONNAY"
+  },
+  {
+   "index": 226,
+   "stored_item": "AG Forty Seven Chardonnay 875",
+   "stored_price": 4115,
+   "stored_veg": "unknown",
+   "matched_handread_name": "AG FORTY SEVEN CHARDONNAY"
+  },
+  {
+   "index": 227,
+   "stored_item": "Fratelli 595",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "FRATELLI"
+  },
+  {
+   "index": 228,
+   "stored_item": "Sula Riesling White Wine 495",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SULA RIESLING WHITE WINE"
+  },
+  {
+   "index": 229,
+   "stored_item": "Sula Savignon Blanc White Wine 495",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SULA SAUVIGNON BLANC WHITE WINE"
+  },
+  {
+   "index": 230,
+   "stored_item": "Grover White Wine 495",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GROVER WHITE WINE"
+  },
+  {
+   "index": 231,
+   "stored_item": "Jacobs Creek Shiraz 775",
+   "stored_price": 4115,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACOBS CREEK SHIRAZ"
+  },
+  {
+   "index": 232,
+   "stored_item": "AG Forty Seven 875",
+   "stored_price": 4195,
+   "stored_veg": "unknown",
+   "matched_handread_name": "AG FORTY SEVEN"
+  },
+  {
+   "index": 233,
+   "stored_item": "Sula Satori Merlot Malbec 495",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SULA SATORI MERLOT MALBEC"
+  },
+  {
+   "index": 234,
+   "stored_item": "Sula Zinfandel Rose Wine 495",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SULA ZINFANDEL ROSE WINE"
+  },
+  {
+   "index": 235,
+   "stored_item": "Grover Red Wine 495",
+   "stored_price": 595,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GROVER RED WINE"
+  }
+ ],
+ "retired_inline_rows": [
+  {
+   "item": "Ice Tea",
+   "dish": "Ice Tea",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Cold Coffee",
+   "dish": "Cold Coffee",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Milk Shakes",
+   "dish": "Local Milk Shakes",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Khatta Fresh MINT, Pudina Orange With Sweet & Sour",
+   "dish": "Khatta Fresh MINT, Pudina Orange With Sweet & Sour",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Masala Soda",
+   "dish": "Masala Soda",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Classic Aam Panna",
+   "dish": "Classic Aam Panna",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Guava Mary",
+   "dish": "Spicy Guava Mary",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Virgin Mojito",
+   "dish": "Virgin Mojito",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Fresh Lime Soda",
+   "dish": "Fresh Lime Soda",
+   "price": 255,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Energy DRINK: Red Bull",
+   "dish": "Energy DRINK: Red Bull",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Aerated Beverages",
+   "dish": "Aerated Beverages",
+   "price": 125,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Diet Coke",
+   "dish": "Diet Coke",
+   "price": 145,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Tonic Water",
+   "dish": "Tonic Water",
+   "price": 125,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Perrier",
+   "dish": "Perrier",
+   "price": 165,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Mineral Water",
+   "dish": "Mineral Water",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Tea",
+   "dish": "Local Tea",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Coffee",
+   "dish": "Local Coffee",
+   "price": 125,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Green Tea (reEcommeNDED)",
+   "dish": "Green Tea (reEcommeNDED)",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Energy Drink",
+   "dish": "Redbull Energy Drink",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Sugarfree",
+   "dish": "Redbull Sugarfree",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Tropical Edition",
+   "dish": "Redbull Tropical Edition",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Twist",
+   "dish": "Redbull Twist",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "SPAGHETTI WITH PARWNS AND SPINACH",
+   "dish": "SPAGHETTI WITH PARWNS AND SPINACH",
+   "price": 675,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SPAGHETTI AGLIO E OLIO PEPPERONCINO",
+   "dish": "SPAGHETTI AGLIO E OLIO PEPPERONCINO",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SUN DRIED TOMATO,EXTRA VIRGIN OLIVE OIL,GARLIC FRESH CHILLIES AND FRESH HERBS",
+   "dish": "SUN DRIED TOMATO,EXTRA VIRGIN OLIVE OIL,GARLIC FRESH CHILLIES AND FRESH HERBS",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TOSSED IN CREAMY WHITE SAUCE WITH SPRING VEGGIES AND PARMESAN CHEESE",
+   "dish": "TOSSED IN CREAMY WHITE SAUCE WITH SPRING VEGGIES AND PARMESAN CHEESE",
+   "price": 65,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "PENNE PASTA TOSSED IN SPICY HOME MADE TOMATO SAUCE",
+   "dish": "PENNE PASTA TOSSED IN SPICY HOME MADE TOMATO SAUCE",
+   "price": 45,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "GARDEN VEGETABLES MAC N CHEESE",
+   "dish": "GARDEN VEGETABLES MAC N CHEESE",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TIKKA MASALA MAC N CHEESE",
+   "dish": "TIKKA MASALA MAC N CHEESE",
+   "price": 525,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ROASTED TOMATO AND BASIL SOUP",
+   "dish": "ROASTED TOMATO AND BASIL SOUP",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "VEGETABLE MANCHOW SOUP",
+   "dish": "VEGETABLE MANCHOW SOUP",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "HOT AND SPICY SOUP WITH CRISPY NOODLES",
+   "dish": "HOT AND SPICY SOUP WITH CRISPY NOODLES",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "THICK PEPPERY,SPICY SOUP WITH SHREDDED CHICKEN",
+   "dish": "THICK PEPPERY,SPICY SOUP WITH SHREDDED CHICKEN",
+   "price": 355,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "THAI TOM YUM",
+   "dish": "THAI TOM YUM",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "FATTOUSH SALAD",
+   "dish": "FATTOUSH SALAD",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TRADITIONAL MIDDLE EASTERN GREENS TOPPED WITH CRISPY BREADT",
+   "dish": "TRADITIONAL MIDDLE EASTERN GREENS TOPPED WITH CRISPY BREADT",
+   "price": 445,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "PLAIN NACHOS WITH TOMATO SALSA",
+   "dish": "PLAIN NACHOS WITH TOMATO SALSA",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "FALAFEL WITH HUMMUS AND WARM PITA",
+   "dish": "FALAFEL WITH HUMMUS AND WARM PITA",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CRISPY CORN SALT AND PEPPER",
+   "dish": "CRISPY CORN SALT AND PEPPER",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "STIR FRY MUSHROOMS,FRESH CHILLI AND PEPPERS",
+   "dish": "STIR FRY MUSHROOMS,FRESH CHILLI AND PEPPERS",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CURLS-CHILLI PANEER",
+   "dish": "CURLS-CHILLI PANEER",
+   "price": 515,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TOMATO SALSA AND SOUR CREAM (crer's spEciAL)",
+   "dish": "TOMATO SALSA AND SOUR CREAM (crer's spEciAL)",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BULLET CHIILES CHILLI CHICKEN",
+   "dish": "BULLET CHIILES CHILLI CHICKEN",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "AND SPICY SAUCE",
+   "dish": "AND SPICY SAUCE",
+   "price": 545,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "BEER BATTERED FISH FINGERS ,GARLIC AIOLI",
+   "dish": "BEER BATTERED FISH FINGERS ,GARLIC AIOLI",
+   "price": 625,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "DAHI GARAM PUCHKA",
+   "dish": "DAHI GARAM PUCHKA",
+   "price": 195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "KAROL BAGH WALE CHOLE BHATURE",
+   "dish": "KAROL BAGH WALE CHOLE BHATURE",
+   "price": 275,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MAKHAAN WALI PAV BHAJI",
+   "dish": "MAKHAAN WALI PAV BHAJI",
+   "price": 275,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "WITH GREEN CHUTNEY",
+   "dish": "WITH GREEN CHUTNEY",
+   "price": 205,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "PALAK PATTA & KURKURI BHINDI",
+   "dish": "PALAK PATTA & KURKURI BHINDI",
+   "price": 295,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "AND HOMEMADE CHUTNEY",
+   "dish": "AND HOMEMADE CHUTNEY",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "INDIAN RAILWAYS BREAD OMLETTE",
+   "dish": "INDIAN RAILWAYS BREAD OMLETTE",
+   "price": 245,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CALCUTTA CHOWMEIN",
+   "dish": "CALCUTTA CHOWMEIN",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TUTTI FRUTTI BUN MASKA PAO",
+   "dish": "TUTTI FRUTTI BUN MASKA PAO",
+   "price": 175,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "VADA PAV",
+   "dish": "VADA PAV",
+   "price": 195,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "LEBANESSE VEG MEZZE JUMBO PLATTER",
+   "dish": "LEBANESSE VEG MEZZE JUMBO PLATTER",
+   "price": 1795,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "LEBANESSE NON VEG MEZZE PLATTER",
+   "dish": "LEBANESSE NON VEG MEZZE PLATTER",
+   "price": 1995,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TANDOORI NON VEG GRILL PLATTER",
+   "dish": "TANDOORI NON VEG GRILL PLATTER",
+   "price": 1895,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BURNT GARLIC FRIED RICE",
+   "dish": "BURNT GARLIC FRIED RICE",
+   "price": 275,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "HOME STYLE COOKED,INSPIRED FROM STREETS OF DELHI",
+   "dish": "HOME STYLE COOKED,INSPIRED FROM STREETS OF DELHI",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "DHABA CHICKEN CURRY",
+   "dish": "DHABA CHICKEN CURRY",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CHICKEN COOKED IN HOME STYLE ONION TOMATO CURRY",
+   "dish": "CHICKEN COOKED IN HOME STYLE ONION TOMATO CURRY",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CREAMY BUTTER TOMATO SAUCE",
+   "dish": "CREAMY BUTTER TOMATO SAUCE",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "COTTAGE CHEESE CUBES,DICE CAPSICUM ONION TOSSED IN MASALA GRAVY",
+   "dish": "COTTAGE CHEESE CUBES,DICE CAPSICUM ONION TOSSED IN MASALA GRAVY",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "COTTAGE CHEESE SIMMERED AND FINISHED INRICH CREAMY TOMATO GRAVY",
+   "dish": "COTTAGE CHEESE SIMMERED AND FINISHED INRICH CREAMY TOMATO GRAVY",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "COTTAGE CUBES COOKED IN ONION AND TOMATO GRAVY",
+   "dish": "COTTAGE CUBES COOKED IN ONION AND TOMATO GRAVY",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SOYA CHUNKS COOKED IN HOME MADE TAWA MASALA",
+   "dish": "SOYA CHUNKS COOKED IN HOME MADE TAWA MASALA",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "WITH INDIAN SPICES CREAM AND BUTTER",
+   "dish": "WITH INDIAN SPICES CREAM AND BUTTER",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "MUSHROOMS STIR FRIED WITH CAPSICUM,ONION,CARROTS AND INDIAN SPICES",
+   "dish": "MUSHROOMS STIR FRIED WITH CAPSICUM,ONION,CARROTS AND INDIAN SPICES",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SPICES FINSIHED WITH CREAM, BUTTER",
+   "dish": "SPICES FINSIHED WITH CREAM, BUTTER",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SKILLET JAMBALAYA",
+   "dish": "SKILLET JAMBALAYA",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "PANKO CRUMBED FISH N CHIPS",
+   "dish": "PANKO CRUMBED FISH N CHIPS",
+   "price": 695,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ALL ORIENTAL MAIN COURSE SERVED WITH STEAM RICE",
+   "dish": "ALL ORIENTAL MAIN COURSE SERVED WITH STEAM RICE",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "STIR FRY CHINESE GREENS VEGETABLES",
+   "dish": "STIR FRY CHINESE GREENS VEGETABLES",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BABY PAK CHOI WITH ROASTED GARLIC",
+   "dish": "BABY PAK CHOI WITH ROASTED GARLIC",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "FAMOUS THAI CURRY",
+   "dish": "FAMOUS THAI CURRY",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "RED CHICKEN THAI CURRY",
+   "dish": "RED CHICKEN THAI CURRY",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "HARA BHARA CHEESE KEBAB",
+   "dish": "HARA BHARA CHEESE KEBAB",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SPICES AND STUFFED WITH CHEESE",
+   "dish": "SPICES AND STUFFED WITH CHEESE",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "MASALA SOYA CHAAP",
+   "dish": "MASALA SOYA CHAAP",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MARINATED WITH TANDOORI MASALA,COOKED IN CLAY OVEN",
+   "dish": "MARINATED WITH TANDOORI MASALA,COOKED IN CLAY OVEN",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ACHARI PANEER TIKKA",
+   "dish": "ACHARI PANEER TIKKA",
+   "price": 525,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "WITH CHARGRILLED PEPPERS AND ONIONS",
+   "dish": "WITH CHARGRILLED PEPPERS AND ONIONS",
+   "price": 565,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CHICKEN MARINATED IN CREAMY PASTE AND INDIAN SPICES COOKED IN TANDOOR",
+   "dish": "CHICKEN MARINATED IN CREAMY PASTE AND INDIAN SPICES COOKED IN TANDOOR",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BANJARA CHICKEN TIKKA",
+   "dish": "BANJARA CHICKEN TIKKA",
+   "price": 565,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CHICKEN MORSELS MARINATED IN INDIAN SPICES,COOKED IN CLAY OVEN",
+   "dish": "CHICKEN MORSELS MARINATED IN INDIAN SPICES,COOKED IN CLAY OVEN",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MINCED MUTTON MIXED WITH INDIAN SPICES COOKED ON A SKEWER",
+   "dish": "MINCED MUTTON MIXED WITH INDIAN SPICES COOKED ON A SKEWER",
+   "price": 695,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ROOMALI ROTI KATHI ROLLS",
+   "dish": "ROOMALI ROTI KATHI ROLLS",
+   "price": 345,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ZATAR CHICKEN PITA SHAWARMA",
+   "dish": "ZATAR CHICKEN PITA SHAWARMA",
+   "price": 425,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TENDER CHICKEN ,CRISPY VEG SALAD AND HUMMUS",
+   "dish": "TENDER CHICKEN ,CRISPY VEG SALAD AND HUMMUS",
+   "price": 375,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "VEGGIES AND CHEESE QUESADILLAS",
+   "dish": "VEGGIES AND CHEESE QUESADILLAS",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CHIPOTLE CHICKEN",
+   "dish": "CHIPOTLE CHICKEN",
+   "price": 475,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "AND CHILIES SERRANO AND MELTED CHEESE",
+   "dish": "AND CHILIES SERRANO AND MELTED CHEESE",
+   "price": 445,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CHIPOTLE RICE AND LOTS OF CHEESE",
+   "dish": "CHIPOTLE RICE AND LOTS OF CHEESE",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "BA ery BS uN",
+   "dish": "BA ery BS uN",
+   "price": 214,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Traditional Margherita",
+   "dish": "Traditional Margherita",
+   "price": 645,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Garden Vegetable",
+   "dish": "Garden Vegetable",
+   "price": 655,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Mexican Salsa",
+   "dish": "Mexican Salsa",
+   "price": 675,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Local Super Greens",
+   "dish": "Local Super Greens",
+   "price": 675,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chicken Tikka Masala",
+   "dish": "Chicken Tikka Masala",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chipotle Spicy Chicken",
+   "dish": "Chipotle Spicy Chicken",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Original Five Vegetable",
+   "dish": "Original Five Vegetable",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Crystal Vegetable Pan Fried Dumpling",
+   "dish": "Crystal Vegetable Pan Fried Dumpling",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "With Chilli Oil",
+   "dish": "With Chilli Oil",
+   "price": 445,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "And Spring Onion",
+   "dish": "And Spring Onion",
+   "price": 445,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Lamb Dum Biryani",
+   "dish": "Lamb Dum Biryani",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Spicy Chicken 65",
+   "dish": "Spicy Chicken 65",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Subz Biryani",
+   "dish": "Subz Biryani",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ROTI-TANDOORI/BUTTER/HARI Mirch",
+   "dish": "ROTI-TANDOORI/BUTTER/HARI Mirch",
+   "price": 75,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "NAAN-PLAIN/BUTTER/GARLIC",
+   "dish": "NAAN-PLAIN/BUTTER/GARLIC",
+   "price": 105,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "PARATHA-LACCHA/PUDINA/HARI MIRCH/AJWAINI",
+   "dish": "PARATHA-LACCHA/PUDINA/HARI MIRCH/AJWAINI",
+   "price": 105,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "KULCHA-ONION/ALOO/PANEER",
+   "dish": "KULCHA-ONION/ALOO/PANEER",
+   "price": 105,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Roomali Roti",
+   "dish": "Roomali Roti",
+   "price": 85,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Steam Rice",
+   "dish": "Steam Rice",
+   "price": 225,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "French Fries",
+   "dish": "French Fries",
+   "price": 295,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Sautee Vegetables",
+   "dish": "Sautee Vegetables",
+   "price": 345,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Masala Papad",
+   "dish": "Masala Papad",
+   "price": 225,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Baked Cheese Cake With Fruit Compote",
+   "dish": "Baked Cheese Cake With Fruit Compote",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Walnut Chocolate Brownie",
+   "dish": "Walnut Chocolate Brownie",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Tea Punch (MUST TRY)",
+   "dish": "Local Tea Punch (MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Desi Gin Collins",
+   "dish": "Desi Gin Collins",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Punjabi Old Fashion",
+   "dish": "Punjabi Old Fashion",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "MY Local Cocktail",
+   "dish": "MY Local Cocktail",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Parsi COCKTAIL(MUST TRY)",
+   "dish": "Parsi COCKTAIL(MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Green Park COLLINS(MUST TRY)",
+   "dish": "Green Park COLLINS(MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Smash",
+   "dish": "Smash",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Refreshing Pan Cosmo",
+   "dish": "Refreshing Pan Cosmo",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Guava MARGARITA(MUST TRY)",
+   "dish": "Spicy Guava MARGARITA(MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Summer Water Cooler",
+   "dish": "Summer Water Cooler",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Whiskey Sour",
+   "dish": "Whiskey Sour",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Moscow Mule",
+   "dish": "Moscow Mule",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "MAMIE TAYLOR",
+   "dish": "MAMIE TAYLOR",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "MARTINI (CLASSIC/DRY/DIRTY)",
+   "dish": "MARTINI (CLASSIC/DRY/DIRTY)",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "COSMOPOLITAN",
+   "dish": "COSMOPOLITAN",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "LONG ISLAND VARIATIONS (ICE TEA/ BEACH TEA/ TROPICAL TEA/ ELECTRIC TEA)",
+   "dish": "LONG ISLAND VARIATIONS (ICE TEA/ BEACH TEA/ TROPICAL TEA/ ELECTRIC TEA)",
+   "price": 755,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "TUTTY FRUITY LIIT",
+   "dish": "TUTTY FRUITY LIIT",
+   "price": 695,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "VODKA MASALA SODA",
+   "dish": "VODKA MASALA SODA",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "AAM PANNA MOJITO",
+   "dish": "AAM PANNA MOJITO",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "LOCAL RED/WHITE WINE SANGRIA",
+   "dish": "LOCAL RED/WHITE WINE SANGRIA",
+   "price": 695,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Kingfisher 335 1895",
+   "dish": "Kingfisher 335 1895",
+   "price": 3595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Kingfisher Ultra 435 2495",
+   "dish": "Kingfisher Ultra 435 2495",
+   "price": 4795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Kingfisher Ultra Max 455 2585",
+   "dish": "Kingfisher Ultra Max 455 2585",
+   "price": 4845,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Budweiser 435 2495",
+   "dish": "Budweiser 435 2495",
+   "price": 4795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Budweiser Magnum 455 2585",
+   "dish": "Budweiser Magnum 455 2585",
+   "price": 4845,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bira White 435 2495",
+   "dish": "Bira White 435 2495",
+   "price": 4795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bira Blond 355 1995",
+   "dish": "Bira Blond 355 1995",
+   "price": 3795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Miller 385 2195",
+   "dish": "Miller 385 2195",
+   "price": 4195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corona 525 2995",
+   "dish": "Corona 525 2995",
+   "price": 5795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hoegarden 525 2995",
+   "dish": "Hoegarden 525 2995",
+   "price": 5795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Erdinger 525 2995",
+   "dish": "Erdinger 525 2995",
+   "price": 5795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bira nse White",
+   "dish": "Bira nse White",
+   "price": 415,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Blue Label — 23095",
+   "dish": "Blue Label — 23095",
+   "price": 46095,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Royal Salute 1575 16535",
+   "dish": "Royal Salute 1575 16535",
+   "price": 31500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Platinum 885 9295",
+   "dish": "Platinum 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Gold Label 885 9295",
+   "dish": "Gold Label 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Double Black 625 6565",
+   "dish": "Double Black 625 6565",
+   "price": 12500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Monkey Shoulder 595 6195",
+   "dish": "Monkey Shoulder 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Chivas XY 595 6195",
+   "dish": "Chivas XY 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black Label 575 5825",
+   "dish": "Black Label 575 5825",
+   "price": 11500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Chivas Regal 12YRS 575 5825",
+   "dish": "Chivas Regal 12YRS 575 5825",
+   "price": 11500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "DEWAR’S 12YEARS 445 4895",
+   "dish": "DEWAR’S 12YEARS 445 4895",
+   "price": 9545,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Rare 375 4095",
+   "dish": "Rare 375 4095",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "J.W.RED Label 375 4095",
+   "dish": "J.W.RED Label 375 4095",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Ballantine Finest 375 4095",
+   "dish": "Ballantine Finest 375 4095",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenlivet 18YRS 885 9295",
+   "dish": "Glenlivet 18YRS 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenlivet 15YRS 745 9125",
+   "dish": "Glenlivet 15YRS 745 9125",
+   "price": 16995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenlivet 12YRS 595 6195",
+   "dish": "Glenlivet 12YRS 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenfiddich 18YRS 1095 11095",
+   "dish": "Glenfiddich 18YRS 1095 11095",
+   "price": 22095,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenfiddich 15YRS 845 9295",
+   "dish": "Glenfiddich 15YRS 845 9295",
+   "price": 16995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenfiddich 12YRS 595 6195",
+   "dish": "Glenfiddich 12YRS 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Lagavulin 16YRS 885 9295",
+   "dish": "Lagavulin 16YRS 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Talisker 10 YR 725 7615",
+   "dish": "Talisker 10 YR 725 7615",
+   "price": 14500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Laphroaig 10 YR 725 7615",
+   "dish": "Laphroaig 10 YR 725 7615",
+   "price": 14500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Singleton OF Glenord 12YRS 595 6245",
+   "dish": "Singleton OF Glenord 12YRS 595 6245",
+   "price": 11900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bowmore 12YRS 565 5935",
+   "dish": "Bowmore 12YRS 565 5935",
+   "price": 16995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "The Ardmore Legacy 565 5935",
+   "dish": "The Ardmore Legacy 565 5935",
+   "price": 11300,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Woodford Reserve 695 7295",
+   "dish": "Woodford Reserve 695 7295",
+   "price": 13900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels Silver Select 615 6455",
+   "dish": "Jack Daniels Silver Select 615 6455",
+   "price": 12300,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels Single Barrel Select 595 6245",
+   "dish": "Jack Daniels Single Barrel Select 595 6245",
+   "price": 1900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels 525 5895",
+   "dish": "Jack Daniels 525 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jameson Caskmates 375 3995",
+   "dish": "Jameson Caskmates 375 3995",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jameson 355 3895",
+   "dish": "Jameson 355 3895",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black & White 345 3395",
+   "dish": "Black & White 345 3395",
+   "price": 6395,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Teachers Origin 355 3725",
+   "dish": "Teachers Origin 355 3725",
+   "price": 100,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black Dog Triple Gold Reserve 355 3725",
+   "dish": "Black Dog Triple Gold Reserve 355 3725",
+   "price": 6995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Teachers 50 355 3725",
+   "dish": "Teachers 50 355 3725",
+   "price": 6995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jim Beam 315 2895",
+   "dish": "Jim Beam 315 2895",
+   "price": 5295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black Dog Black Reserve 335 2995",
+   "dish": "Black Dog Black Reserve 335 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Teachers Highland Cream 355 2995",
+   "dish": "Teachers Highland Cream 355 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grants Triple Gold 335 2995",
+   "dish": "Grants Triple Gold 335 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Dewars White Label 335 2995",
+   "dish": "Dewars White Label 335 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Ciroc 595 5895",
+   "dish": "Ciroc 595 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grey Goose 595 5895",
+   "dish": "Grey Goose 595 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Belvedere 595 5895",
+   "dish": "Belvedere 595 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Absolut 415 4095",
+   "dish": "Absolut 415 4095",
+   "price": 995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Ketel One 415 4095",
+   "dish": "Ketel One 415 4095",
+   "price": 995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Smirnoff 315 2995",
+   "dish": "Smirnoff 315 2995",
+   "price": 5295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Artic 315 2995",
+   "dish": "Artic 315 2995",
+   "price": 5295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Tanqueray 10 395 4145",
+   "dish": "Tanqueray 10 395 4145",
+   "price": 900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Tanqueray 405 3995",
+   "dish": "Tanqueray 405 3995",
+   "price": 395,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bombay Saphire 425 4645",
+   "dish": "Bombay Saphire 425 4645",
+   "price": 8500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Gordons 355 3725",
+   "dish": "Gordons 355 3725",
+   "price": 100,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Beefeater 315 3305",
+   "dish": "Beefeater 315 3305",
+   "price": 6300,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Gin 295 2395",
+   "dish": "Local Gin 295 2395",
+   "price": 4495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hendricks 455 4895",
+   "dish": "Hendricks 455 4895",
+   "price": 9195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corralejo Anejo 750 3935",
+   "dish": "Corralejo Anejo 750 3935",
+   "price": 500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corralejo Reposado 595 3125",
+   "dish": "Corralejo Reposado 595 3125",
+   "price": 5950,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corralejo Blanco 575 3015",
+   "dish": "Corralejo Blanco 575 3015",
+   "price": 5750,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sauza 355 1865",
+   "dish": "Sauza 355 1865",
+   "price": 3550,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Camino 345 1795",
+   "dish": "Camino 345 1795",
+   "price": 3395,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Lachica 31S 1655",
+   "dish": "Lachica 31S 1655",
+   "price": 3150,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bacardi 275 2495",
+   "dish": "Bacardi 275 2495",
+   "price": 47195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Old Monk 275 2395",
+   "dish": "Old Monk 275 2395",
+   "price": 4495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Brandy",
+   "dish": "Local Brandy",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hennessy Vsop",
+   "dish": "Hennessy Vsop",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hennessy VS",
+   "dish": "Hennessy VS",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jagermeister 625 3395",
+   "dish": "Jagermeister 625 3395",
+   "price": 6695,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Fire 445 2495",
+   "dish": "Fire 445 2495",
+   "price": 4895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Baileys 455 2595",
+   "dish": "Baileys 455 2595",
+   "price": 4995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sambuca 455 2595",
+   "dish": "Sambuca 455 2595",
+   "price": 4995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels Honey 455 2595",
+   "dish": "Jack Daniels Honey 455 2595",
+   "price": 4995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Mateus 7385",
+   "dish": "Mateus 7385",
+   "price": 3735,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Pedrera 655",
+   "dish": "Pedrera 655",
+   "price": 35,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jacobs Creek Chardonnay 775",
+   "dish": "Jacobs Creek Chardonnay 775",
+   "price": 4115,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "AG Forty Seven Chardonnay 875",
+   "dish": "AG Forty Seven Chardonnay 875",
+   "price": 4115,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Fratelli 595",
+   "dish": "Fratelli 595",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Riesling White Wine 495",
+   "dish": "Sula Riesling White Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Savignon Blanc White Wine 495",
+   "dish": "Sula Savignon Blanc White Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grover White Wine 495",
+   "dish": "Grover White Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jacobs Creek Shiraz 775",
+   "dish": "Jacobs Creek Shiraz 775",
+   "price": 4115,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "AG Forty Seven 875",
+   "dish": "AG Forty Seven 875",
+   "price": 4195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Satori Merlot Malbec 495",
+   "dish": "Sula Satori Merlot Malbec 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Zinfandel Rose Wine 495",
+   "dish": "Sula Zinfandel Rose Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grover Red Wine 495",
+   "dish": "Grover Red Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  }
+ ],
+ "retired_menu_file_rows": [
+  {
+   "item": "Ice Tea",
+   "dish": "Ice Tea",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Cold Coffee",
+   "dish": "Cold Coffee",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Milk Shakes",
+   "dish": "Local Milk Shakes",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Khatta Fresh MINT, Pudina Orange With Sweet & Sour",
+   "dish": "Khatta Fresh MINT, Pudina Orange With Sweet & Sour",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Masala Soda",
+   "dish": "Masala Soda",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Classic Aam Panna",
+   "dish": "Classic Aam Panna",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Guava Mary",
+   "dish": "Spicy Guava Mary",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Virgin Mojito",
+   "dish": "Virgin Mojito",
+   "price": 355,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Fresh Lime Soda",
+   "dish": "Fresh Lime Soda",
+   "price": 255,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Energy DRINK: Red Bull",
+   "dish": "Energy DRINK: Red Bull",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Aerated Beverages",
+   "dish": "Aerated Beverages",
+   "price": 125,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Diet Coke",
+   "dish": "Diet Coke",
+   "price": 145,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Tonic Water",
+   "dish": "Tonic Water",
+   "price": 125,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Perrier",
+   "dish": "Perrier",
+   "price": 165,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Mineral Water",
+   "dish": "Mineral Water",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Tea",
+   "dish": "Local Tea",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Coffee",
+   "dish": "Local Coffee",
+   "price": 125,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Green Tea (reEcommeNDED)",
+   "dish": "Green Tea (reEcommeNDED)",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Energy Drink",
+   "dish": "Redbull Energy Drink",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Sugarfree",
+   "dish": "Redbull Sugarfree",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Tropical Edition",
+   "dish": "Redbull Tropical Edition",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Redbull Twist",
+   "dish": "Redbull Twist",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "SPAGHETTI WITH PARWNS AND SPINACH",
+   "dish": "SPAGHETTI WITH PARWNS AND SPINACH",
+   "price": 675,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SPAGHETTI AGLIO E OLIO PEPPERONCINO",
+   "dish": "SPAGHETTI AGLIO E OLIO PEPPERONCINO",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SUN DRIED TOMATO,EXTRA VIRGIN OLIVE OIL,GARLIC FRESH CHILLIES AND FRESH HERBS",
+   "dish": "SUN DRIED TOMATO,EXTRA VIRGIN OLIVE OIL,GARLIC FRESH CHILLIES AND FRESH HERBS",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TOSSED IN CREAMY WHITE SAUCE WITH SPRING VEGGIES AND PARMESAN CHEESE",
+   "dish": "TOSSED IN CREAMY WHITE SAUCE WITH SPRING VEGGIES AND PARMESAN CHEESE",
+   "price": 65,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "PENNE PASTA TOSSED IN SPICY HOME MADE TOMATO SAUCE",
+   "dish": "PENNE PASTA TOSSED IN SPICY HOME MADE TOMATO SAUCE",
+   "price": 45,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "GARDEN VEGETABLES MAC N CHEESE",
+   "dish": "GARDEN VEGETABLES MAC N CHEESE",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TIKKA MASALA MAC N CHEESE",
+   "dish": "TIKKA MASALA MAC N CHEESE",
+   "price": 525,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ROASTED TOMATO AND BASIL SOUP",
+   "dish": "ROASTED TOMATO AND BASIL SOUP",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "VEGETABLE MANCHOW SOUP",
+   "dish": "VEGETABLE MANCHOW SOUP",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "HOT AND SPICY SOUP WITH CRISPY NOODLES",
+   "dish": "HOT AND SPICY SOUP WITH CRISPY NOODLES",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "THICK PEPPERY,SPICY SOUP WITH SHREDDED CHICKEN",
+   "dish": "THICK PEPPERY,SPICY SOUP WITH SHREDDED CHICKEN",
+   "price": 355,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "THAI TOM YUM",
+   "dish": "THAI TOM YUM",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "FATTOUSH SALAD",
+   "dish": "FATTOUSH SALAD",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TRADITIONAL MIDDLE EASTERN GREENS TOPPED WITH CRISPY BREADT",
+   "dish": "TRADITIONAL MIDDLE EASTERN GREENS TOPPED WITH CRISPY BREADT",
+   "price": 445,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "PLAIN NACHOS WITH TOMATO SALSA",
+   "dish": "PLAIN NACHOS WITH TOMATO SALSA",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "FALAFEL WITH HUMMUS AND WARM PITA",
+   "dish": "FALAFEL WITH HUMMUS AND WARM PITA",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CRISPY CORN SALT AND PEPPER",
+   "dish": "CRISPY CORN SALT AND PEPPER",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "STIR FRY MUSHROOMS,FRESH CHILLI AND PEPPERS",
+   "dish": "STIR FRY MUSHROOMS,FRESH CHILLI AND PEPPERS",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CURLS-CHILLI PANEER",
+   "dish": "CURLS-CHILLI PANEER",
+   "price": 515,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TOMATO SALSA AND SOUR CREAM (crer's spEciAL)",
+   "dish": "TOMATO SALSA AND SOUR CREAM (crer's spEciAL)",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BULLET CHIILES CHILLI CHICKEN",
+   "dish": "BULLET CHIILES CHILLI CHICKEN",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "AND SPICY SAUCE",
+   "dish": "AND SPICY SAUCE",
+   "price": 545,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "BEER BATTERED FISH FINGERS ,GARLIC AIOLI",
+   "dish": "BEER BATTERED FISH FINGERS ,GARLIC AIOLI",
+   "price": 625,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "DAHI GARAM PUCHKA",
+   "dish": "DAHI GARAM PUCHKA",
+   "price": 195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "KAROL BAGH WALE CHOLE BHATURE",
+   "dish": "KAROL BAGH WALE CHOLE BHATURE",
+   "price": 275,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MAKHAAN WALI PAV BHAJI",
+   "dish": "MAKHAAN WALI PAV BHAJI",
+   "price": 275,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "WITH GREEN CHUTNEY",
+   "dish": "WITH GREEN CHUTNEY",
+   "price": 205,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "PALAK PATTA & KURKURI BHINDI",
+   "dish": "PALAK PATTA & KURKURI BHINDI",
+   "price": 295,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "AND HOMEMADE CHUTNEY",
+   "dish": "AND HOMEMADE CHUTNEY",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "INDIAN RAILWAYS BREAD OMLETTE",
+   "dish": "INDIAN RAILWAYS BREAD OMLETTE",
+   "price": 245,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CALCUTTA CHOWMEIN",
+   "dish": "CALCUTTA CHOWMEIN",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TUTTI FRUTTI BUN MASKA PAO",
+   "dish": "TUTTI FRUTTI BUN MASKA PAO",
+   "price": 175,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "VADA PAV",
+   "dish": "VADA PAV",
+   "price": 195,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "LEBANESSE VEG MEZZE JUMBO PLATTER",
+   "dish": "LEBANESSE VEG MEZZE JUMBO PLATTER",
+   "price": 1795,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "LEBANESSE NON VEG MEZZE PLATTER",
+   "dish": "LEBANESSE NON VEG MEZZE PLATTER",
+   "price": 1995,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TANDOORI NON VEG GRILL PLATTER",
+   "dish": "TANDOORI NON VEG GRILL PLATTER",
+   "price": 1895,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BURNT GARLIC FRIED RICE",
+   "dish": "BURNT GARLIC FRIED RICE",
+   "price": 275,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "HOME STYLE COOKED,INSPIRED FROM STREETS OF DELHI",
+   "dish": "HOME STYLE COOKED,INSPIRED FROM STREETS OF DELHI",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "DHABA CHICKEN CURRY",
+   "dish": "DHABA CHICKEN CURRY",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CHICKEN COOKED IN HOME STYLE ONION TOMATO CURRY",
+   "dish": "CHICKEN COOKED IN HOME STYLE ONION TOMATO CURRY",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CREAMY BUTTER TOMATO SAUCE",
+   "dish": "CREAMY BUTTER TOMATO SAUCE",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "COTTAGE CHEESE CUBES,DICE CAPSICUM ONION TOSSED IN MASALA GRAVY",
+   "dish": "COTTAGE CHEESE CUBES,DICE CAPSICUM ONION TOSSED IN MASALA GRAVY",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "COTTAGE CHEESE SIMMERED AND FINISHED INRICH CREAMY TOMATO GRAVY",
+   "dish": "COTTAGE CHEESE SIMMERED AND FINISHED INRICH CREAMY TOMATO GRAVY",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "COTTAGE CUBES COOKED IN ONION AND TOMATO GRAVY",
+   "dish": "COTTAGE CUBES COOKED IN ONION AND TOMATO GRAVY",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SOYA CHUNKS COOKED IN HOME MADE TAWA MASALA",
+   "dish": "SOYA CHUNKS COOKED IN HOME MADE TAWA MASALA",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "WITH INDIAN SPICES CREAM AND BUTTER",
+   "dish": "WITH INDIAN SPICES CREAM AND BUTTER",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "MUSHROOMS STIR FRIED WITH CAPSICUM,ONION,CARROTS AND INDIAN SPICES",
+   "dish": "MUSHROOMS STIR FRIED WITH CAPSICUM,ONION,CARROTS AND INDIAN SPICES",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SPICES FINSIHED WITH CREAM, BUTTER",
+   "dish": "SPICES FINSIHED WITH CREAM, BUTTER",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SKILLET JAMBALAYA",
+   "dish": "SKILLET JAMBALAYA",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "PANKO CRUMBED FISH N CHIPS",
+   "dish": "PANKO CRUMBED FISH N CHIPS",
+   "price": 695,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ALL ORIENTAL MAIN COURSE SERVED WITH STEAM RICE",
+   "dish": "ALL ORIENTAL MAIN COURSE SERVED WITH STEAM RICE",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "STIR FRY CHINESE GREENS VEGETABLES",
+   "dish": "STIR FRY CHINESE GREENS VEGETABLES",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BABY PAK CHOI WITH ROASTED GARLIC",
+   "dish": "BABY PAK CHOI WITH ROASTED GARLIC",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "FAMOUS THAI CURRY",
+   "dish": "FAMOUS THAI CURRY",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "RED CHICKEN THAI CURRY",
+   "dish": "RED CHICKEN THAI CURRY",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "HARA BHARA CHEESE KEBAB",
+   "dish": "HARA BHARA CHEESE KEBAB",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SPICES AND STUFFED WITH CHEESE",
+   "dish": "SPICES AND STUFFED WITH CHEESE",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "MASALA SOYA CHAAP",
+   "dish": "MASALA SOYA CHAAP",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MARINATED WITH TANDOORI MASALA,COOKED IN CLAY OVEN",
+   "dish": "MARINATED WITH TANDOORI MASALA,COOKED IN CLAY OVEN",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ACHARI PANEER TIKKA",
+   "dish": "ACHARI PANEER TIKKA",
+   "price": 525,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "WITH CHARGRILLED PEPPERS AND ONIONS",
+   "dish": "WITH CHARGRILLED PEPPERS AND ONIONS",
+   "price": 565,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CHICKEN MARINATED IN CREAMY PASTE AND INDIAN SPICES COOKED IN TANDOOR",
+   "dish": "CHICKEN MARINATED IN CREAMY PASTE AND INDIAN SPICES COOKED IN TANDOOR",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "BANJARA CHICKEN TIKKA",
+   "dish": "BANJARA CHICKEN TIKKA",
+   "price": 565,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CHICKEN MORSELS MARINATED IN INDIAN SPICES,COOKED IN CLAY OVEN",
+   "dish": "CHICKEN MORSELS MARINATED IN INDIAN SPICES,COOKED IN CLAY OVEN",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MINCED MUTTON MIXED WITH INDIAN SPICES COOKED ON A SKEWER",
+   "dish": "MINCED MUTTON MIXED WITH INDIAN SPICES COOKED ON A SKEWER",
+   "price": 695,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ROOMALI ROTI KATHI ROLLS",
+   "dish": "ROOMALI ROTI KATHI ROLLS",
+   "price": 345,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ZATAR CHICKEN PITA SHAWARMA",
+   "dish": "ZATAR CHICKEN PITA SHAWARMA",
+   "price": 425,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TENDER CHICKEN ,CRISPY VEG SALAD AND HUMMUS",
+   "dish": "TENDER CHICKEN ,CRISPY VEG SALAD AND HUMMUS",
+   "price": 375,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "VEGGIES AND CHEESE QUESADILLAS",
+   "dish": "VEGGIES AND CHEESE QUESADILLAS",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "CHIPOTLE CHICKEN",
+   "dish": "CHIPOTLE CHICKEN",
+   "price": 475,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "AND CHILIES SERRANO AND MELTED CHEESE",
+   "dish": "AND CHILIES SERRANO AND MELTED CHEESE",
+   "price": 445,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "CHIPOTLE RICE AND LOTS OF CHEESE",
+   "dish": "CHIPOTLE RICE AND LOTS OF CHEESE",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "BA ery BS uN",
+   "dish": "BA ery BS uN",
+   "price": 214,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Traditional Margherita",
+   "dish": "Traditional Margherita",
+   "price": 645,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Garden Vegetable",
+   "dish": "Garden Vegetable",
+   "price": 655,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Mexican Salsa",
+   "dish": "Mexican Salsa",
+   "price": 675,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Local Super Greens",
+   "dish": "Local Super Greens",
+   "price": 675,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chicken Tikka Masala",
+   "dish": "Chicken Tikka Masala",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chipotle Spicy Chicken",
+   "dish": "Chipotle Spicy Chicken",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Original Five Vegetable",
+   "dish": "Original Five Vegetable",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Crystal Vegetable Pan Fried Dumpling",
+   "dish": "Crystal Vegetable Pan Fried Dumpling",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "With Chilli Oil",
+   "dish": "With Chilli Oil",
+   "price": 445,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "And Spring Onion",
+   "dish": "And Spring Onion",
+   "price": 445,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Lamb Dum Biryani",
+   "dish": "Lamb Dum Biryani",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Spicy Chicken 65",
+   "dish": "Spicy Chicken 65",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Subz Biryani",
+   "dish": "Subz Biryani",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ROTI-TANDOORI/BUTTER/HARI Mirch",
+   "dish": "ROTI-TANDOORI/BUTTER/HARI Mirch",
+   "price": 75,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "NAAN-PLAIN/BUTTER/GARLIC",
+   "dish": "NAAN-PLAIN/BUTTER/GARLIC",
+   "price": 105,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "PARATHA-LACCHA/PUDINA/HARI MIRCH/AJWAINI",
+   "dish": "PARATHA-LACCHA/PUDINA/HARI MIRCH/AJWAINI",
+   "price": 105,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "KULCHA-ONION/ALOO/PANEER",
+   "dish": "KULCHA-ONION/ALOO/PANEER",
+   "price": 105,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Roomali Roti",
+   "dish": "Roomali Roti",
+   "price": 85,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Steam Rice",
+   "dish": "Steam Rice",
+   "price": 225,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "French Fries",
+   "dish": "French Fries",
+   "price": 295,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Sautee Vegetables",
+   "dish": "Sautee Vegetables",
+   "price": 345,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Masala Papad",
+   "dish": "Masala Papad",
+   "price": 225,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Baked Cheese Cake With Fruit Compote",
+   "dish": "Baked Cheese Cake With Fruit Compote",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Walnut Chocolate Brownie",
+   "dish": "Walnut Chocolate Brownie",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Tea Punch (MUST TRY)",
+   "dish": "Local Tea Punch (MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Desi Gin Collins",
+   "dish": "Desi Gin Collins",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Punjabi Old Fashion",
+   "dish": "Punjabi Old Fashion",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "MY Local Cocktail",
+   "dish": "MY Local Cocktail",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Parsi COCKTAIL(MUST TRY)",
+   "dish": "Parsi COCKTAIL(MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Green Park COLLINS(MUST TRY)",
+   "dish": "Green Park COLLINS(MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Smash",
+   "dish": "Smash",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Refreshing Pan Cosmo",
+   "dish": "Refreshing Pan Cosmo",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Guava MARGARITA(MUST TRY)",
+   "dish": "Spicy Guava MARGARITA(MUST TRY)",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Summer Water Cooler",
+   "dish": "Summer Water Cooler",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Whiskey Sour",
+   "dish": "Whiskey Sour",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Moscow Mule",
+   "dish": "Moscow Mule",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "MAMIE TAYLOR",
+   "dish": "MAMIE TAYLOR",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "MARTINI (CLASSIC/DRY/DIRTY)",
+   "dish": "MARTINI (CLASSIC/DRY/DIRTY)",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "COSMOPOLITAN",
+   "dish": "COSMOPOLITAN",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "LONG ISLAND VARIATIONS (ICE TEA/ BEACH TEA/ TROPICAL TEA/ ELECTRIC TEA)",
+   "dish": "LONG ISLAND VARIATIONS (ICE TEA/ BEACH TEA/ TROPICAL TEA/ ELECTRIC TEA)",
+   "price": 755,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "TUTTY FRUITY LIIT",
+   "dish": "TUTTY FRUITY LIIT",
+   "price": 695,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "VODKA MASALA SODA",
+   "dish": "VODKA MASALA SODA",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "AAM PANNA MOJITO",
+   "dish": "AAM PANNA MOJITO",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "LOCAL RED/WHITE WINE SANGRIA",
+   "dish": "LOCAL RED/WHITE WINE SANGRIA",
+   "price": 695,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Kingfisher 335 1895",
+   "dish": "Kingfisher 335 1895",
+   "price": 3595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Kingfisher Ultra 435 2495",
+   "dish": "Kingfisher Ultra 435 2495",
+   "price": 4795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Kingfisher Ultra Max 455 2585",
+   "dish": "Kingfisher Ultra Max 455 2585",
+   "price": 4845,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Budweiser 435 2495",
+   "dish": "Budweiser 435 2495",
+   "price": 4795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Budweiser Magnum 455 2585",
+   "dish": "Budweiser Magnum 455 2585",
+   "price": 4845,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bira White 435 2495",
+   "dish": "Bira White 435 2495",
+   "price": 4795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bira Blond 355 1995",
+   "dish": "Bira Blond 355 1995",
+   "price": 3795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Miller 385 2195",
+   "dish": "Miller 385 2195",
+   "price": 4195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corona 525 2995",
+   "dish": "Corona 525 2995",
+   "price": 5795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hoegarden 525 2995",
+   "dish": "Hoegarden 525 2995",
+   "price": 5795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Erdinger 525 2995",
+   "dish": "Erdinger 525 2995",
+   "price": 5795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bira nse White",
+   "dish": "Bira nse White",
+   "price": 415,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Blue Label — 23095",
+   "dish": "Blue Label — 23095",
+   "price": 46095,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Royal Salute 1575 16535",
+   "dish": "Royal Salute 1575 16535",
+   "price": 31500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Platinum 885 9295",
+   "dish": "Platinum 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Gold Label 885 9295",
+   "dish": "Gold Label 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Double Black 625 6565",
+   "dish": "Double Black 625 6565",
+   "price": 12500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Monkey Shoulder 595 6195",
+   "dish": "Monkey Shoulder 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Chivas XY 595 6195",
+   "dish": "Chivas XY 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black Label 575 5825",
+   "dish": "Black Label 575 5825",
+   "price": 11500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Chivas Regal 12YRS 575 5825",
+   "dish": "Chivas Regal 12YRS 575 5825",
+   "price": 11500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "DEWAR’S 12YEARS 445 4895",
+   "dish": "DEWAR’S 12YEARS 445 4895",
+   "price": 9545,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Rare 375 4095",
+   "dish": "Rare 375 4095",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "J.W.RED Label 375 4095",
+   "dish": "J.W.RED Label 375 4095",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Ballantine Finest 375 4095",
+   "dish": "Ballantine Finest 375 4095",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenlivet 18YRS 885 9295",
+   "dish": "Glenlivet 18YRS 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenlivet 15YRS 745 9125",
+   "dish": "Glenlivet 15YRS 745 9125",
+   "price": 16995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenlivet 12YRS 595 6195",
+   "dish": "Glenlivet 12YRS 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenfiddich 18YRS 1095 11095",
+   "dish": "Glenfiddich 18YRS 1095 11095",
+   "price": 22095,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenfiddich 15YRS 845 9295",
+   "dish": "Glenfiddich 15YRS 845 9295",
+   "price": 16995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Glenfiddich 12YRS 595 6195",
+   "dish": "Glenfiddich 12YRS 595 6195",
+   "price": 11895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Lagavulin 16YRS 885 9295",
+   "dish": "Lagavulin 16YRS 885 9295",
+   "price": 17700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Talisker 10 YR 725 7615",
+   "dish": "Talisker 10 YR 725 7615",
+   "price": 14500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Laphroaig 10 YR 725 7615",
+   "dish": "Laphroaig 10 YR 725 7615",
+   "price": 14500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Singleton OF Glenord 12YRS 595 6245",
+   "dish": "Singleton OF Glenord 12YRS 595 6245",
+   "price": 11900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bowmore 12YRS 565 5935",
+   "dish": "Bowmore 12YRS 565 5935",
+   "price": 16995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "The Ardmore Legacy 565 5935",
+   "dish": "The Ardmore Legacy 565 5935",
+   "price": 11300,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Woodford Reserve 695 7295",
+   "dish": "Woodford Reserve 695 7295",
+   "price": 13900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels Silver Select 615 6455",
+   "dish": "Jack Daniels Silver Select 615 6455",
+   "price": 12300,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels Single Barrel Select 595 6245",
+   "dish": "Jack Daniels Single Barrel Select 595 6245",
+   "price": 1900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels 525 5895",
+   "dish": "Jack Daniels 525 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jameson Caskmates 375 3995",
+   "dish": "Jameson Caskmates 375 3995",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jameson 355 3895",
+   "dish": "Jameson 355 3895",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black & White 345 3395",
+   "dish": "Black & White 345 3395",
+   "price": 6395,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Teachers Origin 355 3725",
+   "dish": "Teachers Origin 355 3725",
+   "price": 100,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black Dog Triple Gold Reserve 355 3725",
+   "dish": "Black Dog Triple Gold Reserve 355 3725",
+   "price": 6995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Teachers 50 355 3725",
+   "dish": "Teachers 50 355 3725",
+   "price": 6995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jim Beam 315 2895",
+   "dish": "Jim Beam 315 2895",
+   "price": 5295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Black Dog Black Reserve 335 2995",
+   "dish": "Black Dog Black Reserve 335 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Teachers Highland Cream 355 2995",
+   "dish": "Teachers Highland Cream 355 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grants Triple Gold 335 2995",
+   "dish": "Grants Triple Gold 335 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Dewars White Label 335 2995",
+   "dish": "Dewars White Label 335 2995",
+   "price": 5495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Ciroc 595 5895",
+   "dish": "Ciroc 595 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grey Goose 595 5895",
+   "dish": "Grey Goose 595 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Belvedere 595 5895",
+   "dish": "Belvedere 595 5895",
+   "price": 10795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Absolut 415 4095",
+   "dish": "Absolut 415 4095",
+   "price": 995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Ketel One 415 4095",
+   "dish": "Ketel One 415 4095",
+   "price": 995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Smirnoff 315 2995",
+   "dish": "Smirnoff 315 2995",
+   "price": 5295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Artic 315 2995",
+   "dish": "Artic 315 2995",
+   "price": 5295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Tanqueray 10 395 4145",
+   "dish": "Tanqueray 10 395 4145",
+   "price": 900,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Tanqueray 405 3995",
+   "dish": "Tanqueray 405 3995",
+   "price": 395,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bombay Saphire 425 4645",
+   "dish": "Bombay Saphire 425 4645",
+   "price": 8500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Gordons 355 3725",
+   "dish": "Gordons 355 3725",
+   "price": 100,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Beefeater 315 3305",
+   "dish": "Beefeater 315 3305",
+   "price": 6300,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Gin 295 2395",
+   "dish": "Local Gin 295 2395",
+   "price": 4495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hendricks 455 4895",
+   "dish": "Hendricks 455 4895",
+   "price": 9195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corralejo Anejo 750 3935",
+   "dish": "Corralejo Anejo 750 3935",
+   "price": 500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corralejo Reposado 595 3125",
+   "dish": "Corralejo Reposado 595 3125",
+   "price": 5950,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Corralejo Blanco 575 3015",
+   "dish": "Corralejo Blanco 575 3015",
+   "price": 5750,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sauza 355 1865",
+   "dish": "Sauza 355 1865",
+   "price": 3550,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Camino 345 1795",
+   "dish": "Camino 345 1795",
+   "price": 3395,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Lachica 31S 1655",
+   "dish": "Lachica 31S 1655",
+   "price": 3150,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Bacardi 275 2495",
+   "dish": "Bacardi 275 2495",
+   "price": 47195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Old Monk 275 2395",
+   "dish": "Old Monk 275 2395",
+   "price": 4495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Local Brandy",
+   "dish": "Local Brandy",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hennessy Vsop",
+   "dish": "Hennessy Vsop",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Hennessy VS",
+   "dish": "Hennessy VS",
+   "price": 455,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jagermeister 625 3395",
+   "dish": "Jagermeister 625 3395",
+   "price": 6695,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Fire 445 2495",
+   "dish": "Fire 445 2495",
+   "price": 4895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Baileys 455 2595",
+   "dish": "Baileys 455 2595",
+   "price": 4995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sambuca 455 2595",
+   "dish": "Sambuca 455 2595",
+   "price": 4995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jack Daniels Honey 455 2595",
+   "dish": "Jack Daniels Honey 455 2595",
+   "price": 4995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Mateus 7385",
+   "dish": "Mateus 7385",
+   "price": 3735,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Pedrera 655",
+   "dish": "Pedrera 655",
+   "price": 35,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jacobs Creek Chardonnay 775",
+   "dish": "Jacobs Creek Chardonnay 775",
+   "price": 4115,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "AG Forty Seven Chardonnay 875",
+   "dish": "AG Forty Seven Chardonnay 875",
+   "price": 4115,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Fratelli 595",
+   "dish": "Fratelli 595",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Riesling White Wine 495",
+   "dish": "Sula Riesling White Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Savignon Blanc White Wine 495",
+   "dish": "Sula Savignon Blanc White Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grover White Wine 495",
+   "dish": "Grover White Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Jacobs Creek Shiraz 775",
+   "dish": "Jacobs Creek Shiraz 775",
+   "price": 4115,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "AG Forty Seven 875",
+   "dish": "AG Forty Seven 875",
+   "price": 4195,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Satori Merlot Malbec 495",
+   "dish": "Sula Satori Merlot Malbec 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Sula Zinfandel Rose Wine 495",
+   "dish": "Sula Zinfandel Rose Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Grover Red Wine 495",
+   "dish": "Grover Red Wine 495",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  }
+ ]
+}
