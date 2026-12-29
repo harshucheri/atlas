@@ -10,14 +10,32 @@ the sibling atlas-photos clone. Exit code 1 when anything is missing.
 This is the local twin of tools/photo_sweep.py, which asks raw.githubusercontent
 instead. Run this before the push, that one after.
 """
-import glob, json, os, sys
+import glob, json, os, sys, urllib.parse
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from photo_host import BASE, looks_like_wrong_host  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = os.path.join(os.path.dirname(ROOT), 'atlas-photos')
 
 
+def remote_code(path):
+    """HEAD a frame on the host photo_host.py names. 200 means it is served."""
+    import http.client
+    u = urllib.parse.urlsplit(BASE)
+    conn = http.client.HTTPSConnection(u.netloc, timeout=15)
+    try:
+        conn.request('HEAD', u.path + str(path).lstrip('/'))
+        return conn.getresponse().status
+    except Exception as e:                      # network trouble is not a 404
+        return f'error: {e}'
+    finally:
+        conn.close()
+
+
 def main():
-    only = set(sys.argv[1:])
+    remote = '--remote' in sys.argv
+    only = {a for a in sys.argv[1:] if not a.startswith('--')}
     files = sorted(glob.glob(os.path.join(ROOT, 'data', 'cities', '*.json')))
     missing, checked, rows = [], 0, 0
     for fp in files:
@@ -38,9 +56,21 @@ def main():
             if not p:
                 continue
             rows += 1
-            if not os.path.exists(os.path.join(PHOTOS, p)):
+            if remote:
+                code = remote_code(p)
+                if code != 200:
+                    missing.append((slug, r.get('name'), f'{p} ({code})'))
+            elif not os.path.exists(os.path.join(PHOTOS, p)):
                 missing.append((slug, r.get('name'), p))
-    print(f'{checked} city files, {rows} photo_file rows, {len(missing)} missing on disk')
+    where = 'on the host' if remote else 'on disk'
+    print(f'{checked} city files, {rows} photo_file rows, {len(missing)} missing {where}')
+    by_city = {}
+    for slug, _, _ in missing:
+        by_city[slug] = by_city.get(slug, 0) + 1
+    wrong = [c for c, n in by_city.items() if looks_like_wrong_host(n, n)]
+    if wrong:
+        print('  WHOLE CITY MISSING, so suspect the host rather than the city: '
+              + ', '.join(sorted(wrong)) + f' (BASE is {BASE})')
     for slug, name, p in missing:
         print(f'  missing: {slug} | {name} | {p}')
     return 1 if missing else 0
