@@ -1,0 +1,7939 @@
+{
+ "what": "Rows in one city file that share a normalised venue name. Two tiers: exact name+area (160 groups, 567 rows) and name-only within a city (276 groups, 900 rows). Read-only; nothing changed.",
+ "generated": "2026-12-29",
+ "tiers": {
+  "name_and_area": {
+   "groups": 160,
+   "rows": 567
+  },
+  "name_only": {
+   "groups": 276,
+   "rows": 900
+  }
+ },
+ "classes": {
+  "different place_ids (branches)": 257,
+  "no place_id on any row": 13,
+  "one side has an id, the other none": 6
+ },
+ "counts_per_city": {
+  "aberdeen": 1,
+  "abha": 1,
+  "aden": 1,
+  "agadir": 1,
+  "alexandria": 1,
+  "almaty": 2,
+  "alula": 1,
+  "amman": 2,
+  "ankara": 1,
+  "aqaba": 2,
+  "astana": 1,
+  "athens": 3,
+  "auckland": 1,
+  "ayutthaya": 1,
+  "baghdad": 2,
+  "basra": 1,
+  "beersheba": 1,
+  "beijing": 1,
+  "beirut": 1,
+  "belfast": 2,
+  "benghazi": 1,
+  "berlin": 3,
+  "bhopal": 2,
+  "bilbao": 1,
+  "bishkek": 2,
+  "boracay": 2,
+  "bratislava": 2,
+  "bremen": 1,
+  "brest": 1,
+  "budapest": 4,
+  "bulawayo": 1,
+  "burgas": 1,
+  "busan": 1,
+  "cairo": 1,
+  "canberra": 1,
+  "cardiff": 1,
+  "chandigarh": 3,
+  "chania": 2,
+  "chengdu": 1,
+  "chiang-rai": 1,
+  "chongqing": 1,
+  "da-nang": 1,
+  "daegu": 1,
+  "dahab": 1,
+  "dammam": 1,
+  "delhi": 1,
+  "doha": 3,
+  "dublin": 2,
+  "dushanbe": 1,
+  "dusseldorf": 2,
+  "edinburgh": 4,
+  "eilat": 1,
+  "faridabad": 7,
+  "faro": 1,
+  "frankfurt": 1,
+  "fukuoka": 2,
+  "galway": 1,
+  "ghaziabad": 6,
+  "gibraltar": 1,
+  "glasgow": 2,
+  "goa": 4,
+  "greater-noida": 6,
+  "grodno": 1,
+  "guangzhou": 1,
+  "gyeongju": 1,
+  "haifa": 3,
+  "hail": 1,
+  "hakone": 1,
+  "hamburg": 2,
+  "hangzhou": 1,
+  "hanoi": 2,
+  "heraklion": 1,
+  "ho-chi-minh-city": 1,
+  "hong-kong": 2,
+  "hualien": 2,
+  "hurghada": 1,
+  "incheon": 1,
+  "indore": 2,
+  "irbid": 2,
+  "isfahan": 2,
+  "islamabad": 2,
+  "istanbul": 1,
+  "jakarta": 1,
+  "jeddah": 5,
+  "jeju": 1,
+  "jericoacoara": 1,
+  "jerusalem": 1,
+  "kampala": 1,
+  "kaohsiung": 1,
+  "karachi": 2,
+  "kharkiv": 1,
+  "khobar": 1,
+  "kobe": 1,
+  "koh-samui": 1,
+  "kumasi": 1,
+  "kunming": 1,
+  "kuwait-city": 2,
+  "lahore": 1,
+  "latakia": 1,
+  "leeds": 1,
+  "lisbon": 4,
+  "liverpool": 2,
+  "london": 4,
+  "lucknow": 4,
+  "macau": 2,
+  "manchester": 4,
+  "mashhad": 1,
+  "mecca": 2,
+  "medina": 5,
+  "minsk": 4,
+  "misrata": 1,
+  "mukalla": 1,
+  "multan": 1,
+  "naha": 2,
+  "nakuru": 1,
+  "nazare": 1,
+  "nazareth": 1,
+  "netanya": 1,
+  "newcastle-upon-tyne": 2,
+  "nha-trang": 1,
+  "nis": 1,
+  "nizwa": 1,
+  "novi-sad": 2,
+  "ordino": 1,
+  "ostrava": 1,
+  "palanga": 1,
+  "patras": 1,
+  "phu-quoc": 1,
+  "phuket": 1,
+  "porto": 1,
+  "prague": 1,
+  "qingdao": 1,
+  "ramallah": 1,
+  "rethymno": 1,
+  "riyadh": 7,
+  "sana-a": 1,
+  "sapporo": 1,
+  "seoul": 1,
+  "shanghai": 1,
+  "shenzhen": 1,
+  "shymkent": 2,
+  "sofia": 1,
+  "sohar": 1,
+  "struga": 1,
+  "stuttgart": 2,
+  "surabaya": 2,
+  "surat": 3,
+  "suzhou": 1,
+  "tabriz": 1,
+  "tabuk": 2,
+  "taichung": 2,
+  "taif": 1,
+  "tainan": 1,
+  "taipei": 1,
+  "tbilisi": 1,
+  "tel-aviv": 3,
+  "thessaloniki": 2,
+  "tripoli-2": 1,
+  "tripoli": 1,
+  "valletta": 1,
+  "vientiane": 1,
+  "vilnius": 1,
+  "visakhapatnam": 2,
+  "vitebsk": 1,
+  "xi-an": 1,
+  "xiamen": 1,
+  "yanbu": 2,
+  "yerevan": 1,
+  "zlatibor": 1,
+  "zurich": 1
+ },
+ "groups": [
+  {
+   "city": "aberdeen",
+   "name": "Aberdeen Beach",
+   "rows": [
+    58,
+    59
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJF_PQczcPhEgRH0JUz5d7-lA",
+    "ChIJ206KEUIOhEgRL7dTRIccM64"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "abha",
+   "name": "ملاهي العاب سماء بارك",
+   "rows": [
+    2,
+    3,
+    12,
+    21,
+    22,
+    25,
+    30,
+    35,
+    37,
+    38,
+    48,
+    56,
+    60,
+    64,
+    67,
+    69,
+    70,
+    71,
+    74,
+    76,
+    82,
+    87
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "مجمع مروج بلس |",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "As Sarawat",
+    "",
+    "King Abdul Aziz Rd",
+    "Al Bahrain",
+    "Al Dabab",
+    "",
+    "Alarin",
+    "Almahalah",
+    "",
+    "King Abdul Aziz Rd",
+    "King Fahd Rd",
+    ""
+   ],
+   "place_ids": [
+    "ChIJK7E7PZmp_BURN8lWMYPECYw",
+    "ChIJg7pgrVlV4xURvmoFjCZiXQ0",
+    "ChIJ4YvEfb9X4xURGMj96JjSTc0",
+    "ChIJhxYoPGlU4xURgG_INES5e3A",
+    "ChIJ56FPnoRX4xURl4FT_YYMszc",
+    "ChIJrytDc19U4xURcDfOswGnhbQ",
+    "ChIJIdA_k65T4xURV1BE18UlhXE",
+    "ChIJIXlxdCBX4xURqDf014WkLdw",
+    "ChIJ33c-Etiq5BURSTxA9iRAAyQ",
+    "ChIJ5dWVbOFV4xUR5_0McMuFDs8",
+    "ChIJa08WOwBT4xURz9L_qE2CNrY",
+    "ChIJW__BmvdV4xURY1t-6Mo2V-A",
+    "ChIJ52e_SUBV4xURVex0scjDrr0",
+    "ChIJGR425uar_BURnZWvbqEy02Y",
+    "ChIJCZcJfvhT4xURPbFswfrkf_c",
+    "ChIJB7WB_WJV4xURl4l93NgjCOM",
+    "ChIJ61bFIVpV4xURsT-eaGKRo3c",
+    "ChIJTx6zEACr_BURdbq5GFrPdAo",
+    "ChIJKaBr543D_hURVyXgygL0FFY",
+    "ChIJDWa3TUhV4xURzUFW5scbcsg",
+    "ChIJzUOX7Yyr_BUR9jDXgdOarAs",
+    "ChIJgXxX4mBU4xURG9irUVBv0IU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 10,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "aden",
+   "name": "اكاديمية وملاعب اسباير عدن",
+   "rows": [
+    0,
+    12,
+    14
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "QXQC",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ-wAbF8b59T0RzIQA7pGzMCw",
+    "ChIJNVBWAZMdHhYR46i7fTdRUfQ",
+    "ChIJ4x8Hoh339T0R-r-HXMgY3O0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "agadir",
+   "name": "MISTER COOK",
+   "rows": [
+    20,
+    21
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJy8UPKuO3sw0Rx1PI7kE1VqU",
+    "ChIJbzQ3V9G3sw0RglalqAqiaJg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "alexandria",
+   "name": "كشري ع السخن",
+   "rows": [
+    16,
+    35
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJG13GFO3D9RQRY53-1BVR4-k",
+    "ChIJ7bzNcADF9RQR3qsIv_RhBZ4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.9"
+   ]
+  },
+  {
+   "city": "almaty",
+   "name": "Чарынский каньон экскурсии алматы",
+   "rows": [
+    1,
+    42,
+    62
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "ул Жандосова",
+    ""
+   ],
+   "place_ids": [
+    "ChIJH9R6ljhvgzgRcDj7nAnDWS0",
+    "ChIJY62O5iFpgzgR-7jiVEVMOe8",
+    "ChIJW4b5zMpogzgRUyd_mT0Lfq4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "almaty",
+   "name": "Чайхана NAVAT",
+   "rows": [
+    17,
+    21
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJbXloyxlvgzgRswnNIBPm_VY",
+    "ChIJlY1TF_FugzgR5vsFQTILPLw"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "alula",
+   "name": "مطعم شارع تقسيم",
+   "rows": [
+    4,
+    19
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJJ9ZIXgCrpRUR4aJeLtZmgQI",
+    "ChIJfy7zxrmrpRURHS12pCt-rjY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "amman",
+   "name": "مزرعة السوسنة السوداء",
+   "rows": [
+    10,
+    49,
+    112
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Jarash"
+   ],
+   "place_ids": [
+    "ChIJseoJJd-rHBURyUCBJKFMko0",
+    "ChIJ2anw-F-gHBURsCe1UQHCWIg",
+    "ChIJVYI6L0-DHBURNoRDrAHqOPU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.1",
+    "4.4"
+   ]
+  },
+  {
+   "city": "amman",
+   "name": "Chapatti Indian restaurant",
+   "rows": [
+    155,
+    160
+   ],
+   "same_area": false,
+   "areas": [
+    "Wasfi al Tal St",
+    ""
+   ],
+   "place_ids": [
+    "ChIJxRqIagmfHBURBDuWGFMwzTc",
+    "ChIJwUVsEwmfHBURRkUgDbHk49s"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "ankara",
+   "name": "Masabaşı Kebapçısı",
+   "rows": [
+    61,
+    64
+   ],
+   "same_area": false,
+   "areas": [
+    "Kocatepe Mahallesi",
+    "Nasuh Akar"
+   ],
+   "place_ids": [
+    "ChIJhe0_rFRO0xQRLdan8ey4ITM",
+    "ChIJgW6-HUZP0xQRlzmpFu_D_9E"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "aqaba",
+   "name": "القرية المائية شط اليمانية",
+   "rows": [
+    18,
+    40
+   ],
+   "same_area": false,
+   "areas": [
+    "CXRC",
+    "مرسى الصيادين"
+   ],
+   "place_ids": [
+    "ChIJpUcVbXR3ABURflKD2jeeTGY",
+    "ChIJhQEfz6xxABURJyJcBKO7XlA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.9"
+   ]
+  },
+  {
+   "city": "aqaba",
+   "name": "Mirwas Cafe and Restaurant",
+   "rows": [
+    51,
+    65
+   ],
+   "same_area": false,
+   "areas": [
+    "Arab Revolt Plaza",
+    "Royal yacht club، Aqaba"
+   ],
+   "place_ids": [
+    "ChIJ--05du9xABURxUl_kCQPaQY",
+    "ChIJfdrE8TVwABURdmHMbrdk7TE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.8"
+   ]
+  },
+  {
+   "city": "astana",
+   "name": "Открытый аквапарк",
+   "rows": [
+    0,
+    1,
+    22
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "улица Вольфанга"
+   ],
+   "place_ids": [
+    "ChIJA6zOfMWGRUIRBeCQ6n1quwo",
+    "ChIJe842G8-GRUIRa32DT0iHBKM",
+    "ChIJsYpjvWSBRUIRO-KToCn1aAs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.9"
+   ]
+  },
+  {
+   "city": "athens",
+   "name": "Ancient Agora of Athens",
+   "rows": [
+    30,
+    40
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJh3kJ9SK9oRQRyF2qMdo0KUI",
+    "ChIJGey3LgC9oRQR0-xHgOL7j6U"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "athens",
+   "name": "Μουσείο της Πόλεως των Αθηνών – Ίδρυμα Βούρου-Ευταξία",
+   "rows": [
+    50,
+    97,
+    117,
+    191,
+    198,
+    256,
+    257
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJuSlcgzu9oRQRG7XDSEaevWM",
+    "ChIJJcW9bSS9oRQRVhxfyyuzxm4",
+    "ChIJV4tQlyC9oRQRVYlX0eDYRMg",
+    "ChIJG_YSizC9oRQRP4lupGP1K-M",
+    "ChIJsVs_PDG9oRQRZVz7kWowAIw",
+    "ChIJ08E5E129oRQRk6KmSj52e0c",
+    "ChIJD7Jsnzu8oRQRXxZv1X656lo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 6,
+   "rows_with_photo": 7,
+   "ratings": [
+    "4.2",
+    "4.4",
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "athens",
+   "name": "StreetWok",
+   "rows": [
+    177,
+    207
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJCaS50jy9oRQROoGY_8bNmAE",
+    "ChIJF8nnqAeYoRQRHINGRqwZpSM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "auckland",
+   "name": "Goode Brothers",
+   "rows": [
+    33,
+    54
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJRXrk8StJDW0RqUz1eWIHIDU",
+    "ChIJa9wQYUxBDW0RIt0UPmub6CI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "ayutthaya",
+   "name": "มาลี มีหอย",
+   "rows": [
+    22,
+    25,
+    33
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJo3f3RZp14jARbkPDZE4Kals",
+    "ChIJSUikTkuTHTERMIsEenVzpjw",
+    "ChIJR74eJXt04jAR-YZaNmQnib0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "baghdad",
+   "name": "مدينة دجلة المائية",
+   "rows": [
+    6,
+    8,
+    47,
+    48,
+    52,
+    59
+   ],
+   "same_area": false,
+   "areas": [
+    "Adhamiya Palace",
+    "محافظة",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ9fFzkfl5VxURNi9MWRAYywU",
+    "ChIJl6XNIAB_VxURnZfZ-k-X5ps",
+    "ChIJy35Ca654VxURRze2zGIHnD0",
+    "ChIJjQxI4-d5VxURdNt-ldkfCho",
+    "ChIJBW0y0dyBVxUR0vX08In6S4o",
+    "ChIJO7sRLjt5VxURazIlIOE_JLY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.0",
+    "4.3",
+    "4.6",
+    "4.9"
+   ]
+  },
+  {
+   "city": "baghdad",
+   "name": "Ridha Alwan Coffee",
+   "rows": [
+    11,
+    12
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJfU-hdcF_VxURET3sybQDLL4",
+    "ChIJdZjolZaBVxURwHJ0EUrRwbM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "basra",
+   "name": "مدينه بصره لاند",
+   "rows": [
+    0,
+    6,
+    11,
+    12
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "GQWW",
+    ""
+   ],
+   "place_ids": [
+    "ChIJi6aQHbCZxD8R2Q_vz01ubbg",
+    "ChIJD6jq8cubxD8R-csSwl3Lf84",
+    "ChIJcTnmliOZxD8R7fgKsz4SaXQ",
+    "ChIJ4WtyOVebxD8RN_DWJ0zzK84"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.1",
+    "4.5"
+   ]
+  },
+  {
+   "city": "beersheba",
+   "name": "גומבה באר שבע - יס פלאנט",
+   "rows": [
+    0,
+    17,
+    42
+   ],
+   "same_area": false,
+   "areas": [
+    "באר שבע",
+    "Be'er Sheva",
+    ""
+   ],
+   "place_ids": [
+    "ChIJm73NUydmAhURz15JLx_12CQ",
+    "ChIJcdWsX0lmAhURw9pwyg4R8XM",
+    "ChIJ055tHIBnAhURElIKzRDfa3o"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.6"
+   ]
+  },
+  {
+   "city": "beijing",
+   "name": "北京鼓楼和钟楼",
+   "rows": [
+    4,
+    8,
+    37
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Xicheng District"
+   ],
+   "place_ids": [
+    "ChIJWdpEnCtT8DUR_zktyc2S2lE",
+    "ChIJ-RMQ-mSs8TURTjdd2sb9alc",
+    "ChIJ3VuCMRhT8DURYtitfCs9l3I"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "beirut",
+   "name": "مطعم الجواد فرع الشياح",
+   "rows": [
+    10,
+    48,
+    53
+   ],
+   "same_area": false,
+   "areas": [
+    "كاليري سمعان، Bayrut",
+    "",
+    "VFVX"
+   ],
+   "place_ids": [
+    "ChIJBcCC4G4XHxURmowOEvm1Ci4",
+    "ChIJNVRUTqQRHxURhDEp-oF61fM",
+    "ChIJKfZhyN8WHxUROTSovy1BdDU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.2",
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "belfast",
+   "name": "Giants Causeway Tour",
+   "rows": [
+    3,
+    4
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ2zNJBVYIYUgRFzw7u6-Q5QY",
+    "ChIJ7043IfEIYUgRiW2P8OJ24PA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "belfast",
+   "name": "Maggie Mays Belfast Cafe",
+   "rows": [
+    72,
+    106
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJGW89NskJYUgRQu-6yQBK4jQ",
+    "ChIJw2Beh-4IYUgRnNTZHlIQgCg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "benghazi",
+   "name": "الكورنيش",
+   "rows": [
+    1,
+    3
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJEx1uJuQdgxMRnEjOzaM8mLo",
+    "ChIJ0941yakdgxMRtungZ_Pjn4M"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.1"
+   ]
+  },
+  {
+   "city": "berlin",
+   "name": "Rüyam Gemüse Kebab",
+   "rows": [
+    82,
+    276
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Berlin-Bezirk Pankow"
+   ],
+   "place_ids": [
+    "ChIJ_UftzEFQqEcRaR1V3JDyRrQ",
+    "ChIJk2RWp_9RqEcRGouaKUdZcFg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.9"
+   ]
+  },
+  {
+   "city": "berlin",
+   "name": "Bilakiss",
+   "rows": [
+    89,
+    277
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Berlin-Bezirk Pankow"
+   ],
+   "place_ids": [
+    "ChIJS3h-BCNPqEcRKjb-c997lIU",
+    "ChIJ55SmegZSqEcR3kJfRb47zMQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.9"
+   ]
+  },
+  {
+   "city": "berlin",
+   "name": "Burgers Berlin",
+   "rows": [
+    247,
+    254
+   ],
+   "same_area": false,
+   "areas": [
+    "Berlin-Bezirk Charlottenburg-Wilmersdorf",
+    "Berlin-Bezirk Friedrichshain-Kreuzberg"
+   ],
+   "place_ids": [
+    "ChIJx1ivY-BQqEcRVw28C0LOcoo",
+    "ChIJgwSNNvdOqEcRbRgJFv8hHwI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "bhopal",
+   "name": "Naveen's Bapu Ki Kutia",
+   "rows": [
+    65,
+    171
+   ],
+   "same_area": false,
+   "areas": [
+    "Gulmohar Colony",
+    "Maharana Pratap Nagar"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.3"
+   ]
+  },
+  {
+   "city": "bhopal",
+   "name": "Manohar Dairy And Restaurant",
+   "rows": [
+    118,
+    163
+   ],
+   "same_area": false,
+   "areas": [
+    "Maharana Pratap Nagar",
+    "Peer Gate Area"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "bilbao",
+   "name": "GOIKO",
+   "rows": [
+    115,
+    144
+   ],
+   "same_area": false,
+   "areas": [
+    "Bizkaia",
+    "Vizcaya"
+   ],
+   "place_ids": [
+    "ChIJC3T_eiZQTg0RJBuIUKvS9-Q",
+    "ChIJqzDTPPZPTg0RDoZPUoYgp3E"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.6"
+   ]
+  },
+  {
+   "city": "bishkek",
+   "name": "Иллюзион Парк Развлечений",
+   "rows": [
+    2,
+    38,
+    67
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "VJHG"
+   ],
+   "place_ids": [
+    "ChIJU1VilTO2njgR8BzrFTHgSLE",
+    "ChIJPx6iuue1njgRZ1zN-salCLw",
+    "ChIJA5r-_by3njgRdda3HgR6zxQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.5",
+    "4.9"
+   ]
+  },
+  {
+   "city": "bishkek",
+   "name": "NAVAT",
+   "rows": [
+    8,
+    18
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJhw4nJ9-3njgRNpo3lP9lFaY",
+    "ChIJt3K42cm3njgR_gH6o8lWlqM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "boracay",
+   "name": "The Sunny Side Cafe",
+   "rows": [
+    2,
+    19
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ6wnlDZ4-pTMR67jiJhi5izc",
+    "ChIJ2ZYowHw9pTMRf_vCEbNCJzc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "boracay",
+   "name": "White Beach",
+   "rows": [
+    31,
+    34
+   ],
+   "same_area": false,
+   "areas": [
+    "White Beach",
+    ""
+   ],
+   "place_ids": [
+    "ChIJa0aowyI8pTMRsvScrmZRPkQ",
+    "ChIJJ01Nlto9pTMRrLZpgZBeyZA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "bratislava",
+   "name": "MONDIEU",
+   "rows": [
+    58,
+    133
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Bratislava-Staré Mesto"
+   ],
+   "place_ids": [
+    "ChIJi4rCAGOJbEcR0XxcRQfJB5k",
+    "ChIJn9HTrEKJbEcRoqoIYd1DQYI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.8"
+   ]
+  },
+  {
+   "city": "bratislava",
+   "name": "Chernomorka",
+   "rows": [
+    88,
+    107
+   ],
+   "same_area": false,
+   "areas": [
+    "Bratislava-Petržalka",
+    "Bratislava-Staré Mesto"
+   ],
+   "place_ids": [
+    "ChIJOd6RFACJbEcRJLyPmwPO9cs",
+    "ChIJgWGgiaiJbEcREe3iVlPUSQI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "bremen",
+   "name": "PAPAI‘S",
+   "rows": [
+    49,
+    113
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Bremen-Östliche Vorstadt"
+   ],
+   "place_ids": [
+    "ChIJ168DbyMpsUcRHC_19dp_Mtg",
+    "ChIJZRTdzZgnsUcRc6trz2PJfbs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "brest",
+   "name": "Легкоатлетический манеж Брестского областного ЦОРа по легкой атлетике",
+   "rows": [
+    6,
+    27,
+    37
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJAQAwQ50OIUcRbr1VygVRTJQ",
+    "ChIJg_2pd-kLIUcRUIuzocEV4eM",
+    "ChIJe_XpHM4JIUcRLavf7wdzZWI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "budapest",
+   "name": "Spicy Fish Budapest",
+   "rows": [
+    182,
+    205
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJnWZlkczcQUcRBPIVLu5ct-E",
+    "ChIJh3CcIwDdQUcRFzxQPY55Rk4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.8"
+   ]
+  },
+  {
+   "city": "budapest",
+   "name": "Cafe Muse",
+   "rows": [
+    242,
+    260
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJNSwkrobdQUcRVcZfg6z-6Q4",
+    "ChIJyR4uVgDdQUcR_0RyeicbNFs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "budapest",
+   "name": "Wasabi Running Sushi & Wok Restaurant",
+   "rows": [
+    247,
+    271
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJv1LCVQ3cQUcRldzBiOLOL3g",
+    "ChIJIzorjTfZQUcR80Q7K7B3X2A"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.9"
+   ]
+  },
+  {
+   "city": "budapest",
+   "name": "Antalya Kebab",
+   "rows": [
+    266,
+    276
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJQYHQLAzcQUcRmkWGxSb0mwg",
+    "ChIJW4mq4m7cQUcRZK5CJB8WDhA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "bulawayo",
+   "name": "KFC Bulawayo",
+   "rows": [
+    1,
+    3
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJB2bEYedVtR4RCjlVw8SUmys",
+    "ChIJXUCe3RxUtR4RtEDENERyRgs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.9"
+   ]
+  },
+  {
+   "city": "burgas",
+   "name": "Механа \"Боженско ханче\"",
+   "rows": [
+    29,
+    49,
+    61,
+    64,
+    68
+   ],
+   "same_area": false,
+   "areas": [
+    "Sunny Beach",
+    "Бургас",
+    "Sarafovo",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJc_4tzE6fpkARAWrGYePFwK8",
+    "ChIJaSHGkK6PpkARRLxi2xug-Mw",
+    null,
+    null,
+    null
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.2",
+    "4.5",
+    "8.5",
+    "9.1",
+    "9.4"
+   ]
+  },
+  {
+   "city": "busan",
+   "name": "키드키득파크",
+   "rows": [
+    10,
+    16,
+    44
+   ],
+   "same_area": false,
+   "areas": [
+    "Choeup-dong",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJq6qqlTLraDURyg2kpzYAnLM",
+    "ChIJH2rHl0bEaDURoiPYYG3TKQs",
+    "ChIJVVVVVWTraDURZi-D6YCQOc0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.6"
+   ]
+  },
+  {
+   "city": "cairo",
+   "name": "أبو الزوز - مقهى و مطعم سوري",
+   "rows": [
+    24,
+    43
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJeY2D6mxBWBQROeKVLb4f7Hg",
+    "ChIJs3T5U8ZAWBQRspJeO3FnG80"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "canberra",
+   "name": "Commonwealth Park",
+   "rows": [
+    47,
+    57
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJVUqSIW1NFmsRxBZ-iEcTQeE",
+    "ChIJ8SE1ZdxNFmsRRqwAFLPV0TM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6"
+   ]
+  },
+  {
+   "city": "cardiff",
+   "name": "Cosy Club",
+   "rows": [
+    90,
+    95
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJW8AGzbYcbkgRpO8Fmk5Z7ao",
+    "ChIJfcMH068DbkgRAiXtEnBr8Co"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "chandigarh",
+   "name": "Olive Café & Bar",
+   "rows": [
+    74,
+    139
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Sector 26"
+   ],
+   "place_ids": [
+    "950575f59da827a4",
+    null
+   ],
+   "class": "one side has an id, the other none",
+   "rows_with_hours": 1,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "chandigarh",
+   "name": "NIK BAKER'S",
+   "rows": [
+    84,
+    129
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Sector 35"
+   ],
+   "place_ids": [
+    "c3d2a0519893f6b6",
+    null
+   ],
+   "class": "one side has an id, the other none",
+   "rows_with_hours": 1,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "chandigarh",
+   "name": "The Coffee Bean & Tea Leaf",
+   "rows": [
+    143,
+    208
+   ],
+   "same_area": false,
+   "areas": [
+    "Hotel Aroma Chandigarh, Sector 22",
+    "Sector 5, Panchkula"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.3"
+   ]
+  },
+  {
+   "city": "chania",
+   "name": "Monogram",
+   "rows": [
+    89,
+    121
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ-1JKH4l9nBQRS2IvCcpKl4E",
+    "ChIJOTe73CV9nBQRfuKNn0IV4SM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "chania",
+   "name": "Τα Χάλκινα",
+   "rows": [
+    104,
+    117
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJZxBWV7x9nBQRXQq1K7PIPxk",
+    "ChIJld8cKQZ9nBQRGO5ilSN6OzA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.9"
+   ]
+  },
+  {
+   "city": "chengdu",
+   "name": "三星堆博物馆",
+   "rows": [
+    1,
+    8,
+    10,
+    13,
+    18
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJk3swW5Et8DYR8PU2qCpJ2cE",
+    "ChIJcbd50jrF7zYRnytgUX55Sio",
+    "ChIJIT0ZCOPE7zYR30Zs5J35lxY",
+    "ChIJB-sN9r7E7zYRpO3Fn32G9dk",
+    "ChIJORlPI1fF7zYRsYvyKa-y8xo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.3",
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "chiang-rai",
+   "name": "Singha Park",
+   "rows": [
+    9,
+    49
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJB3lHkOIP1zARcZNDCfCwG4g",
+    "ChIJBySM7OMP1zAR9WcDInWVYsM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "chongqing",
+   "name": "山城步道",
+   "rows": [
+    1,
+    15
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Yuzhong District"
+   ],
+   "place_ids": [
+    "ChIJcWb-7JE0kzYR0ldvdAo05gU",
+    "ChIJQyN9t5o0kzYR9LDMylVSdUM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "da-nang",
+   "name": "Ba Na Hills",
+   "rows": [
+    34,
+    39
+   ],
+   "same_area": false,
+   "areas": [
+    "Thôn An Sơn",
+    ""
+   ],
+   "place_ids": [
+    "ChIJyWFmArX3QTERon6tUT6re4Q",
+    "ChIJF8yRoecZQjERdDBeBdSRD-Y"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "daegu",
+   "name": "푸른회식당",
+   "rows": [
+    1,
+    6,
+    9,
+    13,
+    14,
+    22,
+    26,
+    28,
+    31,
+    34,
+    37,
+    41,
+    46,
+    47
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "Dalgubeol-daero",
+    "",
+    "Jungang-daero",
+    "",
+    "",
+    "Palgong-ro",
+    "Misulgwan-ro",
+    "Gyeongsanggamyeong-gil",
+    "Seongdang-dong",
+    "Wolseong-dong"
+   ],
+   "place_ids": [
+    "ChIJ-bDw6IfjZTURSW_3602JnpI",
+    "ChIJZ7_rxcHjZTURelbrnyKCoUw",
+    "ChIJa6BSCTf7ZTUR-3vGpy-sZsc",
+    "ChIJE-TASt7hZTURv5R4m5yR9YY",
+    "ChIJDY3R8FnlZTURAFy3pXgVkQg",
+    "ChIJn2xfoiPgZTUR1M160DJRDe4",
+    "ChIJq4rBvtzjZTURUbVjbfF--ZE",
+    "ChIJP_Ql0Wz7ZTURCx3CNMPi9ss",
+    "ChIJ5R6DSEDjZTURPMxb-lbjttw",
+    "ChIJT0Ha9x7gZTURRrcY1H0jHCk",
+    "ChIJQabAfbIJZjURe5ahqhZziJg",
+    "ChIJR1Jc2cLjZTURCreqAI1oqfY",
+    "ChIJ9zS39ZnkZTURjEm8dEZnWv8",
+    "ChIJ1XE-E83kZTURc4rfkyPWZA8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 6,
+   "ratings": [
+    "4.0",
+    "4.1",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "dahab",
+   "name": "منطقة الشقوق الزلزالية - راس مملح - محمية راس أبو جالوم",
+   "rows": [
+    18,
+    21
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJv2IRjfEuqxURofjUmDTKVpE",
+    "ChIJx_BXKZRLqxUR2Qu3eEeBHlc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "dammam",
+   "name": "تأجير قوارب بوسعود( قارب )",
+   "rows": [
+    3,
+    5,
+    8,
+    37,
+    65,
+    71,
+    78,
+    111,
+    113,
+    115,
+    119,
+    120
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "King Faisal Ibn Abd Al Aziz",
+    "Ash Shati Al Gharbi",
+    "",
+    "",
+    "Al Itisalat",
+    "الشارع الثامن و العشرون، King Saud St",
+    "mohamed bin fahd",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJAd8220DfST4Rtyirvwkafjw",
+    "ChIJ6a6Ys5nDST4RFY--kIlTSLU",
+    "ChIJ4aPAE3znST4RUskMjOLo6So",
+    "ChIJW4NaMz75ST4RLkqRAqaP7ns",
+    "ChIJi4QNFGDjST4Rn_2vaokAaFk",
+    "ChIJ983FtCn9ST4R_xadjWEUT3U",
+    "ChIJe6qcIJD8ST4Riq6U4PpQbSA",
+    "ChIJVxpWoKz9ST4R0QH-Ucl-fwo",
+    "ChIJS5adJML7ST4RzNi3udm9cFo",
+    "ChIJ4xeJYX77ST4RPIQnISrE4J4",
+    "ChIJM5CepqDlST4RsYku4YF7ab8",
+    "ChIJ1ShjTz77ST4RmmXn_RJlHqw"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.7",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "delhi",
+   "name": "Cafe Delhi Heights",
+   "rows": [
+    336,
+    491
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "doha",
+   "name": "سوق واقف للفنون",
+   "rows": [
+    27,
+    79
+   ],
+   "same_area": true,
+   "areas": [
+    "المدينة الرياضية",
+    ""
+   ],
+   "place_ids": [
+    "ChIJX1nczI3FRT4R3ZH1VKYQN5Y",
+    "ChIJZ6pOSeXbRT4RAL3gdTVDkNU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "doha",
+   "name": "Shake Shack",
+   "rows": [
+    71,
+    142
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Villaggio Al Waab St"
+   ],
+   "place_ids": [
+    "ChIJbZ8WwbPFRT4Rkrtps8BWimY",
+    "ChIJxRlEhzzaRT4Raf8TOvcU7x8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "doha",
+   "name": "Asha's",
+   "rows": [
+    141,
+    143
+   ],
+   "same_area": false,
+   "areas": [
+    "Umm Salal Muhammed",
+    "Villaggio Al Waab St"
+   ],
+   "place_ids": [
+    "ChIJGyejVhjdRT4RvPfwaYm4YkQ",
+    "ChIJ05bYhTzaRT4RSH0YsDj4meQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "dublin",
+   "name": "Dublin Bay Cruises",
+   "rows": [
+    7,
+    16
+   ],
+   "same_area": false,
+   "areas": [
+    "Grand Canal Dock",
+    "Co. Dublin"
+   ],
+   "place_ids": [
+    "ChIJgcStW-0OZ0gRG5fTIvaL9bk",
+    "ChIJc0iYrT0GZ0gRnWp4Os-5GNs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "dublin",
+   "name": "Bunsen",
+   "rows": [
+    183,
+    247
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJH6vzLJ4OZ0gRzfro_Y_9L00",
+    "ChIJN-GJ9JsOZ0gRoWEJxDXzCJU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6"
+   ]
+  },
+  {
+   "city": "dushanbe",
+   "name": "Кули Душанбе",
+   "rows": [
+    0,
+    22
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJl-yW3pQttDgRa-2oy_5a42o",
+    "ChIJ8V-2SrbTtTgRztwRZinbU28"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "dusseldorf",
+   "name": "Cloud Kitchen",
+   "rows": [
+    68,
+    177
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJR7aPb4fJuEcRswplSBRmwew",
+    "ChIJeVxuF87LuEcRtn3Pf4qzo9s"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "dusseldorf",
+   "name": "Bob & Mary",
+   "rows": [
+    81,
+    141
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJe8boMXPKuEcRtAQZTpud4ug",
+    "ChIJ7WrJdhfKuEcRT3kpsNYtRtE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "edinburgh",
+   "name": "Bread Meats Bread",
+   "rows": [
+    105,
+    215
+   ],
+   "same_area": false,
+   "areas": [
+    "Old Town",
+    "New Town"
+   ],
+   "place_ids": [
+    "ChIJB5uXNn_Hh0gRqnK4WRfujgM",
+    "ChIJDZ3ed6LHh0gRqpzFJvIwCZc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "edinburgh",
+   "name": "German Doner Kebab (GDK)",
+   "rows": [
+    131,
+    214
+   ],
+   "same_area": false,
+   "areas": [
+    "Old Town",
+    "New Town"
+   ],
+   "place_ids": [
+    "ChIJM0WHLC3Hh0gRj3D1RbocDko",
+    "ChIJ21G3EfjHh0gRNqFubP2nw2s"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "edinburgh",
+   "name": "Maki & Ramen",
+   "rows": [
+    146,
+    226
+   ],
+   "same_area": false,
+   "areas": [
+    "Old Town",
+    "New Town"
+   ],
+   "place_ids": [
+    "ChIJP0EeurvHh0gRmnDAImbv8jI",
+    "ChIJkcUsjaHHh0gRmugmiDsGz2k"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "edinburgh",
+   "name": "Beijing Banquet",
+   "rows": [
+    153,
+    203
+   ],
+   "same_area": false,
+   "areas": [
+    "Gorgie",
+    ""
+   ],
+   "place_ids": [
+    "ChIJbdwoDJ3Gh0gRCGlAX4Hxu_U",
+    "ChIJGTApXya5h0gR8Gl4mcsbBD0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "eilat",
+   "name": "סתלבט על המים",
+   "rows": [
+    3,
+    4,
+    6,
+    22,
+    33,
+    40,
+    52,
+    59,
+    66
+   ],
+   "same_area": false,
+   "areas": [
+    "Dolphin Reef",
+    "HaMayim St",
+    "",
+    "",
+    "",
+    "מלון המלך שלמה",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJJVSKxcxzABUR1gjCAgF_Zss",
+    "ChIJkQODlXhxABURPzS8PXVVDws",
+    "ChIJLd_dfItxABURdOgQOzNrZX0",
+    "ChIJGRzOsWZzABURvUSOvwNOWuM",
+    "ChIJua_Lnj5yABURNj6bJvkebjM",
+    "ChIJ67-_L-VxABURFyBhxrW-dgw",
+    "ChIJR8VqS3ZxABURwpAKc7li1rI",
+    "ChIJmQ8F4vVxABUR1SI-Y9fUjdM",
+    "ChIJr5f4hmRxABURL7pHtS46Zd4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.4",
+    "4.7",
+    "4.8",
+    "5.0"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Galaxy Laser Tag",
+   "rows": [
+    2,
+    26
+   ],
+   "same_area": true,
+   "areas": [
+    "New Industrial Township",
+    "New Industrial Township"
+   ],
+   "place_ids": [
+    "3b36a35b7b01186b",
+    "ChIJjfLTqFfdDDkRaxgBe1ujNjs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 0,
+   "ratings": [
+    "5.0"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Raja Nahar Singh Palace",
+   "rows": [
+    45,
+    88
+   ],
+   "same_area": false,
+   "areas": [
+    "Ballabhgarh",
+    ""
+   ],
+   "place_ids": [
+    "ChIJRxAFBIPbDDkRNOOgQucbyQQ",
+    "4c91be742a0e334"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Shiv Mandir",
+   "rows": [
+    49,
+    69
+   ],
+   "same_area": false,
+   "areas": [
+    "Chawla Colony",
+    "NIT"
+   ],
+   "place_ids": [
+    "ChIJZYWrb5DbDDkRfMCtIY5ni8E",
+    "ChIJz4xR7xzcDDkR9R6N2qU-RkY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Singh Sabha Gurudwara",
+   "rows": [
+    50,
+    64
+   ],
+   "same_area": false,
+   "areas": [
+    "Chawla Colony",
+    "NIT"
+   ],
+   "place_ids": [
+    "ChIJzVKdH5DbDDkRPSHX2uU9IJ0",
+    "ChIJe0svDjTcDDkR8V1zjUcdnHE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Shri Maharani Vaishno Devi Mandir",
+   "rows": [
+    57,
+    59
+   ],
+   "same_area": false,
+   "areas": [
+    "New Industrial Township",
+    "NIT"
+   ],
+   "place_ids": [
+    "b8330da696368469",
+    "ChIJ5-A1UzvcDDkRaYQ2lqYNM7g"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Parson Temple, Faridabad, village Ankhir",
+   "rows": [
+    108,
+    145
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "691674f3e49c9999",
+    "ChIJPcO7axPeDDkRmZmc5PN0Fmk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "name": "Leisure Valley park",
+   "rows": [
+    111,
+    152
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "eafc8bc7824ce4d9",
+    "ChIJVxCG2wDeDDkR2eRMgseL_Oo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.1"
+   ]
+  },
+  {
+   "city": "faro",
+   "name": "Cidade Velha",
+   "rows": [
+    22,
+    32
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJr1AIBMFSBQ0Rft78zIKeHfo",
+    "ChIJWymHr8FSBQ0Rgus4k9w8n6Q"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "frankfurt",
+   "name": "JAMY’S Burger",
+   "rows": [
+    141,
+    182
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Frankfurt am Main-Innenstadt I"
+   ],
+   "place_ids": [
+    "ChIJOZR9Q58OvUcRYhIp-GACRFE",
+    "ChIJY8-o4qUOvUcRi4gA-MgGyCM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "fukuoka",
+   "name": "柳川川下り 伯舟観光",
+   "rows": [
+    6,
+    7,
+    25
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJFfYWXmlNQDUR483UzZ96bWk",
+    "ChIJo5dsV6eNQTURlDj9Epk_8Po",
+    "ChIJ_QTFQXqRQTURvX2aemXQ24M"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.6",
+    "5.0"
+   ]
+  },
+  {
+   "city": "fukuoka",
+   "name": "Tenjin Central Park",
+   "rows": [
+    62,
+    87
+   ],
+   "same_area": false,
+   "areas": [
+    "Chuo",
+    "Nishinakasu"
+   ],
+   "place_ids": [
+    "ChIJAUWrm5GRQTURiPRfQmao_JE",
+    "ChIJIcZZwZORQTUR6Ypl2pPcMcs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.1",
+    "4.2"
+   ]
+  },
+  {
+   "city": "galway",
+   "name": "Great Escape Rooms Galway",
+   "rows": [
+    28,
+    31
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ1ckrVeWWW0gRkcK4aMQWD1E",
+    "ChIJtVJKb--WW0gR7C7p_OkJVE8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8",
+    "5.0"
+   ]
+  },
+  {
+   "city": "ghaziabad",
+   "name": "Drizzling Land",
+   "rows": [
+    9,
+    46
+   ],
+   "same_area": false,
+   "areas": [
+    "Duhai",
+    ""
+   ],
+   "place_ids": [
+    "ChIJwQcqDVjxDDkRE1P2nBQDC4I",
+    "820b03149cf65313"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "ghaziabad",
+   "name": "Ambedkar Park",
+   "rows": [
+    86,
+    118,
+    198
+   ],
+   "same_area": false,
+   "areas": [
+    "Loni",
+    "Naya Ganj",
+    "Vaishali"
+   ],
+   "place_ids": [
+    "ChIJvz3fj87-DDkR2KwXnRAQ5yM",
+    "ChIJAQAAsLXxDDkRDEJV2ueJsl8",
+    "ChIJ1Y3Bl9n6DDkRqXWuB8FPQYg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.0",
+    "4.1",
+    "4.2"
+   ]
+  },
+  {
+   "city": "ghaziabad",
+   "name": "City Forest Park-Ghaziabad",
+   "rows": [
+    107,
+    161
+   ],
+   "same_area": false,
+   "areas": [
+    "Mohan Nagar",
+    ""
+   ],
+   "place_ids": [
+    "ChIJAcC6MY7wDDkRO9vzVykIkW8",
+    "6f91082957f3db3b"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.1"
+   ]
+  },
+  {
+   "city": "ghaziabad",
+   "name": "ISKCON Temple, Ghaziabad",
+   "rows": [
+    125,
+    160
+   ],
+   "same_area": false,
+   "areas": [
+    "Raj Nagar",
+    ""
+   ],
+   "place_ids": [
+    "ChIJb-hyppnxDDkRIO4DMkSotpM",
+    "93b6a8443203ee20"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "ghaziabad",
+   "name": "Central Park.",
+   "rows": [
+    129,
+    193,
+    210
+   ],
+   "same_area": false,
+   "areas": [
+    "Raj Nagar",
+    "Vaishali",
+    "Vasundhara"
+   ],
+   "place_ids": [
+    "ChIJR2Q7hKHxDDkRVXlxzpHuosE",
+    "ChIJ6x10rtr6DDkRS9rDe1DA4wA",
+    "ChIJ04oNH3bwDDkRan3HrtgFHgA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 3,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.0",
+    "4.2",
+    "4.4"
+   ]
+  },
+  {
+   "city": "ghaziabad",
+   "name": "Ramlila Maidan",
+   "rows": [
+    132,
+    196
+   ],
+   "same_area": false,
+   "areas": [
+    "Raj Nagar",
+    "Vaishali"
+   ],
+   "place_ids": [
+    "ChIJ_wVs0KLxDDkRivOSPSndQXk",
+    "ChIJfQeS1tb6DDkR7Rz77w-M0Ms"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "gibraltar",
+   "name": "Europa Point",
+   "rows": [
+    16,
+    18
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJPawWRPy_DA0Rj7CHreBCZro",
+    "ChIJU2cP7AW_DA0RvIiTaPNc-hY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "glasgow",
+   "name": "German Doner Kebab (GDK)",
+   "rows": [
+    97,
+    115
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJYbbR7JNFiEgR6fJpWPR8ASo",
+    "ChIJF-slLkpFiEgRP8bEYqCCjEA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "glasgow",
+   "name": "Maki & Ramen",
+   "rows": [
+    108,
+    114,
+    116
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJQYncX_JFiEgRLjeetMiMfFE",
+    "ChIJHbP1jvpFiEgRwQl6Mop1zek",
+    "ChIJmdHsz5FFiEgR8ikgF5qNDu0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "goa",
+   "name": "Benaulim Beach",
+   "rows": [
+    34,
+    84
+   ],
+   "same_area": false,
+   "areas": [
+    "City centre",
+    "Margao"
+   ],
+   "place_ids": [
+    "ChIJg15sBGy0vzsRh092Ust9yHk",
+    "9132af58632653a1"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "goa",
+   "name": "Joggers Park",
+   "rows": [
+    39,
+    117
+   ],
+   "same_area": false,
+   "areas": [
+    "City centre",
+    ""
+   ],
+   "place_ids": [
+    "ChIJySjeF4vHvzsR5dGfn58B8qI",
+    "ChIJ_81S2ZbAvzsR14m1Z-okT-I"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "goa",
+   "name": "Sinquerim Beach",
+   "rows": [
+    57,
+    151
+   ],
+   "same_area": false,
+   "areas": [
+    "Candolim",
+    ""
+   ],
+   "place_ids": [
+    "3024caf66e2c44d1",
+    "ChIJn5OqQp7BvzsR7YB4KherD64"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "goa",
+   "name": "Colva Beach",
+   "rows": [
+    71,
+    87
+   ],
+   "same_area": false,
+   "areas": [
+    "City centre",
+    "Margao"
+   ],
+   "place_ids": [
+    "ChIJo3Ithhi0vzsRNQmtLCAb3rU",
+    "dce391a6dc78bdd2"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "greater-noida",
+   "name": "Masti Zone",
+   "rows": [
+    13,
+    18
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ502Um1jvDDkRzITeb-nk35g",
+    "ChIJVVVV-TDADDkRGAfg1cvZPyU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "greater-noida",
+   "name": "Samrat Mihir Bhoj Park",
+   "rows": [
+    33,
+    39
+   ],
+   "same_area": false,
+   "areas": [
+    "Alpha II",
+    "Beta II"
+   ],
+   "place_ids": [
+    "ChIJHYCZyobqDDkRUxNjrVZXFsg",
+    "c8165756ad631353"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "greater-noida",
+   "name": "Alpha 2 Park",
+   "rows": [
+    34,
+    41
+   ],
+   "same_area": false,
+   "areas": [
+    "Alpha II",
+    "Beta II"
+   ],
+   "place_ids": [
+    "ChIJB7ppT8brDDkRshQ2gKAGJng",
+    "782606a0803614b2"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "greater-noida",
+   "name": "City Park greater Noida",
+   "rows": [
+    38,
+    70
+   ],
+   "same_area": false,
+   "areas": [
+    "Beta II",
+    "Kasna"
+   ],
+   "place_ids": [
+    "bb4a235bcd589d62",
+    "ChIJibJEcKrrDDkRYp1YzVsjSrs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "greater-noida",
+   "name": "Surajpur Wetland",
+   "rows": [
+    40,
+    110
+   ],
+   "same_area": false,
+   "areas": [
+    "Beta II",
+    "Surajpur"
+   ],
+   "place_ids": [
+    "e0d2bb749bdd1a7c",
+    "ChIJtYH_j8brDDkRfBrdm3S70uA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "greater-noida",
+   "name": "Lovers' Park",
+   "rows": [
+    81,
+    105
+   ],
+   "same_area": false,
+   "areas": [
+    "Knowledge Park II",
+    "Shafipur"
+   ],
+   "place_ids": [
+    "ChIJK_H9UHTqDDkRIGennqqSMIA",
+    "803092aa9ea76720"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.0"
+   ]
+  },
+  {
+   "city": "grodno",
+   "name": "Гродзенская абласная філармонія",
+   "rows": [
+    3,
+    8,
+    12,
+    16
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "Hrodna"
+   ],
+   "place_ids": [
+    "ChIJK4IN0yzW30YRWQ3XKWAVe1E",
+    "ChIJ4f_YlbbX30YRsHxJUjdMWR4",
+    "ChIJf4m7xFHX30YRevrIMT2S1i4",
+    "ChIJx1J9CNV34EYRDujDnMro6aM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "guangzhou",
+   "name": "人民公园",
+   "rows": [
+    4,
+    12,
+    16,
+    17,
+    25,
+    26
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Yuexiu District"
+   ],
+   "place_ids": [
+    "ChIJN3Mh4sH4AjQRMdDpoBQd1xk",
+    "ChIJraMoSn34AjQRSiRJeDbJS70",
+    "ChIJl6Xmys7-AjQRGNURAIh-qlY",
+    "ChIJE5AORP4eAzQRMaX9JUxEgx8",
+    "ChIJybQHKZ__AjQRZybGepxkBa0",
+    "ChIJmYVrXr_4AjQR3AuzFTvr2dI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4",
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "gyeongju",
+   "name": "이웃집수달",
+   "rows": [
+    0,
+    4,
+    5,
+    23,
+    27,
+    29,
+    33,
+    48
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Gyeongju-si"
+   ],
+   "place_ids": [
+    "ChIJVZqeoFbjZTURrRBZA-6LH2M",
+    "ChIJZUByMWNNZjUR5s0Mwh6kJzE",
+    "ChIJvec7C0gtZjUR5eA0miNrHw4",
+    "ChIJFQ9o-zBNZjUR3GXWS0Ok5eY",
+    "ChIJbeQQunxSZjURw4FbetwaAxo",
+    "ChIJIzjpcE1PZjURbITL5_0TYD8",
+    "ChIJDxdINSisZzURJSRhvxmffWE",
+    "ChIJFaKHOM9OZjURnyATcfNkfV0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 5,
+   "ratings": [
+    "4.0",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "haifa",
+   "name": "גן אזולאי",
+   "rows": [
+    9,
+    31,
+    48,
+    82
+   ],
+   "same_area": true,
+   "areas": [
+    "נחל שיח",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJmd1O1ve6HRURBOXyoVgRZV0",
+    "ChIJXZgcKLu7HRURtpiNRrvoxsI",
+    "ChIJk76PkpS7HRURVLufRjkpSe4",
+    "ChIJ3__dTNG7HRURVS_EbdpySNg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "haifa",
+   "name": "Bahá’í Gardens Haifa (Bahá’í Holy Place)",
+   "rows": [
+    32,
+    36
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJad5DhLa7HRURutyzl40J7SA",
+    "ChIJDalhabG7HRURmRZ_aPnF1yQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "haifa",
+   "name": "Shawatina",
+   "rows": [
+    73,
+    97
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ4ZJN7um7HRURjA-9rLMjJDQ",
+    "ChIJRzFY0Lm7HRURmIGHnMw3kC8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "hail",
+   "name": "الرومانسية فرع حائل",
+   "rows": [
+    1,
+    10,
+    12,
+    14,
+    15,
+    17,
+    19,
+    21,
+    22,
+    23
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Albuhayrah",
+    "",
+    "CHRW",
+    "",
+    "",
+    "منتزه، Mishar",
+    "Mughaydah",
+    "Samah"
+   ],
+   "place_ids": [
+    "ChIJ36qJs1o_dhURDXte3mCCREA",
+    "ChIJSwDFkQ1BdhURE3WUG6xELO4",
+    "ChIJZcvtcaE4dhURmA3g2nl62E4",
+    "ChIJ1ZFuIQC5dxURU-XNivme9j0",
+    "ChIJp2A91f4VdhURtn5mjCU-F1E",
+    "ChIJ_____-pBdhURGDtPsmH86Fc",
+    "ChIJuaDyhgq1dRURAACetksn6cc",
+    "ChIJVblGfQBBdhURzIf8nuEyrQs",
+    "ChIJg-6M2StHdhURPPublrOSdao",
+    "ChIJHS9NKgBHdhURJ7Im6FGNw3g"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "hakone",
+   "name": "うなぎ長谷川 箱根湯本",
+   "rows": [
+    2,
+    43
+   ],
+   "same_area": true,
+   "areas": [
+    "元箱根",
+    ""
+   ],
+   "place_ids": [
+    "ChIJZXLk7nWjGWAROhxYfYecaXU",
+    "ChIJSUL-T6afGWARziwfrE_191w"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.4",
+    "4.9"
+   ]
+  },
+  {
+   "city": "hamburg",
+   "name": "Spaccaforno",
+   "rows": [
+    192,
+    274
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Hamburg-Nord"
+   ],
+   "place_ids": [
+    "ChIJJVdI2miPsUcRvzYgu4Lw_E4",
+    "ChIJifzUD3aJsUcRro-B2-Dv4Us"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "hamburg",
+   "name": "Dulf's Burger",
+   "rows": [
+    198,
+    273
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Hamburg-Nord"
+   ],
+   "place_ids": [
+    "ChIJlQOfgcOIsUcR3yVKZl2dMkA",
+    "ChIJQxMgO2KJsUcRT34rkpG4jr0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "hangzhou",
+   "name": "花港观鱼",
+   "rows": [
+    2,
+    8,
+    11,
+    15,
+    16
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJi7n8TrNiSzQRy_TNGxRkpOQ",
+    "ChIJLRB7fFudTDQRkijqwGdMur4",
+    "ChIJ-YkC5At9SzQR8SMjQIfdemM",
+    "ChIJUUqqSoViSzQR8meTKqeJNC0",
+    "ChIJZzCvKWKdTDQRfDq7QlFlHIs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "hanoi",
+   "name": "Hải sản Xô Seafood",
+   "rows": [
+    26,
+    59
+   ],
+   "same_area": false,
+   "areas": [
+    "P. Ô Chợ Dừa",
+    "A Trần Hưng Đạo"
+   ],
+   "place_ids": [
+    "ChIJRb1nS_arNTERvKbUAuNtIXU",
+    "ChIJWfiKssmrNTERTLovgUOH4-w"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.9",
+    "5.0"
+   ]
+  },
+  {
+   "city": "hanoi",
+   "name": "Blackbird Coffee",
+   "rows": [
+    78,
+    91
+   ],
+   "same_area": false,
+   "areas": [
+    "P. Chân Cầm",
+    "B P. Lãn Ông"
+   ],
+   "place_ids": [
+    "ChIJuzz_7kyrNTER3Adc3tIMT8o",
+    "ChIJz2si4UCrNTERC-e4IsME46Y"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "heraklion",
+   "name": "Goody's Burger House",
+   "rows": [
+    92,
+    93
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJKWzjzChamhQRfCWBKuU6ED4",
+    "ChIJq8OcvyFamhQRA_9AMkk9aQk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.7"
+   ]
+  },
+  {
+   "city": "ho-chi-minh-city",
+   "name": "Phở Việt Nam",
+   "rows": [
+    34,
+    96
+   ],
+   "same_area": false,
+   "areas": [
+    "Phạm Hồng Thái",
+    "B Tôn Thất Tùng"
+   ],
+   "place_ids": [
+    "ChIJJSRONbovdTERyqDnjqShlKc",
+    "ChIJ_aI_CAAvdTERK01l1hAbBCM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.8"
+   ]
+  },
+  {
+   "city": "hong-kong",
+   "name": "Hong Kong Disneyland",
+   "rows": [
+    11,
+    81
+   ],
+   "same_area": false,
+   "areas": [
+    "Park Promenade",
+    "Lantau Island"
+   ],
+   "place_ids": [
+    "ChIJewA2tCv8AzQRC6P9YrTm6LI",
+    "ChIJPZXTUy_8AzQRBVRH5GyvszU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "hong-kong",
+   "name": "Tim Ho Wan",
+   "rows": [
+    37,
+    47
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJA5wadbUABDQR09MqcNk8Az8",
+    "ChIJV7CvmsYABDQRGNZ-NNq_ZQI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "hualien",
+   "name": "相挺兄弟水上活動｜花蓮SUP推薦｜清水斷崖獨木舟",
+   "rows": [
+    1,
+    8
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJydeFHrkpZjQRsC1CC0suae8",
+    "ChIJkR-ZEy2daDQR7-5ouGhN8do"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.9",
+    "5.0"
+   ]
+  },
+  {
+   "city": "hualien",
+   "name": "無痕海洋",
+   "rows": [
+    5,
+    9,
+    10,
+    11,
+    13,
+    18,
+    20,
+    21,
+    28,
+    36,
+    40,
+    47,
+    49,
+    51,
+    53,
+    59,
+    63,
+    68,
+    92,
+    93
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Dama Village",
+    "Minquan Village",
+    "",
+    "Shoufeng Township"
+   ],
+   "place_ids": [
+    "ChIJ7fgt4XgpZjQRN6WDdjCU5Kw",
+    "ChIJGc7gHSohZjQRPQuVu2FkoLc",
+    "ChIJh3-gqH9FbzQRNuIA4F_8pXk",
+    "ChIJwbVUoIMgZjQRRjAozdSOrlI",
+    "ChIJ73LcIBifaDQRgvCGWKqblHc",
+    "ChIJbTYfatqfaDQR3d7Y9ElDdag",
+    "ChIJp3NARIIgZjQRlNi9ea6e98U",
+    "ChIJjVWxua-faDQRCej6IH999WM",
+    "ChIJi7hH7LmfaDQRTA95xW37_98",
+    "ChIJkQ77XXifaDQRya_dQnwrglE",
+    "ChIJ0WUwsMCfaDQRUv6USZWMO2k",
+    "ChIJL9Bd-cOfaDQRN7r66jBMoEs",
+    "ChIJY7hSX9GfaDQR7pfCM7cdi8Y",
+    "ChIJ2VVALcGfaDQRkjKccxTOx3k",
+    "ChIJ45jo4MefaDQRH7oDAuYYqts",
+    "ChIJkRcR1JmdaDQRTqmqV5O9MxA",
+    "ChIJEzzg4SCzaDQRiZFv9BvHjUE",
+    "ChIJuW5MfqWfaDQRzFe_DJC3-Xc",
+    "ChIJ3-vwJLOzaDQRHnPlTZ31RsQ",
+    "ChIJozp57BSgaDQRZgrxpbMusqg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.7",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "hurghada",
+   "name": "المطعم اليمني بالغردقه",
+   "rows": [
+    33,
+    53,
+    56
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ8dxITDGHUhQRMnTGHH44C5Y",
+    "ChIJzxwxVN6JUhQRRxyHPxUIr4Y",
+    "ChIJ-QDrJCVnUhQR4sghQmh1_d4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.0",
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "incheon",
+   "name": "동추원불고기",
+   "rows": [
+    18,
+    19,
+    22,
+    43
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Chinatown-ro",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ95oB2KN5ezUROoc7v79XaLw",
+    "ChIJFWFKHZp4ezURmsjEa7FYKsc",
+    "ChIJuUNxU3mCezURBexMSFDSf9c",
+    "ChIJUc0Uz4eCezURSb9kPX3ERfU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.7"
+   ]
+  },
+  {
+   "city": "indore",
+   "name": "The HighGarden Cafe",
+   "rows": [
+    68,
+    189
+   ],
+   "same_area": false,
+   "areas": [
+    "Ravindra Nagar",
+    "Old Palasia"
+   ],
+   "place_ids": [
+    "3d68f1d6937299b5",
+    null
+   ],
+   "class": "one side has an id, the other none",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "indore",
+   "name": "Bhopal Bake House And Cafe",
+   "rows": [
+    119,
+    230
+   ],
+   "same_area": false,
+   "areas": [
+    "Manik Bagh Road",
+    "Old Palasia"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6"
+   ]
+  },
+  {
+   "city": "irbid",
+   "name": "منتجع ومتنزه اربد وادي العرب",
+   "rows": [
+    3,
+    27,
+    30,
+    31,
+    44
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "Al Basrah"
+   ],
+   "place_ids": [
+    "ChIJ4dYgiGhvHBURspCLxtBzaMw",
+    "ChIJ-R03EwBrHBURa_yMEU9Kg40",
+    "ChIJTwkT5zRrHBURe4dGczk1p0A",
+    "ChIJl5U7CgYNHBURnDJjod-UAsc",
+    "ChIJIbskHep2HBURMUgGTLHvsHY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 4,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "irbid",
+   "name": "Crepello",
+   "rows": [
+    49,
+    50
+   ],
+   "same_area": false,
+   "areas": [
+    "Q-mobile",
+    ""
+   ],
+   "place_ids": [
+    "ChIJz0GSG4t2HBUR-dSAczGecfg",
+    "ChIJEbmRl-l2HBURUeKY5FSU8uk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "isfahan",
+   "name": "شهربازی باغ جوان اصفهان | تفریح اصفهان | بهترین شهر بازی اصفهان",
+   "rows": [
+    1,
+    32
+   ],
+   "same_area": false,
+   "areas": [
+    "Isfahan Province",
+    "JJMF"
+   ],
+   "place_ids": [
+    "ChIJg2l0_PtIvD8RNwoN86V2iZA",
+    "ChIJxzyPQNM1vD8RTuTbcqigFM0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.4"
+   ]
+  },
+  {
+   "city": "isfahan",
+   "name": "Nazhvan Park",
+   "rows": [
+    29,
+    33
+   ],
+   "same_area": false,
+   "areas": [
+    "Isfahan Province",
+    "JJQQ"
+   ],
+   "place_ids": [
+    "ChIJ9-UWGxE0vD8RPLbI4mgTiJQ",
+    "ChIJ2-EMIS80vD8R5ZrYqgCtBkI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "islamabad",
+   "name": "Chaayé Khana",
+   "rows": [
+    60,
+    102
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ9_7leHu_3zgRo-EFxZ6pz-E",
+    "ChIJbQs2aHe_3zgR38pJXvRv-OI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "islamabad",
+   "name": "Eggspectation Restaurant Cafe",
+   "rows": [
+    91,
+    104
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ160TJg6_3zgRf8aHt7PjFWM",
+    "ChIJETvfDwC_3zgRWXGb0GJJ3E4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "istanbul",
+   "name": "Nusr-Et Steakhouse",
+   "rows": [
+    173,
+    377
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJi9exExC2yhQRE6xAOUOUZ8M",
+    "ChIJdy-UVNO3yhQRKt1YdwYBp4w"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2",
+    "4.5"
+   ]
+  },
+  {
+   "city": "jakarta",
+   "name": "Ragunan Zoo",
+   "rows": [
+    13,
+    125
+   ],
+   "same_area": false,
+   "areas": [
+    "Ps. Minggu",
+    ""
+   ],
+   "place_ids": [
+    "ChIJBVDcmR7taS4RY26EGypRzrk",
+    "ChIJfXt_sf3taS4Rmga1Wj8q3fk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "jeddah",
+   "name": "مرسى أمانة جدة",
+   "rows": [
+    1,
+    4,
+    5,
+    6,
+    11,
+    12,
+    13,
+    15,
+    16,
+    32,
+    40,
+    49,
+    56,
+    77,
+    80,
+    95,
+    98,
+    138,
+    160,
+    183
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "الملك عبدالعزيز، Obhur Al-Shamaliyah",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Rahmat Al Islam",
+    "",
+    "Aziziyah",
+    "",
+    "المملكة العربية السعودية جدة",
+    "",
+    "",
+    "Ar Rawdah",
+    "",
+    "Prince Mohammed Bin Abdulaziz St"
+   ],
+   "place_ids": [
+    "ChIJLx8HEPbZwxURrRxY7D_WL-M",
+    "ChIJxzXNYgDPwxURBHMxlmy7pTA",
+    "ChIJ6ViuHV_bwxUR_RTTHyLoWmg",
+    "ChIJccQFJ0t9wRURmKYeUsIPz_M",
+    "ChIJq_82HrhjwRURr3f0Bq1fn8I",
+    "ChIJ49nKjifZwxURHZ4yDRZXQQ4",
+    "ChIJcXxQQbZjwRUR4Dzfs2UB9Q0",
+    "ChIJj9sVQt1jwRURbToft0nN5xA",
+    "ChIJ2-hkagB9wRURzhb6pQEYm9I",
+    "ChIJI_x8CFrPwxURpHv8HeZpTdM",
+    "ChIJyz9PLgXQwxURckLsnAITXqU",
+    "ChIJlcH9W0LQwxURjfL-qFANs9M",
+    "ChIJu6qWf_XRwxUR87n0ZYogoo8",
+    "ChIJdyZ7_9JjwRUR8qMZSEI-guA",
+    "ChIJrROGG6LZwxURyNpdO2RNVWU",
+    "ChIJta0RoprBvRURiwL9p_ojTbc",
+    "ChIJaafxEHzQwxURQQyoZZYFdSY",
+    "ChIJQzAsXwDPwxUR1diGfSJc9nY",
+    "ChIJy943iBHPwxURmbmmDyrpb_U",
+    "ChIJ-5mhl6PRwxURWhDI4yEp91g"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 17,
+   "ratings": [
+    "4.0",
+    "4.2",
+    "4.3",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "5.0"
+   ]
+  },
+  {
+   "city": "jeddah",
+   "name": "Jeddah Promenade",
+   "rows": [
+    39,
+    70
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJw8haHTTbwxURWPpn8DJzB2I",
+    "ChIJc0ZFSi7ZwxUR26ysKhK3Xnk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "jeddah",
+   "name": "ALBAIK",
+   "rows": [
+    99,
+    100,
+    114,
+    124,
+    128
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Al-Baghdadiyah Al-Sharqiyah",
+    "Al Khalidiyyah",
+    "Al Sharafeyah"
+   ],
+   "place_ids": [
+    "ChIJTcxQdirQwxUREMcW9HAg_8g",
+    "ChIJe6NG7AnawxURLFlNvd6h_Gk",
+    "ChIJbT4rKq3PwxURGSunZl-GxrM",
+    "ChIJs_BaH7fawxURmqees4kKf8s",
+    "ChIJaZOSp8TPwxURybfvQtCvdm8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 4,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "jeddah",
+   "name": "Khayal Restaurant",
+   "rows": [
+    148,
+    190
+   ],
+   "same_area": false,
+   "areas": [
+    "Aziziyah",
+    "Prince Sultan Rd"
+   ],
+   "place_ids": [
+    "ChIJF4W9-KzRwxUR2-LSZrt8sDA",
+    "ChIJu1UW2WzawxUR8MSuy51UO3Q"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2",
+    "4.4"
+   ]
+  },
+  {
+   "city": "jeddah",
+   "name": "Shrimp Anatomy",
+   "rows": [
+    161,
+    198
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Sari Br Rd"
+   ],
+   "place_ids": [
+    "ChIJh_2lNADPwxURLeg8g7tayO4",
+    "ChIJp8irY5bawxURdfapLcJMIJI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.6"
+   ]
+  },
+  {
+   "city": "jeju",
+   "name": "제주자연생태공원",
+   "rows": [
+    13,
+    21,
+    79
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Aewolhaean-ro"
+   ],
+   "place_ids": [
+    "ChIJnyvtFFMQDTURs-O1Y5gFl_E",
+    "ChIJl_lzvpRcDDURfjx7f5Ig7DM",
+    "ChIJFTrfWdH3DDURiSp0smqRamY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.6",
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "jericoacoara",
+   "name": "BECO DO MAR JERI",
+   "rows": [
+    8,
+    25
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJF7mlZceH6QcRanOXtQKah2w",
+    null
+   ],
+   "class": "one side has an id, the other none",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8",
+    "8.9"
+   ]
+  },
+  {
+   "city": "jerusalem",
+   "name": "ג'קו סטריט - מסעדת שף כשרה",
+   "rows": [
+    18,
+    35,
+    45,
+    78
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    "| מתחם סינימה סיטי"
+   ],
+   "place_ids": [
+    "ChIJqaqqqinWAhURABhx0T1LoGU",
+    "ChIJdZn8Ei_WAhURNYgL5wRmNbc",
+    "ChIJQ2dchGzXAhURExXCDeWmmkA",
+    "ChIJ29DF91bXAhUR1X_4B8HJUcc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "kampala",
+   "name": "Café Javas",
+   "rows": [
+    8,
+    11,
+    13,
+    17,
+    18,
+    24
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Bombo Rd",
+    "",
+    "",
+    "Opposite post office"
+   ],
+   "place_ids": [
+    "ChIJmdE2eJ68fRcRL0GX_5fXRPs",
+    "ChIJD8eBSIa7fRcRiTZUA0xDErk",
+    "ChIJCTM4AHO7fRcRH6uTscpPOUo",
+    "ChIJlUkGTaa7fRcR2chmSCp0tLg",
+    "ChIJOVhcm-27fRcRbKnQjntTZRg",
+    "ChIJiVJY6oC8fRcRAZPx8p0WETQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 6,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "kaohsiung",
+   "name": "高雄港觀光遊港 占岸一號",
+   "rows": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    14,
+    15,
+    22,
+    31,
+    52,
+    53,
+    54,
+    57,
+    58,
+    59,
+    63,
+    65,
+    66,
+    69,
+    70,
+    72,
+    74,
+    75,
+    76,
+    77,
+    81,
+    83,
+    85,
+    89,
+    90,
+    95,
+    112,
+    127
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "Guomin Village",
+    "",
+    "Singuang Riverside Park",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJGcOU34kDbjQRVg2iVvGDrqU",
+    "ChIJR6LAyGMDbjQR9KNIhy3rtLg",
+    "ChIJ9acQ8N0bbjQRoPr-ET_D8WU",
+    "ChIJHemSX3kEbjQRAuwIEkrEFYI",
+    "ChIJc1t0oRkRbjQRkH0RY-ly5h0",
+    "ChIJG3y7FgADbjQRL5CZ3UK9KmI",
+    "ChIJS2tJvwsFbjQRpVkiuGDHQ0A",
+    "ChIJV94GZq0FbjQRQY933VAgGX0",
+    "ChIJY_lABBwFbjQRq1SXI6KVxJI",
+    "ChIJGUZTIHEEbjQRJ6oVdEOaSHw",
+    "ChIJbf7_tZUEbjQR5Aph4oOvX_0",
+    "ChIJJ5mkE4AEbjQRBY9lDmr3TLo",
+    "ChIJdyMjq4EDbjQR7T1EtiGfEQs",
+    "ChIJrY8PAKEFbjQR79Jr-qgHz6o",
+    "ChIJfdNrbQoEbjQRiWsbvzndUU8",
+    "ChIJL2nuHbUFbjQRfWrfmSZsUcE",
+    "ChIJlVPHJJ8EbjQRhS7oqxaxfgI",
+    "ChIJ6xRCz7YFbjQRg8P5wW-yGc0",
+    "ChIJRaMxALMFbjQRK-FskWtk4Q8",
+    "ChIJpco6He4DbjQRPv8Awc0_ZWw",
+    "ChIJU8N-XM6wcTQRCnpFtRHuttE",
+    "ChIJu4RzSs4FbjQR1UGAGLk-XBg",
+    "ChIJxfS7T5YEbjQRcm0D16VpR_g",
+    "ChIJO24np4kEbjQRJrL5UAaQmgQ",
+    "ChIJp1Y0y48EbjQRFjMm3pHP238",
+    "ChIJyXXw2hkFbjQR7oaiUyzZTiA",
+    "ChIJbbI3q_QFbjQRTIL_F6FfNWw",
+    "ChIJM__yQQADbjQRN2YkclMFQgk",
+    "ChIJg7yVnf0FbjQRjtaLWzdk0i0",
+    "ChIJ4zYlwZAEbjQRplc4XO3EB2c",
+    "ChIJJYRRLAAFbjQRA67T0d4ub5U",
+    "ChIJO5IXNJ4FbjQRvGp91RTyOK4",
+    "ChIJc9ZmP0EbbjQRg4kNiCwLIBc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 4,
+   "rows_with_photo": 5,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "karachi",
+   "name": "Kolachi Restaurant",
+   "rows": [
+    27,
+    43
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Do Darya"
+   ],
+   "place_ids": [
+    "ChIJaQDdabc9sz4RxEuKghaXGrQ",
+    "ChIJ43YJxhY9sz4R2sJIupecmMk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "karachi",
+   "name": "Kanteen",
+   "rows": [
+    44,
+    62
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJI21ObT09sz4R2X3oqfRPKEg",
+    "ChIJ07K_LgA_sz4RcJDMA_u3fCU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "kharkiv",
+   "name": "Парк культури та відпочинку Перемога",
+   "rows": [
+    2,
+    7
+   ],
+   "same_area": false,
+   "areas": [
+    "Kharkiv Oblast",
+    "Kharkivs'ka oblast"
+   ],
+   "place_ids": [
+    "ChIJSbDW-h8KJ0ERNT2rhlhpjnw",
+    "ChIJE_-PzmmnJ0ERLDmVAxrU1hc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "khobar",
+   "name": "مقهى ومحمصة كوفيكا",
+   "rows": [
+    33,
+    53,
+    55,
+    58
+   ],
+   "same_area": false,
+   "areas": [
+    "Alkurnaish",
+    "",
+    "Al Hada",
+    "Al Khobar Al Shamalia"
+   ],
+   "place_ids": [
+    "ChIJr-hmya_pST4RNM94rD19pMo",
+    "ChIJG01pkjXDST4RPRQUyGCwfcg",
+    "ChIJSWRAMDnnST4RtnhcFsKgUpk",
+    "ChIJQ2bkET3oST4RxDQmEA2D4es"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.6",
+    "4.7",
+    "4.9"
+   ]
+  },
+  {
+   "city": "kobe",
+   "name": "神戸フルーツ・フラワーパーク プールプラザ",
+   "rows": [
+    10,
+    38,
+    46
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJF1T0T5ljAGARVDbKTHt6_N0",
+    "ChIJZ9eHyFWPAGARzdr8FXNC_Ik",
+    "ChIJ2X9yfP2OAGAR2hoZ9bVFtOc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "koh-samui",
+   "name": "Pure Vegan Heaven",
+   "rows": [
+    23,
+    47
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJMX0TQ53zVDARcMxwARYmw1U",
+    "ChIJzweIpd8BVTARSO8NtVHrZc8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "kumasi",
+   "name": "Sapphire Gardens",
+   "rows": [
+    9,
+    12
+   ],
+   "same_area": false,
+   "areas": [
+    "Archbishop Sarpong Cl",
+    "new market"
+   ],
+   "place_ids": [
+    "ChIJ75qOOcqR2w8RKNEzEqV_12s",
+    "ChIJUyt-zmqR2w8RbMoYsBk26V0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.1",
+    "4.2"
+   ]
+  },
+  {
+   "city": "kunming",
+   "name": "金马碧鸡坊",
+   "rows": [
+    6,
+    10,
+    14
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Wuhua District"
+   ],
+   "place_ids": [
+    "ChIJM9A9BuOD0DYRLktOkofvjzs",
+    "ChIJe0Ew9duD0DYRnY-U2jV5WGE",
+    "ChIJLz9qOdiD0DYRhNpdF85XgKY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "kuwait-city",
+   "name": "Amiti Noura",
+   "rows": [
+    18,
+    38
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "The Souk"
+   ],
+   "place_ids": [
+    "ChIJmXjXyBp1zz8RO7qonDsW55M",
+    "ChIJTVM5tyWbzz8R3NTGKHYaTug"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.9"
+   ]
+  },
+  {
+   "city": "kuwait-city",
+   "name": "بيت الأسماك",
+   "rows": [
+    26,
+    42,
+    66
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "مجمع فهد البصمان التراثي",
+    "Al Kuwayt"
+   ],
+   "place_ids": [
+    "ChIJbR4_vqKdzz8RG0gyIIw__YY",
+    "ChIJ83qdrRiFzz8RMj0lEt_sFtA",
+    "ChIJj42UDgCFzz8RAGFQDVj4CEQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.8"
+   ]
+  },
+  {
+   "city": "lahore",
+   "name": "Spice Bazaar",
+   "rows": [
+    88,
+    125
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJeQVAS1EJGTkRbGK8nj4_3xM",
+    "ChIJT6tIl1UEGTkRm8C-baDYDdM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "latakia",
+   "name": "الكورنيش الجنوبي",
+   "rows": [
+    1,
+    5
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Mashqita"
+   ],
+   "place_ids": [
+    "ChIJ_5gP0_StJhUR2FA6pora5EI",
+    "ChIJfQNwI7ihJhUROsvXC7I1dXs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "leeds",
+   "name": "German Doner Kebab (GDK)",
+   "rows": [
+    81,
+    120
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJj-b5j1NdeUgR-xxL-Iu0kJ4",
+    "ChIJ-3TE6MNfeUgR4eks2A7pkH4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "lisbon",
+   "name": "Street Smash Burgers",
+   "rows": [
+    91,
+    153,
+    223
+   ],
+   "same_area": true,
+   "areas": [
+    "Lisboa",
+    "Lisboa",
+    "Lisboa"
+   ],
+   "place_ids": [
+    "ChIJvYo-HQ0zGQ0RSoB98RAmoCk",
+    "ChIJb7d1Xb8zGQ0RVMu4zuot6_c",
+    "ChIJLS7kCQA1GQ0R14gzs2vt04k"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 3,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "lisbon",
+   "name": "ZAHIR",
+   "rows": [
+    120,
+    194,
+    239
+   ],
+   "same_area": true,
+   "areas": [
+    "Lisboa",
+    "Lisboa",
+    "Lisboa"
+   ],
+   "place_ids": [
+    "ChIJuw1nunczGQ0RhgqWH2a0cDE",
+    "ChIJ6VaQ9qIzGQ0RRv4FShrBfCo",
+    "ChIJW6UZ2ykzGQ0RKWei9RQiaIM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 3,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "lisbon",
+   "name": "Gandhi Palace",
+   "rows": [
+    168,
+    199
+   ],
+   "same_area": true,
+   "areas": [
+    "Lisboa",
+    "Lisboa"
+   ],
+   "place_ids": [
+    "ChIJjUAtEoAzGQ0R-LH5GG_aSkI",
+    "ChIJg-KIh3g0GQ0Rysrrd9KqdIY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.8"
+   ]
+  },
+  {
+   "city": "lisbon",
+   "name": "Butchers",
+   "rows": [
+    215,
+    232
+   ],
+   "same_area": true,
+   "areas": [
+    "Lisboa",
+    "Lisboa"
+   ],
+   "place_ids": [
+    "ChIJryzmZO4zGQ0RpDnQ82O_Weg",
+    "ChIJz0fT7IYxGQ0RO_ES7_8-MCQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "liverpool",
+   "name": "Maggie Fu",
+   "rows": [
+    55,
+    107
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJyzSay_4he0gR233NtZxjW4Y",
+    "ChIJqSFoR0gge0gRB9EgphNVz6U"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "liverpool",
+   "name": "Moose",
+   "rows": [
+    103,
+    125,
+    140
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ49o3YB8he0gRcsEvhkjIMQE",
+    "ChIJtVpFAi4he0gRm5RREb6kRnI",
+    "ChIJh-UH46Ane0gRDcIenVB-ITo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "london",
+   "name": "City Cruises",
+   "rows": [
+    7,
+    24
+   ],
+   "same_area": false,
+   "areas": [
+    "Tower Hill",
+    "Whitehall"
+   ],
+   "place_ids": [
+    "ChIJH2ua904DdkgRWwAfoYT9Wbw",
+    "ChIJ4TpODTsDdkgRgnUQZBvdWkc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "london",
+   "name": "Rudy's Pizza Napoletana",
+   "rows": [
+    227,
+    285
+   ],
+   "same_area": false,
+   "areas": [
+    "Soho",
+    "Paddington"
+   ],
+   "place_ids": [
+    "ChIJIYHXYKMFdkgRuY7lFulwfz8",
+    "ChIJU0m8nVUFdkgR8fbnd5ELr8s"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "london",
+   "name": "Fatt Pundit",
+   "rows": [
+    235,
+    309
+   ],
+   "same_area": false,
+   "areas": [
+    "Soho",
+    "Covent Garden"
+   ],
+   "place_ids": [
+    "ChIJo3Ddx78FdkgRVRBegomu_4w",
+    "ChIJZzLmQYoFdkgRf2kJmh4FwkA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.8"
+   ]
+  },
+  {
+   "city": "london",
+   "name": "Vasiniko",
+   "rows": [
+    310,
+    350
+   ],
+   "same_area": false,
+   "areas": [
+    "Covent Garden",
+    "Charing Cross"
+   ],
+   "place_ids": [
+    "ChIJnd4G6-YFdkgRlb589_lLHM0",
+    "ChIJH_WWHgAFdkgRTCp0OSLObAk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.9"
+   ]
+  },
+  {
+   "city": "lucknow",
+   "name": "Hons - All day Dining",
+   "rows": [
+    89,
+    146
+   ],
+   "same_area": true,
+   "areas": [
+    "Hazratganj",
+    "Hazratganj"
+   ],
+   "place_ids": [
+    "37f80c671b363935",
+    null
+   ],
+   "class": "one side has an id, the other none",
+   "rows_with_hours": 1,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "lucknow",
+   "name": "The Hazelnut Factory",
+   "rows": [
+    167,
+    221
+   ],
+   "same_area": false,
+   "areas": [
+    "Nirala Nagar",
+    "Alambagh"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "lucknow",
+   "name": "Barkaas Indo-Arabic Restaurant",
+   "rows": [
+    170,
+    223
+   ],
+   "same_area": false,
+   "areas": [
+    "Hazratganj, Lucknow",
+    "Aliganj"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "lucknow",
+   "name": "Mahesh Sweets & Restaurants",
+   "rows": [
+    179,
+    227
+   ],
+   "same_area": false,
+   "areas": [
+    "Mahanagar",
+    "Alambagh"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.3"
+   ]
+  },
+  {
+   "city": "macau",
+   "name": "珠海长隆海洋王国海狮剧场",
+   "rows": [
+    1,
+    4
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJKxChGqhxATQRxtHvKP2zKvQ",
+    "ChIJUafUJEZwATQRKzqoLk3pWcI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "macau",
+   "name": "Grand Resort Deck",
+   "rows": [
+    2,
+    3
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJBdcs-A1wATQRY5DplxiHOKY",
+    "ChIJQ-P4tg1wATQRtCUOy1rAMd4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "manchester",
+   "name": "Toro's Steakhouse Manchester",
+   "rows": [
+    75,
+    195
+   ],
+   "same_area": false,
+   "areas": [
+    "Fallowfield",
+    "Crumpsall"
+   ],
+   "place_ids": [
+    "ChIJ798bJ4ixe0gRrXQTztrrVW4",
+    "ChIJ9YUEiBSxe0gReXnE80-P-bY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "manchester",
+   "name": "Maki & Ramen",
+   "rows": [
+    83,
+    158
+   ],
+   "same_area": false,
+   "areas": [
+    "Deansgate",
+    "City Centre"
+   ],
+   "place_ids": [
+    "ChIJ3c5qXC-xe0gRKijkkKpVFJI",
+    "ChIJnTbTd-Cxe0gR64MNfK-WXac"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "manchester",
+   "name": "Double Zero Neapolitan Pizza",
+   "rows": [
+    87,
+    111
+   ],
+   "same_area": false,
+   "areas": [
+    "Deansgate",
+    "Chorlton-cum-Hardy"
+   ],
+   "place_ids": [
+    "ChIJH-N-s86xe0gR3m9VI5kQWBo",
+    "ChIJhxC6C_Kte0gRVRTfGUhM1qQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.7"
+   ]
+  },
+  {
+   "city": "manchester",
+   "name": "Federal Cafe Bar",
+   "rows": [
+    138,
+    161
+   ],
+   "same_area": true,
+   "areas": [
+    "City Centre",
+    "City Centre"
+   ],
+   "place_ids": [
+    "ChIJa58ZB4qxe0gRscUb9U7B9nE",
+    "ChIJKzvgprixe0gRj9kX6Qry_dc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "mashhad",
+   "name": "Pesaran Karim Restaurant",
+   "rows": [
+    2,
+    3
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Razavi Khorasan Province"
+   ],
+   "place_ids": [
+    "ChIJ3YrapemRbD8RM2d30ngNSig",
+    "ChIJcZG77eaRbD8RIuIoDkHtndA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.8"
+   ]
+  },
+  {
+   "city": "mecca",
+   "name": "ملاهي رواد الفضاء",
+   "rows": [
+    2,
+    3,
+    7,
+    21,
+    26,
+    30,
+    36,
+    42,
+    49,
+    51,
+    54,
+    74,
+    75,
+    93
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "المحمدية",
+    "Az Zahra",
+    "حي، Ibrahim Al Khalil",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Al Hijab",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ7d_US2kbwhURlG2VFQKUhQs",
+    "ChIJB8RzHjARwhUR9EUKD7vBwQ4",
+    "ChIJQ25hejQRwhURzv7WvgE7W5c",
+    "ChIJvbnIUwAbwhURHXvbiu6OeEU",
+    "ChIJG4sWVO0bwhURNdQMbsKqC2M",
+    "ChIJQQXv1Z4bwhURrJNqRctVjfg",
+    "ChIJr_PKYQAFwhURDtIAkBlIOqs",
+    "ChIJvSNsvSobwhURHVFLxxFvYMU",
+    "ChIJ4ftQHQAHwhURQ1KWCRDhATc",
+    "ChIJt2iNJ20DwhURZ8BF60IOxKM",
+    "ChIJIxla5hr96RURsXDK1qQK-gA",
+    "ChIJje0hkZ8FwhURmPZmLKZowLw",
+    "ChIJxew3iRcbwhUR6ojrABCNn5U",
+    "ChIJI2Y-H_4DwhURj2oZNI4B40A"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 4,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "mecca",
+   "name": "Al Romansiah - الرومانسية",
+   "rows": [
+    19,
+    27
+   ],
+   "same_area": false,
+   "areas": [
+    "Al Masjid Al Haram Rd",
+    "Ibrahim Al Khalil"
+   ],
+   "place_ids": [
+    "ChIJeaZB2BwFwhURNSTkssmA2TY",
+    "ChIJz_8HdUUFwhURKd-qLPQbIpQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "medina",
+   "name": "Sparky's | سباركيز",
+   "rows": [
+    0,
+    1
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJU0gKmfTBvRUROsn4h8qNGm0",
+    "ChIJicAGzo2_vRURau3mfwSNyww"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "medina",
+   "name": "بيكابو - صالة العاب للاطفال ترفيهيه حركية",
+   "rows": [
+    2,
+    4,
+    5,
+    6,
+    16,
+    40,
+    55,
+    72,
+    77,
+    79,
+    82,
+    84,
+    93
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Prince Mugrin Ibn Abdulaziz",
+    "",
+    "Al Abbas Ibn Ubadah",
+    "",
+    "",
+    "",
+    "Alkatm",
+    "",
+    "",
+    "First Ring Rd",
+    ""
+   ],
+   "place_ids": [
+    "ChIJT6bs0ue_vRURynLCmeN7r2s",
+    "ChIJ9xXmEwu_vRURaBVyE4csKCI",
+    "ChIJTzAHdT3FGSIRXFKxCN1Skds",
+    "ChIJH0xPGvK_vRURcmT7zMXc1Vs",
+    "ChIJhyzcBjvBvRUR-VuJIOqJHGA",
+    "ChIJPa8wwf-_vRUR5fN9GmM7juU",
+    "ChIJHWH1nKS_vRURgGN_1N2yOiU",
+    "ChIJ4xAm0Vq_vRURqd3GFYzY2fg",
+    "ChIJDWEnlBC_vRURCGRiFy-SaUI",
+    "ChIJm0Hok4W_vRURFjxNfLoLTuE",
+    "ChIJUYn1C2u_vRUR8yZTp7y4aAQ",
+    "ChIJs3DuFhG_vRUREGX0s8Zr2gQ",
+    "ChIJf9q0LwC_vRURVmswB4cDrHI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 4,
+   "ratings": [
+    "4.0",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "medina",
+   "name": "Zaitoon Restaurant - مطعم زيتون",
+   "rows": [
+    8,
+    54
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Safiyyah Museum"
+   ],
+   "place_ids": [
+    "ChIJ94a-adC_vRURYd7NZAkQ9zE",
+    "ChIJL-me1By_vRURSTdebZxsDzs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "medina",
+   "name": "Sonargaon Restaurant সোনারগাঁ রেস্তোরাঁ",
+   "rows": [
+    9,
+    32
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJQSjT_z2_vRUR2LLSXMZc8t8",
+    "ChIJsTHEbMO_vRURmcc3BLD18sM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.7"
+   ]
+  },
+  {
+   "city": "medina",
+   "name": "Jamil’s Restaurant - ‏مطعم الجميل",
+   "rows": [
+    11,
+    23
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJHXfIitK_vRURcGig2_wf17s",
+    "ChIJIQ-Yil--vRURVCMUcsxJqAg"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.8"
+   ]
+  },
+  {
+   "city": "minsk",
+   "name": "Туристический оператор «Гастиния»",
+   "rows": [
+    7,
+    50,
+    77,
+    93
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Minskaja voblasć",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJQQKsjUzL20YRe40XUgAmK0E",
+    "ChIJ31PEypjP20YRqVoqmnQ5l1Q",
+    "ChIJv6vzhQbP20YRI7qslmynD-s",
+    "ChIJr0IjAs7P20YRgEfnZ1BYylo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "minsk",
+   "name": "Grill Kebab",
+   "rows": [
+    74,
+    80
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJkc0-FNjP20YRkeQFRyAOe18",
+    "ChIJ70vrOAHP20YRjjMQqHK3nko"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "minsk",
+   "name": "Vasilki",
+   "rows": [
+    79,
+    81
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJM5SMKQTP20YRE5qVWbIsJMY",
+    "ChIJzUSob8LP20YRuJ-LI4n7W0Q"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "minsk",
+   "name": "Terra",
+   "rows": [
+    83,
+    95
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJo03HARDO20YR7ANN4IKfUt4",
+    "ChIJl0ktXknJ20YRUm2Zf6BJydE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5"
+   ]
+  },
+  {
+   "city": "misrata",
+   "name": "منتزة الثقة العائلي منطقة الرعيضات -العروبة",
+   "rows": [
+    3,
+    4,
+    5
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJP8hTy0dOoRMRwzLejwwKv8g",
+    "ChIJf6Gu_cBToRMRRld7OlzRO70",
+    "ChIJDXF7LmVNoRMRUxZ7NOwOQp0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.0"
+   ]
+  },
+  {
+   "city": "mukalla",
+   "name": "مكلا بارك",
+   "rows": [
+    0,
+    2,
+    3
+   ],
+   "same_area": false,
+   "areas": [
+    "May Square",
+    "Larmi",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ20Ix6Z7h6D0RuE0xw8dxQlE",
+    "ChIJJ4bhNDvd6D0RcRcoDY8NNd0",
+    "ChIJgb0WPEQh6T0RPXg7aCjddPI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "multan",
+   "name": "معصومز کیفے",
+   "rows": [
+    20,
+    43,
+    48
+   ],
+   "same_area": false,
+   "areas": [
+    "metro station",
+    "",
+    "Mumtazabad Mini Market"
+   ],
+   "place_ids": [
+    "ChIJZ7MlxvQzOzkRTNgoN2JISC0",
+    "ChIJtWDQo7c2OzkRqTFOvNtYpSs",
+    "ChIJgUPas7c2OzkRSYDELPuQ8L8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.6"
+   ]
+  },
+  {
+   "city": "naha",
+   "name": "沖縄アクアマリン",
+   "rows": [
+    9,
+    18
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJyQthTI9r5TQRqFMqZWfKUAw",
+    "ChIJoypNz1hp5TQRhGIrdvUrsRA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.9",
+    "5.0"
+   ]
+  },
+  {
+   "city": "naha",
+   "name": "Uomaru",
+   "rows": [
+    39,
+    47
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJW9a9urhp5TQRu3cXjY9PRMA",
+    "ChIJAQDAVUho5TQReRwczo4k0NI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "nakuru",
+   "name": "Lake Nakuru National Park",
+   "rows": [
+    7,
+    14
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJoYcrTNSaKRgRMY7Ea-ua0oo",
+    "ChIJBXKJxGGPKRgR4pzm7uDkJvc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "nazare",
+   "name": "Ascensor da Nazaré",
+   "rows": [
+    4,
+    20
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJq8aEMrmpGA0R0_N67MNXuZg",
+    "ChIJYTkgT7-pGA0RH9kDqmHW9B0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "nazareth",
+   "name": "ניזאר מלך החומוס",
+   "rows": [
+    4,
+    5,
+    29,
+    31
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Natsrat Ilit",
+    "Nof HaGalil"
+   ],
+   "place_ids": [
+    "ChIJN1-XctRNHBURTqIUOglCN1I",
+    "ChIJtVSocNRNHBUR-4H7BLvxeiE",
+    "ChIJvc-Lm7pPHBURNb1tbQpBiN8",
+    "ChIJCcsSOc1PHBURXl4BtglYPos"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.4",
+    "4.5",
+    "4.8"
+   ]
+  },
+  {
+   "city": "netanya",
+   "name": "שלולית החורף נתניה",
+   "rows": [
+    20,
+    30
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJkRAxTWJAHRURy_zArJRSNXk",
+    "ChIJE8mrMrdqHRURPVvaq_70_gk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "newcastle-upon-tyne",
+   "name": "Maki & Ramen",
+   "rows": [
+    47,
+    113
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ5xs6vMp3fkgRR3pkzhIz6Yk",
+    "ChIJv5rYKRFxfkgRAHuwIK9f5II"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "newcastle-upon-tyne",
+   "name": "Rio Brazilian Steakhouse",
+   "rows": [
+    62,
+    120
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJxx88EHtxfkgRzcuQsF49Utw",
+    "ChIJ2YklyJ1xfkgRdZWU952aVWA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "nha-trang",
+   "name": "Ớt Hiểm",
+   "rows": [
+    49,
+    55
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Nguyễn Thị Minh Khai"
+   ],
+   "place_ids": [
+    "ChIJ4w2U7HpncDERcX2nliBlphA",
+    "ChIJ8dZFhnZncDERam9EtTqMiDY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "nis",
+   "name": "Нишлијска механа",
+   "rows": [
+    12,
+    50
+   ],
+   "same_area": true,
+   "areas": [
+    "Ниш",
+    ""
+   ],
+   "place_ids": [
+    "ChIJCeQW8LmwVUcR3z9e26T2Sec",
+    "ChIJET3OArewVUcROh1oJBz6TcE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "nizwa",
+   "name": "استراحات فلج الخطم",
+   "rows": [
+    21,
+    24,
+    26
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJQ5w_i07_jj4R8BfpkiHfd-4",
+    "ChIJWfUeJNH7jj4Rn9_BGKxJfG0",
+    "ChIJM7nBCp_xjj4R9EZmHyYNvN4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "novi-sad",
+   "name": "Рибља Пијаца",
+   "rows": [
+    12,
+    35
+   ],
+   "same_area": false,
+   "areas": [
+    "Нови Сад",
+    "Petrovaradin"
+   ],
+   "place_ids": [
+    "ChIJIZFQ4GUQW0cRbanQo_aNGCE",
+    "ChIJgXjwzzURW0cR8j_4T20MHoA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.9"
+   ]
+  },
+  {
+   "city": "novi-sad",
+   "name": "City Museum of Novi Sad",
+   "rows": [
+    32,
+    37
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Petrovaradin"
+   ],
+   "place_ids": [
+    "ChIJlUtD_2UQW0cRT-Gh5R5BkTU",
+    "ChIJQxN2JncQW0cRvJbH2RyM4uw"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "ordino",
+   "name": "Hotel & Spa Xalet Bringué",
+   "rows": [
+    5,
+    17
+   ],
+   "same_area": false,
+   "areas": [
+    "El Serrat",
+    ""
+   ],
+   "place_ids": [
+    "ChIJo3nspkpnrxIRP0v07EkZYyM",
+    null
+   ],
+   "class": "one side has an id, the other none",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "9.3"
+   ]
+  },
+  {
+   "city": "ostrava",
+   "name": "Pizza Coloseum",
+   "rows": [
+    14,
+    28
+   ],
+   "same_area": false,
+   "areas": [
+    "Moravská Ostrava a Přívoz",
+    "Ostrava-Moravská Ostrava a Přívoz"
+   ],
+   "place_ids": [
+    "ChIJf8M-fjfjE0cRIdWOnVvOD80",
+    "ChIJ13h18ijjE0cRlXrdYN_KVfk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "palanga",
+   "name": "Floros Simfonija",
+   "rows": [
+    19,
+    25
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Palangos m. sav."
+   ],
+   "place_ids": [
+    "ChIJEd6n5TQp5UYRwfTrUSHKU-c",
+    "ChIJyWHlahYy5UYRK98RpwrM02A"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.4"
+   ]
+  },
+  {
+   "city": "patras",
+   "name": "Εστιατόριο Κρήνη",
+   "rows": [
+    3,
+    18,
+    23,
+    36
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJGZCLDZA2XhMRxw1ImFJItpk",
+    "ChIJT3Ke5ilJXhMRgo3VMstqnNI",
+    "ChIJQ24KYPBLXhMRLFMOEJ-OyDE",
+    "ChIJaWBpzVhJXhMReo0AD8d0_0o"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 4,
+   "ratings": [
+    "4.4",
+    "4.6",
+    "4.9"
+   ]
+  },
+  {
+   "city": "phu-quoc",
+   "name": "Tháp Đồng Hồ",
+   "rows": [
+    18,
+    29
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJGz2yTr6XpzERw3f-8LpV0PM",
+    "ChIJWWfX4JQfCDER5Mb5I3qFrJo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.8"
+   ]
+  },
+  {
+   "city": "phuket",
+   "name": "Phuket Old Town",
+   "rows": [
+    27,
+    53
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJqz35rNwxUDARX5pwBUKnTuE",
+    "ChIJMUZx9gsxUDARVEgNSi4n3e0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.8"
+   ]
+  },
+  {
+   "city": "porto",
+   "name": "Nata Lisboa",
+   "rows": [
+    163,
+    200
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ3czV7eNkJA0R02AOBO1frRE",
+    "ChIJDfCJo_pkJA0Re2cjbY5rdCU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "prague",
+   "name": "Venue",
+   "rows": [
+    96,
+    132,
+    238
+   ],
+   "same_area": false,
+   "areas": [
+    "Josefov",
+    "Staré Město",
+    "Staré Město"
+   ],
+   "place_ids": [
+    "ChIJdb60gaiVC0cRANFj_I8fJeM",
+    "ChIJLYXTn_-VC0cR3pVqK9Rm0b0",
+    "ChIJU8i3mu6UC0cR6e7p4wpr62A"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 3,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.6",
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "qingdao",
+   "name": "小鱼山",
+   "rows": [
+    4,
+    7,
+    8,
+    9
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJNcIU7PsPljURGNMnpNzO5uo",
+    "ChIJe2ubm1gFljURgxu5DLUl7iY",
+    "ChIJdzmp_mgQljUR5UIziIYzMpk",
+    "ChIJp7O9jF4QljURcVj3flbcayc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.6"
+   ]
+  },
+  {
+   "city": "ramallah",
+   "name": "ملاهي الميجالاند",
+   "rows": [
+    0,
+    6,
+    25
+   ],
+   "same_area": true,
+   "areas": [
+    "طولكرم ،شارع شويكه",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ4Q05I2UXHRURT76CODP0M6s",
+    "ChIJnTn5ka7SAhUREYsfJI1FyMA",
+    "ChIJF2jwc3grHRURlFcr2U5RPnI"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.2",
+    "4.8"
+   ]
+  },
+  {
+   "city": "rethymno",
+   "name": "Γουλές Ταβέρνα",
+   "rows": [
+    11,
+    54
+   ],
+   "same_area": false,
+   "areas": [
+    "Goulediana",
+    ""
+   ],
+   "place_ids": [
+    "ChIJHV79E21zmxQRQ8LhVRc6gY4",
+    "ChIJVZMAoOB1mxQRIM6zNuPEYX4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.7",
+    "4.9"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "كون العالم للسفر والسياحة",
+   "rows": [
+    0,
+    4,
+    12,
+    16,
+    51,
+    78,
+    84,
+    134,
+    186,
+    191,
+    205
+   ],
+   "same_area": false,
+   "areas": [
+    "حي",
+    "",
+    "",
+    "Olaya St",
+    "",
+    "Al Urubah Rd",
+    "Anas Ibn Malik Rd",
+    "Prince Mamduh Bin Abdulaziz St",
+    "An Namudhajiyah",
+    "As Sulimaniyah",
+    "MMXQ"
+   ],
+   "place_ids": [
+    "ChIJ2X10_Sf9Lj4Rx25snDsN4AY",
+    "ChIJDZu3QJobLz4RIxooAik0KD4",
+    "ChIJ-RiX9HIDLz4RPG-u4hAX2RU",
+    "ChIJabeWt1sDLz4RAyxVbszAwZs",
+    "ChIJiRLK4ioBLz4RKnk4apSlw0U",
+    "ChIJBdtzK_EDLz4Rsp2riFO0MfU",
+    "ChIJG7InG-jlLj4REYfJBJOx-qM",
+    "ChIJF4eLPnEDLz4RNttuAmvQ-Ao",
+    "ChIJuwrUY70FLz4RDlCtbA9kgxM",
+    "ChIJqYxEEhQDLz4Rt0fGXy5Edc0",
+    "ChIJz1ZkSwADLz4R2Sr42BMqPwo"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 9,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.4",
+    "4.6",
+    "4.7",
+    "4.9"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "BOULEVARD WORLD",
+   "rows": [
+    18,
+    162
+   ],
+   "same_area": false,
+   "areas": [
+    "حي حطين",
+    "Al Aqiq"
+   ],
+   "place_ids": [
+    "ChIJ74TT-jPjLj4R4xUdpM4dmVg",
+    "ChIJ4TqxoXPjLj4Rj0-3CepNlxY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "Shawarma House",
+   "rows": [
+    81,
+    135
+   ],
+   "same_area": false,
+   "areas": [
+    "Al Yarmuk",
+    "Prince Mamduh Bin Abdulaziz St"
+   ],
+   "place_ids": [
+    "ChIJm8BbKlz-Lj4Rf6E-1OFiADo",
+    "ChIJnYdlVSADLz4Rt5-YdQdeyJQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "Shrimp Shack",
+   "rows": [
+    89,
+    102,
+    131
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "King Abdulaziz Rd",
+    "PMQM"
+   ],
+   "place_ids": [
+    "ChIJW6ko-eQDLz4R5EFpENZC6hw",
+    "ChIJF49zXT_jLj4RG9j4NXzYYQs",
+    "ChIJTSPoZwADLz4RBd6T0cQGBts"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.6",
+    "4.7",
+    "4.9"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "Mama Noura",
+   "rows": [
+    104,
+    133
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "prince faisal، As Sulimaniyah"
+   ],
+   "place_ids": [
+    "ChIJDe8DD0QdLz4RB6Bw0Hqr3OM",
+    "ChIJz6fBg3EDLz4RYzStY6neLrU"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "مطعم بيراديز الهندي - العليا peradiz",
+   "rows": [
+    137,
+    144
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Qurtubah"
+   ],
+   "place_ids": [
+    "ChIJnaTU3fcDLz4RbR_iTZYH290",
+    "ChIJ66pyICn9Lj4RdPwFGbk1xrE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "riyadh",
+   "name": "King Salman Science Oasis",
+   "rows": [
+    184,
+    210
+   ],
+   "same_area": false,
+   "areas": [
+    "Al Raed",
+    ""
+   ],
+   "place_ids": [
+    "ChIJXeGPPvYcLz4RsWgK1-n7Pkg",
+    "ChIJj47TxA8DLz4RnQmZn5fIaB8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "sana-a",
+   "name": "وادي محيب",
+   "rows": [
+    4,
+    7,
+    9,
+    10
+   ],
+   "same_area": true,
+   "areas": [
+    "بني مطر",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJP0VFqVzvAxYRgahXjubvqOA",
+    "ChIJWVKJRfDbAxYRerm_PUqd6WU",
+    "ChIJAeuF-tbZAxYRoedzOu_ewfc",
+    "ChIJ-2vPD0TdAxYRVx2PdRv_dls"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "sapporo",
+   "name": "支笏湖観光船",
+   "rows": [
+    5,
+    14,
+    42
+   ],
+   "same_area": false,
+   "areas": [
+    "Shikotsukoonsen",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJzV353yM7dV8RwRNgMDcZspk",
+    "ChIJWRd8SgEpC18Rl9hpCSsMrQ8",
+    "ChIJofWoPwApC18Rotkp9mOK6QQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.0",
+    "4.5",
+    "4.8"
+   ]
+  },
+  {
+   "city": "seoul",
+   "name": "서울대공원 해양동물관",
+   "rows": [
+    8,
+    16,
+    28,
+    88
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJg0-IAVtfezURyaDGlKA3Cbk",
+    "ChIJyZwjQgG-fDURfnB3ObtpvcI",
+    "ChIJZS97StuYfDURraecFL6AhiQ",
+    "ChIJ8yH1UgCjfDURRU86oJChCjA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.8"
+   ]
+  },
+  {
+   "city": "shanghai",
+   "name": "上海欢乐谷",
+   "rows": [
+    4,
+    14,
+    20,
+    25
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJL1y5sLn1sjURUYX9ezX0ntY",
+    "ChIJzfoSJXl6sjURkRDlpDHrhwI",
+    "ChIJu6e72yOJrTURNsOn_vdW-b8",
+    "ChIJtyeJzUD0sjURehe4pCrdAj4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.4"
+   ]
+  },
+  {
+   "city": "shenzhen",
+   "name": "Shenzhen Central Park",
+   "rows": [
+    10,
+    13
+   ],
+   "same_area": false,
+   "areas": [
+    "Futian District",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ1_PtOz_0AzQRH6gl7lEzVrg",
+    "ChIJqbD7mkb0AzQRO1IFKO9vKIE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "shymkent",
+   "name": "Сауран",
+   "rows": [
+    1,
+    3,
+    4,
+    10,
+    11,
+    15,
+    16,
+    18,
+    34
+   ],
+   "same_area": true,
+   "areas": [
+    "Ленгерское шоссе",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJywJv-wzgqDgRzVJOJGugCFI",
+    "ChIJS8Yc62scqTgRvIJqVRfjGQM",
+    "ChIJZ8bI7tAdqTgRFbf8xJ3bC8g",
+    "ChIJrT1RSnIcqTgRtaSMBWJIDVY",
+    "ChIJY8sOu_QeqTgR8ZEcEDlUEdU",
+    "ChIJK_dG8jAcqTgRLiX7NDK31VQ",
+    "ChIJ07qDsgMbqTgRyAIisTGjLxc",
+    "ChIJG6QhRUsbqTgRrA22l24HjzI",
+    "ChIJwS-wxZQdqTgRYaQZ3CY92SY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 5,
+   "ratings": [
+    "4.1",
+    "4.5",
+    "4.6",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "shymkent",
+   "name": "Independence Park",
+   "rows": [
+    6,
+    12
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ7y6wepYeqTgRFKv9RFYij2k",
+    "ChIJfWUyP5QeqTgRXILYC48ndJM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6"
+   ]
+  },
+  {
+   "city": "sofia",
+   "name": "Каяк Зона",
+   "rows": [
+    13,
+    118
+   ],
+   "same_area": false,
+   "areas": [
+    "Pancharevo",
+    "м. Орехите"
+   ],
+   "place_ids": [
+    "ChIJAQAA65eAqkARR8qQSOH0ZQE",
+    "ChIJuZJCF22FqkARLF2JQraGo84"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "sohar",
+   "name": "Italian Barrista Cafe ايطاليا باريستا كافيه",
+   "rows": [
+    3,
+    5
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ14uJflddiz4RCEPNxFr6Xkg",
+    "ChIJPdVxBvVniz4Raz-gNO3GK40"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.9"
+   ]
+  },
+  {
+   "city": "struga",
+   "name": "Вевчански Извори",
+   "rows": [
+    1,
+    4
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJc4KUZ7zjUBMRouAKYWWF82Q",
+    "ChIJizYOSgPnUBMRIc73lvKdiXY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.8"
+   ]
+  },
+  {
+   "city": "stuttgart",
+   "name": "Ganesha Restaurant",
+   "rows": [
+    89,
+    121
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Fellbach"
+   ],
+   "place_ids": [
+    "ChIJ5e92BsTEmUcRGntJ2DZt75c",
+    "ChIJhQnH8pLFmUcR82ycdSZASaQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "stuttgart",
+   "name": "Triple B - Beef Burger Brothers",
+   "rows": [
+    101,
+    154
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Stuttgart-Zuffenhausen"
+   ],
+   "place_ids": [
+    "ChIJFz2II0nbmUcRF7RXLeBtKMs",
+    "ChIJ6wJWDKLamUcR1epFMlff5e8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4"
+   ]
+  },
+  {
+   "city": "surabaya",
+   "name": "Kenjeran Park",
+   "rows": [
+    37,
+    43
+   ],
+   "same_area": false,
+   "areas": [
+    "PQWW",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ1cOeu-_51y0Rqk3v60UXZwA",
+    "ChIJPyM79cT51y0RgPDVNXoRehQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "surabaya",
+   "name": "Bon Ami Restaurant",
+   "rows": [
+    57,
+    72
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJpVItxuv71y0RmxHvVR5zRHs",
+    "ChIJue7fcOD71y0Rsa8tO1xTy98"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6"
+   ]
+  },
+  {
+   "city": "surat",
+   "name": "Spice Petals",
+   "rows": [
+    53,
+    171
+   ],
+   "same_area": false,
+   "areas": [
+    "Vesu",
+    "Pal Gam"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "surat",
+   "name": "GAG Coffee Co.",
+   "rows": [
+    91,
+    168
+   ],
+   "same_area": false,
+   "areas": [
+    "Vesu",
+    "Anand Park"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.4"
+   ]
+  },
+  {
+   "city": "surat",
+   "name": "The Bungalow Cafe",
+   "rows": [
+    133,
+    155
+   ],
+   "same_area": false,
+   "areas": [
+    "Adajan Gam",
+    "Aagam Viviana"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "suzhou",
+   "name": "留园",
+   "rows": [
+    8,
+    9,
+    15
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "Gusu District"
+   ],
+   "place_ids": [
+    "ChIJ9QCvWeagszURmzdDoPCfRw4",
+    "ChIJ95cHt7OgszUR5NVLjlDR2ws",
+    "ChIJ4SzKNtmgszUReWPQ1SnJJag"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "tabriz",
+   "name": "خانه حریری",
+   "rows": [
+    5,
+    13
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJh8BkAicFGkARfIADj8Em6CU",
+    "ChIJI8q_GQAFGkAR-oqMPM9g07c"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "tabuk",
+   "name": "فـنـتـورا تبوك بارك",
+   "rows": [
+    1,
+    23,
+    27
+   ],
+   "same_area": false,
+   "areas": [
+    "Murujal Amir",
+    "",
+    "Al'awayshah"
+   ],
+   "place_ids": [
+    "ChIJH6XACQCzqRURmHTbNfOxEKE",
+    "ChIJj4j4hXutqRURTOZ46Uj_Uck",
+    "ChIJjyQOalKsqRURJ9C0x8tv9Ek"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "tabuk",
+   "name": "Namq",
+   "rows": [
+    5,
+    19
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Murujal Amir"
+   ],
+   "place_ids": [
+    "ChIJqT1dfgCtqRURL0et0UA_nHw",
+    "ChIJwxVer1SzqRUR5z8U_5umIFA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  },
+  {
+   "city": "taichung",
+   "name": "富寮里鳥園",
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    17,
+    19,
+    24,
+    26,
+    41,
+    43,
+    45,
+    49,
+    56,
+    73,
+    78,
+    81,
+    82,
+    85,
+    96,
+    99,
+    104,
+    107,
+    108,
+    109,
+    110,
+    139,
+    143,
+    153
+   ],
+   "same_area": false,
+   "areas": [
+    "Caotun Township",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Second Teaching Area Dining Hall",
+    "",
+    "Taichung Park",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJXbYffx4waTQRr0XJ303aaYc",
+    "ChIJTRCU7Ak9aTQRl_NUr4fw7qs",
+    "ChIJLRQ1vJU9aTQR-T0eZYTKmFY",
+    "ChIJ6bdSHwDZaDQR0uAK9Zd9mzM",
+    "ChIJiffoTF09aTQRCD6E8HhIDPk",
+    "ChIJ2W59EoY9aTQRgbveslR-GVY",
+    "ChIJ56KzxpgXaTQRqC8iJ0Ba2hw",
+    "ChIJAWOzOpE9aTQRzJtOvKSGQA8",
+    "ChIJiwPB9hI9aTQRKej4_B3Tt-A",
+    "ChIJNYDmK209aTQRi9WB4Mh5iR4",
+    "ChIJ-THPbxU9aTQR1_u6YfnFtsM",
+    "ChIJOXv7yjJraTQRkphBOdFBrUc",
+    "ChIJK4d5JpY9aTQRnXNw0120DAg",
+    "ChIJO9V4Y6wXaTQRyLceM2pSmNQ",
+    "ChIJa2GRNk89aTQRiDvCU6zsoxw",
+    "ChIJx4IAHCU9aTQR1U2WMHWH3xk",
+    "ChIJYSCzVSs9aTQRhf1cJlfYbuk",
+    "ChIJt4XGcQA9aTQRwIk4kZrA6OI",
+    "ChIJ9-Be7XU9aTQRT_01rdSmC80",
+    "ChIJC0ZdPnI9aTQR1pk-dxsdAgk",
+    "ChIJDx9Kcu09aTQRtXtfujjf5Wg",
+    "ChIJRxXQJzI9aTQRPc40aEDXSk8",
+    "ChIJxzIkAnQ9aTQR2lqoeZlqtvA",
+    "ChIJjbhML5s9aTQROhNY25taLGA",
+    "ChIJybMibAAVaTQRrJCoKlwUa4k",
+    "ChIJZc4QyaE9aTQRRVwjmQmYS7g",
+    "ChIJd4ZLdms9aTQRNvhSHJDrebA",
+    "ChIJRRh52l89aTQRRqPheccJZv0",
+    "ChIJ1bZU8hkQaTQRqWPxCYpghHE",
+    null
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "8.8"
+   ]
+  },
+  {
+   "city": "taichung",
+   "name": "VEGESM 饗蔬職人 中友店",
+   "rows": [
+    16,
+    35
+   ],
+   "same_area": false,
+   "areas": [
+    "North",
+    "West"
+   ],
+   "place_ids": [
+    "ChIJ-TPpCGY9aTQRTCg7rrSioSs",
+    "ChIJm0l9Rpw9aTQRSD8GjCmUKmk"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "taif",
+   "name": "قــدرت عــلي",
+   "rows": [
+    19,
+    23,
+    28,
+    43
+   ],
+   "same_area": false,
+   "areas": [
+    "Jubrah",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJL8KEbtyJ6RUR8IEzanwDtk8",
+    "ChIJV6r-YQCJ6RUR25lkm2nxkN4",
+    "ChIJF_OQ1rvX6xUR7ZsFl1blrmo",
+    "ChIJezxeTGA56hURo7Q8s0yLPcE"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.0",
+    "4.4",
+    "4.6"
+   ]
+  },
+  {
+   "city": "tainan",
+   "name": "追風奇幻島-台南中華店-奇幻潛艇堡",
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    10,
+    19,
+    22,
+    25,
+    28,
+    29,
+    31,
+    33,
+    40,
+    41,
+    44,
+    46,
+    50,
+    67,
+    69,
+    70,
+    71,
+    75,
+    79,
+    80,
+    82,
+    83,
+    85,
+    88,
+    89,
+    117
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "Sanqing Village",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJP9zbcAB3bjQRuS6PqpFOgLw",
+    "ChIJQ8R-wlfWbTQRpY49WkVAdhY",
+    "ChIJweVt7afYbTQRReInqtaDgAA",
+    "ChIJxz2u0cbZbTQRGkOJElLNlZU",
+    "ChIJ39d35AGBbjQRz_Se639PRJM",
+    "ChIJTUDx43p2bjQR7Sms7Ecs97U",
+    "ChIJu-7HscF2bjQRXRxYUPuzlg8",
+    "ChIJvbxVEuZ2bjQR_cOYCHMqvQs",
+    "ChIJXUm5zAbZbTQRLyp3koClodA",
+    "ChIJ7VJj83V2bjQRjXnMvfYx2Gw",
+    "ChIJd4KsFWF2bjQRa9UNRCRx1c4",
+    "ChIJu2F09s53bjQRrqfuIsOBMaA",
+    "ChIJFU-rqIl2bjQRyyL1zmacA-w",
+    "ChIJrZKvHTt3bjQRr-JsOKQVeP8",
+    "ChIJZ1Zt6WR2bjQRjVZEVRzkFoU",
+    "ChIJcdSF91R2bjQR7Ebl1YuD4SY",
+    "ChIJCf2XSUZ3bjQRESfy2oW7fEw",
+    "ChIJW0gOhXR2bjQRqOV8uBKei7s",
+    "ChIJ_fctoXN1bjQRrG_q3JZ3m7Q",
+    "ChIJy39CtpF3bjQRc8tjZ7W_n5Y",
+    "ChIJIZ_auj13bjQRXCm6eKcQJzM",
+    "ChIJkSFXfSV3bjQRZdUZ8XyRF90",
+    "ChIJ9UWjMoh2bjQR9YQPwztJVDA",
+    "ChIJ-WsejN52bjQR5QyHGszmEJU",
+    "ChIJX2AZGyR3bjQR0OUmRnclQOY",
+    "ChIJDXFiuxp2bjQRSldJ3YTNG8M",
+    "ChIJha_OwBp2bjQRp2NDMsYkzGw",
+    "ChIJtSfI9bl1bjQRkOCdNvzDD3s",
+    "ChIJaejzSmZ2bjQRc6LSni-tl0s",
+    "ChIJjWvLE3x2bjQR7mSKRGYcMiQ",
+    "ChIJa7QsLADZbTQRhrGzLnD8xUw"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 4,
+   "rows_with_photo": 5,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "5.0"
+   ]
+  },
+  {
+   "city": "taipei",
+   "name": "碼頭乾杯 遊艇派對",
+   "rows": [
+    2,
+    5,
+    6,
+    48,
+    49,
+    80,
+    93,
+    117,
+    118
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJrRuhO4utQjQRVe8ob3sGo1k",
+    "ChIJn43klN-rQjQRu3KyDSwZYxE",
+    "ChIJk2BmMd6rQjQRmOq84gwInnY",
+    "ChIJc0dWY9erQjQR8RN1CdS7npE",
+    "ChIJDRg6PQCrQjQRF5UBQT_vCSE",
+    "ChIJdz212LerQjQR-kZIwwVRdds",
+    "ChIJGwi6QkOpQjQReytL55AENQg",
+    "ChIJ7YtJ8cyrQjQRiNsxNu9BYvo",
+    "ChIJq1i1SBKrQjQR_SF19SUBoM0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.7",
+    "4.8",
+    "4.9",
+    "5.0"
+   ]
+  },
+  {
+   "city": "tbilisi",
+   "name": "Khinkali Bar N1",
+   "rows": [
+    43,
+    53
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Orbeliani Square"
+   ],
+   "place_ids": [
+    "ChIJrwi4vwoNREAR3vJVIrmtJRY",
+    "ChIJQTIw59UNREARi6DBXMy1qFQ"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.9"
+   ]
+  },
+  {
+   "city": "tel-aviv",
+   "name": "לי-ים השכרת יאכטות",
+   "rows": [
+    7,
+    11,
+    15,
+    59,
+    122,
+    123,
+    159
+   ],
+   "same_area": false,
+   "areas": [
+    "מרינה הרצליה רציף E",
+    "",
+    "",
+    "",
+    "תל אביב-יפו",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ04Qc8sFIHRURCMGujFeTjNY",
+    "ChIJDVzhie1JHRURiZC0IJf5fKA",
+    "ChIJyarBstdJHRUR2qBZ8qT3ALY",
+    "ChIJTTswQp1LHRURgkOXrxroDw0",
+    "ChIJWx3eUpFLHRUR2SlMcpW0dUg",
+    "ChIJmXTausdMHRURrObAxfhF7tc",
+    "ChIJVaNo_QtNHRUR5j52lCEEt_8"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 2,
+   "rows_with_photo": 4,
+   "ratings": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.5",
+    "4.8",
+    "5.0"
+   ]
+  },
+  {
+   "city": "tel-aviv",
+   "name": "The Old Man and the Sea",
+   "rows": [
+    73,
+    95
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ4wbsQctMHRUR_pE3G1HI_ys",
+    "ChIJB8XwWWBNHRUR3508iKRLV1U"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 1,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.2"
+   ]
+  },
+  {
+   "city": "tel-aviv",
+   "name": "Yarkon Park",
+   "rows": [
+    158,
+    172,
+    178
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Tel Aviv-Yafo",
+    "Ussishkin Promenade"
+   ],
+   "place_ids": [
+    "ChIJPTi0CvRLHRURXzUWgJzSXf8",
+    "ChIJDfMxMZBJHRURv3XezNE7ccE",
+    "ChIJlwSUf_FLHRUR6lqvTVqWCzA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "thessaloniki",
+   "name": "Τηγανιές και Σχάρες",
+   "rows": [
+    75,
+    86,
+    160,
+    173,
+    176,
+    182
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJpdI9mAk5qBQRLfv39uDJI1Q",
+    "ChIJx5WU2MA4qBQRMmkcrlVx8uQ",
+    "ChIJbxv6ESY5qBQRJ7hhPv1ujAQ",
+    "ChIJ8djR3ac5qBQRxxyMzdCDGuk",
+    "ChIJkdnIIlQ5qBQRcXiexoIp8AQ",
+    "ChIJY5-xdwA5qBQRmStoefZKjUc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 6,
+   "ratings": [
+    "4.2",
+    "4.3",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8"
+   ]
+  },
+  {
+   "city": "thessaloniki",
+   "name": "Asian House",
+   "rows": [
+    159,
+    193
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJlTfstlY5qBQRq7f3n_evr8k",
+    "ChIJ_wH4fik5qBQRIxJIjBpKtjs"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 2,
+   "ratings": [
+    "4.3"
+   ]
+  },
+  {
+   "city": "tripoli-2",
+   "name": "حديقة طريق الشط",
+   "rows": [
+    4,
+    16,
+    17
+   ],
+   "same_area": false,
+   "areas": [
+    "طريق السدرة، عين زارة، طرابلس،",
+    "Tarabulus",
+    ""
+   ],
+   "place_ids": [
+    "ChIJ22LH05GSqBMRXf3sya7pToQ",
+    "ChIJd0rAf7HtqBMRqEdE5A4lhtg",
+    "ChIJ3_yasSKTqBMREvF6xMQ94v4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 3,
+   "ratings": [
+    "4.1",
+    "4.3"
+   ]
+  },
+  {
+   "city": "tripoli",
+   "name": "ساحة التل",
+   "rows": [
+    7,
+    9,
+    13
+   ],
+   "same_area": false,
+   "areas": [
+    "شارع الضم و الفرز",
+    "CRHG",
+    ""
+   ],
+   "place_ids": [
+    "ChIJw6QWIk_3IRURww5ainoVdbY",
+    "ChIJ-_XcgkvxIRURNlVWXNg_1p0",
+    "ChIJwZWzCGj3IRURwH7zrfXBF-Y"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.5",
+    "4.8"
+   ]
+  },
+  {
+   "city": "valletta",
+   "name": "Sciacca Grill",
+   "rows": [
+    50,
+    95
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "San Ġiljan STJ"
+   ],
+   "place_ids": [
+    "ChIJ10pdDy1FDhMRcivXt_v4Jrw",
+    "ChIJkWwjNmlFDhMRSNrhteGuY-s"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "vientiane",
+   "name": "ປະຕູໄຊ ประตูไชย",
+   "rows": [
+    15,
+    31
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJLVvD9qJnJDERG2X-gxt-KNk",
+    "ChIJiQEjccVnJDERZaD74lChO7E"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.4",
+    "4.7"
+   ]
+  },
+  {
+   "city": "vilnius",
+   "name": "Etno Dvaras",
+   "rows": [
+    96,
+    139
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Vilniaus m. sav."
+   ],
+   "place_ids": [
+    "ChIJ-xrjWBaU3UYRkZIzOGjjmME",
+    "ChIJy8uP5rCW3UYR9Jh5_cmXEe4"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "visakhapatnam",
+   "name": "Zeeshan Restaurant - Apna Hyderabadi Food",
+   "rows": [
+    44,
+    69
+   ],
+   "same_area": false,
+   "areas": [
+    "Jagadamba Junction",
+    "Gajuwaka"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 1,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  {
+   "city": "visakhapatnam",
+   "name": "Varun's Eat",
+   "rows": [
+    75,
+    82
+   ],
+   "same_area": false,
+   "areas": [
+    "Maharani Peta",
+    "Rushikonda"
+   ],
+   "place_ids": [
+    null,
+    null
+   ],
+   "class": "no place_id on any row",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.1",
+    "4.2"
+   ]
+  },
+  {
+   "city": "vitebsk",
+   "name": "Ресторан-пивоварня «Лямус»",
+   "rows": [
+    7,
+    33
+   ],
+   "same_area": false,
+   "areas": [
+    "Viciebskaja voblasć",
+    ""
+   ],
+   "place_ids": [
+    "ChIJd3AYgWxxxUYROyCvSX5PlGw",
+    "ChIJn2ibwvdzxUYRCyHFxtk2qjc"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "xi-an",
+   "name": "西安碑林",
+   "rows": [
+    5,
+    6,
+    14,
+    15
+   ],
+   "same_area": false,
+   "areas": [
+    "San Xue Jie",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJh0jQqIF6YzYRhpNkKbDSkLA",
+    "ChIJEfc6nYxfYzYRkCTARYRgqUg",
+    "ChIJT50x0GZ6YzYRWibxdKsY9hE",
+    "ChIJCU-rzGZ6YzYR5eOFySEB1TA"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.2",
+    "4.4",
+    "4.5"
+   ]
+  },
+  {
+   "city": "xiamen",
+   "name": "万石山风景区",
+   "rows": [
+    0,
+    5,
+    8
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJb8jOEVyDFDQRLoH6-hBlLbk",
+    "ChIJp1ccjXeDFDQRW7c2fwQM1qk",
+    "ChIJMzq7AoKDFDQRz2iSOucN-U0"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.4"
+   ]
+  },
+  {
+   "city": "yanbu",
+   "name": "مطعم امواج الابحار للمأكولات البحرية",
+   "rows": [
+    0,
+    7,
+    9,
+    20,
+    29,
+    32,
+    33,
+    37
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "",
+    "",
+    "",
+    "Al Sur",
+    "",
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJCQQ8TT0JuRUR9di4WnE8I-A",
+    "ChIJR8WsonIGuRURYb-fJ9YtdxA",
+    "ChIJD8YcCSEFuRUR0qW0Dc0npgk",
+    "ChIJH6BOWPkHuRURj3xFMZhaVks",
+    "ChIJgxwm_QUHuRUR2dETWW8q9n4",
+    "ChIJfTJJtCEHuRURv5u5zo76-Eo",
+    "ChIJ7V38_7EJuRURuj8B_xGQg30",
+    "ChIJbekRCvIauRURTm4zwcGxCFM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 5,
+   "ratings": [
+    "4.3",
+    "4.7",
+    "4.8",
+    "4.9"
+   ]
+  },
+  {
+   "city": "yanbu",
+   "name": "Sultan Grill",
+   "rows": [
+    6,
+    11
+   ],
+   "same_area": true,
+   "areas": [
+    "",
+    ""
+   ],
+   "place_ids": [
+    "ChIJk6hJ6QYGuRURGygVonXTRtU",
+    "ChIJs9nqWfwFuRURYM-oPDuKe9s"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.3",
+    "4.5"
+   ]
+  },
+  {
+   "city": "yerevan",
+   "name": "Tavern Yerevan",
+   "rows": [
+    18,
+    19
+   ],
+   "same_area": false,
+   "areas": [
+    "Pap Tagavor",
+    ""
+   ],
+   "place_ids": [
+    "ChIJoTKy_fu8akARn1RPH3RYlLI",
+    "ChIJndgjkf-8akARzadImBHIUWM"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.5",
+    "4.7"
+   ]
+  },
+  {
+   "city": "zlatibor",
+   "name": "Ресторан „Језеро\"",
+   "rows": [
+    10,
+    22,
+    31
+   ],
+   "same_area": false,
+   "areas": [
+    "Златибор",
+    "Mačkat",
+    "Dobroselica"
+   ],
+   "place_ids": [
+    "ChIJ5YECc4YvWEcRcrbYn5KuJoQ",
+    "ChIJm3jXPCwsWEcRTjWX44Spvtg",
+    "ChIJRSlG1WMhWEcR7N7JEEaxg6Q"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 0,
+   "ratings": [
+    "4.6",
+    "4.7"
+   ]
+  },
+  {
+   "city": "zurich",
+   "name": "Rolli's",
+   "rows": [
+    138,
+    196
+   ],
+   "same_area": false,
+   "areas": [
+    "",
+    "Schlieren"
+   ],
+   "place_ids": [
+    "ChIJt9ZBuoYKkEcRy6TJ4Syfvr8",
+    "ChIJtRzeO3QMkEcR_gskPMg6dnY"
+   ],
+   "class": "different place_ids (branches)",
+   "rows_with_hours": 0,
+   "rows_with_photo": 1,
+   "ratings": [
+    "4.5",
+    "4.6"
+   ]
+  }
+ ]
+}
