@@ -3183,7 +3183,23 @@ function sortedWindows(list) {
     if (m == null) return 1e9;
     return m < 360 ? m + 1440 : m;
   };
-  return (list || []).slice().sort((a, b) => order(a) - order(b));
+  const sorted = (list || []).slice().sort((a, b) => order(a) - order(b));
+  /* The tail of a span that runs past midnight is stored as its own window, and
+     printing it as one gives "12:00 - 23:59, 00:00 - 01:00", which nobody reads
+     as open until one. The two halves join back into one line here. A day with
+     two real services keeps them: lunch still ends at 15:00 and only the late
+     span is joined. Display only - the stored array and the open/closed maths
+     are untouched. */
+  const out = [];
+  for (const p of sorted) {
+    const last = out[out.length - 1];
+    const endsLate = last && /^(23:59|24:00)$/.test(String(last[1]));
+    const startsAtMidnight = /^00:00$/.test(String(p[0]));
+    const allDay = last && /^00:00$/.test(String(last[0]));
+    if (endsLate && startsAtMidnight && !allDay) out[out.length - 1] = [last[0], p[1]];
+    else out.push(p);
+  }
+  return out;
 }
 
 /* A row's area, best source first: the cleaned area, then the area, then the
@@ -4976,7 +4992,7 @@ function menuBlock(row) {
       /* The lighter marks are our reading, and the line says so once, above the
          dishes, rather than every dot pretending to be a printed square. */
       if (raw.some(m => ['inferred', 'guessed'].includes(String((m && m.veg_source) || '').toLowerCase()))) {
-        box.append(h('p', { class: 'menu-sub' }, 'The lighter marks are our reading of the dish name or the block heading, not a printed mark.'));
+        box.append(h('p', { class: 'menu-sub' }, 'The dashed marks are our reading of the dish name or the block heading, not a printed mark.'));
       }
     if (cur !== priceCur && anyPrice) {
       box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));
