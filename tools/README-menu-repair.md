@@ -393,6 +393,17 @@ and why the 42 files whose page no longer serves a deck sit at 0 in
   rows are Chianti's white wine list, printed on Chianti's own page 1, sitting
   on Burma Burma's row - a teetotal Burmese restaurant with a wine list.
 - One page load per venue is expected. Correct beats fast.
+- The third failure mode, named 30 December: a list that was published once and
+  has since been withdrawn, sitting on two venues that never had it. Esak and
+  KANDY Rooftop Cafe, delhi 306 and 308, stored the same 19 rows word for word -
+  a festive and winter list - and not one of the 19 appears on either venue's own
+  deck. So it is not a swap (neither menu belongs to the other venue) and it is
+  not one venue wearing another's (both are wrong in the same way). The swap check
+  will keep flagging pairs like this, and the answer for such a pair is that both
+  are stale: read each deck, replace from it, retire the shared rows with a note
+  naming what they were. Do not assume the flagged pair is a swap just because the
+  signature matches.
+
 
 ## Facts a page prints that are not the dish or its price
 

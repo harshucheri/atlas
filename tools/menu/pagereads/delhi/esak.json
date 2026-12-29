@@ -1,0 +1,4800 @@
+{
+ "patch_type": "venue_menu_repair",
+ "city": "delhi",
+ "venue": "Esak",
+ "venue_key": {
+  "name": "Esak",
+  "index": 306,
+  "city_file": "data/cities/delhi.json",
+  "source_commit": "6146f8d76e766ea63c7c0b109c3d240ab27e3623",
+  "read_at": "2026-12-30",
+  "menu_source": "https://www.district.in/dining/ncr/esak-sector-13-dwarka-new-delhi",
+  "link": "https://www.district.in/dining/ncr/esak-sector-13-dwarka-new-delhi"
+ },
+ "coverage": {
+  "pages_in_deck": 34,
+  "pages_read": 34,
+  "pages_with_rows": 33,
+  "row_count": 258,
+  "rows_by_section": {
+   "Food": 191,
+   "Bar": 67
+  },
+  "rows_in_patch": 258,
+  "rows_landing_in_city_file": 258,
+  "rows_in_stored_menu": 19,
+  "rows_in_deck": 258,
+  "note": "Deck read page by page as images, all 34 pages. p1-p4 are the beverage list, p5-p26 the food list, p27-p34 the bar list. No page carries no dishes, and no page reprints another page except p25, whose bar-nibbles list is the Munchies page (p10) with three chaat lines from p9 added at the same prices; that list is recorded once, on p9-p10."
+ },
+ "stored_menu_reconciliation": {
+  "stored_rows": 19,
+  "matched": 0,
+  "corrected": 0,
+  "retired": 19,
+  "entries": [
+   {
+    "stored_item": "a Khichdi with",
+    "stored_price": 345,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "Ly iussibleaee tend! Tange",
+    "stored_price": 595,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "L) Seether Chicken",
+    "stored_price": 575,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "Paaya Pot Sticke",
+    "stored_price": 525,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "Nutri Palak with Za‘atar",
+    "stored_price": 395,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "Tandrust Winter Thali",
+    "stored_price": 525,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "Boozy Gajar Halwa Kunafa",
+    "stored_price": 345,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "J Plum cake with",
+    "stored_price": 345,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "qaogms/t34ikcal BH &G ac",
+    "stored_price": 95,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "a gisqms/tog2kcal OF &",
+    "stored_price": 2595,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "F_—O (©) PANEER BHURJEE......sscssssssststssststsennn",
+    "stored_price": 8275,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "S| STUFFED PARANTHA [ALOO)........ cee eeeeeeee e",
+    "stored_price": 245,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "4] SAUSAGE MASALA... eeeeeeeeeseteeeeeeeeeneeeeeeeeeeeeeee",
+    "stored_price": 945,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "setin|(©) CHAKANA BITINGS TIFFIN.....cssssseccecesseessceeeeeeeeeeeen",
+    "stored_price": 8225,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "t) - = 4] PRAWN GHEE ROAST",
+    "stored_price": 2545,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "fo] COUCH POTATO PLATTER.........-.--2:ececseseeeeeeeereeeeee",
+    "stored_price": 8495,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "Ee [a] SHAWARMA YO MAMA PLATTER.....-csssssseeesesseeeeseeeees@",
+    "stored_price": 550,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "stie|(2] KILLER KEBAB PLATE (BADA).....--sscccsssseeeeesseeeeeeee-@",
+    "stored_price": 925,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   },
+   {
+    "stored_item": "mo y ! 4] DUM PUKHT MUTTON",
+    "stored_price": 2410,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "This row is a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes. The same 19 rows are stored on both venues, word for word, and no page of either venue's own District deck carries any of them; no third venue we could find carries them either. A stored list that appears on neither venue's deck and on no third venue is not a swap between the two venues, it is a menu that was once published and has since been withdrawn."
+   }
+  ]
+ },
+ "rows": [
+  {
+   "dish": "Minty Kiwi Vibe",
+   "name": "Minty Kiwi Vibe",
+   "printed_name": "Minty Kiwi Vibe",
+   "price": 229,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Zesty Lime Spark",
+   "name": "Zesty Lime Spark",
+   "printed_name": "Zesty Lime Spark",
+   "price": 225,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Watermelon Rush",
+   "name": "Watermelon Rush",
+   "printed_name": "Watermelon Rush",
+   "price": 219,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Coconut Lemongrass Bliss",
+   "name": "Coconut Lemongrass Bliss",
+   "printed_name": "Coconut Lemongrass Bliss",
+   "price": 239,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Kiwi Fusion",
+   "name": "Kiwi Fusion",
+   "printed_name": "Kiwi Fusion",
+   "price": 239,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Crimson Sunset",
+   "name": "Crimson Sunset",
+   "printed_name": "Crimson Sunset",
+   "price": 229,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Virgin Mojito | Blue Lagoon | Strawberry Mojito",
+   "name": "Virgin Mojito | Blue Lagoon | Strawberry Mojito",
+   "printed_name": "Virgin Mojito | Blue Lagoon | Strawberry Mojito",
+   "price": 219,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Matcha Latte",
+   "name": "Matcha Latte",
+   "printed_name": "Matcha Latte",
+   "price": 299,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Strawberry",
+   "name": "Strawberry",
+   "printed_name": "Strawberry",
+   "price": 269,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Taro Mix",
+   "name": "Taro Mix",
+   "printed_name": "Taro Mix",
+   "price": 299,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 1,
+   "page_id": "96bf126fd96d028716384a43adf8cc5f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/96bf126fd96d028716384a43adf8cc5f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lemon / Peach",
+   "name": "Lemon / Peach",
+   "printed_name": "Lemon / Peach",
+   "price": 219,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Passion Fruit / Lemon Grass / Green Apple",
+   "name": "Passion Fruit / Lemon Grass / Green Apple",
+   "printed_name": "Passion Fruit / Lemon Grass / Green Apple",
+   "price": 239,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Belgian Chocolate / Oreo",
+   "name": "Belgian Chocolate / Oreo",
+   "printed_name": "Belgian Chocolate / Oreo",
+   "price": 285,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Cheese Cake",
+   "name": "Cheese Cake",
+   "printed_name": "Cheese Cake",
+   "price": 239,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Flavoured Shake - Mango / Vanilla / Strawberry",
+   "name": "Flavoured Shake - Mango / Vanilla / Strawberry",
+   "printed_name": "Flavoured Shake - Mango / Vanilla / Strawberry",
+   "price": 229,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chia Berry Chunks Shake",
+   "name": "Chia Berry Chunks Shake",
+   "printed_name": "Chia Berry Chunks Shake",
+   "price": 315,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Watermelon | Pineapple | Orange",
+   "name": "Watermelon | Pineapple | Orange",
+   "printed_name": "Watermelon | Pineapple | Orange",
+   "price": 229,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 2,
+   "page_id": "061d358accf8767497b2af249146c8d3",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/061d358accf8767497b2af249146c8d3.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hibiscus / Jasmine / Chamomile / Cranberry",
+   "name": "Hibiscus / Jasmine / Chamomile / Cranberry",
+   "printed_name": "Hibiscus / Jasmine / Chamomile / Cranberry",
+   "price": 169,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Ginger Tea / Kadak Tea / Masala Tea",
+   "name": "Ginger Tea / Kadak Tea / Masala Tea",
+   "printed_name": "Ginger Tea / Kadak Tea / Masala Tea",
+   "price": 159,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "OR Choice of Tea",
+   "name": "OR Choice of Tea",
+   "printed_name": "OR Choice of Tea",
+   "price": 179,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mineral Water",
+   "name": "Mineral Water",
+   "printed_name": "Mineral Water",
+   "price": 100,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Soft Drink",
+   "name": "Soft Drink",
+   "printed_name": "Soft Drink",
+   "price": 149,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Coke / Dietcoke / Sprite / Soda",
+   "name": "Coke / Dietcoke / Sprite / Soda",
+   "printed_name": "Coke / Dietcoke / Sprite / Soda",
+   "price": 139,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fresh Lime Soda - Sweet / Salty / Mix",
+   "name": "Fresh Lime Soda - Sweet / Salty / Mix",
+   "printed_name": "Fresh Lime Soda - Sweet / Salty / Mix",
+   "price": 159,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Red Bull",
+   "name": "Red Bull",
+   "printed_name": "Red Bull",
+   "price": 219,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Tonic Water / Ginger",
+   "name": "Tonic Water / Ginger",
+   "printed_name": "Tonic Water / Ginger",
+   "price": 149,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 3,
+   "page_id": "3527aeba62e12925a1c3d8479fa7b70f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/3527aeba62e12925a1c3d8479fa7b70f.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Single Espresso",
+   "name": "Single Espresso",
+   "printed_name": "Single Espresso",
+   "price": 129,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Double Espresso (Doppio)",
+   "name": "Double Espresso (Doppio)",
+   "printed_name": "Double Espresso (Doppio)",
+   "price": 189,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Macchiato",
+   "name": "Macchiato",
+   "printed_name": "Macchiato",
+   "price": 159,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Americano",
+   "name": "Americano",
+   "printed_name": "Americano",
+   "price": 169,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Vienna",
+   "name": "Vienna",
+   "printed_name": "Vienna",
+   "price": 209,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Latte",
+   "name": "Latte",
+   "printed_name": "Latte",
+   "price": 209,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Cappuccino",
+   "name": "Cappuccino",
+   "printed_name": "Cappuccino",
+   "price": 209,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mocha",
+   "name": "Mocha",
+   "printed_name": "Mocha",
+   "price": 209,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Nutella Café Mocha",
+   "name": "Nutella Café Mocha",
+   "printed_name": "Nutella Café Mocha",
+   "price": 229,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hot Chocolate",
+   "name": "Hot Chocolate",
+   "printed_name": "Hot Chocolate",
+   "price": 229,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Iced Americano",
+   "name": "Iced Americano",
+   "printed_name": "Iced Americano",
+   "price": 199,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Cold Coffee",
+   "name": "Cold Coffee",
+   "printed_name": "Cold Coffee",
+   "price": 265,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Vietnamese Iced Coffee",
+   "name": "Vietnamese Iced Coffee",
+   "printed_name": "Vietnamese Iced Coffee",
+   "price": 239,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Afogato",
+   "name": "Afogato",
+   "printed_name": "Afogato",
+   "price": 189,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Strawberry gingerade",
+   "name": "Strawberry gingerade",
+   "printed_name": "Strawberry gingerade",
+   "price": 350,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mango Turmeric",
+   "name": "Mango Turmeric",
+   "printed_name": "Mango Turmeric",
+   "price": 350,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Food",
+   "page_index": 4,
+   "page_id": "4f37240241509ed038f43676e02e5759",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f37240241509ed038f43676e02e5759.jpg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lahsuni Tamatar Ka Shorba",
+   "name": "Lahsuni Tamatar Ka Shorba",
+   "printed_name": "Lahsuni Tamatar Ka Shorba",
+   "price": 309,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 5,
+   "page_id": "a2f44c183530ab9107eb4457d7b78564",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a2f44c183530ab9107eb4457d7b78564.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Minestrone Magic",
+   "name": "Minestrone Magic",
+   "printed_name": "Minestrone Magic",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 5,
+   "page_id": "a2f44c183530ab9107eb4457d7b78564",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a2f44c183530ab9107eb4457d7b78564.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Creamy Pepper Chicken",
+   "name": "Creamy Pepper Chicken",
+   "printed_name": "Creamy Pepper Chicken",
+   "price": 359,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 5,
+   "page_id": "a2f44c183530ab9107eb4457d7b78564",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a2f44c183530ab9107eb4457d7b78564.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Manchow Fiesta",
+   "name": "Manchow Fiesta",
+   "printed_name": "Manchow Fiesta",
+   "price": 319,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 5,
+   "page_id": "a2f44c183530ab9107eb4457d7b78564",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a2f44c183530ab9107eb4457d7b78564.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Caesar Salad Pop",
+   "name": "Caesar Salad Pop",
+   "printed_name": "Caesar Salad Pop",
+   "price": 409,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Apple-Of-My-Avo Salad",
+   "name": "Apple-Of-My-Avo Salad",
+   "printed_name": "Apple-Of-My-Avo Salad",
+   "price": 419,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fabulous Fatoush Salad",
+   "name": "Fabulous Fatoush Salad",
+   "printed_name": "Fabulous Fatoush Salad",
+   "price": 419,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Pesto Kissed Burrata Salad",
+   "name": "Pesto Kissed Burrata Salad",
+   "printed_name": "Pesto Kissed Burrata Salad",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Orange Nutty Chicken Salad",
+   "name": "Orange Nutty Chicken Salad",
+   "printed_name": "Orange Nutty Chicken Salad",
+   "price": 479,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mango Quinoa & Kale Salad",
+   "name": "Mango Quinoa & Kale Salad",
+   "printed_name": "Mango Quinoa & Kale Salad",
+   "price": 449,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Spicy Mango & Thecha Paneer Salad",
+   "name": "Spicy Mango & Thecha Paneer Salad",
+   "printed_name": "Spicy Mango & Thecha Paneer Salad",
+   "price": 459,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 6,
+   "page_id": "ba84328a64f73ef0300d1714730564fe",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ba84328a64f73ef0300d1714730564fe.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Continental Crush",
+   "name": "Continental Crush",
+   "printed_name": "Continental Crush",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 7,
+   "page_id": "dbb552b547a10255e7c5a02e822db503",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/dbb552b547a10255e7c5a02e822db503.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Oriental Charm",
+   "name": "Oriental Charm",
+   "printed_name": "Oriental Charm",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 7,
+   "page_id": "dbb552b547a10255e7c5a02e822db503",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/dbb552b547a10255e7c5a02e822db503.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hawaiian Chicken",
+   "name": "Hawaiian Chicken",
+   "printed_name": "Hawaiian Chicken",
+   "price": 489,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 7,
+   "page_id": "dbb552b547a10255e7c5a02e822db503",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/dbb552b547a10255e7c5a02e822db503.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Pesto Perfection",
+   "name": "Pesto Perfection",
+   "printed_name": "Pesto Perfection",
+   "price": 489,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 7,
+   "page_id": "dbb552b547a10255e7c5a02e822db503",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/dbb552b547a10255e7c5a02e822db503.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Pop Club Sandwich",
+   "name": "Pop Club Sandwich",
+   "printed_name": "Pop Club Sandwich",
+   "price": 489,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 8,
+   "page_id": "197ce10f9d1b7a1238f1024ecc319d71",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/197ce10f9d1b7a1238f1024ecc319d71.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Stacked Tandoori Fling Sandwich",
+   "name": "Stacked Tandoori Fling Sandwich",
+   "printed_name": "Stacked Tandoori Fling Sandwich",
+   "price": 469,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 8,
+   "page_id": "197ce10f9d1b7a1238f1024ecc319d71",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/197ce10f9d1b7a1238f1024ecc319d71.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chilli-Cheese Toast",
+   "name": "Chilli-Cheese Toast",
+   "printed_name": "Chilli-Cheese Toast",
+   "price": 369,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 8,
+   "page_id": "197ce10f9d1b7a1238f1024ecc319d71",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/197ce10f9d1b7a1238f1024ecc319d71.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Cheese Loaded Garlic Bread",
+   "name": "Cheese Loaded Garlic Bread",
+   "printed_name": "Cheese Loaded Garlic Bread",
+   "price": 399,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 8,
+   "page_id": "197ce10f9d1b7a1238f1024ecc319d71",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/197ce10f9d1b7a1238f1024ecc319d71.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Zesty Peri Quesadilla",
+   "name": "Zesty Peri Quesadilla",
+   "printed_name": "Zesty Peri Quesadilla",
+   "price": 549,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 8,
+   "page_id": "197ce10f9d1b7a1238f1024ecc319d71",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/197ce10f9d1b7a1238f1024ecc319d71.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Tandoori on a Roll",
+   "name": "Tandoori on a Roll",
+   "printed_name": "Tandoori on a Roll",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 8,
+   "page_id": "197ce10f9d1b7a1238f1024ecc319d71",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/197ce10f9d1b7a1238f1024ecc319d71.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chatpata Dilli 6",
+   "name": "Chatpata Dilli 6",
+   "printed_name": "Chatpata Dilli 6",
+   "price": 429,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 9,
+   "page_id": "01bb8af094919e95f7a720baa5aace92",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/01bb8af094919e95f7a720baa5aace92.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Burrata-e-Banaras",
+   "name": "Burrata-e-Banaras",
+   "printed_name": "Burrata-e-Banaras",
+   "price": 449,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 9,
+   "page_id": "01bb8af094919e95f7a720baa5aace92",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/01bb8af094919e95f7a720baa5aace92.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Guac N' Papdi",
+   "name": "Guac N' Papdi",
+   "printed_name": "Guac N' Papdi",
+   "price": 429,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 9,
+   "page_id": "01bb8af094919e95f7a720baa5aace92",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/01bb8af094919e95f7a720baa5aace92.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Smokin' Chicken Chaat",
+   "name": "Smokin' Chicken Chaat",
+   "printed_name": "Smokin' Chicken Chaat",
+   "price": 449,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 9,
+   "page_id": "01bb8af094919e95f7a720baa5aace92",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/01bb8af094919e95f7a720baa5aace92.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chatpata Palak Munch",
+   "name": "Chatpata Palak Munch",
+   "printed_name": "Chatpata Palak Munch",
+   "price": 389,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 9,
+   "page_id": "01bb8af094919e95f7a720baa5aace92",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/01bb8af094919e95f7a720baa5aace92.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hummus N' Falafel Fun",
+   "name": "Hummus N' Falafel Fun",
+   "printed_name": "Hummus N' Falafel Fun",
+   "price": 449,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fry Yeah",
+   "name": "Fry Yeah",
+   "printed_name": "Fry Yeah",
+   "price": 349,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Salty",
+     "price": 349
+    },
+    {
+     "label": "Cheesy",
+     "price": 369
+    },
+    {
+     "label": "Peri-Peri",
+     "price": 359
+    }
+   ]
+  },
+  {
+   "dish": "Potato Wedge-A-Licious",
+   "name": "Potato Wedge-A-Licious",
+   "printed_name": "Potato Wedge-A-Licious",
+   "price": 369,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hot Shot Corn",
+   "name": "Hot Shot Corn",
+   "printed_name": "Hot Shot Corn",
+   "price": 429,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Salt & Pepper Affair",
+   "name": "Salt & Pepper Affair",
+   "printed_name": "Salt & Pepper Affair",
+   "price": 429,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Nacho Salsa",
+   "name": "Nacho Salsa",
+   "printed_name": "Nacho Salsa",
+   "price": 409,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints both a green dot and a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks, so the dish is unknown between them",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chicky Chicken Blast",
+   "name": "Chicky Chicken Blast",
+   "printed_name": "Chicky Chicken Blast",
+   "price": 449,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Butter Chicken Bomb",
+   "name": "Butter Chicken Bomb",
+   "printed_name": "Butter Chicken Bomb",
+   "price": 489,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fish & Chips",
+   "name": "Fish & Chips",
+   "printed_name": "Fish & Chips",
+   "price": 629,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a red triangle beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Masala Quickies",
+   "name": "Masala Quickies",
+   "printed_name": "Masala Quickies",
+   "price": 229,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints a green dot beside the name; the deck heads its small-plates pages veg and non-veg and its green dot sits only under the veg heading while its red triangle sits only under the non-veg one, so both glyphs are read as the deck's own diet marks",
+   "sec": "Food",
+   "page_index": 10,
+   "page_id": "4f7c33ad68ec2cb7bdd0d1ce744cca04",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/4f7c33ad68ec2cb7bdd0d1ce744cca04.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Keema Muska Bun",
+   "name": "Keema Muska Bun",
+   "printed_name": "Keema Muska Bun",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Dabeli Patakha Wheels",
+   "name": "Dabeli Patakha Wheels",
+   "printed_name": "Dabeli Patakha Wheels",
+   "price": 405,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Vada Pav Slider",
+   "name": "Vada Pav Slider",
+   "printed_name": "Vada Pav Slider",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chilli Paneer Bao",
+   "name": "Chilli Paneer Bao",
+   "printed_name": "Chilli Paneer Bao",
+   "price": 555,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Thai Chilli Chicken Bao",
+   "name": "Thai Chilli Chicken Bao",
+   "printed_name": "Thai Chilli Chicken Bao",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Veg Dim sum",
+   "name": "Veg Dim sum",
+   "printed_name": "Veg Dim sum",
+   "price": 515,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Tandoori",
+     "price": 515
+    },
+    {
+     "label": "Steamed",
+     "price": 495
+    },
+    {
+     "label": "Crumb Fried",
+     "price": 505
+    }
+   ]
+  },
+  {
+   "dish": "Chicken Blossom",
+   "name": "Chicken Blossom",
+   "printed_name": "Chicken Blossom",
+   "price": 555,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 11,
+   "page_id": "8e4f2dc5c801950b0bb322d934bc74b1",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8e4f2dc5c801950b0bb322d934bc74b1.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Tandoori",
+     "price": 555
+    },
+    {
+     "label": "Steamed",
+     "price": 535
+    },
+    {
+     "label": "Crumb Fried",
+     "price": 545
+    }
+   ]
+  },
+  {
+   "dish": "Veg Tempura Tickle",
+   "name": "Veg Tempura Tickle",
+   "printed_name": "Veg Tempura Tickle",
+   "price": 605,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Teriyaki Chicken Tempura",
+   "name": "Teriyaki Chicken Tempura",
+   "printed_name": "Teriyaki Chicken Tempura",
+   "price": 645,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Prawn Tempura Tango",
+   "name": "Prawn Tempura Tango",
+   "printed_name": "Prawn Tempura Tango",
+   "price": 745,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chili Avo Kick",
+   "name": "Chili Avo Kick",
+   "printed_name": "Chili Avo Kick",
+   "price": 605,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Pasta : Arrabbiata /Alfredo",
+   "name": "Pasta : Arrabbiata /Alfredo",
+   "printed_name": "Pasta : Arrabbiata /Alfredo",
+   "price": 549,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Spaghetti: Aglio Olio/Basil Pesto",
+   "name": "Spaghetti: Aglio Olio/Basil Pesto",
+   "printed_name": "Spaghetti: Aglio Olio/Basil Pesto",
+   "price": 509,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Aglio Olio",
+     "price": 509
+    },
+    {
+     "label": "Basil Pesto",
+     "price": 539
+    }
+   ]
+  },
+  {
+   "dish": "Mac & Cheese",
+   "name": "Mac & Cheese",
+   "printed_name": "Mac & Cheese",
+   "price": 569,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Baked Parma Rosa",
+   "name": "Baked Parma Rosa",
+   "printed_name": "Baked Parma Rosa",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mushroom Cajun",
+   "name": "Mushroom Cajun",
+   "printed_name": "Mushroom Cajun",
+   "price": 555,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Masala Macaroni",
+   "name": "Masala Macaroni",
+   "printed_name": "Masala Macaroni",
+   "price": 509,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 12,
+   "page_id": "856e69eadc02e4d53c6e1374cc6a997e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/856e69eadc02e4d53c6e1374cc6a997e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Avocado Veg",
+   "name": "Avocado Veg",
+   "printed_name": "Avocado Veg",
+   "price": 505,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Peri Peri Paneer",
+   "name": "Peri Peri Paneer",
+   "printed_name": "Peri Peri Paneer",
+   "price": 515,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Veg Surprise",
+   "name": "Veg Surprise",
+   "printed_name": "Veg Surprise",
+   "price": 485,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Peri Peri Chicken",
+   "name": "Peri Peri Chicken",
+   "printed_name": "Peri Peri Chicken",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Margherita",
+   "name": "Margherita",
+   "printed_name": "Margherita",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Calabrese Verde/Pollo",
+   "name": "Calabrese Verde/Pollo",
+   "printed_name": "Calabrese Verde/Pollo",
+   "price": 655,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mediterranean Veg",
+   "name": "Mediterranean Veg",
+   "printed_name": "Mediterranean Veg",
+   "price": 625,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fire Roasted Tandoori Paneer/Chicken",
+   "name": "Fire Roasted Tandoori Paneer/Chicken",
+   "printed_name": "Fire Roasted Tandoori Paneer/Chicken",
+   "price": 645,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fungi Di Bosco",
+   "name": "Fungi Di Bosco",
+   "printed_name": "Fungi Di Bosco",
+   "price": 645,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 13,
+   "page_id": "c49a90863e36e98625ec2ae7f2ee7d2e",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c49a90863e36e98625ec2ae7f2ee7d2e.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Thecha-Astic Paneer Tikka",
+   "name": "Thecha-Astic Paneer Tikka",
+   "printed_name": "Thecha-Astic Paneer Tikka",
+   "price": 549,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hazari Paneer Tikka",
+   "name": "Hazari Paneer Tikka",
+   "printed_name": "Hazari Paneer Tikka",
+   "price": 559,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Beetroot Dahi Ke Kabab",
+   "name": "Beetroot Dahi Ke Kabab",
+   "printed_name": "Beetroot Dahi Ke Kabab",
+   "price": 519,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lick-Nowi Galauti Kebabs",
+   "name": "Lick-Nowi Galauti Kebabs",
+   "printed_name": "Lick-Nowi Galauti Kebabs",
+   "price": 549,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Cheesy Affair Paneer Tikka",
+   "name": "Cheesy Affair Paneer Tikka",
+   "printed_name": "Cheesy Affair Paneer Tikka",
+   "price": 569,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Berrylicious Dahi Kebabs",
+   "name": "Berrylicious Dahi Kebabs",
+   "printed_name": "Berrylicious Dahi Kebabs",
+   "price": 499,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Charred Mushroom",
+   "name": "Charred Mushroom",
+   "printed_name": "Charred Mushroom",
+   "price": 549,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Bhara Bhara Chaap",
+   "name": "Bhara Bhara Chaap",
+   "printed_name": "Bhara Bhara Chaap",
+   "price": 529,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 14,
+   "page_id": "6a81be9496e8f0966092ba7bd1cbee30",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/6a81be9496e8f0966092ba7bd1cbee30.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Makhmali Chicken Magic",
+   "name": "Makhmali Chicken Magic",
+   "printed_name": "Makhmali Chicken Magic",
+   "price": 599,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Akbari Chicken Tikka",
+   "name": "Akbari Chicken Tikka",
+   "printed_name": "Akbari Chicken Tikka",
+   "price": 589,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lick-Nowi Galauti Kebabs",
+   "name": "Lick-Nowi Galauti Kebabs",
+   "printed_name": "Lick-Nowi Galauti Kebabs",
+   "price": 599,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Patiala Chicken",
+   "name": "Patiala Chicken",
+   "printed_name": "Patiala Chicken",
+   "price": 609,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Murg-E-Tandoori",
+   "name": "Murg-E-Tandoori",
+   "printed_name": "Murg-E-Tandoori",
+   "price": 609,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Roghini Seekh-E-Mutton",
+   "name": "Roghini Seekh-E-Mutton",
+   "printed_name": "Roghini Seekh-E-Mutton",
+   "price": 709,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Bhatti Murg Seekh Kebab",
+   "name": "Bhatti Murg Seekh Kebab",
+   "printed_name": "Bhatti Murg Seekh Kebab",
+   "price": 609,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Sizzling Ajwaini Fish",
+   "name": "Sizzling Ajwaini Fish",
+   "printed_name": "Sizzling Ajwaini Fish",
+   "price": 649,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 15,
+   "page_id": "edebfe79b56d215da6ac776606190a43",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/edebfe79b56d215da6ac776606190a43.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Basa",
+     "price": 649
+    },
+    {
+     "label": "Sole",
+     "price": 759
+    }
+   ]
+  },
+  {
+   "dish": "Diwan-E-Khaas",
+   "name": "Diwan-E-Khaas",
+   "printed_name": "Diwan-E-Khaas",
+   "price": 1099,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 16,
+   "page_id": "80cf548cd16ed21a6e9e04955b43d82d",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/80cf548cd16ed21a6e9e04955b43d82d.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chinjabi Veg Platter",
+   "name": "Chinjabi Veg Platter",
+   "printed_name": "Chinjabi Veg Platter",
+   "price": 1249,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 16,
+   "page_id": "80cf548cd16ed21a6e9e04955b43d82d",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/80cf548cd16ed21a6e9e04955b43d82d.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Next-Gen Nawabi Platter",
+   "name": "Next-Gen Nawabi Platter",
+   "printed_name": "Next-Gen Nawabi Platter",
+   "price": 1349,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 16,
+   "page_id": "80cf548cd16ed21a6e9e04955b43d82d",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/80cf548cd16ed21a6e9e04955b43d82d.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chinjabi Non-veg Platter",
+   "name": "Chinjabi Non-veg Platter",
+   "printed_name": "Chinjabi Non-veg Platter",
+   "price": 1499,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 16,
+   "page_id": "80cf548cd16ed21a6e9e04955b43d82d",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/80cf548cd16ed21a6e9e04955b43d82d.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chini-Chilli Samosa",
+   "name": "Chini-Chilli Samosa",
+   "printed_name": "Chini-Chilli Samosa",
+   "price": 479,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Kataifi Spring Roll",
+   "name": "Kataifi Spring Roll",
+   "printed_name": "Kataifi Spring Roll",
+   "price": 479,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Spicy Paneer",
+   "name": "Spicy Paneer",
+   "printed_name": "Spicy Paneer",
+   "price": 499,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chilli Cheese Mushroom",
+   "name": "Chilli Cheese Mushroom",
+   "printed_name": "Chilli Cheese Mushroom",
+   "price": 499,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Manchurian Dry",
+   "name": "Manchurian Dry",
+   "printed_name": "Manchurian Dry",
+   "price": 479,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Oriental Mix Green",
+   "name": "Oriental Mix Green",
+   "printed_name": "Oriental Mix Green",
+   "price": 469,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Honey Chilli Potato",
+   "name": "Honey Chilli Potato",
+   "printed_name": "Honey Chilli Potato",
+   "price": 469,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Thai Green Chilli Chicken Dry",
+   "name": "Thai Green Chilli Chicken Dry",
+   "printed_name": "Thai Green Chilli Chicken Dry",
+   "price": 569,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Oriental Supreme Chicken Satay",
+   "name": "Oriental Supreme Chicken Satay",
+   "printed_name": "Oriental Supreme Chicken Satay",
+   "price": 579,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Drum's of Heaven",
+   "name": "Drum's of Heaven",
+   "printed_name": "Drum's of Heaven",
+   "price": 579,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chilli Crispy Tangy Fish/Prawns",
+   "name": "Chilli Crispy Tangy Fish/Prawns",
+   "printed_name": "Chilli Crispy Tangy Fish/Prawns",
+   "price": 599,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Fish",
+     "price": 599
+    },
+    {
+     "label": "Prawns",
+     "price": 729
+    }
+   ]
+  },
+  {
+   "dish": "Kataifi Cheese Chicken Spring Roll",
+   "name": "Kataifi Cheese Chicken Spring Roll",
+   "printed_name": "Kataifi Cheese Chicken Spring Roll",
+   "price": 579,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chicken Manchurian Dry",
+   "name": "Chicken Manchurian Dry",
+   "printed_name": "Chicken Manchurian Dry",
+   "price": 569,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 17,
+   "page_id": "8327ccf636dc73d0221dcb8caef675a6",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8327ccf636dc73d0221dcb8caef675a6.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Esak Special Famous Dal Makhani",
+   "name": "Esak Special Famous Dal Makhani",
+   "printed_name": "Esak Special Famous Dal Makhani",
+   "price": 585,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Zaika Dal Tadka",
+   "name": "Zaika Dal Tadka",
+   "printed_name": "Zaika Dal Tadka",
+   "price": 519,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Punjabi Chole",
+   "name": "Punjabi Chole",
+   "printed_name": "Punjabi Chole",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Shabnam Malai Beetroot Kofta",
+   "name": "Shabnam Malai Beetroot Kofta",
+   "printed_name": "Shabnam Malai Beetroot Kofta",
+   "price": 615,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Phool-e-Mussalam",
+   "name": "Phool-e-Mussalam",
+   "printed_name": "Phool-e-Mussalam",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Esak ka Bhatti Paneer",
+   "name": "Esak ka Bhatti Paneer",
+   "printed_name": "Esak ka Bhatti Paneer",
+   "price": 625,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Teen Mirch Paneer Lababdar",
+   "name": "Teen Mirch Paneer Lababdar",
+   "printed_name": "Teen Mirch Paneer Lababdar",
+   "price": 615,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lahsuni Bhutta Paalak",
+   "name": "Lahsuni Bhutta Paalak",
+   "printed_name": "Lahsuni Bhutta Paalak",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Shahi Matar Mushroom Methi Malai",
+   "name": "Shahi Matar Mushroom Methi Malai",
+   "printed_name": "Shahi Matar Mushroom Methi Malai",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 18,
+   "page_id": "77e7df1bad6ae320eabed49ab02c8334",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/77e7df1bad6ae320eabed49ab02c8334.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mili Juli Sabziyan",
+   "name": "Mili Juli Sabziyan",
+   "printed_name": "Mili Juli Sabziyan",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 19,
+   "page_id": "a8bbfca39165499d93e5094c74ea8e87",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a8bbfca39165499d93e5094c74ea8e87.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Tandoori Spicy Chaap Gravy",
+   "name": "Tandoori Spicy Chaap Gravy",
+   "printed_name": "Tandoori Spicy Chaap Gravy",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 19,
+   "page_id": "a8bbfca39165499d93e5094c74ea8e87",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a8bbfca39165499d93e5094c74ea8e87.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Esak-e-butter Chicken",
+   "name": "Esak-e-butter Chicken",
+   "printed_name": "Esak-e-butter Chicken",
+   "price": 685,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 19,
+   "page_id": "a8bbfca39165499d93e5094c74ea8e87",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a8bbfca39165499d93e5094c74ea8e87.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Murg Lababdar",
+   "name": "Murg Lababdar",
+   "printed_name": "Murg Lababdar",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 19,
+   "page_id": "a8bbfca39165499d93e5094c74ea8e87",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a8bbfca39165499d93e5094c74ea8e87.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Rahra Gosht",
+   "name": "Rahra Gosht",
+   "printed_name": "Rahra Gosht",
+   "price": 725,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 19,
+   "page_id": "a8bbfca39165499d93e5094c74ea8e87",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a8bbfca39165499d93e5094c74ea8e87.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Rogan-E-Josh",
+   "name": "Rogan-E-Josh",
+   "printed_name": "Rogan-E-Josh",
+   "price": 715,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 19,
+   "page_id": "a8bbfca39165499d93e5094c74ea8e87",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a8bbfca39165499d93e5094c74ea8e87.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lagan Ka Murg",
+   "name": "Lagan Ka Murg",
+   "printed_name": "Lagan Ka Murg",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 20,
+   "page_id": "cafda5e62826164cc8663319d5b02823",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/cafda5e62826164cc8663319d5b02823.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Murg Mussalam",
+   "name": "Murg Mussalam",
+   "printed_name": "Murg Mussalam",
+   "price": 695,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 20,
+   "page_id": "cafda5e62826164cc8663319d5b02823",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/cafda5e62826164cc8663319d5b02823.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Keema Naan With Nihari",
+   "name": "Keema Naan With Nihari",
+   "printed_name": "Keema Naan With Nihari",
+   "price": 795,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 20,
+   "page_id": "cafda5e62826164cc8663319d5b02823",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/cafda5e62826164cc8663319d5b02823.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mushroom and Spinach Lasagne",
+   "name": "Mushroom and Spinach Lasagne",
+   "printed_name": "Mushroom and Spinach Lasagne",
+   "price": 585,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 21,
+   "page_id": "568d31b70fd426d87a659a24f7965fdf",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/568d31b70fd426d87a659a24f7965fdf.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "À-la Princess",
+   "name": "À-la Princess",
+   "printed_name": "À-la Princess",
+   "price": 605,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 21,
+   "page_id": "568d31b70fd426d87a659a24f7965fdf",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/568d31b70fd426d87a659a24f7965fdf.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Grilled Peri Peri Chicken",
+   "name": "Grilled Peri Peri Chicken",
+   "printed_name": "Grilled Peri Peri Chicken",
+   "price": 645,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 21,
+   "page_id": "568d31b70fd426d87a659a24f7965fdf",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/568d31b70fd426d87a659a24f7965fdf.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Coriander Chilli Lemon Grilled Fish",
+   "name": "Coriander Chilli Lemon Grilled Fish",
+   "printed_name": "Coriander Chilli Lemon Grilled Fish",
+   "price": 665,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 21,
+   "page_id": "568d31b70fd426d87a659a24f7965fdf",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/568d31b70fd426d87a659a24f7965fdf.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Basa",
+     "price": 665
+    },
+    {
+     "label": "Sole",
+     "price": 799
+    }
+   ]
+  },
+  {
+   "dish": "Crispy Chicken Maryland",
+   "name": "Crispy Chicken Maryland",
+   "printed_name": "Crispy Chicken Maryland",
+   "price": 655,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 21,
+   "page_id": "568d31b70fd426d87a659a24f7965fdf",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/568d31b70fd426d87a659a24f7965fdf.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Noodles : Chilli Garlic/Hakka",
+   "name": "Noodles : Chilli Garlic/Hakka",
+   "printed_name": "Noodles : Chilli Garlic/Hakka",
+   "price": 505,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Manchurian Gravy",
+   "name": "Manchurian Gravy",
+   "printed_name": "Manchurian Gravy",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Diced Chicken : Schezwan Sauce / Black Pepper",
+   "name": "Diced Chicken : Schezwan Sauce / Black Pepper",
+   "printed_name": "Diced Chicken : Schezwan Sauce / Black Pepper",
+   "price": 625,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chilli Paneer In Gravy Hot Garlic Sauce",
+   "name": "Chilli Paneer In Gravy Hot Garlic Sauce",
+   "printed_name": "Chilli Paneer In Gravy Hot Garlic Sauce",
+   "price": 545,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Fried Rice : Vegetable/Schezwan",
+   "name": "Fried Rice : Vegetable/Schezwan",
+   "printed_name": "Fried Rice : Vegetable/Schezwan",
+   "price": 505,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Lemon Butter Garlic Prawns",
+   "name": "Lemon Butter Garlic Prawns",
+   "printed_name": "Lemon Butter Garlic Prawns",
+   "price": 845,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chicken Hong kong: Chilli Garlic/Hakka",
+   "name": "Chicken Hong kong: Chilli Garlic/Hakka",
+   "printed_name": "Chicken Hong kong: Chilli Garlic/Hakka",
+   "price": 655,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chilli Oyster Cottage Cheese",
+   "name": "Chilli Oyster Cottage Cheese",
+   "printed_name": "Chilli Oyster Cottage Cheese",
+   "price": 605,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Chimichanga",
+   "name": "Chimichanga",
+   "printed_name": "Chimichanga",
+   "price": 615,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V / NV",
+   "sec": "Food",
+   "page_index": 22,
+   "page_id": "2cfb7e2e9202703c1d15705888b26e61",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/2cfb7e2e9202703c1d15705888b26e61.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hyderabadi Gosht",
+   "name": "Hyderabadi Gosht",
+   "printed_name": "Hyderabadi Gosht",
+   "price": 759,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Handi Murg",
+   "name": "Handi Murg",
+   "printed_name": "Handi Murg",
+   "price": 659,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Achari Subz",
+   "name": "Achari Subz",
+   "printed_name": "Achari Subz",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Steamed",
+   "name": "Steamed",
+   "printed_name": "Steamed",
+   "price": 299,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Peas Pulao",
+   "name": "Peas Pulao",
+   "printed_name": "Peas Pulao",
+   "price": 349,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Boondi / Mix",
+   "name": "Boondi / Mix",
+   "printed_name": "Boondi / Mix",
+   "price": 255,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Plain Curd",
+   "name": "Plain Curd",
+   "printed_name": "Plain Curd",
+   "price": 215,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 23,
+   "page_id": "8ac3f0c437f825e13685de053e69af56",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/8ac3f0c437f825e13685de053e69af56.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Tandoori Roti : Plain/ Butter",
+   "name": "Tandoori Roti : Plain/ Butter",
+   "printed_name": "Tandoori Roti : Plain/ Butter",
+   "price": 55,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Plain",
+     "price": 55
+    },
+    {
+     "label": "Butter",
+     "price": 65
+    }
+   ]
+  },
+  {
+   "dish": "Missi Roti",
+   "name": "Missi Roti",
+   "printed_name": "Missi Roti",
+   "price": 75,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Naan : Plain/Butter/Garlic/Kalonji",
+   "name": "Naan : Plain/Butter/Garlic/Kalonji",
+   "printed_name": "Naan : Plain/Butter/Garlic/Kalonji",
+   "price": 85,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Plain",
+     "price": 85
+    },
+    {
+     "label": "Butter",
+     "price": 95
+    },
+    {
+     "label": "Garlic",
+     "price": 105
+    },
+    {
+     "label": "Kalonji",
+     "price": 105
+    }
+   ]
+  },
+  {
+   "dish": "Laccha Paratha : Plain/Mirchi/Pudina",
+   "name": "Laccha Paratha : Plain/Mirchi/Pudina",
+   "printed_name": "Laccha Paratha : Plain/Mirchi/Pudina",
+   "price": 85,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Plain",
+     "price": 85
+    },
+    {
+     "label": "Mirchi",
+     "price": 95
+    },
+    {
+     "label": "Pudina",
+     "price": 95
+    }
+   ]
+  },
+  {
+   "dish": "Keema Naan",
+   "name": "Keema Naan",
+   "printed_name": "Keema Naan",
+   "price": 295,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: NV",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Paratha : Paneer/Mix Veg /Aloo/Chur Chur",
+   "name": "Paratha : Paneer/Mix Veg /Aloo/Chur Chur",
+   "printed_name": "Paratha : Paneer/Mix Veg /Aloo/Chur Chur",
+   "price": 169,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Paneer",
+     "price": 169
+    },
+    {
+     "label": "Mix Veg",
+     "price": 149
+    },
+    {
+     "label": "Aloo",
+     "price": 149
+    },
+    {
+     "label": "Chur Chur",
+     "price": 189
+    }
+   ]
+  },
+  {
+   "dish": "Stuffed Naan : Aloo/Mix/Paneer",
+   "name": "Stuffed Naan : Aloo/Mix/Paneer",
+   "printed_name": "Stuffed Naan : Aloo/Mix/Paneer",
+   "price": 169,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Aloo",
+     "price": 169
+    },
+    {
+     "label": "Mix",
+     "price": 189
+    },
+    {
+     "label": "Paneer",
+     "price": 199
+    }
+   ]
+  },
+  {
+   "dish": "Royal Jodhpur Parantha",
+   "name": "Royal Jodhpur Parantha",
+   "printed_name": "Royal Jodhpur Parantha",
+   "price": 169,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 24,
+   "page_id": "a72c48e380ed8ffc6f7c0b1f0d142bca",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/a72c48e380ed8ffc6f7c0b1f0d142bca.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Green Mango Chutney",
+   "name": "Green Mango Chutney",
+   "printed_name": "Green Mango Chutney",
+   "price": 69,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Homemade-Style Tomato-Green Chilli-Dhaniya Chutney (Silbatta Style)",
+   "name": "Homemade-Style Tomato-Green Chilli-Dhaniya Chutney (Silbatta Style)",
+   "printed_name": "Homemade-Style Tomato-Green Chilli-Dhaniya Chutney (Silbatta Style)",
+   "price": 69,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Roasted Tomato Chutney",
+   "name": "Roasted Tomato Chutney",
+   "printed_name": "Roasted Tomato Chutney",
+   "price": 69,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Shahi Tukda",
+   "name": "Shahi Tukda",
+   "printed_name": "Shahi Tukda",
+   "price": 349,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Noor Phirni",
+   "name": "Noor Phirni",
+   "printed_name": "Noor Phirni",
+   "price": 305,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Beetroot Halwa",
+   "name": "Beetroot Halwa",
+   "printed_name": "Beetroot Halwa",
+   "price": 329,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Esak Style Biscoff Cheese Cake",
+   "name": "Esak Style Biscoff Cheese Cake",
+   "printed_name": "Esak Style Biscoff Cheese Cake",
+   "price": 349,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints its letters beside the dish name: V",
+   "sec": "Food",
+   "page_index": 26,
+   "page_id": "e62f7b7fc42404fa573833ee70568b54",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e62f7b7fc42404fa573833ee70568b54.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Whiskey Sour",
+   "name": "Whiskey Sour",
+   "printed_name": "Whiskey Sour",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "the ingredient line reads bourbon, citrus, egg white; the page prints no diet letter, so veg stays unknown",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single",
+   "egg": true
+  },
+  {
+   "dish": "Old Fashioned",
+   "name": "Old Fashioned",
+   "printed_name": "Old Fashioned",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Screw Driver",
+   "name": "Screw Driver",
+   "printed_name": "Screw Driver",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Espresso Martini",
+   "name": "Espresso Martini",
+   "printed_name": "Espresso Martini",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Mojito",
+   "name": "Mojito",
+   "printed_name": "Mojito",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Daiquiri",
+   "name": "Daiquiri",
+   "printed_name": "Daiquiri",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Negroni",
+   "name": "Negroni",
+   "printed_name": "Negroni",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "French 75",
+   "name": "French 75",
+   "printed_name": "French 75",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Picante",
+   "name": "Picante",
+   "printed_name": "Picante",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "with Don Julio Blanco",
+     "price": 799
+    }
+   ]
+  },
+  {
+   "dish": "Margarita",
+   "name": "Margarita",
+   "printed_name": "Margarita",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "with Patron Silver",
+     "price": 599
+    }
+   ]
+  },
+  {
+   "dish": "Liit",
+   "name": "Liit",
+   "printed_name": "Liit",
+   "price": 599,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "Hot Toddy",
+   "name": "Hot Toddy",
+   "printed_name": "Hot Toddy",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 27,
+   "page_id": "59a39fb21e063db5e21b6633799d9e19",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/59a39fb21e063db5e21b6633799d9e19.jpeg",
+   "price_layout": "single"
+  },
+  {
+   "dish": "JW Red Label",
+   "name": "JW Red Label",
+   "printed_name": "JW Red Label",
+   "price": 379,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 379
+    },
+    {
+     "label": "Bottle",
+     "price": 6999
+    }
+   ]
+  },
+  {
+   "dish": "JW Black Label",
+   "name": "JW Black Label",
+   "printed_name": "JW Black Label",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 479
+    },
+    {
+     "label": "Bottle",
+     "price": 9599
+    }
+   ]
+  },
+  {
+   "dish": "JW Blonde",
+   "name": "JW Blonde",
+   "printed_name": "JW Blonde",
+   "price": 429,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 429
+    },
+    {
+     "label": "Bottle",
+     "price": 8599
+    }
+   ]
+  },
+  {
+   "dish": "JW Gold Label",
+   "name": "JW Gold Label",
+   "printed_name": "JW Gold Label",
+   "price": 779,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 779
+    },
+    {
+     "label": "Bottle",
+     "price": 21999
+    }
+   ]
+  },
+  {
+   "dish": "JW Blue Label",
+   "name": "JW Blue Label",
+   "printed_name": "JW Blue Label",
+   "price": 1799,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 1799
+    },
+    {
+     "label": "Bottle",
+     "price": 35999
+    }
+   ]
+  },
+  {
+   "dish": "Glenmorangie 12Y",
+   "name": "Glenmorangie 12Y",
+   "printed_name": "Glenmorangie 12Y",
+   "price": 549,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 549
+    },
+    {
+     "label": "Bottle",
+     "price": 10499
+    }
+   ]
+  },
+  {
+   "dish": "Glenfiddich 12Y",
+   "name": "Glenfiddich 12Y",
+   "printed_name": "Glenfiddich 12Y",
+   "price": 579,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 579
+    },
+    {
+     "label": "Bottle",
+     "price": 11499
+    }
+   ]
+  },
+  {
+   "dish": "Glenfiddich 15Y",
+   "name": "Glenfiddich 15Y",
+   "printed_name": "Glenfiddich 15Y",
+   "price": 679,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 679
+    },
+    {
+     "label": "Bottle",
+     "price": 12999
+    }
+   ]
+  },
+  {
+   "dish": "Glenfiddich 18Y",
+   "name": "Glenfiddich 18Y",
+   "printed_name": "Glenfiddich 18Y",
+   "price": 899,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 899
+    },
+    {
+     "label": "Bottle",
+     "price": 16999
+    }
+   ]
+  },
+  {
+   "dish": "Singleton 12",
+   "name": "Singleton 12",
+   "printed_name": "Singleton 12",
+   "price": 699,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 699
+    },
+    {
+     "label": "Bottle",
+     "price": 13999
+    }
+   ]
+  },
+  {
+   "dish": "Godawan No. 2",
+   "name": "Godawan No. 2",
+   "printed_name": "Godawan No. 2",
+   "price": 509,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 28,
+   "page_id": "193e53f532607dd211741858fb79047a",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/193e53f532607dd211741858fb79047a.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 509
+    },
+    {
+     "label": "Bottle",
+     "price": 9899
+    }
+   ]
+  },
+  {
+   "dish": "Suntory Toki",
+   "name": "Suntory Toki",
+   "printed_name": "Suntory Toki",
+   "price": 529,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 529
+    },
+    {
+     "label": "Bottle",
+     "price": 9999
+    }
+   ]
+  },
+  {
+   "dish": "Monkey Shoulder",
+   "name": "Monkey Shoulder",
+   "printed_name": "Monkey Shoulder",
+   "price": 529,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 529
+    },
+    {
+     "label": "Bottle",
+     "price": 9999
+    }
+   ]
+  },
+  {
+   "dish": "Indri",
+   "name": "Indri",
+   "printed_name": "Indri",
+   "price": 529,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 529
+    },
+    {
+     "label": "Bottle",
+     "price": 9999
+    }
+   ]
+  },
+  {
+   "dish": "Jack Daniel's",
+   "name": "Jack Daniel's",
+   "printed_name": "Jack Daniel's",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 449
+    },
+    {
+     "label": "Bottle",
+     "price": 8999
+    }
+   ]
+  },
+  {
+   "dish": "Jim Beam",
+   "name": "Jim Beam",
+   "printed_name": "Jim Beam",
+   "price": 399,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 399
+    },
+    {
+     "label": "Bottle",
+     "price": 7599
+    }
+   ]
+  },
+  {
+   "dish": "Teacher's Highland Cream",
+   "name": "Teacher's Highland Cream",
+   "printed_name": "Teacher's Highland Cream",
+   "price": 379,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 379
+    },
+    {
+     "label": "Bottle",
+     "price": 7249
+    }
+   ]
+  },
+  {
+   "dish": "Black & White",
+   "name": "Black & White",
+   "printed_name": "Black & White",
+   "price": 389,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 389
+    },
+    {
+     "label": "Bottle",
+     "price": 7299
+    }
+   ]
+  },
+  {
+   "dish": "Black Dog Centenary",
+   "name": "Black Dog Centenary",
+   "printed_name": "Black Dog Centenary",
+   "price": 389,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 389
+    },
+    {
+     "label": "Bottle",
+     "price": 7299
+    }
+   ]
+  },
+  {
+   "dish": "Black Dog Triple Gold Reserve",
+   "name": "Black Dog Triple Gold Reserve",
+   "printed_name": "Black Dog Triple Gold Reserve",
+   "price": 409,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 29,
+   "page_id": "ce29a628886de21a2ee75812c8144db2",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ce29a628886de21a2ee75812c8144db2.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 409
+    },
+    {
+     "label": "Bottle",
+     "price": 7699
+    }
+   ]
+  },
+  {
+   "dish": "Fishing Cat Pinot Grigio",
+   "name": "Fishing Cat Pinot Grigio",
+   "printed_name": "Fishing Cat Pinot Grigio",
+   "price": 799,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 30,
+   "page_id": "0e23e3871705769106386a1dae818354",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/0e23e3871705769106386a1dae818354.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 799
+    },
+    {
+     "label": "Bottle",
+     "price": 3699
+    }
+   ]
+  },
+  {
+   "dish": "Bela Sauvignon Blanc",
+   "name": "Bela Sauvignon Blanc",
+   "printed_name": "Bela Sauvignon Blanc",
+   "price": 1199,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 30,
+   "page_id": "0e23e3871705769106386a1dae818354",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/0e23e3871705769106386a1dae818354.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 1199
+    },
+    {
+     "label": "Bottle",
+     "price": 5499
+    }
+   ]
+  },
+  {
+   "dish": "Fishing Cat Rosato",
+   "name": "Fishing Cat Rosato",
+   "printed_name": "Fishing Cat Rosato",
+   "price": 769,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 30,
+   "page_id": "0e23e3871705769106386a1dae818354",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/0e23e3871705769106386a1dae818354.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 769
+    },
+    {
+     "label": "Bottle",
+     "price": 3499
+    }
+   ]
+  },
+  {
+   "dish": "Fishing Cat Merlot",
+   "name": "Fishing Cat Merlot",
+   "printed_name": "Fishing Cat Merlot",
+   "price": 649,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 30,
+   "page_id": "0e23e3871705769106386a1dae818354",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/0e23e3871705769106386a1dae818354.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 649
+    },
+    {
+     "label": "Bottle",
+     "price": 2899
+    }
+   ]
+  },
+  {
+   "dish": "Bela Pinot Noir",
+   "name": "Bela Pinot Noir",
+   "printed_name": "Bela Pinot Noir",
+   "price": 1199,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 30,
+   "page_id": "0e23e3871705769106386a1dae818354",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/0e23e3871705769106386a1dae818354.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 1199
+    },
+    {
+     "label": "Bottle",
+     "price": 5499
+    }
+   ]
+  },
+  {
+   "dish": "Bela Cabernet Merlot",
+   "name": "Bela Cabernet Merlot",
+   "printed_name": "Bela Cabernet Merlot",
+   "price": 1199,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 30,
+   "page_id": "0e23e3871705769106386a1dae818354",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/0e23e3871705769106386a1dae818354.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 1199
+    },
+    {
+     "label": "Bottle",
+     "price": 5499
+    }
+   ]
+  },
+  {
+   "dish": "Fishing Cat Rubicone",
+   "name": "Fishing Cat Rubicone",
+   "printed_name": "Fishing Cat Rubicone",
+   "price": 929,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 31,
+   "page_id": "e309f426e65d8f8a52ce751980590fed",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e309f426e65d8f8a52ce751980590fed.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 929
+    },
+    {
+     "label": "Bottle",
+     "price": 4349
+    }
+   ]
+  },
+  {
+   "dish": "Cinzano Prosecco",
+   "name": "Cinzano Prosecco",
+   "printed_name": "Cinzano Prosecco",
+   "price": 749,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 31,
+   "page_id": "e309f426e65d8f8a52ce751980590fed",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e309f426e65d8f8a52ce751980590fed.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 749
+    },
+    {
+     "label": "Bottle",
+     "price": 3499
+    }
+   ]
+  },
+  {
+   "dish": "San Simone Prosecco",
+   "name": "San Simone Prosecco",
+   "printed_name": "San Simone Prosecco",
+   "price": 779,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 31,
+   "page_id": "e309f426e65d8f8a52ce751980590fed",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/e309f426e65d8f8a52ce751980590fed.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Glass",
+     "price": 779
+    },
+    {
+     "label": "Bottle",
+     "price": 3499
+    }
+   ]
+  },
+  {
+   "dish": "Kingfisher Ultra",
+   "name": "Kingfisher Ultra",
+   "printed_name": "Kingfisher Ultra",
+   "price": 339,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Pint",
+     "price": 339
+    },
+    {
+     "label": "Bucket (5 pint)",
+     "price": 1499
+    }
+   ]
+  },
+  {
+   "dish": "Erdinger Wheat",
+   "name": "Erdinger Wheat",
+   "printed_name": "Erdinger Wheat",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Pint",
+     "price": 449
+    },
+    {
+     "label": "Bucket (5 pint)",
+     "price": 2099
+    }
+   ]
+  },
+  {
+   "dish": "Heineken",
+   "name": "Heineken",
+   "printed_name": "Heineken",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Pint",
+     "price": 499
+    },
+    {
+     "label": "Bucket (5 pint)",
+     "price": 1849
+    }
+   ]
+  },
+  {
+   "dish": "Hopper Witbier (500ml)",
+   "name": "Hopper Witbier (500ml)",
+   "printed_name": "Hopper Witbier (500ml)",
+   "price": 339,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Pint",
+     "price": 339
+    },
+    {
+     "label": "Bucket (5 pint)",
+     "price": 2199
+    }
+   ]
+  },
+  {
+   "dish": "Budweiser Premium",
+   "name": "Budweiser Premium",
+   "printed_name": "Budweiser Premium",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Pint",
+     "price": 449
+    },
+    {
+     "label": "Bucket (5 pint)",
+     "price": 2099
+    }
+   ]
+  },
+  {
+   "dish": "Corona",
+   "name": "Corona",
+   "printed_name": "Corona",
+   "price": null,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "the Corona line prints no number in either column, though both columns are headed; recorded with the price left empty",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "single",
+   "price_flag": "not_printed"
+  },
+  {
+   "dish": "Budweiser Draugh",
+   "name": "Budweiser Draugh",
+   "printed_name": "Budweiser Draugh",
+   "price": 359,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "330 ML",
+     "price": 359
+    },
+    {
+     "label": "1.5L",
+     "price": 1499
+    }
+   ]
+  },
+  {
+   "dish": "Hoegaarden",
+   "name": "Hoegaarden",
+   "printed_name": "Hoegaarden",
+   "price": 459,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 32,
+   "page_id": "ab1021af9139375c7ae73dc8b2a5847f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/ab1021af9139375c7ae73dc8b2a5847f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "330 ML",
+     "price": 459
+    },
+    {
+     "label": "1.5L",
+     "price": 1999
+    }
+   ]
+  },
+  {
+   "dish": "Bombay Sapphire",
+   "name": "Bombay Sapphire",
+   "printed_name": "Bombay Sapphire",
+   "price": 399,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 399
+    },
+    {
+     "label": "Bottle",
+     "price": 7499
+    }
+   ]
+  },
+  {
+   "dish": "Samsara",
+   "name": "Samsara",
+   "printed_name": "Samsara",
+   "price": 379,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 379
+    },
+    {
+     "label": "Bottle",
+     "price": 7249
+    }
+   ]
+  },
+  {
+   "dish": "Roku",
+   "name": "Roku",
+   "printed_name": "Roku",
+   "price": 599,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 599
+    },
+    {
+     "label": "Bottle",
+     "price": 11499
+    }
+   ]
+  },
+  {
+   "dish": "Tanqueray",
+   "name": "Tanqueray",
+   "printed_name": "Tanqueray",
+   "price": 399,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 399
+    },
+    {
+     "label": "Bottle",
+     "price": 7499
+    }
+   ]
+  },
+  {
+   "dish": "Grey Goose",
+   "name": "Grey Goose",
+   "printed_name": "Grey Goose",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 479
+    },
+    {
+     "label": "Bottle",
+     "price": 8999
+    }
+   ]
+  },
+  {
+   "dish": "Belvedere",
+   "name": "Belvedere",
+   "printed_name": "Belvedere",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 499
+    },
+    {
+     "label": "Bottle",
+     "price": 9399
+    }
+   ]
+  },
+  {
+   "dish": "Smoke Lab",
+   "name": "Smoke Lab",
+   "printed_name": "Smoke Lab",
+   "price": 349,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 349
+    },
+    {
+     "label": "Bottle",
+     "price": 6499
+    }
+   ]
+  },
+  {
+   "dish": "Smirnoff",
+   "name": "Smirnoff",
+   "printed_name": "Smirnoff",
+   "price": 309,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 309
+    },
+    {
+     "label": "Bottle",
+     "price": 5999
+    }
+   ]
+  },
+  {
+   "dish": "Jose Cuervo Silver",
+   "name": "Jose Cuervo Silver",
+   "printed_name": "Jose Cuervo Silver",
+   "price": 429,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 429
+    },
+    {
+     "label": "Bottle",
+     "price": 7999
+    }
+   ]
+  },
+  {
+   "dish": "Patron Silver",
+   "name": "Patron Silver",
+   "printed_name": "Patron Silver",
+   "price": 679,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 679
+    },
+    {
+     "label": "Bottle",
+     "price": 12999
+    }
+   ]
+  },
+  {
+   "dish": "Don Julio Blanco",
+   "name": "Don Julio Blanco",
+   "printed_name": "Don Julio Blanco",
+   "price": 729,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 729
+    },
+    {
+     "label": "Bottle",
+     "price": 13999
+    }
+   ]
+  },
+  {
+   "dish": "Don Julio Reposado",
+   "name": "Don Julio Reposado",
+   "printed_name": "Don Julio Reposado",
+   "price": 779,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 779
+    },
+    {
+     "label": "Bottle",
+     "price": 14999
+    }
+   ]
+  },
+  {
+   "dish": "Don 1942",
+   "name": "Don 1942",
+   "printed_name": "Don 1942",
+   "price": 1499,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 33,
+   "page_id": "20ad1e64dd5d2a91c7b5c947d1f0c45f",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/20ad1e64dd5d2a91c7b5c947d1f0c45f.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 1499
+    },
+    {
+     "label": "Bottle",
+     "price": 29999
+    }
+   ]
+  },
+  {
+   "dish": "Old Monk",
+   "name": "Old Monk",
+   "printed_name": "Old Monk",
+   "price": 349,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 34,
+   "page_id": "c005262783a713d9f2468df88773e36b",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c005262783a713d9f2468df88773e36b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 349
+    },
+    {
+     "label": "Bottle",
+     "price": 6249
+    }
+   ]
+  },
+  {
+   "dish": "Bacardi White",
+   "name": "Bacardi White",
+   "printed_name": "Bacardi White",
+   "price": 379,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 34,
+   "page_id": "c005262783a713d9f2468df88773e36b",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c005262783a713d9f2468df88773e36b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 379
+    },
+    {
+     "label": "Bottle",
+     "price": 6789
+    }
+   ]
+  },
+  {
+   "dish": "Jagerbomb",
+   "name": "Jagerbomb",
+   "printed_name": "Jagerbomb",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 34,
+   "page_id": "c005262783a713d9f2468df88773e36b",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c005262783a713d9f2468df88773e36b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 495
+    }
+   ]
+  },
+  {
+   "dish": "Jagermeister",
+   "name": "Jagermeister",
+   "printed_name": "Jagermeister",
+   "price": 395,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 34,
+   "page_id": "c005262783a713d9f2468df88773e36b",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c005262783a713d9f2468df88773e36b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 395
+    },
+    {
+     "label": "Bottle",
+     "price": 7499
+    }
+   ]
+  },
+  {
+   "dish": "Flor de Cana Spresso",
+   "name": "Flor de Cana Spresso",
+   "printed_name": "Flor de Cana Spresso",
+   "price": 459,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "this page prints no letter against the dish; the name is what it is read from",
+   "sec": "Bar",
+   "page_index": 34,
+   "page_id": "c005262783a713d9f2468df88773e36b",
+   "page_url": "https://b.zmtcdn.com/data/menus/953/22053953/c005262783a713d9f2468df88773e36b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "30 ML",
+     "price": 459
+    },
+    {
+     "label": "Bottle",
+     "price": 8199
+    }
+   ]
+  }
+ ],
+ "layout": "two_column_portion",
+ "layout_note": "The bar pages print two named columns (30 ML / Bottle, Glass / Bottle, Pint / Bucket (5 pint), 330 ML / 1.5L) and several food pages print a named portion column (Basa / Sole); rows carry two_column_portion where the page has a named second column and single elsewhere, so the deck-level layout is two_column_portion.",
+ "images": [
+  "/tmp/menu/probe/esak_p1.jpeg",
+  "/tmp/menu/probe/esak_p2.jpeg",
+  "/tmp/menu/probe/esak_p3.jpeg",
+  "/tmp/menu/probe/esak_p4.jpeg",
+  "/tmp/menu/probe/esak_p5.jpeg",
+  "/tmp/menu/probe/esak_p6.jpeg",
+  "/tmp/menu/probe/esak_p7.jpeg",
+  "/tmp/menu/probe/esak_p8.jpeg",
+  "/tmp/menu/probe/esak_p9.jpeg",
+  "/tmp/menu/probe/esak_p10.jpeg",
+  "/tmp/menu/probe/esak_p11.jpeg",
+  "/tmp/menu/probe/esak_p12.jpeg",
+  "/tmp/menu/probe/esak_p13.jpeg",
+  "/tmp/menu/probe/esak_p14.jpeg",
+  "/tmp/menu/probe/esak_p15.jpeg",
+  "/tmp/menu/probe/esak_p16.jpeg",
+  "/tmp/menu/probe/esak_p17.jpeg",
+  "/tmp/menu/probe/esak_p18.jpeg",
+  "/tmp/menu/probe/esak_p19.jpeg",
+  "/tmp/menu/probe/esak_p20.jpeg",
+  "/tmp/menu/probe/esak_p21.jpeg",
+  "/tmp/menu/probe/esak_p22.jpeg",
+  "/tmp/menu/probe/esak_p23.jpeg",
+  "/tmp/menu/probe/esak_p24.jpeg",
+  "/tmp/menu/probe/esak_p25.jpeg",
+  "/tmp/menu/probe/esak_p26.jpeg",
+  "/tmp/menu/probe/esak_p27.jpeg",
+  "/tmp/menu/probe/esak_p28.jpeg",
+  "/tmp/menu/probe/esak_p29.jpeg",
+  "/tmp/menu/probe/esak_p30.jpeg",
+  "/tmp/menu/probe/esak_p31.jpeg",
+  "/tmp/menu/probe/esak_p32.jpeg",
+  "/tmp/menu/probe/esak_p33.jpeg",
+  "/tmp/menu/probe/esak_p34.jpeg"
+ ],
+ "dishes_matched": 258,
+ "rows_covered": 258,
+ "coverage_basis": "every row in the patch was read from its own page image, name and price together. None of the 19 stored rows is covered by this read: they are a withdrawn festive list that appears on neither Esak's nor KANDY's deck.",
+ "name_provenance": "Every name is the printed name on its page, read from the page image at the URL in the row. OCR text was used only to locate the page, never as the source of a name or a price.",
+ "mark_note": "The deck heads its food pages veg or non-veg and prints one mark under each heading: a green dot under the veg heading, a red triangle under the non-veg heading. Those marks are the deck's own diet marks, so a row carrying one has veg_source printed with the mark named in veg_basis. Pages 5-10 were read before the headings appeared and were corrected against the same system. Where a line carries both a dot and a triangle it is veg unknown with both marks named. The bar pages print no diet mark at all, and the dessert and chutney pages print only the dot, which the headings confirm; rows without a mark have veg_source guessed from the name.",
+ "notes": [
+  "The 19 stored rows are retired with the note that they are a festive or winter list that neither Esak nor KANDY Rooftop Cafe currently publishes: the same 19 rows sit on both venues word for word and on neither venue's deck. This is the third failure mode beside a swap and a stale price, and Esak and KANDY are its example.",
+  "Alt prices are named where the page names them (30 ML / Bottle, Glass / Bottle, Pint / Bucket (5 pint), 330 ML / 1.5L, Basa / Sole, Plain / Butter and the other bread variants, and the premium-pour lines under Picante and Margarita): 68 rows carry them.",
+  "Corona on the beer page prints no number in either the Pint or the Bucket column: it goes in with price null and price_flag not_printed. The liqueurs Bottle column prints NA against Jagerbomb, so that row carries only its 30 ML price.",
+  "The whiskey sour on the cocktails page prints egg white in its ingredient line and carries egg true with that line as the basis; its veg stays unknown, because a cocktail is not a vegetarian dish for naming an egg. No page of this deck prints an FSSAI egg mark, so no other row carries the field.",
+  "The bar-nibbles page (p25) reprints the Munchies list from p10 with three chaat lines from p9; those dishes are recorded once, at the prices the priced page prints.",
+  "The dessert names Shahi Tukda and Noor Phirni carry a printed asterisk, and the page footline explains it as contains allergen; the asterisk is not part of the name.",
+  "The name Lick-Nowi Galauti Kebabs is printed twice by the deck, once under the veg small plates heading at 549 with the green dot and once under the non-veg small plates heading at 599 with the red triangle; both are carried, because the deck prints two versions at two prices."
+ ]
+}
