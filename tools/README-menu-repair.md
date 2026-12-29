@@ -351,6 +351,20 @@ that way - tested, and the page cannot answer - rather than skipped. On 29 Decem
 that was paris 39, dubai 35 and singapore 23, every one of them a page whose title
 is only "Google Maps".
 
+**Why the fetcher must record the page, and why better name matching cannot
+replace it.** Read across all 155 unfetched menu files on 29 December: 43 print
+the venue's own name on their pages, 69 print dishes and no business name at all,
+42 have no deck to read, and 1 prints another business. So for most of them
+identity can only come from provenance - which page the deck was fetched from -
+and provenance is exactly what those files do not record, because the applier wrote
+items from the fields it knew and `page_url` was not among them. That is not a
+matcher problem and it does not get solved by a cleverer name test: a deck that
+prints no name has no name to match. It is why `tools/apply_venue_menu.py` now
+refuses to write an item without a `page_url` or `page_id`, why
+`tools/menu_sources_gate.py` fails the build on a new file that carries neither,
+and why the 42 files whose page no longer serves a deck sit at 0 in
+`tools/menu/reread-queue.json` rather than live with a menu nobody can re-read.
+
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
