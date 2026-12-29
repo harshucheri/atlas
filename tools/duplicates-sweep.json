@@ -5,7 +5,8 @@
  "counts": {
   "same_name": 247,
   "near_name_and_place": 7,
-  "same_place_id": 11
+  "same_place_id": 11,
+  "patch_flagged": 1
  },
  "cities": 121,
  "pairs": [
@@ -3442,6 +3443,22 @@
    "a_photo": true,
    "b_photo": false,
    "metres_apart": null
+  },
+  {
+   "city": "mumbai",
+   "tier": "patch_flagged",
+   "a": "Mahakali Caves",
+   "b": "Kondivite - Buddhist Caves",
+   "a_source": "google_maps",
+   "b_source": "district",
+   "a_hours": true,
+   "b_hours": true,
+   "a_photo": false,
+   "b_photo": true,
+   "metres_apart": null,
+   "a_row": 73,
+   "b_row": 5,
+   "note": "flagged by the mumbai hours patch as two rows for the same caves; keyed on link so both were written. Not merged here: needs a coordinate look like every other pair."
   }
  ],
  "tier2_split": {
