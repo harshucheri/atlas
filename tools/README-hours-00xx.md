@@ -23,4 +23,4 @@ A literal reading of the narrow rule also flags 6,004 windows that are single-wi
 
 ## City files and the `hours` key
 
-The week table lives under `hours_week`, and the app reads `hours_week` first and falls back to `hours` only when that is absent (app.v236.js `hoursWeek()`). Many city files also carry an `hours` key that is an empty string, so counting `hours` alone shows a city as having no hours when it has them: Noida 151 rows / 103 with `hours_week`, Gurgaon 197 / 121, Jaipur 289 / 118, Udaipur 75 / 34.
+The week table lives under `hours_week`, and the app reads `hours_week` first and falls back to `hours` only when that is absent (app.v237.js `hoursWeek()`). Many city files also carry an `hours` key that is an empty string, so counting `hours` alone shows a city as having no hours when it has them: Noida 151 rows / 103 with `hours_week`, Gurgaon 197 / 121, Jaipur 289 / 118, Udaipur 75 / 34.
