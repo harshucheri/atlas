@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 9,
+ "count": 11,
  "pairs": [
   {
    "city": "hyderabad",
@@ -182,6 +182,42 @@
    "how": "two rows for the same ride - one may be the operator and the other a listing; if they are the same thing only one should carry hours",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
+  },
+  {
+   "city": "hyderabad",
+   "rows": [
+    {
+     "row": 35,
+     "name": "Jalavihar Water Park | Hyderabad",
+     "kind": "activity"
+    },
+    {
+     "row": 196,
+     "name": "Jalavihar Water Park",
+     "kind": "sight"
+    }
+   ],
+   "how": "two rows for one water park: the first already an activity with a place link, the second a sight with a bare search link, which is the one the kind correction fixed",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - probably one venue filed twice"
+  },
+  {
+   "city": "hyderabad",
+   "rows": [
+    {
+     "row": 177,
+     "name": "Ramoji Film City",
+     "kind": "sight"
+    },
+    {
+     "row": 179,
+     "name": "Fundustan Ramoji Film City",
+     "kind": "sight"
+    }
+   ],
+   "how": "two rows naming Ramoji Film City; the second is titled Fundustan, so it may be a park and a show inside it rather than the same venue twice",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision on whether these are one place or two"
   }
  ]
 }

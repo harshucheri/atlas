@@ -3,27 +3,10 @@
  "rows": [
   {
    "city": "hyderabad",
-   "row": 132,
-   "name": "Snow World",
-   "kind_now": "sight",
-   "should_be": "activity",
-   "note": "page is an amusement venue, the link is right and the kind is wrong"
-  },
-  {
-   "city": "hyderabad",
-   "row": 177,
    "name": "Ramoji Film City",
-   "kind_now": "sight",
-   "should_be": "activity",
-   "note": "page is an amusement venue, the link is right and the kind is wrong"
-  },
-  {
-   "city": "hyderabad",
-   "row": 196,
-   "name": "Jalavihar Water Park",
-   "kind_now": "sight",
-   "should_be": "activity",
-   "note": "page is an amusement venue, the link is right and the kind is wrong"
+   "from": "sight",
+   "to": "activity",
+   "note": "kind only - the page prints no hours table, so the week waits"
   }
  ],
  "done": [
@@ -32,6 +15,30 @@
    "name": "La Martorana",
    "from": "eat",
    "to": "sight",
+   "commit_note": "kind plus week, one commit",
+   "on": "2026-12-29"
+  },
+  {
+   "city": "hyderabad",
+   "name": "Snow World",
+   "from": "sight",
+   "to": "activity",
+   "commit_note": "kind plus week, one commit",
+   "on": "2026-12-29"
+  },
+  {
+   "city": "hyderabad",
+   "name": "Jalavihar Water Park",
+   "from": "sight",
+   "to": "activity",
+   "commit_note": "kind plus week, one commit - the row with the bare search link, row 196; row 35 was already an activity",
+   "on": "2026-12-29"
+  },
+  {
+   "city": "chennai",
+   "name": "VGP Waghoba | Chennai",
+   "from": "activity",
+   "to": "eat",
    "commit_note": "kind plus week, one commit",
    "on": "2026-12-29"
   }
