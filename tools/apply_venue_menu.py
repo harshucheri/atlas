@@ -74,6 +74,9 @@ if not apply:
 row['menu'] = items
 row['menu_marks'] = marks
 row['menu_checked'] = '2026-12-29'
+# 29 Dec, Main's ruling: has_menu 1 means the venue has a menu in either form,
+# 0 means it has none. A venue we just wrote a menu for has one.
+row['has_menu'] = 1
 open(city_path, 'w', encoding='utf-8').write(dump(doc))
 mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
 os.makedirs(os.path.dirname(mp), exist_ok=True)
