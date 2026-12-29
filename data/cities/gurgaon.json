@@ -58652,8 +58652,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/1eb/fdde23fb134f6791d9654ac4b28a81eb.jpeg",
     "page_id": "fdde23fb134f6791d9654ac4b28a81eb",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "printed only on the Happy Price Menu page (Mon-Thu 12:30-6:00 PM)"
+    "note": "printed only on the Happy Price Menu page (Mon-Thu 12:30-6:00 PM)",
+    "price_layout": "single"
    },
    {
     "item": "Caipiroska",
@@ -58667,8 +58667,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/1eb/fdde23fb134f6791d9654ac4b28a81eb.jpeg",
     "page_id": "fdde23fb134f6791d9654ac4b28a81eb",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "printed only on the Happy Price Menu page (Mon-Thu 12:30-6:00 PM)"
+    "note": "printed only on the Happy Price Menu page (Mon-Thu 12:30-6:00 PM)",
+    "price_layout": "single"
    },
    {
     "item": "Green Salad",
@@ -58998,6 +58998,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/715/c317ebd00820eb9650af27e85bbc8715.jpeg",
     "page_id": "c317ebd00820eb9650af27e85bbc8715",
     "veg_basis": "name only: no word",
+    "note": "Jalapeno printed as an option with no separate price",
     "price_alts": [
      {
       "label": "Plain",
@@ -59012,8 +59013,7 @@
       "price": 495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Jalapeno printed as an option with no separate price"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Chilli Cheese Toast",
@@ -59259,6 +59259,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/715/c317ebd00820eb9650af27e85bbc8715.jpeg",
     "page_id": "c317ebd00820eb9650af27e85bbc8715",
     "veg_basis": "name only: no word",
+    "note": "printed in the Pizzas section with 6\" / 10\" sizes; a tandoor Paneer Tikka is printed separately under Starters at 675, so both lines are kept with the section they are printed under",
     "price_alts": [
      {
       "label": "6\"",
@@ -59269,8 +59270,7 @@
       "price": 675
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "printed in the Pizzas section with 6\" / 10\" sizes; a tandoor Paneer Tikka is printed separately under Starters at 675, so both lines are kept with the section they are printed under"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Fiery Chicken",
@@ -59356,6 +59356,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/715/c317ebd00820eb9650af27e85bbc8715.jpeg",
     "page_id": "c317ebd00820eb9650af27e85bbc8715",
     "veg_basis": "name only: no word",
+    "note": "printed in the Pizzas section with 6\" / 10\" sizes; a tandoor Chicken Tikka is printed separately under Starters at 695",
     "price_alts": [
      {
       "label": "6\"",
@@ -59366,8 +59367,7 @@
       "price": 695
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "printed in the Pizzas section with 6\" / 10\" sizes; a tandoor Chicken Tikka is printed separately under Starters at 695"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Pepperoni",
@@ -59877,8 +59877,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/0d8/3aff904dc05ab8bc960ea9f88f9d20d8.jpeg",
     "page_id": "3aff904dc05ab8bc960ea9f88f9d20d8",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "printed under Starters; the Pizzas section prints its own Paneer Tikka with 6\" / 10\" sizes"
+    "note": "printed under Starters; the Pizzas section prints its own Paneer Tikka with 6\" / 10\" sizes",
+    "price_layout": "single"
    },
    {
     "item": "Tandoori Bharwan Aloo",
@@ -60396,8 +60396,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/d4d/a65f08fb51355be9be93a74da75b2d4d.jpeg",
     "page_id": "a65f08fb51355be9be93a74da75b2d4d",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "printed under Starters; the Pizzas section prints its own Chicken Tikka with 6\" / 10\" sizes"
+    "note": "printed under Starters; the Pizzas section prints its own Chicken Tikka with 6\" / 10\" sizes",
+    "price_layout": "single"
    },
    {
     "item": "Mutton Galouti Kebab",
@@ -60824,13 +60824,14 @@
     "dish": "Oriental Rice",
     "price": 365,
     "currency": "INR",
-    "veg": "both",
+    "veg": "unknown",
     "veg_source": "printed",
     "sec": "Food",
     "page": 6,
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
-    "veg_basis": "page prints a veg / egg / chicken pick",
+    "veg_basis": "page prints three picks, veg / egg / chicken, and none of them is the dish",
+    "note": "printed with three picks on one line, veg / egg / chicken, each with its own price; veg unknown because the page prints no single answer, and no egg field because egg is one of the picks",
     "price_alts": [
      {
       "label": "Veg",
@@ -60845,21 +60846,21 @@
       "price": 425
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "take your pick: veg / egg / chicken"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Oriental Noodles",
     "dish": "Oriental Noodles",
     "price": 365,
     "currency": "INR",
-    "veg": "both",
+    "veg": "unknown",
     "veg_source": "printed",
     "sec": "Food",
     "page": 6,
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
-    "veg_basis": "page prints a veg / egg / chicken pick",
+    "veg_basis": "page prints three picks, veg / egg / chicken, and none of them is the dish",
+    "note": "printed with three picks on one line, veg / egg / chicken, each with its own price; veg unknown because the page prints no single answer, and no egg field because egg is one of the picks",
     "price_alts": [
      {
       "label": "Veg",
@@ -60874,8 +60875,7 @@
       "price": 425
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "take your pick: veg / egg / chicken"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Ice Cream Double Scoop",
@@ -60889,8 +60889,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "desserts section prints no veg mark"
+    "note": "desserts section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Walnut Brownie with Ice Cream",
@@ -60904,8 +60904,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "desserts section prints no veg mark"
+    "note": "desserts section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Blue Berry Cheese Cake",
@@ -60919,8 +60919,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "desserts section prints no veg mark"
+    "note": "desserts section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Tiramisu",
@@ -60934,8 +60934,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "desserts section prints no veg mark"
+    "note": "desserts section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Veg. Main Course Platter",
@@ -61295,8 +61295,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Roomali Roti",
@@ -61310,8 +61310,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Naan",
@@ -61325,8 +61325,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Pudina Paratha",
@@ -61340,8 +61340,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Malabari Paratha",
@@ -61355,8 +61355,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Lachha Paratha",
@@ -61370,8 +61370,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Butter Naan",
@@ -61385,8 +61385,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Garlic Naan",
@@ -61400,8 +61400,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Kalonji Naan",
@@ -61415,8 +61415,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Cheese Garlic Naan",
@@ -61430,8 +61430,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "breads section prints no veg mark"
+    "note": "breads section prints no veg mark",
+    "price_layout": "single"
    },
    {
     "item": "Kulcha",
@@ -61445,6 +61445,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/b07/dc336dfb1f011a5e9e373882f7fdfb07.jpeg",
     "page_id": "dc336dfb1f011a5e9e373882f7fdfb07",
     "veg_basis": "name only: no word",
+    "note": "breads section prints no veg mark; keema option is non-veg",
     "price_alts": [
      {
       "label": "Aloo Onion",
@@ -61459,8 +61460,7 @@
       "price": 325
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "breads section prints no veg mark; keema option is non-veg"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Wheat Beer",
@@ -61474,6 +61474,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "prices printed once across the four in-house brews; Pint is 330ml",
     "price_alts": [
      {
       "label": "Mug (500ml)",
@@ -61488,8 +61489,7 @@
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "prices printed once across the four in-house brews; Pint is 330ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Premium Beer",
@@ -61503,6 +61503,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "prices printed once across the four in-house brews; Pint is 330ml",
     "price_alts": [
      {
       "label": "Mug (500ml)",
@@ -61517,8 +61518,7 @@
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "prices printed once across the four in-house brews; Pint is 330ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Mango Ale",
@@ -61532,6 +61532,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "prices printed once across the four in-house brews; Pint is 330ml",
     "price_alts": [
      {
       "label": "Mug (500ml)",
@@ -61546,8 +61547,7 @@
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "prices printed once across the four in-house brews; Pint is 330ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Belgian Wheat",
@@ -61561,6 +61561,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "prices printed once across the four in-house brews; Pint is 330ml",
     "price_alts": [
      {
       "label": "Mug (500ml)",
@@ -61575,8 +61576,7 @@
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "prices printed once across the four in-house brews; Pint is 330ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Kingfisher Premium",
@@ -61590,14 +61590,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 1495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Kingfisher Ultra",
@@ -61611,14 +61611,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 1775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Tuborg Green",
@@ -61632,14 +61632,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 1495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Carlsberg Smooth",
@@ -61653,14 +61653,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 1775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Tuborg Ice Draft",
@@ -61674,14 +61674,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 1775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Heineken Silver",
@@ -61695,14 +61695,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 1975
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "1664 Blanc",
@@ -61716,14 +61716,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
+    "note": "Single / Bucket (Five)",
     "price_alts": [
      {
       "label": "Bucket (Five)",
       "price": 2295
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Bucket (Five)"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Budweiser",
@@ -61737,8 +61737,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "Bucket column prints a dash: no bucket price"
+    "note": "Bucket column prints a dash: no bucket price",
+    "price_layout": "single"
    },
    {
     "item": "Corona",
@@ -61752,8 +61752,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/74b/6b777229f51e39acbfe75df99c9da74b.jpeg",
     "page_id": "6b777229f51e39acbfe75df99c9da74b",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "Bucket column prints a dash: no bucket price"
+    "note": "Bucket column prints a dash: no bucket price",
+    "price_layout": "single"
    },
    {
     "item": "Bacardi Breezer",
@@ -62985,8 +62985,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "cognac page prints one 30ml price column"
+    "note": "cognac page prints one 30ml price column",
+    "price_layout": "single"
    },
    {
     "item": "Martell VSOP",
@@ -63000,8 +63000,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "cognac page prints one 30ml price column"
+    "note": "cognac page prints one 30ml price column",
+    "price_layout": "single"
    },
    {
     "item": "Martell XO",
@@ -63015,8 +63015,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "cognac page prints one 30ml price column"
+    "note": "cognac page prints one 30ml price column",
+    "price_layout": "single"
    },
    {
     "item": "Remy Martin VSOP",
@@ -63030,8 +63030,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "cognac page prints one 30ml price column"
+    "note": "cognac page prints one 30ml price column",
+    "price_layout": "single"
    },
    {
     "item": "Aperol",
@@ -63045,8 +63045,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "liqueurs page prints one 30ml price for the group"
+    "note": "liqueurs page prints one 30ml price for the group",
+    "price_layout": "single"
    },
    {
     "item": "Baileys Irish Cream",
@@ -63060,8 +63060,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "liqueurs page prints one 30ml price for the group"
+    "note": "liqueurs page prints one 30ml price for the group",
+    "price_layout": "single"
    },
    {
     "item": "Cointreau",
@@ -63075,8 +63075,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "liqueurs page prints one 30ml price for the group"
+    "note": "liqueurs page prints one 30ml price for the group",
+    "price_layout": "single"
    },
    {
     "item": "Kahlua",
@@ -63090,8 +63090,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "liqueurs page prints one 30ml price for the group"
+    "note": "liqueurs page prints one 30ml price for the group",
+    "price_layout": "single"
    },
    {
     "item": "Sambuca",
@@ -63105,8 +63105,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/09f/56debd4a9314793ddc65bc956ae5109f.jpeg",
     "page_id": "56debd4a9314793ddc65bc956ae5109f",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "liqueurs page prints one 30ml price for the group"
+    "note": "liqueurs page prints one 30ml price for the group",
+    "price_layout": "single"
    },
    {
     "item": "Ballantine's Finest",
@@ -64980,14 +64980,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 2975
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Sula Cabernet Shiraz",
@@ -65001,14 +65001,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 2975
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Sula Zinfandel Rose",
@@ -65022,14 +65022,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 2975
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Jacob's Creek Classic Crisp Rose",
@@ -65043,8 +65043,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "glass column prints a dash: bottle price only"
+    "note": "glass column prints a dash: bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Jacob's Creek Chardonnay",
@@ -65058,14 +65058,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 3275
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Campo Viejo Rioja Blanco",
@@ -65079,8 +65079,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "glass column prints a dash: bottle price only"
+    "note": "glass column prints a dash: bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Indomita Sauvignon Blanc (Chile)",
@@ -65094,14 +65094,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 3275
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Brancott Sauvignon Blanc",
@@ -65115,14 +65115,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 4775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Jacob's Creek Shiraz Cabernet",
@@ -65136,14 +65136,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 3275
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Campo Viejo Rioja Tempranillo",
@@ -65157,8 +65157,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "glass column prints a dash: bottle price only"
+    "note": "glass column prints a dash: bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Indomita Merlot (Chile)",
@@ -65172,14 +65172,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 3275
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Brancott Pinot Noir (New Zealand)",
@@ -65193,14 +65193,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Glass (150ml) / Bottle",
     "price_alts": [
      {
       "label": "Bottle",
       "price": 4775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Glass (150ml) / Bottle"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Sula Brut",
@@ -65214,8 +65214,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "sparkling wine page prints a bottle price only"
+    "note": "sparkling wine page prints a bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Jacob's Creek Pinot Noir",
@@ -65229,8 +65229,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "sparkling wine page prints a bottle price only"
+    "note": "sparkling wine page prints a bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Cinzano Prosecco",
@@ -65244,8 +65244,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "sparkling wine page prints a bottle price only"
+    "note": "sparkling wine page prints a bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Moet & Chandon",
@@ -65259,8 +65259,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "sparkling wine page prints a bottle price only"
+    "note": "sparkling wine page prints a bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "GH Mumm Brut Champagne",
@@ -65274,8 +65274,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "sparkling wine page prints a bottle price only"
+    "note": "sparkling wine page prints a bottle price only",
+    "price_layout": "single"
    },
    {
     "item": "Fireball Cinnamon",
@@ -65289,14 +65289,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 1580
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Tequila (Silver)",
@@ -65310,14 +65310,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Tequila (Gold)",
@@ -65331,14 +65331,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 2575
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Jack Daniel's Fire",
@@ -65352,14 +65352,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Jack Daniel's Honey",
@@ -65373,14 +65373,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 2495
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Jagermeister",
@@ -65394,14 +65394,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 2775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Patron (Silver)",
@@ -65415,14 +65415,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 3375
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Patron (Gold)",
@@ -65436,14 +65436,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 3575
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Don Julio Blanco",
@@ -65457,14 +65457,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 3575
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Don Julio Reposado",
@@ -65478,14 +65478,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / 5 Shots",
     "price_alts": [
      {
       "label": "5 Shots",
       "price": 4775
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / 5 Shots"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Indiana",
@@ -65499,14 +65499,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "B 59",
@@ -65520,14 +65520,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Kamikaze",
@@ -65541,14 +65541,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Liquid Cocaine",
@@ -65562,14 +65562,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Anaconda",
@@ -65583,14 +65583,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "B 52",
@@ -65604,14 +65604,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Jagerbomb",
@@ -65625,14 +65625,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/a12/3674e406d5ce4f644bebdca3daee9a12.jpeg",
     "page_id": "3674e406d5ce4f644bebdca3daee9a12",
     "veg_basis": "name only: no word",
+    "note": "Single (30ml) / Buy 2 Get 3",
     "price_alts": [
      {
       "label": "Buy 2/Get 3",
       "price": 1545
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single (30ml) / Buy 2 Get 3"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Classic Martini",
@@ -65646,14 +65646,14 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "martini section prints a 695 single (60ml) header price; the premium pour is the printed alternative",
     "price_alts": [
      {
       "label": "with Beefeater",
       "price": 745
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "martini section prints a 695 single (60ml) header price; the premium pour is the printed alternative"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Vodkatini",
@@ -65761,6 +65761,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "single (60ml alcohol); egg white printed as an option",
     "egg": true,
     "price_alts": [
      {
@@ -65768,8 +65769,7 @@
       "price": 725
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "single (60ml alcohol); egg white printed as an option"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Cosmopolitan",
@@ -66255,6 +66255,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "Single / Pitcher; premium pour printed under the line",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66265,8 +66266,7 @@
       "price": 795
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Pitcher; premium pour printed under the line"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Peach Margarita",
@@ -66280,6 +66280,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "Single / Pitcher; premium pour printed under the line",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66290,8 +66291,7 @@
       "price": 795
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Pitcher; premium pour printed under the line"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Sangria Red",
@@ -66305,6 +66305,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "printed in the bar cocktail list (Single / Pitcher); a non-alcoholic Sangria Red is printed separately in the beverage list on the same page at 375",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66315,8 +66316,7 @@
       "price": 795
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "printed in the bar cocktail list (Single / Pitcher); a non-alcoholic Sangria Red is printed separately in the beverage list on the same page at 375"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Sangria White",
@@ -66330,6 +66330,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "Single / Pitcher; premium pour printed under the line",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66340,8 +66341,7 @@
       "price": 795
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "Single / Pitcher; premium pour printed under the line"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Classic LIIT",
@@ -66355,6 +66355,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66369,8 +66370,7 @@
       "price": 1595
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Kala Khatta LIIT",
@@ -66384,6 +66384,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66398,8 +66399,7 @@
       "price": 1595
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Cranberry LIIT",
@@ -66413,6 +66413,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66427,8 +66428,7 @@
       "price": 1595
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Electric LIIT",
@@ -66442,6 +66442,7 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
+    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml",
     "price_alts": [
      {
       "label": "Pitcher",
@@ -66456,8 +66457,7 @@
       "price": 1595
      }
     ],
-    "price_layout": "two_column_portion",
-    "note": "LIIT page warns each single carries 100ml alcohol and each pitcher 500ml"
+    "price_layout": "two_column_portion"
    },
    {
     "item": "Smart Water",
@@ -66667,8 +66667,8 @@
     "page_url": "https://b.zmtcdn.com/data/dining_catalog/61e/dce537213a94895ba3317d9660cde61e.jpeg",
     "page_id": "dce537213a94895ba3317d9660cde61e",
     "veg_basis": "name only: no word",
-    "price_layout": "single",
-    "note": "printed in the non-alcoholic beverage list; the bar cocktail list on the same page prints its own Sangria Red at 695 a glass"
+    "note": "printed in the non-alcoholic beverage list; the bar cocktail list on the same page prints its own Sangria Red at 695 a glass",
+    "price_layout": "single"
    },
    {
     "item": "Masala Lemonade",
