@@ -40,3 +40,20 @@ Every border case was left alone. Jasola, Jasola Vihar, Kalindi Kunj and the Fun
 **The test only reaches part of the data.** Coordinates on rows, by city: delhi 399 of 522, gurgaon 26 of 197, noida 0 of 151, greater-noida 5 of 127, ghaziabad 3 of 224, faridabad 8 of 175, dubai 357 of 490. So any wrong-city count from coordinates is a floor, not a count.
 
 **Separate item for the area-chips work, not started:** geocode the rows that carry no coordinates. The map view is thin wherever those rows are, and the wrong-city test cannot see them at all.
+
+## The coordinate guard (added 2026-12-29)
+
+A landed place must fall inside the city's own bounding box, not just match the row's name.
+Name and title checks catch a wrong venue on the same street; they do not catch the right name in
+another country, and both happened on the first Delhi chunk - "Millennium Park" resolved to Chicago
+and "Get Nail'd" to Illinois.
+
+Boxes live in tools/city-bboxes.json, derived by tools/city_bbox.py from the coordinates already
+stored in each city's rows (place URLs carry !3d<lat>!4d<lon>). Padding is 5 km, or 15 km where a
+city has fewer than eight coordinate-bearing rows, and those boxes are marked `weak`. 370 cities
+have a box; 96 of them are weak. A city with no box is a refusal, never an assumption.
+
+    python3 tools/city_bbox.py check delhi 28.612912 77.2295097   # -> inside
+
+Use it on every repair in every city. Rebuild the boxes with `python3 tools/city_bbox.py build`
+when a city gains rows with coordinates.
