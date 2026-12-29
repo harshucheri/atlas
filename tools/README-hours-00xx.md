@@ -37,3 +37,9 @@ A hours read can resolve to a different business with a similar name. Each of th
 - Sunset Point, Mumbai -> "360 CHICAGO", a Chicago observation deck, because the row's link is a text search rather than a place id.
 - Fashion Street, Mumbai -> Men's Wearhouse, United States.
 - Fort George, Mumbai -> Fort George Brewery. The distinctive word matched; only the extra word in the title gave it away.
+
+- BEST Museum, Mumbai -> the Art Institute of Chicago. Caught by the kind test; also a country failure.
+- Shri Saibaba's Temple, Mumbai -> Sai Samsthan USA. Caught by the kind test; also a country failure.
+- Main Market, Mumbai -> a US supermarket chain. Caught by the kind test.
+
+The last three are the first catches made by the kind of business rather than the name, and two of them were also in the wrong country - a cheaper test than any name rule, and the one to run first.
