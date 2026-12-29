@@ -1,7 +1,7 @@
 {
  "what": "Rows whose regular week is held for the 2 January supplement, by city. A held row is written as no-table with a note naming the holiday override, not guessed and not dropped.",
  "counted_from": "the hours lane's HOURS-OWED file, as reported on 2026-12-29; the city files' notes flag only some of these rows, so this file is the count of record",
- "total": 279,
+ "total": 287,
  "cities": {
   "lecce": 19,
   "nantes": 62,
@@ -16,7 +16,8 @@
   "atlanta": 7,
   "taipei": 4,
   "kyoto": 15,
-  "bandung": 1
+  "bandung": 1,
+  "sao-paulo": 8
  },
- "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 279 across 14 cities."
+ "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 287 across 15 cities."
 }
