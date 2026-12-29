@@ -846,7 +846,8 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "hours_note": "Thursday and Friday print a Holiday hours annotation beside a real range; the range ships as printed."
  },
  {
   "name": "Count Federico Palace - Museum",
@@ -951,7 +952,8 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "hours_note": "16:00-18:30 Tuesday to Friday and 10:00-12:00 at the weekend is a short identical window that would be a parse on a restaurant; fixed short hours are ordinary on a small private museum, so it ships."
  },
  {
   "name": "Chiesa Anglicana Holy Cross Palermo",
@@ -1394,7 +1396,8 @@
      "18:30"
     ]
    ]
-  }
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Church of the Immaculate Conception",
@@ -1585,7 +1588,8 @@
     ]
    ],
    "tue": []
-  }
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Convento dei Carmelitani Scalzi",
@@ -2945,7 +2949,7 @@
    ],
    "mon": []
   },
-  "hours_note": "Fri prints Closed. Fri carries a Holiday hours note. Left unknown rather than shipped closed.",
+  "hours_note": "Friday prints 'Closed, Holiday hours', which is not a closed day, so it is recorded as unknown rather than shipped as an empty list.",
   "unknown_days": {
    "fri": "Closed, Holiday hours"
   }
@@ -3023,7 +3027,8 @@
      "18:00"
     ]
    ]
-  }
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Palazzo Asmundo",
@@ -3571,7 +3576,8 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Mercato Ballarò",
@@ -3788,7 +3794,8 @@
      "20:00"
     ]
    ]
-  }
+  },
+  "hours_note": "The 07:00-20:00 week is the garden gate's; this is a ficus monument in Piazza Marina and has no hours of its own."
  },
  {
   "name": "Palazzo Drago Ajroldi di Santacolomba",
@@ -3912,7 +3919,7 @@
    "fri": [],
    "sat": []
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "Closed on six days with two Sunday windows; shipped as printed, with the six dead days on the record."
  },
  {
   "name": "Murale Falcone e Borsellino",
@@ -13369,7 +13376,8 @@
     ]
    ],
    "tue": []
-  }
+  },
+  "hours_note": "Thursday and Friday print a Holiday hours annotation beside a real range; the range ships as printed."
  },
  {
   "name": "Mercato Maqueda Cucina Pizza e Vino",
@@ -14486,6 +14494,7 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "hours_note": "Thursday and Friday print a Holiday hours annotation beside a real range; the range ships as printed."
  }
 ]
