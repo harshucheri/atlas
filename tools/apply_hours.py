@@ -14,6 +14,7 @@ def detect(raw,d):
 def body_of(doc):
     return '['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in doc)+']'
 def norm(hw): return {k:[list(x) for x in v] for k,v in (hw or {}).items()}
+KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','unknown_days','why','source','source_url','source_quote','kind'}
 city=sys.argv[1]; zp=sys.argv[2]
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
 assert any(c.endswith(f'{city}.json') for c in d.get('cities',[])),(city,d.get('cities'))
@@ -33,6 +34,13 @@ for pr in d['rows']:
         else: missing.append(pr['name']); continue
     if r.get('name')!=pr['name']:
         renamed.append(pr['name']); r['name']=pr['name']
+    # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
+    # key it does not recognise is a failure rather than a skip. hours_note was
+    # ignored for three Palermo batches before anyone noticed the rows were bare.
+    unknown=[k for k in pr if k not in KNOWN_KEYS]
+    if unknown:
+        raise SystemExit('%s: patch carries keys this applier does not consume: %s - refusing rather than dropping them'
+                         % (pr.get('name'), ', '.join(sorted(unknown))))
     old=norm(r.get('hours_week')); new=norm(pr['hours_week'])
     changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
     if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
