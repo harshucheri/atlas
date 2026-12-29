@@ -5645,5 +5645,11 @@
    "has_photo": true,
    "status": "unresolved"
   }
- ]
+ ],
+ "predicate": {
+  "bare_search_link": "the row's link contains 'google.com/maps/search' AND carries no place id: no non-empty 'query_place_id=', no '!1s0x' ftid, and the URL is not a '/maps/place/' page",
+  "counted_at": "the commit named in the patch, read from data/cities/<city>.json rows, one row = one count, no dedupe",
+  "worked_example": "at 7246e64 mumbai had 153 maps/search links of which 67 carried query_place_id, so 86 were bare; jaipur had 107 of which 52 carried it, so 55 were bare. Those are the resolver's numbers. A count of 82 or 54 is the same predicate run after a patch applied 71 and 53 - the same test at a later commit, not a different test.",
+  "what_it_does_not_count": "a search URL that already carries query_place_id is resolved enough to open a place, so it is not bare; a row whose link is a place page is never counted whatever else it carries"
+ }
 }

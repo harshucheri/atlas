@@ -60,3 +60,17 @@ So: print the number of rows changed, assert it is above zero, and only then
 commit. A zero stops the commit and sends you back to the applier. The check
 costs one line and it is the difference between a history that records what
 happened and one that records what was intended.
+
+## Counting bare search links
+
+Two people counting the same city can disagree without either test being wrong:
+one of them is counting at a different commit. The predicate is in
+`tools/maps-search-links.json` under `predicate`, and it is: the link contains
+`google.com/maps/search`, it carries no non-empty `query_place_id=`, no `!1s0x`
+ftid, and it is not a `/maps/place/` page. One row, one count, at the commit the
+patch names.
+
+At 7246e64 that gave Mumbai 86 and Jaipur 55, which is what the resolver
+reported. The 82 and 54 were the same predicate run after 71 and 53 rows had been
+applied. Same test, later commit - and the only way to tell the difference is to
+say which commit the number belongs to.
