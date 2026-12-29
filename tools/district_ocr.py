@@ -294,14 +294,21 @@ def clean(name_words):
 # and short, and the rule below exists to catch fragments like "Y BAKED" or
 # "ee CHEESE". Adding a name here is a claim that a person read it off the page;
 # it does not weaken the rule for anything else.
-PRINTED_SHORT = {'COKE', 'NAAN', 'PAAN', 'NOI', 'B-52', 'SPICY CHICKEN 65', 'CHIVAS REGAL 12YRS', "DEWAR'S 12YEARS", 'GLENLIVET 18YRS'}
+PRINTED_SHORT = {'COKE', 'NAAN', 'PAAN', 'NOI', 'B-52', 'SPICY CHICKEN 65', 'CHIVAS REGAL 12YRS', "DEWAR'S 12YEARS", 'GLENLIVET 18YRS', '100 PIPERS 12YRS'}
 
 
-def sane(name):
+def sane(name, printed=None):
+    """Is this a name a page could print?
+
+    `printed` is the set of names a person has already read off a page for this
+    batch; anything in it passes whatever its shape, because the heuristics
+    below are a model of OCR noise, not a rule about what a menu may call a
+    dish. The default set carries the names verified so far, so a caller that
+    has its own list can pass it and leave this one alone.
+    """
     if len(name) < 3 or len(name) > 90:
         return False
-    if name.strip() in PRINTED_SHORT:
-        # Read off the page by a person; the heuristics below would eat it.
+    if name.strip() in (PRINTED_SHORT if printed is None else printed):
         return True
     if GLYPH.search(name):
         return False
