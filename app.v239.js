@@ -2627,7 +2627,9 @@ function idxRow(r, slug, cityName) {
   return {
     name: String(r[0] || ''), area: String(r[1] || ''), slug, id: r[2],
     kind: r[3] || '', rating: r[4], reviews: r[5], cat: r[6] || '',
-    cityName: cityName || ''
+    cityName: cityName || '',
+    /* The eighth slot is written only for a place that has closed. */
+    closed: r[7] === 1
   };
 }
 
@@ -3290,7 +3292,7 @@ function paintResults(q) {
         kind: row.kind,
         row: {
           name: row.name, area: row.area, kind: row.kind, rating: row.rating,
-          review_count: row.reviews, category: row.cat
+          review_count: row.reviews, category: row.cat, closed: row.closed === true
         }
       }
     });
@@ -3345,7 +3347,7 @@ function paintResults(q) {
         g.seen.add(sig);
         g.items.push({
           idx: row.id, kind: row.kind,
-          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat }
+          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat, closed: row.closed === true }
         });
       }
     }

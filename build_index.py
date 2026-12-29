@@ -148,9 +148,17 @@ def main():
             cat = str(r.get('category') or '').strip()
             if cat:
                 cats.add(cat)
+            # A closed row keeps its place in the file and its page, and it is
+            # packed into the shards so a name someone half-remembers still
+            # answers - flagged, so the card can say Closed instead of sending
+            # them to a door that has shut. It is not counted as a place to go.
+            closed = r.get('closed') is True
             rec = [name, area_of(r), i, kind, r.get('rating'), r.get('review_count'), cat]
+            if closed:
+                rec.append(1)
             packed.append(rec)
-            counts[kind] += 1
+            if not closed:
+                counts[kind] += 1
             # A row that carries a Latin alias is filed under that too, so a
             # foreigner typing "Canton Tower" finds 广州塔. Nothing is
             # transliterated: if the data has no Latin form, the row keeps only
@@ -167,7 +175,7 @@ def main():
             if a and plausible(a):
                 areas[shard_letter(a)][(a, slug)] += 1
         places[slug] = {'c': city, 'r': packed}
-        rows_total += len(packed)
+        rows_total += sum(1 for rec in packed if len(rec) < 8)
         e = entries.get(base)
         if e is None and packed:
             # A city file with rows and no entry is a city the list has forgotten.
@@ -185,7 +193,7 @@ def main():
             entries[base] = e
             added_cities.append(e['city'])
         if e:
-            e['rows'] = len(packed)
+            e['rows'] = sum(1 for rec in packed if len(rec) < 8)
             for kind in ('eat', 'sight', 'activity'):
                 e[kind] = counts.get(kind, 0)
             e['areas'] = len({a for a in (area_of(r) for r in rows or []) if a and plausible(a)})
