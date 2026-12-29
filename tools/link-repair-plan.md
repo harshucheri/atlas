@@ -161,3 +161,10 @@ On a result list, take the first result only when its name matches under the
 prefix-suffix-overlap rule; otherwise read the top three and refuse when none
 matches. The failure to guard against is not "no candidates found" - it is "the first
 result is a different place and looks close enough".
+
+### The second route: an exact rating match (owner's rule, 2026-12-29)
+
+A link may be accepted when the page's rating and review count match the row's
+exactly - 4.7 from 372 on both sides - even where the name overlap falls under the
+0.6 line. Record it as accepted on the rating match and note the overlap, so the
+reasoning is visible. Never use it where only one of the two numbers matches.

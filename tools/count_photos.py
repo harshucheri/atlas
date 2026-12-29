@@ -29,8 +29,9 @@ def counts():
                 continue
             if str(r.get('photo_file') or '').strip():
                 photo_file += 1
-            if (str(r.get('photo_file') or '').strip() or r.get('photo')
-                    or r.get('photos') or r.get('imgs') or r.get('image')):
+            if (str(r.get('photo_file') or '').strip() or r.get('imgs')
+                    or r.get('img') or r.get('photo') or r.get('image')
+                    or r.get('photos')):
                 any_frame += 1
     return photo_file, any_frame
 

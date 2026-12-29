@@ -49,12 +49,6 @@
    "name": "Masti Zone - Paras One 33 | Noida",
    "why": "refused: the search resolves to a generic \"Masti Zone\" page with no Paras One 33 qualifier, so the branch is unproven",
    "date": "2026-12-29"
-  },
-  {
-   "city": "noida",
-   "name": "Olympia Swim | Omega 1",
-   "why": "held: the page title \"Olympia swimming academy\" matches on the first word only (overlap 0.5, below the 0.6 line) although the rating and review count agree (4.7, 372)",
-   "date": "2026-12-29"
   }
  ],
  "area_corrections": [
@@ -112,6 +106,14 @@
    "status": "moved to gurgaon.json on 2026-12-29 after checking gurgaon.json held no copy of the venue",
    "reason": "Sector 15 is a Gurgaon sector; 1.9 km from Gurgaon's centre, 27.1 km from Faridabad's.",
    "checked": "2026-12-29"
+  }
+ ],
+ "rating_route": [
+  {
+   "city": "noida",
+   "name": "Olympia Swim | Omega 1",
+   "why": "page rating 4.7 from 372 reviews equals the row exactly; name overlap 0.5",
+   "date": "2026-12-29"
   }
  ]
 }
