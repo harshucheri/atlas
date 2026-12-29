@@ -120,6 +120,28 @@ def plausible(name):
         return False
     return not AREA_WORDS.search(s)
 
+# A contributor's profile picture is not a photograph of the place. Google's
+# galleries sometimes lead with one, and a row carrying it counted as framed
+# while the tile showed a stranger's face. The avatar test is applied wherever a
+# frame is counted, so a city reads honestly and the gap stays visible.
+AVATAR_URL = re.compile(r'googleusercontent\.com/(?:a-|a/ACg8oc)', re.I)
+
+
+def framed_row(r):
+    """True when the row carries a photograph of the place itself."""
+    if (r.get('photo_file') or '') != '':
+        return True
+    for u in (r.get('imgs') or []):
+        if u and not AVATAR_URL.search(str(u)):
+            return True
+    if (r.get('photo') or '') != '' and not AVATAR_URL.search(str(r.get('photo'))):
+        return True
+    for u in (r.get('photos') or []):
+        if u and not AVATAR_URL.search(str(u)):
+            return True
+    return False
+
+
 def main():
     index_path = os.path.join(CITY_DIR, 'index.json')
     index = json.load(open(index_path))
@@ -219,9 +241,7 @@ def main():
             # A frame can arrive three ways: the pushed photo_file, imgs, or
             # the older photo/photos pair that Washington DC still carries. A
             # photo_file-only check reads a whole city as unframed.
-            e['photo'] = sum(1 for r in rows or []
-                             if (r.get('photo_file') or '') != '' or (r.get('imgs') or [])
-                             or (r.get('photo') or '') != '' or (r.get('photos') or []))
+            e['photo'] = sum(1 for r in rows or [] if framed_row(r))
             # hours is the number of rows carrying a week table, which is what the
             # city card and the hours census count. It was being carried over from
             # an older file and never recomputed, so Riga read 0 with 123 tables in
