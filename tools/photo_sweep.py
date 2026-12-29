@@ -14,12 +14,12 @@ import concurrent.futures as cf
 import glob
 import http.client
 import json
+import os
 import sys
 import urllib.parse
 
-BASE = "https://raw.githubusercontent.com/harshucheri/atlas-photos/main/"
-HOST = "raw.githubusercontent.com"
-PREFIX = "/harshucheri/atlas-photos/main/"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from photo_host import BASE, HOST, PREFIX, looks_like_wrong_host  # noqa: E402
 
 
 def paths():
