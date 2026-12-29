@@ -177,3 +177,19 @@ Four causes, four fixes:
 2. a genuine four-digit price            nothing, it is right
 3. a second price column fused with INR  pick the rupee column
 4. an icon run read as the price         mask the icon block before OCR
+
+## A whole menu can belong to another venue
+
+Cafe Saka, Delhi, row 399, 29 Dec. The stored menu held 182 rows of tandoori and
+kebab dishes - tandoori mushroom, paneer, galouti kebab, chicken seekh kebab -
+and the printed deck was the cafe's own continental, pizza, pasta and drinks list
+under its own logo on all nine pages. Zero of the 182 matched a printed name,
+none was a rename, and all 182 retired. Forty-seven of them also carried
+four-digit prices beginning with 8, which is the rupee glyph read as an 8.
+
+That is the fifth stored menu found to belong to something else, and the largest.
+So the merge gate checks the deck's own identity before any row-level comparison:
+a logo, a page header, a phone number, an address that matches the row. A deck
+that cannot be tied to the venue is refused whole rather than reconciled dish by
+dish, because a name-similarity score against another venue's menu produces
+confident answers to the wrong question.
