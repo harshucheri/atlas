@@ -3163,6 +3163,40 @@ function isAllDay(list) {
   return w.length === 1 && clockMins(w[0][0]) === 0 && clockMins(w[0][1]) === 1440;
 }
 
+/* A day the page marks Closed but the venue plausibly trades is doubt, not a
+   claim, so the row keeps it out of the week and records why. The day then says
+   "Not confirmed" rather than "Not printed", and the page's own words sit
+   behind a tap: a reason nobody can read is a reason that does not exist.
+   His ruling, 29 Dec. */
+function unknownDayNote(row, k) {
+  const u = row && row.unknown_days;
+  if (!u || typeof u !== 'object') return '';
+  return String(u[k] || '').trim();
+}
+function dayCell(row, week, k) {
+  const spans = week ? week[k] : null;
+  if (spans != null) {
+    return h('span', { class: 'wh-h' }, spans.length
+      ? sortedWindows(spans).map(prettyWindow).join(', ') : 'Closed');
+  }
+  const why = unknownDayNote(row, k);
+  if (!why) return h('span', { class: 'wh-h' }, 'Not printed');
+  const out = h('span', { class: 'wh-h wh-unknown', title: why }, 'Not confirmed');
+  out.setAttribute('role', 'button');
+  out.setAttribute('tabindex', '0');
+  out.setAttribute('aria-label', 'Not confirmed: ' + why);
+  let note = null;
+  const toggle = e => {
+    if (e) { e.preventDefault(); e.stopPropagation(); }
+    if (note) { note.remove(); note = null; return; }
+    note = h('span', { class: 'wh-why' }, ' ' + why);
+    out.after(note);
+  };
+  out.addEventListener('click', toggle);
+  out.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') toggle(e); });
+  return out;
+}
+
 function prettyWindow(pair) {
   const [o, cl] = pair;
   /* A window that runs from midnight to midnight is the whole day, and nobody
@@ -5381,8 +5415,7 @@ async function renderPlace(slug, rawIdx) {
               : (todayHours.length ? sortedWindows(todayHours).map(prettyWindow).join(', ') : 'closed today'))),
           h('div', { class: 'wh-list' }, DAY_KEYS.map(k => h('div', { class: 'wh-row' },
             h('span', { class: 'wh-d' }, DAY_NAME[k]),
-            h('span', { class: 'wh-h' }, (week ? week[k] : null) == null ? 'Not printed'
-              : (week[k].length ? sortedWindows(week[k]).map(prettyWindow).join(', ') : 'Closed')))))) : null,
+            dayCell(row, week, k)))))) : null,
         h('div', { class: 'detail-rating' },
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
