@@ -319,6 +319,20 @@ is how a reader ends up inventing marks for drinks.
   venue legend. Anything else - a bare dot, a letter, a coloured circle - needs
   a legend on the deck, and without one the row is unknown with the symbol
   described.
+**Comparing a name to a page title: whole name first, tokens last.** A matcher
+that reaches for tokens first produces false contradictions in the direction that
+looks diligent. Four Mumbai rows out of 365 failed that way on 29 December and all
+four were sound: "Pa Pa Ya" has no token longer than two letters, "Torii by Gauri
+Khan" sits under a title of "Torii", "Carnival By Tresind" against "Carnival By
+Trèsind" differed only by an accent, and "OT's Cafe & Bar" differed only by its
+apostrophe. So the order is: fold the accents, normalise ampersands to "and" and
+drop apostrophes, compare the whole name against the title, and only then compare
+tokens of four letters or more. A title that is nothing but the platform's own name
+- "Google Maps", "Zomato", "Swiggy", "District" - is unconfirmable, not a
+contradiction, because it says nothing about the venue either way. A contradiction
+is a title that names a different business: Gurgaon row 179, "Reflex - Bar,
+Brewery, Dining", whose own district page now serves "Porche Brewpub | Sector 66".
+
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
