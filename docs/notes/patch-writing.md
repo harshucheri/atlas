@@ -143,3 +143,18 @@ and reported ten changed rows instead of 693; the only reason it wrote nothing i
 that it counts before it writes. Every applier now refuses on a shape it cannot
 reproduce rather than guessing, and `tools/apply_hours.py`,
 `tools/apply_venue_menu.py` and `tools/apply_links.py` all know the six.
+
+## A patch keys on a stable identifier, never on a row index
+
+Row indices move. On 29 December, Ivorry was row 386 and became 380, Elito was 305
+and became 299, Cafe De Flora was 277 and became 271 - and today's 271 is Anardana.
+A patch that addresses a row by position therefore writes one venue's menu onto
+another venue's row, and it does so silently, because the write succeeds. That is
+what the previous lane's four veg passes would have done on every single row; they
+were deleted rather than applied, and what they did is in the git history of
+27 and 29 December for anyone who wants to know.
+
+Key on the row's link, or on its exact name when the patch carries no link, and
+assert one and only one match before writing. Every patch that has gone in clean
+since 29 December keyed on the link. The one that addressed rows by position is the
+one that would have been wrong on every row.
