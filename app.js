@@ -4830,7 +4830,11 @@ function dishNameOk(name) {
   if (n.length < 3) return false;
   if (!/^[\p{L}\p{N}]/u.test(n)) return false;
   if (/^[a-z]/.test(n)) return false;
-  if (/^[0-9]/.test(n)) return false;
+  /* A leading number is usually a price that leaked into the name, so it is
+     refused - but a percentage is part of the dish: "70% Dark Chocolate" is a
+     dessert, not a price. His ruling, 29 Dec: a real dish dropped by the guard
+     is the same harm as a fold, so the percent shape is let through. */
+  if (/^[0-9]/.test(n) && !/^[0-9]{1,3}\s*%\s*\p{L}/u.test(n)) return false;
   if (/^[A-Za-z]\s+[A-Z0-9]/.test(n)) return false;
   if (/[§©®=<>\[\]{}^`_]/.test(n)) return false;
   if (/[^\p{L}\p{N}\s'&().,\-/*\u2020\u2021]{2,}/u.test(n)) return false;
