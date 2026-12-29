@@ -27,12 +27,16 @@
    "bhiwandi": {
     "misfiled": 6,
     "target_row_present": 5
+   },
+   "sonipat": {
+    "misfiled": 8,
+    "target_row_present": 3
    }
   },
-  "misfiled_rows": 84,
-  "target_row_present_deletes": 64,
-  "moves": 20,
-  "note": "counts read from tools/misfiled-area-rows.json at this commit after the resolver re-sent Mahbubnagar and Bhiwandi with their accounting fault fixed (Bhiwandi 6 misfiled not 3, Mahbubnagar 28 not 18, Nalgonda new at 18)"
+  "misfiled_rows": 92,
+  "target_row_present_deletes": 67,
+  "moves": 25,
+  "note": "counts read from tools/misfiled-area-rows.json at this commit; Sonipat added 8 (3 with a target row)"
  },
  "do_not_run_tonight": "Main, 29 Dec: the pass touches two city files per row. It runs with tools/photo_refs_gate.py and tools/safe_commit.sh in front of it, in daylight.",
  "method": {
@@ -62,5 +66,5 @@
   "main_ruling": "Main, 29 Dec: the file's numbers win over numbers added up from messages. 53 rows, 39 deletes, 14 moves."
  },
  "accounting_rule": "A patch reconciles resolved + left + misfiled against attempted, per city. The resolver found rows vanishing from all three lists on 29 Dec - Bhiwandi short 3, Mahbubnagar 10, Nalgonda 5 - so a patch that does not reconcile is refused the way the applier refuses an unknown key.",
- "pattern": "Six finished files in a row were mostly their neighbour metro: Mahbubnagar holds Hyderabad, Hosur and Vijayapura hold Bengaluru, Nalgonda holds Hyderabad, Lonavala holds Pune and Mumbai, Bhiwandi holds Mumbai and Navi Mumbai. 84 rows is a property of the atlas thin-edge files, not a run of bad luck."
+ "pattern": "Six finished files in a row were mostly their neighbour metro: Mahbubnagar holds Hyderabad, Hosur and Vijayapura hold Bengaluru, Nalgonda holds Hyderabad, Lonavala holds Pune and Mumbai, Bhiwandi holds Mumbai and Navi Mumbai. 92 rows is a property of the atlas thin-edge files, not a run of bad luck."
 }
