@@ -82,10 +82,10 @@ of its pages as an image, match a run of dishes and prices exactly, and leave
 the venue empty if any price in its read is fused. Fewer venues with a page read
 is worth more than more venues with a guess.
 
-## Three causes of a four-digit price, kept apart
+## Four causes of a wrong price, kept apart
 
-A four-digit price in a menu is not one thing. Three causes are known, and only
-the first is a glyph problem:
+A wrong price in a menu is not one thing. Four causes are known, and only the
+first is a glyph problem:
 
 1. **The rupee sign read as a leading digit.** Page prints 395, row stores 3395.
    Read as 3, %, 7 or 2 depending on size. No text layer exists to fall back on
@@ -101,4 +101,23 @@ the first is a glyph problem:
    column will do this, and the currency-fused signature will flag it as a glyph
    problem when it is layout.
 
-The signature finds all three. The page read is the only thing that says which.
+4. **A wrapped name, which shifts every price below it up one line.** A dish name that
+   wraps onto a second line comes back as two rows, and each half takes the price of the
+   line it landed on, so the second half carries the next line's price and the whole column
+   below the wrap sits one dish out. It is not a glyph problem and it does not stay inside
+   the 3000-3999 band, which is why the band does not find it: a wrapped name can put 795
+   on a row whose own printed price is 945 and leave 945 nowhere. Cé La Vie, Delhi, is the
+   worked case. The row reads "R725, R795 TIKKA MAKHANI" at 2795, and the row under it,
+   "R945 Cuny Leaves, Malabar Paratha", sits at 795 - exactly the 795 printed in the row
+   above's name. So the printed price that survived inside the name field is that row's own
+   price, and the price column beside it belongs to the neighbouring line. The same shift
+   shows at Daisy Mae (Classic Caesar Salad R475 stored at 575), Indy by Qla (Vegetarian
+   INR 1125 stored at 1195) and Deja Brew (a name carrying 1,039 stored at 929).
+   The finder that locates it is a name carrying a price token (R725, INR 1125, 1,039) or a
+   name opening with a conjunction, which is the wrapped tail of the dish above. Neither is
+   auto-corrected from the name alone when the name and the column disagree with no printed
+   token to settle it: that row goes to review with both numbers.
+
+The signature finds all three of the first causes. The page read is the only thing that
+says which, and a printed price inside the name field is the one piece of evidence that
+settles cause 4 without a page.
