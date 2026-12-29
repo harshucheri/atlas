@@ -24,9 +24,17 @@
    "served": "HTTP 404",
    "recorded_on": "2026-12-29",
    "note": "real restaurant with a Google place page; the resolver should replace this link rather than blank the row"
+  },
+  {
+   "city": "dubai",
+   "name": "Food, Drinks & Play at BrewDog",
+   "link": "https://www.district.in/events/food-drinks-play-1-beer-flight-taster-per-person-2-course-menu-and-1-game-of-bowling-or-darts-106139-buy-tickets",
+   "served": "fetching it returns CRAWL_NOT_FOUND / 404 - the stored link is truncated, it ends -10613 rather than -10613X-buy-tickets",
+   "recorded_on": "2026-12-29",
+   "note": "the photo and the row are fine; the link needs re-resolving before a reader can use it"
   }
  ],
  "pattern": "Every dead district.in link found so far is a restaurant inside a Taj hotel: Wasabi By Morimoto and Shamiana at the Taj Mahal Palace in Mumbai, Adaa at Taj Falaknuma Palace in Hyderabad. That reads as the hotel group pulling its district.in listings rather than random rot, so the remaining district.in links look fine (100 of 100 in the second sample) and the Taj rows are the ones to check.",
  "how_checked": "Fetched with a browser user-agent. A dead row answers a real HTTP 404, confirmed against the Wasabi URL, so the test is status-based and is not fooled by a 200 carrying an error page.",
- "count": 3
+ "count": 4
 }
