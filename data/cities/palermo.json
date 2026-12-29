@@ -694,7 +694,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Cattedrale+di+Monreale/data=!4m7!3m6!1s0x1319ee3fa6ee3193:0x33ee5901f0be482!8m2!3d38.0820509!4d13.29207!16s%2Fg%2F121thqw2!19sChIJkzHupj_uGRMRguQLH5DlPgM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Catholic church.",
   "state": "Sicily",
   "photo_file": "photos/palermo/cattedrale-di-monreale.webp",
@@ -704,7 +704,72 @@
    "photos/palermo/cattedrale-di-monreale-2.webp",
    "photos/palermo/cattedrale-di-monreale-3.webp",
    "photos/palermo/cattedrale-di-monreale-4.webp"
-  ]
+  ],
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "12:45"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "14:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "12:45"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "12:45"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "12:45"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "12:45"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "14:00",
+     "17:00"
+    ]
+   ]
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "MOI - Museo delle Illusioni Palermo",
@@ -723,7 +788,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/MOI+-+Museo+delle+Illusioni+Palermo/data=!4m7!3m6!1s0x1319ef997188f155:0xf4413d657b47436d!8m2!3d38.122259!4d13.3561721!16s%2Fg%2F11y8n0tq5_!19sChIJVfGIcZnvGRMRbUNHe2U9QfQ",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Sicily",
   "photo_file": "photos/palermo/moi-museo-delle-illusioni-palermo.webp",
@@ -737,7 +802,51 @@
   ],
   "area_clean": "Politeama",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJVfGIcZnvGRMRbUNHe2U9QfQ"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJVfGIcZnvGRMRbUNHe2U9QfQ",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "15:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Count Federico Palace - Museum",
@@ -789,7 +898,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Rooms+at+the+Museum+of+majolica+Genius/data=!4m7!3m6!1s0x1319e58dcb23fb1b:0xf2309bbefbc03434!8m2!3d38.1129512!4d13.3673874!16s%2Fg%2F121v7x9m!19sChIJG_sjy43lGRMRNDTA-76bMPI",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Sicily",
   "photo_file": "photos/palermo/rooms-at-the-museum-of-majolica-genius.webp",
@@ -803,7 +912,46 @@
   ],
   "area_clean": "Kalsa",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJG_sjy43lGRMRNDTA-76bMPI"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJG_sjy43lGRMRNDTA-76bMPI",
+  "hours_week": {
+   "tue": [
+    [
+     "16:00",
+     "18:30"
+    ]
+   ],
+   "wed": [
+    [
+     "16:00",
+     "18:30"
+    ]
+   ],
+   "thu": [
+    [
+     "16:00",
+     "18:30"
+    ]
+   ],
+   "fri": [
+    [
+     "16:00",
+     "18:30"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "12:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "12:00"
+    ]
+   ],
+   "mon": []
+  }
  },
  {
   "name": "Chiesa Anglicana Holy Cross Palermo",
@@ -822,7 +970,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Chiesa+Anglicana+Holy+Cross+Palermo/data=!4m7!3m6!1s0x1319e5ec31427d77:0x63fb0906ffc6ac49!8m2!3d38.1237268!4d13.3599441!16s%2Fg%2F11p168m0n_!19sChIJd31CMezlGRMRSazG_wYJ-2M",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Anglican church.",
   "state": "Sicily",
   "photo_file": "photos/palermo/chiesa-anglicana-holy-cross-palermo.webp",
@@ -835,7 +983,32 @@
   ],
   "area_clean": "Politeama",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJd31CMezlGRMRSazG_wYJ-2M"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJd31CMezlGRMRSazG_wYJ-2M",
+  "hours_week": {
+   "tue": [
+    [
+     "10:00",
+     "12:30"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "12:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "12:30"
+    ]
+   ],
+   "mon": [],
+   "wed": [],
+   "fri": [],
+   "sat": []
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Sanctuary of Santa Rosalia",
@@ -854,7 +1027,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sanctuary+of+Santa+Rosalia/data=!4m7!3m6!1s0x1319e8a8066c50cb:0x5d48e9c28eca7a7b!8m2!3d38.1680417!4d13.3514483!16s%2Fg%2F121xqmrn!19sChIJy1BsBqjoGRMRe3rKjsLpSF0",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Catholic church.",
   "state": "Sicily",
   "photo_file": "photos/palermo/sanctuary-of-santa-rosalia.webp",
@@ -866,7 +1039,52 @@
    "photos/palermo/sanctuary-of-santa-rosalia-4.webp"
   ],
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJy1BsBqjoGRMRe3rKjsLpSF0"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJy1BsBqjoGRMRe3rKjsLpSF0",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Belvedere di Monte Pellegrino",
@@ -917,7 +1135,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Chiesa+di+San+Francesco+di+Paola/data=!4m7!3m6!1s0x1319ef5e9ff6306b:0x70084860e7da0b70!8m2!3d38.1218032!4d13.3527419!16s%2Fg%2F122cznkt!19sChIJazD2n17vGRMRcAva52BICHA",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Catholic church.",
   "state": "Sicily",
   "photo_file": "photos/palermo/chiesa-di-san-francesco-di-paola.webp",
@@ -929,7 +1147,80 @@
    "photos/palermo/chiesa-di-san-francesco-di-paola-4.webp",
    "photos/palermo/chiesa-di-san-francesco-di-paola-5.webp"
   ],
-  "area_clean": "Politeama"
+  "area_clean": "Politeama",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "09:00"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "11:00"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "11:00"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "11:00"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "11:00"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "11:00"
+    ],
+    [
+     "16:30",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "19:30"
+    ]
+   ]
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Church of Saint Augustine",
@@ -948,7 +1239,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Church+of+Saint+Augustine/data=!4m7!3m6!1s0x1319ef5fe00aecef:0x61132fef1db530bd!8m2!3d38.1179744!4d13.3574066!16s%2Fg%2F121xjwrh!19sChIJ7-wK4F_vGRMRvTC1He8vE2E",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Catholic church.",
   "state": "Sicily",
   "photo_file": "photos/palermo/church-of-saint-augustine.webp",
@@ -960,7 +1251,72 @@
    "photos/palermo/church-of-saint-augustine-4.webp",
    "photos/palermo/church-of-saint-augustine-5.webp"
   ],
-  "area_clean": "Centro Storico"
+  "area_clean": "Centro Storico",
+  "hours_week": {
+   "mon": [
+    [
+     "07:30",
+     "12:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:30",
+     "13:00"
+    ]
+   ]
+  },
+  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Basilica della Santissima Trinità del Cancelliere (Basilica della Magione)",
@@ -979,7 +1335,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Basilica+della+Santissima+Trinit%C3%A0+del+Cancelliere+%28Basilica+della+Magione%29/data=!4m7!3m6!1s0x1319e5164fe4bcc5:0x8edcd6cf2b955ec1!8m2!3d38.1135664!4d13.368899!16s%2Fg%2F121hfksf!19sChIJxbzkTxblGRMRwV6VK8_W3I4",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Basilica.",
   "state": "Sicily",
   "alias": "La Magione, Palermo",
@@ -994,7 +1350,51 @@
   ],
   "area_clean": "Kalsa",
   "credit": "Google Maps contributor",
-  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJxbzkTxblGRMRwV6VK8_W3I4"
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJxbzkTxblGRMRwV6VK8_W3I4",
+  "hours_week": {
+   "mon": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:30",
+     "18:30"
+    ]
+   ]
+  }
  },
  {
   "name": "Church of the Immaculate Conception",
