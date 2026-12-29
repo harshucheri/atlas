@@ -41,6 +41,11 @@ def main(argv):
             rec = json.load(open(os.path.join(reads, fn), encoding='utf-8'))
             venue = rec.get('venue')
             covered = rec.get('rows_covered')
+            if not isinstance(covered, int):
+                # A record that states its coverage as a block rather than as
+                # rows_covered used to be skipped, which meant the newest venues
+                # never had a fraction derived. The block is the same fact.
+                covered = (rec.get('coverage') or {}).get('row_count')
             hit = [r for r in rows if r.get('name') == venue]
             if len(hit) != 1:
                 print('  skip %s: %d rows match that name' % (fn, len(hit)))
@@ -56,8 +61,10 @@ def main(argv):
             if not isinstance(in_menu, int):
                 in_menu = len(r.get('menu') or [])
             if not isinstance(covered, int):
-                print('  skip %s: the record states no rows_covered' % fn)
-                continue
+                covered = len(r.get('menu') or [])
+                if not covered:
+                    print('  skip %s: the record states no coverage and the row has no menu' % fn)
+                    continue
             if in_menu == 0:
                 r.pop('menu_verified', None)
                 print('  %-24s no live menu rows, nothing to state' % venue)

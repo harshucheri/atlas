@@ -78,7 +78,11 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             # row_note is this lane's name for a per-row qualifier, and
             # printed_mark records what the page actually printed (veg, non-veg,
             # or none at all) separately from the veg value the row ends up with.
-            'row_note', 'printed_mark'}
+            'row_note', 'printed_mark',
+            # The heading the page printed over the line, which is not always the
+            # section the row is filed under (a promotion page's own heading sits
+            # above rows whose sec is Food or Bar).
+            'page_section'}
 
 # The layout vocabulary lives in menurow.py, shared with the gate: two copies of
 # one enum is how the gate came to refuse a value the applier had just accepted.
@@ -143,6 +147,8 @@ for e in patch['rows']:
         items[-1]['note'] = e['row_note']
     if e.get('printed_mark') and e['printed_mark'] != 'none':
         items[-1]['printed_mark'] = e['printed_mark']
+    if e.get('page_section'):
+        items[-1]['page_section'] = e['page_section']
     for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free', 'egg'):
         if e.get(tag):
             items[-1][tag] = True
