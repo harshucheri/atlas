@@ -1,0 +1,386 @@
+{
+ "city": "delhi",
+ "row": 387,
+ "venue": "The Dine Room",
+ "suppressed_on": "2026-12-29",
+ "cluster_city": "delhi",
+ "cluster_members": [
+  "Cabaana Kitchen & Bar",
+  "The Dine Room"
+ ],
+ "shared_rows_max": 41,
+ "reason": "this venue holds a stored menu that duplicates the menu of Cabaana Kitchen & Bar in the same city file on 41 rows identical in dish name and printed price, 31 of them food rows. Which of the two is the original cannot be told from the data, so both sides come off the page until each deck is read.",
+ "restore": "restore only after this venue's own deck is read and its patch lands",
+ "old_item_count": 41,
+ "menu": [
+  {
+   "item": "A @ PLAIN OMELETTE",
+   "dish": "A @ PLAIN OMELETTE",
+   "price": 229,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "a aad MASALA OMELETTE",
+   "dish": "a aad MASALA OMELETTE",
+   "price": 269,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "oe = :y } CHEESE OMELETTE KET®",
+   "dish": "oe = :y } CHEESE OMELETTE KET®",
+   "price": 329,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "s. = es SPANISH OMELETTE",
+   "dish": "s. = es SPANISH OMELETTE",
+   "price": 349,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "GRILLED PANEER ¥ KET",
+   "dish": "GRILLED PANEER ¥ KET",
+   "price": 399,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "SS aie MINESTRONE SOUP 3%",
+   "dish": "SS aie MINESTRONE SOUP 3%",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "WILDMUSHROOM SOUP S%°\"",
+   "dish": "WILDMUSHROOM SOUP S%°\"",
+   "price": 339,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "BREAKFAST PLATTER",
+   "dish": "BREAKFAST PLATTER",
+   "price": 299,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Sr Ves em aantS Paar ae NS",
+   "dish": "Sr Ves em aantS Paar ae NS",
+   "price": 549,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ia 2 2 ge CHEESY AF! FETTUCCINE",
+   "dish": "ia 2 2 ge CHEESY AF! FETTUCCINE",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "asia alla Pe OL",
+   "dish": "asia alla Pe OL",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ak Oy i ee EF TRIOOF CHICKEN",
+   "dish": "ak Oy i ee EF TRIOOF CHICKEN",
+   "price": 699,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ee SMOKED CHILLI CRUNCH PIZZA @",
+   "dish": "ee SMOKED CHILLI CRUNCH PIZZA @",
+   "price": 599,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "MEXICAN WRAP",
+   "dish": "MEXICAN WRAP",
+   "price": 389,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "GARLIC TOAST",
+   "dish": "GARLIC TOAST",
+   "price": 299,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "7a CHILLI CHEESE TOAST",
+   "dish": "7a CHILLI CHEESE TOAST",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "v . CORN & CHEESE GARLIC BREAD",
+   "dish": "v . CORN & CHEESE GARLIC BREAD",
+   "price": 349,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "GOOD FOOD CLASSIC BURGER @%\"",
+   "dish": "GOOD FOOD CLASSIC BURGER @%\"",
+   "price": 349,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Onion served with Coleslaw & Cocktail Dip",
+   "dish": "Onion served with Coleslaw & Cocktail Dip",
+   "price": 429,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "SALT PEPPER",
+   "dish": "SALT PEPPER",
+   "price": 379,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Po © MANCHURIAN DRY",
+   "dish": "Po © MANCHURIAN DRY",
+   "price": 399,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Sea ee eee susan Ca",
+   "dish": "Sea ee eee susan Ca",
+   "price": 449,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "TALUMEIN SOUP 299/339 CHILLI/ HONEY CHILLIPOTATOES",
+   "dish": "TALUMEIN SOUP 299/339 CHILLI/ HONEY CHILLIPOTATOES",
+   "price": 379,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "HOT & SOUR SOUP 299/339 CRISPY MUSHROOM",
+   "dish": "HOT & SOUR SOUP 299/339 CRISPY MUSHROOM",
+   "price": 399,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "MANCHOW SOUP 299/339 CRISPY HONEY CHILLI CHICKEN",
+   "dish": "MANCHOW SOUP 299/339 CRISPY HONEY CHILLI CHICKEN",
+   "price": 489,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "THUKPA MEAL IN A SOUP &* 359/399",
+   "dish": "THUKPA MEAL IN A SOUP &* 359/399",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Chiles Coriander",
+   "dish": "Chiles Coriander",
+   "price": 629,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "ke SA ~ as #@ SPICY K-DRAMA",
+   "dish": "ke SA ~ as #@ SPICY K-DRAMA",
+   "price": 499,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "STEAMED RICE y",
+   "dish": "STEAMED RICE y",
+   "price": 279,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "FRIED RICE Vv",
+   "dish": "FRIED RICE Vv",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "EGG FRIED RICE",
+   "dish": "EGG FRIED RICE",
+   "price": 349,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "FRESH LIME WATER",
+   "dish": "FRESH LIME WATER",
+   "price": 199,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "MINT MOJITO",
+   "dish": "MINT MOJITO",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "TROPICAL MOJITO",
+   "dish": "TROPICAL MOJITO",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "MANGO MASALA SLUSH",
+   "dish": "MANGO MASALA SLUSH",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "PUNJABIYO KA TEEKHA SLUSH",
+   "dish": "PUNJABIYO KA TEEKHA SLUSH",
+   "price": 329,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "aa Vaan",
+   "dish": "aa Vaan",
+   "price": 279,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "GAOT",
+   "dish": "GAOT",
+   "price": 249,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "CAFE MOCHA",
+   "dish": "CAFE MOCHA",
+   "price": 299,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "MASALA CHAI",
+   "dish": "MASALA CHAI",
+   "price": 199,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "CHOCOLATE SAUCE",
+   "dish": "CHOCOLATE SAUCE",
+   "price": 249,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  }
+ ]
+}

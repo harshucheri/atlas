@@ -1,0 +1,305 @@
+{
+ "city": "delhi",
+ "row": 429,
+ "venue": "Call Me Ten",
+ "suppressed_on": "2026-12-29",
+ "cluster_city": "delhi",
+ "cluster_members": [
+  "Chard Burgers Grill & Bar",
+  "Call Me Ten"
+ ],
+ "shared_rows_max": 27,
+ "reason": "this venue holds a stored menu that duplicates the menu of Chard Burgers Grill & Bar in the same city file on 27 rows identical in dish name and printed price, 18 of them food rows. Which of the two is the original cannot be told from the data, so both sides come off the page until each deck is read.",
+ "restore": "restore only after this venue's own deck is read and its patch lands",
+ "old_item_count": 32,
+ "menu": [
+  {
+   "item": "Corn Purée, Corn Lea Ar",
+   "dish": "Corn Purée, Corn Lea Ar",
+   "price": 995,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Bar",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Cacao, int Bounty",
+   "dish": "Cacao, int Bounty",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Pineapple Peach Guava, ITU, Day",
+   "dish": "Pineapple Peach Guava, ITU, Day",
+   "price": 95,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Gampart Gelery Green Apple, BUDDIES",
+   "dish": "Gampart Gelery Green Apple, BUDDIES",
+   "price": 995,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Coconut water",
+   "dish": "Coconut water",
+   "price": 295,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Spar Smoke Rea Vermouth Marascrina",
+   "dish": "Spar Smoke Rea Vermouth Marascrina",
+   "price": 105,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Bar",
+   "veg_source": ""
+  },
+  {
+   "item": "Watermelon & Roasted Pepper Salad",
+   "dish": "Watermelon & Roasted Pepper Salad",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Tamatar 6 Burrata",
+   "dish": "Tamatar 6 Burrata",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Hummus Bow!",
+   "dish": "Hummus Bow!",
+   "price": 625,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "DatPakwan",
+   "dish": "DatPakwan",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Avocado Dahi Puri",
+   "dish": "Avocado Dahi Puri",
+   "price": 36,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Dosa Waffle Aloo Chaat",
+   "dish": "Dosa Waffle Aloo Chaat",
+   "price": 55,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Pan Fried Dumpling",
+   "dish": "Pan Fried Dumpling",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Tandoori Pulled Jackfruit Taco",
+   "dish": "Tandoori Pulled Jackfruit Taco",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Oymer Mushroom skewe",
+   "dish": "Oymer Mushroom skewe",
+   "price": 595,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Watermelon # Confit Chicken Salad",
+   "dish": "Watermelon # Confit Chicken Salad",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "ocenicken Tikka",
+   "dish": "ocenicken Tikka",
+   "price": 98,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Chicken Mata Tikka",
+   "dish": "Chicken Mata Tikka",
+   "price": 798,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Smashed Keema Sando",
+   "dish": "Smashed Keema Sando",
+   "price": 725,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "TawaFun",
+   "dish": "TawaFun",
+   "price": 73,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Burrata",
+   "dish": "Burrata",
+   "price": 795,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Cassata Gaddad Sundae",
+   "dish": "Cassata Gaddad Sundae",
+   "price": 545,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "shabi Tukra Warne",
+   "dish": "shabi Tukra Warne",
+   "price": 545,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "BO Coffee Bite Mousse",
+   "dish": "BO Coffee Bite Mousse",
+   "price": 645,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "aad",
+   "dish": "aad",
+   "price": 235,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "poe",
+   "dish": "poe",
+   "price": 76,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "rae",
+   "dish": "rae",
+   "price": 876,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "are",
+   "dish": "are",
+   "price": 1475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Paes",
+   "dish": "Paes",
+   "price": 576,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "care",
+   "dish": "care",
+   "price": 35,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "Core",
+   "dish": "Core",
+   "price": 225,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  },
+  {
+   "item": "aay",
+   "dish": "aay",
+   "price": 246,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Beverages",
+   "veg_source": ""
+  }
+ ]
+}

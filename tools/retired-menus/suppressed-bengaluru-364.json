@@ -1,0 +1,710 @@
+{
+ "city": "bengaluru",
+ "row": 364,
+ "venue": "Hae Kum Gang",
+ "suppressed_on": "2026-12-29",
+ "cluster_city": "bengaluru",
+ "cluster_members": [
+  "Pangeo",
+  "Hae Kum Gang"
+ ],
+ "shared_rows_max": 77,
+ "reason": "this venue holds a stored menu that duplicates the menu of Pangeo in the same city file on 77 rows identical in dish name and printed price, 77 of them food rows. Which of the two is the original cannot be told from the data, so both sides come off the page until each deck is read.",
+ "restore": "restore only after this venue's own deck is read and its patch lands",
+ "old_item_count": 77,
+ "menu": [
+  {
+   "item": "Hail Caesar Salad Veg",
+   "dish": "Hail Caesar Salad Veg",
+   "price": 550,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Avocado Toast",
+   "dish": "Avocado Toast",
+   "price": 1200,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Pineapple Watermelon Burrata",
+   "dish": "Pineapple Watermelon Burrata",
+   "price": 550,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Liver Pate",
+   "dish": "Liver Pate",
+   "price": 550,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "House Fries",
+   "dish": "House Fries",
+   "price": 400,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Tandoori Mayo. Cottage Cheese Skewe",
+   "dish": "Tandoori Mayo. Cottage Cheese Skewe",
+   "price": 400,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "And Irresistibly Crunchy. Mushroom Fattah",
+   "dish": "And Irresistibly Crunchy. Mushroom Fattah",
+   "price": 450,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Enjoying Sele: Jalapeno Cheese Poppe",
+   "dish": "Enjoying Sele: Jalapeno Cheese Poppe",
+   "price": 450,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Mushroom Olive Canapes",
+   "dish": "Mushroom Olive Canapes",
+   "price": 495,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Fiery House-Made Peri Peri Sauce And Cream",
+   "dish": "Fiery House-Made Peri Peri Sauce And Cream",
+   "price": 825,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Chicken Canapes",
+   "dish": "Spicy Chicken Canapes",
+   "price": 475,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Dogs",
+   "dish": "Dogs",
+   "price": 575,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Vegetable Dim Sum",
+   "dish": "Spicy Vegetable Dim Sum",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Chicken & Coriander Dumpling",
+   "dish": "Chicken & Coriander Dumpling",
+   "price": 450,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Minced Chicken With Ginger Juice And Coriander",
+   "dish": "Minced Chicken With Ginger Juice And Coriander",
+   "price": 475,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Himalayan Jhol Dumpling",
+   "dish": "Himalayan Jhol Dumpling",
+   "price": 450,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "A Traditional Nepali Dish",
+   "dish": "A Traditional Nepali Dish",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Saucy Chilli Dumplings",
+   "dish": "Saucy Chilli Dumplings",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Chicken Pita Pocket",
+   "dish": "Chicken Pita Pocket",
+   "price": 595,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chargrilled To Perfection. Served With A Cooling",
+   "dish": "Chargrilled To Perfection. Served With A Cooling",
+   "price": 675,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Homemade Tortilla Chips Layered With Cheese Sauce",
+   "dish": "Homemade Tortilla Chips Layered With Cheese Sauce",
+   "price": 675,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Chicken Nachos",
+   "dish": "Chicken Nachos",
+   "price": 750,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Crumbed Fish Finge",
+   "dish": "Crumbed Fish Finge",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Delicate Fish Fingers Coated In A Crunchy",
+   "dish": "Delicate Fish Fingers Coated In A Crunchy",
+   "price": 750,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Classic favourite: Mezze Platter Chicken",
+   "dish": "Classic favourite: Mezze Platter Chicken",
+   "price": 950,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Pesto Grilled Fish",
+   "dish": "Pesto Grilled Fish",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Uramaki)",
+   "dish": "Uramaki)",
+   "price": 675,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "A Crispy Delight Of Tempura-Fried Seasonal picy",
+   "dish": "A Crispy Delight Of Tempura-Fried Seasonal picy",
+   "price": 750,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "va Salmon Cream Cheese Roll",
+   "dish": "va Salmon Cream Cheese Roll",
+   "price": 750,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Avocado Cucumber Asparagus Carrot And Honey Ebi",
+   "dish": "Avocado Cucumber Asparagus Carrot And Honey Ebi",
+   "price": 750,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Salmon Nigiri",
+   "dish": "Salmon Nigiri",
+   "price": 950,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Tonkatsu Sauce And Spicy Mayo. Salmon Tataki",
+   "dish": "Tonkatsu Sauce And Spicy Mayo. Salmon Tataki",
+   "price": 950,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Flaky, Golden Puff Pastry Forms The Base",
+   "dish": "Flaky, Golden Puff Pastry Forms The Base",
+   "price": 500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Goat Cheese & Spinach Puff Pizza",
+   "dish": "Goat Cheese & Spinach Puff Pizza",
+   "price": 450,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Unique Pizza, Layered With Creamy Cheese Sauce",
+   "dish": "Unique Pizza, Layered With Creamy Cheese Sauce",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Sweet Potato Tikki",
+   "dish": "Sweet Potato Tikki",
+   "price": 44,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Crispy On The Outside. Served With Tangy",
+   "dish": "Crispy On The Outside. Served With Tangy",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Chicken Payyoli",
+   "dish": "Chicken Payyoli",
+   "price": 450,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chicken Is Marinated With Coconut, Red Chili",
+   "dish": "Chicken Is Marinated With Coconut, Red Chili",
+   "price": 500,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Featuring Succulent Chicken Tossed eee Chicken Ghee",
+   "dish": "Featuring Succulent Chicken Tossed eee Chicken Ghee",
+   "price": 525,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Finished With Ghee And Soy Sauce. Akuri",
+   "dish": "Finished With Ghee And Soy Sauce. Akuri",
+   "price": 650,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Tandoori Stuffed Mushroom",
+   "dish": "Tandoori Stuffed Mushroom",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Kebab Stuffed With Cream Cheese, Served With",
+   "dish": "Kebab Stuffed With Cream Cheese, Served With",
+   "price": 500,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Paneer Tikka",
+   "dish": "Spicy Paneer Tikka",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "A Traditional North Indian Spiced Paneer Baked",
+   "dish": "A Traditional North Indian Spiced Paneer Baked",
+   "price": 525,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Smoked Wings",
+   "dish": "Smoked Wings",
+   "price": 550,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Cheese Garlic Bread",
+   "dish": "Cheese Garlic Bread",
+   "price": 650,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chili Chicken, Bell Pepper And Onion. Pesto",
+   "dish": "Chili Chicken, Bell Pepper And Onion. Pesto",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Wild Mushroom",
+   "dish": "Wild Mushroom",
+   "price": 600,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Crusted Mac & Cheese Creamy",
+   "dish": "Crusted Mac & Cheese Creamy",
+   "price": 650,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Fettuccine Pasta In A Rich, Creamy Parmesan",
+   "dish": "Fettuccine Pasta In A Rich, Creamy Parmesan",
+   "price": 700,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Fettuccine Lamb Ragu",
+   "dish": "Fettuccine Lamb Ragu",
+   "price": 700,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "A Dees Italian ov oS —Al pene",
+   "dish": "A Dees Italian ov oS —Al pene",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Spicy Chicken Tikka",
+   "dish": "Spicy Chicken Tikka",
+   "price": 650,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Malai Chicken Kebab",
+   "dish": "Malai Chicken Kebab",
+   "price": 550,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "A Traditional North Indian Chicken Marinated Peri",
+   "dish": "A Traditional North Indian Chicken Marinated Peri",
+   "price": 695,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Pit Roast Spicy Urundai",
+   "dish": "Pit Roast Spicy Urundai",
+   "price": 600,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Juicy Chicken Keema Balls Infused With",
+   "dish": "Juicy Chicken Keema Balls Infused With",
+   "price": 750,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Creamy Malai Marinade And Aromatic Spices, Peri",
+   "dish": "Creamy Malai Marinade And Aromatic Spices, Peri",
+   "price": 925,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Peshawari Murgh Tikka",
+   "dish": "Peshawari Murgh Tikka",
+   "price": 600,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Amritsari Fish Tikka",
+   "dish": "Amritsari Fish Tikka",
+   "price": 625,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chili Cheese Wonton",
+   "dish": "Chili Cheese Wonton",
+   "price": 400,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Crunch, Creaminess, Thai Crispy Cone Cake",
+   "dish": "Crunch, Creaminess, Thai Crispy Cone Cake",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Soy And Herbs. Kung Pao Paneer",
+   "dish": "Soy And Herbs. Kung Pao Paneer",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Chili Paste, Dusted With Peri Peri Powder",
+   "dish": "Chili Paste, Dusted With Peri Peri Powder",
+   "price": 425,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Brigade Style Egg",
+   "dish": "Brigade Style Egg",
+   "price": 425,
+   "currency": "INR",
+   "veg": "egg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Hot Pot Soba Noodle",
+   "dish": "Hot Pot Soba Noodle",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Korean Ramen Noodle",
+   "dish": "Korean Ramen Noodle",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Iceberg Lettuce Fried Rice",
+   "dish": "Iceberg Lettuce Fried Rice",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Xo Fried Rice",
+   "dish": "Xo Fried Rice",
+   "price": 400,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Wok Tossed Fried Rice With In-House Veg",
+   "dish": "Wok Tossed Fried Rice With In-House Veg",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Asian Greens With Sticky Rice",
+   "dish": "Asian Greens With Sticky Rice",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Wok Tossed Butter Garlic Vegetables Served Thai",
+   "dish": "Wok Tossed Butter Garlic Vegetables Served Thai",
+   "price": 75,
+   "currency": "INR",
+   "veg": "veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "Grilled Pesto Chicken",
+   "dish": "Grilled Pesto Chicken",
+   "price": 825,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  },
+  {
+   "item": "pO EDD e seus Caper Sauce Jumbo",
+   "dish": "pO EDD e seus Caper Sauce Jumbo",
+   "price": 1200,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Ratatouille",
+   "dish": "Ratatouille",
+   "price": 1200,
+   "currency": "INR",
+   "veg": "unknown",
+   "sec": "Food",
+   "veg_source": ""
+  },
+  {
+   "item": "Bacon Wrap Chicken",
+   "dish": "Bacon Wrap Chicken",
+   "price": 650,
+   "currency": "INR",
+   "veg": "non-veg",
+   "sec": "Food",
+   "veg_source": "guessed"
+  }
+ ]
+}
