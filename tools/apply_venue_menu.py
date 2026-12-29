@@ -34,7 +34,10 @@ print('row %d %s: stored items %d' % (idx, row['name'], old_items))
 # The keys this applier consumes. A patch row carrying anything else is a
 # failure, not a skip: a field nobody reads is a field the lane thinks landed.
 CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis',
-            'sec', 'page_index', 'page_id', 'page_url', 'printed_name', 'block'}
+            'sec', 'page_index', 'page_id', 'page_url', 'printed_name', 'block',
+            # Coffee Island tags retail packs and seasonal items on the row; the
+            # tag is the deck's own, so it is carried rather than dropped.
+            'retail', 'seasonal'}
 seen = set()
 for e in patch['rows']:
     seen |= set(e)
@@ -51,6 +54,9 @@ for e in patch['rows']:
     # the reading rather than take it.
     if e.get('veg_basis'):
         items[-1]['veg_basis'] = e['veg_basis']
+    for tag in ('retail', 'seasonal'):
+        if e.get(tag):
+            items[-1][tag] = True
 unknown_keys = sorted(seen - CONSUMED)
 print('keys consumed: %s' % ', '.join(sorted(seen & CONSUMED)))
 if unknown_keys:
