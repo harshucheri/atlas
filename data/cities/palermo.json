@@ -4057,7 +4057,7 @@
     ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "Google’s printed week for a place of worship; services can restrict entry. Sunday prints 08:45-09:45 and 11:00-18:00, the cathedral’s own Sunday pattern rather than one window."
  },
  {
   "name": "Quattro Canti",
@@ -4316,7 +4316,8 @@
      "17:15"
     ]
    ]
-  }
+  },
+  "hours_note": "Google’s printed week for a place of worship; services can restrict entry. The identical seven-day week is the monastery visit route."
  },
  {
   "name": "Palazzo Butera",
@@ -4378,7 +4379,7 @@
    ],
    "mon": []
   },
-  "hours_note": "Fri prints Closed. Fri carries a Holiday hours note. Left unknown rather than shipped closed.",
+  "hours_note": "Thursday prints a Holiday hours annotation beside a real range, which ships as printed. Friday reads 'Closed, Holiday hours', which is not a closed day, so Friday is recorded as unknown.",
   "unknown_days": {
    "fri": "Closed, Holiday hours"
   }
@@ -4446,7 +4447,7 @@
    ],
    "tue": []
   },
-  "hours_note": "Fri prints Closed. Fri carries a Holiday hours note. Left unknown rather than shipped closed.",
+  "hours_note": "Tuesday reads Closed and Friday reads 'Closed, Holiday hours'; Friday is recorded as unknown rather than shipped closed, Tuesday ships as a closed day.",
   "unknown_days": {
    "fri": "Closed, Holiday hours"
   }
@@ -4699,7 +4700,7 @@
    "thu": [],
    "fri": []
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "Closed on five days with 08:00-14:00 on Saturday and Sunday; shipped as printed. Google’s printed week for a place of worship; services can restrict entry."
  },
  {
   "name": "Antonio Pasqualino International Puppet Museum",
@@ -4921,7 +4922,7 @@
    "sat": [],
    "sun": []
   },
-  "hours_note": "Thu, Fri print Closed. Thu, Fri carry a Holiday hours note. Left unknown rather than shipped closed.",
+  "hours_note": "Thursday and Friday read 'Closed, Holiday hours', which is not a closed day, so both are recorded as unknown; Saturday and Sunday read a plain Closed and ship as closed days.",
   "unknown_days": {
    "thu": "Closed, Holiday hours",
    "fri": "Closed, Holiday hours"
@@ -5141,7 +5142,8 @@
      "20:00"
     ]
    ]
-  }
+  },
+  "hours_note": "The 07:00-20:00 week is the garden gate’s opening hours, not a venue’s service hours."
  },
  {
   "name": "Regional Archeological Museum Antonio Salinas",
