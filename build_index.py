@@ -169,6 +169,20 @@ def bump_page_stamp():
         appjs = open(os.path.join(root, 'app.js'), encoding='utf-8').read()
     except OSError:
         appjs = None
+    if appjs is not None:
+        # A script that does not parse takes every page down, and a stamp that
+        # moved while the site was broken is worse than no build at all. This
+        # check exists because that happened: one paren too many in the week
+        # table shipped as a release on 29 Dec.
+        try:
+            import subprocess as _sp
+            chk = _sp.run(['node', '--check', os.path.join(root, 'app.js')],
+                          capture_output=True, text=True)
+            if chk.returncode != 0:
+                sys.stderr.write(chk.stderr)
+                raise SystemExit('app.js does not parse: refusing to build')
+        except FileNotFoundError:
+            pass
     if src and appjs is not None:
         old = os.path.join(root, 'app.v%s.js' % src.group(1))
         try:
