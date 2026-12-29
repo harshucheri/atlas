@@ -12,7 +12,24 @@ Shard row is [name, area, id, kind, rating, reviews, category] and id is the row
 position in its city file, which is what the place page opens with. The category is
 the row's own category, never a classifier index.
 """
-import json, os, re, time, glob, collections, unicodedata
+import json, os, re, subprocess, sys, time, glob, collections, unicodedata
+
+# --- hours parser gate ------------------------------------------------------
+# The opening-hours parser decides what a page says a venue's week is. A change
+# to it must not reach a build without the fixed regression set passing, so the
+# build runs it first and stops on the first disagreement. The checker names the
+# row, the raw text, what it wanted and what it got, and exits non-zero.
+_HOURS_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'hours_regression_check.py')
+if os.path.exists(_HOURS_GATE):
+    _r = subprocess.run([sys.executable, _HOURS_GATE], capture_output=True, text=True)
+    sys.stderr.write(_r.stderr)
+    if _r.stdout.strip():
+        sys.stderr.write(_r.stdout)
+    if _r.returncode != 0:
+        sys.stderr.write('\nbuild stopped: the hours regression set failed. Fix the parser or the sample before building.\n')
+        sys.exit(1)
+    sys.stderr.write('hours regression set: passed\n')
+
 
 # --- slug guard -------------------------------------------------------------
 # The slug builder folds a city name to ascii and strips what is left, which
