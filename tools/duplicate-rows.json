@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 7,
+ "count": 8,
  "pairs": [
   {
    "city": "hyderabad",
@@ -140,6 +140,25 @@
     }
    ],
    "how": "the same venue under two names, both written with the same week",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "mumbai",
+   "kind": "same_venue",
+   "rows": [
+    {
+     "row": 39,
+     "name": "Museum of Solutions (MuSo)",
+     "kind": "activity"
+    },
+    {
+     "row": 185,
+     "name": "Museum of Solutions (MuSo) - A Must-Visit Children’s Museum",
+     "kind": "sight"
+    }
+   ],
+   "how": "the same museum twice, once as sight and once as activity; the sight row is the one carrying the week, so nothing is lost by keeping that one",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
   }
