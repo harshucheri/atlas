@@ -1,0 +1,4975 @@
+{
+ "what": "Rows whose stored week closes exactly one day, and that day is Thursday. Thursday is the day a venue is least likely to shut and the day Google most often shows a one-off holiday closure as a weekly one, so these are the rows where a wrong closure costs a visitor an evening.",
+ "rule": "Read each against the venue own site before changing anything. Where the site disagrees, write the site week, keep the Google week in google_hours_week, and record the source - the Bucharest four are the worked example. Never change a row from this list alone.",
+ "counted_from": "the shipped city data on 2026-12-29, parsed hours_week only (no raw line is stored)",
+ "total": 90,
+ "prominence_note": "major = 5000+ reviews, notable = 1000+, moderate = 200+, small = under 200. Start with major and notable; the tail can wait.",
+ "counts": {
+  "major": 10,
+  "notable": 70,
+  "moderate": 9,
+  "small": 1
+ },
+ "rows": [
+  {
+   "city": "budapest",
+   "name": "Szimpla Kert",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 76774,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "15:00",
+      "04:00"
+     ]
+    ],
+    "tue": [
+     [
+      "15:00",
+      "04:00"
+     ]
+    ],
+    "wed": [
+     [
+      "15:00",
+      "04:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "15:00",
+      "04:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "04:00"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "04:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "major"
+  },
+  {
+   "city": "bucharest",
+   "name": "Hanu' lui Manuc",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 68622,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "23:59"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "mon": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "major"
+  },
+  {
+   "city": "barcelona",
+   "name": "Le Romane",
+   "area": "Eixample",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 9999,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:00",
+      "00:30"
+     ]
+    ],
+    "tue": [
+     [
+      "13:00",
+      "00:30"
+     ]
+    ],
+    "wed": [
+     [
+      "13:00",
+      "00:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "01:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "00:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "major"
+  },
+  {
+   "city": "munich",
+   "name": "Botanical Garden Munich-Nymphenburg",
+   "area": "München-Neuhausen-Nymphenburg",
+   "kind": "sight",
+   "rating": 4.7,
+   "reviews": 9841,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "wed": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ],
+    "mon": [
+     [
+      "09:00",
+      "16:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "major"
+  },
+  {
+   "city": "venice",
+   "name": "Hostaria Osottoosopra",
+   "area": "Dorsoduro",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 9805,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "major"
+  },
+  {
+   "city": "paris",
+   "name": "Brasserie Martin",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 7482,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "09:30",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "09:30",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "09:30",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "09:30",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:30",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "09:30",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "major"
+  },
+  {
+   "city": "bucharest",
+   "name": "Buongiorno Italian Primăverii",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 6716,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "08:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "08:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "08:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "08:00",
+      "22:00"
+     ]
+    ],
+    "mon": [
+     [
+      "08:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "major"
+  },
+  {
+   "city": "lisbon",
+   "name": "Leve Leve - Tapas Bar",
+   "area": "Lisboa",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 5971,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "major"
+  },
+  {
+   "city": "madrid",
+   "name": "La Prensa Burgers and Beers - Malasaña",
+   "area": "Centro",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 5778,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:30",
+      "16:00"
+     ],
+     [
+      "20:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "13:30",
+      "16:00"
+     ],
+     [
+      "20:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "13:30",
+      "16:00"
+     ],
+     [
+      "20:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "20:30",
+      "00:30"
+     ]
+    ],
+    "sat": [
+     [
+      "13:30",
+      "16:00"
+     ],
+     [
+      "20:30",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:30",
+      "16:00"
+     ],
+     [
+      "20:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "major"
+  },
+  {
+   "city": "rome",
+   "name": "Trattoria Al Tettarello",
+   "area": "Monti",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 5292,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "18:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "18:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "18:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "18:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "18:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "major"
+  },
+  {
+   "city": "venice",
+   "name": "Ristorante Al Giardinetto da Severino",
+   "area": "Castello",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 4704,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "PummaRe",
+   "area": "Prati",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 4616,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "venice",
+   "name": "Very Good bigoleria gnoccheria pizzeria",
+   "area": "Cannaregio",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 4483,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "paris",
+   "name": "Pizzeria Iovine's",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 4446,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "london",
+   "name": "Flat Iron Southbank",
+   "area": "Bankside",
+   "kind": "eat",
+   "rating": 4.9,
+   "reviews": 4351,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "bremen",
+   "name": "Bremen Cathedral",
+   "area": "",
+   "kind": "sight",
+   "rating": 4.7,
+   "reviews": 4198,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "17:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "Ristorante La Scala in Trastevere",
+   "area": "Trastevere",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 4184,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:30",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "montpellier",
+   "name": "Grand Slam Burger | Hamburger Montpellier",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 4160,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "18:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "odz",
+   "name": "Roma",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 3991,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "lisbon",
+   "name": "Lupita Pizzaria Cais do Sodré",
+   "area": "Lisboa",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 3795,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "madrid",
+   "name": "Lab84 Malasaña",
+   "area": "Centro",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 3780,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "20:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:30",
+      "17:00"
+     ],
+     [
+      "19:00",
+      "23:45"
+     ]
+    ],
+    "sun": [
+     [
+      "13:30",
+      "17:00"
+     ],
+     [
+      "19:00",
+      "23:15"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "Blackmarket Hall - Rione Monti",
+   "area": "Monti",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 3711,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "18:00",
+      "01:30"
+     ]
+    ],
+    "tue": [
+     [
+      "18:00",
+      "01:30"
+     ]
+    ],
+    "wed": [
+     [
+      "18:00",
+      "02:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "17:30",
+      "02:00"
+     ]
+    ],
+    "sat": [
+     [
+      "17:30",
+      "02:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "01:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "bucharest",
+   "name": "Zexe",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 3675,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "14:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "17:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "mon": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "vienna",
+   "name": "Das Augustin",
+   "area": "Wien",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 3639,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "01:00"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "munich",
+   "name": "bodhi | Westend",
+   "area": "München-Schwanthalerhöhe",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 3637,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "17:00",
+      "23:45"
+     ]
+    ],
+    "wed": [
+     [
+      "17:00",
+      "23:45"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "17:00",
+      "23:45"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:45"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:45"
+     ]
+    ],
+    "mon": [
+     [
+      "17:00",
+      "23:45"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "lisbon",
+   "name": "M’arrecreo Pizzeria",
+   "area": "Lisboa",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 3181,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "18:00",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "18:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "18:00",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "02:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "montreal",
+   "name": "Restaurant L'Avenue Notre-Dame",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 3145,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "tue": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "wed": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "sat": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ],
+    "sun": [
+     [
+      "08:00",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "paris",
+   "name": "Le Ruisseau",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 3145,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:45",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "11:45",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:45",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:45",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "11:45",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "11:45",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "rotterdam",
+   "name": "Takumi",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 3139,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "madrid",
+   "name": "La Capricciosa Italiana",
+   "area": "Centro",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 3098,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:00",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "13:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "13:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "venice",
+   "name": "Osteria Al Duomo (Murano)",
+   "area": "Murano",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 3064,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "18:30",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "18:30",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "18:30",
+      "21:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "18:30",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "18:30",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "18:30",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "odz",
+   "name": "King Kong Thai Food",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 3047,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "rotterdam",
+   "name": "Tensai ramen",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 2976,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "istanbul",
+   "name": "Yeni Lokanta",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 2884,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "16:00"
+     ],
+     [
+      "17:00",
+      "00:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "16:00"
+     ],
+     [
+      "17:00",
+      "00:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "16:00"
+     ],
+     [
+      "17:00",
+      "00:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "16:00"
+     ],
+     [
+      "17:00",
+      "00:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "16:00"
+     ],
+     [
+      "17:00",
+      "00:30"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "paris",
+   "name": "Santa Carne",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 2850,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "venice",
+   "name": "Ristorante Casa Bonita",
+   "area": "Cannaregio",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 2641,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "porto",
+   "name": "Cúmplice Steakhouse & Bar",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.9,
+   "reviews": 2577,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "18:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "18:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "18:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "18:00",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "18:00",
+      "00:00"
+     ]
+    ],
+    "mon": [
+     [
+      "18:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "Google Maps place page",
+   "prominence": "notable"
+  },
+  {
+   "city": "riga",
+   "name": "Province restaurant",
+   "area": "Centra rajons",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 2499,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "florence",
+   "name": "Ristorante Natalino",
+   "area": "Oltrarno",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 2493,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "14:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "14:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "14:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "14:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "14:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "14:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "bucharest",
+   "name": "The Lobby",
+   "area": "București",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 2482,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "01:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "01:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "mon": [
+     [
+      "14:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "istanbul",
+   "name": "Molto Bene Galata Restaurant",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 2243,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "valencia",
+   "name": "El Divan",
+   "area": "Benicalap",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 2215,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "01:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "01:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "valencia",
+   "name": "Lia Valencia",
+   "area": "Ciutat Vella",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 2158,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "20:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "20:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "13:00",
+      "16:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "20:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "20:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "20:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "3 Quarti Restaurant",
+   "area": "Prati",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 2092,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "florence",
+   "name": "Cattedrale dell'Immagine",
+   "area": "Centro Storico",
+   "kind": "sight",
+   "rating": 4.4,
+   "reviews": 2081,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "10:30",
+      "19:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:30",
+      "19:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:30",
+      "19:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:30",
+      "19:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:30",
+      "19:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "lecce",
+   "name": "Osteria Le Volte",
+   "area": "Borgo San Nicola",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 2063,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:30",
+      "14:30"
+     ],
+     [
+      "19:30",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "new-york-city",
+   "name": "Museum of Broadway",
+   "area": "",
+   "kind": "sight",
+   "rating": 4.8,
+   "reviews": 2024,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "09:30",
+      "18:30"
+     ]
+    ],
+    "tue": [
+     [
+      "09:30",
+      "18:30"
+     ]
+    ],
+    "wed": [
+     [
+      "09:30",
+      "18:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "09:30",
+      "18:30"
+     ]
+    ],
+    "sat": [
+     [
+      "09:30",
+      "18:30"
+     ]
+    ],
+    "sun": [
+     [
+      "09:30",
+      "18:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "bari",
+   "name": "Zia Teresa",
+   "area": "Torre a Mare",
+   "kind": "eat",
+   "rating": 4.2,
+   "reviews": 1975,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "15:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "lyon",
+   "name": "La Broche",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 1944,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "02:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:00",
+      "05:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "05:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "mon": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "La Pecora Pazza",
+   "area": "Esquilino",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1921,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "amsterdam",
+   "name": "Il Sogno, The Italian Conceptstore",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 1840,
+   "closed_day": "thu",
+   "hours_week": {
+    "sun": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "mon": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "lecce",
+   "name": "La Gigante",
+   "area": "Mazzini",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 1839,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "19:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "bucharest",
+   "name": "Lick Kebab",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1837,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "mon": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "vienna",
+   "name": "Pizzeria La Spiga",
+   "area": "Wien",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1781,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "17:30",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "17:30",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "17:30",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "17:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:30",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "florence",
+   "name": "Da Que' Ganzi Trattoria Osteria",
+   "area": "Santa Croce",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1708,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "19:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "19:00",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "14:30"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "florence",
+   "name": "Museo Novecento",
+   "area": "Centro Storico",
+   "kind": "sight",
+   "rating": 4.0,
+   "reviews": 1684,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "goa",
+   "name": "Cafe soopoo",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1655,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "goa",
+   "name": "Thai n Wok",
+   "area": "Panaji",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1620,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "15:30"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "15:30"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "15:30"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:30",
+      "15:30"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "15:30"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "15:30"
+     ],
+     [
+      "18:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "florence",
+   "name": "La Farina Pizza e Grill - FIRENZE",
+   "area": "Campo di Marte",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 1589,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "18:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "london",
+   "name": "Chisou Sushi and Izakaya 🍶🍱",
+   "area": "Oxford Street",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1512,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:00",
+      "21:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "21:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "16:00"
+     ],
+     [
+      "18:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "21:30"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "21:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "athens",
+   "name": "La Bella Napoli",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 1473,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "15:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "15:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:30",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "14:00",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "14:00",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "rotterdam",
+   "name": "Hamburg",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.4,
+   "reviews": 1384,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "16:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "valencia",
+   "name": "MESTIZA - plant based restaurant",
+   "area": "Poblats Marítims",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 1363,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:30",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "19:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "21:30",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "19:30",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:30",
+      "17:30"
+     ],
+     [
+      "19:30",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:30",
+      "17:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "vienna",
+   "name": "Ethiopian Restaurant - Cafe Lalibela",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 1356,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "tue": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "tallinn",
+   "name": "Kitchen Rõõm",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1349,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "amsterdam",
+   "name": "Ku Kitchen & Bar",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1306,
+   "closed_day": "thu",
+   "hours_week": {
+    "sun": [
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "mon": [
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "15:30"
+     ],
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "barcelona",
+   "name": "Cornicione Pizzeria Barcelona",
+   "area": "Eixample",
+   "kind": "eat",
+   "rating": 4.9,
+   "reviews": 1294,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "tue": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "wed": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "sun": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "funchal",
+   "name": "Restaurante O Tapassol",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 1293,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "10:00",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "10:00",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "montpellier",
+   "name": "Sam's Burgers",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1255,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "18:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "18:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "18:00",
+      "24:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "18:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "18:00",
+      "24:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "goa",
+   "name": "Hotel Le Jardin",
+   "area": "Mapusa",
+   "kind": "eat",
+   "rating": 4.2,
+   "reviews": 1216,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "atlanta",
+   "name": "Mamak Vegan Kitchen",
+   "area": "Chamblee",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1200,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "madrid",
+   "name": "Yakiniku Rikyu",
+   "area": "Chamberí",
+   "kind": "eat",
+   "rating": 4.6,
+   "reviews": 1176,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:30",
+      "16:00"
+     ],
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "13:30",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "13:30",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:30",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:30",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "13:30",
+      "23:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "Ristoro degli Angeli",
+   "area": "Ostiense",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1171,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "bremen",
+   "name": "PAPAI‘S",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.9,
+   "reviews": 1160,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "bremen",
+   "name": "PAPAI‘S",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.9,
+   "reviews": 1160,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "lisbon",
+   "name": "Hao Hua",
+   "area": "Lisboa",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 1157,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "bremen",
+   "name": "Katzentempel Bremen",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.5,
+   "reviews": 1151,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "15:00",
+      "21:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "rome",
+   "name": "ANVEDI Eur Torrino",
+   "area": "EUR",
+   "kind": "eat",
+   "rating": 4.7,
+   "reviews": 1100,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "wed": [
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:00",
+      "23:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "venice",
+   "name": "Art Cafe & Food",
+   "area": "Murano",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 1090,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "tue": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "wed": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:00",
+      "17:30"
+     ]
+    ],
+    "sun": [
+     [
+      "09:00",
+      "17:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "notable"
+  },
+  {
+   "city": "bari",
+   "name": "Osteria Antichi Sapori",
+   "area": "Bari Vecchia",
+   "kind": "eat",
+   "rating": 4.3,
+   "reviews": 1013,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "15:00"
+     ],
+     [
+      "18:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "notable"
+  },
+  {
+   "city": "bremen",
+   "name": "Siggys Gemüse Kebap - Bremen Neustadt",
+   "area": "Bremen-Neustadt",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 965,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "moderate"
+  },
+  {
+   "city": "florence",
+   "name": "Amici di Ponte Vecchio",
+   "area": "Oltrarno",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 944,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "11:30",
+      "16:00"
+     ]
+    ],
+    "tue": [
+     [
+      "11:30",
+      "16:30"
+     ]
+    ],
+    "wed": [
+     [
+      "11:30",
+      "16:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "11:30",
+      "16:00"
+     ]
+    ],
+    "sat": [
+     [
+      "11:30",
+      "16:00"
+     ]
+    ],
+    "sun": [
+     [
+      "11:30",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "moderate"
+  },
+  {
+   "city": "munich",
+   "name": "A Small Café & Bar",
+   "area": "München",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 925,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "sat": [
+     [
+      "09:30",
+      "15:30"
+     ]
+    ],
+    "sun": [
+     [
+      "09:30",
+      "15:30"
+     ]
+    ],
+    "mon": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "moderate"
+  },
+  {
+   "city": "lecce",
+   "name": "63 Osteria Contemporanea",
+   "area": "Borgo San Nicola",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 868,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:30",
+      "15:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "15:00"
+     ],
+     [
+      "19:30",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "moderate"
+  },
+  {
+   "city": "bucharest",
+   "name": "Napoletinii (Tineretului)",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.9,
+   "reviews": 846,
+   "closed_day": "thu",
+   "hours_week": {
+    "tue": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ],
+    "mon": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "moderate"
+  },
+  {
+   "city": "malaga",
+   "name": "Restaurante Annaré Málaga",
+   "area": "Carretera de Cádiz",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 806,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "13:00",
+      "16:00"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "13:00",
+      "17:00"
+     ],
+     [
+      "19:00",
+      "22:00"
+     ]
+    ],
+    "sat": [
+     [
+      "13:00",
+      "16:30"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "13:00",
+      "16:30"
+     ],
+     [
+      "19:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "moderate"
+  },
+  {
+   "city": "new-york-city",
+   "name": "BKK NEWYORK",
+   "area": "",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 754,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "22:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "22:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "moderate"
+  },
+  {
+   "city": "rome",
+   "name": "Bacetto Bistrot",
+   "area": "Ostiense",
+   "kind": "eat",
+   "rating": 4.8,
+   "reviews": 739,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "12:30",
+      "14:30"
+     ]
+    ],
+    "tue": [
+     [
+      "12:30",
+      "14:30"
+     ],
+     [
+      "19:30",
+      "22:30"
+     ]
+    ],
+    "wed": [
+     [
+      "12:30",
+      "14:30"
+     ],
+     [
+      "19:30",
+      "22:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "19:30",
+      "22:30"
+     ]
+    ],
+    "sat": [
+     [
+      "12:30",
+      "14:30"
+     ],
+     [
+      "19:30",
+      "22:30"
+     ]
+    ],
+    "sun": [
+     [
+      "12:30",
+      "14:30"
+     ]
+    ]
+   },
+   "hours_source": "google_maps",
+   "prominence": "moderate"
+  },
+  {
+   "city": "odz",
+   "name": "BaseStack Łódź",
+   "area": "",
+   "kind": "activity",
+   "rating": 4.6,
+   "reviews": 604,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "10:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "10:00",
+      "24:00"
+     ]
+    ],
+    "wed": [
+     [
+      "10:00",
+      "24:00"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "14:00",
+      "02:00"
+     ]
+    ],
+    "sat": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "sun": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "moderate"
+  },
+  {
+   "city": "montpellier",
+   "name": "Willy Aventures",
+   "area": "Le Grau-du-Roi",
+   "kind": "activity",
+   "rating": 5.0,
+   "reviews": 190,
+   "closed_day": "thu",
+   "hours_week": {
+    "mon": [
+     [
+      "07:00",
+      "23:30"
+     ]
+    ],
+    "tue": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "07:00",
+      "23:30"
+     ]
+    ],
+    "thu": [],
+    "fri": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "sat": [
+     [
+      "07:00",
+      "23:30"
+     ]
+    ],
+    "sun": [
+     [
+      "07:00",
+      "23:30"
+     ]
+    ]
+   },
+   "hours_source": "",
+   "prominence": "small"
+  }
+ ]
+}
