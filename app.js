@@ -428,9 +428,12 @@ function localCurrency() {
   return COUNTRY_CURRENCY[currentCountry().toLowerCase()] || 'INR';
 }
 function displayCurrency() {
-  const country = currentCountry();
+  /* The pick wins everywhere, not only in the country it was made in. A reader
+     who set INR sees INR on a Paris page, and the chip reads this same function,
+     so the label and the cards cannot disagree. Main's ruling, 29 Dec: the pick
+     winning only at home was the option that was ruled out. */
   const pick = state.currencyPick;
-  if (pick && pick.country === country) return pick.code;
+  if (pick && pick.code) return pick.code;
   return localCurrency();
 }
 function ratesUsable(r) {
