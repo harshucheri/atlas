@@ -2480,7 +2480,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=3D+Fun+Art+Museum+Porto&query_place_id=ChIJQViaXvRlJA0RdejWJFRUKnM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum in Porto.",
   "state": "Porto",
   "hours_week": {
@@ -2519,13 +2519,54 @@
      "10:00",
      "19:00"
     ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "19:00"
+    ]
    ]
   },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_source": "official",
+  "hours_note": "3dfunartporto.com: 10h00 - 19h00 Segunda-feira - Domingo (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
+   "tue": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "19:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Church of Saint Francis",
@@ -5139,11 +5180,51 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=BUuh%21&query_place_id=ChIJ232Tov5kJA0ReKC2cT5965M",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cafe in Porto.",
   "state": "Porto",
   "photo_file": "photos/porto/buuh.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:30",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "buuh.eatbu.com: Segunda-Sexta 10:00-21:00; Sabado 10:30-21:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)"
  },
  {
   "name": "tascö",
@@ -5571,12 +5652,58 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bolh%C3%A3o+a+Gosto+-+Comida+Tradicional&query_place_id=ChIJpeAfo5hlJA0RMxXxfUYSIUU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant in Porto.",
   "state": "Porto",
   "photo_file": "photos/porto/bolh-o-a-gosto-comida-tradicional.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
+   "tue": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "bolhaoagosto.pt: Segunda - Sexta: 09h00 - 22h00; Sabados: 09h00 - 20h00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
    "tue": [
     [
      "09:00",
@@ -5613,12 +5740,7 @@
      "22:00"
     ]
    ]
-  },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  }
  },
  {
   "name": "Fat Guy's Pizza by ROCKY’S",
@@ -7938,12 +8060,58 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=MARISQUEIRA+DO+PORTO&query_place_id=ChIJASlAMg9lJA0RuW54udJIk7c",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Seafood in Porto.",
   "state": "Porto",
   "photo_file": "photos/porto/marisqueira-do-porto.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
+   "tue": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "marisqueiradoporto.pt: Segunda a Sabado 12h00 - 00h00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
    "tue": [
     [
      "12:00",
@@ -7992,12 +8160,7 @@
      "23:00"
     ]
    ]
-  },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  }
  },
  {
   "name": "LOOK.Sharp Cafe Porto | Coworking | Events | Retail",
@@ -8084,7 +8247,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurante+Swaad&query_place_id=ChIJgS4agrxvJA0RKhRHpY7w1wU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Indian in Porto restaurant.",
   "state": "Porto",
   "photo_file": "photos/porto/restaurante-swaad.jpg",
@@ -8137,16 +8300,76 @@
     ],
     [
      "19:00",
+     "23:00"
+    ]
+   ],
+   "mon": [],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "swaadporto.com: Tuesday-Sunday 12:00-15:30, 19:00-23:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
+   "tue": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "19:00",
      "22:30"
     ]
    ],
    "mon": []
-  },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  }
  },
  {
   "name": "My Coffee Porto",
@@ -9540,7 +9763,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurante+Antiqvvm&query_place_id=ChIJLQkIHxBlJA0R5IWxWtu1I-o",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant in Porto.",
   "state": "Porto",
   "photo_file": "photos/porto/restaurante-antiqvvm.jpg",
@@ -9579,13 +9802,52 @@
     ]
    ],
    "sun": [],
+   "mon": [],
+   "fri": [
+    [
+     "18:30",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "antiqvvm.pt: Tercas e sabados almoco 12h30-15h00 e jantar 18h30-23h00; Quartas, quintas e sextas apenas jantar 18h30-23h00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
+   "tue": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "15:00"
+    ],
+    [
+     "18:30",
+     "23:00"
+    ]
+   ],
+   "sun": [],
    "mon": []
-  },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  }
  },
  {
   "name": "House of coffee porto",
@@ -11347,12 +11609,65 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Borboleta&query_place_id=ChIJcxYXcXllJA0R8HJvRdzWkN8",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cafe in Porto.",
   "state": "Porto",
   "photo_file": "photos/porto/borboleta.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
+   "tue": [],
+   "wed": [
+    [
+     "14:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "17:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:45",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:45",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "16:00"
+    ],
+    [
+     "18:45",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "borboleta.restaurant: Monday 12-16h, 18:45-23h; Wednesday 14:00-23h; Thu-Friday 12-16h, 18:45-23h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
    "tue": [],
    "wed": [],
    "sat": [
@@ -11377,13 +11692,7 @@
      "23:00"
     ]
    ]
-  },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "thu": "Closed, Holiday hours",
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  }
  },
  {
   "name": "STORY",
@@ -11826,12 +12135,77 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Abadia+do+Porto&query_place_id=ChIJqZU2HuVkJA0RnoPeIx_GKcM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Portuguese in Porto restaurant.",
   "state": "Porto",
   "photo_file": "photos/porto/abadia-do-porto.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
+   "tue": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "sun": [],
+   "mon": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "abadiadoporto.com: Segunda-feira a Sabado 12H00-15H30 18H30-22h30; Encerramos aos Domingos (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "google_hours_week": {
    "tue": [
     [
      "12:00",
@@ -11866,12 +12240,7 @@
      "22:30"
     ]
    ]
-  },
-  "hours_source": "Google Maps place page",
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  }
  },
  {
   "name": "New Wok - Porto",

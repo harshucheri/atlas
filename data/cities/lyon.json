@@ -2667,7 +2667,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Museum+of+Fine+Arts+of+Lyon&query_place_id=ChIJUXR07v7q9EcRb36T44_nghc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/museum-of-fine-arts-of-lyon.webp",
@@ -2710,12 +2710,16 @@
      "10:00",
      "18:00"
     ]
+   ],
+   "fri": [
+    [
+     "10:30",
+     "18:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "mba-lyon.fr: Musee ouvert du mercredi au lundi de 10h a 18h, le vendredi de 10h30 a 18h00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Place des Terreaux",
@@ -3633,7 +3637,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Cit%C3%A9+Mus%C3%A9e+Tony+Garnier&query_place_id=ChIJsxmSHAbq9EcRg6GZNvtRmmU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/cite-musee-tony-garnier.webp",
@@ -3669,13 +3673,22 @@
     ]
    ],
    "sun": [],
-   "mon": []
+   "mon": [],
+   "thu": [
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "14:00",
+     "17:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "thu": "Closed, Holiday hours",
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "cm-tonygarnier.org: de septembre a mai : mardi-vendredi 14h-17h; samedi 10h-13h et 14h-17h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Lyon Zoo",
@@ -3839,7 +3852,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+des+arts+de+la+marionnette+-+Gadagne&query_place_id=ChIJxzTjnKrr9EcRQSvpMtbwuUY",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/musee-des-arts-de-la-marionnette-gadagne.webp",
@@ -3862,7 +3875,7 @@
    "thu": [
     [
      "10:30",
-     "17:00"
+     "18:00"
     ]
    ],
    "sat": [
@@ -3877,12 +3890,16 @@
      "18:00"
     ]
    ],
-   "mon": []
+   "mon": [],
+   "fri": [
+    [
+     "10:30",
+     "18:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "gadagne-lyon.fr: Du mercredi au dimanche de 10h30 a 18h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Traboule et Cour des Voraces",
@@ -4227,7 +4244,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+d%27histoire+de+Lyon+-+Gadagne&query_place_id=ChIJI-jBnKrr9EcRUjIWwJF_RXY",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Museum.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/musee-d-histoire-de-lyon-gadagne.webp",
@@ -4250,7 +4267,7 @@
    "thu": [
     [
      "10:30",
-     "17:00"
+     "18:00"
     ]
    ],
    "sat": [
@@ -4265,12 +4282,16 @@
      "18:00"
     ]
    ],
-   "mon": []
+   "mon": [],
+   "fri": [
+    [
+     "10:30",
+     "18:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "gadagne-lyon.fr: Du mercredi au dimanche de 10h30 a 18h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Le Petit Musée de Guignol",
@@ -6488,7 +6509,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=USHI+-+Japanese+Food+%26+BBQ&query_place_id=ChIJcSjysunr9EcR0FrZYXWCvQs",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/ushi-japanese-food-bbq.webp",
@@ -6551,7 +6572,8 @@
      "22:30"
     ]
    ],
-   "mon": [
+   "mon": [],
+   "fri": [
     [
      "11:45",
      "14:30"
@@ -6562,10 +6584,8 @@
     ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "francesushi.fr (Ushi Lyon): Ouvert du mardi au dimanche, midi et soir (11h45-14h30 & 18h45-22h30) (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Noucadémie Xi'an",
@@ -6878,7 +6898,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Joyeux&query_place_id=ChIJawfQYiHr9EcR_PSoQ4x0PhQ",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cafe.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/cafe-joyeux.webp",
@@ -6926,12 +6946,16 @@
      "08:30",
      "19:00"
     ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "19:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "cafejoyeux.com: Lundi au samedi 08:30 a 19:00; Dimanche 9:30 a 19:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Romantico Da Antonio e Marco",
@@ -8006,7 +8030,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Zo%C3%AF&query_place_id=ChIJ2zavu5Pr9EcRwmgG8Sx0HyI",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cafe.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/zoi.webp",
@@ -8019,8 +8043,18 @@
    "photos/lyon/zoi-5.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
+   "tue": [
+    [
+     "08:30",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "19:00"
+    ]
+   ],
    "sat": [],
    "sun": [],
    "mon": [
@@ -8028,13 +8062,22 @@
      "08:30",
      "19:00"
     ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "19:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "thu": "Closed, Holiday hours",
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "zoipatisserie.com: Du lundi au vendredi : de 8H30 a 19H (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "L'Alexandrin",
@@ -8166,7 +8209,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Pi%C3%B9+Bella+Pizza+%26+Gelato&query_place_id=ChIJs1OBz73r9EcR5XlBoeOjFMg",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/piu-bella-pizza-gelato.webp",
@@ -8181,22 +8224,14 @@
   "hours_week": {
    "tue": [
     [
-     "11:45",
-     "15:00"
-    ],
-    [
-     "17:00",
-     "22:30"
+     "12:00",
+     "23:00"
     ]
    ],
    "wed": [
     [
-     "11:45",
-     "15:00"
-    ],
-    [
-     "17:00",
-     "22:30"
+     "12:00",
+     "23:00"
     ]
    ],
    "sat": [
@@ -8207,26 +8242,28 @@
    ],
    "sun": [
     [
-     "18:00",
-     "22:30"
+     "14:00",
+     "23:00"
     ]
    ],
    "mon": [
     [
-     "11:45",
-     "15:00"
-    ],
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
     [
-     "17:00",
-     "22:30"
+     "12:00",
+     "23:00"
     ]
    ]
   },
   "unknown_days": {
-   "thu": "Closed, Holiday hours",
    "fri": "Closed, Holiday hours"
   },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "piubella.fr: Lundi - Jeudi 12h00-23h00; Dimanche 14h00-23h00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "INDEGO",
@@ -8500,7 +8537,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Rose+De+Damas&query_place_id=ChIJa-SMQJTr9EcRhyvVkkTiGDw",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Vegetarian restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/rose-de-damas.webp",
@@ -8516,37 +8553,54 @@
    "tue": [
     [
      "12:00",
-     "14:00"
+     "14:30"
     ],
     [
      "19:30",
-     "22:00"
+     "23:00"
     ]
    ],
    "wed": [
     [
      "12:00",
-     "14:00"
+     "14:30"
     ],
     [
      "19:30",
-     "22:00"
+     "23:00"
     ]
    ],
    "sat": [
     [
      "19:30",
-     "22:00"
+     "23:00"
     ]
    ],
    "sun": [],
-   "mon": []
+   "mon": [],
+   "thu": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "19:30",
+     "23:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "thu": "Closed, Holiday hours",
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "rose-de-damas-lyon.fr: Mardi-Vendredi 12:00-14:30 / 19:30-23:00; Samedi 19:30-23:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Stile Italiano",
@@ -8930,7 +8984,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Le+Bouchon+de+l%27Op%C3%A9ra&query_place_id=ChIJRU4-Lfzq9EcR7ypCidXuDHs",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/le-bouchon-de-l-opera.webp",
@@ -8941,7 +8995,43 @@
    "photos/lyon/le-bouchon-de-l-opera-3.webp",
    "photos/lyon/le-bouchon-de-l-opera-4.webp",
    "photos/lyon/le-bouchon-de-l-opera-5.webp"
-  ]
+  ],
+  "hours_week": {
+   "wed": [
+    [
+     "19:00",
+     "20:45"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "20:45"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "13:30"
+    ],
+    [
+     "19:00",
+     "20:45"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "13:45"
+    ],
+    [
+     "18:45",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "hours_note": "le-bouchon-de-l-opera.eatbu.com: Mercredi 19:00-20:45; Jeudi 19:00-20:45; Vendredi 12:00-13:30 19:00-20:45; Samedi 12:00-13:45 18:45-20:30 (ordinary week from the venue own site; the site week replaces Google on every day the site states)"
  },
  {
   "name": "Ombellule",
@@ -9254,7 +9344,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Shiyo+-+Grand+H%C3%B4tel-Dieu&query_place_id=ChIJeWFU4Lvr9EcRw9ASYslAfYQ",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Japanese restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/shiyo-grand-hotel-dieu.webp",
@@ -9326,12 +9416,20 @@
      "18:45",
      "22:30"
     ]
+   ],
+   "fri": [
+    [
+     "11:45",
+     "14:30"
+    ],
+    [
+     "18:45",
+     "22:30"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "shiyo.fr: Ouvert du lundi au dimanche 11h45 - 14h30 18h45 - 22h30 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Bartholomé : votre brunch",
@@ -10228,7 +10326,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=DOLCE+BY+SICILIANS&query_place_id=ChIJ12dSYFrr9EcRuNyWfG-rLNU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Italian restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/dolce-by-sicilians.webp",
@@ -10265,6 +10363,10 @@
     [
      "12:00",
      "14:00"
+    ],
+    [
+     "19:00",
+     "22:30"
     ]
    ],
    "sat": [
@@ -10284,7 +10386,7 @@
     ],
     [
      "19:00",
-     "22:00"
+     "22:30"
     ]
    ],
    "mon": [
@@ -10296,12 +10398,20 @@
      "19:00",
      "22:30"
     ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "bysicilians.com: Ouvert du lundi au dimanche 12h00 - 14h00 / 19h - 22h30 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "L'abri du dragon",
@@ -10320,7 +10430,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=L%27abri+du+dragon&query_place_id=ChIJtxyApkLr9EcRdIjwYuzVEsU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Chinese restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/l-abri-du-dragon.webp",
@@ -10335,19 +10445,11 @@
   "hours_week": {
    "tue": [
     [
-     "12:00",
-     "14:00"
-    ],
-    [
      "18:45",
      "22:30"
     ]
    ],
    "wed": [
-    [
-     "12:00",
-     "14:00"
-    ],
     [
      "18:45",
      "22:30"
@@ -10355,19 +10457,11 @@
    ],
    "thu": [
     [
-     "12:00",
-     "14:00"
-    ],
-    [
      "18:45",
      "22:30"
     ]
    ],
    "sat": [
-    [
-     "12:00",
-     "14:00"
-    ],
     [
      "19:00",
      "23:00"
@@ -10384,12 +10478,16 @@
      "18:45",
      "22:30"
     ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "23:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "labridudragon.fr: Du lundi au jeudi a partir de 18h45, vendredi et samedi de 19h a 23h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Notre Maison",
@@ -11259,7 +11357,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Le+Neuvi%C3%A8me+Art&query_place_id=ChIJzZhX5juz9UcR74W_XDtOxIo",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/le-neuvieme-art.webp",
@@ -11273,6 +11371,10 @@
   ],
   "hours_week": {
    "tue": [
+    [
+     "12:00",
+     "13:00"
+    ],
     [
      "19:30",
      "21:00"
@@ -11309,12 +11411,20 @@
     ]
    ],
    "sun": [],
-   "mon": []
+   "mon": [],
+   "fri": [
+    [
+     "12:00",
+     "13:00"
+    ],
+    [
+     "19:30",
+     "21:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "leneuviemeart.com: Du mardi soir au samedi soir inclus 12h a 13h - 19h30 a 21h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Milonga Restaurante",
@@ -11565,7 +11675,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Prairial&query_place_id=ChIJmSs1dP_q9EcRwmrEzLAo5fg",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/prairial.webp",
@@ -11604,12 +11714,20 @@
     ]
    ],
    "sun": [],
-   "mon": []
+   "mon": [],
+   "fri": [
+    [
+     "12:00",
+     "13:15"
+    ],
+    [
+     "20:00",
+     "21:15"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "prairial-restaurant.fr: mardi au samedi ouverture des portes de 20h00 a 21h15; vendredi et samedi ouverture de 12h00 a 13h15 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Takao Takano",
@@ -12330,7 +12448,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Jordan+Tomas+Pizza+-+Lyon+Gerland&query_place_id=ChIJCdiWlzvq9EcRojgbuRH7oOQ",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/jordan-tomas-pizza-lyon-gerland.webp",
@@ -12392,13 +12510,30 @@
      "18:45",
      "22:00"
     ]
+   ],
+   "thu": [
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "18:45",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "18:45",
+     "22:30"
+    ]
    ]
   },
-  "unknown_days": {
-   "thu": "Closed, Holiday hours",
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "jordan-tomas-pizza.com: Lundi - jeudi : 11h45-14h00 / 18h45-22h00; Vendredi - samedi : 11h45-14h00 / 18h45-22h30; Dimanche : 11h45-14h00 / 18h45-22h00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Burger Addict Lyon 3",
@@ -12745,7 +12880,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=M+Restaurant&query_place_id=ChIJ107fV_Dq9EcRWLJch_Ct91Q",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/m-restaurant.webp",
@@ -12761,31 +12896,31 @@
    "tue": [
     [
      "12:00",
-     "13:30"
+     "13:15"
     ],
     [
      "19:30",
-     "21:30"
+     "21:15"
     ]
    ],
    "wed": [
     [
      "12:00",
-     "13:30"
+     "13:15"
     ],
     [
      "19:30",
-     "21:30"
+     "21:15"
     ]
    ],
    "thu": [
     [
      "12:00",
-     "13:30"
+     "13:15"
     ],
     [
      "19:30",
-     "21:00"
+     "21:15"
     ]
    ],
    "sat": [],
@@ -12793,18 +12928,26 @@
    "mon": [
     [
      "12:00",
-     "13:30"
+     "13:15"
     ],
     [
      "19:30",
-     "21:30"
+     "21:15"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "13:15"
+    ],
+    [
+     "19:30",
+     "21:15"
     ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "mrestaurant.fr: Lundi - Vendredi : 12h-13h15 & 19h30-21h15 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "La Mère Jean",
@@ -15081,7 +15224,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Au+Petit+Bouchon+Chez+Georges&query_place_id=ChIJGxP-Pfnq9EcRxbIuwzwP2fM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/au-petit-bouchon-chez-georges.webp",
@@ -15094,8 +15237,34 @@
    "photos/lyon/au-petit-bouchon-chez-georges-5.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
+   "tue": [
+    [
+     "09:00",
+     "11:00"
+    ],
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "11:00"
+    ],
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
    "sat": [],
    "sun": [],
    "mon": [
@@ -15105,7 +15274,35 @@
     ],
     [
      "12:00",
-     "13:30"
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "11:00"
+    ],
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "11:00"
+    ],
+    [
+     "12:00",
+     "14:00"
     ],
     [
      "19:00",
@@ -15113,11 +15310,8 @@
     ]
    ]
   },
-  "unknown_days": {
-   "thu": "Closed, Holiday hours",
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "bouchonchezgeorges.fr: Ouverture du lundi au vendredi; lundi - vendredi 12h - 14h 19h - 21h30; Machons tous les matins 9h - 11h (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "MOMENTO",
@@ -16125,7 +16319,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bistrot+Jutard&query_place_id=ChIJ93d9Wx3r9EcRqNlCmPkr3Jw",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Seafood.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/bistrot-jutard.webp",
@@ -16140,45 +16334,77 @@
   "hours_week": {
    "tue": [
     [
-     "07:30",
-     "23:00"
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:30"
     ]
    ],
    "wed": [
     [
-     "07:30",
-     "23:00"
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:30"
     ]
    ],
    "thu": [
     [
-     "07:30",
-     "17:00"
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:30"
     ]
    ],
    "sat": [
     [
-     "07:30",
+     "12:00",
+     "17:00"
+    ],
+    [
+     "18:30",
      "23:00"
     ]
    ],
    "sun": [
     [
-     "08:00",
-     "23:00"
+     "12:00",
+     "17:00"
+    ],
+    [
+     "18:30",
+     "22:30"
     ]
    ],
    "mon": [
     [
-     "07:30",
-     "23:00"
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:30"
     ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "bistrotjutard.com: Lundi au vendredi : 12h - 14h30 / 18h30 - 22h30; Samedi : 12h - 17h / 18h30 - 23h; Dimanche : 12h - 17h / 18h30 - 22h30 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Boat Hermes Restaurant (Restaurant Cruises in Lyon)",
@@ -16732,7 +16958,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=La+Broche&query_place_id=ChIJb6R8n_7q9EcRjwODOSQpCEE",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Kebab / Turkish restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/la-broche.webp",
@@ -16780,12 +17006,16 @@
      "11:00",
      "23:00"
     ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "05:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "thu": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "labroche-notrerecettedukebab.com: Dimanche a mardi 11H00-23H00; Mercredi 11H00-02H00; Jeudi a samedi 11H00-05H00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "YAAFA TERREAUX",

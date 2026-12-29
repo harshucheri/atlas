@@ -2652,7 +2652,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=18Lounge&query_place_id=ChIJEYRjakcCskARyPSQOLGQn70",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Fine dining in București restaurant.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/18lounge.webp",
@@ -2661,39 +2661,48 @@
    "tue": [
     [
      "12:00",
-     "00:00"
+     "24:00"
     ]
    ],
    "wed": [
     [
      "12:00",
-     "00:00"
+     "24:00"
     ]
    ],
-   "thu": [],
+   "thu": [
+    [
+     "12:00",
+     "24:00"
+    ]
+   ],
    "sat": [
     [
      "12:00",
-     "00:00"
+     "24:00"
     ]
    ],
    "sun": [
     [
      "12:00",
-     "00:00"
+     "24:00"
     ]
    ],
    "mon": [
     [
      "12:00",
-     "00:00"
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "24:00"
     ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "18lounge.ro: Luni - Duminica, 12:00 - 24:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Cookie Beacon Brunch Amzei",
@@ -4123,15 +4132,30 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Il+Pizzaiolo+pizza+napoletana&query_place_id=ChIJR0aOldH-sUARes-vAf0WI_o",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza in București restaurant.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/il-pizzaiolo-pizza-napoletana.webp",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
-   "tue": [],
-   "wed": [],
-   "thu": [],
+   "tue": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ],
    "sat": [
     [
      "12:00",
@@ -4144,12 +4168,16 @@
      "21:30"
     ]
    ],
-   "mon": []
+   "mon": [],
+   "fri": [
+    [
+     "12:00",
+     "21:30"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "ilpizzaiolo.ro: DESCHIS MARTI/DUMINICA DE LA ORA 12:00 PANA LA 21:30; LUNI INCHIS (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Baba Halal Food",
@@ -5050,7 +5078,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Japanos+Aviatorilor+%28Ramen%2C+Bento%2C+Sushi+Bucure%C8%99ti%29&query_place_id=ChIJp2UUNgACskARMipN3hwIIEU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Japanese in București restaurant.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/japanos-aviatorilor-ramen-bento-sushi-bucure-ti.webp",
@@ -5071,7 +5099,7 @@
    "thu": [
     [
      "12:00",
-     "18:00"
+     "22:00"
     ]
    ],
    "sat": [
@@ -5091,12 +5119,16 @@
      "12:00",
      "22:00"
     ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "japanos.ro: Program: Luni - Duminica; 12:00 - 22:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Le Bab Downtown",
@@ -5369,7 +5401,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Ganesha+Caffe+Victoriei&query_place_id=ChIJe2sSfP__sUARn8IqDmesURM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cafe in București.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/ganesha-caffe-victoriei.webp",
@@ -5388,10 +5420,15 @@
      "02:00"
     ]
    ],
-   "thu": [],
+   "thu": [
+    [
+     "13:00",
+     "02:00"
+    ]
+   ],
    "sat": [
     [
-     "16:00",
+     "13:00",
      "03:00"
     ]
    ],
@@ -5406,12 +5443,16 @@
      "13:00",
      "02:00"
     ]
+   ],
+   "fri": [
+    [
+     "13:00",
+     "03:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "ganeshacaffevictoriei.ro: Luni - Joi & Duminica 13:00-02:00; Vineri & Sambata 13:00-03:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "ZenSushi Dorobanti",
@@ -5502,7 +5543,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bossman%27s+Burgr+Factory+Baneasa&query_place_id=ChIJA_ryM9YDskAR0JgutafTIZ8",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Burgers in București restaurant.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/bossman-s-burgr-factory-baneasa.webp",
@@ -5511,39 +5552,48 @@
    "tue": [
     [
      "11:30",
-     "22:30"
+     "23:00"
     ]
    ],
    "wed": [
     [
      "11:30",
-     "22:30"
+     "23:00"
     ]
    ],
-   "thu": [],
+   "thu": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
    "sat": [
     [
      "11:30",
-     "23:30"
+     "24:00"
     ]
    ],
    "sun": [
     [
      "11:30",
-     "23:30"
+     "23:00"
     ]
    ],
    "mon": [
     [
      "11:30",
-     "22:30"
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "24:00"
     ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "burgrfactory.ro/locations: Duminica-joi 11:30-23; Vineri-Sambata 11:30-24 (chain locations page) (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Haveli Pakistani/indian Restaurant",
@@ -6013,7 +6063,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=YUKI+japanese+home+dining&query_place_id=ChIJJ6no4QcCskARgnStL1IcqWU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Japanese in București restaurant.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/yuki-japanese-home-dining.webp",
@@ -6031,7 +6081,12 @@
      "22:00"
     ]
    ],
-   "thu": [],
+   "thu": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
    "sat": [
     [
      "12:00",
@@ -6044,12 +6099,16 @@
      "22:00"
     ]
    ],
-   "mon": []
+   "mon": [],
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "yukihomedining.ro: REGULAR OPENING HOURS Tuesday-Sunday 12:00-22:00; Monday: Closed (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Old Kitchen",
@@ -7428,7 +7487,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Infinitea&query_place_id=ChIJ3VWlWGP_sUAR2A8Ood_t9Dk",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cafe in București.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/infinitea.webp",
@@ -7447,7 +7506,12 @@
      "22:00"
     ]
    ],
-   "thu": [],
+   "thu": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
    "sat": [
     [
      "12:00",
@@ -7465,12 +7529,16 @@
      "10:00",
      "22:00"
     ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "infinitea.ro: Program: Luni-Joi 10.00-22.00; Vineri - Duminica 12.00-22.00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Animaletto Pizza Bar",
@@ -8650,7 +8718,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Dancing+Lobster+-+Restaurant+portughez+cu+pe%C8%99te+%C8%99i+fructe+de+mare&query_place_id=ChIJ0_00Yp74sUARQyTkq4SFTGg",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Seafood in București.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/dancing-lobster-restaurant-portughez-cu-pe-te-i-fructe-de-mare.webp",
@@ -8672,7 +8740,7 @@
    "thu": [
     [
      "12:30",
-     "21:00"
+     "23:00"
     ]
    ],
    "sat": [
@@ -8692,12 +8760,16 @@
      "12:30",
      "23:00"
     ]
+   ],
+   "fri": [
+    [
+     "12:30",
+     "23:00"
+    ]
    ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "dancinglobster.ro: Luni - Duminica 12:30 - 23:00 (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Smash Baby Burger - Floreasca",
@@ -8851,7 +8923,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bossman%27s+Burgr+Factory+Tineretului&query_place_id=ChIJ46frxZP_sUARgQijLmfPPNc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Burgers in București restaurant.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/bossman-s-burgr-factory-tineretului.webp",
@@ -8860,34 +8932,48 @@
    "tue": [
     [
      "11:30",
-     "22:30"
+     "23:00"
     ]
    ],
    "wed": [
     [
      "11:30",
-     "22:30"
+     "23:00"
     ]
    ],
-   "thu": [],
+   "thu": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
    "sat": [
     [
      "11:30",
-     "23:30"
+     "24:00"
     ]
    ],
    "sun": [
     [
      "11:30",
-     "23:30"
+     "23:00"
     ]
    ],
-   "mon": []
+   "mon": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:30",
+     "24:00"
+    ]
+   ]
   },
-  "unknown_days": {
-   "fri": "Closed, Holiday hours"
-  },
-  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
+  "hours_note": "burgrfactory.ro/locations: Duminica-joi 11:30-23; Vineri-Sambata 11:30-24 (chain locations page) (ordinary week from the venue own site; the site week replaces Google on every day the site states)",
+  "hours_source": "official"
  },
  {
   "name": "Excalibur",
