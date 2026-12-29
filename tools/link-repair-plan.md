@@ -114,3 +114,19 @@ Commit `bae938f00` is mislabelled: it says eight Chandigarh duplicates were merg
 only the index rebuild. The merge script failed before touching the city file because its input JSON
 was in the wrong box. The real merge is `3f5e86b7c`. One merge, two commits, and the log reads as if
 there were two - corrected here rather than by rewriting a pushed message.
+
+## Evidence order for a duplicate or a link question (2026-12-29)
+
+Link evidence beats coordinate evidence. When the retired row's own page names the
+same venue - a booking.com hotel page whose slug is the hotel, a district.in branch
+page, a ticket page for the venue - that page is the evidence, and a coordinate
+read is a second opinion the decision does not need. Coordinates are for when the
+link is ambiguous: two rows with no page of their own, a place_id that does not
+resolve, or two areas that could be one branch or two.
+
+Two different district branch pages are two branches. That is the named pattern
+for a same-name pair that must stay apart.
+
+Counts: photo_file rows and any-frame rows come from tools/count_photos.py, one
+formula over the whole set, every time. Reports name the formula so a move in the
+numbers is a move in the data.

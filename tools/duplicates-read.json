@@ -118,12 +118,12 @@
   [
    "jericoacoara",
    "BECO DO MAR JERI",
-   "the booking.com page is ronco-do-mar-jeri, a different name from Beco do Mar; not merged on a slug that disagrees"
+   "left unmerged by the owner's call: Beco do Mar and Ronco do Mar are different names in the same resort, and a booking slug that disagrees with the google name is where merging would invent a fact"
   ],
   [
    "indore",
    "The HighGarden Cafe",
-   "kept row is Ravindra Nagar, the other row's district page is old-palasia; the place_id 3d68f1d6937299b5 did not resolve to coordinates, so no distance could be read"
+   "left unmerged and unjudged: one row Ravindra Nagar with a place_id, the other Old Palasia; the place_id 3d68f1d6937299b5 returns no coordinates, so neither a distance nor a page read settles it. Needs a coordinate or a page read later."
   ]
  ],
  "tier3_near_name": {
@@ -172,5 +172,13 @@
     "199 m; two ids"
    ]
   ]
- }
+ },
+ "named_pattern": "Two different district branch pages are two branches. Same-name pairs that must stay apart: surat Spice Petals, GAG Coffee Co., The Bungalow Cafe; visakhapatnam Zeeshan, Varun's Eat; bhopal Naveen's Bapu Ki Kutia, Manohar Dairy; indore Bhopal Bake House And Cafe; delhi Cafe Delhi Heights.",
+ "filed_under_wrong_city": [
+  [
+   "delhi",
+   "Cafe Delhi Heights (Sector 104 Noida branch)",
+   "noted, not moved: moving rows between city files belongs to the area-chip pass"
+  ]
+ ]
 }
