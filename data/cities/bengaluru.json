@@ -165079,7 +165079,7 @@
   },
   "link": "https://www.district.in/dining/bangalore/district-6-pub-brewery-kitchen-malleshwaram-bangalore",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-29",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Malleshwaram, ₹2,500 for two.",
@@ -165109,7 +165109,12 @@
      "01:00"
     ]
    ],
-   "fri": null,
+   "fri": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
    "sat": [
     [
      "11:00",
@@ -165734,7 +165739,9 @@
    "printed": 0,
    "guessed": 23,
    "unknown": 43
-  }
+  },
+  "hours_source": "district",
+  "hours_note": "District dining page prints Friday 11:00-23:59 plus 00:00-01:00; merged to 11:00-01:00 like the other six days"
  },
  {
   "name": "Nando's- Flame Grilled PERi- PERi Chicken",
