@@ -1,0 +1,39 @@
+{
+ "generated": "2026-12-29",
+ "what": "The thin-edge move pass: rows sitting in a city file whose own place page names another city, while the row name does not carry that city. One job across every thin-edge file, not a per-city chore.",
+ "why_it_exists": "Four files finished tonight were mostly their neighbour metro: Mahbubnagar holds Hyderabad venues 60-100 km away, Hosur holds Bengaluru, Lonavala holds Pune and Mumbai, Vijayapura is Bijapur in northern Karnataka and holds Bengaluru. The resolver has finished 5 of the queue's larger files and every one produced misfiles, so the remaining 642 rows are likely to add more.",
+ "sizing": {
+  "source_files": {
+   "mahbubnagar": {
+    "misfiled": 18,
+    "target_row_present": 11
+   },
+   "hosur": {
+    "misfiled": 11,
+    "target_row_present": 8
+   },
+   "lonavala": {
+    "misfiled": 8,
+    "target_row_present": 6
+   },
+   "vijayapura": {
+    "misfiled": 13,
+    "target_row_present": 11
+   },
+   "bhiwandi": {
+    "misfiled": 3,
+    "target_row_present": 3
+   }
+  },
+  "misfiled_rows": 53,
+  "target_row_present_deletes": 39,
+  "moves": 14,
+  "note": "counts read from tools/misfiled-area-rows.json at this commit, not from the patches"
+ },
+ "do_not_run_tonight": "Main, 29 Dec: the pass touches two city files per row. It runs with tools/photo_refs_gate.py and tools/safe_commit.sh in front of it, in daylight.",
+ "method": {
+  "a_delete": "the target city file already carries that venue: remove the row from the source file, and check the target row before removing anything",
+  "a_move": "the target city has no such venue: move the row, keeping its link and its address city",
+  "check": "the resolver mis-assigned at least one target city before the box-and-nearest fix (The Game Palacio went to a city called phoenix because the address segment matched Phoenix Palladium), so verify the target city on every entry rather than trusting the recorded one"
+ }
+}
