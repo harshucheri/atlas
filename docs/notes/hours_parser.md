@@ -15,6 +15,13 @@ lunch service.
 and writes AM on the start whenever the two differ ("11 AM to 2:30 PM"). So a bare start takes the
 end's AM/PM, flipped 12 hours only when inheriting would put it after the end: "11 to 2 AM" is
 23:00, "11 to 2:30 PM" is 11:00.
+Why the rule is right and not a convenient guess: Google's own panel prints "12:30-9:30 PM" with
+no meridiem on the start. The page means 12:30 PM; a bare start inherits its end's meridiem
+because that is what the source means, not because it is a shortcut. Confirmed on the Batbox
+Indoor Cricket Nets panel on 2026-12-29, where the screenshot reads "Sunday 12:30-9:30 PM" while
+the stored row said 00:30 - stale data from before this rule, not a live parser defect. Keep the
+rule; do not "simplify" it back to a bare 12-hour read.
+
 Reason this matters: testing both readings and taking the first that does not run backwards
 quietly prefers the morning one. That put 103 of 176 Valencia rows and 51 of 186 Athens rows in
 the wrong half of the day. Found by reading one Edinburgh row ("1 to 10:30 PM") by hand.
