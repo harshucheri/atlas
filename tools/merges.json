@@ -106,6 +106,81 @@
     },
     "source_detail": "Gurgaon: things to do"
    }
+  },
+  {
+   "city": "gurgaon",
+   "retired_row_index": 111,
+   "retired_place_id": null,
+   "kept_row_index": 2,
+   "kept_name": "The Hidden Hour Gurugram (M3M 65th Avenue)",
+   "kept_place_id": "32bf23708afe52af",
+   "why": "duplicate venue: same Hidden Hour branch at M3M, retired row is the District-sourced copy; both weeks identical, so one week stands",
+   "retired_row": {
+    "name": "The Hidden Hour | M3M Gurugram",
+    "country": "India",
+    "area": "",
+    "kind": "activity",
+    "category": "Gaming",
+    "rating": 4.9,
+    "review_count": 2662,
+    "veg": "",
+    "price_note": "₹500 per person",
+    "hours": "",
+    "link": "https://www.district.in/events/the-hidden-hour-m3m-gurugram-jun3-2025-buy-tickets",
+    "source": "district",
+    "last_checked": "2026-12-26",
+    "description": "Arcade and gaming zone in Sector 65",
+    "veg_flag": "",
+    "veg_level": "",
+    "state": "Haryana",
+    "city": "Gurgaon",
+    "hours_week": {
+     "sun": [
+      [
+       "10:30",
+       "21:30"
+      ]
+     ],
+     "mon": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "tue": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "wed": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "thu": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "fri": [
+      [
+       "11:30",
+       "21:30"
+      ]
+     ],
+     "sat": [
+      [
+       "10:30",
+       "21:30"
+      ]
+     ]
+    },
+    "area_clean": ""
+   }
   }
- ]
+ ],
+ "note": "A chain with branches in several malls is where this defect clusters: sweep a city for chains by name prefix rather than by coordinates, because two branches of one chain are kilometres apart and two tenants of one mall are metres apart."
 }
