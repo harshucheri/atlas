@@ -1,7 +1,7 @@
 {
  "what": "Rows whose regular week is held for the 2 January supplement, by city. A held row is written as no-table with a note naming the holiday override, not guessed and not dropped.",
  "counted_from": "the hours lane's HOURS-OWED file, as reported on 2026-12-29; the city files' notes flag only some of these rows, so this file is the count of record",
- "total": 295,
+ "total": 413,
  "cities": {
   "lecce": 19,
   "nantes": 62,
@@ -20,9 +20,10 @@
   "sao-paulo": 8,
   "tainan": 2,
   "mexico-city": 5,
-  "hanoi": 1
+  "hanoi": 1,
+  "frankfurt": 118
  },
- "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities. Mexico City 5 added 2026-12-29 with the 26-row patch; four are the Friday 1 January override, the fifth is the 24-hour artefact. Hanoi 1 added 2026-12-29 (The Hanoi Cafe, Friday holiday override).",
+ "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities. Mexico City 5 added 2026-12-29 with the 26-row patch; four are the Friday 1 January override, the fifth is the 24-hour artefact. Hanoi 1 added 2026-12-29 (The Hanoi Cafe, Friday holiday override). Frankfurt 118 added 2026-12-30 with the 99-row patch: 77 carry at least one New Year holiday override and 41 publish no hours table at all. The split is kept per city in 'split' where the lane reported it, because a January top-up needs to know which rows have a page to re-read and which do not.",
  "held_rows": {
   "mexico-city": [
    "Street Food Bike Tour (food-hood-mexico-city-small-groups)",
@@ -34,5 +35,13 @@
   "hanoi": [
    "The Hanoi Cafe"
   ]
+ },
+ "split": {
+  "frankfurt": {
+   "holiday_override": 77,
+   "no_hours_table": 41,
+   "written": 99,
+   "measured": "2026-12-30"
+  }
  }
 }

@@ -1,7 +1,10 @@
 import json,os,sys,zipfile,re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
-TODAY='2026-12-29'
+# The date a write records is the date it was made. This was hardcoded to
+# 2026-12-29, which stamped every later batch with a day that had already passed.
+from datetime import datetime, timezone, timedelta
+TODAY = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
 def detect(raw,d):
     # returns dump(doc) -> text reproducing raw
     # 29 Dec: Riyadh is a single compact line and this function did not know that
@@ -34,6 +37,7 @@ def body_of(doc):
 def norm(hw): return {k:[list(x) for x in v] for k,v in (hw or {}).items()}
 KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','unknown_days','why','source','source_url','source_quote','kind'}
 city=sys.argv[1]; zp=sys.argv[2]
+DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
 assert any(c.endswith(f'{city}.json') for c in d.get('cities',[])),(city,d.get('cities'))
 p=f'data/cities/{city}.json'
@@ -48,14 +52,16 @@ for pr in d['rows']:
     unknown=[k for k in pr if k not in KNOWN_KEYS]
     if unknown:
         raise SystemExit('%s: patch carries keys this applier does not consume: %s - refusing rather than dropping them'
-                         % (pr.get('name'), ', '.join(sorted(unknown))))
+                         % (pr.get('name') or pr.get('link'), ', '.join(sorted(unknown))))
 
     r=by.get(pr['link'])
     if r is None:
         cand=[x for x in rows if x.get('name')==pr['name']]
         if cand: r=cand[0]
-        else: missing.append(pr['name']); continue
-    if r.get('name')!=pr['name']:
+        else: missing.append(pr.get('name') or pr['link']); continue
+    # A patch that keys on the link need not repeat the name. When it does carry
+    # one, the row takes it; when it does not, the row keeps the name it has.
+    if pr.get('name') and r.get('name')!=pr['name']:
         renamed.append(pr['name']); r['name']=pr['name']
     old=norm(r.get('hours_week')); new=norm(pr['hours_week'])
     changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
@@ -84,5 +90,12 @@ for pr in d['rows']:
     if any(v==[] for v in new.values()): closures+=1
     r['last_checked']=TODAY
     applied+=1
+summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} "
+           f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
+print(summary)
+if applied == 0:
+    raise SystemExit('nothing changed - refusing to write, and refusing to call it a batch')
+if DRY:
+    print('dry run; nothing written')
+    raise SystemExit(0)
 cityfile.write(p,doc,dump,expected=len(d['rows']),changed=applied)
-print(f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")

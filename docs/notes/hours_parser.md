@@ -98,3 +98,28 @@ independent. That is the evidence the parser here can be trusted at scale, and i
 is the benchmark the hours programme is measured against. `raw` is the per-day cell
 text exactly as captured, never tidied; compare a parser's output against `week`,
 and use `unknown_days` and `hours_note` to see what was refused and why.
+
+## A holiday override is not the regular week
+
+Between about 24 December and 2 January, a large share of these pages print a
+holiday override in place of the regular week: a cell that says "1 January,
+closed" or "New Year's Eve, 18:00-01:00" where a weekday schedule belongs. A
+parser that reads the cells and writes them puts one day's schedule into every
+weekday column, which is worse than writing nothing, because it looks like a
+week.
+
+The rule: a cell marked as a holiday override is not the regular week. The row is
+deferred, not written and not guessed, and the count of deferred rows goes on the
+city's record so the January top-up has somewhere to start.
+
+Measured on Frankfurt, 30 December 2026: of 217 rows, 99 carried a clean week and
+were written; 77 carried at least one New Year holiday override and were deferred;
+41 published no hours table at all (the same class as Granada's 37 and Vilnius's
+37). That is 44 per cent of a city lost to the override rule in one night, which
+is the number that makes the rule worth having: without it, 77 rows would have
+carried a 1 January schedule in a Tuesday column.
+
+The deferral lives in `tools/hours-owed-jan2.json`, which carries the per-city
+count and, where it is known, the split between holiday-override rows and rows
+with no table. Run the supplement on 2 January, not before: until then the
+override is still on the page.
