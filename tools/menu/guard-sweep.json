@@ -1,0 +1,138 @@
+{
+ "generated": "2026-12-29",
+ "what": "tools/ocr_guard.py run over every page image of every deck already read. A page is refused when its rows fall below one per 400 characters of its own OCR text; a deck is judged on the sum, because a cover page with no dish on it is not evidence about the deck. No deck failed.",
+ "pages_read": 80,
+ "pages_total": 80,
+ "threshold_chars_per_row": 400,
+ "decks": [
+  {
+   "city": "delhi",
+   "venue": "Cafe De Flora",
+   "pages": 18,
+   "rows": 53,
+   "ocr_chars": 10902,
+   "chars_per_row": 205.7,
+   "verdict": "pass",
+   "refused_pages": [
+    {
+     "page": 27,
+     "rows": 2,
+     "chars": 943
+    },
+    {
+     "page": 35,
+     "rows": 2,
+     "chars": 904
+    },
+    {
+     "page": 38,
+     "rows": 2,
+     "chars": 1084
+    },
+    {
+     "page": 39,
+     "rows": 2,
+     "chars": 1196
+    }
+   ]
+  },
+  {
+   "city": "delhi",
+   "venue": "Cafe Saka",
+   "pages": 9,
+   "rows": 152,
+   "ocr_chars": 8187,
+   "chars_per_row": 53.9,
+   "verdict": "pass",
+   "refused_pages": []
+  },
+  {
+   "city": "delhi",
+   "venue": "Flow Brew & Dine",
+   "pages": 10,
+   "rows": 77,
+   "ocr_chars": 16117,
+   "chars_per_row": 209.3,
+   "verdict": "pass",
+   "refused_pages": [
+    {
+     "page": 12,
+     "rows": 1,
+     "chars": 1853
+    },
+    {
+     "page": 14,
+     "rows": 1,
+     "chars": 1124
+    },
+    {
+     "page": 16,
+     "rows": 1,
+     "chars": 1192
+    },
+    {
+     "page": 20,
+     "rows": 2,
+     "chars": 3205
+    },
+    {
+     "page": 21,
+     "rows": 4,
+     "chars": 3156
+    }
+   ]
+  },
+  {
+   "city": "delhi",
+   "venue": "Mahabelly",
+   "pages": 8,
+   "rows": 96,
+   "ocr_chars": 8334,
+   "chars_per_row": 86.8,
+   "verdict": "pass",
+   "refused_pages": [
+    {
+     "page": 3,
+     "rows": 0,
+     "chars": 1079
+    }
+   ]
+  },
+  {
+   "city": "delhi",
+   "venue": "Rooh",
+   "pages": 14,
+   "rows": 39,
+   "ocr_chars": 10048,
+   "chars_per_row": 257.6,
+   "verdict": "pass",
+   "refused_pages": [
+    {
+     "page": 59,
+     "rows": 0,
+     "chars": 1470
+    }
+   ]
+  },
+  {
+   "city": "delhi",
+   "venue": "Wafflesome - Gourmet Waffles & Coffee",
+   "pages": 3,
+   "rows": 8,
+   "ocr_chars": 1487,
+   "chars_per_row": 185.9,
+   "verdict": "pass",
+   "refused_pages": []
+  },
+  {
+   "city": "gurgaon",
+   "venue": "Coffee Island",
+   "pages": 18,
+   "rows": 97,
+   "ocr_chars": 11559,
+   "chars_per_row": 119.2,
+   "verdict": "pass",
+   "refused_pages": []
+  }
+ ]
+}
