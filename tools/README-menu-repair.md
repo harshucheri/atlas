@@ -204,6 +204,51 @@ mangled row for thirteen dishes. Those venues are reported, not half-written.
   Noida venue - cheesecakes, waffles, a tiramisu - printed non-veg, which reads
   as the venue's own mark being wrong rather than the rule's; the tenth is a
   mushroom pasta a venue prints non-veg as a house rule.
+- **Dish-name overlap is not a signature of a shared import.** Measured over
+  Delhi's 87 candidate venues on 29 Dec 2026: 708 pairs share three or more exact
+  dish names, and 20 venues form one cluster at fifteen shared names or more. None
+  of it indicates a shared import. Lord Of The Drinks and PCO share 32 rows and 28
+  of them are one or two words - aperol, bacardi black, belvedere, bombay sapphire,
+  breezer, budweiser, campari, corona, diet coke, ginger ale, glenfiddich, grey
+  goose, classic liit. A bar's stock list is near-interchangeable across venues, so
+  overlap at that level measures the vocabulary of Delhi bars, not ownership. The
+  same test run on breakfast dishes found no cluster at all: shakshuka in one
+  venue, overnight oats and full English in one, muesli in two, Turkish eggs in
+  three, against sourdough in 13, pancake in 13 and omelette in 12. Taking either
+  result as a signature would have condemned twenty venues on the strength of a
+  spirits list and the damage would have looked like diligence.
+- **For a venue whose menu is mostly commodity items the rows cannot say whose
+  menu it is.** A bar, a coffee chain, a dessert parlour: the rows are the same
+  rows whoever printed them. Identity has to come from the deck - the venue's own
+  name or logo on the page - recorded as `deck_owner` before any comparison. This
+  is how Cafe Saka (182 tandoori rows under a continental deck), Wafflesome (a
+  tea-house list under a waffle shop) and Cafe Amudham (a European brunch list
+  under a South Indian card) were each caught.
+- **Is this deck this venue's? Answer it before any dish is compared.** The test
+  is the first two pages, not the first: Cafe Delhi Heights prints "cafe Delhi
+  Heights" across the top of page two, and page one is an unbranded Red Bull and
+  Pepsi energy-and-RTD page with no venue name on it at all, so a page-one test
+  would have failed a venue that passes. A page that prints only dishes and no
+  name is not a failure either - YouMee's deck carries no venue name on its food
+  pages and is its own menu. What settles identity is the venue's own name or a
+  recognisable logo anywhere in the first two pages, recorded per venue as
+  `deck_owner` before anything is compared. Where no name or logo is printed at
+  all, identity comes from the district page the deck came from and is recorded
+  as such rather than asserted.
+
+Two worked examples of the derivation rule deciding rather than a list firing.
+Coffee Island's "Islander Masala Omelette" and its two egg-toast rows come out
+egg - not veg and not non-veg - which is the third value doing its job for a
+reader who eats eggs. Wafflesome's "Cheese Cake Slice" comes out veg on the weak
+word alone, with no meat word anywhere in the name.
+
+A low derivation count is not an incomplete one. Cafe Saka keeps 106 of its 156
+rows empty after the derivation because they are coffee, frappe, iced tea and
+juice rows, where neither list applies and marking anything would be inventing;
+Cafe De Flora derives one row of its 145, garlic bread with cheese, and leaves
+the other 62 empty for the same reason. Reading 106 empty rows as a job half done
+is how a reader ends up inventing marks for drinks.
+
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
