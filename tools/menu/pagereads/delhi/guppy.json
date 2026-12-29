@@ -8,5 +8,9 @@
   "/tmp/menu/probe/guppy_bottle.jpeg"
  ],
  "dishes_matched": 195,
- "shipped_against": "origin 63043acf0 (Nanking) or earlier"
+ "shipped_against": "origin 63043acf0 (Nanking) or earlier",
+ "rows_in_menu": 195,
+ "rows_covered": 195,
+ "coverage": 1.0,
+ "coverage_basis": "a dish counts as covered only when its name and its price were matched against a page image (Main, 29 Dec)"
 }

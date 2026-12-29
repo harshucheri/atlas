@@ -7,5 +7,9 @@
   "/tmp/menu/probe/tmt_1.jpeg"
  ],
  "dishes_matched": 120,
- "shipped_against": "origin 63043acf0 (Nanking) or earlier"
+ "shipped_against": "origin 63043acf0 (Nanking) or earlier",
+ "rows_in_menu": 120,
+ "rows_covered": 120,
+ "coverage": 1.0,
+ "coverage_basis": "a dish counts as covered only when its name and its price were matched against a page image (Main, 29 Dec)"
 }

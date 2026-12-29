@@ -2,10 +2,17 @@
 """Write menu_verified onto a venue row from its page-read record.
 
 One source for the count: the page read under tools/menu/pagereads/<city>/.
-The app prints "Dishes checked against the menu pages: N of M" from the row and
+The app prints "Dishes checked against the menu pages: N of M. The rest are
+listed as the menu was stored and have not been read yet." from the row, and
 prints nothing when the read covers the whole menu, so a fully read menu stays
-clean. Main's ruling, 29 Dec: derive it here at merge time rather than have the
-lane write the same numbers in a second place, where the two would drift.
+clean. Main's ruling, 29 Dec: derive the count here at merge time rather than
+let the lane write the same numbers in a second place, where the two drift.
+
+Full coverage gets no field at all, legacy records included - a legacy read
+carries rows_covered equal to rows_in_menu because the page was read row for
+row, and what it lacks is the layout field, not the reading. A record with no
+menu rows yet (0 of 0) gets nothing either: there is no menu for a count to
+describe. The basis stays in the record, so an audit can see how it was read.
 
 Usage: python3 tools/menu/coverage.py <city> [<city> ...]
 """
@@ -14,10 +21,6 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 CITIES = os.path.join(ROOT, 'data', 'cities')
-
-
-def slug(name):
-    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
 
 
 def main(argv):
@@ -37,25 +40,35 @@ def main(argv):
                 continue
             rec = json.load(open(os.path.join(reads, fn), encoding='utf-8'))
             venue = rec.get('venue')
-            covered = rec.get('dishes_matched')
-            total_rows = rec.get('live_rows')
+            covered = rec.get('rows_covered')
+            in_menu = rec.get('rows_in_menu')
+            if not isinstance(covered, int) or not isinstance(in_menu, int):
+                print('  skip %s: the record carries no coverage numbers' % fn)
+                continue
             hit = [r for r in rows if r.get('name') == venue]
             if len(hit) != 1:
                 print('  skip %s: %d rows match that name' % (fn, len(hit)))
                 continue
-            if not isinstance(covered, int) or not isinstance(total_rows, int):
-                print('  skip %s: the record carries no coverage numbers (legacy read)' % fn)
-                continue
             r = hit[0]
-            r['menu_verified'] = {'covered': covered, 'total': total_rows}
+            if in_menu == 0:
+                r.pop('menu_verified', None)
+                print('  %-24s no live menu rows, nothing to state' % venue)
+                continue
+            if covered >= in_menu:
+                if 'menu_verified' in r:
+                    r.pop('menu_verified')
+                    changed += 1
+                print('  %-24s %3d of %3d, full - prints nothing' % (venue, covered, in_menu))
+                continue
+            r['menu_verified'] = {'covered': covered, 'total': in_menu}
             changed += 1
-            print('  %-28s %3d of %3d' % (venue[:28], covered, total_rows))
+            print('  %-24s %3d of %3d, prints the fraction' % (venue, covered, in_menu))
         if changed:
             open(path, 'w', encoding='utf-8').write(
                 json.dumps(doc, ensure_ascii=False, indent=1) + ('\n' if nl else ''))
-        print(city, 'rows annotated', changed)
+        print(city, 'rows written', changed)
         total += changed
-    print('total', total)
+    print('total rows written', total)
 
 
 if __name__ == '__main__':
