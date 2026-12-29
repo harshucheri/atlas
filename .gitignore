@@ -5,3 +5,13 @@
 data/photos/**
 !data/photos/.keep
 __pycache__/
+
+# Frames live in harshucheri/atlas-photos only. The app reads them through
+# PHOTO_BASE; photoLocal() would look under data/photos/, never under photos/ at
+# the repo root, so a copy here is unreachable dead weight that also doubles the
+# Pages artifact. The seven city folders added on 29 Dec were removed for that
+# reason (commit history keeps them; no rewrite).
+#
+# Consequence worth knowing: this repo can never be smaller than now minus what
+# is removed from the tree, because the pack keeps every past blob. Headroom has
+# to come from not adding, not from cleaning.
