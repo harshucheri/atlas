@@ -4912,7 +4912,12 @@ function menuBlock(row) {
           if (md === 'non' && dv !== 'non') continue;
           if (md === 'unknown' && dv) continue;
         }
-        const key = dishKey(m);
+        /* Two rows with the same name in one section are two dishes at two
+           prices, and folding them drops one from the reader's view. Only a
+           line repeated with the same name AND the same price is one line. His
+           ruling, 29 Dec: a genuine duplicate row is a data problem, fixed in
+           the file, never papered over here. */
+        const key = dishKey(m) + '|' + String(m.price == null ? '' : m.price);
         if (seen.has(key)) continue;
         seen.add(key);
         dishes.push(m);

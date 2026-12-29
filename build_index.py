@@ -142,6 +142,23 @@ def framed_row(r):
     return False
 
 
+def bump_page_stamp():
+    """The build stamp in the page names the state of the site. A data-only
+    change used to leave it where it was, so nobody reading the page could tell
+    which data it was serving. Every build bumps it now."""
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'index.html')
+    try:
+        s = open(p, encoding='utf-8').read()
+    except OSError:
+        return
+    m = re.search(r'id="build">v(\d+)<', s)
+    if not m:
+        return
+    nxt = 'v%d' % (int(m.group(1)) + 1)
+    open(p, 'w', encoding='utf-8').write(s[:m.start()] + 'id="build">' + nxt + '<' + s[m.end():])
+    print('stamp', nxt)
+
+
 def main():
     index_path = os.path.join(CITY_DIR, 'index.json')
     index = json.load(open(index_path))
@@ -318,6 +335,7 @@ def main():
     with open(index_path, 'w') as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     slug_guard(entries)
+    bump_page_stamp()
     print('built', manifest, 'generated', index['generated'])
 
 if __name__ == '__main__':
