@@ -866,9 +866,11 @@ body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom));
 .vegmark.egg { color: #b07a1e; }
 .vegmark.non { color: #9a3b2c; }
 /* A mark we read rather than one the menu printed: same colour, hollow and
-   dashed, no inner dot. Shape survives at 9px where 55% opacity read as a
-   faded printed mark, which is the one thing it must not look like. */
-.vegmark.inferred { border-style: dashed; }
+   dotted, no inner dot. Dotted rather than dashed because at 9px a dashed
+   border loses its dashes to the corners and reads as a broken glyph box -
+   Main saw exactly that on the live page, 29 Dec. A dotted 1px ring survives
+   the size and still cannot be mistaken for a printed mark. */
+.vegmark.inferred { border-style: dotted; }
 .vegmark.inferred::after { content: none; }
 .menudish { font-family: var(--serif); font-size: 17px; }
 .menudots { border-bottom: 1px dotted var(--line); transform: translateY(-3px); }

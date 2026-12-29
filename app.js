@@ -5067,7 +5067,7 @@ function menuBlock(row) {
       /* The lighter marks are our reading, and the line says so once, above the
          dishes, rather than every dot pretending to be a printed square. */
       if (raw.some(m => ['inferred', 'guessed'].includes(String((m && m.veg_source) || '').toLowerCase()))) {
-        box.append(h('p', { class: 'menu-sub' }, 'The dashed marks are our reading of the dish name or the block heading, not a printed mark.'));
+        box.append(h('p', { class: 'menu-sub' }, 'The dotted marks are our reading of the dish name or the block heading, not a printed mark.'));
       }
     if (cur !== priceCur && anyPrice) {
       box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));
