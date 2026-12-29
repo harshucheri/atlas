@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 12,
+ "count": 16,
  "pairs": [
   {
    "city": "hyderabad",
@@ -236,6 +236,92 @@
     }
    ],
    "how": "one row carries a Maps search link and one a place link for the same park (flagged by the photo lane, Ghaziabad batch)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "ghaziabad",
+   "rows": [
+    {
+     "row": 125,
+     "name": "ISKCON Temple, Ghaziabad",
+     "link": "https://www.google.com/maps/search/?api=1&query=ISKCON+Temple%2C+Ghaziabad&query_place_id=ChIJb-hyppnxDDkRIO4DMkSotpM",
+     "kind": "sight"
+    },
+    {
+     "row": 160,
+     "name": "ISKCON Temple, Ghaziabad",
+     "link": "https://www.google.com/maps/place/ISKCON+Temple,+Ghaziabad/data=!4m7!3m6!1s0x390cf199a672e86f:0x93b6a8443203ee20!8m2!3d28.6823722!4d77.4508191!16s%2Fg%2F1ptynny2v!19sChIJb-hyppnxDDkRIO4DMkSotpM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+     "kind": "sight"
+    }
+   ],
+   "how": "ISKCON Temple, Ghaziabad appears twice: row 125 carries a Maps search link, row 160 a place link for the same temple (flagged by the photo lane, Ghaziabad batch)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "ghaziabad",
+   "rows": [
+    {
+     "row": 107,
+     "name": "City Forest Park-Ghaziabad",
+     "link": "https://www.google.com/maps/search/?api=1&query=City+Forest+Park-Ghaziabad&query_place_id=ChIJAcC6MY7wDDkRO9vzVykIkW8",
+     "kind": "sight"
+    },
+    {
+     "row": 161,
+     "name": "City Forest Park-Ghaziabad",
+     "link": "https://www.google.com/maps/place/City+Forest+Park-Ghaziabad/data=!4m7!3m6!1s0x390cf08e31bac001:0x6f91082957f3db3b!8m2!3d28.6960245!4d77.3960095!16s%2Fg%2F11bycf79dp!19sChIJAcC6MY7wDDkRO9vzVykIkW8?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+     "kind": "sight"
+    }
+   ],
+   "how": "City Forest Park-Ghaziabad appears twice: row 107 carries a Maps search link, row 161 a place link for the same park (flagged by the photo lane, Ghaziabad batch)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "ghaziabad",
+   "rows": [
+    {
+     "row": 86,
+     "name": "Ambedkar Park",
+     "link": "https://www.google.com/maps/search/?api=1&query=Ambedkar+Park&query_place_id=ChIJvz3fj87-DDkR2KwXnRAQ5yM",
+     "kind": "sight"
+    },
+    {
+     "row": 118,
+     "name": "Ambedkar Park",
+     "link": "https://www.google.com/maps/search/?api=1&query=Ambedkar+Park&query_place_id=ChIJAQAAsLXxDDkRDEJV2ueJsl8",
+     "kind": "sight"
+    },
+    {
+     "row": 198,
+     "name": "Ambedkar Park",
+     "link": "https://www.google.com/maps/search/?api=1&query=Ambedkar+Park&query_place_id=ChIJ1Y3Bl9n6DDkRqXWuB8FPQYg",
+     "kind": "sight"
+    }
+   ],
+   "how": "Ambedkar Park appears three times, all with search links and different place ids, so probably distinct venues sharing a name rather than one venue filed thrice (flagged by the photo lane, Ghaziabad batch)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "ghaziabad",
+   "rows": [
+    {
+     "row": 132,
+     "name": "Ramlila Maidan",
+     "link": "https://www.google.com/maps/search/?api=1&query=Ramlila+Maidan&query_place_id=ChIJ_wVs0KLxDDkRivOSPSndQXk",
+     "kind": "sight"
+    },
+    {
+     "row": 196,
+     "name": "Ramlila Maidan",
+     "link": "https://www.google.com/maps/search/?api=1&query=Ramlila+Maidan&query_place_id=ChIJfQeS1tb6DDkR7Rz77w-M0Ms",
+     "kind": "sight"
+    }
+   ],
+   "how": "Ramlila Maidan appears twice with different place ids, so probably two venues sharing a name (flagged by the photo lane, Ghaziabad batch)",
    "established_on": "2026-12-29",
    "status": "recorded, not merged - needs a decision"
   }
