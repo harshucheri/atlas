@@ -1,0 +1,29 @@
+--- rep.md	2026-12-29 21:33:44.846537771 +0530
++++ rep2.md	2026-12-29 21:33:49.499214201 +0530
+@@ -179,6 +179,26 @@
+   non-veg as right. The errors that matter are 16 rows where a dish printed
+   non-veg carries only a veg word - mostly pasta and omelettes a venue prints
+   non-veg as a house rule - and 8 the other way.
++- **Dish-name overlap is not a signature of a shared import.** Measured over
++  Delhi's 87 candidate venues on 29 Dec 2026: 708 pairs share three or more exact
++  dish names, and 20 venues form one cluster at fifteen shared names or more. None
++  of it indicates a shared import. Lord Of The Drinks and PCO share 32 rows and 28
++  of them are one or two words - aperol, bacardi black, belvedere, bombay sapphire,
++  breezer, budweiser, campari, corona, diet coke, ginger ale, glenfiddich, grey
++  goose, classic liit. A bar's stock list is near-interchangeable across venues, so
++  overlap at that level measures the vocabulary of Delhi bars, not ownership. The
++  same test run on breakfast dishes found no cluster at all: shakshuka in one
++  venue, overnight oats and full English in one, muesli in two, Turkish eggs in
++  three, against sourdough in 13, pancake in 13 and omelette in 12. Taking either
++  result as a signature would have condemned twenty venues on the strength of a
++  spirits list and the damage would have looked like diligence.
++- **For a venue whose menu is mostly commodity items the rows cannot say whose
++  menu it is.** A bar, a coffee chain, a dessert parlour: the rows are the same
++  rows whoever printed them. Identity has to come from the deck - the venue's own
++  name or logo on the page - recorded as `deck_owner` before any comparison. This
++  is how Cafe Saka (182 tandoori rows under a continental deck), Wafflesome (a
++  tea-house list under a waffle shop) and Cafe Amudham (a European brunch list
++  under a South Indian card) were each caught.
+ - One page load per venue is expected. Correct beats fast.
+ 
+ ## Counting

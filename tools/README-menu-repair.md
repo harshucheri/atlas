@@ -124,7 +124,14 @@ Tomato Soup"`). Two consequences, both fixed:
 
 The rule stays: a green block is veg, a red block is non-veg, two icons mean the
 dish is offered both ways and stays unknown, and no clear colour block stays
-unknown. A dish is never marked veg from its name or from the venue.
+unknown. Where an icon is printed, the icon decides and a derived reading never
+overwrites it. Where the venue prints no icon at all, the derivation rule under
+"Rules that are not negotiable" applies, records `veg_source: guessed`, and the
+app draws that mark as our reading rather than as the kitchen's claim. This
+paragraph used to say a dish is never marked veg from its name; that was
+superseded on 29 December when the derivation rule was measured, and leaving
+both sentences in the same document is how one lane ships empty marks while the
+lane next door ships derived ones.
 
 ## What it still cannot read
 
