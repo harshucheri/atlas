@@ -30,3 +30,13 @@ Where two businesses share the name and neither is clearly the row's place, the 
 ## Open
 
 - Two Delhi rows have no link at all: Fig at Malcha, Shack Coffee Co. Not part of the 67.
+
+## Wrong city, and what the coordinate test can see (2026-12-29)
+
+A row whose place sits in another city is worse than a missing label: the reader is sent to the wrong city. Four rows were moved to gurgaon.json after checking the target file held no copy of the venue: V Club and Bharat Tennis Academy | Palam Vihar from delhi.json, Green park and Sector 15 II Park from faridabad.json. delhi 522 to 520, faridabad 175 to 173, gurgaon 197 to 201, total rows unchanged.
+
+Every border case was left alone. Jasola, Jasola Vihar, Kalindi Kunj and the Funky Island rows are south-east Delhi places within 5-7 km of Noida's centroid because the two cities meet there; a coordinate test cannot tell them from a misfile. The Dada Mota Mandir is ambiguous and stays.
+
+**The test only reaches part of the data.** Coordinates on rows, by city: delhi 399 of 522, gurgaon 26 of 197, noida 0 of 151, greater-noida 5 of 127, ghaziabad 3 of 224, faridabad 8 of 175, dubai 357 of 490. So any wrong-city count from coordinates is a floor, not a count.
+
+**Separate item for the area-chips work, not started:** geocode the rows that carry no coordinates. The map view is thin wherever those rows are, and the wrong-city test cannot see them at all.

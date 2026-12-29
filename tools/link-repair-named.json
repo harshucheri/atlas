@@ -28,7 +28,41 @@
    "area_on_row": "(blank)",
    "place_at": "28.4063985,77.0381085",
    "actual_city": "gurgaon",
-   "reason": "the place is V Club at Sector 48, Gurgaon, roughly 30 km from Delhi's centre and inside Gurgaon. A Delhi row shows a Gurgaon venue on the Delhi tab - a misfile, not a missing area label. Not moved: moving rows changes counts, indexes and may duplicate a venue already in gurgaon.json.",
+   "status": "moved to gurgaon.json on 2026-12-29 after checking gurgaon.json held no copy of the venue",
+   "reason": "the place is V Club at Sector 48, Gurgaon. The row itself carries no coordinates and no area, so the evidence is the place page opened on 2026-12-29, not the file.",
+   "checked": "2026-12-29"
+  },
+  {
+   "city_file": "delhi",
+   "name": "Bharat Tennis Academy | Palam Vihar",
+   "row": 5,
+   "area_on_row": "Bijwasan",
+   "place_at": "28.5246158,77.0493634",
+   "actual_city": "gurgaon",
+   "status": "moved to gurgaon.json on 2026-12-29 after checking gurgaon.json held no copy of the venue",
+   "reason": "Palam Vihar is a Gurgaon locality; the place sits 5.5 km from Gurgaon's centre and 22.7 km from Delhi's. The row's area label still says Bijwasan, a Delhi locality - left as it is, since the move is the change that was asked for.",
+   "checked": "2026-12-29"
+  },
+  {
+   "city_file": "faridabad",
+   "name": "Green park",
+   "row": 118,
+   "area_on_row": "(blank)",
+   "place_at": "28.46017,77.044271",
+   "actual_city": "gurgaon",
+   "status": "moved to gurgaon.json on 2026-12-29 after checking gurgaon.json held no copy of the venue",
+   "reason": "1.7 km from Gurgaon's centre, 26.9 km from Faridabad's.",
+   "checked": "2026-12-29"
+  },
+  {
+   "city_file": "faridabad",
+   "name": "Sector 15 II Park",
+   "row": 120,
+   "area_on_row": "(blank)",
+   "place_at": "28.4585839,77.041657",
+   "actual_city": "gurgaon",
+   "status": "moved to gurgaon.json on 2026-12-29 after checking gurgaon.json held no copy of the venue",
+   "reason": "Sector 15 is a Gurgaon sector; 1.9 km from Gurgaon's centre, 27.1 km from Faridabad's.",
    "checked": "2026-12-29"
   }
  ]
