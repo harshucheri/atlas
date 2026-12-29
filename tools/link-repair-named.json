@@ -37,6 +37,24 @@
    "date": "2026-12-29",
    "link": "https://www.google.com/maps/search/?api=1&query=SkyJumper+Kids+%7C+Metro+World+Mall+-+Gurugram",
    "reason": "no match: a mall kiosk name; the search returned the SkyJumper group rather than this counter"
+  },
+  {
+   "city": "noida",
+   "name": "Worlds of Wonder",
+   "why": "refused: the only matching page is \"worlds of wonder ticket counter\", a different place from the park",
+   "date": "2026-12-29"
+  },
+  {
+   "city": "noida",
+   "name": "Masti Zone - Paras One 33 | Noida",
+   "why": "refused: the search resolves to a generic \"Masti Zone\" page with no Paras One 33 qualifier, so the branch is unproven",
+   "date": "2026-12-29"
+  },
+  {
+   "city": "noida",
+   "name": "Olympia Swim | Omega 1",
+   "why": "held: the page title \"Olympia swimming academy\" matches on the first word only (overlap 0.5, below the 0.6 line) although the rating and review count agree (4.7, 372)",
+   "date": "2026-12-29"
   }
  ],
  "area_corrections": [
