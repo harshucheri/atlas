@@ -1,0 +1,77 @@
+<!-- Template, not a live workflow. GitHub refuses a push that creates
+     .github/workflows/ unless the token carries the workflow scope, and
+     the credential this repo is pushed with does not. To activate: copy
+     this file to .github/workflows/pages.yml with a token that has the
+     scope, then set the repository variable PAGES_VIA_ACTIONS to true and
+     switch Settings, Pages, Source to GitHub Actions. Until both happen
+     the branch builder keeps publishing and this file does nothing. -->
+
+# Publish the atlas through a build that can refuse.
+#
+# GitHub's built-in "deploy from a branch" builder copies whatever was pushed,
+# so a city file or a parser change reaches the site whether or not the checks
+# passed. This workflow builds instead: the hours regression set and the search
+# smoke test run first, and the deploy job only exists if they pass.
+#
+# A failed build does not replace a live deployment, so a red run leaves the
+# previous site up. That is the property this workflow exists to keep.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # The parser decides what a page says a venue's week is. If the fixed
+      # regression set disagrees, nothing below runs and nothing deploys.
+      - name: hours regression set
+        run: python3 tests/hours_regression_check.py
+
+      # build_index.py runs the same gate again and stops before writing if it
+      # fails, so the index can never be built from a parser that regressed.
+      - name: build the index
+        run: python3 build_index.py
+
+      - name: search smoke test
+        run: python3 tools/search_smoke.py
+
+      # Uploading and deploying only happen once the repository variable
+      # PAGES_VIA_ACTIONS is set to true, which is the same moment the Pages
+      # source is switched to GitHub Actions. Until then this workflow runs the
+      # checks on every push and publishes nothing, so the branch builder keeps
+      # serving the site and a red run cannot leave it blank.
+      - uses: actions/configure-pages@v5
+        if: vars.PAGES_VIA_ACTIONS == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: vars.PAGES_VIA_ACTIONS == 'true'
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    if: vars.PAGES_VIA_ACTIONS == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
