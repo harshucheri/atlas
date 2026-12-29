@@ -43,3 +43,15 @@ Twenty rows per city - split days, bare starts, post-midnight closes, 24-hour da
 read by hand against the stored raw day text before the city ships. If any one disagrees, the
 city does not ship. The samples and their expected parses are in hours_regression.json; run
 hours_regression_check.py before and after any parser change.
+
+## Auditing a city that is already live
+Key rows on name plus link, or on name where the link is a Google search link
+(`/maps/search/?api=1&query=...`). Keying on link alone turns a link difference into a missing
+row: fifteen Delhi rows looked absent from the live file only because the harvest carried a
+name-search link while live carried a place link for the same venue.
+
+## The landmark class - leave it empty
+Red Fort, Qutb Minar and Humayun's Tomb (and the class they stand for) return a live status line
+- "Open 24 hours", "Closed - Opens 9 AM" - and no week table. That is not hours. Writing a week
+from a status line is the same guess as writing 05:30 for 17:30. These rows stay empty until
+official monument timings are sourced from somewhere other than Google.
