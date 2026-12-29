@@ -18,6 +18,14 @@ const PHOTO_DIR = 'data/photos/';
 const PHOTO_BASE = 'https://raw.githubusercontent.com/harshucheri/atlas-photos/main/';
 /* A file that is still only in this repo answers from here, so the move can be
    partial without a single card losing its photograph. */
+/* The card is a thumbnail and takes the w400 image the data now carries. The
+   place page draws the same photograph across the whole screen and opens it in
+   the viewer, so there it asks the same URL for the large frame. One field, two
+   sizes, no second copy to keep in step. */
+function heroURL(u) {
+  const s = String(u || '');
+  return /[?&=]w\d+$/.test(s) ? s.replace(/=w\d+$/, '=w1200') : s;
+}
 function photoURL(own) {
   const p = String(own || '').trim().replace(/^\/+/, '');
   return p ? PHOTO_BASE + p : '';
@@ -1097,6 +1105,7 @@ function strength(r) {
 }
 function sortRows(list) {
   return list.sort((a, b) =>
+    floorTier(a) - floorTier(b) ||
     strength(b) - strength(a) ||
     (b.review_count || 0) - (a.review_count || 0) ||
     String(a.name).localeCompare(String(b.name)));
@@ -1251,6 +1260,14 @@ function writeMenuVeg(on) {
    not two. */
 function dishVeg(m) {
   const v = String((m && m.veg) || '').trim().toLowerCase();
+  const src = String((m && m.veg_source) || '').trim().toLowerCase();
+  /* A mark is a fact only when the restaurant said it: a square printed beside
+     the dish, or the menu's own section heading over the block. A mark inferred
+     from the dish name is not shown at all and counts as unknown, because a
+     green square read out of the word "paneer" is not the same claim as one the
+     kitchen printed, and the person reading it is the one who cannot afford the
+     difference. His ruling, 29 Dec. */
+  if (src !== 'printed' && src !== 'section') return '';
   if (!v) return '';
   if (/egg/.test(v)) return 'egg';
   if (/non|no[n-]?veg|chicken|mutton|fish|prawn|meat/.test(v)) return 'non';
@@ -1288,6 +1305,11 @@ function menuMarks(r) {
   if (!m || !m.length) return null;
   let veg = false, egg = false, nonveg = false;
   for (const d of m) {
+    /* Only a mark the restaurant stated counts here. A guessed one would keep a
+       place in the city's Veg filter on the strength of a dish name, which is
+       how the filter came to answer entirely from inference. */
+    const src = String((d && d.veg_source) || '').toLowerCase();
+    if (src !== 'printed' && src !== 'section') continue;
     const v = String((d && d.veg) || '').toLowerCase();
     if (v === 'veg') veg = true;
     else if (v === 'egg') egg = true;
@@ -1346,10 +1368,10 @@ const BAND_LABEL = {
 };
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
-/* His bars, from 28 Dec. A sight needs 4.1 with 500 ratings, an activity more
-   than 4.2 with 150. Hotels and anything else carry no floor. The rows stay in
-   the data; this decides only what is drawn, and no filter setting can drop
-   below it.
+/* His bars, from 28 Dec. Sights and dining are both sliding lines; an activity
+   needs more than 4.2 with 150. Hotels and anything else carry no floor. The
+   rows stay in the data; this decides only what is drawn, and no filter
+   setting can drop below it.
 
    Dining is a sliding line, in his words a "number line range": below 700
    ratings nothing gets in; at 700 it needs 4.7; the requirement falls in a
@@ -1358,7 +1380,7 @@ const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed'
    nothing rounds it. */
 const KIND_FLOOR = {
   eat: { sliding: true, reviewsMin: 700, ratingHigh: 4.7, ratingLow: 4.2, reviewsHigh: 1000 },
-  sight: { rating: 4.1, reviews: 500 },
+  sight: { sliding: true, reviewsMin: 150, ratingHigh: 4.4, ratingLow: 4.1, reviewsHigh: 500 },
   activity: { rating: 4.2, reviews: 150, strictRating: true },
   /* His words, 26 Dec: "hotels at 8.3 or above on the 10-point Booking scale,
      at least 500 reviews, and they have to look good." The scale is stated on
@@ -1368,13 +1390,18 @@ const KIND_FLOOR = {
   hotel: { rating: 8.3, reviews: 500, scale: 10 }
 };
 
-/* The dining line, exactly as he stated it:
+/* The sliding lines, exactly as he stated them.
+   Dining:
      reviews < 700                  -> no entry
      700 <= reviews <= 1000         -> 4.7 - (reviews - 700) / 300 * 0.5
      reviews > 1000                 -> 4.2
+   Sights (28 Dec, the same shape):
+     reviews < 150                  -> no entry
+     150 <= reviews <= 500          -> 4.4 - (reviews - 150) / 350 * 0.3
+     reviews > 500                  -> 4.1
    A rating exactly on the line clears it. */
-function eatFloorRating(reviews) {
-  const f = KIND_FLOOR.eat;
+function eatFloorRating(reviews, f) {
+  f = f || KIND_FLOOR.eat;
   if (!(reviews >= f.reviewsMin)) return Infinity;
   if (reviews >= f.reviewsHigh) return f.ratingLow;
   return f.ratingHigh - (reviews - f.reviewsMin) / (f.reviewsHigh - f.reviewsMin) * (f.ratingHigh - f.ratingLow);
@@ -1386,7 +1413,7 @@ function meetsFloor(r) {
   const reviews = Number(r && r.review_count);
   if (!Number.isFinite(rating) || !Number.isFinite(reviews)) return false;
   if (f.sliding) {
-    const need = eatFloorRating(reviews);
+    const need = eatFloorRating(reviews, f);
     return Number.isFinite(need) && rating >= need;
   }
   /* No photo test here, on hotels or anywhere else: his rule, 28 Dec - "even
@@ -1398,7 +1425,20 @@ function meetsFloor(r) {
   return clearsRating && reviews >= f.reviews;
 }
 
+/* The floor is an order, not an existence test. A row under the line is still
+   a place in this city, and the atlas exists so a visitor finds what is there:
+   it keeps its card and its numbers, and sits below the rows that clear the
+   line. His ruling, 29 Dec: "a place with its own page and a real address that
+   does not appear in its own city's list is, from his side, a place the app
+   does not have." */
+function floorTier(r) { return meetsFloor(r) ? 0 : 1; }
+
 function passes(r) {
+  /* A place that has closed is kept in the file, keeps its page and its link,
+     and leaves the list. Hiding beats greying: a list of places to go should
+     not spend a reader's attention on a place that has shut. Deleting the field
+     reopens the place. */
+  if (r && r.closed === true) return false;
   const f = state.filters;
   /* The rating floor is for rated places. A sight with no rating did not fail
      it: it has no number at all, because it came from an encyclopaedia rather
@@ -1411,7 +1451,6 @@ function passes(r) {
      worth of nothing, and every city was short by its unrated rows. It is
      listed now and ranked under the rated ones; the card leaves the rating line
      off instead of the row leaving the page. */
-  if (!meetsFloor(r)) return false;
   if ((r.review_count || 0) < f.minReviews) return false;
   if (f.cats.size && !f.cats.has(catLabelFor(r))) return false;
   if (!dietMatches(r)) return false;
@@ -1539,6 +1578,31 @@ function diagUnder() {
   return chain.join(' < ');
 }
 
+/* The licences page: what each source of a photograph allows, once, so a card
+   does not have to carry a paragraph. It names only sources the guide uses. */
+function renderLicences() {
+  const view = $('#view');
+  view.innerHTML = '';
+  const entry = (name, body) => h('div', { class: 'licence-entry' },
+    h('h2', { style: 'font-size:15px;margin:16px 0 4px' }, name),
+    h('p', { class: 'fnote', style: 'margin:0' }, body));
+  view.append(h('div', { class: 'pad' },
+    h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
+    h('h1', { style: 'margin-top:14px' }, 'Photo credits and licences'),
+    h('p', { class: 'fnote' },
+      'A photograph from a free library carries its licence under the picture. This page says what each source allows, once, so the card only has to print the credit.'),
+    entry('Wikimedia Commons',
+      'The free library. A photograph comes under the licence printed beside it: CC BY and CC BY-SA allow reuse and modification as long as the credit and the licence travel with the picture; CC0, public domain and no-known-restrictions place no conditions on reuse.'),
+    entry('Google Maps place galleries',
+      'Most cards are illustrated from the place\u2019s own Google Maps gallery. Those pictures identify the place and are not licensed to the guide for reuse.'),
+    entry('Booking.com',
+      'Hotel photographs come from the property\u2019s Booking.com listing. They are the property\u2019s own pictures, shown to identify the hotel, not licensed for reuse.'),
+    entry('District and Swiggy listings',
+      'Venue photographs from a District or Swiggy listing are the listing\u2019s own images, shown to identify the venue, not licensed for reuse.'),
+    h('p', { class: 'fnote', style: 'margin-top:22px' },
+      'City covers are credited on the city page itself.')));
+}
+
 /* ---------- routing ---------- */
 
 /* A screen that fails still has to be a screen. Whatever goes wrong inside a
@@ -1585,6 +1649,7 @@ function routeInner() {
   if (parts[0] === 'p' && parts[1] && parts[2] != null) return renderPlace(decodeURIComponent(parts[1]), parts[2]);
   if (parts[0] === 'h' && parts[1] && parts[2] != null) return renderHotel(decodeURIComponent(parts[1]), parts[2]);
   if (parts[0] === 'diag') return renderDiag();
+  if (parts[0] === 'licences') return renderLicences();
   if (parts[0] === 'near' && parts[1]) return renderNear(parts[1]);
   if (parts[0] === 'add') return renderAdd();
   if (parts[0] === 'saved') return renderSaved();
@@ -1610,6 +1675,8 @@ function orderRows(list, key) {
   const get = key === 'price' ? (r => r.priceNum) : (r => r.ratingNum);
   const has = v => typeof v === 'number' && isFinite(v);
   list.sort((a, b) => {
+    const tier = floorTier(a) - floorTier(b);
+    if (tier) return tier;
     const x = get(a), y = get(b);
     if (!has(x) && !has(y)) return 0;
     if (!has(x)) return 1;
@@ -1764,14 +1831,16 @@ function saveButton(entry, row, i) {
 function rowImages(row) {
   const out = [];
   const push = u => { u = (u || '').trim(); if (u && out.indexOf(u) < 0) out.push(u); };
+  /* The curated frame first. A photo_file is a picture someone chose for this
+     venue under the venue-as-subject rule, served from a repo we control; the
+     remote imgs/img/photo are the base ingest, unvetted and hotlinked, and they
+     rot when Google changes a URL. Where a row carries both, the chosen one is
+     what a reader should see. */
+  const own = String(row.photo_file || '').trim().replace(/^\/+/, '');
+  if (own) push(photoURL(own));
   if (Array.isArray(row.imgs)) row.imgs.forEach(push);
   push(row.img);
   push(row.photo);
-  /* A file we hold ourselves, written relative to data/. It comes last, so a
-     gallery image from the listing still wins, but it is the one that is
-     actually there when nothing else is. */
-  const own = String(row.photo_file || '').trim().replace(/^\/+/, '');
-  if (own) push(photoURL(own));
   return out;
 }
 
@@ -1780,23 +1849,74 @@ function glyphNode(row) {
   return h('span', { class: 'place-glyph', 'aria-hidden': 'true' }, icon(glyphFor(row), 'glyphic'));
 }
 
-function thumbWithFallback(url, alt, href, fallback, onFail) {
-  const img = h('img', { class: 'place-thumb', src: url, alt: alt || '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
-  diagImage(1);
-  const done = () => diagImage(-1);
-  img.addEventListener('load', done, { once: true });
-  /* the photo is part of the card's target: a tap on it opens the place */
-  if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
-  /* The retries live in the capture-phase handler above, which asks for the
-     same URL twice before any of this runs. When it has given up there is no
-     local copy to fall back to any more, so the card draws its tile. */
-  img.addEventListener('error', () => {
-    diagImage(-1);
-    if (onFail) { onFail(); return; }
-    const none = h('span', { class: 'place-thumb none', 'aria-hidden': 'true' });
-    if (img.parentNode) img.parentNode.replaceChild(none, img);
-  });
+/* A thumbnail in the search dropdown: the frame stays, the picture only shows
+   itself once it has pixels, so a dead URL leaves an empty slot and never a
+   broken icon. */
+function sugThumb(url) {
+  const img = h('img', { class: 'sugitem-thumb pending', src: url, alt: '', loading: 'lazy', decoding: 'async' });
+  const none = () => {
+    if (img.parentNode) img.parentNode.replaceChild(h('span', { class: 'sugitem-thumb none' }), img);
+  };
+  img.addEventListener('load', () => {
+    if (img.naturalWidth > 0) img.classList.remove('pending'); else none();
+  }, { once: true });
+  img.addEventListener('error', none, { once: true });
   return img;
+}
+
+function photoArt(url, href, tile, frameClass, fallbacks) {
+  /* The card's own drawn tile goes down first and the photograph is laid over
+     it, hidden, until it has pixels to show. An <img> that has no pixels is
+     exactly what draws the browser's torn-image icon, and a card whose picture
+     fails must never show one: the tile is already underneath, so a failure
+     costs the card nothing and moves nothing in the grid.
+     A file we hold in this repo is the second try after the CDN, and the tile is
+     the third. */
+  const art = h('div', { class: frameClass || 'place-art' });
+  art.append(tile());
+  const src = String(url || '').trim();
+  if (!src) return art;
+  const img = h('img', {
+    class: 'place-thumb pending', src, alt: '', loading: 'lazy', decoding: 'async',
+    referrerpolicy: 'no-referrer'
+  });
+  diagImage(1);
+  let triedLocal = false;
+  /* The curated frame is the first try, the hotlinked listing image is the
+     second, a file held in this repo is the third and the drawn tile is the
+     last. A curated frame that cannot load is not a reason for a page to lose
+     its photograph. */
+  const alts = Array.isArray(fallbacks) ? fallbacks.filter(u => u && u !== src).slice() : [];
+  const settle = okay => {
+    diagImage(-1);
+    img.removeEventListener('load', onLoad);
+    img.removeEventListener('error', onError);
+    if (okay) {
+      img.classList.remove('pending');
+      const t = art.querySelector('.tn');
+      if (t) t.remove();
+      return;
+    }
+    /* the tile stays exactly where it is */
+    if (img.parentNode) img.remove();
+  };
+  /* A load that resolves to zero natural width is a failure the error event
+     does not always announce, so the load handler checks the pixels too. */
+  const onLoad = () => settle(img.naturalWidth > 0);
+  const onError = () => {
+    /* The throttled-CDN retries live in the capture handler above; this runs
+       once they have given up. Then the local copy gets one turn. */
+    const local = img.dataset.local;
+    if (local && !triedLocal) { triedLocal = true; img.src = local; return; }
+    if (alts.length) { img.src = alts.shift(); return; }
+    settle(false);
+  };
+  img.addEventListener('load', onLoad);
+  img.addEventListener('error', onError);
+  /* the photograph is part of the card's target: a tap on it opens the place */
+  if (href) img.addEventListener('click', () => { if (location.hash !== href) location.hash = href; });
+  art.append(img);
+  return art;
 }
 
 
@@ -1868,24 +1988,17 @@ function placeFacts(row) {
    itself, and the two numbers a reader compares with. The card body drops its
    facts line under a tile, because they are already here. */
 function emptyArt(row, entry) {
+  /* The frame of a photograph, in a photograph's proportion, with the kind of
+     place drawn as its own mark and the category named under it. It is the same
+     tile on every tab and in every view, so a grid of them reads as a grid and
+     never as a hole. No name, area, rating or price: those are already printed
+     under the card. */
   const kind = canonKind(row.kind);
-  const cat = String(row.category || '').trim();
-  const desc = String(row.room || row.description || '').trim();
-  /* One line has room for one number, so the rating gives up its review count
-     on the tile; the card body still prints both. */
-  const rating = (ratingFacts(row) || '').split(' \u00b7 ')[0];
-  const cost = costFacts(row);
-  const foot = (rating || cost)
-    ? h('span', { class: 'tn-foot' },
-        rating ? h('span', { class: 'tn-r' }, rating) : null,
-        cost ? h('span', { class: 'tn-p' }, cost) : null)
-    : null;
+  const cat = String(row.category || '').trim() || kindMeta(kind).label;
   return h('div', { class: 'tn tn-' + kind },
     h('span', { class: 'tn-top' },
       h('span', { class: 'tn-mark' }, icon(glyphFor(row))),
-      cat ? h('span', { class: 'tn-cat' }, cat) : null),
-    desc ? h('span', { class: 'tn-desc' }, desc) : null,
-    foot);
+      cat ? h('span', { class: 'tn-cat' }, cat) : null));
 }
 
 function placeCard(entry, row, i, opts) {
@@ -1902,19 +2015,14 @@ function placeCard(entry, row, i, opts) {
   const shots = rowImages(row);
   const shot = opts.photo || photoFor(entry.slug, i, row);
   const url = shots.length ? shots[0] : (shot ? shot[0].u : '');
-  const art = h('div', { class: 'place-art' });
-  if (url) {
-    /* The photograph may be on the CDN or still in this repo while the move is
-       part-finished; either is fine, and only a file that is in neither falls
-       back to the tile. */
-    const local = String(row.photo_file || '').trim().replace(/^\/+/, '');
-    const img = thumbWithFallback(url, '', href, photoLocal(local), () => {
-      art.innerHTML = '';
-      art.append(emptyArt(row, entry));
-    });
-    art.append(img);
-  } else {
-    art.append(emptyArt(row, entry));
+  const art = photoArt(url, href, () => emptyArt(row, entry), null, shots.length ? shots.slice(1) : (shot ? shot.slice(1).map(s => s.u) : []));
+  /* The photograph may be on the CDN or still in this repo while the move is
+     part-finished; either is fine, and only a file that is in neither falls back
+     to the tile. */
+  const localShot = photoLocal(String(row.photo_file || '').trim().replace(/^\/+/, ''));
+  if (localShot) {
+    const img = art.querySelector('img.pending');
+    if (img) img.dataset.local = localShot;
   }
 
   const link = h('a', { class: 'place', href },
@@ -1924,8 +2032,10 @@ function placeCard(entry, row, i, opts) {
         vegClass(row) === 'veg' ? h('span', { class: 'pureveg' }, 'Pure veg') : null),
       line ? h('p', { class: 'place-line' }, line) : null,
       placeFacts(row),
-      open ? h('p', { class: 'place-open' + (open.open ? ' is-open' : '') },
-        h('span', { class: 'open-dot' }), open.open ? 'Open now' : 'Closed') : null));
+      row.closed === true ? h('p', { class: 'place-open is-closedperm' },
+        h('span', { class: 'open-dot' }), 'Closed permanently') :
+        (open ? h('p', { class: 'place-open' + (open.open ? ' is-open' : '') },
+          h('span', { class: 'open-dot' }), open.open ? 'Open now' : 'Closed') : null)));
 
   const wrap = h('div', { class: 'place-wrap' }, link);
   if (i != null) wrap.append(saveButton(entry, row, i));
@@ -1936,14 +2046,7 @@ function hotelCard(entry, row) {
   /* The same chain as every other card, so a hotel that arrives with img
      instead of photo is not shown as "No photo". */
   const photo = (rowImages(row)[0] || '').trim();
-  const blank = () => emptyArt(row, entry);
-  let art = blank();
-  if (photo) {
-    art = h('img', { class: 'hotel-art-img', src: photo, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
-    art.addEventListener('error', () => {
-      if (art.parentNode) art.parentNode.replaceChild(blank(), art);
-    });
-  }
+  const art = photoArt(photo, null, () => emptyArt(row, entry), 'hotel-art');
   const score = row.rating == null ? null : Number(row.rating);
   const scale = row.rating_scale || 10;
   const src = (row.review_count_source || '').trim();
@@ -1959,7 +2062,7 @@ function hotelCard(entry, row) {
 
   const href = `#/h/${entry.slug}/${row._i}`;
   const inner = [
-    h('div', { class: 'hotel-art' }, art),
+    art,
     h('div', { class: 'hotel-body' },
       h('h3', { class: 'hotel-name' }, row.name),
       metaKids.length ? h('p', { class: 'hotel-line' }, metaKids) : null,
@@ -2511,7 +2614,7 @@ function paintBrowse(browse) {
 const IDX_DIR = DATA_DIR + 'idx/';
 const IDX_STOP = new Set(['the', 'a', 'an', 'le', 'la', 'les', 'el', 'il', 'los', 'las',
   'de', 'der', 'die', 'das', 'al', 'un', 'une', 'of', 'and']);
-const idxCache = { areas: new Map(), q: new Map(), cities: new Map(), attr: new Map() };
+const idxCache = { areas: new Map(), q: new Map(), cities: new Map(), attr: new Map(), letters: new Map() };
 let searchSeq = 0;
 
 function cityNameOf(slug) {
@@ -2526,13 +2629,20 @@ function shardLetter(s) {
 
 /* The same key the builder used: the first three letters of the first word
    that is not an article, so 'The Bukhara' answers a search for 'buk'. */
+/* The same key the builder used. A name is filed under every word in it, so
+   the query only needs the first word that can make a key: "Peace Museum" asks
+   for pea, and the museum is there because it is filed under peace too. A word
+   under three letters is skipped rather than ending the query, and a query with
+   no qualifying word at all - "B&B" - uses the letters run together, which is
+   where the builder put it. */
 function shardKey(s) {
   const words = String(s || '').trim().toLowerCase().match(/[a-z0-9]+/g) || [];
   for (const w of words) {
     if (IDX_STOP.has(w)) continue;
-    return w.length >= 3 ? w.slice(0, 3) : null;
+    if (w.length >= 3) return w.slice(0, 3);
   }
-  return null;
+  const joined = words.join('');
+  return joined ? joined.slice(0, 3) : null;
 }
 
 function dq(u) {
@@ -2551,7 +2661,9 @@ function idxRow(r, slug, cityName) {
   return {
     name: String(r[0] || ''), area: String(r[1] || ''), slug, id: r[2],
     kind: r[3] || '', rating: r[4], reviews: r[5], cat: r[6] || '',
-    cityName: cityName || ''
+    cityName: cityName || '',
+    /* The eighth slot is written only for a place that has closed. */
+    closed: r[7] === 1
   };
 }
 
@@ -2638,7 +2750,11 @@ async function requestSearchData(q) {
       .then(() => { if (seq === searchSeq) repaintSearch(); }));
   }
   if (K && !idxCache.q.has(K)) {
-    jobs.push(idxFetch('q/' + (/^[a-z]/.test(K) ? K.charAt(0) : '_') + '.json')
+    /* One file per three-letter key, holding every name that answers to it: the
+       median file is 0.3 KB and the worst, res, is 160 KB, against 623 KB for a
+       whole letter. The cache is keyed the same way, so a repeat query in the
+       same key costs nothing. */
+    jobs.push(idxFetch('q/' + encodeURIComponent(K) + '.json')
       .then(d => { state.search.error = null; idxCache.q.set(K, ((d && d.k) || {})[K] || {}); })
       .catch(() => { idxCache.q.set(K, {}); state.search.error = 'the search index did not load'; })
       .then(() => { if (seq === searchSeq) repaintSearch(); }));
@@ -2801,7 +2917,7 @@ function paintSugPanel(raw) {
     panel.append(h('p', { class: 'suggroup' }, title));
     for (const r of rows) {
       const el = h('a', { class: 'sugitem', href: r.href, role: 'option', 'aria-selected': 'false' },
-        r.thumb ? h('img', { class: 'sugitem-thumb', src: r.thumb, alt: '', loading: 'lazy', decoding: 'async' }) : h('span', { class: 'sugitem-thumb none' }),
+        r.thumb ? sugThumb(r.thumb) : h('span', { class: 'sugitem-thumb none' }),
         h('span', { class: 'sugitem-label' }, r.label),
         r.sub ? h('span', { class: 'sugitem-sub' }, r.sub) : null);
       el.addEventListener('click', () => hideSugPanel());
@@ -2895,13 +3011,13 @@ function runSearch(q, results, browse) {
   syncSearchUrl(state.search.q);
   ensureSuggest();
   state.search.attr = attrMatch(state.search.q);
-  document.body.dataset.searching = state.search.q.length > 1 ? '1' : '0';
-  if (state.search.q.length < 2) {
+  document.body.dataset.searching = state.search.q.length ? '1' : '0';
+  if (state.search.q.length < 3) {
     state.search.attr = null;
     state.search.attrId = null;
     state.search.attrSet = null;
-    results.innerHTML = '';
-    if (browse) browse.hidden = false;
+    if (state.search.q.length) paintLocalCities(state.search.q, results, browse);
+    else { results.innerHTML = ''; if (browse) browse.hidden = false; }
     paintSuggest();
     return;
   }
@@ -2909,6 +3025,41 @@ function runSearch(q, results, browse) {
   if (browse) browse.hidden = true;
   paintResults(state.search.q);
   requestSearchData(state.search.q);
+}
+
+/* Under three characters the shard is not asked for at all: the cities already
+   in hand are filtered here, on the device, so the first two keystrokes answer
+   instantly and the network is only asked once there is a key to ask for. */
+function paintLocalCities(q, results, browse) {
+  const words = foldWords(q);
+  const q0 = String(q || '').trim().toLowerCase();
+  const hits = (state.entries || [])
+    .map(e => ({ e, s: wordsScore(foldWords([e.city, e.state, e.country].filter(Boolean).join(' ')), words) }))
+    .filter(x => x.s >= 60)
+    .sort((a, b) => {
+      /* A name that starts with what he typed comes first: "ta" is Taipei
+         before Chennai, whatever the size of the city. */
+      const pa = String(a.e.city || '').toLowerCase().startsWith(q0) ? 0 : 1;
+      const pb = String(b.e.city || '').toLowerCase().startsWith(q0) ? 0 : 1;
+      return pa - pb || b.s - a.s || (b.e.rows || 0) - (a.e.rows || 0);
+    })
+    .slice(0, 12);
+  results.innerHTML = '';
+  if (!hits.length) { if (browse) browse.hidden = false; return; }
+  const wrap = h('div', { class: 'results' });
+  wrap.append(h('p', { class: 'note' },
+    `${hits.length} ${hits.length === 1 ? 'city' : 'cities'} as you type`));
+  for (const { e } of hits) {
+    const n = `${num(e.rows)} place${e.rows === 1 ? '' : 's'}`;
+    wrap.append(h('a', {
+      class: 'pickerrow', href: `#/city/${e.slug}`,
+      'aria-label': `${e.city}, ${e.country} \u2014 ${n}`
+    },
+      h('span', { class: 'pickername' }, e.city),
+      h('span', { class: 'pickercountry' }, `${[e.state, e.country].filter(Boolean).join(', ')} · ${n}`)));
+  }
+  results.append(wrap);
+  if (browse) browse.hidden = true;
 }
 
 /* The neighbourhood a place sits in. The source hands us street addresses as
@@ -2996,6 +3147,22 @@ function openState(row, now) {
 function prettyWindow(pair) {
   const [o, cl] = pair;
   return `${o} \u2013 ${cl}`;
+}
+
+/* The tail of a span that runs past midnight is stored as its own window and
+   sits first in the array. A reader takes the first thing on the line as the
+   opening, so the line is ordered for reading. Display only: the stored array
+   and the open/closed maths are untouched. */
+function sortedWindows(list) {
+  /* A window that opens before six in the morning is the tail of the previous
+     evening's span, so it belongs after the day's real windows, not before
+     them: noon to 00:30 reads "12:00 - 23:59, 00:00 - 00:30". */
+  const order = p => {
+    const m = clockMins(p && p[0]);
+    if (m == null) return 1e9;
+    return m < 360 ? m + 1440 : m;
+  };
+  return (list || []).slice().sort((a, b) => order(a) - order(b));
 }
 
 /* A row's area, best source first: the cleaned area, then the area, then the
@@ -3086,7 +3253,8 @@ function trustScore(row) {
   return r * Math.log10(11 + c);
 }
 function searchRank(a, b, needle) {
-  return nameMatchRank(b.row.name, needle) - nameMatchRank(a.row.name, needle)
+  return floorTier(b.row) - floorTier(a.row)
+    || nameMatchRank(b.row.name, needle) - nameMatchRank(a.row.name, needle)
     || trustScore(b.row) - trustScore(a.row)
     || (Number(b.row.review_count) || 0) - (Number(a.row.review_count) || 0);
 }
@@ -3143,7 +3311,9 @@ function paintResults(q) {
   const words = foldWords(q);
   const rows = attr ? (state.search.attrRows || []) : state.search.rows;
   for (const row of rows) {
-    if (!meetsFloor({ kind: row.kind, rating: row.rating, review_count: row.reviews })) continue;
+    /* The floor does not hide a result. A place that is on its city page is a
+       place search has to answer with; the line only puts it under the rows
+       that clear it. */
     const cityName = row.cityName;
     if (!attr && words.length && !wordsScore(foldWords(row.name + ' ' + row.area + ' ' + cityName), words)) continue;
     if (row.id == null) continue;
@@ -3156,7 +3326,7 @@ function paintResults(q) {
         kind: row.kind,
         row: {
           name: row.name, area: row.area, kind: row.kind, rating: row.rating,
-          review_count: row.reviews, category: row.cat
+          review_count: row.reviews, category: row.cat, closed: row.closed === true
         }
       }
     });
@@ -3211,13 +3381,16 @@ function paintResults(q) {
         g.seen.add(sig);
         g.items.push({
           idx: row.id, kind: row.kind,
-          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat }
+          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat, closed: row.closed === true }
         });
       }
     }
   }
 
   if (!groups.size && !areaList.length) {
+    /* Still fetching: an empty answer now is not "nothing matches", it is "not
+       yet", and flashing it at him while the shard lands reads as a miss. */
+    if (state.search.loading) return;
     const fallback = noResultSuggestion(q);
     wrap.append(h('div', { class: 'empty' },
       h('h2', null, 'Nothing for that'),
@@ -3447,7 +3620,9 @@ async function renderCity(slug, tab, area) {
      number. */
   /* A tab's number follows the same floor as the list under it, so the count
      never promises rows the page will not draw. Only dining has a floor. */
-  const drawable = r => meetsFloor(r);
+  /* Every row of the tab is drawn now: the floor orders the list instead of
+     hiding rows, so a tab's number is the number of places it really holds. */
+  const drawable = () => true;
   const countOf = kind => all.filter(r => canonKind(r.kind) === kind && drawable(r)).length;
   let kind = tabToKind(tab);
   if (!kinds.includes(kind) || !countOf(kind)) {
@@ -3635,7 +3810,7 @@ async function renderCity(slug, tab, area) {
     const f = KIND_FLOOR[canonKind(kind)];
     if (!f) return '';
     const total = all.filter(r => canonKind(r.kind) === kind).length;
-    const kept = countOf(kind);
+    const kept = all.filter(r => canonKind(r.kind) === kind && meetsFloor(r)).length;
     if (!total || total === kept) return '';
     /* The dining line is a range, so it is said as one: the requirement at the
        bottom of the range, sliding to the requirement at the top. */
@@ -3646,7 +3821,17 @@ async function renderCity(slug, tab, area) {
         : f.strictRating
         ? `above ${f.rating} with ${num(f.reviews)} ratings`
         : `${f.rating} with ${num(f.reviews)} ratings`;
-    return `${num(kept)} of ${num(total)} clear ${bar}.`;
+    /* Rows that carry a listing rating and no review count are named as their
+       own group: they sit below the line like the rest, but they are not
+       failures and the line does not say they are. */
+    const tierRows = all.filter(r => canonKind(r.kind) === kind && noCountTier(r));
+    const tier = tierRows.length;
+    const names = Array.from(new Set(tierRows.map(listingSource)));
+    const rest = total - kept - tier;
+    let line = `${num(kept)} of ${num(total)} clear ${bar}.`;
+    if (tier) line += ` ${num(tier)} from ${names.join(' and ')} listings with no review counts yet.`;
+    if (rest > 0) line += ' The rest sit below the line.';
+    return line;
   };
   const floorNote = h('p', { class: 'floornote', style: 'margin:6px 0 0;font-size:12.5px;color:rgba(0,0,0,.55)' }, floorLine());
   view.append(h('div', { class: 'stickybar' }, viewSwitch, crumb, tabs, picker, bar, floorNote), list);
@@ -3655,13 +3840,25 @@ async function renderCity(slug, tab, area) {
   /* Every area in this city as a picker that stays on screen. The counts come
      from the same rows the grid draws on the tab he is on, so the chip and the
      list can never disagree. */
-  /* A row with no locality anywhere is the exception, and the chip says so
-     rather than filing it under a category called "Other". */
-  function areaLabel(r) { return areaKey(r) || 'Area not listed'; }
+  /* A row with no locality anywhere gets no chip and no heading: it is not a
+     category, it is a row with nothing to say about where it is. It shows
+     under All areas and nowhere else, and no placeholder stands in for it. */
+  function areaLabel(r) { return areaKey(r); }
+
+  /* Past twelve areas the row stops being a menu and becomes a drag: the
+     twelve biggest stay and one last chip says how many there really are and
+     opens the rest in place. A city with twelve or fewer draws exactly as it
+     always did, with no extra chip. */
+  const AREA_ROW_CAP = 12;
+  let areaRowOpen = false;
+  let pickerItems = [];
+  let pickerTotal = 0;
 
   function drawPicker(items, total) {
     const keep = picker.scrollLeft;
     picker.innerHTML = '';
+    pickerItems = items;
+    pickerTotal = total;
     /* A second tap on the chosen chip clears it, the same state as All areas:
        the way out of a filter is the thing that put it there. Clearing drops
        ?a= from the URL too, so back and forward cannot land on an area the
@@ -3671,7 +3868,24 @@ async function renderCity(slug, tab, area) {
       onclick: () => setAreaPick(on || name === 'All areas' ? null : name)
     }, name, h('span', { class: 'pickchip-n' }, num(n)));
     picker.append(pick('All areas', total, !state.areaPick));
-    for (const [name, list] of items) picker.append(pick(name, list.length, state.areaPick === name));
+    const capped = !areaRowOpen && items.length > AREA_ROW_CAP;
+    let shown = capped ? items.slice(0, AREA_ROW_CAP) : items;
+    /* The picked area is never one of the hidden ones: a chip the reader
+       cannot see is a filter he cannot clear. */
+    if (state.areaPick && !shown.some(([n]) => n === state.areaPick)) {
+      const picked = items.find(([n]) => n === state.areaPick);
+      if (picked) shown = shown.concat([picked]);
+    }
+    for (const [name, list] of shown) picker.append(pick(name, list.length, state.areaPick === name));
+    if (capped) {
+      /* The count is the real number of areas, not the number on screen: the
+         chip is a door, and the door should say how big the room is. */
+      picker.append(h('button', {
+        class: 'pickchip pickchip-more', type: 'button',
+        'aria-label': `Show all ${items.length} areas`,
+        onclick: () => { areaRowOpen = true; drawPicker(pickerItems, pickerTotal); }
+      }, `All ${items.length} areas`, h('span', { class: 'pickchip-n' }, '\u203A')));
+    }
     picker.scrollLeft = keep;
     /* A page opened on a chosen area has to show which one it is, not leave the
        answer off the right-hand edge. */
@@ -3775,12 +3989,26 @@ async function renderCity(slug, tab, area) {
       list.append(h('div', { class: 'empty' },
         h('h2', null, `No ${label} here yet`),
         h('p', null, KIND_FLOOR[canonKind(kind)]
-          ? `No ${label} in ${entry.city} reaches ${KIND_FLOOR[canonKind(kind)].rating} with ${num(KIND_FLOOR[canonKind(kind)].reviews)} ratings yet, and nothing below that is shown.`
-          : `Nothing in ${entry.city} has cleared the bar for ${label} yet.`)));
+          ? `Nothing in ${entry.city} is filed under ${label} yet. A place under the bar still appears here, so this tab is empty because the city has none, not because the bar hid them.`
+          : `Nothing in ${entry.city} is filed under ${label} yet.`)));
       return;
     }
     if (!shown.length) {
       rail.innerHTML = ''; rail.hidden = true;
+      /* The veg filter is driven by printed marks. Where no menu in this city
+         carries one, the filter has nothing to answer from, and an empty list
+         would read as a bug rather than as the data being thin. Say which it is,
+         and say it only in that case: the line appears where the list would
+         otherwise be blank. */
+      const dietNow = state.filters.diet;
+      const anyPrintedMark = all.some(r => menuMarks(r));
+      if ((dietNow === 'veg' || dietNow === 'egg') && !anyPrintedMark) {
+        list.append(h('div', { class: 'empty' },
+          h('h2', null, 'No printed veg marks yet'),
+          h('p', null, 'No menu here carries a veg mark the restaurant printed, so this filter has nothing to answer from. The marks that exist are read from dish names, and those are not shown.'),
+          h('p', null, h('button', { class: 'resetbtn', type: 'button', onclick: () => { resetFilters(); paint(); } }, 'Clear all filters'))));
+        return;
+      }
       list.append(h('div', { class: 'empty' },
         h('h2', null, 'Nothing matches'),
         h('p', null, 'Loosen a filter and the list fills back up.'),
@@ -3797,6 +4025,7 @@ async function renderCity(slug, tab, area) {
       byArea.get(k).push(r);
     }
     const areaItems = [...byArea.entries()]
+      .filter(([name]) => name)
       .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
     if (state.areaPick && !byArea.has(state.areaPick)) state.areaPick = null;
     const byAreaView = state.cityView === 'area';
@@ -3826,7 +4055,7 @@ async function renderCity(slug, tab, area) {
          strip of cards with no heading and no count, after the last named
          section. In by-area view they get the city's own name so the page
          accounts for every card it draws. */
-      const gname = g.name || (byAreaView ? ('Elsewhere in ' + (entry.city || entry.slug || 'this city')) : '');
+      const gname = g.name || '';
       if ((!single || byAreaView) && gname) {
         const noun = kind === 'hotel' ? 'hotel' : 'place';
         box.append(h('div', { class: 'areahead' },
@@ -4415,12 +4644,22 @@ function viewerCredit(shot, row) {
     (shot && (shot.credit || shot.image_credit)) ||
     (row && (row.image_credit || row.credit || row.photo_credit)) || ''
   ).trim();
-  if (!who) return '';
   const lic = String((shot && shot.license) || (row && row.image_license) || '').trim();
+  if (!who) {
+    /* Rows photographed from a free library record the licence inside
+       photo_source - "Wikimedia Commons (CC BY-SA 4.0)" - and no photographer.
+       The licence is the part the reader is owed, so the line prints from what
+       the row does say; a source that names no licence prints its name alone. */
+    const free = /^Wikimedia Commons(?:\s*\(([^)]+)\))?$/i.exec(String((row && row.photo_source) || '').trim());
+    if (!free) return '';
+    return free[1] ? 'Photo: Wikimedia Commons \u00b7 ' + free[1].trim() : 'Photo: Wikimedia Commons';
+  }
   const src = String((shot && shot.source) || (row && row.image_source) || '').trim().toLowerCase();
-  /* The licence is the part a reader is owed; the library's name only stands
-     in when there is no licence to print. */
-  const where = lic || (src === 'wikimedia-commons' ? 'Wikimedia Commons' : '');
+  /* The licence is the part a reader is owed, and the library is named beside
+     it: a reader who lands on the page cold should not have to find the
+     licences page to know where the picture came from and what it allows. */
+  const commons = src === 'wikimedia-commons' || /^Wikimedia Commons/i.test(String((row && row.photo_source) || '').trim());
+  const where = commons ? ['Wikimedia Commons', lic].filter(Boolean).join(' \u00b7 ') : lic;
   return 'Photo: ' + [who, where].filter(Boolean).join(' \u00b7 ');
 }
 
@@ -4520,17 +4759,36 @@ function menuFor(row) {
    same check the repair agent uses, applied here so the page never prints it:
    a name that starts lowercase (it began mid-word), starts with a digit or a
    symbol, is under three characters, or carries a glyph run, is not a name.
+   A bullet, a middot or a dish code in front of a name is list furniture and
+   is taken off before the name is judged; a pipe inside a bilingual name is
+   the separator between the two, not a glyph run. Footnote markers - *,
+   dagger, double dagger - are menu text, not damage,
+   so they are allowed inside a name and two in a row is not a glyph run.
+   Letters from other scripts are names too: Chinese, Japanese, Korean, Arabic,
+   Cyrillic and Devanagari are how the dish is written, not damage, so a name
+   may start with one and a run of them is text. The glyph-run check stays for
+   what is genuinely garbage - repeated symbols, box drawing, maths. A lone
+   pictograph is decoration a menu puts after a dish, not damage, and a name
+   that is nothing but symbols still fails the start check.
    Nothing is repaired here - the menu is either shown without those lines or,
    where too much of it is unreadable, not shown at all. */
 function dishNameOk(name) {
-  const n = String(name || '').trim().replace(/[\s~/\\\-–—.,;:·|]+$/, '');
+  let n = String(name || '').trim().replace(/[\s~/\\\-–—.,;:·|]+$/, '');
+  /* List furniture in front of a dish is not part of its name: a bullet, a
+     middot, or the kitchen's own dish code. A code counts only when a
+     separator follows it, or a space and then a letter - "1001 | 冰菜" and
+     "1005 潮式卤蛤" are dishes, while "295s CREAM" is a price that leaked into
+     the name and stays out. */
+  n = n.replace(/^[•·]\s*/, '');
+  const code = n.match(/^[0-9]{1,5}\s*[|·\-–—:.)]\s*/) || n.match(/^[0-9]{1,5}\s+(?=[\p{L}])/u);
+  if (code) n = n.slice(code[0].length);
   if (n.length < 3) return false;
-  if (!/^[A-Za-z0-9]/.test(n)) return false;
+  if (!/^[\p{L}\p{N}]/u.test(n)) return false;
   if (/^[a-z]/.test(n)) return false;
   if (/^[0-9]/.test(n)) return false;
   if (/^[A-Za-z]\s+[A-Z0-9]/.test(n)) return false;
-  if (/[§©®=<>\[\]{}|^`_]/.test(n)) return false;
-  if (/[^\w\s'&().,\-/]{2,}/.test(n)) return false;
+  if (/[§©®=<>\[\]{}^`_]/.test(n)) return false;
+  if (/[^\p{L}\p{N}\s'&().,\-/*\u2020\u2021]{2,}/u.test(n)) return false;
   return true;
 }
 
@@ -4543,7 +4801,7 @@ function menuGate(raw) {
   if (!total) return { show: false, keep: [] };
   const keep = raw.filter(m => dishNameOk(m && m.item));
   const bad = total - keep.length;
-  if (bad / total >= 0.2 || keep.length < 3) return { show: false, keep: [], bad, total };
+  if (bad / total >= 0.2 || keep.length < 5) return { show: false, keep: [], bad, total };
   return { show: true, keep, bad, total };
 }
 
@@ -4621,7 +4879,7 @@ function menuBlock(row) {
         const veg = dishVeg(m);
         list.append(h('div', { class: 'menuitem' },
           h('span', { class: 'menudish' },
-            veg ? h('span', { class: 'vegmark ' + veg, 'aria-label': veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian' }) : null,
+            veg ? h('span', { class: 'vegmark ' + veg + (String(m.veg_source || '').toLowerCase() === 'guessed' ? ' guessed' : ''), 'aria-label': (veg === 'veg' ? 'Vegetarian' : veg === 'egg' ? 'Contains egg' : 'Non-vegetarian') + (String(m.veg_source || '').toLowerCase() === 'guessed' ? ', read from the dish name' : '') }) : null,
             dishName(m), note ? h('span', { class: 'menunote' }, ' ' + note) : null),
           h('span', { class: 'menudots' }),
           h('span', { class: 'menuprice' }, anyPrice ? dishPrice(m.price) : '')));
@@ -4666,6 +4924,26 @@ function menuBlock(row) {
         row.append(b);
       }
       box.append(row);
+      /* One line, where the marks are, saying where they come from. Every veg
+         mark in the atlas is read from the dish name rather than off a printed
+         icon, and a claim like that should say so once, above the dishes,
+         rather than dress every dot up as uncertain. */
+      /* A section mark is the menu's own heading applied to a block of dishes:
+         still the restaurant speaking, but one step removed from a square beside
+         the dish, so it says which it is once, here. */
+      /* Where nothing in this menu carries a mark the restaurant printed, the
+         chips read Unknown and nothing else: that says what is missing without
+         saying why. One line here answers it, in the place the marks are, and
+         it is driven by the dishes themselves so no city needs a flag. */
+      if (!raw.some(m => {
+        const src = String((m && m.veg_source) || '').toLowerCase();
+        return src === 'printed' || src === 'section';
+      })) {
+        box.append(h('p', { class: 'menu-sub' }, 'No menu here carries a printed veg mark yet.'));
+      }
+      if (raw.some(m => String((m && m.veg_source) || '').toLowerCase() === 'section')) {
+        box.append(h('p', { class: 'menu-sub' }, "Veg marks here follow the menu's own section headings."));
+      }
     if (cur !== priceCur && anyPrice) {
       box.append(h('p', { class: 'menu-sub' }, `Prices converted from ${cur} at today's rate, approximate.`));
     }
@@ -4958,10 +5236,18 @@ async function renderPlace(slug, rawIdx) {
   const stripShots = (dataShots.length ? dataShots : (shots || [])).slice(0, 5);
   const strip = h('div', { class: 'detail-strip' + (stripShots.length > 1 ? ' multi' : '') });
   if (stripShots.length) {
-    const urls = stripShots.map(sh => sh.u);
+    const urls = stripShots.map(sh => heroURL(sh.u));
     stripShots.forEach((sh, n) => {
-      const img = h('img', { class: 'strip-img', src: sh.u, alt: row.name, referrerpolicy: 'no-referrer', decoding: 'async' });
-      img.addEventListener('error', () => { if (img.parentNode) img.parentNode.remove(); });
+      const img = h('img', { class: 'strip-img', src: heroURL(sh.u), alt: row.name, referrerpolicy: 'no-referrer', decoding: 'async' });
+      /* A curated frame that will not load is not a reason for the page to lose
+         its photograph: try the next frame in the strip once, then drop the
+         tile so the grid does not carry a hole. */
+      let altTried = false;
+      img.addEventListener('error', () => {
+        const alt = urls[(n + 1) % urls.length];
+        if (!altTried && urls.length > 1 && alt && alt !== img.src) { altTried = true; img.src = alt; return; }
+        if (img.parentNode) img.parentNode.remove();
+      });
       const frame = h('button', {
         class: 'strip-frame', type: 'button',
         'aria-label': `Open photo ${n + 1} of ${urls.length}`,
@@ -4976,6 +5262,7 @@ async function renderPlace(slug, rawIdx) {
   const splitPrice = splitPriceNote(row.price_note);
   const priceHead = splitPrice.head;
   const priceSub = splitPrice.sub;
+  const closed = row.closed === true;
   const hours = txt(row.hours).trim();
   const room = String(row.room || '').trim();
   const week = hoursWeek(row);
@@ -5005,18 +5292,22 @@ async function renderPlace(slug, rawIdx) {
         priceHead ? h('p', { class: 'hotel-headline', 'data-price': priceHead }, priceText(priceHead)) : null,
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         room ? h('p', { class: 'roomline' }, room) : null,
-        hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null,
-        week ? h('details', { class: 'weekhours' },
+        closed ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Status'), h('span', null, 'This place has closed')) :
+          (hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null),
+        /* A place that publishes no hours still shows the block, every day
+           reading Not printed: an empty page below the buttons reads as a
+           failed load, and the absence of a table is a fact worth printing. */
+        !closed ? h('details', { class: 'weekhours', open: !week },
           h('summary', null,
             h('span', { class: 'open-dot' + (openNow && openNow.open ? ' live' : '') }),
             h('span', { class: 'wh-v' + (openNow && openNow.open ? ' is-open' : '') },
               (openNow ? (openNow.open ? 'Open now' : 'Closed now') : 'Hours')),
             h('span', { class: 'wh-today' }, todayHours == null ? ''
-              : (todayHours.length ? todayHours.map(prettyWindow).join(', ') : 'closed today'))),
+              : (todayHours.length ? sortedWindows(todayHours).map(prettyWindow).join(', ') : 'closed today'))),
           h('div', { class: 'wh-list' }, DAY_KEYS.map(k => h('div', { class: 'wh-row' },
             h('span', { class: 'wh-d' }, DAY_NAME[k]),
-            h('span', { class: 'wh-h' }, week[k] == null ? 'Not printed'
-              : (week[k].length ? week[k].map(prettyWindow).join(', ') : 'Closed')))))) : null,
+            h('span', { class: 'wh-h' }, (week ? week[k] : null) == null ? 'Not printed'
+              : (week[k].length ? sortedWindows(week[k]).map(prettyWindow).join(', ') : 'Closed')))))) : null,
         h('div', { class: 'detail-rating' },
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
@@ -5024,7 +5315,9 @@ async function renderPlace(slug, rawIdx) {
             ? h('span', { class: 'of' }, reviewSource(row)
                 ? `${num(row.review_count)} ratings on ${reviewSource(row)}`
                 : `${num(row.review_count)} ratings`)
-            : null,
+            : (noCountTier(row)
+                ? h('span', { class: 'of' }, `Rating from ${listingSource(row)} \u00b7 no review count yet`)
+                : null),
           h('span', { class: 'band' }, ratingWord(row.rating))),
         actions,
         /* One photograph, one credit, one line, printed whenever the row carries
@@ -5033,7 +5326,8 @@ async function renderPlace(slug, rawIdx) {
            A credit that belongs to one image still prints only when there is
            one image for it to belong to. */
         (viewerCredit(null, row) || (stripShots.length === 1 ? viewerCredit(stripShots[0], row) : ''))
-          ? h('p', { class: 'credit' }, viewerCredit(null, row) || viewerCredit(stripShots[0], row))
+          ? h('a', { class: 'credit', href: '#/licences', style: 'display:block' },
+              viewerCredit(null, row) || viewerCredit(stripShots[0], row))
           : null,
         usefulDesc(row) ? h('p', { class: 'desc', 'data-price': usefulDesc(row) }, priceText(usefulDesc(row))) : null,
         facts,
@@ -5047,6 +5341,23 @@ function reviewSource(row) {
   const s = proper(row.rating_source);
   if (!s) return '';
   return /^(district|zomato|swiggy)$/i.test(s) ? '' : s;
+}
+
+/* A listing site can sell a place a rating without a buyer record: District and
+   the delivery apps print a number and no review count. Such a row has not
+   failed the floor, it is a row we cannot measure yet, and the tab names it
+   instead of counting it among the ones under the line. His ruling, 29 Dec:
+   "a row whose rating comes from District, Zomato or Swiggy with no review
+   count sorts below rows that clear the floor, keeps its rating visible, and
+   carries its own line rather than being counted as a failure." */
+function listingSource(row) {
+  const s = proper(row && (row.source || row.rating_source || ''));
+  if (!s) return '';
+  return /^(district|zomato|swiggy)$/i.test(s) ? s : '';
+}
+function noCountTier(row) {
+  if (!row || row.rating == null || row.review_count != null) return false;
+  return !!listingSource(row);
 }
 
 /* BY and BY-SA images must name the photographer; public domain ones need nothing. */
@@ -5142,7 +5453,6 @@ function renderSaved() {
   view.classList.add('is-entering');
 
   const items = Object.values(state.saved)
-    .filter(it => meetsFloor(it))
     .sort((a, b) => (b.at || 0) - (a.at || 0));
   view.append(h('div', { class: 'pagehead' },
     h('a', { class: 'backbtn', href: '#/', style: 'margin-left:0' }, icon('back'), 'Cities'),
@@ -5619,7 +5929,12 @@ async function boot() {
     const stamp = cutStamp(idx);
     if (stamp) DATA_V = stamp;
     state.index = idx;
-    state.entries = (idx.index || []).map(e => Object.assign({}, e, { slug: String(e.file).replace(/\.json$/, '') }));
+    /* A city with nothing in it is not a city the app can keep its promise on:
+       it opens to an empty page. The index drops these, and the list drops them
+       again here, so a stale or half-written index cannot put one on screen. */
+    state.entries = (idx.index || [])
+      .filter(e => (Number(e.rows) || 0) > 0)
+      .map(e => Object.assign({}, e, { slug: String(e.file).replace(/\.json$/, '') }));
     state.countries = [...new Set(state.entries.map(e => e.country))];
     if (!state.entries.length) throw new Error('the index is empty');
     diagStep('index:' + state.entries.length);
