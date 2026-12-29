@@ -1,0 +1,767 @@
+{
+ "audited_at": "2026-12-29",
+ "cities_with_live_hours": 93,
+ "live_rows_with_hours": 14487,
+ "cities_with_raw_text_held": 10,
+ "rows_changing_in_held_cities": 0,
+ "structural_defects": [
+  {
+   "city": "noida",
+   "row": "Olympia Swim | Omega 1",
+   "days": "mon-fri",
+   "ranges": "05:00-07:45 then 00:30-21:45"
+  },
+  {
+   "city": "mumbai",
+   "row": "Shree Thaker Bhojanalay",
+   "days": "mon,tue,sun",
+   "ranges": "11:30-15:30 twice"
+  }
+ ],
+ "cities": [
+  {
+   "city": "rome",
+   "live_rows_with_hours": 600,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bengaluru",
+   "live_rows_with_hours": 504,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "delhi",
+   "live_rows_with_hours": 486,
+   "raw_text_held": true,
+   "rows_reparsed": 95,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "dubai",
+   "live_rows_with_hours": 465,
+   "raw_text_held": true,
+   "rows_reparsed": 18,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "bali",
+   "live_rows_with_hours": 413,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "mumbai",
+   "live_rows_with_hours": 387,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "milan",
+   "live_rows_with_hours": 382,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "venice",
+   "live_rows_with_hours": 372,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "barcelona",
+   "live_rows_with_hours": 360,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "istanbul",
+   "live_rows_with_hours": 359,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "florence",
+   "live_rows_with_hours": 358,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "london",
+   "live_rows_with_hours": 340,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "paris",
+   "live_rows_with_hours": 338,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "goa",
+   "live_rows_with_hours": 337,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "lisbon",
+   "live_rows_with_hours": 320,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "madrid",
+   "live_rows_with_hours": 318,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "hyderabad",
+   "live_rows_with_hours": 304,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "budapest",
+   "live_rows_with_hours": 301,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "pune",
+   "live_rows_with_hours": 299,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "naples",
+   "live_rows_with_hours": 299,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "berlin",
+   "live_rows_with_hours": 285,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bologna",
+   "live_rows_with_hours": 284,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "krakow",
+   "live_rows_with_hours": 269,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "hamburg",
+   "live_rows_with_hours": 264,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "turin",
+   "live_rows_with_hours": 262,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "kolkata",
+   "live_rows_with_hours": 236,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "malaga",
+   "live_rows_with_hours": 226,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "prague",
+   "live_rows_with_hours": 212,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "athens",
+   "live_rows_with_hours": 187,
+   "raw_text_held": true,
+   "rows_reparsed": 186,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "warsaw",
+   "live_rows_with_hours": 186,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "gurgaon",
+   "live_rows_with_hours": 185,
+   "raw_text_held": true,
+   "rows_reparsed": 60,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "ghaziabad",
+   "live_rows_with_hours": 180,
+   "raw_text_held": true,
+   "rows_reparsed": 62,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "singapore",
+   "live_rows_with_hours": 177,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "valencia",
+   "live_rows_with_hours": 176,
+   "raw_text_held": true,
+   "rows_reparsed": 176,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "vienna",
+   "live_rows_with_hours": 173,
+   "raw_text_held": true,
+   "rows_reparsed": 173,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "ahmedabad",
+   "live_rows_with_hours": 172,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "faridabad",
+   "live_rows_with_hours": 149,
+   "raw_text_held": true,
+   "rows_reparsed": 20,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "bangkok",
+   "live_rows_with_hours": 149,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "new-york-city",
+   "live_rows_with_hours": 145,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "noida",
+   "live_rows_with_hours": 143,
+   "raw_text_held": true,
+   "rows_reparsed": 40,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "tokyo",
+   "live_rows_with_hours": 135,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "chennai",
+   "live_rows_with_hours": 132,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "tallinn",
+   "live_rows_with_hours": 128,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "rotterdam",
+   "live_rows_with_hours": 126,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "montreal",
+   "live_rows_with_hours": 124,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "riga",
+   "live_rows_with_hours": 123,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "montpellier",
+   "live_rows_with_hours": 122,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "amsterdam",
+   "live_rows_with_hours": 120,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "jaipur",
+   "live_rows_with_hours": 118,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "odz",
+   "live_rows_with_hours": 118,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "leeds",
+   "live_rows_with_hours": 116,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bremen",
+   "live_rows_with_hours": 113,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "lahore",
+   "live_rows_with_hours": 112,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "brighton",
+   "live_rows_with_hours": 102,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "greater-noida",
+   "live_rows_with_hours": 95,
+   "raw_text_held": true,
+   "rows_reparsed": 76,
+   "would_change": 0,
+   "would_fill": 0
+  },
+  {
+   "city": "lecce",
+   "live_rows_with_hours": 90,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "funchal",
+   "live_rows_with_hours": 88,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "abu-dhabi",
+   "live_rows_with_hours": 81,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "lucknow",
+   "live_rows_with_hours": 77,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "zaragoza",
+   "live_rows_with_hours": 77,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "kochi",
+   "live_rows_with_hours": 76,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bari",
+   "live_rows_with_hours": 75,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "san-sebastian",
+   "live_rows_with_hours": 70,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "indore",
+   "live_rows_with_hours": 63,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "nantes",
+   "live_rows_with_hours": 62,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "chandigarh",
+   "live_rows_with_hours": 39,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "udaipur",
+   "live_rows_with_hours": 34,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "kaohsiung",
+   "live_rows_with_hours": 31,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "toronto",
+   "live_rows_with_hours": 29,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "osaka",
+   "live_rows_with_hours": 21,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "taipei",
+   "live_rows_with_hours": 21,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "washington-dc",
+   "live_rows_with_hours": 21,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bhubaneswar",
+   "live_rows_with_hours": 20,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "nagpur",
+   "live_rows_with_hours": 19,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "patna",
+   "live_rows_with_hours": 14,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "dehradun",
+   "live_rows_with_hours": 13,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "visakhapatnam",
+   "live_rows_with_hours": 10,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "ranchi",
+   "live_rows_with_hours": 9,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "guwahati",
+   "live_rows_with_hours": 8,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "agra",
+   "live_rows_with_hours": 7,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "mysuru",
+   "live_rows_with_hours": 7,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "varanasi",
+   "live_rows_with_hours": 6,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bhopal",
+   "live_rows_with_hours": 5,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "jodhpur",
+   "live_rows_with_hours": 5,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "kanpur",
+   "live_rows_with_hours": 5,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "ludhiana",
+   "live_rows_with_hours": 5,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "vadodara",
+   "live_rows_with_hours": 5,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "vijayawada",
+   "live_rows_with_hours": 3,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "amritsar",
+   "live_rows_with_hours": 1,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "bikaner",
+   "live_rows_with_hours": 1,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "kannur",
+   "live_rows_with_hours": 1,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "kolhapur",
+   "live_rows_with_hours": 1,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  },
+  {
+   "city": "sharjah",
+   "live_rows_with_hours": 1,
+   "raw_text_held": false,
+   "rows_reparsed": null,
+   "would_change": null,
+   "would_fill": null
+  }
+ ]
+}
