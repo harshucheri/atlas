@@ -92,3 +92,19 @@ it falls outside; a row without one cannot be geography-tested, so the box test
 does not apply, the row is admitted on its provenance, and it is marked
 `coordinate_free`. It still has to pass the venue tests. Barcelona and Thane are
 admitted that way, with coordinates on their rows as the real backlog.
+
+## When the pad and the address disagree, the address wins
+
+The 12 km pad is a cheap proxy for "is this row in this city". A place page's own
+address is the fact itself. So a row outside the box whose page names the city is
+admitted, with the address string kept on the row (`address_admitted`) so a
+future reader sees why without hunting for a patch record; and a row inside the
+pad whose address names a different city, district or municipal corporation is
+refused regardless of distance.
+
+Worked example, 29 Dec: four Mumbai rows arrived inside a widened pad - Nalasopara
+in Vasai-Virar, Virar, Ambernath in Thane district, and one at pin 412106 in Bhor,
+Pune district, about 100 km away - and the address test refused all four while
+admitting Riverland Dubai, Mount Batur and Besakih Temple, each well outside its
+box and each named in its own address. The pad was doing the box's job badly; the
+address does it properly.
