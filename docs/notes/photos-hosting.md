@@ -107,3 +107,7 @@ under 1000 on the long edge and exits non-zero. Older frames from the base inges
 ## Hotlinked frames are photographs too
 
 A row with no curated `photo_file` still draws a picture: `rowImages()` falls back to `imgs`, then `img`, then `photo`, all hotlinked from the place's Google gallery. Those rows count as framed for a reader, and they sit in the weakest rights position in the atlas - no licence, and a URL we do not control that can rot. Any licensing question about the atlas photographs covers these rows as well as the curated frames we host.
+
+## A search link that does not open its place panel
+
+Some Maps search links land on the results list rather than opening the place panel, and a plain harvest reads an empty panel. Opening the search and clicking through to the place works where the harvest did not. Use that route for a search-link row instead of recording it as frameless - it is what produced the Jehangir Art Gallery frontage on 29 Dec.
