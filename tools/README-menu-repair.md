@@ -381,6 +381,17 @@ and why the 42 files whose page no longer serves a deck sit at 0 in
   their venues no longer matched the live dish set - the note was true when it
   was written and the corpus moved underneath it. State what a patch was built
   against, with the commit, so the next reader can tell staleness from a lie.
+- Run `tools/menu_swap_check.py` over the city files. A swap is a menu on the
+  wrong venue's row: both menus valid, both venues valid, only the pairing
+  wrong, so no other check sees it. The signature is two venues of different
+  brands in one city sharing a dish set at 0.7 or more, usually at the same
+  index or one apart. Brand families are reported separately - a chain shares
+  its menu legitimately - and the check reports rather than fails a build.
+- A pair is not a fix. Read each venue's own deck before changing either row,
+  then replace from the deck and retire the wrong rows with a note naming what
+  they were. Chianti and Burma Burma are the worked example: the 19 stored
+  rows are Chianti's white wine list, printed on Chianti's own page 1, sitting
+  on Burma Burma's row - a teetotal Burmese restaurant with a wine list.
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
