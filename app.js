@@ -2062,7 +2062,7 @@ function hotelCard(entry, row) {
   const art = photoArt(photo, null, () => emptyArt(row, entry), 'hotel-art');
   const score = row.rating == null ? null : Number(row.rating);
   const scale = row.rating_scale || 10;
-  const src = (row.review_count_source || '').trim();
+  const src = sourceName(row.review_count_source);
   const meta = h('div', { class: 'hotel-meta' },
     score != null ? h('span', { class: 'hotel-score' }, score.toFixed(1), h('span', { class: 'hotel-of' }, '/' + scale)) : null,
     src ? h('span', { class: 'hotel-src' }, src) : null,
@@ -3738,6 +3738,7 @@ async function renderCity(slug, tab, area) {
   if (storedView !== 'grid' && storedView !== 'area') storedView = null;
   const viewSwitch = h('div', { class: 'viewswitch', role: 'group', 'aria-label': 'How to show this city' });
   function paintViewSwitch() {
+    viewSwitch.hidden = kind === 'hotel';
     viewSwitch.innerHTML = '';
     for (const [v, label] of [['grid', 'Grid'], ['area', 'By area']]) {
       viewSwitch.append(h('button', {
@@ -3928,6 +3929,10 @@ async function renderCity(slug, tab, area) {
   let pickerTotal = 0;
 
   function drawPicker(items, total) {
+    /* Hotels carry no area of their own, so an area picker over them is a row of
+       chips that cannot narrow anything. */
+    if (kind === 'hotel') { picker.hidden = true; picker.innerHTML = ''; return; }
+    picker.hidden = false;
     const keep = picker.scrollLeft;
     picker.innerHTML = '';
     pickerItems = items;
@@ -4031,6 +4036,10 @@ async function renderCity(slug, tab, area) {
 
   function paint() {
     const tabRows = all.filter(r => canonKind(r.kind) === kind);
+    /* A hotel is not found by walking a district; it is booked before the trip.
+       With most hotel rows carrying no area, the grouped view falls back to
+       star-rating brackets, which say nothing about where anything is. */
+    if (kind === 'hotel') state.cityView = 'grid';
     if (!state.cityView) {
       const withPhoto = tabRows.filter(r => rowImages(r).length).length;
       state.cityView = storedView || (tabRows.length && withPhoto / tabRows.length >= 0.6 ? 'area' : 'grid');
@@ -4133,7 +4142,7 @@ async function renderCity(slug, tab, area) {
         const noun = kind === 'hotel' ? 'hotel' : 'place';
         box.append(h('div', { class: 'areahead' },
           h('span', { class: 'areaname' }, gname),
-          h('span', { class: 'areacount' }, `${g.list.length} ${noun}${g.list.length === 1 ? '' : 's'}`)));
+          h('span', { class: 'areacount' }, `${g.list.length} of ${shown.length} ${noun}${shown.length === 1 ? '' : 's'}`)));
       }
       const cards = h('div', { class: (kind === 'hotel' ? 'cards hotelcards' : 'cards') + (byAreaView ? ' areastrip' : '') });
       let nav = null;
@@ -5253,7 +5262,7 @@ async function renderHotel(slug, idx) {
           icon('star', 'fill'),
           h('span', { class: 'of' }, '/' + scale),
           row.review_count != null
-            ? h('span', { class: 'of' }, `${num(row.review_count)} reviews${row.review_count_source ? ' on ' + row.review_count_source : ''}`) : null),
+            ? h('span', { class: 'of' }, `${num(row.review_count)} reviews${sourceName(row.review_count_source) ? ' on ' + sourceName(row.review_count_source) : ''}`) : null),
         bars.length ? h('div', { class: 'barbox' }, ...bars) : null,
         blurb ? h('p', { class: 'desc' }, blurb) : null,
         row.address ? h('p', { class: 'hotel-addr' }, row.address) : null,
@@ -5492,9 +5501,20 @@ async function renderPlace(slug, rawIdx) {
 
 /* Where a score came from is the guest's business only when it is somebody
    else's number: the guide's own source never appears. */
+/* A field that holds an identifier is not a source name. Fifteen Paris hotel
+   rows carried "booking-search-card" where the rest of the corpus carries
+   "Booking.com", and the card printed the identifier as if it were a site. */
+function sourceName(v) {
+  const s = String(v || '').trim();
+  if (!s) return '';
+  if (/[_-]/.test(s) || /^[a-z0-9 ]+$/.test(s)) return '';
+  return s;
+}
+
 function reviewSource(row) {
   const s = proper(row.rating_source);
   if (!s) return '';
+  if (!sourceName(s)) return '';
   return /^(district|zomato|swiggy)$/i.test(s) ? '' : s;
 }
 

@@ -1,0 +1,2005 @@
+/* The Good Places — field-guide styling.
+   Warm paper, one ink, one accent. Serif for names, sans for facts. */
+
+:root {
+  --paper: #f6f2ea;
+  --paper-2: #f1ebdf;
+  --card: #fffdf8;
+  --ink: #191712;
+  --ink2: #5d5749;
+  --ink3: #8d8574;
+  --line: #e8e1d2;
+  --line2: #f0ebdf;
+  --accent: #a63c1c;
+  --accent-2: #c2542f;
+  --accent-soft: #f6e5d9;
+  --veg: #2c6642;
+  --veg-soft: #e2efe5;
+  --field: #efe9dc;
+  --sheet: #fffdf8;
+  --shadow: 0 1px 2px rgba(28, 22, 10, .05), 0 10px 26px -16px rgba(28, 22, 10, .18);
+  --shadow-lift: 0 2px 4px rgba(28, 22, 10, .06), 0 18px 40px -20px rgba(28, 22, 10, .26);
+  --head: 56px;
+  --tap: 44px;
+  --radius: 16px;
+  --serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --gutter: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #100f0d;
+    --paper-2: #171612;
+    --card: #1a1915;
+    --ink: #f4efe4;
+    --ink2: #a8a091;
+    --ink3: #7c7466;
+    --line: #2a2822;
+    --line2: #211f1a;
+    --accent: #e8835b;
+    --accent-2: #f09a76;
+    --accent-soft: #33221a;
+    --veg: #7dbf95;
+    --veg-soft: #1d2c22;
+    --field: #1e1c17;
+    --sheet: #1a1915;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 26px -16px rgba(0, 0, 0, .6);
+    --shadow-lift: 0 2px 4px rgba(0, 0, 0, .4), 0 18px 40px -20px rgba(0, 0, 0, .7);
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.45 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: calc(28px + env(safe-area-inset-bottom));
+  overscroll-behavior-y: none;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; -webkit-appearance: none; appearance: none; }
+h1, h2, h3, p { margin: 0; }
+svg.ic { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: 0 0 auto; }
+svg.ic.fill { fill: currentColor; stroke: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
+
+/* ---------- top bar ---------- */
+
+.topbar {
+  position: sticky; top: 0; z-index: 30;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  height: var(--head);
+  padding: 0 var(--gutter);
+  padding-top: env(safe-area-inset-top);
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 200ms ease;
+}
+.topbar[data-scrolled="1"] { border-bottom-color: var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); }
+.brand-mark { width: 21px; height: 21px; color: var(--accent); flex: 0 0 auto; }
+.brand-name { font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+.topnav { display: flex; align-items: center; gap: 6px; }
+.navpill {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 34px; padding: 0 11px 0 9px;
+  border: 1px solid var(--line); border-radius: 999px;
+  font-size: 13px; color: var(--ink2); background: var(--card);
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+.navpill .ic { width: 17px; height: 17px; }
+.navpill[aria-current="page"] { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 34%, var(--line)); background: var(--accent-soft); }
+.navcount { font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--accent); }
+.curbtn {
+  font: inherit; font-size: 13px; font-weight: 650; letter-spacing: normal;
+  padding: 0 10px; cursor: pointer; color: var(--ink2);
+}
+.currow {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 12px 4px; border: 0; border-bottom: 1px solid var(--line2);
+  background: none; font: inherit; text-align: left; color: var(--ink);
+}
+.currow:last-of-type { border-bottom: 0; }
+.curcode { font-weight: 650; width: 46px; letter-spacing: normal; }
+.curname { flex: 1 1 auto; color: var(--ink2); font-size: 13px; }
+.cursym { color: var(--ink3); font-variant-numeric: tabular-nums; }
+.currow[aria-pressed="true"] { color: var(--accent); }
+.currow[aria-pressed="true"] .curname { color: var(--accent); }
+
+.navplus {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 999px;
+  background: var(--ink); color: var(--paper);
+  transition: transform 160ms var(--ease), opacity 160ms ease;
+}
+.navplus .ic { width: 18px; height: 18px; stroke-width: 2; }
+.navplus:active { transform: scale(.94); }
+
+/* the build stamp: small, quiet, and the quickest way to tell which shell is running */
+.build { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
+/* ---------- shell ---------- */
+
+.view { max-width: 660px; margin: 0 auto; padding: 0 0 8px; }
+.pad { padding-left: 18px; padding-right: 18px; }
+.is-entering { animation: rise 320ms var(--ease) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .is-entering { animation: none; } }
+
+.eyebrow {
+  font-size: 11px; font-weight: 650; letter-spacing: normal; text-transform: none;
+  color: var(--ink3);
+}
+.note { color: var(--ink2); font-size: 15px; line-height: 1.55; }
+
+.addlink-row { margin: 14px 0 0; }
+.addlink {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 38px; padding: 0 14px; border-radius: 999px;
+  border: 1px dashed color-mix(in srgb, var(--ink3) 40%, var(--line));
+  color: var(--ink2); font-size: 13px; font-weight: 550;
+}
+.addlink .ic { width: 15px; height: 15px; }
+.addlink:active { background: var(--field); }
+
+/* ---------- home ---------- */
+
+.hero { position: relative; }
+body[data-searching="1"] .hero { display: none; }
+.hero-art { position: relative; height: 336px; overflow: hidden; background: var(--field); }
+.hero-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero-art::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(18,12,6,.40) 0%, rgba(18,12,6,.02) 24%, rgba(18,12,6,.18) 52%, rgba(18,12,6,.46) 76%, rgba(18,12,6,.62) 100%);
+}
+.hero-copy { position: absolute; left: 0; right: 0; bottom: 34px; padding: 0 18px; color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,.42), 0 6px 22px rgba(0,0,0,.34); }
+.hero-kicker {
+  margin: 0 0 6px; font-size: 11px; font-weight: 650; letter-spacing: normal;
+  text-transform: none; color: rgba(255,255,255,.86);
+}
+.hero h1 {
+  font-family: var(--serif);
+  font-size: 34px; line-height: 1.02; font-weight: 600; letter-spacing: -.03em;
+  margin: 0; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.22);
+}
+.hero-line {
+  margin: 2px 0 0; padding: 0 18px;
+  font-size: 13px; color: var(--ink3); font-variant-numeric: tabular-nums;
+}
+body[data-searching="1"] .hero-line { display: none; }
+body[data-screen="home"] .brand-name { display: none; }
+
+.searchwrap {
+  padding: 12px 0 10px; position: sticky; top: var(--head); z-index: 20;
+  background: var(--paper);
+  margin-top: -22px; border-radius: 22px 22px 0 0;
+}
+body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-top: 18px; }
+.sugrow { display: flex; flex-wrap: wrap; gap: 7px; padding: 10px 0 0; max-width: 100%; }
+.sug {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px;
+  height: 32px; padding: 0 12px; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--line);
+  font-size: 13px; font-weight: 550; color: var(--ink); white-space: nowrap;
+}
+.sug[aria-pressed="true"] { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 34%, var(--line)); color: var(--accent); }
+.sug:active { opacity: .7; }
+.sug-n { font-size: 11px; font-variant-numeric: tabular-nums; color: var(--ink3); font-weight: 500; }
+.sug[aria-pressed="true"] .sug-n { color: color-mix(in srgb, var(--accent) 70%, var(--ink3)); }
+
+.searchbar {
+  display: flex; align-items: center; gap: 10px;
+  height: 48px; padding: 0 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+.searchbar:focus-within { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); box-shadow: var(--shadow-lift); }
+.searchbar .ic { color: var(--ink3); }
+.searchbar input, .searchbar input[type="search"] {
+  flex: 1 1 auto; min-width: 0; height: 100%;
+  border: 0; background: none; box-shadow: none; border-radius: 0;
+  outline: none; font-size: 17px; color: var(--ink); padding: 0;
+  -webkit-appearance: none; appearance: none;
+}
+.searchbar input::placeholder { color: var(--ink3); }
+.searchbar input::-webkit-search-cancel-button { display: none; }
+.searchclear {
+  border: 0; background: var(--field); color: var(--ink2);
+  width: 24px; height: 24px; border-radius: 999px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.searchclear .ic { width: 14px; height: 14px; stroke-width: 2; }
+
+.findrow { display: flex; gap: 6px; padding: 12px 14px 0; }
+.findbtn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  flex: 1 1 0; min-width: 0; white-space: nowrap;
+  height: 40px; padding: 0 8px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card);
+  font-size: 13px; font-weight: 550; color: var(--ink2); cursor: pointer;
+  box-shadow: var(--shadow); letter-spacing: -.01em;
+  transition: transform 150ms var(--ease), border-color 150ms ease, color 150ms ease;
+}
+.findbtn .ic { width: 15px; height: 15px; flex: 0 0 auto; color: var(--accent); }
+.findbtn:active { transform: scale(.97); }
+.findbtn[disabled] { opacity: .6; }
+.picker-search { padding: 4px 18px 10px; }
+.city-state {
+  margin-left: 7px; font-size: 11px; font-weight: 500;
+  color: var(--ink3); letter-spacing: normal;
+}
+.resultcity-name .city-state { font-size: 11px; }
+.pickerlist { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 0 18px 18px; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.pickerrow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 12px 0; min-height: 48px; border-bottom: 1px solid var(--line2); }
+.pickercountry { max-width: 54%; overflow: hidden; text-overflow: ellipsis; }
+.pickername { font-size: 17px; font-weight: 550; letter-spacing: -.01em; }
+.pickercountry { font-size: 13px; color: var(--ink3); white-space: nowrap; }
+
+/* rails */
+.railhead { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 26px 18px 12px; }
+.railhead h2 { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+.railhead span { font-size: 13px; color: var(--ink3); }
+.rail {
+  display: flex; flex-wrap: wrap; gap: 11px; padding: 2px 18px 4px;
+  max-width: 100%;
+}
+.rail::-webkit-scrollbar { display: none; }
+.railcard {
+  flex: 0 0 auto; width: 146px; scroll-snap-align: start;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  overflow: hidden; box-shadow: var(--shadow);
+  transition: transform 180ms var(--ease), box-shadow 180ms ease;
+}
+.railcard:active { transform: scale(.975); }
+.railart { height: 92px; display: block; }
+.railart svg { display: block; width: 100%; height: 100%; }
+.railtxt { padding: 9px 11px 11px; }
+.railname { font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.railmeta { font-size: 11px; color: var(--ink3); margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+/* country + city grid */
+.sentinel { height: 1px; }
+.citygrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 2px 18px 8px; }
+.citygrid > * { min-width: 0; }
+.citycard {
+  background: var(--card); border: 1px solid var(--line); border-radius: 15px;
+  overflow: hidden; box-shadow: var(--shadow);
+  transition: transform 180ms var(--ease), box-shadow 180ms ease;
+}
+.citycard:active { transform: scale(.976); }
+.citycard-art { aspect-ratio: 4 / 3; background: var(--field); }
+.citycard-art svg, .citycard-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.citycard-body { padding: 9px 11px 11px; }
+.citycard-name {
+  font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: -.012em; line-height: 1.15;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.citycard-meta { font-size: 11px; color: var(--ink3); margin-top: 3px; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* country + city list */
+.countryhead {
+  position: sticky; top: var(--head); z-index: 10;
+  display: flex; align-items: center; gap: 10px;
+  margin: 0; padding: 14px 18px 8px;
+  background: linear-gradient(var(--paper) 68%, color-mix(in srgb, var(--paper) 0%, transparent));
+  font-size: 11px; font-weight: 650; letter-spacing: normal; text-transform: none; color: var(--ink3);
+}
+.countryhead::after { content: ""; flex: 1 1 auto; height: 1px; background: var(--line); }
+.citylist { padding: 0 18px; }
+.city {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 0; min-height: 56px;
+  border-bottom: 1px solid var(--line2);
+  transition: opacity 140ms ease;
+}
+.city:active { opacity: .55; }
+.city-body { flex: 1 1 auto; min-width: 0; }
+.city-name { font-size: 17px; font-weight: 600; letter-spacing: -.012em; line-height: 1.25; }
+.city-meta { font-size: 13px; color: var(--ink3); margin-top: 3px; font-variant-numeric: tabular-nums; }
+.city-go { color: var(--ink3); display: inline-flex; }
+.city-go .ic { width: 17px; height: 17px; }
+
+/* ---------- hotel cards ---------- */
+
+.hotelcards { gap: 14px; }
+.hotelcard {
+  display: block; background: var(--card); border: 1px solid var(--line);
+  border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);
+}
+.hotelcard:active { transform: scale(.99); }
+.hotel-art { position: relative; aspect-ratio: 16 / 10; background: var(--field); overflow: hidden; }
+.hotel-art-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* The hotel card uses the same <img class="place-thumb"> as every other kind.
+   The sizing rules were written for .place-art .place-thumb and for the older
+   .hotel-art-img, so inside .hotel-art the photograph rendered at its intrinsic
+   54 pixels in a 741-pixel frame and the card read as an empty beige slab. */
+.hotel-art img, .hotel-art .place-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hotel-art-none {
+  width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+  background: repeating-linear-gradient(135deg, var(--field) 0 10px, color-mix(in srgb, var(--field) 70%, var(--line)) 10px 20px);
+  color: var(--ink3); font-size: 11px; letter-spacing: normal; text-transform: none;
+}
+.hotel-body { padding: 11px 13px 13px; }
+.hotel-name {
+  font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: -.014em;
+  line-height: 1.2; margin: 0;
+}
+.hotel-line { margin: 4px 0 0; font-size: 13px; color: var(--ink3); }
+.hotel-line .sep { margin: 0 4px; }
+.hotel-meta { display: flex; align-items: baseline; gap: 7px; margin-top: 7px; flex-wrap: wrap; }
+.hotel-score { font-size: 15px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.hotel-of { font-size: 11px; font-weight: 600; color: var(--ink3); margin-left: 1px; }
+.hotel-src { font-size: 11px; color: var(--ink2); }
+.hotel-reviews { font-size: 11px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.hotel-price { margin: 7px 0 0; font-size: 13px; color: var(--ink2); line-height: 1.4; }
+
+/* ---------- city screen ---------- */
+
+.cityhero { position: relative; margin-bottom: 0; --cityart: 236px; }
+.cityart { height: var(--cityart); display: block; position: relative; overflow: hidden; background: var(--field); }
+.cityart svg { display: block; width: 100%; height: 100%; }
+.cityart::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(18,12,6,.40) 0%, rgba(18,12,6,0) 34%, rgba(18,12,6,.10) 60%, rgba(18,12,6,.66) 100%);
+}
+.cityhero-in {
+  position: absolute; left: 0; right: 0; top: 0; height: var(--cityart);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 0 18px 16px; color: #fff;
+}
+.cityhero-in h1 {
+  font-family: var(--serif); font-size: 34px; line-height: 1.03; font-weight: 600; letter-spacing: -.03em;
+  margin: 4px 0 0; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.22);
+}
+.cityhero-in .sub { font-size: 13px; color: rgba(255,255,255,.9); margin-top: 6px; font-variant-numeric: tabular-nums; }
+.cityhero-in .eyebrow { color: rgba(255,255,255,.84); }
+
+.backbtn {
+  display: inline-flex; align-items: center; gap: 4px;
+  height: 34px; padding: 0 12px 0 8px; margin: 12px 18px 0;
+  border-radius: 999px; background: color-mix(in srgb, var(--card) 72%, transparent);
+  border: 1px solid var(--line); font-size: 13px; color: var(--ink2);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.backbtn .ic { width: 17px; height: 17px; }
+.backbtn:active { background: var(--card); }
+
+.stickybar { position: sticky; top: var(--head); z-index: 18; background: var(--paper); padding: 12px 18px 10px; }
+.stickybar .filterbar { padding: 10px 0 0; }
+.cityhero .backbtn, .detail-hero .backbtn {
+  position: absolute; top: 12px; left: 18px; margin: 0; z-index: 3;
+  background: rgba(255, 253, 248, .88); color: #3b362c; border-color: rgba(0, 0, 0, .07);
+}
+.place-thumb { width: 54px; height: 54px; border-radius: 10px; object-fit: cover; flex: 0 0 auto; background: var(--field); }
+.detail-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.detail-art.has-photo { height: 250px; }
+.cover-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.railart img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery { display: flex; gap: 8px; overflow-x: auto; margin-top: 18px; padding-bottom: 2px; scrollbar-width: none; }
+.gallery::-webkit-scrollbar { display: none; }
+.gallery-img { flex: 0 0 auto; width: 47%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); background: var(--field); }
+.credit { margin-top: 10px; font-size: 11px; color: var(--ink3); line-height: 1.45; }
+.cover-credit { padding: 6px 18px 0; font-size: 11px; color: var(--ink3); }
+
+.tabs {
+  display: flex; gap: 3px; padding: 3px;
+  background: var(--field); border-radius: 13px;
+}
+.tab {
+  flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  height: 42px; border: 0; border-radius: 10px; background: transparent;
+  font-size: 15px; font-weight: 550; color: var(--ink2); cursor: pointer;
+  transition: background-color 200ms var(--ease), color 200ms ease, box-shadow 200ms ease;
+}
+.tab[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(28,22,10,.1); }
+.tab-n { font-size: 11px; font-variant-numeric: tabular-nums; color: var(--ink3); font-weight: 500; }
+.tab[aria-selected="true"] .tab-n { color: var(--ink2); }
+
+.filterbar { display: flex; align-items: center; gap: 8px; padding: 10px 18px 8px; }
+.chipbtn {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 40px; padding: 0 14px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  font-size: 13px; color: var(--ink2); cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease;
+}
+.chipbtn .ic { width: 16px; height: 16px; }
+.chipbtn[data-active="1"] { border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); color: var(--accent); background: var(--accent-soft); }
+.chipbtn .count { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.resetbtn {
+  border: 0; background: none; height: 40px; padding: 0 8px;
+  font-size: 13px; color: var(--ink2); text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.matchline { margin-left: auto; font-size: 13px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+
+/* ---------- place cards ---------- */
+
+.area { padding: 0 18px; }
+.areahead { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 16px 0 8px; }
+.areaname { font-size: 11px; font-weight: 650; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.areacount { font-size: 11px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+.cards > * { min-width: 0; }
+
+.place-wrap { position: relative; display: block; min-width: 0; max-width: 100%; }
+.place { display: block; padding: 0; }
+/* A block, not a flex box. A child's height: 100% inside a flex parent whose
+   own height comes from an aspect ratio cannot be resolved - the two wait on
+   each other and the frame collapses to the image's line box, which is how a
+   photograph ends up as a band. As a block the height comes from the width and
+   the ratio, so it is definite, the percentage resolves, and the frame holds
+   its shape before the picture arrives as well as after. */
+.place-art {
+  /* The frame's height comes from padding, never from its content: a card with
+     no photograph, a photograph that is portrait, and a photograph that is a
+     panorama all draw the same box. aspect-ratio could not promise that inside
+     a sideways strip, where the card is a stretched flex item: the box took the
+     image's own height, so a photo drew as a band and a blank drew nothing. */
+  position: relative; height: 0; padding-top: 75%; border-radius: 13px; overflow: hidden;
+  background: var(--field); display: block;
+}
+.place-art img, .place-art .place-thumb {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.place-art .place-thumb.none { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.place-initial {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-family: var(--serif); font-size: 34px; line-height: 1; color: var(--ink3);
+  opacity: .42; letter-spacing: -.02em;
+}
+/* No photograph is not a broken card: a small drawn mark at low opacity sits
+   where the picture would be, quiet enough to read as a choice. */
+/* The mark that stands in for a missing photograph centres itself now that the
+   box is no longer a flex container. */
+.place-glyph { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ink2); opacity: .22; }
+.place-glyph svg { width: 40px; height: 40px; stroke-width: 1.2; }
+.place-wrap:hover .place-glyph { opacity: .3; }
+.place-wrap:active .place-art { transform: scale(.985); }
+.place-art { transition: transform 180ms var(--ease); }
+.place-main { padding: 9px 2px 0; min-width: 0; }
+.place-name {
+  font-family: var(--serif);
+  font-size: 17px; font-weight: 600; line-height: 1.2; letter-spacing: normal;
+  display: block; overflow-wrap: anywhere;
+}
+.place-line {
+  margin-top: 3px; font-size: 13px; color: var(--ink3);
+  white-space: normal; overflow-wrap: anywhere;
+}
+
+/* The rating and the cost, under the name and the area. Two lines by design:
+   on a phone the pair does not fit on one, and cutting the cost off the end is
+   cutting the part that tells him whether he can afford the place. */
+.place-facts {
+  margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--ink3);
+}
+.pf-r { display: block; font-variant-numeric: tabular-nums; white-space: normal; }
+.pf-c { display: block; margin-top: 1px; color: var(--ink2); white-space: normal; }
+.place-meta {
+  margin-top: 5px; font-size: 13px; color: var(--ink2);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.place-meta > span { white-space: nowrap; }
+.place-meta .cat { text-transform: capitalize; }
+.place-meta .sep { color: var(--ink3); opacity: .6; margin: 0 5px; }
+.place-meta .area-name {
+  color: var(--ink3); display: inline-block; max-width: 58%;
+  overflow: hidden; text-overflow: ellipsis; vertical-align: bottom;
+}
+.place-meta .price { color: var(--ink2); font-variant-numeric: tabular-nums; }
+.vegdot {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 11px; font-weight: 600; color: var(--veg); background: var(--veg-soft);
+  padding: 2px 7px; border-radius: 999px; letter-spacing: normal;
+}
+.vegdot::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--veg); }
+.place-price { margin-top: 6px; font-size: 13px; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.place-side { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; padding-top: 1px; }
+.rating { display: inline-flex; align-items: center; gap: 3px; font-size: 15px; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.rating .ic { width: 13px; height: 13px; color: var(--accent); }
+.reviews { font-size: 11px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.save {
+  position: absolute; top: 6px; right: 6px; width: 40px; height: 40px;
+  border: 0; border-radius: 999px; cursor: pointer; z-index: 2;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  box-shadow: 0 1px 5px rgba(24, 18, 8, .18);
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--ink2); transition: color 160ms ease, transform 160ms var(--ease);
+}
+.save .ic { width: 19px; height: 19px; transition: transform 220ms var(--ease); }
+.save[aria-pressed="true"] { color: var(--accent); }
+.save[aria-pressed="true"] .ic { fill: currentColor; stroke: currentColor; transform: scale(1.06); }
+.save:active .ic { transform: scale(.82); }
+
+/* ---------- search results ---------- */
+
+.results { padding: 4px 18px 0; }
+.results-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 8px 0 2px; }
+.results-head h2 { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+.results-head .n { font-size: 13px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.resultcity { margin-top: 14px; }
+.resultcity-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 0 0 8px; }
+.resultcity-name { font-size: 13px; font-weight: 650; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.resultcity-name a { border-bottom: 1px solid var(--line); }
+.morelink {
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 8px;
+  font-size: 13px; color: var(--accent);
+}
+.empty { padding: 28px 18px; text-align: center; }
+.empty h2 { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.02em; }
+.empty p { margin-top: 8px; font-size: 15px; color: var(--ink2); }
+
+/* ---------- detail ---------- */
+
+.detail { padding-bottom: 30px; }
+.detail-hero { position: relative; }
+.detail-art { height: 128px; }
+.detail-art svg { display: block; width: 100%; height: 100%; }
+.detail-body { padding: 16px 18px 0; }
+.detail-body h1 { font-family: var(--serif); font-size: 34px; line-height: 1.1; font-weight: 600; letter-spacing: -.026em; }
+.detail-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-top: 9px; font-size: 13px; color: var(--ink2); }
+.detail-rating { display: flex; align-items: baseline; gap: 8px; margin-top: 16px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.detail-rating .big { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.detail-rating .ic { width: 16px; height: 16px; color: var(--accent); align-self: center; }
+.detail-rating .of { font-size: 13px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.detail-rating .band { margin-left: auto; font-size: 11px; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+.act {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  height: 46px; border-radius: 12px; border: 1px solid var(--line); background: var(--card);
+  font-size: 15px; font-weight: 550; cursor: pointer;
+  transition: transform 150ms var(--ease), background-color 150ms ease, border-color 150ms ease;
+}
+.act:active { transform: scale(.97); }
+.act .ic { width: 18px; height: 18px; }
+.act.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.act.saved { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 36%, var(--line)); background: var(--accent-soft); }
+.act.wide { grid-column: 1 / -1; }
+.facts { margin-top: 20px; border-top: 1px solid var(--line); }
+.fact { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line2); font-size: 15px; }
+.fact dt { flex: 0 0 92px; color: var(--ink3); font-size: 13px; letter-spacing: normal; text-transform: none; padding-top: 1px; }
+.fact dd { margin: 0; color: var(--ink); flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.desc { margin-top: 18px; font-size: 15px; line-height: 1.55; color: var(--ink2); }
+.detail-note { margin-top: 22px; font-size: 13px; color: var(--ink3); line-height: 1.5; }
+
+/* ---------- saved ---------- */
+
+.pagehead { padding: 24px 18px 0; }
+.pagehead h1 { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-weight: 600; letter-spacing: -.026em; }
+.pagehead p { margin-top: 9px; font-size: 15px; color: var(--ink2); }
+
+/* ---------- add form ---------- */
+
+.form { padding: 4px 18px 0; display: grid; gap: 14px; margin-top: 14px; }
+.field { display: grid; gap: 6px; }
+.field > label { font-size: 13px; font-weight: 600; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+input[type="text"], input[type="number"], input[type="url"], input[type="search"], select {
+  width: 100%; height: 46px; padding: 0 13px;
+  font-size: 17px; color: var(--ink); background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px;
+  -webkit-appearance: none; appearance: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+input:focus, select:focus { outline: none; border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent); }
+select { background-image: linear-gradient(45deg, transparent 50%, var(--ink3) 50%), linear-gradient(135deg, var(--ink3) 50%, transparent 50%); background-position: calc(100% - 18px) 20px, calc(100% - 13px) 20px; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }
+.btn {
+  height: 48px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--card); font-size: 17px; font-weight: 550; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  transition: transform 150ms var(--ease), background-color 150ms ease;
+}
+.btn:active { transform: scale(.98); }
+.btn-primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.sectiontitle { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 28px 18px 10px; }
+.sectiontitle h2 { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+.hint { padding: 0 18px; font-size: 13px; color: var(--ink3); line-height: 1.55; }
+.msg { margin: 0; font-size: 15px; line-height: 1.5; }
+.msg.bad { color: #b3261e; }
+@media (prefers-color-scheme: dark) { .msg.bad { color: #ff9a90; } }
+.msg.good { color: var(--accent); }
+.fileinput { padding: 10px 13px; font-size: 13px; color: var(--ink2); background: var(--card); border: 1px dashed var(--line); border-radius: 12px; width: 100%; }
+.added-list { padding: 0 18px; }
+.added-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line2); font-size: 15px; }
+.added-item button { border: 0; background: none; color: var(--ink2); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; height: 36px; cursor: pointer; }
+
+/* ---------- sheet ---------- */
+
+.sheet-backdrop {
+  position: fixed; inset: 0; z-index: 40;
+  background: rgba(20, 16, 8, .34);
+  -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+  opacity: 0; transition: opacity 220ms ease;
+}
+.sheet-backdrop[data-open="1"] { opacity: 1; }
+.sheet {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 41;
+  background: var(--sheet);
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -18px 50px -20px rgba(20, 16, 8, .4);
+  max-height: 86vh; display: flex; flex-direction: column;
+  transform: translateY(100%);
+  transition: transform 300ms var(--ease);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.sheet[data-open="1"] { transform: translateY(0); }
+@media (min-width: 700px) {
+  .sheet { left: 50%; right: auto; width: 640px; transform: translate(-50%, 100%); }
+  .sheet[data-open="1"] { transform: translate(-50%, 0); }
+}
+.sheet-grab { width: 38px; height: 4px; border-radius: 999px; background: var(--line); margin: 8px auto 0; flex: 0 0 auto; }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 18px 8px; }
+.sheet-title { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.015em; }
+.sheet-close { border: 0; background: none; color: var(--ink2); font-size: 15px; height: 40px; padding: 0 4px; cursor: pointer; }
+.sheet-body { overflow-y: auto; padding: 4px 18px 14px; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.sheet-foot { padding: 12px 18px 16px; border-top: 1px solid var(--line); display: flex; gap: 10px; align-items: center; }
+.sheet-foot .btn { flex: 0 0 auto; }
+.sheet-foot .primary { flex: 1 1 auto; }
+
+.fgroup { padding: 14px 0 4px; border-bottom: 1px solid var(--line2); }
+.fgroup:last-child { border-bottom: 0; }
+.flabel { font-size: 11px; font-weight: 650; letter-spacing: normal; text-transform: none; color: var(--ink3); margin-bottom: 10px; }
+.segmented { display: flex; flex-wrap: wrap; gap: 7px; }
+.seg {
+  height: 34px; padding: 0 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card);
+  font-size: 13px; color: var(--ink2); cursor: pointer;
+  transition: all 160ms ease;
+}
+.seg[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); font-weight: 550; }
+.checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+.check { display: flex; align-items: center; gap: 9px; min-height: 40px; font-size: 15px; cursor: pointer; }
+.check input { width: 17px; height: 17px; accent-color: var(--accent); margin: 0; flex: 0 0 auto; }
+.range-row { display: flex; align-items: center; gap: 14px; }
+input[type="range"] { flex: 1 1 auto; width: 100%; accent-color: var(--accent); height: 32px; margin: 0; }
+.rangeval { font-size: 15px; font-weight: 650; font-variant-numeric: tabular-nums; min-width: 30px; text-align: right; }
+.fhint { font-size: 13px; color: var(--ink3); line-height: 1.5; margin-top: 10px; }
+
+/* ---------- toast ---------- */
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 60;
+  transform: translate(-50%, 12px);
+  background: var(--ink); color: var(--paper);
+  padding: 11px 18px; border-radius: 999px;
+  font-size: 15px; font-weight: 500;
+  box-shadow: var(--shadow-lift);
+  opacity: 0; pointer-events: none;
+  transition: opacity 220ms ease, transform 260ms var(--ease);
+  max-width: calc(100vw - 40px); text-align: center;
+}
+.toast[data-open="1"] { opacity: 1; transform: translate(-50%, 0); }
+body[data-sheet="1"] .toast { bottom: calc(104px + env(safe-area-inset-bottom)); }
+
+/* ---------- skeleton ---------- */
+
+.skel { background: var(--field); border-radius: 12px; position: relative; overflow: hidden; }
+.skel::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--card) 65%, transparent), transparent);
+  animation: sweep 1.3s linear infinite;
+}
+@keyframes sweep { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.skel-card { height: 74px; border-radius: var(--radius); margin-bottom: 8px; }
+.skel-line { height: 12px; border-radius: 6px; }
+
+@media (min-width: 700px) {
+  .hero h1 { font-size: 46px; }
+  .cityhero-in h1 { font-size: 34px; }
+}
+
+
+/* ---------- one hotel ---------- */
+.hotel-detail .detail-body { padding-top: 18px; }
+.detail-strip { display: flex; gap: 2px; overflow-x: auto; scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; background: var(--line); }
+.detail-strip::-webkit-scrollbar { display: none; }
+.detail-strip .strip-img { flex: 0 0 100%; width: 100%; height: 250px; object-fit: cover;
+  scroll-snap-align: start; display: block; background: var(--line); }
+.detail-strip.multi .strip-img { flex-basis: 86%; height: 230px; border-radius: 2px; }
+.detail-art-none { flex: 0 0 100%; height: 168px; display: grid; place-items: center;
+  background: var(--line); color: var(--ink2); font-size: 13px; letter-spacing: normal; text-transform: none; }
+.hotel-sub { margin-top: 8px; color: var(--ink2); font-size: 15px; }
+.hotel-headline { margin-top: 16px; font-family: var(--serif); font-size: 22px; letter-spacing: -.01em; }
+.hotel-scorebig { display: flex; align-items: baseline; gap: 8px; margin-top: 18px;
+  padding-top: 16px; border-top: 1px solid var(--line); }
+.hsb-n { font-family: var(--serif); font-size: 34px; line-height: 1; letter-spacing: -.03em; }
+.hsb-of { font-size: 15px; color: var(--ink2); }
+.hsb-r { margin-left: auto; font-size: 13px; color: var(--ink2); text-align: right; }
+.barbox { margin-top: 16px; display: grid; gap: 10px; }
+.barrow { display: grid; grid-template-columns: 88px 1fr 30px; align-items: center; gap: 10px; }
+.barlabel { font-size: 13px; color: var(--ink2); }
+.bartrack { height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.barfill { display: block; height: 100%; border-radius: 3px; background: var(--ink); }
+.barval { font-size: 13px; color: var(--ink2); text-align: right; font-variant-numeric: tabular-nums; }
+.hotel-addr { margin-top: 18px; font-size: 13px; color: var(--ink2); line-height: 1.5; }
+.bookbtn { display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  margin: 26px 0 40px; padding: 15px 18px; border: 1px solid var(--line); border-radius: 14px;
+  font-size: 15px; color: var(--ink); text-decoration: none; }
+.booknote { font-size: 13px; color: var(--ink2); letter-spacing: normal; }
+.hotel-pricenote { margin-top: 6px; font-size: 13px; color: var(--ink2); letter-spacing: normal; }
+
+/* ---------- compare ---------- */
+.compare { margin: 30px 0 44px; }
+.compare-head { font-size: 15px; letter-spacing: normal; }
+.compare-sub { margin-top: 5px; font-size: 13px; color: var(--ink2); line-height: 1.45; }
+.compare-list { margin-top: 14px; border-top: 1px solid var(--line); }
+.compare-row { display: grid; grid-template-columns: 1fr auto 20px; grid-template-areas: "app price go" "note note go";
+  align-items: center; gap: 2px 10px; padding: 13px 2px; border-bottom: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; }
+.cr-app { grid-area: app; font-size: 15px; }
+.cr-price { grid-area: price; font-size: 15px; font-variant-numeric: tabular-nums; }
+.cr-note { grid-area: note; font-size: 11px; color: var(--ink2); }
+.cr-go { grid-area: go; display: grid; place-items: center; color: var(--ink2); }
+.cr-go .ic { width: 15px; height: 15px; }
+
+/* ---------- hours + menu ---------- */
+.detail-hours { display: flex; gap: 10px; margin-top: 10px; font-size: 13px; color: var(--ink2); }
+.hrs-k { text-transform: none; letter-spacing: normal; font-size: 11px; padding-top: 2px; }
+.menu { margin: 28px 0 8px; }
+.menu-head { font-size: 15px; letter-spacing: normal; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.menu-none { margin-top: 12px; font-size: 13px; color: var(--ink2); line-height: 1.5; }
+
+/* ---------- no-photo art ---------- */
+/* No photograph is a plate, not a gap: the place's own name set on a fine
+   woven ground, at the height of a photograph so the page keeps its rhythm.
+   No image request, nothing that reads as a loading state. */
+.nophoto { position: relative; flex: 0 0 100%; height: 250px; overflow: hidden;
+  background: var(--field); display: grid; place-items: center; text-align: center;
+  pointer-events: none; border-bottom: 1px solid var(--line); }
+.nophoto::before { content: none; }
+.nophoto::after {
+  content: ""; position: absolute; inset: 14px; pointer-events: none;
+  border: 1px solid var(--line); border-radius: 2px;
+}
+.nophoto-bg { display: none; }
+.nophoto-scrim { display: none; }
+.nophoto-copy { position: relative; padding: 28px 30px; display: grid; gap: 12px;
+  justify-items: center; max-width: 26ch; }
+.nophoto-name { font-family: var(--serif); font-size: clamp(26px, 7.2vw, 36px); line-height: 1.04;
+  letter-spacing: -.022em; color: var(--ink); text-wrap: balance; }
+.nophoto-area { font-size: 11px; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+@media (min-width: 900px) {
+  .nophoto { height: 420px; }
+  .nophoto-copy { padding: 40px 46px; max-width: 24ch; gap: 14px; }
+  .nophoto-name { font-size: clamp(32px, 3vw, 50px); }
+  .nophoto::after { inset: 22px; }
+}
+
+/* ---------- home tagline ---------- */
+.hero-tagline { margin-top: 8px; font-family: var(--serif); font-size: 17px; line-height: 1.35;
+  letter-spacing: -.01em; color: rgba(255,255,255,.93); max-width: 24ch; }
+
+/* a thumbnail that failed to load keeps its space, quietly */
+.place-thumb.none { display: block; width: 54px; height: 54px; border-radius: 10px; background: var(--field); flex: 0 0 auto; }
+
+/* the closing line rests at the foot of the page instead of floating mid-air */
+.detail { display: flex; flex-direction: column; min-height: calc(100dvh - 62px); }
+.detail-body { flex: 1 1 auto; display: flex; flex-direction: column; }
+.detail-body > .detail-note { margin-top: auto; padding-top: 26px; padding-bottom: 30px; }
+
+/* ---------- photo strip frames + viewer ---------- */
+.strip-frame { flex: 0 0 100%; padding: 0; margin: 0; border: 0; background: none; display: block;
+  scroll-snap-align: start; cursor: zoom-in; -webkit-tap-highlight-color: transparent; }
+.detail-strip.multi .strip-frame { flex-basis: 86%; }
+.strip-frame:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.viewer { position: fixed; inset: 0; z-index: 90; background: #0c0a08; display: flex; flex-direction: column; }
+.viewer-track { flex: 1 1 auto; display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.viewer-track::-webkit-scrollbar { display: none; }
+.viewer-img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: center; }
+.viewer-bar { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px 20px; color: #fff; }
+.viewer-count { font-size: 13px; letter-spacing: normal; color: rgba(255,255,255,.72); }
+.viewer-credit { margin: 0; padding: 0 18px 6px; font-size: 11px; line-height: 1.45;
+  color: rgba(255,255,255,.52); letter-spacing: normal; }
+.viewer-close { width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(255,255,255,.28);
+  background: rgba(255,255,255,.08); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.viewer-close .ic { width: 18px; height: 18px; }
+
+.pickergroup { margin: 14px 0 6px; font-size: 11px; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+
+/* ---------- veg ---------- */
+.vegrow { margin-top: 10px; }
+.veg-badge { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px 5px 9px;
+  border: 1px solid var(--line); border-radius: 999px; font-size: 13px; color: var(--ink2); }
+.veg-mark { width: 9px; height: 9px; border-radius: 2px; border: 1.5px solid #2f7d32; display: inline-block; }
+.veg-badge.pure .veg-mark { background: #2f7d32; }
+.veg-badge.avail .veg-mark { border-color: #a8791f; background: transparent; }
+.veg-badge.mixed .veg-mark { border-color: #a8791f; background: linear-gradient(135deg, #2f7d32 50%, transparent 50%); }
+.vegtoggle { gap: 7px; }
+.vegtoggle[data-active="1"] { border-color: var(--ink); color: var(--ink); }
+.vegtoggle[data-active="1"] .veg-mark { background: #2f7d32; }
+
+/* Veg or non-veg: three choices on their own line, because the bar is already
+   carrying Filters, Reset and the count. */
+.dietrow { display: grid; gap: 6px; justify-items: start; padding: 8px 18px 0; }
+.dietseg {
+  display: inline-flex; align-items: center; height: 32px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  overflow: hidden; flex: 0 0 auto;
+}
+.dietseg-b {
+  height: 100%; padding: 0 13px; border: 0; background: transparent;
+  font: inherit; font-size: 13px; color: var(--ink2); cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.dietseg-b + .dietseg-b { border-left: 1px solid var(--line2); }
+.dietseg-b[aria-pressed="true"] { background: var(--ink); color: var(--paper); font-weight: 550; }
+.dietnote { margin: 0; font-size: 13px; line-height: 1.45; color: var(--ink3); }
+.dietseg-n { font-size: 11px; color: var(--ink3); font-variant-numeric: tabular-nums; margin-left: 5px; }
+.dietseg-b[aria-pressed="true"] .dietseg-n { color: color-mix(in srgb, var(--paper) 72%, transparent); }
+/* The one badge the list keeps: a kitchen that is vegetarian, not just able
+   to cook a veg dish. */
+.pureveg {
+  display: inline-block; margin-left: 8px; padding: 1px 6px 2px; border-radius: 4px;
+  border: 1px solid #2f7d32; color: #2f7d32;
+  font-family: var(--sans); font-size: 11px; font-weight: 600;
+  letter-spacing: normal; text-transform: none; vertical-align: 3px;
+  white-space: nowrap;
+}
+.dietnote[hidden] { display: none; }
+
+/* ---------- menu list ---------- */
+.menulist { margin-top: 6px; }
+.fnote { margin: 6px 0 0; font-size: 11px; line-height: 1.4; color: var(--ink3); }
+.menu-sub { margin: 2px 0 8px; font-size: 13px; line-height: 1.4; color: var(--ink3); }
+.menuitem { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 8px; padding: 9px 0; }
+/* the mark a menu prints beside a dish: green veg, amber egg, brown non-veg */
+.vegmark { display: inline-block; width: 9px; height: 9px; margin-right: 7px; vertical-align: 0;
+  border: 1.5px solid currentColor; border-radius: 1px; position: relative; }
+.vegmark::after { content: ""; position: absolute; inset: 1.5px; border-radius: 50%; background: currentColor; }
+.vegmark.veg { color: #2f7a3f; }
+.vegmark.egg { color: #b07a1e; }
+.vegmark.non { color: #9a3b2c; }
+/* A mark we read rather than one the menu printed: same colour, hollow and
+   dotted, no inner dot. Dotted rather than dashed because at 9px a dashed
+   border loses its dashes to the corners and reads as a broken glyph box -
+   Main saw exactly that on the live page, 29 Dec. A dotted 1px ring survives
+   the size and still cannot be mistaken for a printed mark. */
+.vegmark.inferred { border-style: dotted; }
+.vegmark.inferred::after { content: none; }
+.menudish { font-family: var(--serif); font-size: 17px; }
+.menudots { border-bottom: 1px dotted var(--line); transform: translateY(-3px); }
+.menuprice { font-size: 15px; color: var(--ink2); font-variant-numeric: tabular-nums; }
+
+.menusec { margin: 18px 0 2px; font-size: 11px; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.menunote { font-size: 13px; color: var(--ink3); font-family: var(--sans); }
+.menuchecked { margin-top: 12px; font-size: 11px; color: var(--ink3); }
+.menulist.noprice .menudots, .menulist.noprice .menuprice { display: none; }
+.menulist.noprice .menuitem { grid-template-columns: 1fr; }
+
+/* ---------- the cover ---------- */
+.cover { position: relative; height: min(74vh, 660px); overflow: hidden; background: var(--field); }
+.cover-art { position: absolute; inset: 0; }
+.cover-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cover-art::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(16,12,8,.34) 0%, rgba(16,12,8,.04) 26%, rgba(16,12,8,.28) 62%, rgba(16,12,8,.82) 100%); }
+/* The wordmark and its line sit on a soft scrim of their own, so they hold
+   against a bright sky without turning a dark cover into a grey box. */
+.cover-copy { position: absolute; left: 0; right: 0; bottom: 0; padding: 72px var(--gutter) 28px; color: #fff;
+  background: linear-gradient(180deg, rgba(18,12,6,0) 0%, rgba(18,12,6,.26) 38%, rgba(18,12,6,.58) 74%, rgba(18,12,6,.68) 100%);
+  text-shadow: 0 1px 2px rgba(0,0,0,.5), 0 10px 30px rgba(0,0,0,.42); }
+.cover-name { font-family: var(--serif); font-weight: 600; letter-spacing: -.03em; line-height: .92;
+  font-size: clamp(48px, 11vw, 104px); }
+.cover-line { margin-top: 12px; font-family: var(--serif); font-size: clamp(14px, 3.9vw, 20px);
+  line-height: 1.35; color: rgba(255,255,255,.92); max-width: none; white-space: nowrap; }
+.enter { padding: 20px 18px 0; }
+.enter .searchwrap { padding-top: 0; margin-top: 0; }
+.searchwrap.quiet .searchbar { box-shadow: none; border-color: var(--line); background: transparent; }
+
+@media (min-width: 900px) {
+  .cover { height: min(78vh, 780px); }
+  .cover-copy { bottom: 0; padding: 110px max(40px, 6vw) 64px; }
+  .enter { max-width: 760px; margin: 0 auto; padding: 30px 24px 0; }
+  .citygrid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; padding: 4px 40px 24px; max-width: 1400px; margin: 0 auto; }
+  .railhead { max-width: 1400px; margin: 0 auto; padding: 34px 40px 8px; }
+  .citycard-art { aspect-ratio: 4 / 3; }
+  .citycard-name { font-size: 22px; }
+}
+@media (min-width: 1280px) {
+  .citygrid { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
+}
+
+/* ---------- desktop ---------- */
+/* On a laptop the page stops being a phone column: the cover goes edge to edge
+   and the content sits in its own measure underneath it. */
+@media (min-width: 900px) {
+  .view { max-width: none; }
+  .cover { height: min(62vh, 540px); }
+  .cover-copy { bottom: 0; padding: 120px 56px 72px; max-width: 1280px; margin: 0 auto; left: 0; right: 0; }
+  .cover-name { font-size: clamp(64px, 7vw, 108px); }
+  .cover-line { font-size: 22px; max-width: none; white-space: nowrap; }
+  /* the way in is one line: the search, then the two choices beside it */
+  .enter { max-width: 1280px; margin: 0 auto; padding: 26px 56px 4px;
+    display: flex; align-items: center; gap: 14px; }
+  .enter .searchwrap { flex: 0 1 420px; min-width: 280px; padding-top: 0; }
+  .enter .findrow { padding: 0; flex: 0 0 auto; justify-content: flex-start; gap: 8px; }
+  .enter .findbtn { flex: 0 0 auto; padding: 0 18px; font-size: 15px; }
+  .enter .sugrow { position: absolute; }
+  .railhead { max-width: 1280px; margin: 0 auto; padding: 40px 56px 10px; }
+  .railhead h2 { font-size: 22px; }
+  .citygrid { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 22px;
+    padding: 4px 56px 28px; max-width: 1280px; margin: 0 auto; }
+  .countryhead { max-width: 1280px; margin: 0 auto; padding: 30px 56px 6px; }
+  /* the reading column: one measure, generous margins */
+  .detail { max-width: 780px; margin: 0 auto; }
+  .detail-body { padding: 28px 8px 0; }
+  .detail-strip .strip-img { height: 420px; }
+  .detail-strip.multi .strip-img { height: 380px; }
+  .nophoto { height: 380px; }
+  .pad, .pagehead { max-width: 780px; margin: 0 auto; }
+  .cards { max-width: 1280px; margin: 0 auto; }
+  .stickybar { max-width: 900px; margin: 0 auto; }
+  .topbar { padding: 0 max(24px, 3vw); }
+  .brand-name { display: inline; }
+}
+
+/* the home screen opens on the photograph, so the controls sit on it */
+body[data-screen="home"] .topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 30;
+  background: linear-gradient(180deg, rgba(12,10,8,.34) 0%, rgba(12,10,8,0) 100%); }
+body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)); }
+body[data-screen="home"] .cover { margin-top: -62px; padding-top: 0; }
+
+/* On the cover the name is set at display size, so a 12px mark next to it is
+   just a speck: the brand steps aside and the pills stay. */
+body[data-screen="home"] .topbar .brand { display: none; }
+/* A search is open: the front page's own wordmark is the way home, so it comes
+   back for as long as results are on screen. */
+body[data-screen="home"][data-searching="1"] .topbar .brand { display: inline-flex; }
+
+@media (min-width: 900px) { :root { --gutter: 56px; } }
+
+@media (min-width: 900px) {
+  body[data-screen="home"] .topbar { max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter); }
+}
+
+@media (min-width: 760px) {
+  .cards { grid-template-columns: repeat(3, 1fr); gap: 24px 16px; }
+  .place-name { font-size: 17px; }
+}
+@media (min-width: 1280px) {
+  .cards { grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
+}
+
+@media (min-width: 900px) {
+  .cityhero { --cityart: 380px; }
+  .cityhero-in { max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter) 26px; }
+  .cityhero .backbtn { left: max(var(--gutter), calc(50% - 640px + var(--gutter))); top: 16px; }
+  .cover-credit { max-width: 1280px; margin: 0 auto; padding: 8px var(--gutter) 0; }
+  .stickybar { max-width: 1280px; margin: 0 auto; padding: 14px var(--gutter) 10px; }
+}
+
+@media (min-width: 900px) {
+  /* the list, its neighbourhood headings and the cards share one measure */
+  .area { max-width: 1280px; margin: 0 auto; padding: 0 var(--gutter); }
+  .area .cards { max-width: none; }
+  .results { max-width: 1280px; margin: 0 auto; padding: 4px var(--gutter) 0; }
+  .results .cards { max-width: none; }
+  .stickybar .tabs { display: inline-flex; }
+}
+
+/* ---------- an area in the results ---------- */
+.resultarea { margin-top: 18px; }
+.resultarea-head {
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "name go" "sub go";
+  align-items: center; gap: 1px 10px; padding: 12px 2px 12px;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  color: var(--ink); text-decoration: none;
+}
+.resultarea-name { grid-area: name; font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.02em; }
+.resultarea-sub { grid-area: sub; font-size: 13px; color: var(--ink3); }
+.resultarea-head .ic { grid-area: go; color: var(--accent); }
+.resultarea .cards { margin-top: 12px; }
+.resultarea .morelink { margin-top: 10px; }
+
+/* the photo strip holds one frame at a time, so a wide page shows a photograph */
+.detail-strip > .strip-frame { flex: 0 0 100%; width: 100%; }
+.detail-strip .strip-frame .strip-img { width: 100%; }
+@media (min-width: 900px) {
+  .detail-strip > .strip-frame, .detail-strip.multi > .strip-frame { flex-basis: 100%; }
+  .detail-strip .strip-frame .strip-img { height: 420px; }
+}
+
+/* the neighbourhoods, as a way in */
+/* A chip row wraps onto a second line instead of running off the edge of the
+   phone. A row clipped mid-word reads as a broken page, and the reader cannot
+   see what is out there to tap. */
+.arearail {
+  display: flex; flex-wrap: wrap; gap: 7px; padding: 2px 18px 12px;
+  max-width: 100%;
+}
+.areachip {
+  flex: 0 0 auto; display: inline-flex; align-items: baseline; gap: 6px;
+  height: 34px; padding: 0 12px; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--line);
+  font-size: 13px; color: var(--ink); white-space: nowrap; text-decoration: none;
+}
+.areachip-n { font-size: 11px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.areachip:active { background: var(--accent-soft); }
+
+/* Country chips: one country at a time, its own count on the chip. */
+.countrychip { cursor: pointer; font-family: inherit; }
+.countrychip[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.countrychip[aria-selected="true"] .areachip-n { color: color-mix(in srgb, var(--paper) 74%, transparent); }
+.countrychip.more { color: var(--ink2); border-style: dashed; }
+.areachip.moreareas { color: var(--ink2); border-style: dashed; cursor: pointer; font-family: inherit; }
+
+/* The neighbourhoods on a city page, as photographs. One row that scrolls
+   sideways, in the same shape as the place cards: a 4:3 picture, the area name,
+   its count. An area has no picture of its own, so the tile carries the best
+   one from inside it, and a drawn cover stands in where the city holds none.
+   The count is the same number as the section heading below, from the same
+   rows. */
+.arearail.cityareas {
+  display: flex; flex-wrap: nowrap; gap: 12px;
+  padding: 2px 18px 16px; max-width: 100%;
+  overflow-x: auto; overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.arearail.cityareas::-webkit-scrollbar { display: none; }
+.areatile {
+  flex: 0 0 auto; width: 45vw; max-width: 210px;
+  display: block; color: var(--ink); text-decoration: none; text-align: left;
+}
+.areatile-art {
+  display: block; aspect-ratio: 4 / 3; border-radius: 13px; overflow: hidden;
+  background: var(--field); box-shadow: var(--shadow);
+}
+.areatile-art img, .areatile-art svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+.areatile:active .areatile-art { transform: scale(.985); }
+.areatile-art { transition: transform 160ms var(--ease); }
+.areatile-name {
+  display: block; margin-top: 7px; font-family: var(--serif);
+  font-size: 15px; font-weight: 600; line-height: 1.2; letter-spacing: normal;
+  white-space: normal; overflow-wrap: anywhere;
+}
+.areatile-n {
+  display: block; margin-top: 2px; font-size: 11px; color: var(--ink3);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+@media (min-width: 760px) { .areatile { width: 24vw; } }
+@media (min-width: 900px) {
+  .arearail.cityareas { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 18px; }
+}
+@media (min-width: 1280px) { .areatile { width: 210px; } }
+
+/* ---------- suggestions under the box ---------- */
+.searchwrap { position: sticky; }
+.sugpanel {
+  position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 40;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: var(--shadow-lift); padding: 6px; max-height: 62vh; overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.suggroup {
+  padding: 8px 10px 4px; font-size: 11px; font-weight: 650;
+  letter-spacing: normal; text-transform: none; color: var(--ink3);
+}
+.sugitem {
+  display: grid; grid-template-columns: 1fr; gap: 1px;
+  padding: 8px 10px; border-radius: 9px; color: var(--ink); text-decoration: none;
+}
+.sugitem-label { font-size: 15px; letter-spacing: -.01em; }
+.sugitem-sub { font-size: 11px; color: var(--ink3); }
+.sugitem:hover, .sugitem[data-sel="1"] { background: var(--accent-soft); }
+.areanote {
+  padding: 10px var(--gutter) 0; font-size: 13px; color: var(--ink3);
+}
+@media (min-width: 900px) {
+  .areanote { max-width: 1280px; margin: 0 auto; padding: 12px var(--gutter) 0; }
+}
+
+/* ---------- a city with no cover ---------- */
+.cityhero.typeonly { background: var(--field); padding-bottom: 22px; }
+.cityhero.typeonly .backbtn { position: static; margin: 14px 0 0; }
+.citytype { padding: 34px var(--gutter) 8px; }
+.citytype h1 {
+  font-family: var(--serif); font-size: clamp(40px, 9vw, 64px); line-height: 1;
+  font-weight: 600; letter-spacing: -.03em; color: var(--ink);
+}
+.citytype-sub { margin-top: 10px; font-size: 13px; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.cityhero-sub { margin-top: 8px; font-size: 13px; letter-spacing: normal; text-transform: none; color: rgba(255,255,255,.82); }
+@media (min-width: 900px) {
+  .citytype { max-width: 1280px; margin: 0 auto; padding: 56px var(--gutter) 16px; }
+  .cityhero.typeonly .backbtn { margin: 16px max(var(--gutter), calc(50% - 640px + var(--gutter))); }
+}
+
+/* ---------- the day's pick ---------- */
+.daily { padding: 26px var(--gutter) 4px; }
+.daily-eyebrow {
+  font-size: 11px; font-weight: 650; letter-spacing: normal; text-transform: none;
+  color: var(--ink3); margin-bottom: 10px;
+}
+.daily-card { display: block; text-decoration: none; color: var(--ink); }
+.daily-art { aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: var(--field); }
+.daily-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.daily-name {
+  margin-top: 12px; font-family: var(--serif); font-size: 22px; line-height: 1.1;
+  font-weight: 600; letter-spacing: -.026em;
+}
+.daily-where { margin-top: 5px; font-size: 11px; letter-spacing: normal; text-transform: none; color: var(--ink3); }
+.daily-line { margin-top: 9px; font-size: 15px; line-height: 1.45; color: var(--ink2); }
+@media (min-width: 900px) {
+  .daily { max-width: 1280px; margin: 0 auto; padding: 34px var(--gutter) 6px; }
+  .daily-card { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; align-items: center; }
+  .daily-art { aspect-ratio: 3 / 2; }
+  .daily-name { font-size: 34px; margin-top: 0; }
+  .daily-line { font-size: 17px; max-width: 42ch; }
+}
+
+/* ---------- open now ---------- */
+.open-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink3); display: inline-block; }
+.is-open .open-dot, .open-dot.live { background: #2f7d4f; }
+.place-open { margin-top: 4px; font-size: 11px; color: var(--ink3); display: flex; align-items: center; gap: 5px; }
+.place-open.is-open { color: #2f7d4f; }
+.opennow {
+  display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
+  font-size: 13px; color: var(--ink2); letter-spacing: normal;
+}
+.opennow.is-open { color: #2f7d4f; }
+.roomline {
+  margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--ink3); max-width: 44ch;
+}
+.weekhours { margin-top: 14px; }
+.weekhours summary {
+  display: flex; align-items: center; gap: 7px; cursor: pointer; list-style: none;
+  font-size: 13px; color: var(--ink2);
+}
+.weekhours summary .wh-v.is-open { color: #2f7d4f; }
+.wh-today { color: var(--ink3); }
+.weekhours summary::-webkit-details-marker { display: none; }
+.wh-k { font-size: 11px; letter-spacing: normal; text-transform: none; color: var(--ink3); min-width: 52px; }
+.wh-v { color: var(--ink); }
+.wh-list { margin-top: 10px; display: grid; gap: 6px; }
+.wh-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; font-size: 13px; color: var(--ink2); }
+.wh-d { color: var(--ink3); }
+
+@media (min-width: 900px) {
+  /* a hotel reads exactly like a place: photograph across the page, one measure under it */
+  .detail { max-width: none; }
+  .detail-hero { width: 100%; }
+  .detail-strip .strip-frame .strip-img { height: 460px; }
+  .detail-body { max-width: 780px; margin: 0 auto; padding: 30px 8px 0; }
+}
+
+/* ---------- width discipline ----------
+   Nothing in this app may be wider than the screen. A page that scrolls
+   sideways feels broken on a phone even when every card on it is right, so
+   every container is capped and every row of chips wraps. */
+/* No overflow property on html or body. `overflow-x: hidden` there turns the
+   page into a scroll container and the page stops scrolling on a phone, which
+   is a far worse defect than a few stray pixels. The real overflows are fixed
+   where they happen: grid tracks that can shrink, cards that cannot exceed
+   their column, and chip rows that wrap. */
+html, body { max-width: 100%; }
+img, svg, video, canvas { max-width: 100%; }
+.stickybar, .filterbar, .searchwrap, .cards, .citygrid, .detail-strip, .menulist { max-width: 100%; min-width: 0; }
+.filterbar { flex-wrap: wrap; row-gap: 8px; }
+
+/* ---------- the stall recorder's page ---------- */
+.diaglist { margin: 14px 0 8px; border-top: 1px solid var(--line2); }
+.diagrow { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0;
+  border-bottom: 1px solid var(--line2); font-size: 13px; }
+.diagrow span:first-child { color: var(--ink3); }
+.diagrow span:last-child { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+
+/* ---------- the area picker and the toggles ----------
+   The reader should not have to scroll past a whole neighbourhood to reach the
+   next one, nor go back to the top to change area. Both rows live inside the
+   sticky bar, so they stay under his thumb while the list moves. */
+
+.stickybar { padding: 12px 18px 8px; }
+.stickybar .filterbar { padding: 8px 0 0; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+.stickybar .filterbar::-webkit-scrollbar { display: none; }
+
+.areapick {
+  display: flex; flex-wrap: nowrap; gap: 7px;
+  margin: 9px -18px 0; padding: 2px 18px;
+  overflow-x: auto; overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.areapick::-webkit-scrollbar { display: none; }
+.pickchip {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px;
+  height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--ink2);
+  font: inherit; font-size: 13px; letter-spacing: normal; text-transform: none;
+  cursor: pointer; white-space: nowrap;
+}
+.pickchip[aria-pressed="true"] {
+  background: var(--ink); color: var(--paper); border-color: var(--ink);
+}
+.pickchip-n { font-size: 11px; font-variant-numeric: tabular-nums; opacity: .72; }
+
+.togglerow { display: flex; flex-wrap: nowrap; gap: 7px; }
+.togchip {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+  height: 40px; padding: 0 13px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--ink2);
+  font: inherit; font-size: 13px; letter-spacing: normal; text-transform: none;
+  cursor: pointer; white-space: nowrap;
+}
+.togchip[aria-pressed="true"] { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); color: var(--accent); }
+.togchip-n { font-size: 11px; font-variant-numeric: tabular-nums; opacity: .72; }
+
+/* Area names read as names: sentence case, ordinary spacing, a size that sits
+   between a card title and its small print. No capitals, no tracking. */
+.areaname, .areacount, .areatile-name, .areatile-n, .resultcity-name,
+.cityhero-sub, .citytype-sub, .nophoto-area, .pickergroup, .menusec,
+.flabel, .fact dt, .field > label, .hrs-k, .daily-where, .wh-k, .area-name,
+.tab, .tab-n, .pickchip, .togchip, .chipbtn, .resetbtn, .matchline,
+.cover-line, .cover-credit, .place-line, .place-facts, .place-open,
+.hotel-line, .hotel-meta, .strip-head, .flabel, .sheet-title, .btn {
+  text-transform: none; letter-spacing: 0;
+}
+.areaname { font-size: 15px; font-weight: 600; color: var(--ink); }
+.areacount { font-size: 13px; }
+.cityhero-sub { font-size: 13px; }
+.areatile-name { letter-spacing: normal; }
+
+/* Back to the top of a long list, for a thumb. */
+.totop {
+  position: fixed; right: 16px; bottom: 18px; z-index: 30;
+  width: 46px; height: 46px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font-size: 17px; line-height: 1; cursor: pointer;
+  box-shadow: var(--shadow);
+  opacity: 0; transform: translateY(8px); pointer-events: none;
+  transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+}
+.totop[data-show="1"] { opacity: 1; transform: none; pointer-events: auto; }
+
+
+/* ---------- visual direction ----------
+   Photographs carry the page, type stays quiet, one accent, one control per
+   job. Sizes come from the six-step scale above; these rules are the ones the
+   scale alone does not fix. */
+
+/* The facts line: the rating is support, the cost is the information. */
+.pf-r { color: var(--ink3); }
+.pf-c { color: var(--ink2); font-weight: 550; }
+.place-line { color: var(--ink3); }
+
+/* The save heart sits on the photograph rather than in a white plate. */
+.save { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; color: rgba(255,255,255,.92); }
+.save .ic { filter: drop-shadow(0 1px 2px rgba(0,0,0,.45)); }
+.save[aria-pressed="true"] { color: #fff; }
+
+/* The hero: a photograph, not a screenful. */
+.cityhero, .cover-hero { max-height: min(58vh, 320px); }
+.cityhero .cover-name, .cover-name { letter-spacing: -.03em; text-shadow: none; }
+.cover-copy { background: linear-gradient(to top, rgba(0,0,0,.62) 0%, rgba(0,0,0,.18) 42%, transparent 68%); }
+@media (min-width: 1280px) { .cityhero, .cover-hero { max-height: 320px; } }
+
+/* Labels are the only small caps; nothing else is tracked. */
+.areacount, .place-line, .cover-credit, .matchline { letter-spacing: 0; }
+
+/* One primary action on the home screen: a small pill for the near-me search
+   and a text action for the city picker, rather than two equal buttons. */
+.findrow { display: flex; align-items: center; gap: var(--s3); margin-top: var(--s3); }
+.findbtn-near {
+  display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  color: var(--ink); font: inherit; font-size: 15px; letter-spacing: 0; cursor: pointer;
+}
+.findbtn-text {
+  display: inline-flex; align-items: center; gap: 4px; margin-left: auto;
+  border: 0; background: none; padding: 8px 2px; color: var(--ink2);
+  font: inherit; font-size: 15px; letter-spacing: 0; cursor: pointer;
+}
+.findbtn-text .ic { width: 16px; height: 16px; }
+
+/* Section headings are the 22px serif step, never capitals. */
+.sectiontitle h2, .railhead h2, #browse h2, .results-head h2 { font-size: 22px; letter-spacing: -.015em; }
+
+/* A card with no photograph is a tile, not a hole: kind mark, name, category and area on the card surface. */
+.nophoto-kicker{font-size:11px;font-weight:650;color:var(--ink3);letter-spacing:normal}
+
+/* Left and right handles on the photo viewer, the same circle as its close
+   button. A phone has no other cue that a gallery holds more than one frame. */
+.viewer-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.28);
+  background: rgba(12,10,8,.42); color: #fff;
+  display: grid; place-items: center; cursor: pointer; z-index: 2;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.viewer-nav.prev { left: 12px; }
+.viewer-nav.next { right: 12px; }
+.viewer-nav .ic { width: 20px; height: 20px; }
+.viewer-nav[hidden] { display: none; }
+
+/* ---------- the tile a card carries when it has no photograph ----------
+   Not a grey box and not a letter: the tint says which of the four things it
+   is, the mark repeats it at a glance, the place's own line does the talking,
+   and the rating and the price sit on the bottom edge where a reader compares
+   them. It reads as one page next to the photographs, because it is drawn from
+   the same ink and the same card colour. */
+.tn {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  justify-content: space-between; gap: 5px; padding: 10px 11px 9px;
+  border-radius: inherit; overflow: hidden;
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 22%, var(--card));
+}
+.tn.tn-eat      { --tint: #a4713c; }
+.tn.tn-sight    { --tint: #3c6a68; }
+.tn.tn-activity { --tint: #64548a; }
+.tn.tn-hotel    { --tint: #8a6a42; }
+.tn.tn-other    { --tint: #7a7266; }
+.tn-top { display: flex; align-items: center; gap: 5px; min-width: 0; padding-right: 30px; }
+.tn-mark { display: flex; color: color-mix(in srgb, var(--tint, var(--ink3)) 78%, var(--ink)); flex: 0 0 auto; }
+.tn-mark svg { width: 11px; height: 11px; display: block; fill: none; stroke: currentColor;
+  stroke-width: .95; stroke-linecap: round; stroke-linejoin: round; }
+.tn-cat { font-size: 7.5px; line-height: 1; letter-spacing: .14em; text-transform: uppercase;
+  font-weight: 650; color: color-mix(in srgb, var(--tint, var(--ink3)) 52%, var(--ink2));
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tn-desc { font-size: 9.5px; line-height: 1.36; padding-right: 20px;
+  color: color-mix(in srgb, var(--ink2) 90%, var(--tint, var(--ink3)));
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tn-foot { display: flex; align-items: baseline; gap: 5px; min-width: 0; }
+.tn-r { font-size: 8.5px; font-weight: 650; color: var(--ink); font-variant-numeric: tabular-nums; flex: 0 0 auto; }
+.tn-p { font-size: 8.5px; color: var(--ink3); margin-left: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* the tile carries the facts, so the body under it does not repeat them */
+.place-wrap:has(.tn) .place-facts { display: none; }
+/* and the save heart keeps the weight it has on a photograph */
+.place-wrap:has(.tn) .save {
+  background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none;
+  color: var(--ink3);
+}
+.place-wrap:has(.tn) .save .ic { filter: drop-shadow(0 1px 1px rgba(255,253,248,.55)); }
+.place-wrap:has(.tn) .save[aria-pressed="true"] { color: var(--accent); }
+
+/* a tile with no price keeps its rating on the price column */
+.tn-foot .tn-r:only-child { margin-left: auto; }
+
+/* ---------- handles for the hotel photo strip ----------
+   A phone swipes the strip; a wide page has no thumb, so above the phone
+   breakpoint the strip carries two arrows. The end of the strip is a disabled
+   arrow, dimmed and unclickable, never an arrow that looks live and does
+   nothing. Below the breakpoint they are not drawn at all. */
+.stripnav { display: none; }
+@media (min-width: 900px) {
+  .stripnav {
+    display: grid; place-items: center; position: absolute; top: 50%;
+    transform: translateY(-50%); z-index: 4;
+    width: 40px; height: 40px; padding: 0; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.34);
+    background: rgba(12,10,8,.44); color: #fff; cursor: pointer;
+    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    transition: opacity 160ms ease, background-color 160ms ease;
+  }
+  .stripnav.prev { left: 14px; }
+  .stripnav.next { right: 14px; }
+  .stripnav .ic { width: 18px; height: 18px; }
+  .stripnav:hover:not(:disabled) { background: rgba(12,10,8,.62); }
+  /* Disabled, not gone: the circle keeps its shape so the reader can see the
+     strip has an end, and only the arrow goes faint. */
+  .stripnav:disabled { cursor: default; background: rgba(12,10,8,.24); border-color: rgba(255,255,255,.22); }
+  .stripnav:disabled .ic { opacity: .35; }
+  .stripnav:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+}
+
+
+
+
+/* ---------- Grid / By area ----------
+   A second way to see the same city. The switch sits above the tab bar; the
+   tabs, the area chips, the search and the back arrow are untouched. */
+.viewswitch {
+  display: flex; width: max-content; align-items: center; gap: 2px; padding: 3px;
+  margin: 0 0 10px; background: var(--field); border-radius: 999px;
+}
+.vsbtn {
+  appearance: none; border: 0; background: none; font: inherit; cursor: pointer;
+  font-size: 11px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--ink3); padding: 6px 13px; border-radius: 999px;
+  transition: color 160ms ease, background 160ms ease;
+}
+.vsbtn[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(24,18,8,.12); }
+
+/* one heading per neighbourhood, its places in a strip you swipe */
+.list.byarea { padding-top: 4px; }
+.list.byarea .area { padding: 0 0 20px; }
+.list.byarea .areahead {
+  position: sticky; top: calc(var(--head) + var(--sbh, 150px)); z-index: 3;
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 10px var(--gutter) 9px; background: var(--paper);
+  border-bottom: 1px solid var(--line2);
+}
+.list.byarea .areaname { font-family: var(--serif); font-size: 23px; font-weight: 600; letter-spacing: -.02em; }
+.list.byarea .areacount { font-size: 11px; color: var(--ink3); letter-spacing: 0; }
+.cards.areastrip {
+  display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
+  scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+  padding: 12px var(--gutter) 6px; scrollbar-width: none;
+  /* Without this the snap drags the first card over the strip's own padding,
+     which pulls the strip out of line with the heading above it. */
+  scroll-padding-inline: var(--gutter);
+}
+.cards.areastrip::-webkit-scrollbar { display: none; }
+.cards.areastrip .place-wrap { flex: 0 0 62%; max-width: 250px; scroll-snap-align: start; }
+.cards.areastrip .place-art { padding-top: 125%; border-radius: 14px; }
+.cards.areastrip .place-name { font-size: 16px; }
+.cards.areastrip .place-line { font-size: 12px; }
+.cards.areastrip .save { top: 32px; right: 12px; }
+.cards.areastrip .place-main { padding-top: 8px; }
+@media (min-width: 900px) {
+  .cards.areastrip { padding-left: max(24px, 3vw); padding-right: max(24px, 3vw); scroll-padding-inline: max(24px, 3vw); }
+  .cards.areastrip .place-wrap { flex: 0 0 22%; max-width: 280px; }
+  .list.byarea .areaname { font-size: 27px; }
+  .list.byarea .areahead { padding-left: max(24px, 3vw); }
+}
+
+/* The switch adds a row to the sticky bar, so at wide widths the city title has
+   to sit clear of it: the hero keeps its size and the title moves up. */
+@media (min-width: 900px) {
+  .cityhero .cityhero-in { padding-bottom: 74px; }
+}
+
+
+
+
+/* ---------- Country selector ----------
+   One row of countries, and everything else behind More. */
+.crumb {
+  font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--ink3); margin: 2px 0 8px;
+}
+.crumb[hidden] { display: none; }
+
+/* One row, always. The eight biggest countries and More, scrolling sideways if
+   the screen is narrow, so the places begin directly under it. */
+.arearail.countryrail {
+  display: flex; flex-wrap: nowrap; gap: 7px;
+  overflow-x: auto; overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  scrollbar-width: none; padding-bottom: 12px;
+  /* The row starts where the cards start and still runs to the screen edge
+     when it is scrolled. The app sets no overflow on html or body on purpose,
+     so a negative inline margin here would hand the page a sideways scrollbar;
+     insetting the first and last chip gives the same bleed without it. */
+  padding-left: 0; padding-right: 0;
+}
+.arearail.countryrail .areachip:first-child { margin-left: 18px; }
+.arearail.countryrail .areachip:last-child { margin-right: 18px; }
+@media (min-width: 900px) {
+  .arearail.countryrail .areachip:first-child { margin-left: 56px; }
+  .arearail.countryrail .areachip:last-child { margin-right: 56px; }
+}
+.arearail.countryrail::-webkit-scrollbar { display: none; }
+.arearail.countryrail .areachip { flex: 0 0 auto; }
+
+.crsheet {
+  position: fixed; inset: 0; z-index: 70; background: var(--paper);
+  display: flex; flex-direction: column;
+}
+.crsheet-top {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px var(--gutter); border-bottom: 1px solid var(--line2);
+}
+.crsheet-in {
+  flex: 1; min-width: 0; font: inherit; font-size: 15px; color: var(--ink);
+  background: var(--field); border: 1px solid var(--line2); border-radius: 999px;
+  padding: 10px 15px; appearance: none;
+}
+.crsheet-in::-webkit-search-cancel-button { -webkit-appearance: none; }
+.crsheet-in:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.crsheet-x {
+  appearance: none; border: 0; background: none; font: inherit; font-size: 13px;
+  font-weight: 600; color: var(--ink2); padding: 10px 2px; cursor: pointer;
+}
+.crsheet-list {
+  flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding: 4px var(--gutter) 40px;
+}
+.crsheet-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  width: 100%; text-align: left; appearance: none; border: 0;
+  border-bottom: 1px solid var(--line2); background: none; font: inherit;
+  color: var(--ink); padding: 14px 2px; cursor: pointer;
+}
+.crsheet-name { font-family: var(--serif); font-size: 18px; }
+.crsheet-n { font-size: 12px; color: var(--ink3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.crsheet-none { padding: 26px 2px; color: var(--ink3); font-size: 14px; }
+body.crsheet-open { overflow: hidden; }
+
+@media (min-width: 900px) {
+  .crsheet-top { padding: 18px max(24px, 3vw); }
+  .crsheet-list { padding: 6px max(24px, 3vw) 48px; }
+  .crsheet-name { font-size: 19px; }
+}
+
+/* ---------- the phone home cover ----------
+   The first screen is places. On a phone the cover was 74vh, which pushed the
+   first card past the fold; at 60vh the wordmark, its line, the search, Near me
+   and the country row all stay on the first screen and the first card shows
+   above the fold. Desktop and the city pages keep their own cover. */
+@media (max-width: 899px) {
+  .cover { height: min(60vh, 520px); }
+}
+/* V3 - the colour band. The category colour becomes a solid band across the
+   top of the tile with the category named in it, and the place's line sits on
+   paper underneath. Graphic enough to read from across the grid, and no drawn
+   mark competing with the words. */
+.tn {
+  background: var(--card); border: 1px solid var(--line);
+  padding: 0; gap: 0; display: flex; flex-direction: column;
+}
+.tn-top {
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 84%, var(--ink));
+  padding: 9px 12px 8px; padding-right: 38px; gap: 6px;
+}
+.tn-mark { display: none; }
+.tn-cat { color: #fff; opacity: .95; font-size: 9.5px; letter-spacing: .16em; }
+.tn-desc {
+  font-family: var(--serif); font-size: 12px; line-height: 1.3; color: var(--ink);
+  padding: 9px 12px 0; -webkit-line-clamp: 2;
+}
+.tn-foot { padding: 0 12px 10px; margin-top: auto; }
+.tn-r { font-family: var(--serif); font-size: 12.5px; font-weight: 600; }
+.tn-p { font-size: 10.5px; }
+/* the heart sits on the band, so it is white here */
+.place-wrap:has(.tn) .save { color: #fff; }
+.place-wrap:has(.tn) .save .ic { filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+@media (min-width: 900px) {
+  .tn-top { padding: 12px 16px 11px; padding-right: 44px; }
+  .tn-cat { font-size: 10.5px; }
+  .tn-desc { font-size: 14px; padding: 12px 16px 0; -webkit-line-clamp: 3; }
+  .tn-foot { padding: 0 16px 13px; }
+  .tn-r { font-size: 14.5px; }
+  .tn-p { font-size: 11.5px; }
+}
+
+/* ---------- the order chip ----------
+   The chip itself is a .togchip like the ones beside it: same height, same
+   pressed tint, no new species of control. What it needed was room. Four chips
+   and the count do not fit one phone line, and squeezing the count turned it
+   into a column of two digits. So nothing shrinks: the chips keep their width
+   and scroll as they already did, and on a phone the count drops to its own
+   line, right-aligned, where it can be read. */
+.stickybar .filterbar > * { flex: 0 0 auto; }
+.stickybar .filterbar .matchline { white-space: nowrap; }
+@media (max-width: 600px) {
+  .stickybar .filterbar { flex-wrap: wrap; row-gap: 2px; }
+  .stickybar .filterbar .matchline { flex: 0 0 100%; margin-left: 0; text-align: right; font-size: 12px; }
+}
+/* ---------- handles on a strip ----------
+   One arrow at each end of every By area strip, at the vertical middle so they
+   never cover the heart in the photograph's corner. They are there when there
+   is somewhere to go and gone at the ends, rather than sitting there dimmed. */
+.stripwrap { position: relative; }
+.stripbtn {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
+  display: grid; place-items: center; width: 34px; height: 34px; padding: 0;
+  border-radius: 999px; border: 1px solid var(--line2);
+  background: var(--card); color: var(--ink); cursor: pointer;
+  box-shadow: 0 2px 10px rgba(24,18,8,.18);
+  transition: opacity 140ms ease;
+}
+.stripbtn[hidden] { display: none; }
+.stripbtn.prev { left: 4px; }
+.stripbtn.next { right: 4px; }
+.stripbtn .ic { width: 16px; height: 16px; }
+.stripbtn:hover { background: var(--field); }
+.stripbtn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (min-width: 900px) {
+  .stripbtn { width: 40px; height: 40px; }
+  .stripbtn.prev { left: 8px; }
+  .stripbtn.next { right: 8px; }
+  .stripbtn .ic { width: 18px; height: 18px; }
+}
+/* V3 refined - the band pulled back to an ink.
+   The category colour no longer fills the band; a muted ink that carries a hint
+   of the category does, the way a printed guide tints a heading. The category is
+   named in white on it, so the band reads as a label rather than a highlight.
+   The ink is mixed against a fixed dark base, not var(--ink), so the band stays
+   a band in dark mode too. */
+.tn {
+  background: var(--card); border: 1px solid var(--line);
+  padding: 0; gap: 0; display: flex; flex-direction: column;
+}
+.tn-top {
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 30%, #191712);
+  padding: 9px 12px 8px; padding-right: 38px; gap: 6px;
+}
+.tn-mark { display: none; }
+.tn-cat { color: #fff; opacity: .95; font-size: 9.5px; letter-spacing: .16em; }
+.tn-desc {
+  font-family: var(--serif); font-size: 12px; line-height: 1.3; color: var(--ink);
+  padding: 9px 12px 0; -webkit-line-clamp: 2;
+}
+.tn-foot { padding: 0 12px 10px; margin-top: auto; }
+.tn-r { font-family: var(--serif); font-size: 12.5px; font-weight: 600; }
+.tn-p { font-size: 10.5px; }
+.place-wrap:has(.tn) .save { color: #fff; }
+.place-wrap:has(.tn) .save .ic { filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+@media (min-width: 900px) {
+  .tn-top { padding: 12px 16px 11px; padding-right: 44px; }
+  .tn-cat { font-size: 10.5px; }
+  .tn-desc { font-size: 14px; padding: 12px 16px 0; -webkit-line-clamp: 3; }
+  .tn-foot { padding: 0 16px 13px; }
+  .tn-r { font-size: 14.5px; }
+  .tn-p { font-size: 11.5px; }
+}
+
+/* ===== v165 =====
+   Three fixes and the paper stylesheet. Nothing here moves a card's frame, a
+   strip's geometry or the grid. */
+
+/* 1 · the no-photo tile fills its host, not the page.
+   The tile was absolutely placed so it could fill the photograph's frame. When
+   a card had no frame around it - a hotel card's art box, a row that failed
+   before its frame existed - it resolved against the nearest positioned
+   ancestor and drew a full-screen box with its text stranded at the top, which
+   is the blank card and the stray text seen under the chips. It is now a normal
+   block that fills its parent, and absolute only inside a real photo frame. */
+.tn { position: relative; inset: auto; }
+.place-art > .tn, .hotel-art > .tn { position: absolute; inset: 0; }
+
+/* 2 · the handles on every row that can run off the edge.
+   The row keeps its own gutter and gains room for the button outside it, so a
+   button never sits on a chip or a card. */
+.stripwrap.rows { position: relative; }
+.stripwrap.rows > .stripbtn { top: 50%; width: 30px; height: 30px; }
+.stripwrap.rows > .stripbtn.prev { left: 2px; }
+.stripwrap.rows > .stripbtn.next { right: 2px; }
+.stripwrap.rows > .areapick,
+.stripwrap.rows > .arearail,
+.stripwrap.rows > .tabs,
+.stripwrap.rows > .gallery,
+.stripwrap.rows > .detail-strip { padding-inline: 34px; }
+.stripwrap.rows > .areapick { margin-inline: -18px; }
+@media (min-width: 900px) {
+  .stripwrap.rows > .stripbtn { width: 36px; height: 36px; }
+  .stripwrap.rows > .areapick,
+  .stripwrap.rows > .arearail,
+  .stripwrap.rows > .tabs,
+  .stripwrap.rows > .gallery,
+  .stripwrap.rows > .detail-strip { padding-inline: 56px; }
+}
+
+/* 3 · the wordmark in the topbar and on the cover */
+.brand { display: inline-flex; align-items: center; gap: 0; }
+.brand .brand-mark { width: auto; height: 19px; display: block; color: var(--ink); }
+.cover-wordmark { margin: 0; }
+.cover-wordmark .wordmark-hero { display: block; width: auto; height: clamp(54px, 8.4vw, 92px); color: #fff;
+  filter: drop-shadow(0 2px 14px rgba(0,0,0,.45)); }
+/* Below 22px the compass point is a smudge, so the topbar mark carries none. */
+/* ===== Variant C - Gallery =====
+   Paper, type and accent only: no card geometry, no frame ratio, no control
+   behaviour is touched. The surface is a warm/cool paper with a soft light
+   behind the top of the page and a hairline vignette at the edges; every name
+   is set in a display face; the city cover runs edge to edge with the city set
+   on it; one accent leads the eye and nothing else uses it. */
+
+:root {
+  --paper: #fbfbf8; --paper-hi: #ffffff; --paper-lo: #f1f1ec;
+  --card: #ffffff; --ink: #17181a; --ink2: #54585a; --ink3: #8c9092;
+  --line: #e6e6e0; --line2: #efefe9; --accent: #5b6b34; --accent-soft: #eef0e2;
+  --radius: 10px; --display: 'Instrument Serif', ui-serif, Georgia, serif;
+}
+
+body {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.045'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23g)'/%3E%3C/svg%3E") repeat,
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(150% 100% at 50% 0%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 48%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+}
+
+/* the topbar is the same paper as the page, not a strip of its own tone */
+body:not([data-screen="home"]) .topbar {
+  background:
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+  border-bottom-color: transparent;
+}
+
+/* the home cover settles into the paper instead of ending on a line */
+.hero-art {
+  -webkit-mask-image: linear-gradient(180deg, #000 87%, rgba(0,0,0,0) 100%);
+  mask-image: linear-gradient(180deg, #000 87%, rgba(0,0,0,0) 100%);
+}
+
+/* a country heading that starts something rather than labelling a dead section */
+.countryhead {
+  font-family: var(--display); font-weight: 400; letter-spacing: -.02em;
+  color: var(--ink); font-size: 25px; padding: 34px 16px 12px;
+}
+.countryhead::after { background: none; content: none; }
+
+/* ---------- the display face ---------- */
+.cityhero-in h1, .areaname, .place-name, .hero h1, .detail-title, .sec-title, .citytype h1 {
+  font-family: var(--display); font-weight: 400; letter-spacing: -.02em;
+  
+}
+
+/* ---------- the cover ---------- */
+.cityhero { height: auto !important; max-height: none !important; overflow: visible !important; }
+.cityhero .cityart, .cityhero .cityhero-in { height: clamp(300px, 32vw, 440px) !important; }
+.cityart::after {
+  background: linear-gradient(180deg, rgba(14,12,8,.30) 0%, rgba(14,12,8,0) 26%, rgba(14,12,8,.04) 50%, rgba(14,12,8,.48) 80%, rgba(14,12,8,.72) 100%);
+}
+.cityhero .cityhero-in { padding: 0 16px 20px; }
+.cityhero-in h1 { font-size: clamp(34px, 5.4vw, 80px); line-height: .94; color: #fff; text-shadow: 0 2px 26px rgba(0,0,0,.34); margin: 0; }
+.cityhero-in .sub { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.85); margin-top: 10px; }
+.cover-credit { color: var(--ink3); font-size: 10px; letter-spacing: .02em; }
+.cityhero .backbtn { background: rgba(255,255,255,.86); color: #17181a; border-color: rgba(0,0,0,.06); }
+
+/* ---------- the controls sit on the page, not on a band ---------- */
+.stickybar {
+  padding: 14px 16px 8px;
+  background: none;
+  /* keeps the full-bleed paint inside the bar's own stacking context, so the
+     list scrolls under the controls instead of over them */
+  isolation: isolate;
+}
+/* The bar is a max-width column on a wider page, so the surface behind it has to
+   be drawn full-bleed by the bar itself, in the page's own fixed-attachment
+   gradient: the page continues behind the controls, no band, no seam, no edge. */
+.stickybar::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw;
+  transform: translateX(-50%); z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(150% 100% at 50% 0%, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 48%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+}
+.crumb { color: var(--accent); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; font-weight: 650; }
+
+/* tabs: words with a rule under the one in force, no trough */
+.tabs { background: none; padding: 0; gap: 22px; border-radius: 0; }
+.tab {
+  flex: 0 0 auto; height: 40px; padding: 0 0 2px; border-radius: 0;
+  background: none !important; box-shadow: none !important;
+  font-size: 15.5px; font-weight: 550; color: var(--ink3); border-bottom: 2px solid transparent;
+}
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.tab-n { font-size: 11px; color: var(--ink3); }
+.tab[aria-selected="true"] .tab-n { color: var(--accent); }
+
+/* chips: the paper does the work; the chosen one is filled or outlined */
+.chipbtn, .pickchip, .togchip { border-radius: 9px; }
+.pickchip[aria-pressed="true"], .togchip[aria-pressed="true"] {
+  background: transparent; color: var(--ink); border-color: color-mix(in srgb, var(--ink) 42%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent);
+}
+.viewswitch { border-radius: 9px; }
+.vsbtn { border-radius: calc(9px - 2px); }
+
+/* ---------- area headings ---------- */
+.list.byarea .areaname { font-size: 29px; }
+.list.byarea .areahead {
+  border-bottom: 0; background: none;
+}
+.list.byarea .areahead::before {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw;
+  transform: translateX(-50%); z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(120% 62% at 50% -8%, #ffffff 0%, rgba(255,255,255,0) 62%),
+    radial-gradient(130% 90% at 50% 55%, rgba(0,0,0,0) 52%, #f1f1ec 100%),
+    var(--paper);
+  background-attachment: fixed;
+}
+.list.byarea .areacount { color: var(--ink3); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+.place-name { font-size: 17.5px; }
+
+/* one accent, where it earns attention */
+.open-dot, .place-line .dot, .dot.open { background: var(--accent); }
+.save[aria-pressed="true"] { color: var(--accent); }
+
+@media (min-width: 900px) {
+  .cityhero .cityhero-in { max-width: 1280px; margin: 0 auto; padding: 0 max(24px,3vw) 40px; }
+  .cityhero-in .sub { font-size: 11px; }
+  .stickybar { max-width: 1280px; margin: 0 auto; padding: 18px max(24px,3vw) 8px; }
+  .tabs { gap: 30px; }
+  .tab { font-size: 16px; height: 44px; }
+  .list.byarea .areaname { font-size: 33px; }
+  .place-name { font-size: 19px; }
+}
+
+/* ---------- the card with no photograph ----------
+   The model for everything on this surface that has no picture to carry it: a
+   muted ink band across the top, one per category, the category named in white
+   on it, the description clamped and the rating on the bottom edge. The ink is
+   mixed against a fixed dark base so the band stays a band in dark mode too. */
+.tn {
+  background: var(--card); border: 1px solid var(--line);
+  padding: 0; gap: 0; display: flex; flex-direction: column;
+}
+.tn-top {
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 30%, #191712);
+  padding: 9px 12px 8px; padding-right: 38px; gap: 6px;
+}
+.tn-mark { display: none; }
+.tn-cat { color: #fff; opacity: .95; font-size: 9.5px; letter-spacing: .16em; }
+.tn-desc {
+  font-family: var(--serif); font-size: 12px; line-height: 1.3; color: var(--ink);
+  padding: 9px 12px 0; -webkit-line-clamp: 2;
+}
+.tn-foot { padding: 0 12px 10px; margin-top: auto; }
+.tn-r { font-family: var(--serif); font-size: 12.5px; font-weight: 600; }
+.tn-p { font-size: 10.5px; }
+.place-wrap:has(.tn) .save { color: #fff; }
+.place-wrap:has(.tn) .save .ic { filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+@media (min-width: 900px) {
+  .tn-top { padding: 12px 16px 11px; padding-right: 44px; }
+  .tn-cat { font-size: 10.5px; }
+  .tn-desc { font-size: 14px; padding: 12px 16px 0; -webkit-line-clamp: 3; }
+  .tn-foot { padding: 0 16px 13px; }
+  .tn-r { font-size: 14.5px; }
+  .tn-p { font-size: 11.5px; }
+}
+
+/* ---------- nothing on the page can be blank ----------
+   An opener and its strip are one unit: while the strip is still filling it
+   holds the height of a card and shows its hairline, so a heading can never sit
+   over emptiness. Matched on the absence of cards, because a strip always
+   carries its load sentinel and is never technically empty. */
+.cards.areastrip:not(:has(.place-wrap, .hotelcard)) {
+  min-height: 430px;
+  padding-top: 12px;
+}
+.cards.areastrip:not(:has(.place-wrap, .hotelcard))::before {
+  content: ""; display: block; flex: 0 0 62%; max-width: 250px;
+  height: 360px; border-radius: 14px; border: 1px solid var(--line2);
+  background: linear-gradient(100deg, var(--line2) 0%, var(--paper-hi) 46%, var(--line2) 92%);
+}
+@media (min-width: 900px) {
+  .cards.areastrip:not(:has(.place-wrap, .hotelcard)) { min-height: 420px; }
+  .cards.areastrip:not(:has(.place-wrap, .hotelcard))::before { flex: 0 0 22%; max-width: 280px; height: 340px; }
+}
+
+/* ============ four type steps, and rules instead of pills ============
+   One scale, four steps, real jumps between them: the city is the title, an
+   area is a section, a place is a name, everything else is a fact. Nothing in
+   between. The controls are type on the page too - a hairline under the one in
+   force, not a filled pill - so the only enclosed shapes left on the surface
+   are the photographs themselves. */
+:root {
+  --t-title: clamp(34px, 5.4vw, 80px);
+  --t-section: 30px;
+  --t-place: 16.5px;
+  --t-fact: 12.5px;
+}
+.cityhero-in h1 { font-size: var(--t-title); }
+.list.byarea .areaname { font-size: var(--t-section); }
+.place-name { font-size: var(--t-place); }
+.cards.areastrip .place-name { font-size: var(--t-place); }
+.place-line, .place-meta, .place-facts, .tab-n, .areacount, .crumb,
+.cityhero-in .sub, .cover-credit, .matchline, .pickchip .n, .togchip .n {
+  font-size: var(--t-fact);
+}
+.tab { font-size: var(--t-place); }
+.pickchip, .togchip, .chipbtn { font-size: var(--t-place); }
+
+/* the view switch: two words on the page, the one in force ruled */
+.viewswitch {
+  background: none; border-radius: 0; padding: 0; gap: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.vsbtn {
+  background: none !important; border: 0; border-radius: 0; box-shadow: none !important;
+  height: 34px; padding: 0 0 2px; color: var(--ink3);
+  font-size: var(--t-fact); letter-spacing: .16em; text-transform: uppercase; font-weight: 600;
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.vsbtn[aria-selected="true"], .vsbtn[aria-pressed="true"] {
+  color: var(--ink); border-bottom-color: var(--accent);
+}
+
+/* the area chips and the filter chips: type with a hairline, no lozenge */
+.areapick { border-bottom: 1px solid var(--line); }
+.pickchip, .togchip, .chipbtn {
+  background: none !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; height: 36px; padding: 0 2px; margin-right: 18px;
+  color: var(--ink2); border-bottom: 2px solid transparent !important; margin-bottom: -1px;
+}
+.pickchip[aria-pressed="true"], .togchip[aria-pressed="true"], .chipbtn[data-active="1"] {
+  color: var(--ink); border-bottom-color: var(--ink) !important; font-weight: 600;
+}
+.pickchip .n, .togchip .n, .tab-n { color: var(--ink3); font-variant-numeric: tabular-nums; }
+.filterbar { border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+
+/* 6 · a small source is cropped, never stretched. Marked by guardUpscale(). */
+img.no-upscale { object-fit: none; object-position: center; }
+
+/* 7 · the handles are on screen whenever there is somewhere to go.
+   Nothing in this stylesheet may hide one: no opacity trick, no hover reveal,
+   no inherited visibility. The only thing that hides a handle is its own
+   [hidden] attribute, set when that end has nothing more to show. */
+.stripbtn, .stripbtn.prev, .stripbtn.next {
+  opacity: 1; visibility: visible; display: grid; pointer-events: auto;
+}
+.stripbtn[hidden] { display: none; opacity: 0; }
+
+/* 8 · the hero's credit. The photograph is Diego Delso's, CC BY-SA 4.0, and the
+   file page states it, so it is stated here too - small, under the line, in the
+   same white as the rest of the cover copy, never competing with the wordmark. */
+.hero-credit {
+  margin-top: 10px; font-size: 10.5px; letter-spacing: .02em;
+  color: rgba(255,255,255,.72);
+}
+
+/* 9 · the wordmark in the top bar needs a width of its own. An SVG with a viewBox
+   and width:auto inside an inline-flex anchor resolves to nothing, which is why
+   the mark vanished and the pills slid to the left edge. */
+.brand .brand-mark { width: 81px; height: 19px; display: block; }
+
+/* 10 · the area chips row keeps its own padding and gets a right gutter for the
+   handle, so no chip is ever covered by a button. */
+.areapick { padding-right: 40px; }
+.stripbtn.inbar { position: absolute; z-index: 6; }
+.stripbtn.inbar.prev { left: 0; }
+.stripbtn.inbar.next { right: 0; }
+
+/* 11 · the wordmark belongs in the top bar on the home screen too.
+   The stylesheet hid the brand on home because the cover carries the wordmark,
+   which left the bar with a single child: the pills slid to the left edge and
+   the bar read as broken. The cover and the bar can both carry it; the bar's
+   version is the small mark, the cover's is the large one. */
+body[data-screen="home"] .topbar .brand { display: inline-flex; }
+body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)); }
+
+/* 12 · a long area name was widening the page.
+   The heading is a flex row of name and count; a name with no break opportunity
+   pushed the row wider than its section, and the overflow travelled up to the
+   document - the 8px horizontal scrollbar on a city page. The name wraps now,
+   and the count keeps its own width. */
+.areahead { min-width: 0; }
+.areahead .areaname { min-width: 0; overflow-wrap: anywhere; }
+.areahead .areacount { flex: 0 0 auto; }
+.list.byarea, .area, .stickybar, .view { min-width: 0; }
+
+/* 13 · the search dropdown carries a thumbnail, and leads with the city. */
+.sugitem { display: flex; align-items: center; gap: 10px; }
+.sugitem-thumb { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; flex: 0 0 auto; background: var(--field); }
+.sugitem-thumb.none { display: block; opacity: 0; }
+.sugitem-label { min-width: 0; }
+.sugitem-sub { margin-left: auto; }
+
+/* 14 · the card with no photograph is a deliberate card, not a failed one.
+   With most rows carrying no picture, this card is most of the app, so it can
+   no longer be a dark band with a category label and a sentence running off the
+   bottom. It is the same frame height as a photo card, a flat paper tint with a
+   hairline inset, and no text of its own: the name, the area, the rating and the
+   price are already under it, laid out exactly as they are under a photograph.
+   Nothing here hides the row. */
+.place-wrap:has(.tn) .place-facts { display: block; }
+.tn {
+  background: color-mix(in srgb, var(--field, #f1f1ec) 86%, var(--card, #fff));
+  border: 1px solid var(--line);
+}
+.tn-top, .tn-desc, .tn-foot, .tn-mark { display: none; }
+.tn::after {
+  content: ''; position: absolute; inset: 18px; border: 1px solid var(--line2);
+  border-radius: 10px; pointer-events: none;
+}

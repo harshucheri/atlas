@@ -325,6 +325,11 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 .hotelcard:active { transform: scale(.99); }
 .hotel-art { position: relative; aspect-ratio: 16 / 10; background: var(--field); overflow: hidden; }
 .hotel-art-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* The hotel card uses the same <img class="place-thumb"> as every other kind.
+   The sizing rules were written for .place-art .place-thumb and for the older
+   .hotel-art-img, so inside .hotel-art the photograph rendered at its intrinsic
+   54 pixels in a 741-pixel frame and the card read as an empty beige slab. */
+.hotel-art img, .hotel-art .place-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hotel-art-none {
   width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
   background: repeating-linear-gradient(135deg, var(--field) 0 10px, color-mix(in srgb, var(--field) 70%, var(--line)) 10px 20px);
@@ -432,7 +437,6 @@ body[data-searching="1"] .searchwrap { margin-top: 0; border-radius: 0; padding-
 .areacount { font-size: 11px; color: var(--ink3); font-variant-numeric: tabular-nums; }
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
 .cards > * { min-width: 0; }
-.cards.hotelcards { display: flex; flex-direction: column; gap: 10px; }
 
 .place-wrap { position: relative; display: block; min-width: 0; max-width: 100%; }
 .place { display: block; padding: 0; }
