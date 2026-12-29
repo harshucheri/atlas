@@ -1,0 +1,535 @@
+{
+ "generated": "2026-12-29T18:24:25",
+ "note": "One entry per venue carrying menu_prices_suspect at origin. The flag suppresses prices whatever the cause; the cause decides how the venue is fixed. glyph = rupee sign read as a leading digit (needs a glyph/extractor fix, page read still required). layout = a second price column (loyalty points, another currency, per-portion) fused with the rupee column (comes back automatically once the extractor picks the rupee column). genuine = the printed price really is four digits (comes back as soon as it is read; no fix needed). unverified = flagged but not yet read as an image. Also: the ledger covers venues whose menu is LIVE at origin. A venue whose menu exists only as a candidate (K3, Azora by Cherish, Kofuku, Olive Garden, Mahabelly, Rooh) shows nothing to a reader, so its fused prices are a risk at merge time rather than a live defect - the check belongs before the merge, not in the flag.",
+ "venues": [
+  {
+   "city": "bengaluru",
+   "venue": "Pasta Street",
+   "row_hint": 456,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Nuage",
+   "row_hint": 478,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Bramble",
+   "row_hint": 510,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Garci",
+   "row_hint": 528,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Harley's Fine Baking",
+   "row_hint": 546,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Nandhana Palace",
+   "row_hint": 552,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Iris Cafe & Kitchen",
+   "row_hint": 557,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Barbecue By Punjab Grill",
+   "row_hint": 661,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Jamavar - The Leela Palace",
+   "row_hint": 706,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Maayaa",
+   "row_hint": 713,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "SOMA - A LIFETREE CONCEPT",
+   "row_hint": 743,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Omega IX Cocktail Bar And Global Kitchen",
+   "row_hint": 752,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Aurum Brew Works",
+   "row_hint": 765,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Helen & Lorena's Place",
+   "row_hint": 766,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Poco A Poco - Global Food & Music",
+   "row_hint": 809,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Punjab Grill",
+   "row_hint": 812,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "bengaluru",
+   "venue": "Orah Brew Garden",
+   "row_hint": 836,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "The Stables - Peninsula Redpine",
+   "row_hint": 247,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "DOWNTOWN 29",
+   "row_hint": 293,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Ummrao Saaj - Courtyard By Marriott",
+   "row_hint": 307,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Romano's - JW Marriott Mumbai Sahar",
+   "row_hint": 308,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Punjab Grill",
+   "row_hint": 373,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Al Ayamna",
+   "row_hint": 385,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "The Bluebop Cafe & Bar",
+   "row_hint": 409,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Hakkasan",
+   "row_hint": 423,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Cafe Mommy Joon",
+   "row_hint": 427,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Roxanne's Bar & All Day Diner",
+   "row_hint": 494,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Monis Bar And Restaurant",
+   "row_hint": 510,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "Rik\u0113 - Terrace Bar & Grill",
+   "row_hint": 595,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "mumbai",
+   "venue": "The Backyard Brew",
+   "row_hint": 599,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Amour Bistro",
+   "row_hint": 272,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Lord Of The Drinks",
+   "row_hint": 288,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "C\u00e9 La Vie Kitchen & Bar",
+   "row_hint": 290,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "NAO - Next Asian Outing",
+   "row_hint": 312,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Big Yellow Door",
+   "row_hint": 331,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Daisy Mae - Cantina",
+   "row_hint": 350,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Jamun",
+   "row_hint": 357,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Zylo By Kakapo",
+   "row_hint": 371,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "delhi",
+   "venue": "Good Food Cafe",
+   "row_hint": 382,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "gurgaon",
+   "venue": "Diablo",
+   "row_hint": 116,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "gurgaon",
+   "venue": "RYU Rooftop Bar",
+   "row_hint": 143,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "gurgaon",
+   "venue": "Asper",
+   "row_hint": 148,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "gurgaon",
+   "venue": "Houz Cafe & Bar",
+   "row_hint": 179,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "noida",
+   "venue": "Chica Loca By Sunny Leone",
+   "row_hint": 100,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "noida",
+   "venue": "Roastery Coffee House",
+   "row_hint": 105,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "noida",
+   "venue": "Moti Mahal Fine Dining & Bar",
+   "row_hint": 140,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "hyderabad",
+   "venue": "Tre-Forni Restaurant And Bar - Park Hyatt",
+   "row_hint": 251,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "hyderabad",
+   "venue": "Levant",
+   "row_hint": 260,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  },
+  {
+   "city": "faridabad",
+   "venue": "Tama Brewery & World Kitchen",
+   "row_hint": 167,
+   "suspect": true,
+   "cause": "unverified",
+   "evidence": null,
+   "comes_back_automatically": null,
+   "live": true
+  }
+ ],
+ "candidates_not_live": {
+  "note": "Menus that exist only as candidates; no menu is live at origin, so no wrong price is displayed today. Azora is flagged precautionarily (Main, 29 Dec) so the flag is there when a menu lands. Kofuku, Olive Garden, Mahabelly and Rooh are NOT flagged by Main's call (one suspect dish in 96/88/68/52 does not justify blanking the menu) and are the top of the 30 Dec read queue, one page each.",
+  "venues": [
+   {
+    "venue": "K3",
+    "cause": "layout",
+    "evidence": "two price columns INR / Bonvoy Points; stored XO Scallop 3699 matches neither",
+    "image": "/tmp/menu/probe/k3_band.jpeg",
+    "flagged": false
+   },
+   {
+    "venue": "Azora by Cherish",
+    "cause": "glyph",
+    "evidence": "page 2 prints ROASTED PAPAD 145 stored 3145, MASALA PAPAD 195 stored %195, LOADED NACHOS 395 stored 7495; 3x re-OCR gave 2145/2195/7245 for the same glyph. 11 of 48 dishes in band, 14 of 20 pages fused. Flagged 29 Dec via flags-delhi-azora.json (built against 8d55a3818). Image /tmp/menu/probe/azora_p2.jpeg",
+    "image": "/tmp/menu/probe/azora_p2.jpeg",
+    "flagged": true
+   },
+   {
+    "venue": "Kofuku",
+    "cause": "unverified",
+    "evidence": "1 of 96 dishes in band"
+   },
+   {
+    "venue": "Olive Garden",
+    "cause": "unverified",
+    "evidence": "1 of 88"
+   },
+   {
+    "venue": "Mahabelly",
+    "cause": "unverified",
+    "evidence": "1 of 68"
+   },
+   {
+    "venue": "Rooh",
+    "cause": "unverified",
+    "evidence": "1 of 52"
+   }
+  ]
+ }
+}

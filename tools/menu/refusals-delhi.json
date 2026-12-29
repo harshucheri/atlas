@@ -1,0 +1,30 @@
+{
+ "city": "delhi",
+ "note": "Venues the merge gate refused, with the reason. A venue here has no menu because it did not pass the gate; the reason says which check failed and on what evidence.",
+ "venues": [
+  {
+   "venue": "K3",
+   "reason": "two columns, INR and loyalty points - REFUSED, the read crosses them: page 2 prints INR and Bonvoy Points side by side (1199/3450, 1499/4314, 1599/4602); stored XO Scallop 3699 matches neither column",
+   "first_refused": "2026-12-29",
+   "last_refused": "2026-12-29"
+  },
+  {
+   "venue": "Azora by Cherish",
+   "reason": "column layout not established - REFUSED: glyph-fused throughout (145 stored as 3145, 195 as %195, 395 as 7495); 14 of 20 pages fused; column layout across the remaining pages not yet established",
+   "first_refused": "2026-12-29",
+   "last_refused": "2026-12-29"
+  },
+  {
+   "venue": "Kofuku",
+   "reason": "no page read on record - read the pages as images before merging",
+   "first_refused": "2026-12-29",
+   "last_refused": "2026-12-29"
+  },
+  {
+   "venue": "Ivorry Cafe & Bar",
+   "reason": "no page read on record - read the pages as images before merging",
+   "first_refused": "2026-12-29",
+   "last_refused": "2026-12-29"
+  }
+ ]
+}
