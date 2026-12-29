@@ -335,19 +335,13 @@
      "kind": "sight"
     },
     {
-     "row": 105,
-     "name": "Ponte dell'Ammiraglio",
-     "link": "https://www.google.com/maps/place/Ponte+dell%27Ammiraglio/data=!4m7!3m6!1s0x1319e59a09614f05:0x70d9f4d9e603d27f!8m2!3d38.1050761!4d13.3750231!16s%2Fg%2F122n5qdc!19sChIJBU9hCZrlGRMRf9ID5tn02XA",
-     "kind": "sight"
-    },
-    {
      "row": 226,
      "name": "La Martorana",
      "link": "https://www.google.com/maps/place/La+Martorana/data=!4m7!3m6!1s0x1319e51014fa810d:0xf046ecdc4cee7f9c!8m2!3d38.1169047!4d13.3647249!16s%2Fg%2F11l3rxxqqm!19sChIJDYH6FBDlGRMRnH_uTNzsRvA",
      "kind": "sight"
     }
    ],
-   "how": "La Martorana and the Church of Saint Mary dell'Ammiraglio are the same church under two links; both rows now carry a note saying so (found by the hours lane, Palermo 18)",
+   "how": "La Martorana and the Church of Saint Mary 'dell'Ammiraglio' are the same church under two links, rows 75 and 226; both rows now carry a note saying so (found by the hours lane, Palermo 18). A third row, Ponte dell'Ammiraglio at 105, is a bridge and not part of this pair - it was caught by a substring match on the first pass and removed.",
    "established_on": "2026-12-29",
    "status": "recorded, not merged - needs a decision"
   }
