@@ -46,9 +46,25 @@ PY
   esac
 done < <(git diff --name-only; git diff --cached --name-only)
 
-echo "changed files: $changed_files, changed city rows: $changed_rows"
-if [ "$changed_rows" -eq 0 ]; then
-  echo "STOP: no city row changed. Not committing - an applier that died looks exactly like this." >&2
+# A documentation or record commit may legitimately change no rows. Anything
+# else that changes no city row is the failure this guard exists for: a build
+# stamp or an index that moved while the data the message talks about did not.
+non_doc=0
+while read -r f; do
+  [ -n "$f" ] || continue
+  case "$f" in
+    docs/*|tools/*) ;;
+    *) non_doc=$((non_doc+1)) ;;
+  esac
+done < <(git diff --name-only; git diff --cached --name-only)
+
+echo "changed files: $changed_files, changed city rows: $changed_rows, non-doc files: $non_doc"
+if [ "$changed_rows" -eq 0 ] && [ "$non_doc" -gt 0 ]; then
+  echo "STOP: files changed but no city row did. Not committing - an applier that died looks exactly like this." >&2
+  exit 3
+fi
+if [ "$changed_files" -eq 0 ]; then
+  echo "STOP: nothing changed at all." >&2
   exit 3
 fi
 git add -A
