@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 20,
+ "count": 22,
  "pairs": [
   {
    "city": "hyderabad",
@@ -189,17 +189,20 @@
     {
      "row": 35,
      "name": "Jalavihar Water Park | Hyderabad",
-     "kind": "activity"
+     "kind": "activity",
+     "link": "https://www.google.com/maps/place/Jalavihar+Water+Park/data=!4m7!3m6!1s0x3bcb90addf85ec95:0x5d452de82c23ebb3!8m2!3d17.4329176!4d78.4647483!16s%2Fm%2F0dljmf7"
     },
     {
      "row": 196,
      "name": "Jalavihar Water Park",
-     "kind": "sight"
+     "kind": "sight",
+     "link": "https://www.google.com/maps/search/?api=1&query=Jalavihar+Water+Park+Punjagutta+Hyderabad"
     }
    ],
    "how": "two rows for one water park: the first already an activity with a place link, the second a sight with a bare search link, which is the one the kind correction fixed",
    "established_on": "2026-12-29",
-   "status": "recorded, not merged - probably one venue filed twice"
+   "status": "recorded, not merged - collapsible once a name is chosen",
+   "kind_of_duplicate": "same_place_two_links"
   },
   {
    "city": "hyderabad",
@@ -343,7 +346,8 @@
    ],
    "how": "La Martorana and the Church of Saint Mary 'dell'Ammiraglio' are the same church under two links, rows 75 and 226; both rows now carry a note saying so (found by the hours lane, Palermo 18). A third row, Ponte dell'Ammiraglio at 105, is a bridge and not part of this pair - it was caught by a substring match on the first pass and removed.",
    "established_on": "2026-12-29",
-   "status": "recorded, not merged - needs a decision"
+   "status": "recorded, not merged - collapsible once a name is chosen",
+   "kind_of_duplicate": "same_place_two_links"
   },
   {
    "city": "delhi",
@@ -404,6 +408,52 @@
    "how": "the resolver flagged the same venue under two rows - Gallivant Gaming & Bowling at Sun City, both rows resolving into Hyderabad",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
+  },
+  {
+   "city": "Chennai",
+   "kind_of_duplicate": "same_name_city_suffix_candidate",
+   "rows": [
+    {
+     "row": 15,
+     "name": "Snow Kingdom | Chennai",
+     "kind": "sight",
+     "name_in_file": "Snow Kingdom | Chennai",
+     "has_week": false
+    },
+    {
+     "row": 97,
+     "name": "Snow Kingdom",
+     "kind": "sight",
+     "name_in_file": "Snow Kingdom",
+     "has_week": false
+    }
+   ],
+   "how": "same name with and without a city suffix; pages not opened, so no link is asserted and the pair is marked only",
+   "established_on": "2026-12-29",
+   "status": "marked only, no link asserted, never merged"
+  },
+  {
+   "city": "Chennai",
+   "kind_of_duplicate": "same_name_city_suffix_candidate",
+   "rows": [
+    {
+     "row": 18,
+     "name": "VGP Universal Kingdom | Chennai",
+     "kind": "sight",
+     "name_in_file": "VGP Universal Kingdom | Chennai",
+     "has_week": false
+    },
+    {
+     "row": 98,
+     "name": "VGP Universal Kingdom",
+     "kind": "sight",
+     "name_in_file": "VGP Universal Kingdom",
+     "has_week": false
+    }
+   ],
+   "how": "same name with and without a city suffix; pages not opened, so no link is asserted and the pair is marked only",
+   "established_on": "2026-12-29",
+   "status": "marked only, no link asserted, never merged"
   }
  ]
 }
