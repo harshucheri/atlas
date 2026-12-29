@@ -7674,7 +7674,9 @@
    ],
    "shared_rows": 44,
    "shared_food_rows": 44
-  }
+  },
+  "menu_prices_suspect": true,
+  "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu (stored price = 3 followed by the printed price). Venue-level flag only; the menu is untouched."
  },
  {
   "name": "OLLY - Olive's All Day Cafe & Bar",
@@ -16528,7 +16530,9 @@
    "printed": 0,
    "guessed": 7,
    "unknown": 95
-  }
+  },
+  "menu_prices_suspect": true,
+  "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu (stored price = 3 followed by the printed price). Venue-level flag only; the menu is untouched."
  },
  {
   "name": "The Piano Man",
@@ -19794,7 +19798,9 @@
    "printed": 0,
    "guessed": 0,
    "unknown": 59
-  }
+  },
+  "menu_prices_suspect": true,
+  "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu (stored price = 3 followed by the printed price). Venue-level flag only; the menu is untouched."
  },
  {
   "name": "EasyTiger by Boraan",
@@ -36739,7 +36745,9 @@
    "printed": 0,
    "guessed": 19,
    "unknown": 29
-  }
+  },
+  "menu_prices_suspect": true,
+  "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu (stored price = 3 followed by the printed price). Venue-level flag only; the menu is untouched."
  },
  {
   "name": "Bahce",

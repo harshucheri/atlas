@@ -13245,7 +13245,9 @@
    "printed": 0,
    "guessed": 10,
    "unknown": 66
-  }
+  },
+  "menu_prices_suspect": true,
+  "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu (stored price = 3 followed by the printed price). Venue-level flag only; the menu is untouched."
  },
  {
   "name": "Anardana",
