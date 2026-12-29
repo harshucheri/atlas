@@ -1,0 +1,495 @@
+[
+ {
+  "index": 0,
+  "stored_item": "HOLIDAY FISH & CHIPS",
+  "stored_price": 525,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "HOLIDAY FISH & CHIPS",
+  "handread_price": 525,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 1,
+  "stored_item": "GOLDEN SWEET POTATO FRIES",
+  "stored_price": 295,
+  "stored_veg": "veg",
+  "matched_handread_name": "GOLDEN SWEET POTATO FRIES",
+  "handread_price": 295,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 2,
+  "stored_item": "HERB ROASTED CHRISTMAS CHICKEN",
+  "stored_price": 745,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "HERB ROASTED CHRISTMAS CHICKEN",
+  "handread_price": 745,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 3,
+  "stored_item": "WARM BELGIAN CHOCOLATE FONDANT",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "matched_handread_name": "WARM BELGIAN CHOCOLATE FONDANT",
+  "handread_price": 395,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 4,
+  "stored_item": "CREAMY BASQUE CHEESECAKE",
+  "stored_price": 415,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CREAMY BASQUE CHEESECAKE",
+  "handread_price": 415,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 5,
+  "stored_item": "Egg whites, spinach, mushroom KHAN’S KEEMA PAO",
+  "stored_price": 405,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Egg whites, spinach, mushroom\" of one breakfast dish with the name KHAN'S KEEMA PAO, whose printed price is 405. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 6,
+  "stored_item": "WAKE ME &",
+  "stored_price": 375,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as a character after the name, so it is not equal to the printed name WAKE ME; that printed line is a separate read row."
+ },
+ {
+  "index": 7,
+  "stored_item": "FILL ME %",
+  "stored_price": 375,
+  "stored_veg": "unknown",
+  "matched_handread_name": "FILL ME",
+  "handread_price": 375,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 8,
+  "stored_item": "MUMBAI MASALA %",
+  "stored_price": 365,
+  "stored_veg": "unknown",
+  "matched_handread_name": "MUMBAI MASALA",
+  "handread_price": 365,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 9,
+  "stored_item": "THE SULTAN’S EGGS %",
+  "stored_price": 375,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "THE SULTAN'S EGGS",
+  "handread_price": 375,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 10,
+  "stored_item": "BOMBAY BHURJI %",
+  "stored_price": 365,
+  "stored_veg": "unknown",
+  "matched_handread_name": "BOMBAY BHURJI",
+  "handread_price": 365,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 11,
+  "stored_item": "Masala scrambled eggs & pav CREAMY CHICK",
+  "stored_price": 355,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Masala scrambled eggs & pav\" of BOMBAY BHURJI with the name CREAMY CHICK, whose printed price is 355. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 12,
+  "stored_item": "CHEF’S BENEDICT %",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CHEF'S BENEDICT",
+  "handread_price": 395,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 13,
+  "stored_item": "Poached eggs, English muffin, TRUFFLE TROUBLE &",
+  "stored_price": 395,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Poached eggs, English muffin\" of CHEF'S BENEDICT with the name TRUFFLE TROUBLE, whose printed price is 395. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 14,
+  "stored_item": "TRUFFLE SCRAMBLE %395 SALMON SEDUCTION %",
+  "stored_price": 445,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, TRUFFLE SCRAMBLE at the printed 395 and SALMON SEDUCTION at the printed 445. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 15,
+  "stored_item": "GREEN GLOW @375 (V) SLURPY THERAPY &",
+  "stored_price": 315,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, GREEN GLOW at the printed 375 with its printed (V) mark, and SLURPY THERAPY at the printed 315. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 16,
+  "stored_item": "CHEAT BEAT Sac TRUFFLE MUSH VELVET €",
+  "stored_price": 335,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, CHAAT BEAT and TRUFFLE MUSH VELVET at the printed 335. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 17,
+  "stored_item": "MEDI-TERRANEO %",
+  "stored_price": 385,
+  "stored_veg": "unknown",
+  "matched_handread_name": "MEDI-TERRANEO",
+  "handread_price": 385,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 18,
+  "stored_item": "chilli oil hit TRUFFLE %",
+  "stored_price": 375,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text is a printed description fragment (\"chilli oil hit\") fused with a trailing diet glyph, not a dish name. The 375 it carries is the printed price of a salad line on that page, but the fragment cannot be tied to one printed name, so no match is claimed."
+ },
+ {
+  "index": 19,
+  "stored_item": "VEGAN PROTEIN KEBABS %",
+  "stored_price": 345,
+  "stored_veg": "unknown",
+  "matched_handread_name": "VEGAN PROTEIN KEBABS",
+  "handread_price": 345,
+  "handread_veg": "veg"
+ },
+ {
+  "index": 20,
+  "stored_item": "KEFI HOUSE FRIED CHICKEN %355 MUSHROOM 8345",
+  "stored_price": 375,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, KEFI HOUSE FRIED CHICKEN at the printed 355 and KASHMIRI KARMA MUSHROOM at the printed 345, which the rupee glyph turned into 8345. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 21,
+  "stored_item": "CHICKEN %395",
+  "stored_price": 425,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries a printed variant fragment \"CHICKEN\" carrying two printed prices, 395 (GHEE ROAST CHICKEN) and 425 (GHEE ROAST PRAWNS), so neither the name nor the price belongs to one printed line. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 22,
+  "stored_item": "BUTTER BLISS PRAWNS %",
+  "stored_price": 415,
+  "stored_veg": "non-veg",
+  "matched_handread_name": "BUTTER BLISS PRAWNS",
+  "handread_price": 415,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 23,
+  "stored_item": "CLASSIC %245",
+  "stored_price": 375,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries a printed variant fragment \"CLASSIC\" carrying two printed prices, 245 (FRIES CLASSIC) and 375 (FRIES MUTTON KEEMA). Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 24,
+  "stored_item": "TRUFFLE %365",
+  "stored_price": 375,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed name TRUFFLE, whose fries line is printed at 365, with the neighbouring 375 of FRIES MUTTON KEEMA. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 25,
+  "stored_item": "MUTTON KEEMA %325",
+  "stored_price": 295,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries a printed variant fragment \"MUTTON KEEMA\" whose printed price is 325 (MINI MARVELS MUTTON KEEMA) with a neighbouring 295. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 26,
+  "stored_item": "THE HULK %345 CHEESY CHICKEN WRAP &%",
+  "stored_price": 365,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, THE HULK at the printed 345 and CHEESY CHICKEN WRAP at the printed 365. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 27,
+  "stored_item": "CRISPY CHICKEN SANDO %365 MUSHROOM MELT %",
+  "stored_price": 345,
+  "stored_veg": "non-veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, CRISPY CHICKEN SANDO at the printed 365 and MUSHROOM MELT at the printed 345. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 28,
+  "stored_item": "CREAM CHEESE AVO %365 BUTTER BLISS WRAP",
+  "stored_price": 355,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, CREAM CHEESE AVO at the printed 365 and BUTTER BLISS WRAP at the printed 355. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 29,
+  "stored_item": "SUN-KISSED BLISS %695 PINK SAUCE AFFAIR %",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, SUN-KISSED BLISS at the printed 695 and PINK SAUCE AFFAIR at the printed 395. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 30,
+  "stored_item": "PESTO PASSION",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "matched_handread_name": "PESTO PASSION",
+  "handread_price": 395,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 31,
+  "stored_item": "cheese- rich, earthy, irresistible",
+  "stored_price": 8445,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text is a printed description fragment (\"cheese- rich, earthy, irresistible\") of TRUFFLE MUSHROOM MAGIC, not a dish name, and the 8445 it carries is the rupee glyph read as a leading 8 in front of the printed 445 of MUSHROOM TRUFFLE DREAM."
+ },
+ {
+  "index": 32,
+  "stored_item": "KEEI magic- bold, loaded, addictive AGLIO OLIO",
+  "stored_price": 405,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"KEFI magic- bold, loaded, addictive\" of CHICKEN MANIA with the name AGLIO OLIO, whose printed price is 405. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 33,
+  "stored_item": "Vegan Cheese %105",
+  "stored_price": 105,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Vegan Cheese at Rs 105 in its modifier footer, and the stored row carries the add-on as if it were a dish. Add-ons are recorded in the page note rather than as rows."
+ },
+ {
+  "index": 34,
+  "stored_item": "herbed rice & sautéed veggies VEG %405",
+  "stored_price": 425,
+  "stored_veg": "veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"herbed rice & sauteed veggies\" of STROGANOFF DUO with the printed ASIAN RICE BOWL VEG variant at 405; the 425 it carries is that bowl's printed CHICKEN price. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 35,
+  "stored_item": "GOAN SEAFOOD CURRY %",
+  "stored_price": 445,
+  "stored_veg": "unknown",
+  "matched_handread_name": "GOAN SEAFOOD CURRY",
+  "handread_price": 445,
+  "handread_veg": "non-veg"
+ },
+ {
+  "index": 36,
+  "stored_item": "DARK DESIRE %365 COFFEE TRES LECHES %",
+  "stored_price": 365,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, DARK DESIRE at the printed 365 and COFFEE TRES LECHES at the printed 365. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 37,
+  "stored_item": "GOLDEN GLOW CAKE %",
+  "stored_price": 365,
+  "stored_veg": "unknown",
+  "matched_handread_name": "GOLDEN GLOW CAKE",
+  "handread_price": 365,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 38,
+  "stored_item": "Gluten-free vanilla, sugar free, light JACK’S CHOCOLATE",
+  "stored_price": 345,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Gluten-free vanilla, sugar free, light & nourishing\" of GOLDEN GLOW CAKE with the name JACK'S CHOCOLATE CAKE, whose printed price is 345. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 39,
+  "stored_item": "NOVA’S CLOUD STACK &",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as a character after the name, so it is not equal to the printed name NOVA'S CLOUD STACK; that printed line is a separate read row."
+ },
+ {
+  "index": 40,
+  "stored_item": "THE CLASSIC STACK %",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "matched_handread_name": "THE CLASSIC STACK",
+  "handread_price": 395,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 41,
+  "stored_item": "GOLDEN SLICE %",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "matched_handread_name": "GOLDEN SLICE",
+  "handread_price": 395,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 42,
+  "stored_item": "HOLY CREPES %",
+  "stored_price": 395,
+  "stored_veg": "unknown",
+  "matched_handread_name": "HOLY CREPES",
+  "handread_price": 395,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 43,
+  "stored_item": "THE SHOT @135 SWEET BLISS %",
+  "stored_price": 305,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, THE SHOT at the printed 135 and SWEET BLISS at the printed 305. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 44,
+  "stored_item": "THE WANDERER @185 NUTTY CRUSH %",
+  "stored_price": 315,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries two printed cells, THE WANDERER at the printed 185 and NUTTY CRUSH at the printed 315. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 45,
+  "stored_item": "ROOTS %",
+  "stored_price": 185,
+  "stored_veg": "unknown",
+  "matched_handread_name": "ROOTS",
+  "handread_price": 185,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 46,
+  "stored_item": "Desi filter coffee KEFI COLD CHOCOLATE &",
+  "stored_price": 305,
+  "stored_veg": "veg",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Desi filter coffee\" of BOMBAY SOUL with the name KEFI COLD CHOCOLATE, whose printed price is 305. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 47,
+  "stored_item": "THE HUG %",
+  "stored_price": 225,
+  "stored_veg": "unknown",
+  "matched_handread_name": "THE HUG",
+  "handread_price": 225,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 48,
+  "stored_item": "Frothy cappuccino hug CLOUD NINE %",
+  "stored_price": 315,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Frothy cappuccino hug\" of THE HUG with the name CLOUD NINE, whose printed price is 315. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 49,
+  "stored_item": "THE DREAMER %",
+  "stored_price": 235,
+  "stored_veg": "unknown",
+  "matched_handread_name": "THE DREAMER",
+  "handread_price": 235,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 50,
+  "stored_item": "Soft, milky latte GLOW UP %",
+  "stored_price": 305,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Soft, milky latte\" of THE DREAMER with the name GLOW UP, whose printed price is 305. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 51,
+  "stored_item": "SHARP ONE %",
+  "stored_price": 235,
+  "stored_veg": "unknown",
+  "matched_handread_name": "SHARP ONE",
+  "handread_price": 235,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 52,
+  "stored_item": "Strong, short, silky cortado COCO CREAM LATTE",
+  "stored_price": 305,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Strong, short, silky cortado\" of SHARP ONE with the name COCO CREAM LATTE, whose printed price is 305. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 53,
+  "stored_item": "MOCHA MUSE %",
+  "stored_price": 245,
+  "stored_veg": "unknown",
+  "matched_handread_name": "MOCHA MUSE",
+  "handread_price": 245,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 54,
+  "stored_item": "Chocolate meets bold coffee GUD VIBES",
+  "stored_price": 305,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Chocolate meets bold coffee\" of MOCHA MUSE with the name GUD VIBES, whose printed price is 305. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 55,
+  "stored_item": "CHILL SHOT %",
+  "stored_price": 205,
+  "stored_veg": "unknown",
+  "matched_handread_name": "CHILL SHOT",
+  "handread_price": 205,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 56,
+  "stored_item": "Iced americano ZEN MODE &",
+  "stored_price": 275,
+  "stored_veg": "unknown",
+  "why_no_name_match": "One stored row fuses two printed cells: it carries the printed description \"Iced americano\" of CHILL SHOT with the name ZEN MODE, whose printed price is 275. Both printed lines are separate read rows and no single name match is claimed."
+ },
+ {
+  "index": 57,
+  "stored_item": "FROSTED DREAM &",
+  "stored_price": 255,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text carries the printed diet-square glyph misread as a character after the name, so it is not equal to the printed name FROSTED DREAM; that printed line is a separate read row."
+ },
+ {
+  "index": 58,
+  "stored_item": "Chilled, milky, smooth iced latte BERRY BADDIE",
+  "stored_price": 8315,
+  "stored_veg": "unknown",
+  "why_no_name_match": "The stored text is the printed description \"Chilled, milky, smooth iced latte\" fused with the name BERRY BADDIE, and the 8315 is the rupee glyph read as a leading 8 in front of BERRY BADDIE's printed 315. This is the four-digit beverage price the publisher flagged."
+ },
+ {
+  "index": 59,
+  "stored_item": "ICED MOCHA %",
+  "stored_price": 305,
+  "stored_veg": "unknown",
+  "matched_handread_name": "ICED MOCHA",
+  "handread_price": 305,
+  "handread_veg": "unknown"
+ },
+ {
+  "index": 60,
+  "stored_item": "Milk- Oat",
+  "stored_price": 75,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Milk Oat / Almond / Coconut at Rs 75 in its modifier footer, and the stored row carries the add-on as if it were a dish. Add-ons are recorded in the page note rather than as rows."
+ },
+ {
+  "index": 61,
+  "stored_item": "Flavours- Vanilla",
+  "stored_price": 65,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Flavours Vanilla / Hazelnut / Caramel / Irish Cream at Rs 65 in its modifier footer, and the stored row carries the add-on as if it were a dish. Add-ons are recorded in the page note rather than as rows."
+ },
+ {
+  "index": 62,
+  "stored_item": "Protein Boosts- Whey Protein @115",
+  "stored_price": 145,
+  "stored_veg": "unknown",
+  "why_no_name_match": "An add-on, not a dish: the page prints Protein Boosts Whey Protein Rs 115 and Plant Based Protein Rs 145 in its modifier footer, and the stored row carries the add-on as if it were a dish. Add-ons are recorded in the page note rather than as rows. The 145 it carries is the printed Plant Based Protein price."
+ }
+]
