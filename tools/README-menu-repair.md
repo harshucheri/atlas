@@ -154,9 +154,31 @@ mangled row for thirteen dishes. Those venues are reported, not half-written.
 - Run the parser on the page images, never on a stored name.
 - Never store a name that still fails the sanity check. A venue that cannot be
   read cleanly stays as it is and is reported, rather than half-written.
-- The veg mark comes from the printed icon, not from dish words. Where the icon
-  is a colour block it can be read; where it is monochrome the mark stays
-  unknown. Do not infer veg from paneer, soya or tofu.
+- The veg mark comes first from the printed icon. Where the icon is a colour
+  block it can be read; where it is monochrome the mark stays unknown. Never
+  overwrite a printed mark with a reading.
+- Where a venue prints no icon at all, the mark is derived from the dish name
+  and marked `veg_source: guessed`, so the app draws it as our reading and not
+  as the kitchen's claim. The rule, ruled 29 Dec 2026, replaces the older
+  "do not infer veg from paneer, soya or tofu":
+
+  * a printed `veg` / `non-veg` / `n-veg` word in the name outranks everything
+  * a meat, fish or seafood word marks non-veg - chicken, mutton, lamb, murgh,
+    gosht, keema, prawn, fish, seabass, crab, pork, beef, bacon, ham, anchovy,
+    squid, calamari, duck, sausage, steak, mince
+  * an egg word marks egg, which is kept apart from both, because he eats eggs
+  * a veg word marks veg unless a meat word is present - paneer, dal, aloo,
+    gobi, mushroom, corn, spinach, palak, cheese, cream, tofu, soya, rajma,
+    chana, bhindi, baingan, kadhi
+  * neither leaves it unknown, and unknown stays unknown
+  * `eggplant`, `eggless`, `brinjal` and `aubergine` are not egg words, and
+    `goat cheese` and `cottage cheese steak` are not meat
+
+  Measured against the 1,293 rows whose marks a menu printed: the rule marks
+  893 (69%) and is right on 869 of those (97.3%), counting an egg dish printed
+  non-veg as right. The errors that matter are 16 rows where a dish printed
+  non-veg carries only a veg word - mostly pasta and omelettes a venue prints
+  non-veg as a house rule - and 8 the other way.
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
