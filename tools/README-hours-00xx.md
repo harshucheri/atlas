@@ -67,3 +67,12 @@ ordinary, and printing it as closed would put a wrong closing day on a live page
 Expect the count to keep rising as the city is read, and do not treat a new one
 as a fresh defect. A plain "Closed" with no annotation is a closed day and ships
 as one - the distinction is the annotation, not the word Closed.
+
+## Palermo's garden gates
+
+Five Palermo rows now carry a note saying their week is a gate's opening hours
+rather than a venue's staffed hours - the 150-year ficus, Giardino Garibaldi,
+Parco d'Orleans, the Orto Botanico and Giardino della Zisa. Several of the city's
+green spaces print only when the gate opens and shuts, so a reader should not
+expect a person at any of them, and a later pass should not read a gate time as a
+missing service window.
