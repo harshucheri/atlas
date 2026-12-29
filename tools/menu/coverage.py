@@ -42,10 +42,13 @@ def main(argv):
             venue = rec.get('venue')
             covered = rec.get('rows_covered')
             if not isinstance(covered, int):
-                # A record that states its coverage as a block rather than as
-                # rows_covered used to be skipped, which meant the newest venues
-                # never had a fraction derived. The block is the same fact.
-                covered = (rec.get('coverage') or {}).get('row_count')
+                # What this fraction counts, settled on 30 December: the number of
+                # dishes checked against the menu pages, against the number the
+                # venue's menu holds. So the covered count is the rows the record
+                # actually carries, never the deck's row_count - a record can state
+                # a 145-row deck while carrying 18 read rows, and taking row_count
+                # would call that full.
+                covered = len(rec.get('rows') or [])
             hit = [r for r in rows if r.get('name') == venue]
             if len(hit) != 1:
                 print('  skip %s: %d rows match that name' % (fn, len(hit)))
