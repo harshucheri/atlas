@@ -108,3 +108,22 @@ Pune district, about 100 km away - and the address test refused all four while
 admitting Riverland Dubai, Mount Batur and Besakih Temple, each well outside its
 box and each named in its own address. The pad was doing the box's job badly; the
 address does it properly.
+
+## A box resting on too few points is not a box
+
+Main's ruling, 29 Dec, from Bhiwadi. Its box was drawn from three coordinate rows
+and spanned 30 km, and the seven venues that first passed it sit at 28.42 to
+28.50N, 77.08 to 77.12E - Gurgaon and Aerocity, not Bhiwadi. A three-point box
+spanning 30 km is the rows talking, not the city.
+
+So a box that rests on fewer than five coordinate rows is not trusted, and such a
+city is treated as having no box at all: a row is admitted only on an address that
+names the city. This is the coordinate-free principle with a different trigger. A
+box built from too few points is not evidence, it is an artefact of the sample,
+and it admits a neighbouring city's venues while looking authoritative - exactly
+the failure the box exists to prevent.
+
+The consequence is that some cities now resolve to zero where they used to
+resolve a handful. That is correct rather than a regression, and the resolver
+writes `weak_box_note` into the patch so the file says why without anyone having
+to reconstruct this argument.

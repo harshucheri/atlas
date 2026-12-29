@@ -8,39 +8,47 @@
     "misfiled": 28,
     "target_row_present": 18
    },
+   "nalgonda": {
+    "misfiled": 18,
+    "target_row_present": 16
+   },
+   "vijayapura": {
+    "misfiled": 13,
+    "target_row_present": 11
+   },
+   "rohtak": {
+    "misfiled": 13,
+    "target_row_present": 7
+   },
    "hosur": {
     "misfiled": 11,
+    "target_row_present": 8
+   },
+   "tumakuru": {
+    "misfiled": 9,
+    "target_row_present": 9
+   },
+   "bhiwadi": {
+    "misfiled": 12,
     "target_row_present": 8
    },
    "lonavala": {
     "misfiled": 8,
     "target_row_present": 6
    },
-   "vijayapura": {
-    "misfiled": 13,
-    "target_row_present": 11
-   },
-   "nalgonda": {
-    "misfiled": 18,
-    "target_row_present": 16
-   },
-   "bhiwandi": {
-    "misfiled": 6,
-    "target_row_present": 5
-   },
    "sonipat": {
     "misfiled": 8,
     "target_row_present": 3
    },
-   "tumakuru": {
-    "misfiled": 9,
-    "target_row_present": 9
+   "bhiwandi": {
+    "misfiled": 6,
+    "target_row_present": 5
    }
   },
-  "misfiled_rows": 101,
-  "target_row_present_deletes": 76,
-  "moves": 25,
-  "note": "counts read from tools/misfiled-area-rows.json at this commit; Tumakuru added 9, all with a target row"
+  "misfiled_rows": 126,
+  "target_row_present_deletes": 91,
+  "moves": 35,
+  "note": "counts read from tools/misfiled-area-rows.json at this commit; Bhiwadi added 12 and Rohtak 13, neither with a resolved row to write"
  },
  "do_not_run_tonight": "Main, 29 Dec: the pass touches two city files per row. It runs with tools/photo_refs_gate.py and tools/safe_commit.sh in front of it, in daylight.",
  "method": {
@@ -70,6 +78,7 @@
   "main_ruling": "Main, 29 Dec: the file's numbers win over numbers added up from messages. 53 rows, 39 deletes, 14 moves."
  },
  "accounting_rule": "A patch reconciles resolved + left + misfiled against attempted, per city. The resolver found rows vanishing from all three lists on 29 Dec - Bhiwandi short 3, Mahbubnagar 10, Nalgonda 5 - so a patch that does not reconcile is refused the way the applier refuses an unknown key.",
- "pattern": "Eight finished files in a row were mostly their neighbour metro: Mahbubnagar and Nalgonda hold Hyderabad, Hosur, Vijayapura and Tumakuru hold Bengaluru, Lonavala holds Pune and Mumbai, Bhiwandi holds Mumbai and Navi Mumbai, Sonipat sits on Delhi's edge. 101 rows is a property of the atlas thin-edge files, not a run of bad luck.",
- "empty_files": "Tumakuru contributes one resolved row and nine deletes: its entire useful content is Arena 53 Gokarting. A file like this is a decision for the pass, not a cleanup - a reader searching Tumakuru should get an empty result rather than a page of Bengaluru venues, so the file may still be right to keep."
+ "pattern": "Ten finished files in a row were mostly their neighbour metro: Mahbubnagar and Nalgonda hold Hyderabad, Hosur, Vijayapura and Tumakuru hold Bengaluru, Lonavala holds Pune and Mumbai, Bhiwandi holds Mumbai and Navi Mumbai, Sonipat, Bhiwadi and Rohtak sit on Delhi and Gurgaon's edge. The same names - Turbo Track, ISKATE, Tickle Wickle, Zooper, Blaaze, Infinity Arcade, Funky Island, SkyJumper - now appear in three or four city files, which says something about how the thin-edge files were built. 126 rows is a property of the atlas, not a run of bad luck.",
+ "empty_files": "Tumakuru contributes one resolved row and nine deletes: its entire useful content is Arena 53 Gokarting. A file like this is a decision for the pass, not a cleanup - a reader searching Tumakuru should get an empty result rather than a page of Bengaluru venues, so the file may still be right to keep.",
+ "weak_box_rule": "A box resting on fewer than five coordinate rows is not evidence, it is an artefact of the sample. Bhiwadi's box came from three rows and spanned 30 km, so seven Gurgaon and Aerocity venues passed it at 28.42-28.50N, 77.08-77.12E. The resolver now treats such a city as having no box at all and admits a row only on an address that names the city. This is the coordinate-free principle with a different trigger, and cities resolving to zero under it is correct rather than a regression. Bhiwadi's patch carries weak_box_note so the file itself says why."
 }
