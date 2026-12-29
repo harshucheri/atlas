@@ -7,8 +7,15 @@ patch_path = sys.argv[1]
 apply = '--apply' in sys.argv
 
 patch = json.load(open(patch_path, encoding='utf-8'))
-city = patch['city']
-venue = patch['venue']
+for need in ('city', 'venue', 'rows'):
+    if need not in patch:
+        print('REFUSING: the patch has no %r - nothing was written' % need, file=sys.stderr)
+        sys.exit(3)
+if not isinstance(patch['rows'], list) or not patch['rows']:
+    print('REFUSING: the patch carries no rows - nothing was written', file=sys.stderr)
+    sys.exit(3)
+city = str(patch['city']).strip().lower()
+venue = str(patch['venue']).strip()
 idx_hint = (patch.get('venue_key') or {}).get('index')
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -63,10 +70,40 @@ seen = set()
 for e in patch['rows']:
     seen |= set(e)
 
+# Every row is checked before anything is built, and every problem is a named
+# refusal rather than a traceback: a crash tells the operator nothing about what
+# to fix. A dish may be printed with no price - an unreadable figure, a
+# market-price item, a price column that drifted - and the honest record is the
+# dish with a flag saying what the page did. A row with neither is refused.
+problems = []
+for n, e in enumerate(patch['rows']):
+    dish = (e.get('dish') or e.get('name') or '').strip()
+    label = 'row %d (%s)' % (n, dish[:40] or 'no dish name')
+    if not dish:
+        problems.append('%s: no dish name' % label)
+    price = e.get('price')
+    if price is None:
+        if not (e.get('price_flag') or '').strip():
+            problems.append("%s: no price and no price_flag - say what the page did, or print the number" % label)
+    elif not isinstance(price, (int, float)):
+        problems.append('%s: price is %r, not a number or null' % (label, price))
+    alts = e.get('price_alts')
+    if alts is not None:
+        if not (isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)):
+            problems.append('%s: price_alts is not a list of {label, price}' % label)
+    for flag in ('jain', 'vegan', 'gluten_free', 'retail', 'seasonal'):
+        if e.get(flag) not in (None, True, False):
+            problems.append('%s: %s is %r, not a boolean' % (label, flag, e.get(flag)))
+if problems:
+    for pr in problems[:20]:
+        print('REFUSING: ' + pr, file=sys.stderr)
+    print('REFUSING: %d problem(s) in this patch; nothing was written' % len(problems), file=sys.stderr)
+    sys.exit(3)
+
 items = []
 for e in patch['rows']:
     veg = str(e.get('veg') or '').strip().lower()
-    items.append({'item': e['dish'], 'dish': e['dish'], 'price': e['price'],
+    items.append({'item': e.get('dish'), 'dish': e.get('dish'), 'price': e.get('price'),
                   'currency': e.get('currency') or 'INR',
                   'veg': veg or 'unknown',
                   'veg_source': str(e.get('veg_source') or ''),
@@ -99,13 +136,6 @@ if bad_layout:
     print('REFUSING: price_layout values not in the enum: %s (known: %s)'
           % (', '.join(bad_layout), ', '.join(sorted(PRICE_LAYOUTS))), file=sys.stderr)
     sys.exit(3)
-for e in patch['rows']:
-    alts = e.get('price_alts')
-    if alts is not None:
-        ok = isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)
-        if not ok:
-            print('REFUSING: price_alts on %r is not a list of {label, price}' % e.get('dish'), file=sys.stderr)
-            sys.exit(3)
 unknown_keys = sorted(seen - CONSUMED)
 print('keys consumed: %s' % ', '.join(sorted(seen & CONSUMED)))
 if unknown_keys:
