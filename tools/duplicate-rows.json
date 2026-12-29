@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 6,
+ "count": 7,
  "pairs": [
   {
    "city": "hyderabad",
@@ -123,6 +123,23 @@
     }
    ],
    "how": "both rows resolve to the same Wet n Joy page; a park and a glow garden inside one park may be two real things with one page, so this needs a decision rather than a merge",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "mumbai",
+   "kind": "same_venue",
+   "rows": [
+    {
+     "row": 22,
+     "name": "KidZania | Mumbai"
+    },
+    {
+     "row": 23,
+     "name": "KidZania Mumbai Open House"
+    }
+   ],
+   "how": "the same venue under two names, both written with the same week",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
   }
