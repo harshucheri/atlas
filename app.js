@@ -5299,7 +5299,7 @@ async function renderPlace(slug, rawIdx) {
            that failed to load. The table is kept for the case it was built for,
            where some days are known and a few are not. */
         (!closed && !week && !hours) ? h('p', { class: 'detail-hours' },
-          h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, 'Hours not printed for this place')) : null,
+          h('span', null, 'Hours not printed for this place')) : null,
         (!closed && week) ? h('details', { class: 'weekhours' },
           h('summary', null,
             h('span', { class: 'open-dot' + (openNow && openNow.open ? ' live' : '') }),
