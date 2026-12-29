@@ -5294,10 +5294,13 @@ async function renderPlace(slug, rawIdx) {
         room ? h('p', { class: 'roomline' }, room) : null,
         closed ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Status'), h('span', null, 'This place has closed')) :
           (hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null),
-        /* A place that publishes no hours still shows the block, every day
-           reading Not printed: an empty page below the buttons reads as a
-           failed load, and the absence of a table is a fact worth printing. */
-        !closed ? h('details', { class: 'weekhours', open: !week },
+        /* A place that publishes no hours at all gets one line, not a table of
+           seven identical words: seven rows of "Not printed" reads like a table
+           that failed to load. The table is kept for the case it was built for,
+           where some days are known and a few are not. */
+        (!closed && !week && !hours) ? h('p', { class: 'detail-hours' },
+          h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, 'Hours not printed for this place')) : null,
+        (!closed && week) ? h('details', { class: 'weekhours' },
           h('summary', null,
             h('span', { class: 'open-dot' + (openNow && openNow.open ? ' live' : '') }),
             h('span', { class: 'wh-v' + (openNow && openNow.open ? ' is-open' : '') },
