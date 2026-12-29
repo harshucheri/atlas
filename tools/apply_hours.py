@@ -2,10 +2,16 @@ import json,sys,zipfile,re
 TODAY='2026-12-29'
 def detect(raw,d):
     # returns dump(doc) -> text reproducing raw
+    # 29 Dec: Riyadh is a single compact line and this function did not know that
+    # shape, so the batch died on an assert rather than writing. Four shapes are
+    # now named: one line, one compact row per line, indent 1, indent 2.
     if isinstance(d,list):
         body='['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in d)+']'
         for tail in ('\n',''):
             if body+tail==raw: return (lambda doc: body_of(doc)+tail)
+    flat=json.dumps(d,ensure_ascii=False,separators=(',',':'))
+    for tail in ('\n',''):
+        if flat+tail==raw: return (lambda doc,tail=tail: json.dumps(doc,ensure_ascii=False,separators=(',',':'))+tail)
     for ind in (1,2):
         s=json.dumps(d,ensure_ascii=False,indent=ind)
         for tail in ('\n',''):
