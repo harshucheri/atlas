@@ -75,3 +75,20 @@ reported. The 82 and 54 were the same predicate run after 71 and 53 rows had bee
 applied. Same test, later commit - and the only way to tell the difference is to
 say which commit the number belongs to.
 
+
+## City boxes, and why a box is not built from the links it polices
+
+Main's ruling, 29 Dec, after the two of us disagreed by a factor of two on the
+same file: the boxes come from the resolver's own parse, and the numbers to use
+are the ones it published (Kolkata 73, Mumbai 77). A box built by scraping
+`!3d`/`!4d` out of the rows' links reads 89 and 147 on the same files, because a
+row whose link points at the wrong city puts that city's coordinate inside the
+box. The box would then admit exactly the wrong links it exists to catch.
+
+The same ruling settled coordinate-free cities. 1213 city files carry no
+coordinate pair at all, so refusing every coordinate-free row would empty most
+of the atlas. A row with a coordinate is tested against the box and refused if
+it falls outside; a row without one cannot be geography-tested, so the box test
+does not apply, the row is admitted on its provenance, and it is marked
+`coordinate_free`. It still has to pass the venue tests. Barcelona and Thane are
+admitted that way, with coordinates on their rows as the real backlog.
