@@ -1,21 +1,73 @@
 {
-  "note": "Rows deleted from a city file because they were a second listing of a place the file already carries. One row per place: keep the listing with the better photograph and the stronger record, delete the other. Re-file nothing; if the keeper is ever removed, look here first.",
-  "rows": [
+ "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
+ "generated": "2026-12-29",
+ "count": 3,
+ "pairs": [
+  {
+   "city": "hyderabad",
+   "rows": [
     {
-      "city": "genoa",
-      "kept": "K Kaiseki Sushi Restaurant",
-      "deleted": "K Kaiseki Sushi Restaurant - Genova",
-      "deleted_on": "2026-12-29",
-      "reason": "Same restaurant, same place id 0x12d3435579838599:0x7fd54bfde8fc, two link forms. Google served both the same gallery.",
-      "deleted_link": "https://www.google.com/maps/place/K+Kaiseki+Sushi+Restaurant+-+Genova"
+     "row": 223,
+     "name": "Qutub Shahi Tombs",
+     "place_id": "0x3bcb9697426fa711:0x804ba10ecbcdd1f5",
+     "hours": false,
+     "photo": true
     },
     {
-      "city": "kano",
-      "kept": "Kano Zoo",
-      "deleted": "Kano Zoological Garden",
-      "deleted_on": "2026-12-29",
-      "reason": "One zoo under two listings. The garden page's address block reads 'Located in: Kano Zoo', the pins are 330 m apart on Zoo Road, and the name is used interchangeably. Kano Zoo is the main listing: 5,146 ratings and the state government website, against 686 for the garden row. Kano Zoo also carries the better frame, the entrance arch in daylight, against giraffes shot through reflective glass.",
-      "deleted_link": "https://www.google.com/maps/search/?api=1&query=Kano+Zoological+Garden&query_place_id=ChIJkWIiSbWBrhERKXdBEtOrJMA"
+     "row": 231,
+     "name": "Qutb Shahi Tombs",
+     "place_id": "0x3bcb9697426fa711:0x804ba10ecbcdd1f5",
+     "hours": false,
+     "photo": true
     }
-  ]
+   ],
+   "how": "both rows are the Qutub Shahi Tombs and now resolve to the same place id (the resolver flagged it)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "hyderabad",
+   "rows": [
+    {
+     "row": 100,
+     "name": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden",
+     "place_id": "0x3bcb972788b1623d:0x330ffd0af5c649e",
+     "hours": false,
+     "photo": true
+    },
+    {
+     "row": 101,
+     "name": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden Temple)",
+     "place_id": "0x3bcb972788b1623d:0x330ffd0af5c649e",
+     "hours": false,
+     "photo": true
+    }
+   ],
+   "how": "one name is the other truncated at \"Hare Krishna Golden\"; same temple, both rows in the file",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "mumbai",
+   "rows": [
+    {
+     "row": 214,
+     "name": "Shree Siddhivinayaka Temple",
+     "place_id": "0x3be7c83f6f4f5185:0xf99be909270d43b9",
+     "hours": true,
+     "photo": true
+    },
+    {
+     "row": 224,
+     "name": "Shree Siddhivinayak Temple",
+     "place_id": "",
+     "hours": true,
+     "photo": true
+    }
+   ],
+   "how": "the same temple spelled a letter apart - Siddhivinayaka and Siddhivinayak - with the same week (the hours lane flagged it)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  }
+ ]
 }
