@@ -1,7 +1,7 @@
 {
  "what": "Rows whose regular week is held for the 2 January supplement, by city. A held row is written as no-table with a note naming the holiday override, not guessed and not dropped.",
  "counted_from": "the hours lane's HOURS-OWED file, as reported on 2026-12-29; the city files' notes flag only some of these rows, so this file is the count of record",
- "total": 289,
+ "total": 294,
  "cities": {
   "lecce": 19,
   "nantes": 62,
@@ -18,7 +18,17 @@
   "kyoto": 15,
   "bandung": 1,
   "sao-paulo": 8,
-  "tainan": 2
+  "tainan": 2,
+  "mexico-city": 5
  },
- "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities."
+ "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities. Mexico City 5 added 2026-12-29 with the 26-row patch; four are the Friday 1 January override, the fifth is the 24-hour artefact.",
+ "held_rows": {
+  "mexico-city": [
+   "Street Food Bike Tour (food-hood-mexico-city-small-groups)",
+   "Pizzas Nosferatu",
+   "Sonora Grill Prime",
+   "Bellopuerto",
+   "Sabores Mexico Food Tours (no week at all: the page shows 00:00-24:00 all week, a tour operator artefact, not a 24-hour week)"
+  ]
+ }
 }
