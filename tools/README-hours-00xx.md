@@ -51,3 +51,5 @@ The country test is not only a catch, it is the fix. Mumbai's first batch after 
 Some pages parse cleanly into a week that cannot be true. Nothing ships on those - the row is named empty with the reason, because a week that looks plausible on the page is exactly what a reader cannot check.
 
 Six catches so far: two Wroclaw restaurants, a museum and a market in Mumbai, a temple, and Wet n Joy's water park printing 13:00-15:00 every day. The venue decides what is implausible, not the duration: thirty minutes on a fountain is a real show slot, two hours on a water park is a parse of the wrong block.
+
+The kind guard can be wrong in the other direction. "Kitchen" was mapped to eat, so three cooking schools whose pages call them somebody's kitchen were being rejected as restaurants - a false positive that would have quietly emptied a whole class of rows. The word is out of the vocabulary; restaurant, cafe, bakery, brewery, bar, pub, diner, bistro and pizzeria stay, because they still catch the case the guard exists for.
