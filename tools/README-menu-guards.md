@@ -121,3 +121,23 @@ first is a glyph problem:
 The signature finds all three of the first causes. The page read is the only thing that
 says which, and a printed price inside the name field is the one piece of evidence that
 settles cause 4 without a page.
+
+## Three rules the repair lane added on 29 December
+
+**A legend is decoded against the venue's own key, never the common convention.**
+Flow Brew & Dine's green leaf means vegan, not vegetarian, and that menu has no
+plain-vegetarian icon at all. Reading it as the usual green square would have
+marked a vegan dish vegetarian and a vegetarian reader would have trusted it.
+
+**The block, not the number, tells you what a price is.** Twelve wine bottles at
+3250 to 3850 sit correctly inside a wine block; the same four figures in a food
+block are a fused glyph or a mis-read column. No price-band shortcut is safe,
+which is why the band decides nothing on its own.
+
+**Check page resolution before trusting a rebuild.** Nanking's 19 rows out of 126
+came from reading pages that had been served at a smaller size than the deck.
+District will not serve a larger page either: the same image at q=90&w=1400
+returns the same 650 by 720 at a larger file size and the same nine rows. For a
+small-page venue there is no mechanical read at any setting, because the pixels
+are not there, and every menu from one of those was read by eye. A low row count
+is a fact about the corpus, not a small menu, and it is not a bug to fix.
