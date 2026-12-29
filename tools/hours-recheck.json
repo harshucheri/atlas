@@ -3,7 +3,21 @@
  "rule": "An all-closed week is never written as a normal week and never as a closure. It ships with the note 'the panel rendered seven day rows, every one Closed; no reopen date', and the row goes on this list. On re-check, a place with recent reviews or photos showing it open goes to no-table, not closed.",
  "generated": "2026-12-29",
  "rows": [
-  {"city": "santiago-de-compostela", "name": "Parrilla O Establo", "why": "all seven days read Closed on 2026-12-29; a grill house may still be trading"},
-  {"city": "santiago-de-compostela", "name": "ANACO.", "why": "all seven days read Closed on 2026-12-29; no reopen date on the listing"}
+  {
+   "city": "santiago-de-compostela",
+   "name": "Parrilla O Establo",
+   "why": "all seven days read Closed on 2026-12-29; a grill house may still be trading"
+  },
+  {
+   "city": "santiago-de-compostela",
+   "name": "ANACO.",
+   "why": "all seven days read Closed on 2026-12-29; no reopen date on the listing"
+  },
+  {
+   "city": "lyon",
+   "name": "Parc de la Tête d'Or",
+   "why": "Google publishes Tuesday closed and 09:30-17:00 the other six days. Odd for a city park that is normally open all day, written as published rather than corrected, so it needs a second read.",
+   "date": "2026-12-29"
+  }
  ]
 }
