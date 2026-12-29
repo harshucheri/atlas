@@ -168,3 +168,15 @@ A link may be accepted when the page's rating and review count match the row's
 exactly - 4.7 from 372 on both sides - even where the name overlap falls under the
 0.6 line. Record it as accepted on the rating match and note the overlap, so the
 reasoning is visible. Never use it where only one of the two numbers matches.
+
+### Dubai's box is wider for Hatta (2026-12-29)
+
+Hatta is part of Dubai emirate but sits at 56.1 degrees east, so the city box used for
+Dubai runs to lon 56.25 rather than the city's own 55.70. Suhaila Lake, Hill Park Hatta
+and Hatta Heritage Village went in on clean name matches under the wider box. This is
+a documented exclave, not a loosened rule: the name rule and the duplicate guard still
+apply unchanged.
+
+A name whose tokens are identical in a different order is the same name - "Theatre of
+Digital Art (TODA)" and "TODA - Theatre of Digital Art" - and is accepted where the
+first-token test would otherwise reject it.
