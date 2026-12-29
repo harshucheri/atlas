@@ -1,0 +1,28 @@
+{
+ "note": "Cities that shipped with their photographs and rows done and no hours at all. Kept here so the backlog is one list and a number, not something rediscovered city by city. The hours programme reads this file; adding a city means adding it here on the day it ships, with the row count measured from its own city file and the framed count taken from the index, which counts any of photo_file, photo or imgs.",
+ "measured": "2026-12-30",
+ "cities": [
+  {
+   "city": "Pisa",
+   "file": "data/cities/pisa.json",
+   "country": "Italy",
+   "rows": 158,
+   "rows_with_hours": 0,
+   "framed": 34
+  },
+  {
+   "city": "Vilnius",
+   "file": "data/cities/vilnius.json",
+   "country": "Lithuania",
+   "rows": 151,
+   "rows_with_hours": 0,
+   "framed": 142
+  }
+ ],
+ "corpus": {
+  "cities": 1570,
+  "cities_with_zero_hours": 1443,
+  "source": "data/cities/index.json",
+  "as_of": "2026-12-29T1955"
+ }
+}
