@@ -33,3 +33,18 @@ page looks exactly like a missing venue. The same link can also carry query
 params after the ftid (`?authuser=`, `hl=`, `g_ep=`, `rclk=`) that a printed
 copy often drops, so match on the place id or on an exact name with a single
 match, and assert that one link is a prefix of the other before writing.
+
+## A patch that matches what is already there
+
+Check a patch's values against the rows before describing it as a write. The
+Dubai photo batch of 29 Dec carried `hours_week` on six rows, and every one of
+those weeks was already on the row: the file had 465 of 490 rows with a week
+before the batch arrived. Applying it changed no data, so the commit that
+"landed the hours" is a no-op and its message was wrong until this note.
+
+Two habits follow. Count changed days as you apply - a zero is a real answer,
+not a failure - and if it is zero, say the values already matched rather than
+reporting a merge. And when a batch bundles fields you were not asked to write,
+diff them against the rows first: if they already agree there is nothing to
+decide, and if they disagree you have found a real question instead of a
+bookkeeping one.
