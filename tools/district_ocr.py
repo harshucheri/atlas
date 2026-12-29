@@ -290,9 +290,19 @@ def clean(name_words):
     return text
 
 
+# A printed name is not an OCR fragment. These are what the page prints, in caps
+# and short, and the rule below exists to catch fragments like "Y BAKED" or
+# "ee CHEESE". Adding a name here is a claim that a person read it off the page;
+# it does not weaken the rule for anything else.
+PRINTED_SHORT = {'COKE', 'NAAN', 'PAAN', 'NOI', 'B-52'}
+
+
 def sane(name):
     if len(name) < 3 or len(name) > 90:
         return False
+    if name.strip() in PRINTED_SHORT:
+        # Read off the page by a person; the heuristics below would eat it.
+        return True
     if GLYPH.search(name):
         return False
     if name.endswith(':'):
@@ -303,7 +313,7 @@ def sane(name):
         return False
     if name.count(',') >= 3:
         return False
-    if name.isupper() and len(name.split()) == 1 and len(name) <= 4:
+    if name.isupper() and len(name.split()) == 1 and len(name) <= 4 and name not in PRINTED_SHORT:
         return False
     if not re.search(r'[A-Za-z]{2}', name):
         return False
