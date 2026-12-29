@@ -180,6 +180,81 @@
     },
     "area_clean": ""
    }
+  },
+  {
+   "city": "gurgaon",
+   "retired_row_index": 55,
+   "retired_place_id": null,
+   "kept_row_index": 4,
+   "kept_name": "No Escape Gurugram",
+   "kept_place_id": "82b71cf18f95bf84",
+   "why": "duplicate venue: same place, retired row was the unfixed name-search copy; neither row carried hours or a photo",
+   "retired_row": {
+    "name": "No Escape | Gurugram",
+    "city": "Gurgaon",
+    "country": "India",
+    "area": "",
+    "kind": "activity",
+    "category": "Adventure",
+    "rating": 4.9,
+    "review_count": 768,
+    "veg": "",
+    "price_note": "₹1,200",
+    "hours": "",
+    "link": "https://www.google.com/maps/search/?api=1&query=No+Escape+%7C+Gurugram+Sector+66+Gurgaon",
+    "source": "google_maps",
+    "last_checked": "2026-12-25",
+    "veg_flag": "",
+    "veg_level": "",
+    "description": "Escape rooms in Sector 66, ₹1,200.",
+    "state": "Haryana",
+    "hours_week": {
+     "sun": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "mon": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ]
+    },
+    "area_clean": "",
+    "source_detail": "Gurgaon: things to do"
+   }
   }
  ],
  "note": "A chain with branches in several malls is where this defect clusters: sweep a city for chains by name prefix rather than by coordinates, because two branches of one chain are kilometres apart and two tenants of one mall are metres apart."
