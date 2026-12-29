@@ -3155,6 +3155,10 @@ function openState(row, now) {
 
 function prettyWindow(pair) {
   const [o, cl] = pair;
+  /* A window that runs from midnight to midnight is the whole day, and nobody
+     reads a day as "00:00 - 24:00". The rule lives here so every 24-hour row,
+     on every day of every week, speaks the same way. */
+  if (clockMins(o) === 0 && clockMins(cl) === 1440) return 'Open 24 hours';
   return `${o} \u2013 ${cl}`;
 }
 
