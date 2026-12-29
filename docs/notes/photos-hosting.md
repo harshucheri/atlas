@@ -115,3 +115,12 @@ Some Maps search links land on the results list rather than opening the place pa
 ## A listing page's gallery may not be on the food-delivery CDN
 
 Two cities lost rows to the same mistake on 29 Dec: the gallery for a district.in event page sits on the platform's own CDN (cdn.district.in), not on the swiggy/zomato image host the harvest was reading. "The page carries no venue gallery" was really "no gallery on the CDN I was looking at". Before a listing page is blanked for having no gallery, check the platform's own CDN - Delhi recovered five rows and Jaipur ten that way.
+
+## Hotels are the exception
+
+Hotel rows carry their picture as a hotlinked Booking.com CDN url in `photo` and
+`photos[]`, not as a file in the photo repo: 3,523 rows across 454 cities, 116 of
+which also have a curated `photo_file` that wins when present. That is a known
+dependency on a host we do not control, and it is written up in
+`docs/notes/hotel-photos.md` rather than counted as a defect. The migration below
+does not change it: a Booking url is not a key in this repo, so it would not move.
