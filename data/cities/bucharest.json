@@ -1640,7 +1640,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -1659,7 +1658,11 @@
      "23:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Stadio Atrium",
@@ -1698,7 +1701,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -1717,7 +1719,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Namaste Restaurant Indian",
@@ -1845,7 +1851,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:00",
@@ -1859,7 +1864,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Golden Blitz Restaurant",
@@ -2277,7 +2286,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -2296,7 +2304,11 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Napoletinii (Tineretului)",
@@ -2599,7 +2611,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -2618,7 +2629,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "18Lounge",
@@ -2656,7 +2671,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -2675,7 +2689,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Cookie Beacon Brunch Amzei",
@@ -3037,7 +3055,6 @@
      "18:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -3056,7 +3073,11 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Trattoria Mezzaluna",
@@ -3095,8 +3116,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
-   "sat": [],
    "sun": [
     [
      "11:30",
@@ -3109,7 +3128,12 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours",
+   "sat": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Smash Baby Burger - Calea Victoriei",
@@ -3351,8 +3375,6 @@
      "23:00"
     ]
    ],
-   "fri": [],
-   "sat": [],
    "sun": [
     [
      "11:00",
@@ -3365,7 +3387,12 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours",
+   "sat": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Cișmigiu - Bistro La Etaj",
@@ -3393,7 +3420,6 @@
    "tue": [],
    "wed": [],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -3407,7 +3433,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Camera din Față",
@@ -3586,7 +3616,6 @@
      "16:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -3605,7 +3634,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "The Lobby",
@@ -4099,7 +4132,6 @@
    "tue": [],
    "wed": [],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -4113,7 +4145,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Baba Halal Food",
@@ -4973,7 +5009,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -4992,7 +5027,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Japanos Aviatorilor (Ramen, Bento, Sushi București)",
@@ -5035,7 +5074,6 @@
      "18:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -5054,7 +5092,11 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Le Bab Downtown",
@@ -5168,8 +5210,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
-   "sat": [],
    "sun": [],
    "mon": [
     [
@@ -5177,7 +5217,12 @@
      "17:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours",
+   "sat": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Osteria Galletto",
@@ -5283,7 +5328,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:00",
@@ -5302,7 +5346,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Ganesha Caffe Victoriei",
@@ -5341,7 +5389,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "16:00",
@@ -5360,7 +5407,11 @@
      "02:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "ZenSushi Dorobanti",
@@ -5410,7 +5461,6 @@
      "21:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -5429,7 +5479,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Bossman's Burgr Factory Baneasa",
@@ -5467,7 +5521,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:30",
@@ -5486,7 +5539,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Haveli Pakistani/indian Restaurant",
@@ -5654,7 +5711,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "09:00",
@@ -5673,7 +5729,11 @@
      "21:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Lick Kebab",
@@ -5972,7 +6032,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -5986,7 +6045,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Old Kitchen",
@@ -6526,7 +6589,6 @@
      "21:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -6545,7 +6607,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Vyro (Bistro Raw Vegan)",
@@ -7382,7 +7448,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7401,7 +7466,11 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Animaletto Pizza Bar",
@@ -7439,7 +7508,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7458,7 +7526,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Edo Sushi",
@@ -7762,7 +7834,6 @@
      "21:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7781,7 +7852,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Zoomserie",
@@ -8472,8 +8547,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
-   "sat": [],
    "sun": [
     [
      "12:00",
@@ -8486,7 +8559,12 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours",
+   "sat": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Sharkia",
@@ -8597,7 +8675,6 @@
      "21:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:30",
@@ -8616,7 +8693,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Smash Baby Burger - Floreasca",
@@ -8789,7 +8870,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:30",
@@ -8803,7 +8883,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Excalibur",
@@ -8910,7 +8994,6 @@
     ]
    ],
    "thu": [],
-   "fri": [],
    "sat": [
     [
      "08:00",
@@ -8929,7 +9012,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "BAZAAR a place to Eat, Sip, Dance & Fall in love",
@@ -9847,7 +9934,6 @@
      "18:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -9866,7 +9952,11 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "HYGGE - Social Kitchen",
