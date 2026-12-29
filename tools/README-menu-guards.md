@@ -36,6 +36,19 @@ Measured on Delhi, 29 December, 17,703 dishes across 216 menus.
 
 ## What is not caught
 
+**The rupee sign read as a leading 3.** This is its own named shape, the same
+failure as the bar pass's fused prices: the page prints 395 and the row stores
+3395, the page prints 345 and the row stores 3345. It is caught only against the
+page, never auto-corrected, because a four-digit price is sometimes real. A
+3,200 bottle of wine exists.
+
+**Triage for it, not a rule.** A four-digit price in the 3000 to 3999 band
+sitting in a block of three-digit prices is the fingerprint. On Delhi's 50 newly
+read venues, 22 carry it: Farmer's Basket 13 such prices, Guppy 14, Indian
+Accent 12, Themis Barbecue 3, Nanking 2, and single ones at Kylin, Olive Garden,
+Karigari, Wok In The Clouds, Kofuku, K3 and others. Those 22 are the venues to
+read first; the band says where to look, the page says what is true.
+
 **Printed block headings.** CHAATS, SOUPS & SALADS, ESPRESSO BAR: a heading
 printed on the page in the same column as the dishes can still be stored as a
 dish. No rule we have catches it. The heading reader that could read them off
@@ -66,4 +79,5 @@ of 2 real dishes now on the review list.
 
 Every venue still has to pass the page gate before it ships: read at least one
 of its pages as an image, match a run of dishes and prices exactly, and leave
-the venue empty if any price in its read is fused.
+the venue empty if any price in its read is fused. Fewer venues with a page read
+is worth more than more venues with a guess.
