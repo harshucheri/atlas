@@ -41,15 +41,23 @@ def main(argv):
             rec = json.load(open(os.path.join(reads, fn), encoding='utf-8'))
             venue = rec.get('venue')
             covered = rec.get('rows_covered')
-            in_menu = rec.get('rows_in_menu')
-            if not isinstance(covered, int) or not isinstance(in_menu, int):
-                print('  skip %s: the record carries no coverage numbers' % fn)
-                continue
             hit = [r for r in rows if r.get('name') == venue]
             if len(hit) != 1:
                 print('  skip %s: %d rows match that name' % (fn, len(hit)))
                 continue
             r = hit[0]
+            in_menu = rec.get('rows_in_menu')
+            # A record that does not state rows_in_menu used to be skipped, which
+            # meant the fraction was never derived for the newest venues - the
+            # Piano Man's 322-row record carries rows_covered and a coverage block
+            # and was still passed over. The city file itself knows how many rows
+            # the venue has, so the count comes from there rather than from the
+            # record's memory of it.
+            if not isinstance(in_menu, int):
+                in_menu = len(r.get('menu') or [])
+            if not isinstance(covered, int):
+                print('  skip %s: the record states no rows_covered' % fn)
+                continue
             if in_menu == 0:
                 r.pop('menu_verified', None)
                 print('  %-24s no live menu rows, nothing to state' % venue)

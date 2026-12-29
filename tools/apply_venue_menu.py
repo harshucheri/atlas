@@ -61,7 +61,13 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             # a named alternative price (half portion, cup/pot/pack, glass and
             # pitcher), a flag where one price stands above a group, and the
             # printed diet letters J, V and gluten free.
-            'price_alts', 'price_flag', 'jain', 'vegan', 'gluten_free', 'price_layout'}
+            'price_alts', 'price_flag', 'jain', 'vegan', 'gluten_free', 'price_layout',
+            # Egg is its own claim, not a shade of veg. India marks it as a third
+            # category and FSSAI prints a third square for it, so a vocabulary
+            # without it pushes the fact into a basis string where nothing reads
+            # it. Main, 30 Dec: a boolean beside jain, vegan and gluten_free,
+            # stored where the page prints it and empty where it does not.
+            'egg'}
 
 # The layout vocabulary lives in menurow.py, shared with the gate: two copies of
 # one enum is how the gate came to refuse a value the applier had just accepted.
@@ -91,7 +97,7 @@ for n, e in enumerate(patch['rows']):
     if alts is not None:
         if not (isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)):
             problems.append('%s: price_alts is not a list of {label, price}' % label)
-    for flag in ('jain', 'vegan', 'gluten_free', 'retail', 'seasonal'):
+    for flag in ('jain', 'vegan', 'gluten_free', 'egg', 'retail', 'seasonal'):
         if e.get(flag) not in (None, True, False):
             problems.append('%s: %s is %r, not a boolean' % (label, flag, e.get(flag)))
 if problems:
@@ -118,7 +124,7 @@ for e in patch['rows']:
     # the reading rather than take it.
     if e.get('veg_basis'):
         items[-1]['veg_basis'] = e['veg_basis']
-    for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free'):
+    for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free', 'egg'):
         if e.get(tag):
             items[-1][tag] = True
     if e.get('price_alts'):

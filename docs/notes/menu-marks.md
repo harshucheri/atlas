@@ -25,3 +25,23 @@ rows without the printed "(Veg ...)" text on the same line is refused and report
 Two different facts, both written as no-table with their own note: a page that publishes no weekday
 schedule at all, and a page whose table comes back with every day empty. Neither is a closure, and
 neither is hours.
+
+## Egg is a third value, not a shade of veg
+
+India marks egg as its own category, and FSSAI prints a third square for it beside
+the veg and non-veg ones. Until 30 December the row vocabulary had no field for it,
+so the fact went into a basis string: six whiskey sour rows on The Piano Man's
+gurgaon deck print an egg white in their ingredient line and carried it in prose,
+where nothing can count it and no filter can use it.
+
+The field is `egg`, a boolean beside `jain`, `vegan` and `gluten_free`, and it means
+what those mean: the page's own claim. `egg: true` where the page prints egg, and no
+key at all where the page does not say - never `false` for "we did not see it",
+because a row that says nothing and a row that says no are different facts. The
+applier consumes it, checks it is a boolean like the other flags, and carries it
+onto the item; a patch that carries an `egg` value of anything else is refused with
+the row and field named.
+
+The six whiskey sour rows on that deck still carry the fact in prose: the field
+landed with the patch that rebuilt the venue, and the rows are reissued with it
+rather than hand-edited here.
