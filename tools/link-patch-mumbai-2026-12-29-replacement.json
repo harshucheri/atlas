@@ -1,0 +1,1321 @@
+{
+ "city": "mumbai",
+ "generated": "2026-12-29",
+ "sha": "7246e64416162ad4fac07998d436dc6070c95799",
+ "what": "Link corrections for rows whose link was a maps search query. Only the link field changes.",
+ "counts": {
+  "attempted": 86,
+  "resolved": 69,
+  "left": 17,
+  "city_bare_search_links_at_sha": 86
+ },
+ "resolved": [
+  {
+   "row": 2,
+   "name": "Prashant Mhatre Swimming Pool",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Prashant+Mhatre+Swimming+Pool+Andheri+East+Mumbai",
+   "seen": "Prashant Mhatre Swimming Academy",
+   "cat": "Swimming school",
+   "coords": [
+    19.1090166,
+    72.8895433
+   ],
+   "ftid": "0x3be7c9737f5b82c3:0xbc7ea3eb81b79593",
+   "new_link": "https://www.google.com/maps/place/Prashant+Mhatre+Swimming+Academy/data=!4m7!3m6!1s0x3be7c9737f5b82c3:0xbc7ea3eb81b79593!8m2!3d19.1090166!4d72.8895433!16s%2Fg%2F11h4z17gyv",
+   "name_match": "first token + jaccard 0.60",
+   "route": "direct"
+  },
+  {
+   "row": 3,
+   "name": "Lucky Sports Hub",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Lucky+Sports+Hub+Andheri+East+Mumbai",
+   "seen": "Lucky Sports Hub",
+   "cat": "Sports complex",
+   "coords": [
+    19.1089712,
+    72.8906221
+   ],
+   "ftid": "0x3be7c97495f1abe1:0x3fae0a3943f082f6",
+   "new_link": "https://www.google.com/maps/place/Lucky+Sports+Hub/data=!4m7!3m6!1s0x3be7c97495f1abe1:0x3fae0a3943f082f6!8m2!3d19.1089712!4d72.8906221!16s%2Fg%2F11ylc11zjf",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 4,
+   "name": "Five Nine Turf",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Five+Nine+Turf+Andheri+East+Mumbai",
+   "seen": "Five Nine Turf",
+   "cat": "Soccer field",
+   "coords": [
+    19.1091081,
+    72.8835519
+   ],
+   "ftid": "0x3be7c92226152917:0xd32094bd18f5fc24",
+   "new_link": "https://www.google.com/maps/place/Five+Nine+Turf/data=!4m7!3m6!1s0x3be7c92226152917:0xd32094bd18f5fc24!8m2!3d19.1091081!4d72.8835519!16s%2Fg%2F11nmp2h_j_",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 7,
+   "name": "GameCraft Gaming Cafe",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=GameCraft+Gaming+Cafe+Andheri+West+Mumbai",
+   "seen": "Game Craft",
+   "cat": "Video game store",
+   "coords": [
+    19.1278294,
+    72.8291873
+   ],
+   "ftid": "0x3be7c9c154411e13:0x39d24fa1c3c52182",
+   "new_link": "https://www.google.com/maps/place/Game+Craft/data=!4m7!3m6!1s0x3be7c9c154411e13:0x39d24fa1c3c52182!8m2!3d19.1278294!4d72.8291873!16s%2Fg%2F11wvfq8s4l",
+   "name_match": "squashed prefix",
+   "route": "direct",
+   "category_discrepancy": "the page category reads Video game store, a retail category for a gaming venue"
+  },
+  {
+   "row": 8,
+   "name": "Dave & Buster's | Infiniti Mall - Andheri",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Dave+%26+Buster%27s+%7C+Infiniti+Mall+-+Andheri+Andheri+West+Mumbai",
+   "seen": "Dave & Buster's Mumbai",
+   "cat": "Bowling alley",
+   "coords": [
+    19.1413138,
+    72.8311369
+   ],
+   "ftid": "0x3be7b792c1fc922b:0x289d988cffdda1ce",
+   "new_link": "https://www.google.com/maps/place/Dave+%26+Buster%27s+Mumbai/data=!4m7!3m6!1s0x3be7b792c1fc922b:0x289d988cffdda1ce!8m2!3d19.1413138!4d72.8311369!16s%2Fg%2F11x967rm15",
+   "name_match": "head-name (identical token set)",
+   "route": "direct",
+   "branch_proven_coords": {
+    "km_from_named_place": 0.03,
+    "named_place_pin": [
+     19.1412127,
+     72.8309064
+    ]
+   }
+  },
+  {
+   "row": 9,
+   "name": "AVI Smart Park",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=AVI+Smart+Park+Andheri+West+Mumbai",
+   "seen": "AVI Smart Park",
+   "cat": "Indoor playground",
+   "coords": [
+    19.129079,
+    72.8279361
+   ],
+   "ftid": "0x3be7b7daa33a7b75:0x4993c94ea47c3911",
+   "new_link": "https://www.google.com/maps/place/AVI+Smart+Park/data=!4m7!3m6!1s0x3be7b7daa33a7b75:0x4993c94ea47c3911!8m2!3d19.129079!4d72.8279361!16s%2Fg%2F11vzxq3djt",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 12,
+   "name": "The Game Palacio | Bandra West",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=The+Game+Palacio+%7C+Bandra+West+Bandra+West+Mumbai",
+   "seen": "The Game Palacio",
+   "cat": "Bowling alley",
+   "coords": [
+    19.0605375,
+    72.8344829
+   ],
+   "ftid": "0x3be7c916712e22d1:0x4d1f6c997460c88c",
+   "new_link": "https://www.google.com/maps/place/The+Game+Palacio/data=!4m7!3m6!1s0x3be7c916712e22d1:0x4d1f6c997460c88c!8m2!3d19.0605375!4d72.8344829!16s%2Fg%2F11nylrl06k",
+   "name_match": "prefix",
+   "route": "direct",
+   "branch_proven_coords": {
+    "km_from_named_place": 0.53,
+    "named_place_pin": [
+     19.0595596,
+     72.8295287
+    ]
+   }
+  },
+  {
+   "row": 14,
+   "name": "Water Kingdom | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Water+Kingdom+%7C+Mumbai+Borivali+West+Mumbai",
+   "seen": "Water Kingdom by EsselWorld",
+   "cat": "Water park",
+   "coords": [
+    19.2314895,
+    72.8075257
+   ],
+   "ftid": "0x3be7b158c07de9a1:0x32baf35dc9c8af10",
+   "new_link": "https://www.google.com/maps/place/Water+Kingdom+by+EsselWorld/data=!4m7!3m6!1s0x3be7b158c07de9a1:0x32baf35dc9c8af10!8m2!3d19.2314895!4d72.8075257!16s%2Fg%2F11byl2xp6l",
+   "name_match": "head-name (prefix)",
+   "route": "direct"
+  },
+  {
+   "row": 15,
+   "name": "Essel World Bird Park",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Essel+World+Bird+Park+Borivali+West+Mumbai",
+   "seen": "EsselWorld Bird Park",
+   "cat": "Bird watching area",
+   "coords": [
+    19.2357926,
+    72.8033874
+   ],
+   "ftid": "0x3be7b158a9b42d19:0x2ce238927158ba4d",
+   "new_link": "https://www.google.com/maps/place/EsselWorld+Bird+Park/data=!4m7!3m6!1s0x3be7b158a9b42d19:0x2ce238927158ba4d!8m2!3d19.2357926!4d72.8033874!16s%2Fg%2F11g8xbzvpy",
+   "name_match": "squashed prefix",
+   "route": "direct"
+  },
+  {
+   "row": 16,
+   "name": "EsselWorld Fish Paradise",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=EsselWorld+Fish+Paradise+Borivali+West+Mumbai",
+   "seen": "EsselWorld Fish Paradise",
+   "cat": "Tourist attraction",
+   "coords": [
+    19.2338625,
+    72.8044459
+   ],
+   "ftid": "0x3be7b1a98078cb3b:0xbab2c8bfb6bcf21c",
+   "new_link": "https://www.google.com/maps/place/EsselWorld+Fish+Paradise/data=!4m7!3m6!1s0x3be7b1a98078cb3b:0xbab2c8bfb6bcf21c!8m2!3d19.2338625!4d72.8044459!16s%2Fg%2F11nqq12003",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 17,
+   "name": "India Boats",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=India+Boats+Colaba+Mumbai",
+   "seen": "India Boats",
+   "cat": "Boat rental service",
+   "coords": [
+    18.9218381,
+    72.8336751
+   ],
+   "ftid": "0x3be7d17e69137509:0xce3e04cbafedb34f",
+   "new_link": "https://www.google.com/maps/place/India+Boats/data=!4m7!3m6!1s0x3be7d17e69137509:0xce3e04cbafedb34f!8m2!3d18.9218381!4d72.8336751!16s%2Fg%2F11g4hmbyjt",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 19,
+   "name": "Gamera PlayVerse",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Gamera+PlayVerse+Ghansoli+Mumbai",
+   "seen": "Gamera",
+   "cat": "Video game store",
+   "coords": [
+    19.1206817,
+    73.00747
+   ],
+   "ftid": "0x3be7c1004f13ac5d:0x607c607596fd2746",
+   "new_link": "https://www.google.com/maps/place/Gamera/data=!4m7!3m6!1s0x3be7c1004f13ac5d:0x607c607596fd2746!8m2!3d19.1206817!4d73.00747!16s%2Fg%2F11xcy0s1b0",
+   "name_match": "prefix",
+   "route": "direct",
+   "category_discrepancy": "the page category reads Video game store, a retail category for a gaming venue"
+  },
+  {
+   "row": 20,
+   "name": "Jus Jumpin | R City Mall | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Jus+Jumpin+%7C+R+City+Mall+%7C+Mumbai+Ghatkopar+West+Mumbai",
+   "seen": "Jus Jumpin || Kids Activity & Soft Play Zone",
+   "cat": "Children's amusement center",
+   "coords": [
+    19.0999483,
+    72.9168899
+   ],
+   "ftid": "0x3be7c72e3f79e581:0x329bfdf93fbaa010",
+   "new_link": "https://www.google.com/maps/place/Jus+Jumpin+%7C%7C+Kids+Activity+%26+Soft+Play+Zone/data=!4m7!3m6!1s0x3be7c72e3f79e581:0x329bfdf93fbaa010!8m2!3d19.0999483!4d72.9168899!16s%2Fg%2F11yspfmj5w",
+   "name_match": "head-name (identical token set)",
+   "route": "direct",
+   "branch_proven_coords": {
+    "km_from_named_place": 0.04,
+    "named_place_pin": [
+     19.0997277,
+     72.9166199
+    ]
+   }
+  },
+  {
+   "row": 21,
+   "name": "Snow Kingdom | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Snow+Kingdom+%7C+Mumbai+Ghatkopar+West+Mumbai",
+   "seen": "Snow Kingdom (Mumbai)",
+   "cat": "Indoor snowcenter",
+   "coords": [
+    19.0995978,
+    72.9159242
+   ],
+   "ftid": "0x3be7c7cf58fb7689:0x981149f839504678",
+   "new_link": "https://www.google.com/maps/place/Snow+Kingdom+%28Mumbai%29/data=!4m7!3m6!1s0x3be7c7cf58fb7689:0x981149f839504678!8m2!3d19.0995978!4d72.9159242!16s%2Fg%2F11df0m4vfc",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 22,
+   "name": "KidZania | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=KidZania+%7C+Mumbai+Ghatkopar+West+Mumbai",
+   "seen": "KidZania Mumbai",
+   "cat": "Children's amusement center",
+   "coords": [
+    19.0998014,
+    72.9169863
+   ],
+   "ftid": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
+   "new_link": "https://www.google.com/maps/place/KidZania+Mumbai/data=!4m7!3m6!1s0x3be7c7c8ac3720db:0x96250075b4db6a9a!8m2!3d19.0998014!4d72.9169863!16s%2Fg%2F11btww352r",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 23,
+   "name": "KidZania Mumbai Open House",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=KidZania+Mumbai+Open+House+Ghatkopar+West+Mumbai",
+   "seen": "KidZania Mumbai",
+   "cat": "Children's amusement center",
+   "coords": [
+    19.0998014,
+    72.9169863
+   ],
+   "ftid": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
+   "new_link": "https://www.google.com/maps/place/KidZania+Mumbai/data=!4m7!3m6!1s0x3be7c7c8ac3720db:0x96250075b4db6a9a!8m2!3d19.0998014!4d72.9169863!16s%2Fg%2F11btww352r",
+   "name_match": "prefix",
+   "route": "direct"
+  },
+  {
+   "row": 24,
+   "name": "Jungle Adventure Park",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Jungle+Adventure+Park+Girgaon+Mumbai",
+   "seen": "Jungle Adventure Park",
+   "cat": "Children's amusement center",
+   "coords": [
+    18.957074,
+    72.8149666
+   ],
+   "ftid": "0x3be7cf94f58fefc5:0x1773183de59575fa",
+   "new_link": "https://www.google.com/maps/place/Jungle+Adventure+Park/data=!4m7!3m6!1s0x3be7cf94f58fefc5:0x1773183de59575fa!8m2!3d18.957074!4d72.8149666!16s%2Fg%2F11wfkdl0c8",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 25,
+   "name": "SHOTT | NESCO Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=SHOTT+%7C+NESCO+Mumbai+Goregaon+Mumbai",
+   "seen": "SHOTT Nesco",
+   "cat": "Bowling alley",
+   "coords": [
+    19.1513501,
+    72.8536987
+   ],
+   "ftid": "0x3be7b7007f9f23cb:0xcf9517b4415b77c",
+   "new_link": "https://www.google.com/maps/place/SHOTT+Nesco/data=!4m7!3m6!1s0x3be7b7007f9f23cb:0xcf9517b4415b77c!8m2!3d19.1513501!4d72.8536987!16s%2Fg%2F11ydd34k58",
+   "name_match": "prefix",
+   "route": "direct"
+  },
+  {
+   "row": 26,
+   "name": "Play 'N' Learn - Oberoi Mall | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Play+%27N%27+Learn+-+Oberoi+Mall+%7C+Mumbai+Goregaon+Mumbai",
+   "seen": "Play 'N' Learn , Oberoi Mall Mumbai",
+   "cat": "Indoor playground",
+   "coords": [
+    19.1741057,
+    72.8605071
+   ],
+   "ftid": "0x3be7b74851be3591:0xc4038b25c3d0f541",
+   "new_link": "https://www.google.com/maps/place/Play+%27N%27+Learn+%2C+Oberoi+Mall+Mumbai/data=!4m7!3m6!1s0x3be7b74851be3591:0xc4038b25c3d0f541!8m2!3d19.1741057!4d72.8605071!16s%2Fg%2F11sxyp5xm9",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 28,
+   "name": "Gold Vision Shooting Range",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Gold+Vision+Shooting+Range+Goregaon+West+Mumbai",
+   "seen": "Gold Vision Shooting Academy",
+   "cat": "Sports club",
+   "coords": [
+    19.1544081,
+    72.8441129
+   ],
+   "ftid": "0x3be7b7a600d519bf:0x9ab91bd08056d244",
+   "new_link": "https://www.google.com/maps/place/Gold+Vision+Shooting+Academy/data=!4m7!3m6!1s0x3be7b7a600d519bf:0x9ab91bd08056d244!8m2!3d19.1544081!4d72.8441129!16s%2Fg%2F11q4h_rwg1",
+   "name_match": "first token + jaccard 0.60",
+   "route": "direct"
+  },
+  {
+   "row": 29,
+   "name": "TSG Sports Arena | Harmony Mall",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=TSG+Sports+Arena+%7C+Harmony+Mall+Goregaon+West+Mumbai",
+   "seen": "TSG Sports Arena @ Harmony Mall",
+   "cat": "Badminton court",
+   "coords": [
+    19.1574302,
+    72.8348666
+   ],
+   "ftid": "0x3be7b75eafde3bc7:0x30a43c2532fddfd0",
+   "new_link": "https://www.google.com/maps/place/TSG+Sports+Arena+%40+Harmony+Mall/data=!4m7!3m6!1s0x3be7b75eafde3bc7:0x30a43c2532fddfd0!8m2!3d19.1574302!4d72.8348666!16s%2Fg%2F11t_yglv_r",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 34,
+   "name": "Monteria Village",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Monteria+Village+Kalote+mokashi+Mumbai",
+   "seen": "MONTERIA VILLAGE",
+   "cat": null,
+   "coords": [
+    18.8624269,
+    73.2746487
+   ],
+   "ftid": "0x3be7e3148d540ae9:0x76a30ba9e009c53b",
+   "new_link": "https://www.google.com/maps/place/MONTERIA+VILLAGE/data=!4m7!3m6!1s0x3be7e3148d540ae9:0x76a30ba9e009c53b!8m2!3d18.8624269!4d73.2746487!16s%2Fg%2F11pf020lm8",
+   "name_match": "identical token set",
+   "route": "direct",
+   "day_trip": true,
+   "day_trip_km": 16.2
+  },
+  {
+   "row": 40,
+   "name": "BOUNCE Inc | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=BOUNCE+Inc+%7C+Mumbai+Malad+West+Mumbai",
+   "seen": "BOUNCE Inc Mumbai",
+   "cat": "Amusement park",
+   "coords": [
+    19.184753,
+    72.8341927
+   ],
+   "ftid": "0x3be7b740dbc13477:0xfe64bab56bf09db0",
+   "new_link": "https://www.google.com/maps/place/BOUNCE+Inc+Mumbai/data=!4m7!3m6!1s0x3be7b740dbc13477:0xfe64bab56bf09db0!8m2!3d19.184753!4d72.8341927!16s%2Fg%2F11h5m5ypjx",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 41,
+   "name": "Mihir Sen Sports Complex",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Mihir+Sen+Sports+Complex+Mira+Road+East+Mumbai",
+   "seen": "Mihir Sen Sports Complex",
+   "cat": "Sports club",
+   "coords": [
+    19.2638528,
+    72.8739754
+   ],
+   "ftid": "0x3be7b1367f7b39d3:0x405da45421b5cd5d",
+   "new_link": "https://www.google.com/maps/place/Mihir+Sen+Sports+Complex/data=!4m7!3m6!1s0x3be7b1367f7b39d3:0x405da45421b5cd5d!8m2!3d19.2638528!4d72.8739754!16s%2Fg%2F11v5tjdcp0",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 44,
+   "name": "Imagicaa Theme Park",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Imagicaa+Theme+Park+near+Lonavala+Mumbai",
+   "seen": "Imagicaa",
+   "cat": "Theme park",
+   "coords": [
+    18.7679561,
+    73.2823395
+   ],
+   "ftid": "0x3be8062553ab1ead:0x2e7e55c634a33f71",
+   "new_link": "https://www.google.com/maps/place/Imagicaa/data=!4m7!3m6!1s0x3be8062553ab1ead:0x2e7e55c634a33f71!8m2!3d18.7679561!4d73.2823395!16s%2Fm%2F0pb5r_7",
+   "name_match": "prefix",
+   "route": "list",
+   "day_trip": true,
+   "day_trip_km": 17.1
+  },
+  {
+   "row": 45,
+   "name": "The Game Garden | Navi Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=The+Game+Garden+%7C+Navi+Mumbai+Nerul+Mumbai",
+   "seen": "The Game Garden",
+   "cat": "Bowling alley",
+   "coords": [
+    19.0221424,
+    73.0170909
+   ],
+   "ftid": "0x3be7c3e2f9b15b01:0xada5cc87c267a90e",
+   "new_link": "https://www.google.com/maps/place/The+Game+Garden/data=!4m7!3m6!1s0x3be7c3e2f9b15b01:0xada5cc87c267a90e!8m2!3d19.0221424!4d73.0170909!16s%2Fg%2F11rjypv740",
+   "name_match": "prefix",
+   "route": "direct",
+   "branch_proven_coords": {
+    "km_from_named_place": 1.79,
+    "named_place_pin": [
+     19.0330488,
+     73.0296625
+    ]
+   }
+  },
+  {
+   "row": 47,
+   "name": "BK Waterpark: Happiness Ka Naya Destination!",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=BK+Waterpark%3A+Happiness+Ka+Naya+Destination%21+Padle+Gaon+Mumbai",
+   "seen": "BK Waterpark",
+   "cat": "Water park",
+   "coords": [
+    19.151028,
+    73.0601435
+   ],
+   "ftid": "0x3be7bf8bb6798f7f:0x2aacf2e74b33985c",
+   "new_link": "https://www.google.com/maps/place/BK+Waterpark/data=!4m7!3m6!1s0x3be7bf8bb6798f7f:0x2aacf2e74b33985c!8m2!3d19.151028!4d73.0601435!16s%2Fg%2F11b7hg9kk2",
+   "name_match": "prefix",
+   "route": "direct"
+  },
+  {
+   "row": 48,
+   "name": "Visava Amusement Park & Resort | Panvel",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Visava+Amusement+Park+%26+Resort+%7C+Panvel+Panvel+Mumbai",
+   "seen": "Visava Resort & Amusement Park – Panvel's Premier Resort",
+   "cat": null,
+   "coords": [
+    18.8799339,
+    73.103823
+   ],
+   "ftid": "0x3be7e7109a3cb283:0xd1a8bc5c5a832ec",
+   "new_link": "https://www.google.com/maps/place/Visava+Resort+%26+Amusement+Park+%E2%80%93+Panvel%27s+Premier+Resort/data=!4m7!3m6!1s0x3be7e7109a3cb283:0xd1a8bc5c5a832ec!8m2!3d18.8799339!4d73.103823!16s%2Fg%2F11fj4c03_t",
+   "name_match": "first token + jaccard 0.71",
+   "route": "direct"
+  },
+  {
+   "row": 49,
+   "name": "No Escape Room | Powai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=No+Escape+Room+%7C+Powai+Powai+Mumbai",
+   "seen": "No Escape Room Powai - Local Mystery room",
+   "cat": "Escape room center",
+   "coords": [
+    19.1237391,
+    72.9101427
+   ],
+   "ftid": "0x3be7c7c1570d1acb:0x457ffc026be67aa8",
+   "new_link": "https://www.google.com/maps/place/No+Escape+Room+Powai+-+Local+Mystery+room/data=!4m7!3m6!1s0x3be7c7c1570d1acb:0x457ffc026be67aa8!8m2!3d19.1237391!4d72.9101427!16s%2Fg%2F11vrcl0pxs",
+   "name_match": "prefix",
+   "route": "direct"
+  },
+  {
+   "row": 53,
+   "name": "Rage Room | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Rage+Room+%7C+Mumbai+Saki+Naka+Mumbai",
+   "seen": "Rage Room Mumbai",
+   "cat": "Tourist attraction",
+   "coords": [
+    19.1006113,
+    72.8800232
+   ],
+   "ftid": "0x3be7c9000be4fe17:0x4b1987ce83f1aad1",
+   "new_link": "https://www.google.com/maps/place/Rage+Room+Mumbai/data=!4m7!3m6!1s0x3be7c9000be4fe17:0x4b1987ce83f1aad1!8m2!3d19.1006113!4d72.8800232!16s%2Fg%2F11vryj6cnd",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 54,
+   "name": "The Spirit Field Cricket Turf",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=The+Spirit+Field+Cricket+Turf+Saki+Naka+Mumbai",
+   "seen": "The Spirit Field",
+   "cat": "Cricket ground",
+   "coords": [
+    19.0989813,
+    72.879392
+   ],
+   "ftid": "0x3be7c92bc3bfb647:0xef4180fd3aeb91cf",
+   "new_link": "https://www.google.com/maps/place/The+Spirit+Field/data=!4m7!3m6!1s0x3be7c92bc3bfb647:0xef4180fd3aeb91cf!8m2!3d19.0989813!4d72.879392!16s%2Fg%2F11h6m8jf8m",
+   "name_match": "prefix",
+   "route": "list"
+  },
+  {
+   "row": 55,
+   "name": "Juice Adventures",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Juice+Adventures+Uttan+Mumbai",
+   "seen": "Juice Adventures",
+   "cat": "Adventure sports center",
+   "coords": [
+    19.2985539,
+    72.7861284
+   ],
+   "ftid": "0x3be7b410f153ae31:0xf8f130cf1247e051",
+   "new_link": "https://www.google.com/maps/place/Juice+Adventures/data=!4m7!3m6!1s0x3be7b410f153ae31:0xf8f130cf1247e051!8m2!3d19.2985539!4d72.7861284!16s%2Fg%2F1tfvfp1d",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 56,
+   "name": "Urban Sports | Padel & Pickleball | Powai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Urban+Sports+%7C+Padel+%26+Pickleball+%7C+Powai+Vikhroli+West+Mumbai",
+   "seen": "Urban padel & pickleball - Powai -Vikhroli",
+   "cat": "Padel court",
+   "coords": [
+    19.1156987,
+    72.9170135
+   ],
+   "ftid": "0x3be7c768d40af889:0xb27017c25c7813a5",
+   "new_link": "https://www.google.com/maps/place/Urban+padel+%26+pickleball+-+Powai+-Vikhroli/data=!4m7!3m6!1s0x3be7c768d40af889:0xb27017c25c7813a5!8m2!3d19.1156987!4d72.9170135!16s%2Fg%2F11ml9h2n37",
+   "name_match": "first token + jaccard 0.67",
+   "route": "direct"
+  },
+  {
+   "row": 58,
+   "name": "Midnight Cycling Mumbai | Wheelofit",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Midnight+Cycling+Mumbai+%7C+Wheelofit+Worli+Mumbai",
+   "seen": "Wheelofit",
+   "cat": "Sports club",
+   "coords": [
+    19.0084084,
+    72.8218642
+   ],
+   "ftid": "0x3be7b71b2f9f0f63:0x9ae7d5b22958f246",
+   "new_link": "https://www.google.com/maps/place/Wheelofit/data=!4m7!3m6!1s0x3be7b71b2f9f0f63:0x9ae7d5b22958f246!8m2!3d19.0084084!4d72.8218642!16s%2Fg%2F11vbs0dsj2",
+   "name_match": "suffix",
+   "route": "list"
+  },
+  {
+   "row": 73,
+   "name": "Mahakali Caves",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Mahakali+Caves+Andheri+East+Mumbai",
+   "seen": "Mahakali Caves",
+   "cat": "Archaeological site",
+   "coords": [
+    19.1300798,
+    72.8731738
+   ],
+   "ftid": "0x3be7c82074c3942f:0x20ac48d1ab4e8ed7",
+   "new_link": "https://www.google.com/maps/place/Mahakali+Caves/data=!4m7!3m6!1s0x3be7c82074c3942f:0x20ac48d1ab4e8ed7!8m2!3d19.1300798!4d72.8731738",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 81,
+   "name": "Jari Mari Mata Temple",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Jari+Mari+Mata+Temple+Bandra+West+Mumbai",
+   "seen": "Jari Mari Mata Temple",
+   "cat": "Hindu temple",
+   "coords": [
+    19.0569733,
+    72.8364726
+   ],
+   "ftid": "0x3be7c912e2f3c275:0xb9617d23847dd86d",
+   "new_link": "https://www.google.com/maps/place/Jari+Mari+Mata+Temple/data=!4m7!3m6!1s0x3be7c912e2f3c275:0xb9617d23847dd86d!8m2!3d19.0569733!4d72.8364726!16s%2Fg%2F1tfbrbwq",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 84,
+   "name": "Linking Road Market",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Linking+Road+Market+Bandra+West+Mumbai",
+   "seen": "Linking Road Market",
+   "cat": "Market",
+   "coords": [
+    19.0653716,
+    72.834428
+   ],
+   "ftid": "0x3be7c9ca185602d1:0x38fb62625d82de7d",
+   "new_link": "https://www.google.com/maps/place/Linking+Road+Market/data=!4m7!3m6!1s0x3be7c9ca185602d1:0x38fb62625d82de7d!8m2!3d19.0653716!4d72.834428!16s%2Fg%2F11ghf7ykvm",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 85,
+   "name": "Sion Hillock Fort",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Sion+Hillock+Fort+Bandra+West+Mumbai",
+   "seen": "Sion Hillock Fort",
+   "cat": "Fortress",
+   "coords": [
+    19.0465923,
+    72.8676819
+   ],
+   "ftid": "0x3be7c8cee87a9f77:0x662e461e1dd9a04b",
+   "new_link": "https://www.google.com/maps/place/Sion+Hillock+Fort/data=!4m7!3m6!1s0x3be7c8cee87a9f77:0x662e461e1dd9a04b!8m2!3d19.0465923!4d72.8676819!16s%2Fg%2F11f7hj285l",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 87,
+   "name": "Gandhi Market",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Gandhi+Market+Bandra+West+Mumbai",
+   "seen": "Gandhi Market",
+   "cat": "Clothes market",
+   "coords": [
+    19.0315155,
+    72.8587135
+   ],
+   "ftid": "0x3be7cf2ea1b465a9:0x1348a1a8ac24bb2f",
+   "new_link": "https://www.google.com/maps/place/Gandhi+Market/data=!4m7!3m6!1s0x3be7cf2ea1b465a9:0x1348a1a8ac24bb2f!8m2!3d19.0315155!4d72.8587135!16s%2Fg%2F1txc5hvs",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 95,
+   "name": "Kanheri Caves",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Kanheri+Caves+Borivali+East+Mumbai",
+   "seen": "Kanheri Caves",
+   "cat": "Tourist attraction",
+   "coords": [
+    19.2078604,
+    72.9048071
+   ],
+   "ftid": "0x3be7b9e6e177d16d:0xf5677ab36922b95f",
+   "new_link": "https://www.google.com/maps/place/Kanheri+Caves/data=!4m7!3m6!1s0x3be7b9e6e177d16d:0xf5677ab36922b95f!8m2!3d19.2078604!4d72.9048071",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 96,
+   "name": "Sanjay Gandhi National Park",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Sanjay+Gandhi+National+Park+Borivali+East+Mumbai",
+   "seen": "Sanjay Gandhi National Park",
+   "cat": null,
+   "coords": [
+    19.232779,
+    72.8717923
+   ],
+   "ftid": "0x3be7b0c88c663f99:0xd3d9a423d95dbc06",
+   "new_link": "https://www.google.com/maps/place/Sanjay+Gandhi+National+Park/data=!4m7!3m6!1s0x3be7b0c88c663f99:0xd3d9a423d95dbc06!8m2!3d19.232779!4d72.8717923!16s%2Fg%2F11g718q5tq",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 98,
+   "name": "Global Vipassana Pagoda",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Global+Vipassana+Pagoda+Borivali+West+Mumbai",
+   "seen": "Global Vipassana Pagoda",
+   "cat": "Pagoda",
+   "coords": [
+    19.2282034,
+    72.8058891
+   ],
+   "ftid": "0x3be7b158222067c7:0x4ce86be376e098ba",
+   "new_link": "https://www.google.com/maps/place/Global+Vipassana+Pagoda/data=!4m7!3m6!1s0x3be7b158222067c7:0x4ce86be376e098ba!8m2!3d19.2282034!4d72.8058891!16s%2Fm%2F026krwc",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 101,
+   "name": "Gorai Beach",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Gorai+Beach+Borivali+West+Mumbai",
+   "seen": "Gorai Beach Road",
+   "cat": null,
+   "coords": [
+    19.2529468,
+    72.7828272
+   ],
+   "ftid": "0x3be7b3c732d8f247:0xc90489358a3638c",
+   "new_link": "https://www.google.com/maps/place/Gorai+Beach+Road/data=!4m7!3m6!1s0x3be7b3c732d8f247:0xc90489358a3638c!8m2!3d19.2529468!4d72.7828272!16s%2Fg%2F1hc0sxqrx",
+   "name_match": "prefix",
+   "route": "direct"
+  },
+  {
+   "row": 103,
+   "name": "National Gallery of Modern Art",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=National+Gallery+of+Modern+Art+Central+Mumbai+Mumbai",
+   "seen": "National Gallery of Modern Art",
+   "cat": "Art gallery",
+   "coords": [
+    18.9257724,
+    72.8314466
+   ],
+   "ftid": "0x3be7d1c3d69e9505:0x33783085c701ece",
+   "new_link": "https://www.google.com/maps/place/National+Gallery+of+Modern+Art/data=!4m7!3m6!1s0x3be7d1c3d69e9505:0x33783085c701ece!8m2!3d18.9257724!4d72.8314466!16s%2Fm%2F0r4lnv5",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 111,
+   "name": "Gateway Of India Mumbai",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Gateway+Of+India+Mumbai+Colaba+Mumbai",
+   "seen": "Gateway Of India Mumbai",
+   "cat": "Historical landmark",
+   "coords": [
+    18.9219841,
+    72.8346543
+   ],
+   "ftid": "0x3be7d1c73a0d5cad:0xc70a25a7209c733c",
+   "new_link": "https://www.google.com/maps/place/Gateway+Of+India+Mumbai/data=!4m7!3m6!1s0x3be7d1c73a0d5cad:0xc70a25a7209c733c!8m2!3d18.9219841!4d72.8346543",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 113,
+   "name": "Marine Drive",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Marine+Drive+Colaba+Causeway+Mumbai",
+   "seen": "Marine Drive",
+   "cat": "Tourist attraction",
+   "coords": [
+    18.9302074,
+    72.8218856
+   ],
+   "ftid": "0x3be7d1ef53ca9f81:0x67f61f36b0677361",
+   "new_link": "https://www.google.com/maps/place/Marine+Drive/data=!4m7!3m6!1s0x3be7d1ef53ca9f81:0x67f61f36b0677361!8m2!3d18.9302074!4d72.8218856!16s%2Fg%2F11dyml2_dd",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 117,
+   "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Chhatrapati+Shivaji+Maharaj+Vastu+Sangrahalaya+Colaba+Causeway+Mumbai",
+   "seen": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+   "cat": "History museum",
+   "coords": [
+    18.9269015,
+    72.8326916
+   ],
+   "ftid": "0x3be7d1c3eaf8b127:0x44e72610553e9253",
+   "new_link": "https://www.google.com/maps/place/Chhatrapati+Shivaji+Maharaj+Vastu+Sangrahalaya/data=!4m7!3m6!1s0x3be7d1c3eaf8b127:0x44e72610553e9253!8m2!3d18.9269015!4d72.8326916",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 120,
+   "name": "Flora Fountain",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Flora+Fountain+Colaba+Causeway+Mumbai",
+   "seen": "Flora Fountain",
+   "cat": "Historical landmark",
+   "coords": [
+    18.9324806,
+    72.8315166
+   ],
+   "ftid": "0x3be7d1dcddd8200d:0x918ba93685508c8a",
+   "new_link": "https://www.google.com/maps/place/Flora+Fountain/data=!4m7!3m6!1s0x3be7d1dcddd8200d:0x918ba93685508c8a!8m2!3d18.9324806!4d72.8315166",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 121,
+   "name": "Jehangir Art Gallery",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Jehangir+Art+Gallery+Colaba+Causeway+Mumbai",
+   "seen": "Jehangir Art Gallery",
+   "cat": "Art gallery",
+   "coords": [
+    18.9273983,
+    72.8316856
+   ],
+   "ftid": "0x3be7d1c3ba603009:0x760bf8abce5639f6",
+   "new_link": "https://www.google.com/maps/place/Jehangir+Art+Gallery/data=!4m7!3m6!1s0x3be7d1c3ba603009:0x760bf8abce5639f6!8m2!3d18.9273983!4d72.8316856",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 124,
+   "name": "Colaba Market",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Colaba+Market+Colaba+Causeway+Mumbai",
+   "seen": "Colaba Market",
+   "cat": "Market",
+   "coords": [
+    18.920717,
+    72.830649
+   ],
+   "ftid": "0x3be7d1bfcefd4e9f:0x23743644d17268dc",
+   "new_link": "https://www.google.com/maps/place/Colaba+Market/data=!4m7!3m6!1s0x3be7d1bfcefd4e9f:0x23743644d17268dc!8m2!3d18.920717!4d72.830649!16s%2Fg%2F1vd6_t59",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 127,
+   "name": "Manish Market",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Manish+Market+Colaba+Causeway+Mumbai",
+   "seen": "Manish Market",
+   "cat": "Market",
+   "coords": [
+    18.9470709,
+    72.8355632
+   ],
+   "ftid": "0x3be7ce3b45a3ffff:0xf6db63710a9c2cea",
+   "new_link": "https://www.google.com/maps/place/Manish+Market/data=!4m7!3m6!1s0x3be7ce3b45a3ffff:0xf6db63710a9c2cea!8m2!3d18.9470709!4d72.8355632!16s%2Fg%2F11dym7kw8t",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 137,
+   "name": "Shree Babulnath Mandir, Mumbai",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Shree+Babulnath+Mandir%2C+Mumbai+Girgaon+Mumbai",
+   "seen": "Shree Babulnath Mandir, Mumbai",
+   "cat": "Hindu temple",
+   "coords": [
+    18.958776,
+    72.8085168
+   ],
+   "ftid": "0x3be7ce0966bc544b:0x4ef0294279e779d",
+   "new_link": "https://www.google.com/maps/place/Shree+Babulnath+Mandir%2C+Mumbai/data=!4m7!3m6!1s0x3be7ce0966bc544b:0x4ef0294279e779d!8m2!3d18.958776!4d72.8085168",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 138,
+   "name": "ISKCON Chowpatty (Sri Sri Radha Gopinath Mandir)",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=ISKCON+Chowpatty+%28Sri+Sri+Radha+Gopinath+Mandir%29+Girgaon+Mumbai",
+   "seen": "ISKCON Chowpatty (Sri Sri Radha Gopinath Mandir)",
+   "cat": "Hindu temple",
+   "coords": [
+    18.9576799,
+    72.8097855
+   ],
+   "ftid": "0x3be7ce149515d2bf:0xf3fa5a603c457435",
+   "new_link": "https://www.google.com/maps/place/ISKCON+Chowpatty+%28Sri+Sri+Radha+Gopinath+Mandir%29/data=!4m7!3m6!1s0x3be7ce149515d2bf:0xf3fa5a603c457435!8m2!3d18.9576799!4d72.8097855!16s%2Fg%2F1td7rm3x",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 139,
+   "name": "Babu Amichand Panalal Adishwarji Shwetambar Jain Temple",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Babu+Amichand+Panalal+Adishwarji+Shwetambar+Jain+Temple+Girgaon+Mumbai",
+   "seen": "Babu Amichand Panalal Adishwarji Shwetambar Jain Temple",
+   "cat": "Jain temple",
+   "coords": [
+    18.9491918,
+    72.798893
+   ],
+   "ftid": "0x3be7cdfce5d4183d:0x65b900f42c8f1413",
+   "new_link": "https://www.google.com/maps/place/Babu+Amichand+Panalal+Adishwarji+Shwetambar+Jain+Temple/data=!4m7!3m6!1s0x3be7cdfce5d4183d:0x65b900f42c8f1413!8m2!3d18.9491918!4d72.798893!16s%2Fg%2F11bvt8kdwc",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 140,
+   "name": "Shri Mahalakshmi Devi Temple",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Shri+Mahalakshmi+Devi+Temple+Girgaon+Mumbai",
+   "seen": "Shri Mahalakshmi Devi Temple",
+   "cat": "Hindu temple",
+   "coords": [
+    18.9774442,
+    72.8064233
+   ],
+   "ftid": "0x3be7ce6ce5383ed1:0xe20c7a512463dd62",
+   "new_link": "https://www.google.com/maps/place/Shri+Mahalakshmi+Devi+Temple/data=!4m7!3m6!1s0x3be7ce6ce5383ed1:0xe20c7a512463dd62!8m2!3d18.9774442!4d72.8064233",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 141,
+   "name": "Shri Mumba Devi",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Shri+Mumba+Devi+Girgaon+Mumbai",
+   "seen": "Shri Mumba Devi",
+   "cat": "Hindu temple",
+   "coords": [
+    18.951962,
+    72.8307607
+   ],
+   "ftid": "0x3be7cfecc763321b:0x9853129a582225b2",
+   "new_link": "https://www.google.com/maps/place/Shri+Mumba+Devi/data=!4m7!3m6!1s0x3be7cfecc763321b:0x9853129a582225b2!8m2!3d18.951962!4d72.8307607",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 149,
+   "name": "Priyadarshini Park",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Priyadarshini+Park+Girgaon+Mumbai",
+   "seen": "Priyadarshini Park",
+   "cat": "Park",
+   "coords": [
+    18.9570666,
+    72.7989051
+   ],
+   "ftid": "0x3be7cde10fe97ac3:0x19f9e3894e2b8919",
+   "new_link": "https://www.google.com/maps/place/Priyadarshini+Park/data=!4m7!3m6!1s0x3be7cde10fe97ac3:0x19f9e3894e2b8919!8m2!3d18.9570666!4d72.7989051!16s%2Fg%2F11fx8vcqd6",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 152,
+   "name": "Gol Deval Temple",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Gol+Deval+Temple+Girgaon+Mumbai",
+   "seen": "Gol Deval Temple",
+   "cat": "Hindu temple",
+   "coords": [
+    18.9580749,
+    72.8281998
+   ],
+   "ftid": "0x3be7ce3d8b7481ab:0x6b84db96bb10468d",
+   "new_link": "https://www.google.com/maps/place/Gol+Deval+Temple/data=!4m7!3m6!1s0x3be7ce3d8b7481ab:0x6b84db96bb10468d!8m2!3d18.9580749!4d72.8281998!16s%2Fg%2F1tcx5g_8",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 154,
+   "name": "Girgaon Chowpatty",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Girgaon+Chowpatty+Girgaon+Mumbai",
+   "seen": "Girgaon Chowpatty",
+   "cat": "Beach",
+   "coords": [
+    18.9518622,
+    72.8165592
+   ],
+   "ftid": "0x3be7ce0f19846e49:0xdc9efea85298c9bf",
+   "new_link": "https://www.google.com/maps/place/Girgaon+Chowpatty/data=!4m7!3m6!1s0x3be7ce0f19846e49:0xdc9efea85298c9bf!8m2!3d18.9518622!4d72.8165592",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 157,
+   "name": "Hanging Garden",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Hanging+Garden+Girgaon+Mumbai",
+   "seen": "Hanging Garden",
+   "cat": "Garden",
+   "coords": [
+    18.9565598,
+    72.8049866
+   ],
+   "ftid": "0x3be7ce09e53e749f:0x94a70633cf948b9a",
+   "new_link": "https://www.google.com/maps/place/Hanging+Garden/data=!4m7!3m6!1s0x3be7ce09e53e749f:0x94a70633cf948b9a!8m2!3d18.9565598!4d72.8049866",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 169,
+   "name": "ISKCON Temple, Juhu",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=ISKCON+Temple%2C+Juhu+Jogeshwari+West+Mumbai",
+   "seen": "ISKCON Temple, Juhu",
+   "cat": "Hindu temple",
+   "coords": [
+    19.113016,
+    72.826576
+   ],
+   "ftid": "0x3be7c9e83c34362f:0x6d7c69d4f830e48",
+   "new_link": "https://www.google.com/maps/place/ISKCON+Temple%2C+Juhu/data=!4m7!3m6!1s0x3be7c9e83c34362f:0x6d7c69d4f830e48!8m2!3d19.113016!4d72.826576!16s%2Fg%2F1td08dd5",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 170,
+   "name": "Versova Beach",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Versova+Beach+Jogeshwari+West+Mumbai",
+   "seen": "Versova Beach",
+   "cat": "Beach",
+   "coords": [
+    19.1246969,
+    72.8170328
+   ],
+   "ftid": "0x3be7c9e2bf7afb8d:0x5e9780a57ad5c88f",
+   "new_link": "https://www.google.com/maps/place/Versova+Beach/data=!4m7!3m6!1s0x3be7c9e2bf7afb8d:0x5e9780a57ad5c88f!8m2!3d19.1246969!4d72.8170328!16s%2Fg%2F1jkxg26_g",
+   "name_match": "identical token set",
+   "route": "list"
+  },
+  {
+   "row": 175,
+   "name": "Shri Murugan Temple, Chembur West",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Shri+Murugan+Temple%2C+Chembur+West+Kurla+Mumbai",
+   "seen": "Shri Murugan Temple, Chembur West",
+   "cat": "Hindu temple",
+   "coords": [
+    19.0682068,
+    72.9062068
+   ],
+   "ftid": "0x3be7c622e3ffffff:0x6e317e1c185cd140",
+   "new_link": "https://www.google.com/maps/place/Shri+Murugan+Temple%2C+Chembur+West/data=!4m7!3m6!1s0x3be7c622e3ffffff:0x6e317e1c185cd140!8m2!3d19.0682068!4d72.9062068!16s%2Fg%2F124ydvs89",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 183,
+   "name": "Nehru Centre Art Gallery",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Nehru+Centre+Art+Gallery+Lower+Parel+Mumbai",
+   "seen": "Nehru Centre Art Gallery",
+   "cat": "Art gallery",
+   "coords": [
+    18.988739,
+    72.8154526
+   ],
+   "ftid": "0x3be7ce8634d4888f:0x9131625422b8957e",
+   "new_link": "https://www.google.com/maps/place/Nehru+Centre+Art+Gallery/data=!4m7!3m6!1s0x3be7ce8634d4888f:0x9131625422b8957e!8m2!3d18.988739!4d72.8154526!16s%2Fg%2F11bv18syfx",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 184,
+   "name": "Dr. Bhau Daji Lad Museum",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Dr.+Bhau+Daji+Lad+Museum+Lower+Parel+Mumbai",
+   "seen": "Dr. Bhau Daji Lad Museum",
+   "cat": "Museum",
+   "coords": [
+    18.9789889,
+    72.8348153
+   ],
+   "ftid": "0x3be7ce5b428e70af:0x79efde6c140c2e05",
+   "new_link": "https://www.google.com/maps/place/Dr.+Bhau+Daji+Lad+Museum/data=!4m7!3m6!1s0x3be7ce5b428e70af:0x79efde6c140c2e05!8m2!3d18.9789889!4d72.8348153!16s%2Fm%2F06w4mwg",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 186,
+   "name": "Nehru Science Centre",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Nehru+Science+Centre+Lower+Parel+Mumbai",
+   "seen": "Nehru Science Centre",
+   "cat": "Science museum",
+   "coords": [
+    18.9918142,
+    72.8207246
+   ],
+   "ftid": "0x3be7b626f2261433:0xf8b02d339247653b",
+   "new_link": "https://www.google.com/maps/place/Nehru+Science+Centre/data=!4m7!3m6!1s0x3be7b626f2261433:0xf8b02d339247653b!8m2!3d18.9918142!4d72.8207246!16s%2Fm%2F02rhsrl",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 188,
+   "name": "Veermata Jijabai Bhosale Botanical Udyan and Zoo",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Veermata+Jijabai+Bhosale+Botanical+Udyan+and+Zoo+Lower+Parel+Mumbai",
+   "seen": "Veermata Jijabai Bhosale Botanical Udyan and Zoo",
+   "cat": "Zoo",
+   "coords": [
+    18.9785382,
+    72.8375161
+   ],
+   "ftid": "0x3be7ce36ee34d0a1:0x623099a68d41b780",
+   "new_link": "https://www.google.com/maps/place/Veermata+Jijabai+Bhosale+Botanical+Udyan+and+Zoo/data=!4m7!3m6!1s0x3be7ce36ee34d0a1:0x623099a68d41b780!8m2!3d18.9785382!4d72.8375161",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 197,
+   "name": "Mandapeshwar Caves",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Mandapeshwar+Caves+Mira+Road+East+Mumbai",
+   "seen": "Mandapeshwar Caves",
+   "cat": "Tourist attraction",
+   "coords": [
+    19.2450396,
+    72.8536315
+   ],
+   "ftid": "0x3be7b0e067fef5a5:0x30015efe06786113",
+   "new_link": "https://www.google.com/maps/place/Mandapeshwar+Caves/data=!4m7!3m6!1s0x3be7b0e067fef5a5:0x30015efe06786113!8m2!3d19.2450396!4d72.8536315",
+   "name_match": "identical token set",
+   "route": "direct"
+  },
+  {
+   "row": 224,
+   "name": "Shree Siddhivinayak Temple",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Shree+Siddhivinayak+Temple+Worli+Mumbai",
+   "seen": "Shree Siddhivinayak Temple",
+   "cat": "Hindu temple",
+   "coords": [
+    19.0169538,
+    72.8303939
+   ],
+   "ftid": "0x3be7cec0d851ebc3:0xcc61876914526329",
+   "new_link": "https://www.google.com/maps/place/Shree+Siddhivinayak+Temple/data=!4m7!3m6!1s0x3be7cec0d851ebc3:0xcc61876914526329!8m2!3d19.0169538!4d72.8303939",
+   "name_match": "identical token set",
+   "route": "direct"
+  }
+ ],
+ "left": [
+  {
+   "row": 5,
+   "name": "Kondivite - Buddhist Caves",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Kondivite+-+Buddhist+Caves+Mumbai",
+   "seen": "Mahakali Caves",
+   "cat": "Archaeological site",
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 13,
+   "name": "SGNP Nature Treasure Hunt",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=SGNP+Nature+Treasure+Hunt+Borivali+East+Mumbai",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 18,
+   "name": "Midnight Cycling Mumbai - Treks and Trails",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Midnight+Cycling+Mumbai+-+Treks+and+Trails+Colaba+Causeway+Mumbai",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 27,
+   "name": "Mumbai Filmcity Tour with Bollywood Park",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Mumbai+Filmcity+Tour+with+Bollywood+Park+Goregaon+Mumbai",
+   "reason": "the search returned a result list and no result page was opened; the list offered: Bollywood Park Filmcity Mumbai; Dadasaheb Phalke Chitranagari; Mumbai Film City Ticket Counter; Bollywood Park Filmcity Mumbai"
+  },
+  {
+   "row": 30,
+   "name": "SkyJumper Amusement Park | Ambernath",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=SkyJumper+Amusement+Park+%7C+Ambernath+Housing+Board+Colony+Mumbai",
+   "seen": "SkyJumper Trampoline and Amusement Park",
+   "cat": "Amusement park",
+   "coords": [
+    19.2082925,
+    73.1961998
+   ],
+   "reason": "the place sits outside the mumbai box"
+  },
+  {
+   "row": 31,
+   "name": "Arena Scale Free-Roam VR Gaming",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Arena+Scale+Free-Roam+VR+Gaming+Jogeshwari+West+Mumbai",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 32,
+   "name": "F1 2026 Motion Racing Simulator | Parabolica",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=F1+2026+Motion+Racing+Simulator+%7C+Parabolica+Jogeshwari+West+Mumbai",
+   "seen": "Parabolica VR and F1 Social Gaming Studio",
+   "cat": "Amusement center",
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 33,
+   "name": "VR + F1 Special Combo Experience",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=VR+%2B+F1+Special+Combo+Experience+Jogeshwari+West+Mumbai",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 36,
+   "name": "Timezone | Phoenix Marketcity (Level 2) - Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Timezone+%7C+Phoenix+Marketcity+%28Level+2%29+-+Mumbai+Kurla+Mumbai",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 37,
+   "name": "Amoeba I Phoenix Kurla",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Amoeba+I+Phoenix+Kurla+Kurla+Mumbai",
+   "seen": "Amoeba Sports Bar",
+   "cat": "Sports bar",
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 38,
+   "name": "Arcade & Ball Pit Room | Altitude Ball In Ball Out",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Arcade+%26+Ball+Pit+Room+%7C+Altitude+Ball+In+Ball+Out+Lower+Parel+Mumbai",
+   "seen": "Altitude Ball In Ball Out",
+   "cat": "Vegetarian restaurant",
+   "reason": "the page is a shop or service, not a activity"
+  },
+  {
+   "row": 39,
+   "name": "Museum of Solutions (MuSo)",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Museum+of+Solutions+%28MuSo%29+Lower+Parel+Mumbai",
+   "seen": "Museum of Solutions (MuSo) - A Must-Visit Children’s Museum",
+   "cat": "Children's museum",
+   "reason": "the page is a sight, the row is an activity"
+  },
+  {
+   "row": 42,
+   "name": "Royal Garden",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Royal+Garden+Naigaon+East+Mumbai",
+   "seen": "Royal Garden Resort",
+   "cat": "Resort hotel",
+   "reason": "the page is a shop or service, not a activity"
+  },
+  {
+   "row": 43,
+   "name": "Fun Unlimited | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Fun+Unlimited+%7C+Mumbai+Nalasopara+East+Mumbai",
+   "seen": "Fun Unlimited Game Zone (Nalasopara)",
+   "cat": "Entertainment agency",
+   "coords": [
+    19.4082197,
+    72.82216
+   ],
+   "reason": "the place sits outside the mumbai box"
+  },
+  {
+   "row": 52,
+   "name": "Nandi Baag Resort",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Nandi+Baag+Resort+road+Mumbai",
+   "seen": "Nandi Baag Resort",
+   "cat": null,
+   "coords": [
+    18.9418974,
+    73.4342126
+   ],
+   "reason": "the place sits outside the mumbai box"
+  },
+  {
+   "row": 57,
+   "name": "Magnum Water Park & Resort",
+   "kind": "activity",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Magnum+Water+Park+%26+Resort+Virar+West+Mumbai",
+   "seen": "Magnum waterpark & resort",
+   "cat": "Water park",
+   "coords": [
+    19.4471844,
+    72.7592564
+   ],
+   "reason": "the place sits outside the mumbai box"
+  },
+  {
+   "row": 99,
+   "name": "Water Kingdom by EsselWorld",
+   "kind": "sight",
+   "old_link": "https://www.google.com/maps/search/?api=1&query=Water+Kingdom+by+EsselWorld+Borivali+West+Mumbai",
+   "seen": "Water Kingdom by EsselWorld",
+   "cat": "Water park",
+   "reason": "the page is an activity venue, the row is a sight"
+  }
+ ]
+}

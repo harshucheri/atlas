@@ -44,7 +44,7 @@ PY
       changed_rows=$((changed_rows+n))
       ;;
   esac
-done < <(git diff --name-only; git diff --cached --name-only)
+done < <(git diff --name-only; git diff --cached --name-only; git ls-files --others --exclude-standard)
 
 # A documentation or record commit may legitimately change no rows. Anything
 # else that changes no city row is the failure this guard exists for: a build
