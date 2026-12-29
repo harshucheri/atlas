@@ -13,7 +13,7 @@ idx_hint = (patch.get('venue_key') or {}).get('index')
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile  # noqa: E402
-from menurow import merge_item  # noqa: E402
+from menurow import merge_item, PATCH_LAYOUTS  # noqa: E402
 
 city_path = os.path.join(REPO, 'data', 'cities', city + '.json')
 doc, rows, dump, shape = cityfile.load(city_path)
@@ -56,10 +56,9 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             # printed diet letters J, V and gluten free.
             'price_alts', 'price_flag', 'jain', 'vegan', 'gluten_free', 'price_layout'}
 
-# How a page laid out its prices. A portion column gets its own value rather than
-# being recorded as something nearly true: a field that lies is worse than an
-# empty one.
-PRICE_LAYOUTS = {'single', 'two_column_portion', 'section_header'}
+# The layout vocabulary lives in menurow.py, shared with the gate: two copies of
+# one enum is how the gate came to refuse a value the applier had just accepted.
+PRICE_LAYOUTS = PATCH_LAYOUTS
 seen = set()
 for e in patch['rows']:
     seen |= set(e)

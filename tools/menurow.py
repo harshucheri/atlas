@@ -16,3 +16,21 @@ def merge_item(old, new):
         if k not in out:
             out[k] = v
     return out
+
+# How a page laid its prices out. One vocabulary, imported by both the gate and
+# the applier: they used to hold separate copies, and changing one left the other
+# refusing valid work. A value is patch-legal only if it is in PATCH_LAYOUTS; the
+# rest are known to the gate so it can name why it refuses them.
+LAYOUTS = {
+    'single': 'one price column',
+    'two_column_portion': 'two columns, a full portion and a half or similar - each price carries its own label',
+    'glass-bottle': 'two columns, glass and bottle - matched column by column',
+    'inr-points': 'two columns, INR and loyalty points - REFUSED, the read crosses them',
+    'crossed': 'two columns of separate sections read across the gutter - REFUSED, names and prices come from different items',
+    'side-by-side-sections': 'two sections side by side, each column read on its own and matched to its own prices',
+    'section_header': 'one price printed above a group of rows',
+    'unknown': 'column layout not established - REFUSED',
+}
+
+# What a patch may name. The refusal-only values stay out of it.
+PATCH_LAYOUTS = {'single', 'two_column_portion', 'section_header'}

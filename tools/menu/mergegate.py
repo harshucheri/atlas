@@ -15,15 +15,9 @@ Exit 0 when every venue passes, 1 when any is refused.
 """
 import datetime, json, os, re, sys
 
-LAYOUTS = {
-    'single': 'one price column',
-    'glass-bottle': 'two columns, glass and bottle - matched column by column',
-    'inr-points': 'two columns, INR and loyalty points - REFUSED, the read crosses them',
-    'crossed': 'two columns of separate sections read across the gutter - REFUSED, names and prices come from different items',
-    'side-by-side-sections': 'two sections side by side, each column read on its own and matched to its own prices',
-    'unknown': 'column layout not established - REFUSED',
-    'legacy': 'read before this gate existed; the page was read and matched, the layout was not recorded at the time',
-}
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from menurow import LAYOUTS  # noqa: E402  one vocabulary, shared with the applier
+
 
 REPO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)))
 

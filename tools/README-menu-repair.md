@@ -413,6 +413,14 @@ from the patch, and refuses a patch row carrying any other key:
   as something nearly true such as a container shape. A value outside the set is
   refused rather than stored.
 
+The vocabulary itself lives in `tools/menurow.py` as `LAYOUTS` and
+`PATCH_LAYOUTS`, and both `tools/apply_venue_menu.py` and `tools/menu/mergegate.py`
+import it. They used to hold separate copies of the same enum: adding
+`two_column_portion` to the applier left the gate refusing it as unknown, which is
+the same fault as two counts disagreeing on one page - one fact stored twice. If
+another copy of any enum in this toolset turns up, collapse it into the one source
+rather than editing both.
+
 These survive a reissue through `tools/menurow.py`'s `merge_item`, which carries
 every key the patch does not mention. The render does not draw them yet; storing
 them now keeps the page's facts from being lost while the drawing is built.
