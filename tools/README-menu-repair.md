@@ -88,6 +88,16 @@ dish renamed by a spell-checker is worse than the typo:
 - Doubled spaces, trailing separators and stray end punctuation come off.
 - Anything ambiguous is left as the menu prints it.
 
+## The sanity check
+
+A name is refused when it is under three characters, starts lower case, starts
+with a digit or a symbol, is a single shouted word of four letters or fewer,
+carries a glyph run, has unbalanced brackets, three or more commas, or is a
+legend line. **A first word of one or two letters is also refused** unless it is
+one of the short words a menu really prints (`La`, `Le`, `El`, `Al`, `Il`, `Os`,
+`Au`, `De`, `Da`, `Di`, `Un`, `Une`, `Of`, `The`, `My`, `Mr`). That closes
+`"As gl"`, which is three characters and starts with a capital and used to pass.
+
 ## The veg mark
 
 The icon is printed immediately before the dish name and the OCR swallows it

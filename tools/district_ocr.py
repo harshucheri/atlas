@@ -397,6 +397,13 @@ def clean(name_words):
     return text
 
 
+# A two-letter first word is almost never a dish: it is the tail of an icon
+# glyph or the front of a word the OCR split. These are the exceptions worth
+# keeping, because they are real words a menu prints.
+SHORT_OK = {'la', 'le', 'el', 'al', 'il', 'os', 'au', 'de', 'da', 'di',
+            'un', 'une', 'of', 'the', 'my', 'mr'}
+
+
 # A printed name is not an OCR fragment. These are what the page prints, in caps
 # and short, and the rule below exists to catch fragments like "Y BAKED" or
 # "ee CHEESE". Adding a name here is a claim that a person read it off the page;
@@ -430,6 +437,9 @@ def sane(name, printed=None):
     if name.isupper() and len(name.split()) == 1 and len(name) <= 4 and name not in PRINTED_SHORT:
         return False
     if not re.search(r'[A-Za-z]{2}', name):
+        return False
+    w0 = re.split(r'[^A-Za-z]', name)[0]
+    if 0 < len(w0) < 3 and w0.lower() not in SHORT_OK:
         return False
     first = name[0]
     if first.isdigit():
