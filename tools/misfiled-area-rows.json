@@ -8,6 +8,14 @@
    "kind": "sight",
    "category": "Neighbourhood",
    "note": "a district sitting in the venue list, no hours because a district is not a venue; belongs to the area-chip pass"
+  },
+  {
+   "city": "hyderabad",
+   "row": 187,
+   "name": "Chacha Nehru Park",
+   "kind": "sight",
+   "area": "Ornate temple with tiered towers",
+   "note": "the area field holds a description of a temple, not an area, so the row search asks for a park using temple words; field-content fault for the area-chip pass"
   }
  ]
 }
