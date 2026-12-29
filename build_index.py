@@ -42,6 +42,17 @@ if os.path.exists(_KEYS_GATE):
         sys.stderr.write('\nbuild stopped: the menu-row key check failed.\n')
         sys.exit(1)
 
+# A menu file with no page_url and no page_id cannot be attributed, and on 29 Dec
+# that was true of all 1,215 of them. The gate freezes that list and fails only on
+# a new file that adds to it.
+_SRC_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools', 'menu_sources_gate.py')
+if os.path.exists(_SRC_GATE):
+    _s = subprocess.run([sys.executable, _SRC_GATE], capture_output=True, text=True)
+    sys.stderr.write(_s.stdout)
+    if _s.returncode != 0:
+        sys.stderr.write('\nbuild stopped: a menu file was written with no page_url or page_id.\n')
+        sys.exit(1)
+
 _HOURS_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'hours_regression_check.py')
 if os.path.exists(_HOURS_GATE):
     _r = subprocess.run([sys.executable, _HOURS_GATE], capture_output=True, text=True)

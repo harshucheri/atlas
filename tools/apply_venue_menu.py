@@ -69,6 +69,14 @@ marks = {'printed': sum(1 for i in items if i['veg_source'] == 'printed'),
 print('items %d, marks %s' % (len(items), json.dumps(marks)))
 print('sections %s' % json.dumps({s: sum(1 for i in items if i['sec'] == s) for s in {i['sec'] for i in items}}))
 
+# A menu file with no page_url on its items cannot be attributed later. This is
+# the failure that made all 155 unfetched files unattributable at once.
+sourceless = [i['dish'] for i in items if not (i.get('page_url') or i.get('page_id'))]
+if sourceless:
+    print('REFUSING: %d of %d items carry no page_url or page_id, first is %r - a menu '
+          'file that does not record its deck cannot be attributed later'
+          % (len(sourceless), len(items), sourceless[0]), file=sys.stderr)
+    sys.exit(3)
 if not apply:
     print('dry run; pass --apply to write')
     sys.exit(0)
