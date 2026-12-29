@@ -3,17 +3,16 @@
  "commit": "dcf029853",
  "what": "The 155 unfetched menu files, decided. Shipped means has_menu 1 with menu_basis \"attributed from the row's listing link, no file-level source recorded\" and menu_identity recorded per row. Held means has_menu stays 0 with no_menu_reason saying why.",
  "totals": {
-  "shipped": 103,
+  "shipped": 106,
   "held_small": 21,
-  "held_other_identity": 3,
+  "held_other_identity": 1,
   "held_google": 28
  },
  "by_city": {
   "bengaluru": {
-   "shipped": 84,
+   "shipped": 87,
    "held_small": 20,
-   "held_google": 0,
-   "held_other_identity": 3
+   "held_other_identity": 1
   },
   "delhi": {
    "shipped": 7,
@@ -36,5 +35,5 @@
    "held_google": 23
   }
  },
- "note": "Three bengaluru files were held back after shipping because the identity read found another business printed on their pages; the shipped count is 103, not 106."
+ "note": "Three bengaluru files were held back on an identity reading of \"another business printed\", then re-shipped when the line that matched turned out to be a dish or a section heading; one reading held: Lush - Renaissance Hotel, whose deck prints \"BENGALURU RACE COURSE HOTEL\"."
 }
