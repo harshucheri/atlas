@@ -35296,8 +35296,8 @@
     "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/a300e517854b53183801bd8a3e462215.png",
     "page_id": "a300e517854b53183801bd8a3e462215",
     "veg_basis": "name only: no word (the deck prints no veg or non-veg symbol on any page; its icon legend is chef hat = Chef's Recommendation, one chilli = Mild Spicy, three chillies = Spicy)",
-    "price_layout": "single",
-    "price_flag": "prints_mrp"
+    "price_flag": "prints_mrp",
+    "price_layout": "single"
    },
    {
     "item": "Aerated Beverages",
@@ -35648,6 +35648,21 @@
     "page_id": "efed3fbd8cc52a30c2973e83da3279ff",
     "veg_basis": "name only: no word (the deck prints no veg or non-veg symbol on any page; its icon legend is chef hat = Chef's Recommendation, one chilli = Mild Spicy, three chillies = Spicy)",
     "price_layout": "single"
+   },
+   {
+    "item": "Jameson",
+    "dish": "Jameson",
+    "price": null,
+    "currency": "INR",
+    "veg": "unknown",
+    "veg_source": "guessed",
+    "sec": "Beverages",
+    "page": 4,
+    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/789e5a46e1a9402c6c116755170f5e52.png",
+    "page_id": "789e5a46e1a9402c6c116755170f5e52",
+    "veg_basis": "name only: no word (the deck prints no veg or non-veg symbol on any page; its icon legend is chef hat = Chef's Recommendation, one chilli = Mild Spicy, three chillies = Spicy)",
+    "price_flag": "not_printed",
+    "price_layout": "single"
    }
   ],
   "menu_from": "district menu images, OCR",
@@ -35655,7 +35670,7 @@
   "area_clean": "Connaught Place",
   "menu_marks": {
    "printed": 0,
-   "guessed": 229,
+   "guessed": 230,
    "unknown": 0
   },
   "source_detail": "district venue page, read directly"

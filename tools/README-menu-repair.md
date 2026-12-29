@@ -425,6 +425,22 @@ These survive a reissue through `tools/menurow.py`'s `merge_item`, which carries
 every key the patch does not mention. The render does not draw them yet; storing
 them now keeps the page's facts from being lost while the drawing is built.
 
+## A read record is not a patch
+
+`tools/apply_venue_menu.py` writes `tools/menu/pagereads/<city>/<slug>.json` when it
+applies, and that file is what `tools/menu/mergegate.py` reads next time. Until
+30 December the applier wrote the patch object there verbatim, which meant a patch
+had to carry the gate's own evidence fields - `layout`, `images`, `dishes_matched` -
+or applying it wrote a record the gate would then refuse. That is backwards: a page
+read is a record of what was seen and a patch is a change, and it only worked while
+every patch happened to carry the record.
+
+The applier now derives that evidence from the rows it just built: the page images
+are the distinct `page_url` values, the count is the row count, and the layout is the
+set of `price_layout` values on the rows - one value if they agree, `mixed` if they do
+not, and never a claim about every page when the pages differ. Anything the patch
+states itself is kept. A patch therefore no longer has to carry the gate's fields.
+
 ## Counting
 
 `tools/broken-menus.json` is generated from the city files with the same sanity

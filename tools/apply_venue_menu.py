@@ -179,6 +179,22 @@ open(mp, 'w', encoding='utf-8').write(json.dumps(items, ensure_ascii=False, inde
 pr = os.path.join(REPO, 'tools', 'menu', 'pagereads', city,
                   slug(venue)[:60] + '.json')
 os.makedirs(os.path.dirname(pr), exist_ok=True)
-json.dump(patch, open(pr, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+# The read record used to be the patch object verbatim, which made a patch carry
+# the gate's own evidence fields - backwards, because a read is a record of what
+# was seen and a patch is a change. The applier now derives the evidence it can
+# see for itself and keeps anything the patch states.
+record = dict(patch)
+if not record.get('images'):
+    imgs = []
+    for it in items:
+        u = it.get('page_url')
+        if u and u not in imgs:
+            imgs.append(u)
+    record['images'] = imgs
+record.setdefault('dishes_matched', len(items))
+if not record.get('layout'):
+    layouts = {it.get('price_layout') for it in items if it.get('price_layout')}
+    record['layout'] = 'mixed' if len(layouts) > 1 else (layouts.pop() if layouts else 'single')
+json.dump(record, open(pr, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open(pr, 'a', encoding='utf-8').write('\n')
 print('wrote %s (%d items) and %s' % (mp, len(json.load(open(mp))), pr))

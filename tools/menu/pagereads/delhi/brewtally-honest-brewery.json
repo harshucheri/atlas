@@ -15,17 +15,17 @@
   "pages_in_deck": 15,
   "pages_read": 15,
   "pages_with_rows": 14,
-  "row_count": 229,
+  "row_count": 230,
   "rows_by_section": {
    "Food": 110,
    "Beverages": 119
   },
-  "rows_in_patch": 229,
+  "rows_in_patch": 230,
   "rows_excluded_as_seasonal": 0,
-  "rows_landing_in_city_file": 229,
-  "rows_in_stored_menu": 199,
+  "rows_landing_in_city_file": 230,
+  "rows_in_stored_menu": 229,
   "rows_in_deck": 229,
-  "note": "All 15 pages read as images. One page (p1) is the New Year package advert with no dish line; p12 is a filler page with an illustration and no dish. The other 13 carry dishes. 229 priced rows; one more row, Jameson on p4, prints 000 in the price position and is held out rather than shipped at zero."
+  "note": "All 15 pages read as images. One page (p1) is the New Year package advert with no dish line; p12 is a filler page with an illustration and no dish. The other 13 carry dishes. 229 rows carry a printed number; a 230th, Jameson on p4, prints 000 where the price belongs and now ships with a null price and price_flag not_printed, so the item is on the menu and the absence of a price is stated rather than hidden."
  },
  "rows": [
   {
@@ -41,7 +41,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -52,7 +51,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Eve's Secret Apple Cider",
@@ -67,7 +67,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -78,7 +77,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Mixed Breed Belgian Tripel",
@@ -93,7 +93,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -104,7 +103,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Lager Than Light Pilsner",
@@ -119,7 +119,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -130,7 +129,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Wheat-Me-Up Hefeweizen",
@@ -145,7 +145,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -156,7 +155,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Wheat Dream Weizenbock",
@@ -171,7 +171,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -182,7 +181,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Sweet Emotion Honey Mead",
@@ -197,7 +197,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -208,7 +207,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Goth Latte Nitro Stout",
@@ -223,7 +223,6 @@
    "page_index": 2,
    "page_id": "2a6fee917bba2c5fa1b9fc0f36315189",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2a6fee917bba2c5fa1b9fc0f36315189.jpeg",
-   "price_layout": "section_header",
    "price_alts": [
     {
      "label": "mug 500ml",
@@ -234,7 +233,8 @@
      "price": 1395
     }
    ],
-   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395"
+   "price_flag": "prices printed once for the section: pint 330ml 415, mug 500ml 515, pitcher 1500ml 1395",
+   "price_layout": "section_header"
   },
   {
    "dish": "Amber's Desires",
@@ -1539,13 +1539,13 @@
    "page_index": 6,
    "page_id": "3da5a97c0ec93750bf4a96134154c8db",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/3da5a97c0ec93750bf4a96134154c8db.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken",
      "price": 575
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Tandoori Paneer/Chicken Tikka Salad",
@@ -1560,13 +1560,13 @@
    "page_index": 6,
    "page_id": "3da5a97c0ec93750bf4a96134154c8db",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/3da5a97c0ec93750bf4a96134154c8db.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken tikka",
      "price": 625
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Chicken and Cheese Sambousek",
@@ -1686,13 +1686,13 @@
    "page_index": 7,
    "page_id": "2c102e8812fb0e6dea2df396974ce60a",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2c102e8812fb0e6dea2df396974ce60a.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken",
      "price": 695
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Japanese Chicken Karaage",
@@ -1722,13 +1722,13 @@
    "page_index": 7,
    "page_id": "2c102e8812fb0e6dea2df396974ce60a",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2c102e8812fb0e6dea2df396974ce60a.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken",
      "price": 625
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Thai Chicken Satay with Peanut Sauce",
@@ -1818,13 +1818,13 @@
    "page_index": 7,
    "page_id": "2c102e8812fb0e6dea2df396974ce60a",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/2c102e8812fb0e6dea2df396974ce60a.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken 65",
      "price": 695
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Dahi Kebab",
@@ -2004,13 +2004,13 @@
    "page_index": 8,
    "page_id": "ac3466448a69a45946a671a665dd3be7",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/ac3466448a69a45946a671a665dd3be7.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken",
      "price": 795
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Grilled Chicken Breast (Pepper Sauce/Feiry Peri-Peri/Elegant Red Wine)",
@@ -2625,7 +2625,6 @@
    "page_index": 11,
    "page_id": "34ec48b10be9a2eb2e0499f8ad251409",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/34ec48b10be9a2eb2e0499f8ad251409.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "chicken",
@@ -2635,7 +2634,8 @@
      "label": "fish",
      "price": 895
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Paneer Butter Masala with Naan/Lacha Paratha",
@@ -2770,13 +2770,13 @@
    "page_index": 11,
    "page_id": "34ec48b10be9a2eb2e0499f8ad251409",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/34ec48b10be9a2eb2e0499f8ad251409.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "fish",
      "price": 745
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Butter Chicken",
@@ -2971,13 +2971,13 @@
    "page_index": 11,
    "page_id": "34ec48b10be9a2eb2e0499f8ad251409",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/34ec48b10be9a2eb2e0499f8ad251409.jpeg",
-   "price_layout": "single",
    "price_alts": [
     {
      "label": "blueberry",
      "price": 295
     }
-   ]
+   ],
+   "price_layout": "single"
   },
   {
    "dish": "Cappuccino",
@@ -3223,7 +3223,7 @@
    "dish": "Mineral Water",
    "name": "Mineral Water",
    "printed_name": "Mineral Water",
-   "price": "MRP",
+   "price": null,
    "currency": "INR",
    "veg": "unknown",
    "veg_source": "guessed",
@@ -3232,6 +3232,7 @@
    "page_index": 14,
    "page_id": "a300e517854b53183801bd8a3e462215",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/a300e517854b53183801bd8a3e462215.png",
+   "price_flag": "prints_mrp",
    "price_layout": "single"
   },
   {
@@ -3608,1409 +3609,31 @@
    "page_id": "efed3fbd8cc52a30c2973e83da3279ff",
    "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/efed3fbd8cc52a30c2973e83da3279ff.png",
    "price_layout": "single"
+  },
+  {
+   "dish": "Jameson",
+   "name": "Jameson",
+   "printed_name": "Jameson",
+   "price": null,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "guessed",
+   "veg_basis": "name only: no word (the deck prints no veg or non-veg symbol on any page; its icon legend is chef hat = Chef's Recommendation, one chilli = Mild Spicy, three chillies = Spicy)",
+   "sec": "Beverages",
+   "page_index": 4,
+   "page_id": "789e5a46e1a9402c6c116755170f5e52",
+   "page_url": "https://b.zmtcdn.com/data/menus/471/22429471/789e5a46e1a9402c6c116755170f5e52.png",
+   "price_layout": "single",
+   "price_flag": "not_printed"
   }
  ],
  "stored_menu_reconciliation": {
-  "stored_rows": 199,
-  "matched": 0,
+  "stored_rows": 229,
+  "matched": 229,
   "corrected": 0,
-  "retired": 199,
-  "entries": [
-   {
-    "stored_item": "COCONUT MINT COOLER",
-    "stored_price": 2175,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "ASIAN LEMONADE",
-    "stored_price": 175,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "MANGO TANGO €",
-    "stored_price": 175,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Non-Alcoholic Gin",
-    "stored_price": 185,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Non-alcoholic Vodka &",
-    "stored_price": 185,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Unvined Red Wine Bottle/Glass 780/175",
-    "stored_price": 3600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Unvined White Wine Bottle/Glass ©780/",
-    "stored_price": 175,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Freshly Squeezed Seasonal Fruit Juice",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Freshly Squeezed Seasonal Vegetable Juice @",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Preserved Fruit Juice S65",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Homemade Lassi @",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Milkshakes",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Cold Coffee",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Fresh Lime Water @",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Fresh Lime Soda @",
-    "stored_price": 135,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Energy Drink ©",
-    "stored_price": 130,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Smoothies &",
-    "stored_price": 130,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aerated Beverage @",
-    "stored_price": 85,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Imported Still Water Service €",
-    "stored_price": 152,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "vf ZESTY MARTINI ©",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "IMMUNE BOOSTER S300 = 1",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sparkling Water Service (330 ml) €90",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sparkling Water Service (750 ml) €150",
-    "stored_price": 680,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Budweiser 0.0 (Non Alcoholic Beverage",
-    "stored_price": 130,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aqva Di Gin, Spiced 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aqva Di Gin, Floral 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Agqva Din Gin, Citrus 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Crafters, Aromatic Flower Gin 1",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Crafters, London Dry Gin 1",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Hendricks (Folra Adora/ Oasium/ Neptunia) 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sabatini, Italian Craft Gin 1",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Hendrick’s 1",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Roku, Japanese Craft Gin 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Wenneker Dry Gin 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Tanqueray No. Ten 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bombay Sapphire 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Cambridge Dry Gin 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Tanqueray 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sip Smith, London Dry Gin 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Macallan",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "The Balvenie",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Glenfiddich",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Glenfiddich",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Macallan",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Longmorn",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Glenfiddich",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "The Singleton Of Dufftown",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Balvenie Caribbean Cask",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Macallan",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Glenfiddich",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "The Singleton Of Dufftown",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Balvenie Doublewood",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aultmore",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "The Singleton Of Dufftown",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Glenfiddich",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Craigellachie",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Berry’s Caol Ila",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Berry’s Bunnahabhain",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bruichladdich 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Talisker Storm 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Talisker Single Malt",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Laphroaig",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Laphroaig Select 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Royal Brackla",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aberfeldy",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Balblair",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Royal Brackla",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Glenmorangie",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aberfeldy",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Scapa Skiren 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Scapa Glansa 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Rampur, Double Cask Indian Single Malt 1",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Indri, Trini, Indian Single Malt 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Royal Salute, Stone Of Destiny",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Ballantine's",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Johnnie Walker And Sons, King George 5",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Johnnie Walker Blue Label 4",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Royal Salute",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Ballantine’s",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Johnnie Walker Gold Label Reserve 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Smokey Monkey 1",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Monkey Shoulder Blended Malt 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Johnnie Walker Black Label 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "D'yavol Inception Whisky 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Johnnie Walker White Walker 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sazerac Rye Whiskey 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Maker’s Mark 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Gentleman Jack 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Hibiki Harmony",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Nikka Yoichi Single Malt 2",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Yamazaki",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Hibiki Harmony 2",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Nikka Miyagikyo Single Malt 2",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Moutai Prince",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Akashi Single Malt 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Suntory Toki 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Canadian Club 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Teeling Single Malt 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Teeling Batch 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bacardi, 8 YO 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Havana Club, 7 YO 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Appleton",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bacardi Black",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bacardi Carta Blanca",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Captain Morgan Gold",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Old Monk",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Beluga Gold Line 3",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Beluga Allure 2",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "D'yavol Vodka 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Beluga Silver 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Roberto Cavalli Premium 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Belvedere 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Kremlin Award Classic 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Absolut Elyx 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Ciroc 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Grey Goose 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Skull X Vodka 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Haku Vodka 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Toffee Vodka 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Smoke Aniseed 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Smoke Classic 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Stolichnaya 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Finlandia 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Absolut Flavours 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Ketel One 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Remy Martin XO 8",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bisquit XO 4",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Remy Martin V.S.O.P 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bisquit V.S.O.P 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Komos Anejo Cristalino 5",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Komos Reposado 5",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Patron El Alto 4",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "El Cristiano Extra Anejo 3",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Codigo",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "El Cristiano Reposado 2",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Patron Anejo 2",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Don Julio Blanco 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Don Julio Reposado 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Corralejo Reposado 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "EI Cristiano Silver 1",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Espolon Reposado 1",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Patron Reposado 1",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Patron Silver 1",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Loca Loka Blanco 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Loca Loka Reposado 1",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "EI Recuerdo Mezcal 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Cinzano Prosecco DOC, Italy ©",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Martini Prosecco, Italy",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Mythic Mountain, Chardonnay, Argentina",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "I Heart, Riesling, Germany ©",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Just Roberto, Pinot Grigio, Italy",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Charles Rousseau, Chardonnay, France ©",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Fratelli, Chenin Blanc, India €",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Camas, Sauvignon Blanc, France €",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Mythic Mountain, Malbec, Argentina ©",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Camas Pinot Noir, France",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Just Roberto, Chianti, Italy @",
-    "stored_price": 700,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Charles Rousseau, Merlot, France ©",
-    "stored_price": 600,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Camas, Cabernet Sauvignon, France ©",
-    "stored_price": 300,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Fratelli, Cabernet Franc Shiraz, India @",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Ballade De La Pointe AOC Pomerol, France",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Chateau Timberlay AOC Bordeaux Superieur, France 13",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Albert Bichot Bourgogne, Burgundy, France 25",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Jagermeister 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Cointreau 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bailey’s Irish Cream 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Antica Sambuca Classic 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Gallos Cuatro Pisco 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Amarula 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Flor De Cana Spresso 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Amalfi Limoncello 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Wenneker Flavored Liqueur 1",
-    "stored_price": 200,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aperol 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Campari 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Ricard 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Martini Rosso 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Martini Bianco 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Martini Fiero 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Cinzano Vermouth Rosso 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Martini Extra Dry 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Emotion Spumante, Piedmonte, Italy 14",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Casa Bottega Prosecco, Rosé, Italy 13",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Domaine Milcent AOC Chablis, France 24",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Mythic Mountain, Chardonnay, Argentina 9",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Aerated Beverage",
-    "stored_price": 380,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Imported Still Water And Service",
-    "stored_price": 680,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Domestic Still Water And Service",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sparkling Water And Service (330 ml)",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sparkling Water And Service (750 ml)",
-    "stored_price": 680,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Budweiser 0.0 (Non Alcoholic Beverage",
-    "stored_price": 500,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Mirabeau Dry Rosé 1",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Botanist 1",
-    "stored_price": 400,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Jodhpur 1",
-    "stored_price": 100,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bombay Sapphire",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Tanqueray",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Sip Smith, London Dry Gin",
-    "stored_price": 900,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Stranger And Sons",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Bulldog",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   },
-   {
-    "stored_item": "Hapusa, Indian Crafted Gin",
-    "stored_price": 800,
-    "matched_in_deck": false,
-    "action": "retired",
-    "reason": "Tamra's menu, not Brewtally's - 188 of the 199 stored names are identical to Tamra's row 279, and 197 of them are on Tamra's own deck pages; Brewtally's deck shares only the spirits any bar list carries"
-   }
-  ],
-  "note": "All 199 stored rows are Tamra's menu. Not one is on Brewtally's deck as a dish; the sixteen stored names that do appear on it are spirits any bar list carries (Macallan, Glenfiddich, Laphroaig, Bombay Sapphire, Old Monk, Bacardi Black, Aperol, Johnnie Walker Gold Label, cold coffee)."
+  "retired": 0,
+  "entries": [],
+  "note": "Reissue of the 229 rows already applied, with Jameson added as the 230th. The 199 Tamra rows this venue used to wear were retired in the previous patch and are not in this reconciliation."
  },
  "duplicate_check": {
   "note": "Coffee Cran is printed twice in this deck and both are kept: p13 as a cold coffee at 195 and p15 as a mocktail at 395. They are different drinks with different prices, so dropping one would delete a printed item. Mineral Water prints MRP in the price position and is kept as MRP, never as a number."
@@ -5023,11 +3646,13 @@
   "note": "Pages 2 to 5 are the bar: beer on tap, cocktails, whiskies, spirits, wine. Page 2 prints three portion columns once at the head of the section - Pint 330ml 415, Mug 500ml 515, Pitcher 1500ml 1395 - so its eight beers carry price_layout section_header with the mug and pitcher in price_alts."
  },
  "notes": [
+  "Jameson on p4 prints 000 in the price position. It ships as a row with price null and price_flag not_printed, so the whisky stays on the menu and the page's missing price is stated. A row with no price and no flag would be refused, which is the point of the flag.",
   "Layout per row is where the price came from: section_header on the 8 beers whose three prices stand above the group on p2, single on every other row. Pages 3, 4, 5, 13, 14 and 15 print two sections side by side, each read down on its own; no column was read across a gutter.",
   "17 rows carry named alt prices: 8 beers with mug and pitcher, and 9 food rows that print a veg price and a chicken or fish price on the same line - Pita Pockets with Falafel/Chicken 645/695, Crispy Gochujang Paneer/Chicken 575/625, Mushroom 65/Chicken 65 595/695, Mexican Paneer/Chicken Burrito Bowl 695/795, Paneer/Chicken/Fish Chettinad 695/795/895, Chicken/Fish Chettinad 695/745, Loaded Nachos Veg/Chicken 495/575, Tandoori Paneer/Chicken Tikka Salad 595/625, Cheesecake Plain 275 Blueberry 295. The first printed price is the row price and each later one carries the variant the page named.",
   "8 rows carry price_flag because the price stands once above the group: the eight beers off the p2 header.",
-  "Jameson on p4 prints 000 in the price position. It is not a price, so it is not shipped as one and not shipped at zero; it is named here and left out of the 229.",
   "The pizza and pasta pages print an add-on line with prices (extra cheese 125, vegies 125, chicken 145, burrata 245). They are modifiers on a pizza, not dishes, so they are not rows.",
-  "Veg is guessed from the name on all 229 rows: 25 veg, 46 non-veg, 158 unknown. The 46 non-veg are all named chicken, mutton, lamb, fish, prawn, calamari, bacon or ham; the unknown are drinks, breads, spirits and dish names with no meat or veg word in them."
+  "Veg is guessed from the name on all 229 rows: 25 veg, 46 non-veg, 158 unknown. The 46 non-veg are all named chicken, mutton, lamb, fish, prawn, calamari, bacon or ham; the unknown are drinks, breads, spirits and dish names with no meat or veg word in them.",
+  "Mineral Water prints MRP in the price position and ships as price null with price_flag prints_mrp, not with the word MRP in a numeric field.",
+  "The deck prints a three-icon legend on its food pages and the legend is in words: chef hat = Chef's Recommendation, one chilli = Mild Spicy, three chillies = Spicy. Three decks tonight had icon legends that were not diet marks; the lesson is to look for the legend first, because the page usually says in words what its icons mean."
  ]
 }
