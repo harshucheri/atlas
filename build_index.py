@@ -145,18 +145,52 @@ def framed_row(r):
 def bump_page_stamp():
     """The build stamp in the page names the state of the site. A data-only
     change used to leave it where it was, so nobody reading the page could tell
-    which data it was serving. Every build bumps it now."""
-    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'index.html')
+    which data it was serving. Every build bumps it now.
+
+    A change to app.js also has to reach the reader. The page loads a versioned
+    copy - app.v<stamp>.js - so editing app.js alone changes nothing on the
+    site: the stamp moved while the browser kept running the old script. When
+    app.js differs from the copy the page names, this writes the new copy and
+    points index.html and the service worker at it."""
+    root = os.path.dirname(os.path.abspath(__file__))
+    ip = os.path.join(root, 'index.html')
     try:
-        s = open(p, encoding='utf-8').read()
+        s = open(ip, encoding='utf-8').read()
     except OSError:
         return
     m = re.search(r'id="build">v(\d+)<', s)
     if not m:
         return
-    nxt = 'v%d' % (int(m.group(1)) + 1)
-    open(p, 'w', encoding='utf-8').write(s[:m.start()] + 'id="build">' + nxt + '<' + s[m.end():])
-    print('stamp', nxt)
+    cur = int(m.group(1))
+    nxt = cur + 1
+    src = re.search(r'<script src="\./app\.v(\d+)\.js">', s)
+    shipped = ''
+    try:
+        appjs = open(os.path.join(root, 'app.js'), encoding='utf-8').read()
+    except OSError:
+        appjs = None
+    if src and appjs is not None:
+        old = os.path.join(root, 'app.v%s.js' % src.group(1))
+        try:
+            same = open(old, encoding='utf-8').read() == appjs
+        except OSError:
+            same = False
+        if not same:
+            with open(os.path.join(root, 'app.v%d.js' % nxt), 'w', encoding='utf-8') as fh:
+                fh.write(appjs)
+            s = s.replace('./app.v%s.js' % src.group(1), './app.v%d.js' % nxt)
+            shipped = 'app.v%d.js' % nxt
+            sp = os.path.join(root, 'sw.js')
+            try:
+                w = open(sp, encoding='utf-8').read()
+                w = w.replace("const VERSION = 'gp-v%s';" % src.group(1), "const VERSION = 'gp-v%d';" % nxt)
+                w = w.replace("'./app.v%s.js'" % src.group(1), "'./app.v%d.js'" % nxt)
+                open(sp, 'w', encoding='utf-8').write(w)
+            except OSError:
+                pass
+    s = s[:m.start()] + 'id="build">v%d<' % nxt + s[m.end():]
+    open(ip, 'w', encoding='utf-8').write(s)
+    print('stamp v%d%s' % (nxt, (' with ' + shipped) if shipped else ''))
 
 
 def main():
