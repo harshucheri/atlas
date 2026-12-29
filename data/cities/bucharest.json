@@ -6161,13 +6161,19 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=The+Lobby&query_place_id=ChIJh0UJGkX_sUAR6ORcaXQQJic",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Restaurant in București.",
   "state": "Bucharest",
   "photo_file": "photos/bucharest/the-lobby.webp",
   "photo_source": "Google Maps place gallery",
   "area_clean": "București",
   "hours_week": {
+   "mon": [
+    [
+     "14:00",
+     "23:00"
+    ]
+   ],
    "tue": [
     [
      "12:00",
@@ -6175,6 +6181,12 @@
     ]
    ],
    "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
     [
      "12:00",
      "23:00"
@@ -6195,12 +6207,6 @@
    "sun": [
     [
      "12:00",
-     "23:00"
-    ]
-   ],
-   "mon": [
-    [
-     "14:00",
      "23:00"
     ]
    ]
@@ -6244,7 +6250,8 @@
     ]
    ]
   },
-  "why": "Thursday closure dropped: Google's week was the only evidence for it, and every venue-site read that has settled one of these found the day open. The day is not asserted either way."
+  "hours_source": "official",
+  "hours_note": "thelobbybucharest.ro: Monday 14:00-23:00; Tuesday-Thursday, Sunday 12:00-23:00; Friday-Saturday 12:00-01:00 (Thursday written from the venue own site; other days untouched)"
  },
  {
   "name": "Saint Roastery Victoriei",
