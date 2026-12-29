@@ -1,0 +1,1252 @@
+{
+ "generated": "2026-12-29",
+ "what": "The 155 unfetched menu files read against their own deck pages: the business name printed on the first pages and whether it matches the row. matched = the row name is printed; unnamed = the pages print dishes and no business name; other = a different business is printed; unread = no menu image or no text.",
+ "counts": {
+  "unnamed": 69,
+  "matched": 43,
+  "unread": 42,
+  "other": 1
+ },
+ "rows": [
+  {
+   "city": "bengaluru",
+   "row": 320,
+   "name": "Udupi Paakasiri",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: datinet / DOSA SPECIAL | eu mpaccsme / HOT BEVERAGES hee en, | Saat tse / Lemon Tea ae 15.00 283 chactt/ Set Dosa + 50.0",
+   "printed": "datinet / DOSA SPECIAL | eu mpaccsme / HOT BEVERAGES hee en, | Saat tse / Lemon Tea ae 15.00 283 chactt/ Set Dosa + 50.00"
+  },
+  {
+   "city": "bengaluru",
+   "row": 327,
+   "name": "Thatte Idli Junction",
+   "verdict": "matched",
+   "why": "row name tokens matched: thatte, idli",
+   "printed": "38 £0 YO03B 30H) / SOUTH INDIAN TIFFINS | 4 38, @&,,/ Thatte Idli 25/ | 2 8%, 36, @®,/ Benne Thatte Idli 30/"
+  },
+  {
+   "city": "bengaluru",
+   "row": 329,
+   "name": "YouMee",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: (*] Chili Garlic Crispy Vegetables 455 | Wok-tossed crispy vegetables flavoured with chili & garlic | (®] Cheese Spring ",
+   "printed": "(*] Chili Garlic Crispy Vegetables 455 | Wok-tossed crispy vegetables flavoured with chili & garlic | (®] Cheese Spring Roll 525"
+  },
+  {
+   "city": "bengaluru",
+   "row": 333,
+   "name": "Unalii Brew Park",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: English Breakfast Tea, Rhubarb Cordial is a dish line",
+   "printed": "The Golden Crew 429 | Smokey Whiskey, Cranberry, | Mint, Citrus, Hazelnut Bubbles"
+  },
+  {
+   "city": "bengaluru",
+   "row": 337,
+   "name": "Tales Of Flamingo (TOF)",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ORANGE KAFIR MOJITO | VIRGIN SANGRIA | FRUIT CENTURY",
+   "printed": "ORANGE KAFIR MOJITO | VIRGIN SANGRIA | FRUIT CENTURY"
+  },
+  {
+   "city": "bengaluru",
+   "row": 340,
+   "name": "Brahmin's Coffee Bar",
+   "verdict": "matched",
+   "why": "row name tokens matched: brahmin, coffee",
+   "printed": ", _BRAHMIN’S | dae) oo oes Rate Lis ) | fo Agee =a"
+  },
+  {
+   "city": "bengaluru",
+   "row": 344,
+   "name": "Vidyarthi Bhavan - Since 1943",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ",
+   "printed": ""
+  },
+  {
+   "city": "bengaluru",
+   "row": 351,
+   "name": "The Maggi Company",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Veg Section | Veg Maggi | 1 semecorguiions tametenen, semicon, 430",
+   "printed": "Veg Section | Veg Maggi | 1 semecorguiions tametenen, semicon, 430"
+  },
+  {
+   "city": "bengaluru",
+   "row": 356,
+   "name": "Udupi Food Park",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: Family Pack is a section label",
+   "printed": "13 Manchow Fried Rice(Noodles + Fr 179 | 14 Veg Special Fried Rice 189 | Raitha"
+  },
+  {
+   "city": "bengaluru",
+   "row": 358,
+   "name": "Homiga",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: MONDAY TO FRIDAY | a. PS - ‘ : | Df ) Te",
+   "printed": "MONDAY TO FRIDAY | a. PS - ‘ : | Df ) Te"
+  },
+  {
+   "city": "bengaluru",
+   "row": 362,
+   "name": "We: Neighborhood",
+   "verdict": "matched",
+   "why": "row name tokens matched: neighborhood",
+   "printed": "‘Tomato Coriander SOUP cee 100 PANE ON TOS err IO | eerste pureetrmidhuaised served anan in-housebaked toast | Sedona Mushroor SOU pene GCE MA Rr"
+  },
+  {
+   "city": "bengaluru",
+   "row": 372,
+   "name": "Toscano",
+   "verdict": "matched",
+   "why": "row name tokens matched: toscano",
+   "printed": "L mM | a a f is owe | s a Sar"
+  },
+  {
+   "city": "bengaluru",
+   "row": 374,
+   "name": "The Yard",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: 7 L oD (( | TENNESSEE, BOURBON, ya SX | IRISH & JAPANESE :",
+   "printed": "7 L oD (( | TENNESSEE, BOURBON, ya SX | IRISH & JAPANESE :"
+  },
+  {
+   "city": "bengaluru",
+   "row": 395,
+   "name": "Tuki’s The Desi Spice Swad",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: > Chicken Momo’s (7cs} : Rs 100/ | > Veg Momo’s ins) Rs 80/ | > Chicken Noodles — : Rs 110/",
+   "printed": "> Chicken Momo’s (7cs} : Rs 100/ | > Veg Momo’s ins) Rs 80/ | > Chicken Noodles — : Rs 110/"
+  },
+  {
+   "city": "bengaluru",
+   "row": 397,
+   "name": "The Big Barbeque",
+   "verdict": "matched",
+   "why": "row name tokens matched: big, barbeque",
+   "printed": "Minleualo) elie a | Sas | iia Rett"
+  },
+  {
+   "city": "bengaluru",
+   "row": 399,
+   "name": "The Belgian Waffle Co.",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ORIGINAL Siege DOUBLE ee | cinccits @— CHOCOLATE | ics vortex varie",
+   "printed": "ORIGINAL Siege DOUBLE ee | cinccits @— CHOCOLATE | ics vortex varie"
+  },
+  {
+   "city": "bengaluru",
+   "row": 402,
+   "name": "Time Traveller - Sai Vishram",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: comeo, | NORTH INDIAN 300 | SOUTH INDIAN «300",
+   "printed": "comeo, | NORTH INDIAN 300 | SOUTH INDIAN «300"
+  },
+  {
+   "city": "bengaluru",
+   "row": 405,
+   "name": "Wow Marathi",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 408,
+   "name": "The Roxbury Bar & Kitchen",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Bourbon/ Irish/ Tennessey | JIM BEAM 315 | JAMESON 345",
+   "printed": "Bourbon/ Irish/ Tennessey | JIM BEAM 315 | JAMESON 345"
+  },
+  {
+   "city": "bengaluru",
+   "row": 414,
+   "name": "The Hebbal Cafe - Courtyard By Marriott",
+   "verdict": "matched",
+   "why": "row name tokens matched: hebbal, courtyard",
+   "printed": "COURTYARD HE | Le a | Bengaluru Hebbal Oa"
+  },
+  {
+   "city": "bengaluru",
+   "row": 420,
+   "name": "Udupi Vaibhav",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: BEVERAGES / cetuer (CHATS / coer, | Moles Coltedhan einem 1500 PO Reed ba sexe ee, 2 =e | temon Tea /2e7 Ue = 1500 WE) p",
+   "printed": "BEVERAGES / cetuer (CHATS / coer, | Moles Coltedhan einem 1500 PO Reed ba sexe ee, 2 =e | temon Tea /2e7 Ue = 1500 WE) pros runins <2 = 5500"
+  },
+  {
+   "city": "bengaluru",
+   "row": 423,
+   "name": "Udupi Garden",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: Coffee Re - 85,00 is a dish and its price",
+   "printed": "Milk: me = 35,00 | Coffee Re - 85,00 | licen sm eae oe meee"
+  },
+  {
+   "city": "bengaluru",
+   "row": 429,
+   "name": "The Dreaming Tree",
+   "verdict": "matched",
+   "why": "row name tokens matched: dreaming, tree",
+   "printed": "The Dreaming Tree | Pure ingredients. Pure intentions. Pure Jain | Thoughtfully crafted Jain delicacies"
+  },
+  {
+   "city": "bengaluru",
+   "row": 466,
+   "name": "The Reservoire",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: Don Angel Blanco Mansion House is a spirits brand, not the venue",
+   "printed": "TEQUILA & MEZCAL BRANDY/COGNAC/PISCO | Don Angel Blanco Mansion House | Patron Silver Morpheus (Xo)"
+  },
+  {
+   "city": "bengaluru",
+   "row": 468,
+   "name": "YUKI",
+   "verdict": "matched",
+   "why": "row name tokens matched: yuki",
+   "printed": "Lemon Coriander Soup Spicy Miso Soup | eveg eveg 265 | @Chicken 295 @Chicker 295"
+  },
+  {
+   "city": "bengaluru",
+   "row": 484,
+   "name": "Vanamo",
+   "verdict": "matched",
+   "why": "row name tokens matched: vanamo",
+   "printed": "Page) Mixed Berry Smoothie | BR Arcee ores bere oor | GA ORA Srocatren, racine"
+  },
+  {
+   "city": "bengaluru",
+   "row": 491,
+   "name": "Tipsy Bull - The Bar Exchange",
+   "verdict": "matched",
+   "why": "row name tokens matched: tipsy, bull",
+   "printed": "lf N | Ia, 7 yy) | SOUP INDIAN & GRILL NON-VEG STARTERS"
+  },
+  {
+   "city": "bengaluru",
+   "row": 499,
+   "name": "Underdoggs Whitefield",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: F fs) UNDERDOGG’S PICKLEBACK 515 Need OAK AND ALE hoa | i ee) | oS JAGER ENERGY 645 li PAAN ROYALE 575",
+   "printed": "F fs) UNDERDOGG’S PICKLEBACK 515 Need OAK AND ALE hoa | i ee) | oS JAGER ENERGY 645 li PAAN ROYALE 575"
+  },
+  {
+   "city": "bengaluru",
+   "row": 504,
+   "name": "The Groot",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: NON VEGETERIAN | \\ PERI PERI PRAWNS 549 a | 1 GRILLED PRAWNS WITH RAW MANGO SALSA 549 j",
+   "printed": "NON VEGETERIAN | \\ PERI PERI PRAWNS 549 a | 1 GRILLED PRAWNS WITH RAW MANGO SALSA 549 j"
+  },
+  {
+   "city": "bengaluru",
+   "row": 507,
+   "name": "Wave",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Rec) 0: ee | = era ScT 1 ee | Oe WR ela Nc ee",
+   "printed": "Rec) 0: ee | = era ScT 1 ee | Oe WR ela Nc ee"
+  },
+  {
+   "city": "bengaluru",
+   "row": 509,
+   "name": "Taaza Thindi",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: HALFCOFFEE is a dish line",
+   "printed": "erm 10) HALFCOFFEE | Begese 10) HALF TEA | 20 HALF BAD AN MILK"
+  },
+  {
+   "city": "bengaluru",
+   "row": 515,
+   "name": "The Caffeine Baar",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: All Day Breakfast | Classic French Toast 280 | ‘Okonomivaki Pancake €180",
+   "printed": "All Day Breakfast | Classic French Toast 280 | ‘Okonomivaki Pancake €180"
+  },
+  {
+   "city": "bengaluru",
+   "row": 427,
+   "name": "Here & Now",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ALL DAY BREAKFASTS | peta ate rene re | ine <<“ 3 ‘",
+   "printed": "ALL DAY BREAKFASTS | peta ate rene re | ine <<“ 3 ‘"
+  },
+  {
+   "city": "bengaluru",
+   "row": 443,
+   "name": "The Biere Club",
+   "verdict": "matched",
+   "why": "row name tokens matched: biere, club",
+   "printed": "thst Se ee | ay ea | pats OF ae doo :"
+  },
+  {
+   "city": "bengaluru",
+   "row": 447,
+   "name": "Toit",
+   "verdict": "matched",
+   "why": "row name tokens matched: toit",
+   "printed": "EG DAL | RY) OO | ———— BREAKFAST MAINS -——"
+  },
+  {
+   "city": "bengaluru",
+   "row": 453,
+   "name": "Conçu",
+   "verdict": "unread",
+   "why": "page returned 400",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 459,
+   "name": "The Fatty Bao",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: IMPTY DUMPLINGS | ne ee | Veggie peach Ie QMS 1271 KCAL) 470",
+   "printed": "IMPTY DUMPLINGS | ne ee | Veggie peach Ie QMS 1271 KCAL) 470"
+  },
+  {
+   "city": "bengaluru",
+   "row": 461,
+   "name": "The Permit Room",
+   "verdict": "matched",
+   "why": "row name tokens matched: permit, room",
+   "printed": "THE PERMIT ROOM | Teneatune | SUNDAY BRUNCH"
+  },
+  {
+   "city": "bengaluru",
+   "row": 518,
+   "name": "Shokudo",
+   "verdict": "matched",
+   "why": "row name tokens matched: shokudo",
+   "printed": "ns Ain ws a | St a | pal : AN"
+  },
+  {
+   "city": "bengaluru",
+   "row": 521,
+   "name": "Thyme & Whisk",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 532,
+   "name": "Neemsi",
+   "verdict": "matched",
+   "why": "row name tokens matched: neemsi",
+   "printed": "Me Dex’ a Ox | k bret N * \\ | es N"
+  },
+  {
+   "city": "bengaluru",
+   "row": 534,
+   "name": "Indian Biere House",
+   "verdict": "matched",
+   "why": "row name tokens matched: indian, biere, house",
+   "printed": "SPICESFRUIT yINE COCKT ei | esas sae eee NIGHTCAP MARTINI | cand Asian cultures ad cuisines omer eae TROPICAL BUBBLES"
+  },
+  {
+   "city": "bengaluru",
+   "row": 539,
+   "name": "The Palms Brew & Kitchen",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: South Indian Indian Italian Pasta | « American le Mac & Cheese | Appetisers Appetisers rmtuabacestearia weoecan",
+   "printed": "South Indian Indian Italian Pasta | « American le Mac & Cheese | Appetisers Appetisers rmtuabacestearia weoecan"
+  },
+  {
+   "city": "bengaluru",
+   "row": 547,
+   "name": "Uru",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: SUNDAES | / / if Classic Cocktails | Cosmopolitan %549",
+   "printed": "SUNDAES | / / if Classic Cocktails | Cosmopolitan %549"
+  },
+  {
+   "city": "bengaluru",
+   "row": 550,
+   "name": "The Scene - Craft Kitchen & Bar",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: SCENE | eee | FOOD MENU",
+   "printed": "SCENE | eee | FOOD MENU"
+  },
+  {
+   "city": "bengaluru",
+   "row": 554,
+   "name": "The Rasoiya Street",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: A OZOULY, | a 0 Gay | AY ! va",
+   "printed": "A OZOULY, | a 0 Gay | AY ! va"
+  },
+  {
+   "city": "bengaluru",
+   "row": 556,
+   "name": "Zhang's  - Chinese Restaurant",
+   "verdict": "matched",
+   "why": "row name tokens matched: zhang, chinese",
+   "printed": "AO a SS | lWASGA pZAxig | ) Wane ; i cA l"
+  },
+  {
+   "city": "bengaluru",
+   "row": 559,
+   "name": "Three Dots & A Dash",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: BIRYANIS AND RICE is a section heading",
+   "printed": "BIRYANIS AND RICE | <> cag birgai -----------------------~ 94 | ) chicken biryani ---------------------- 385 j"
+  },
+  {
+   "city": "bengaluru",
+   "row": 562,
+   "name": "TIMBAR",
+   "verdict": "matched",
+   "why": "row name tokens matched: timbar",
+   "printed": "2 COCKTAILS | ay mo | TIMBAR bene eta eee"
+  },
+  {
+   "city": "bengaluru",
+   "row": 565,
+   "name": "The Black Pearl",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: x. a as a ae aN | er zp STSs9 ey iN vectietina paras | Ie PANI PURI",
+   "printed": "x. a as a ae aN | er zp STSs9 ey iN vectietina paras | Ie PANI PURI"
+  },
+  {
+   "city": "bengaluru",
+   "row": 570,
+   "name": "White Garden",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: CPANEL BLS) | FOOD MENU",
+   "printed": "CPANEL BLS) | FOOD MENU"
+  },
+  {
+   "city": "bengaluru",
+   "row": 578,
+   "name": "Topic Craft Bar & Kitchen",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Vegetarian | Black Bean Nuts Paneer | Wok Tossed Black Bean Nuts Tossed Paneer",
+   "printed": "Vegetarian | Black Bean Nuts Paneer | Wok Tossed Black Bean Nuts Tossed Paneer"
+  },
+  {
+   "city": "bengaluru",
+   "row": 582,
+   "name": "Udupi Cafe",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: BEVERAGES MEALS | TealCottee 15/- Mini Meals 75|~ | Badam Milk 15)- Plate Meals N0/",
+   "printed": "BEVERAGES MEALS | TealCottee 15/- Mini Meals 75|~ | Badam Milk 15)- Plate Meals N0/"
+  },
+  {
+   "city": "bengaluru",
+   "row": 586,
+   "name": "The Craftery By Subko",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: EXPERIMENTAL COFFEE BASED BR is a tagline on a dish page",
+   "printed": "lig | (ata) | WearZ"
+  },
+  {
+   "city": "bengaluru",
+   "row": 588,
+   "name": "Roastea - Curated Coffee and Tea Artisans",
+   "verdict": "matched",
+   "why": "row name tokens matched: coffee, tea",
+   "printed": "THE | Cy Qoen-aced Shroom | whe ett"
+  },
+  {
+   "city": "bengaluru",
+   "row": 593,
+   "name": "Moplah's",
+   "verdict": "matched",
+   "why": "row name tokens matched: moplah",
+   "printed": "« Malabar Grilled Tiger Prawns 2 * Vazhapoo Cutlet | 4) Payyoli Chicken Fry ® Kappa ChakkaVada & | deep fried"
+  },
+  {
+   "city": "bengaluru",
+   "row": 596,
+   "name": "Tuk Tuk Thai - Pure Veg Asian Fine Dine",
+   "verdict": "matched",
+   "why": "row name tokens matched: tuk, tuk, thai, veg, asian, dine",
+   "printed": "oa a et eS Cae, Bs ae I a za | Ss \\ \\ Ue ae aimee ORE ERB aes Ze eth SS | : eu De Poe NR pa ae"
+  },
+  {
+   "city": "bengaluru",
+   "row": 599,
+   "name": "The Brussels Waffle",
+   "verdict": "matched",
+   "why": "row name tokens matched: brussels, waffle",
+   "printed": ">>> THE BRUSSELS WAFFLE —> | Classic | Specialty P Fruity | Honey Gutter A, Peesarcccen men 9 |, White chocolate Bey ws"
+  },
+  {
+   "city": "bengaluru",
+   "row": 605,
+   "name": "Skygarden Bar & Kitchen",
+   "verdict": "matched",
+   "why": "row name tokens matched: skygarden",
+   "printed": "SKYGARDEN | Kk BRANDY pS > SINGLE MALT WHISKEY > | HENNESSY V.S PAUL JOHN NIRVANA"
+  },
+  {
+   "city": "bengaluru",
+   "row": 611,
+   "name": "Wok Paper Scissors",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Soe | A eee Pek aes We cL ee | sly Re re ,",
+   "printed": "Soe | A eee Pek aes We cL ee | sly Re re ,"
+  },
+  {
+   "city": "bengaluru",
+   "row": 614,
+   "name": "The Bier Library",
+   "verdict": "matched",
+   "why": "row name tokens matched: bier, library",
+   "printed": "3) | American Sour Sf | Moana | temon Juice | simple Syrup T | Peanut outer | curry vaat | Q | Golden jaggery Sour Jack Sparrow"
+  },
+  {
+   "city": "bengaluru",
+   "row": 617,
+   "name": "Vegan Heat",
+   "verdict": "matched",
+   "why": "row name tokens matched: vegan, heat",
+   "printed": "2 VEGAN s, | § HEAT @ | 100% plant-based - no dairy, ne egg, no honey"
+  },
+  {
+   "city": "bengaluru",
+   "row": 625,
+   "name": "Gramin",
+   "verdict": "matched",
+   "why": "row name tokens matched: gramin",
+   "printed": "i Welcome to Gramin, we look forward to give \\ | AS you a relishing experience. }? | in Customization as below are available on request. fi"
+  },
+  {
+   "city": "bengaluru",
+   "row": 572,
+   "name": "The Local",
+   "verdict": "matched",
+   "why": "row name tokens matched: local",
+   "printed": "KINGFISHER MUG aki wyLiW | KINGFISHER PINT eat BQy eh tien | KINGFISHER PITCHER 2675 RSS es"
+  },
+  {
+   "city": "bengaluru",
+   "row": 631,
+   "name": "Udupi Gokula Cafe",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: Tea / Coffee 15.00 is a dish and its price",
+   "printed": "i AS | Tea / Coffee 15.00 e/mad | Badami Milk 15.00 czar) Hae"
+  },
+  {
+   "city": "bengaluru",
+   "row": 633,
+   "name": "The Creek - The Den Bengaluru",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: SS ee ee | WAT | SAYS",
+   "printed": "SS ee ee | WAT | SAYS"
+  },
+  {
+   "city": "bengaluru",
+   "row": 637,
+   "name": "KA 01- Ibis Hotel",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: page 1/12 | KA-01 Menus | KA-01 Food ®items | created 02/02/26",
+   "printed": "page 1/12 | KA-01 Menus | KA-01 Food ®items | created 02/02/26"
+  },
+  {
+   "city": "bengaluru",
+   "row": 643,
+   "name": "Kazé",
+   "verdict": "unread",
+   "why": "page returned 400",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 651,
+   "name": "Proxy",
+   "verdict": "matched",
+   "why": "row name tokens matched: proxy",
+   "printed": "cH PROXY American Whiskey Tele Wael lle | ROOFTOP BAR & KITCHEN FL pe | Straight Bourbon Morpheus XO Brandy"
+  },
+  {
+   "city": "bengaluru",
+   "row": 658,
+   "name": "The Asian Curry House",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: KOREAN STYLE NOODLES 330 | EE an | BIBIMBAP 330",
+   "printed": "KOREAN STYLE NOODLES 330 | EE an | BIBIMBAP 330"
+  },
+  {
+   "city": "bengaluru",
+   "row": 662,
+   "name": "The Persian Terrace - Sheraton Grand Bangalore Hotel at Brigade Gateway",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ros | Cee cer | Cee er",
+   "printed": "ros | Cee cer | Cee er"
+  },
+  {
+   "city": "bengaluru",
+   "row": 669,
+   "name": "Zaffran - North West Frontier Kitchen & Bar By TBC",
+   "verdict": "matched",
+   "why": "row name tokens matched: zaffran, north, west, frontier",
+   "printed": "I revered place in this region. 1 | ' Province. ; | ee iene nee ee ee Ee Eg ee, ee ee a ee oe ere ee ee ee ee"
+  },
+  {
+   "city": "bengaluru",
+   "row": 676,
+   "name": "Tropika Brewing Co",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: SALADS | Cat fruits | VEG",
+   "printed": "SALADS | Cat fruits | VEG"
+  },
+  {
+   "city": "bengaluru",
+   "row": 680,
+   "name": "Vivaha Bhojanambu",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: YS pe | \\ GQ RT | Lf) oa \\ >;! ry BS",
+   "printed": "YS pe | \\ GQ RT | Lf) oa \\ >;! ry BS"
+  },
+  {
+   "city": "bengaluru",
+   "row": 683,
+   "name": "Yauatcha",
+   "verdict": "matched",
+   "why": "row name tokens matched: yauatcha",
+   "printed": "Cocktail | Citrus & Aperitive Fruity & Fresh | Inlense, complex Refreshing, light"
+  },
+  {
+   "city": "bengaluru",
+   "row": 690,
+   "name": "The 13th Floor",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Slgnatuare | f) Aam Panna Party | Absolut Vodka, Raw Mango,",
+   "printed": "Slgnatuare | f) Aam Panna Party | Absolut Vodka, Raw Mango,"
+  },
+  {
+   "city": "bengaluru",
+   "row": 700,
+   "name": "Yoichi by Shiro",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: FROM THE | wBAWyY as? a | SILK MOON,",
+   "printed": "FROM THE | wBAWyY as? a | SILK MOON,"
+  },
+  {
+   "city": "bengaluru",
+   "row": 704,
+   "name": "Yangchow",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: STARTERS | SOUPS veg, cht VEG STARTER | clear sap 2400 Mushroens iw salt § Pepper 120",
+   "printed": "STARTERS | SOUPS veg, cht VEG STARTER | clear sap 2400 Mushroens iw salt § Pepper 120"
+  },
+  {
+   "city": "bengaluru",
+   "row": 710,
+   "name": "The Brew Factory Brewery Pub & Kitchen",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: AY cR | Spicy Noodles & Garlic Veg | Smoky Basil Tomato",
+   "printed": "AY cR | Spicy Noodles & Garlic Veg | Smoky Basil Tomato"
+  },
+  {
+   "city": "bengaluru",
+   "row": 715,
+   "name": "Lush - Renaissance Hotel",
+   "verdict": "other",
+   "why": "row name not printed; a business name is: BENGALURU RACE COURSE HOTEL",
+   "printed": ": MARRIOTT | RENAISSANCE\" “aolels BONV2Y | BENGALURU RACE COURSE HOTEL"
+  },
+  {
+   "city": "bengaluru",
+   "row": 719,
+   "name": "Uru coffee",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: coffee Rs. 20 is a dish and its price",
+   "printed": "} Sample Menu |[ ¢ | coffee Rs. 20 | tea Rs. 20"
+  },
+  {
+   "city": "bengaluru",
+   "row": 723,
+   "name": "The Pasta Project",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Signature Pasta (smati/targe) | ——<foo— | Arrabbiata - Tangy Red Sauce * 250 / 400",
+   "printed": "Signature Pasta (smati/targe) | ——<foo— | Arrabbiata - Tangy Red Sauce * 250 / 400"
+  },
+  {
+   "city": "bengaluru",
+   "row": 729,
+   "name": "The Spice Town",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: air wie | MOCKTAIL MOCKTAIL | —Menw Menw —",
+   "printed": "air wie | MOCKTAIL MOCKTAIL | —Menw Menw —"
+  },
+  {
+   "city": "bengaluru",
+   "row": 734,
+   "name": "Virinchi Cafe",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 738,
+   "name": "Cubbon Pavilion - ITC Gardenia",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 740,
+   "name": "Toast & Tonic",
+   "verdict": "matched",
+   "why": "row name tokens matched: toast, tonic",
+   "printed": "GIN TOS | Gin and tonic; served with house-made fresh | fruit and herb shrubs"
+  },
+  {
+   "city": "bengaluru",
+   "row": 750,
+   "name": "Underdoggs Hebbal",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Welcome to Underdoggs, where every visit is more than | just an outing—it's a place to connect, celebrate, and | be part",
+   "printed": "Welcome to Underdoggs, where every visit is more than | just an outing—it's a place to connect, celebrate, and | be part of a vibrant community"
+  },
+  {
+   "city": "bengaluru",
+   "row": 753,
+   "name": "The Peak",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: = alin | yee deena 245 | CNA oa",
+   "printed": "= alin | yee deena 245 | CNA oa"
+  },
+  {
+   "city": "bengaluru",
+   "row": 756,
+   "name": "Toro Brew House & Kitchen",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: BAR MENU XNOZO is a section heading",
+   "printed": "BAR MENU XNOZO | Eras) 5 a} Perea} ban} | etree x, errr ry"
+  },
+  {
+   "city": "bengaluru",
+   "row": 759,
+   "name": "The Fisherman's Wharf",
+   "verdict": "matched",
+   "why": "row name tokens matched: fisherman, wharf",
+   "printed": "LONG ISLAND RASPBERRY ICED TEA 699 | to your party nights! | MIND GAME 599"
+  },
+  {
+   "city": "bengaluru",
+   "row": 768,
+   "name": "Zoey's",
+   "verdict": "matched",
+   "why": "row name tokens matched: zoey",
+   "printed": "Served till (2 pm © | All Angrezi Breakfast U 360 | fe] Rooster Booster 390"
+  },
+  {
+   "city": "bengaluru",
+   "row": 775,
+   "name": "Sea Rock",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 778,
+   "name": "The Bangalore Cafe",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: LAAL ISHQ & | Arich comforting roasted tomato and basil soup, | served with garlic bread",
+   "printed": "LAAL ISHQ & | Arich comforting roasted tomato and basil soup, | served with garlic bread"
+  },
+  {
+   "city": "bengaluru",
+   "row": 782,
+   "name": "Truffles",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: cocmnmene e tie Hate Course Lome | Sp Croan TERS Serio emtnnceneensitineen MO Rihana | = a DR Sm Te ™",
+   "printed": "cocmnmene e tie Hate Course Lome | Sp Croan TERS Serio emtnnceneensitineen MO Rihana | = a DR Sm Te ™"
+  },
+  {
+   "city": "bengaluru",
+   "row": 787,
+   "name": "Watson's",
+   "verdict": "matched",
+   "why": "row name tokens matched: watson",
+   "printed": "BEER ON TAP | KINGFISHER MUG 205 | KINGFISHER ULTRA MUG 215"
+  },
+  {
+   "city": "bengaluru",
+   "row": 791,
+   "name": "Tiamo - Conrad Bengaluru",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: APERITIF | CAMPARI 800 | APEROL 800",
+   "printed": "APERITIF | CAMPARI 800 | APEROL 800"
+  },
+  {
+   "city": "bengaluru",
+   "row": 795,
+   "name": "Legends Microbrewery",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 799,
+   "name": "B Café",
+   "verdict": "unread",
+   "why": "page returned 400",
+   "printed": null
+  },
+  {
+   "city": "bengaluru",
+   "row": 808,
+   "name": "ABV -  Artisanal Bier Village",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: rie SY “Se ae | e i a) . ~~ | ean Pie SN / a",
+   "printed": "rie SY “Se ae | e i a) . ~~ | ean Pie SN / a"
+  },
+  {
+   "city": "bengaluru",
+   "row": 810,
+   "name": "Cafe Palmyra",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: AULA AR | My A\" Tay SS | 1 a ve",
+   "printed": "AULA AR | My A\" Tay SS | 1 a ve"
+  },
+  {
+   "city": "bengaluru",
+   "row": 816,
+   "name": "The Chocolate Room",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Breads & More | M@ VEG. SELECTION | Garlic Bread 215/",
+   "printed": "Breads & More | M@ VEG. SELECTION | Garlic Bread 215/"
+  },
+  {
+   "city": "bengaluru",
+   "row": 818,
+   "name": "Whitefield SOCIAL",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Ma HG | Re > ’ am MI MTT | : i he ee NE i",
+   "printed": "Ma HG | Re > ’ am MI MTT | : i he ee NE i"
+  },
+  {
+   "city": "bengaluru",
+   "row": 820,
+   "name": "The Punjabi Rasoi",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: SOUPS WE | Clear Soup = 135 re | Tomato Dhania Shorba = 135 | as",
+   "printed": "SOUPS WE | Clear Soup = 135 re | Tomato Dhania Shorba = 135 | as"
+  },
+  {
+   "city": "bengaluru",
+   "row": 824,
+   "name": "Zodak Pub And Brew House",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: Seige uatsss 2 | Troan ase eu tp ase ee | Saeed ae wea 850",
+   "printed": "Seige uatsss 2 | Troan ase eu tp ase ee | Saeed ae wea 850"
+  },
+  {
+   "city": "bengaluru",
+   "row": 833,
+   "name": "ASF - Ancient Stone Flames BBQ & Grill",
+   "verdict": "matched",
+   "why": "row name tokens matched: asf, stone, bbq, grill",
+   "printed": "Be en tan Vegi EEX *FeZae ye | Oo eo «(ASF )»| ae Beas z | BOL ere er hai a ae"
+  },
+  {
+   "city": "bengaluru",
+   "row": 839,
+   "name": "Udupi Aatithya",
+   "verdict": "unnamed",
+   "why": "no business name printed; the line that read as one is not: Coffee 30.00 is a dish and its price",
+   "printed": "HOT BEVERAGES | Coffee 30.00 | Tea / Milk 30.00"
+  },
+  {
+   "city": "bengaluru",
+   "row": 843,
+   "name": "Quarter Adda Rooftop Pub",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "gurgaon",
+   "row": 117,
+   "name": "Di Ghent Cafe",
+   "verdict": "matched",
+   "why": "row name tokens matched: ghent",
+   "printed": "TAY YIP Gy LINC | AON ee Oe LR EAS By EIN 9 | PAVE Fee D7 SAB | Ti Re"
+  },
+  {
+   "city": "gurgaon",
+   "row": 122,
+   "name": "Cafe Belong",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: BEVERAGES <4 | MoeKras \\ | ALL-DAY BREAKFAST",
+   "printed": "BEVERAGES <4 | MoeKras \\ | ALL-DAY BREAKFAST"
+  },
+  {
+   "city": "gurgaon",
+   "row": 126,
+   "name": "House #309 By Sweet Obsession",
+   "verdict": "matched",
+   "why": "row name tokens matched: sweet, obsession",
+   "printed": "i) 3 [ SWEET, | a Obsession | hi. te"
+  },
+  {
+   "city": "gurgaon",
+   "row": 133,
+   "name": "Magnolia Bakery",
+   "verdict": "matched",
+   "why": "row name tokens matched: magnolia, bakery",
+   "printed": "~ MAGNOLIA BAKERY | NEW YORK CITY | Price Exclusive of GST r"
+  },
+  {
+   "city": "gurgaon",
+   "row": 149,
+   "name": "Begeterre — Museum Themed Restaurant",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: OS Sp eee A eee | PSE SS een ee | NO De OUST EIN Y",
+   "printed": "OS Sp eee A eee | PSE SS een ee | NO De OUST EIN Y"
+  },
+  {
+   "city": "gurgaon",
+   "row": 190,
+   "name": "Garden Lovers Botanical Boutique & Cafe",
+   "verdict": "matched",
+   "why": "row name tokens matched: garden, lovers",
+   "printed": "wis | paneeenMenaes ------ ee Abi seceeeeey | ' iy uh a '"
+  },
+  {
+   "city": "gurgaon",
+   "row": 191,
+   "name": "Vclub",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "gurgaon",
+   "row": 192,
+   "name": "Bharat Tennis Academy | Palam Vihar",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "gurgaon",
+   "row": 193,
+   "name": "Sector 15 II Park",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "gurgaon",
+   "row": 194,
+   "name": "Green park",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "hyderabad",
+   "row": 254,
+   "name": "Manam Chocolate",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "hyderabad",
+   "row": 265,
+   "name": "Bourbon & Breeze Rooftop Bar & Kitchen",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "hyderabad",
+   "row": 272,
+   "name": "Ohri's Jiva",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: a y eh | eer ae qq pom | 2 JIVA BUFFET MENU",
+   "printed": "a y eh | eer ae qq pom | 2 JIVA BUFFET MENU"
+  },
+  {
+   "city": "hyderabad",
+   "row": 280,
+   "name": "Adaa - Taj Falaknuma Palace",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "hyderabad",
+   "row": 294,
+   "name": "ASIE",
+   "verdict": "matched",
+   "why": "row name tokens matched: asie",
+   "printed": "© © Miso Soup Veg | Prawns | © © Hot & Sour Soup Veg | Egg | Chicken|Prawns 4 | ‘Ahot & spiey Asian soup"
+  },
+  {
+   "city": "hyderabad",
+   "row": 298,
+   "name": "Cu2 Brewhouse",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: SOFT BEVERAGES | Veen Water | Coke",
+   "printed": "SOFT BEVERAGES | Veen Water | Coke"
+  },
+  {
+   "city": "london",
+   "row": 147,
+   "name": "Spring St. Pizza Restaurant & Bar",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 154,
+   "name": "Flat Iron Waterloo",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 165,
+   "name": "Kennington Lane Cafe",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 191,
+   "name": "Tendril - A (mostly) Vegan Kitchen & Bar",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 195,
+   "name": "Le Bab Soho",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 210,
+   "name": "Gauthier Soho",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 217,
+   "name": "Burger & Lobster Leicester Square",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 235,
+   "name": "Fatt Pundit",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 252,
+   "name": "The Wolseley Piccadilly",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 262,
+   "name": "The King's Head",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 266,
+   "name": "ROKA Charlotte Street",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 274,
+   "name": "Trishna",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 282,
+   "name": "Burger & Lobster Oxford Circus",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 303,
+   "name": "Cicchetti by San Carlo - London Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 307,
+   "name": "Benihana Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 311,
+   "name": "Clos Maggiore",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 312,
+   "name": "Crust Bros Pizza Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 320,
+   "name": "Pizza Pilgrims Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 326,
+   "name": "Maharaja of India - Leicester Square & Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 332,
+   "name": "Ben’s Traditional Fish & Chips",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 348,
+   "name": "Fatto a Mano Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 349,
+   "name": "The Harp, Covent Garden",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "london",
+   "row": 354,
+   "name": "Ikoyi Restaurant",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "delhi",
+   "row": 270,
+   "name": "Bukhara",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "delhi",
+   "row": 273,
+   "name": "Fig at Malcha",
+   "verdict": "unread",
+   "why": "no menu image on the page",
+   "printed": null
+  },
+  {
+   "city": "delhi",
+   "row": 274,
+   "name": "Haveli Dharampura (Lakhori)",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ‘SPARKLING WINE | ‘Moet & Chandon Imperial Brut “Champagne” FRA | ti offers a balancetast wth notes af green apple, cts,",
+   "printed": "‘SPARKLING WINE | ‘Moet & Chandon Imperial Brut “Champagne” FRA | ti offers a balancetast wth notes af green apple, cts, and"
+  },
+  {
+   "city": "delhi",
+   "row": 304,
+   "name": "Fairytales",
+   "verdict": "matched",
+   "why": "row name tokens matched: fairytales",
+   "printed": "= NWA | VWWN77 <NBAS | maviey ASS:"
+  },
+  {
+   "city": "delhi",
+   "row": 433,
+   "name": "Kylin Experience",
+   "verdict": "matched",
+   "why": "row name tokens matched: kylin, experience",
+   "printed": "MoclAlails | eases | oe a"
+  },
+  {
+   "city": "delhi",
+   "row": 434,
+   "name": "Farmer's Basket",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ie ee ig Spas are 7 2, “wv | : SSSsv’ Se em Boe | eS a Fy LaF re Ce",
+   "printed": "ie ee ig Spas are 7 2, “wv | : SSSsv’ Se em Boe | eS a Fy LaF re Ce"
+  },
+  {
+   "city": "delhi",
+   "row": 435,
+   "name": "Olive Garden",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: BEVERAGES vwox-aiconouic | A . a ~<a Coca Cola 75 | Ch Ay y Diet Coke 175",
+   "printed": "BEVERAGES vwox-aiconouic | A . a ~<a Coca Cola 75 | Ch Ay y Diet Coke 175"
+  },
+  {
+   "city": "delhi",
+   "row": 436,
+   "name": "Bell Pepperz",
+   "verdict": "matched",
+   "why": "row name tokens matched: bell, pepperz",
+   "printed": "BELLO | eer aT cee eae foe EEN | Drinks ="
+  },
+  {
+   "city": "delhi",
+   "row": 438,
+   "name": "MKT",
+   "verdict": "unnamed",
+   "why": "no business name printed; the page reads: ROOTED IN THE EARTH, REIMAGINED IN THE GLASS | A playful interplay of earthy carrot and velvety ube, | where grounding f",
+   "printed": "ROOTED IN THE EARTH, REIMAGINED IN THE GLASS | A playful interplay of earthy carrot and velvety ube, | where grounding flavours meet unexpected depth"
+  }
+ ]
+}
