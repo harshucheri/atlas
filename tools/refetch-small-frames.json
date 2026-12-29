@@ -1,0 +1,320 @@
+{
+ "generated": "2026-12-29",
+ "what": "Frames under 1000 on the long edge, by city, measured on the delivered harvest. The standard is the long edge, so these ship at their own size and are reported rather than enlarged.",
+ "why": "Two causes, two answers. The 512 default is a harvest bug: the image id was captured without a size suffix, so Google served 512 for every frame, and re-fetching with =w1600-h1200-k-no returns 1200 or 1600. A small native is the place page's own largest image and nothing can be re-fetched.",
+ "method": "tools/small_frames.py <zip|dir> prints the frames under 1000 with their sizes and the long-edge distribution.",
+ "job": "One sweep across every city harvested with the 512 default, run when the atlas is otherwise quiet. Per-city lines are appended here as they are measured.",
+ "cities": [
+  {
+   "city": "nagpur",
+   "source": "nagpur-photos-8fadd268.zip",
+   "frames": 112,
+   "under_1000": 7,
+   "long_edges": [
+    [
+     512,
+     3
+    ],
+    [
+     900,
+     2
+    ],
+    [
+     912,
+     1
+    ],
+    [
+     946,
+     1
+    ],
+    [
+     1000,
+     105
+    ]
+   ],
+   "small": [
+    {
+     "file": "ambazari-lake.webp",
+     "w": 512,
+     "h": 230,
+     "long_edge": 512
+    },
+    {
+     "file": "central-museum-of-nagpur.webp",
+     "w": 386,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "diplomat-restaurant.webp",
+     "w": 675,
+     "h": 900,
+     "long_edge": 900
+    },
+    {
+     "file": "indiya-oye-radisson-blu-hotel.webp",
+     "w": 900,
+     "h": 600,
+     "long_edge": 900
+    },
+    {
+     "file": "oro-s.webp",
+     "w": 900,
+     "h": 912,
+     "long_edge": 912
+    },
+    {
+     "file": "the-sky-roof.webp",
+     "w": 946,
+     "h": 633,
+     "long_edge": 946
+    },
+    {
+     "file": "zero-mile-freedom-park.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    }
+   ]
+  },
+  {
+   "city": "surat",
+   "source": "surat-photos-part1-927e82dc.zip",
+   "frames": 128,
+   "under_1000": 12,
+   "long_edges": [
+    [
+     678,
+     2
+    ],
+    [
+     679,
+     1
+    ],
+    [
+     800,
+     3
+    ],
+    [
+     810,
+     1
+    ],
+    [
+     831,
+     3
+    ],
+    [
+     885,
+     1
+    ],
+    [
+     958,
+     1
+    ],
+    [
+     1000,
+     116
+    ]
+   ],
+   "small": [
+    {
+     "file": "1990-by-crazy-bite.webp",
+     "w": 800,
+     "h": 531,
+     "long_edge": 800
+    },
+    {
+     "file": "alpha-restaurant.webp",
+     "w": 831,
+     "h": 554,
+     "long_edge": 831
+    },
+    {
+     "file": "chicken-hut.webp",
+     "w": 831,
+     "h": 554,
+     "long_edge": 831
+    },
+    {
+     "file": "fam-regenta-the-world.webp",
+     "w": 678,
+     "h": 452,
+     "long_edge": 678
+    },
+    {
+     "file": "mykonos.webp",
+     "w": 800,
+     "h": 600,
+     "long_edge": 800
+    },
+    {
+     "file": "royal-ashish-restaurant.webp",
+     "w": 831,
+     "h": 554,
+     "long_edge": 831
+    },
+    {
+     "file": "royal-dine-restaurant-banquet.webp",
+     "w": 720,
+     "h": 885,
+     "long_edge": 885
+    },
+    {
+     "file": "sbc-surat-marriott-hotel.webp",
+     "w": 679,
+     "h": 452,
+     "long_edge": 679
+    },
+    {
+     "file": "spice-petals.webp",
+     "w": 958,
+     "h": 639,
+     "long_edge": 958
+    },
+    {
+     "file": "the-bungalow-cafe-610617.webp",
+     "w": 678,
+     "h": 452,
+     "long_edge": 678
+    },
+    {
+     "file": "the-eclipse-cafe-and-restaurant.webp",
+     "w": 810,
+     "h": 540,
+     "long_edge": 810
+    },
+    {
+     "file": "tomb-of-khudawand-khan.webp",
+     "w": 800,
+     "h": 600,
+     "long_edge": 800
+    }
+   ]
+  },
+  {
+   "city": "kochi",
+   "source": "kochi",
+   "frames": 53,
+   "under_1000": 17,
+   "long_edges": [
+    [
+     512,
+     16
+    ],
+    [
+     768,
+     1
+    ],
+    [
+     1000,
+     36
+    ]
+   ],
+   "small": [
+    {
+     "file": "booyah-resto-bar.webp",
+     "w": 512,
+     "h": 384,
+     "long_edge": 512
+    },
+    {
+     "file": "calicut-topform-restaurant.webp",
+     "w": 385,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "cocoa-cafe.webp",
+     "w": 288,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "francis.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "golden-dragon.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "kashi-art-cafe.webp",
+     "w": 288,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "kerala-cafe-fort-kochi.webp",
+     "w": 512,
+     "h": 384,
+     "long_edge": 512
+    },
+    {
+     "file": "kochi-kitchen-kochi-marriott-hotel.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "let-s-dine-river-view-multi-cuisine-seafood-restaurant.webp",
+     "w": 512,
+     "h": 384,
+     "long_edge": 512
+    },
+    {
+     "file": "mattancherry-palace.webp",
+     "w": 512,
+     "h": 384,
+     "long_edge": 512
+    },
+    {
+     "file": "meeshakkaran-dileepettante-kada.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "nasi-and-mee-kochi.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "qissa-cafe.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "seagull.webp",
+     "w": 768,
+     "h": 768,
+     "long_edge": 768
+    },
+    {
+     "file": "sk-taste-of-udupi.webp",
+     "w": 512,
+     "h": 383,
+     "long_edge": 512
+    },
+    {
+     "file": "theevandi-stories-restaurant.webp",
+     "w": 288,
+     "h": 512,
+     "long_edge": 512
+    },
+    {
+     "file": "vellakkanthaari-restaurant.webp",
+     "w": 384,
+     "h": 512,
+     "long_edge": 512
+    }
+   ]
+  }
+ ],
+ "note_kochi": "Kochi arrived at 36 frames of exactly 1000, 16 of 512 and one of 768. The lane reported a re-fetch with =w1600-h1200-k-no that returned 1200 for 39 and 1600 for 12, which is not what this zip holds, so the rebuilt set either was not attached or was built after this file was cut. The 17 small frames stay on this list until a larger set arrives."
+}
