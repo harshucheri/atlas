@@ -177705,7 +177705,9 @@
    ]
   },
   "serves": "ds",
-  "has_menu": 0
+  "has_menu": 0,
+  "menu_prices_suspect": true,
+  "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu. Venue-level flag only; the menu is untouched. Resolved by name at 8d55a3818"
  },
  {
   "name": "Gola Sizzlers - Naresh Gola Group",
