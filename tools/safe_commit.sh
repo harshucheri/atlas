@@ -56,7 +56,7 @@ while read -r f; do
     docs/*|tools/*) ;;
     *) non_doc=$((non_doc+1)) ;;
   esac
-done < <(git diff --name-only; git diff --cached --name-only)
+done < <(git diff --name-only; git diff --cached --name-only; git ls-files --others --exclude-standard)
 
 echo "changed files: $changed_files, changed city rows: $changed_rows, non-doc files: $non_doc"
 if [ "$changed_rows" -eq 0 ] && [ "$non_doc" -gt 0 ]; then

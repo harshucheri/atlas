@@ -1,0 +1,64 @@
+import json,sys,zipfile,re
+TODAY='2026-12-29'
+def detect(raw,d):
+    # returns dump(doc) -> text reproducing raw
+    if isinstance(d,list):
+        body='['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in d)+']'
+        for tail in ('\n',''):
+            if body+tail==raw: return (lambda doc: body_of(doc)+tail)
+    for ind in (1,2):
+        s=json.dumps(d,ensure_ascii=False,indent=ind)
+        for tail in ('\n',''):
+            if s+tail==raw: return (lambda doc,ind=ind,tail=tail: json.dumps(doc,ensure_ascii=False,indent=ind)+tail)
+    return None
+def body_of(doc):
+    return '['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in doc)+']'
+def norm(hw): return {k:[list(x) for x in v] for k,v in (hw or {}).items()}
+city=sys.argv[1]; zp=sys.argv[2]
+d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
+assert any(c.endswith(f'{city}.json') for c in d.get('cities',[])),(city,d.get('cities'))
+p=f'data/cities/{city}.json'
+raw=open(p,encoding='utf-8').read()
+doc=json.loads(raw)
+rows=doc['rows'] if isinstance(doc,dict) else doc
+dump=detect(raw,doc)
+assert dump, 'layout not reproduced for '+p
+by={r.get('link'):r for r in rows}
+applied=changed_days=closures=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]
+for pr in d['rows']:
+    r=by.get(pr['link'])
+    if r is None:
+        cand=[x for x in rows if x.get('name')==pr['name']]
+        if cand: r=cand[0]
+        else: missing.append(pr['name']); continue
+    if r.get('name')!=pr['name']:
+        renamed.append(pr['name']); r['name']=pr['name']
+    old=norm(r.get('hours_week')); new=norm(pr['hours_week'])
+    changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
+    if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
+        r['google_hours_week']=old
+    r['hours_week']=new
+    if pr.get('source'): r['hours_source']=pr['source']
+    if pr.get('source_url'):
+        note=f"{pr['source_url']}: {pr.get('source_quote','')}".strip()
+        if pr.get('why'): note+=f" ({pr['why']})"
+        r['hours_note']=note
+    elif pr.get('why'): r['hours_note']=pr['why']
+    # A patch may carry the note it wants on the row directly. Palermo 18, 19 and
+    # 20 all did, and this applier ignored the key for three batches: the lane's
+    # notes existed in the patch and nowhere on the row. Main's rule is that a
+    # note has to be in the patch to land - it also has to be read.
+    if pr.get('hours_note'): r['hours_note']=pr['hours_note']
+    und=pr.get('unknown_days')
+    if und is not None: r['unknown_days']=und if und else None
+    ud=r.get('unknown_days')
+    if ud:
+        for k in list(ud):
+            if k in new and new[k]: del ud[k]
+        if not ud: r.pop('unknown_days',None)
+    elif 'unknown_days' in r and r['unknown_days'] is None: r.pop('unknown_days',None)
+    if any(v==[] for v in new.values()): closures+=1
+    r['last_checked']=TODAY
+    applied+=1
+open(p,'w',encoding='utf-8').write(dump(doc))
+print(f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
