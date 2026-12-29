@@ -1,0 +1,9396 @@
+{
+ "note": "Cities whose stored geo.json position cannot be checked against their own rows, because no row in the file carries coordinates in its link. The stored value is left alone; geocode these later rather than inventing a position.",
+ "count": 1218,
+ "cities": [
+  {
+   "slug": "a-coruna",
+   "rows": 72,
+   "geo": [
+    43.3713,
+    -8.396
+   ]
+  },
+  {
+   "slug": "aalborg",
+   "rows": 40,
+   "geo": [
+    57.048,
+    9.9187
+   ]
+  },
+  {
+   "slug": "aarhus",
+   "rows": 81,
+   "geo": [
+    56.1567,
+    10.2108
+   ]
+  },
+  {
+   "slug": "aberdeen",
+   "rows": 64,
+   "geo": [
+    57.1437,
+    -2.0981
+   ]
+  },
+  {
+   "slug": "abha",
+   "rows": 90,
+   "geo": [
+    18.2164,
+    42.5053
+   ]
+  },
+  {
+   "slug": "abidjan",
+   "rows": 21,
+   "geo": null
+  },
+  {
+   "slug": "abisko",
+   "rows": 8,
+   "geo": [
+    68.3491,
+    18.8287
+   ]
+  },
+  {
+   "slug": "abuja",
+   "rows": 37,
+   "geo": [
+    9.0579,
+    7.4951
+   ]
+  },
+  {
+   "slug": "accra",
+   "rows": 46,
+   "geo": [
+    5.556,
+    -0.1969
+   ]
+  },
+  {
+   "slug": "acre",
+   "rows": 28,
+   "geo": [
+    32.9281,
+    35.0765
+   ]
+  },
+  {
+   "slug": "adana",
+   "rows": 79,
+   "geo": null
+  },
+  {
+   "slug": "addis-ababa",
+   "rows": 28,
+   "geo": [
+    9.025,
+    38.7469
+   ]
+  },
+  {
+   "slug": "adelaide",
+   "rows": 106,
+   "geo": [
+    -34.9287,
+    138.5986
+   ]
+  },
+  {
+   "slug": "aden",
+   "rows": 20,
+   "geo": [
+    12.7796,
+    45.0385
+   ]
+  },
+  {
+   "slug": "agadez",
+   "rows": 0,
+   "geo": [
+    16.9733,
+    7.9911
+   ]
+  },
+  {
+   "slug": "agadir",
+   "rows": 51,
+   "geo": [
+    30.4202,
+    -9.5982
+   ]
+  },
+  {
+   "slug": "aix-en-provence",
+   "rows": 116,
+   "geo": [
+    43.5283,
+    5.4497
+   ]
+  },
+  {
+   "slug": "akureyri",
+   "rows": 24,
+   "geo": [
+    65.6835,
+    -18.0878
+   ]
+  },
+  {
+   "slug": "al-wakrah",
+   "rows": 20,
+   "geo": [
+    25.1715,
+    51.6034
+   ]
+  },
+  {
+   "slug": "alanya",
+   "rows": 40,
+   "geo": null
+  },
+  {
+   "slug": "albufeira",
+   "rows": 57,
+   "geo": [
+    37.0882,
+    -8.2503
+   ]
+  },
+  {
+   "slug": "aleppo",
+   "rows": 15,
+   "geo": [
+    36.2012,
+    37.1612
+   ]
+  },
+  {
+   "slug": "alesund",
+   "rows": 30,
+   "geo": [
+    62.4723,
+    6.1549
+   ]
+  },
+  {
+   "slug": "alexandria",
+   "rows": 66,
+   "geo": [
+    31.2018,
+    29.9158
+   ]
+  },
+  {
+   "slug": "algiers",
+   "rows": 38,
+   "geo": [
+    36.7323,
+    3.0875
+   ]
+  },
+  {
+   "slug": "alicante",
+   "rows": 88,
+   "geo": [
+    38.3452,
+    -0.4815
+   ]
+  },
+  {
+   "slug": "alkmaar",
+   "rows": 42,
+   "geo": null
+  },
+  {
+   "slug": "almaty",
+   "rows": 81,
+   "geo": [
+    43.2525,
+    76.9115
+   ]
+  },
+  {
+   "slug": "almora",
+   "rows": 8,
+   "geo": [
+    29.5972331,
+    79.6571419
+   ]
+  },
+  {
+   "slug": "alula",
+   "rows": 26,
+   "geo": null
+  },
+  {
+   "slug": "amman",
+   "rows": 164,
+   "geo": [
+    31.9552,
+    35.945
+   ]
+  },
+  {
+   "slug": "amsterdam",
+   "rows": 291,
+   "geo": null
+  },
+  {
+   "slug": "anchorage",
+   "rows": 39,
+   "geo": [
+    61.2181,
+    -149.9003
+   ]
+  },
+  {
+   "slug": "andorra-la-vella",
+   "rows": 42,
+   "geo": [
+    42.5078,
+    1.5211
+   ]
+  },
+  {
+   "slug": "ankara",
+   "rows": 141,
+   "geo": null
+  },
+  {
+   "slug": "annaba",
+   "rows": 6,
+   "geo": [
+    36.9,
+    7.7667
+   ]
+  },
+  {
+   "slug": "annecy",
+   "rows": 75,
+   "geo": [
+    45.9088,
+    6.1257
+   ]
+  },
+  {
+   "slug": "antalya",
+   "rows": 147,
+   "geo": null
+  },
+  {
+   "slug": "antananarivo",
+   "rows": 12,
+   "geo": [
+    -18.9137,
+    47.5361
+   ]
+  },
+  {
+   "slug": "antigua-guatemala",
+   "rows": 47,
+   "geo": [
+    14.5564,
+    -90.7332
+   ]
+  },
+  {
+   "slug": "antsiranana",
+   "rows": 3,
+   "geo": [
+    -12.3173,
+    49.2919
+   ]
+  },
+  {
+   "slug": "antwerp",
+   "rows": 135,
+   "geo": [
+    51.2205,
+    4.4003
+   ]
+  },
+  {
+   "slug": "apia",
+   "rows": 11,
+   "geo": [
+    -13.8333,
+    -171.7667
+   ]
+  },
+  {
+   "slug": "aqaba",
+   "rows": 79,
+   "geo": [
+    29.5267,
+    35.0078
+   ]
+  },
+  {
+   "slug": "arequipa",
+   "rows": 35,
+   "geo": [
+    -16.399,
+    -71.5375
+   ]
+  },
+  {
+   "slug": "arusha",
+   "rows": 17,
+   "geo": [
+    -3.3667,
+    36.6833
+   ]
+  },
+  {
+   "slug": "asheville",
+   "rows": 45,
+   "geo": [
+    35.6009,
+    -82.554
+   ]
+  },
+  {
+   "slug": "ashgabat",
+   "rows": 11,
+   "geo": [
+    37.95,
+    58.3833
+   ]
+  },
+  {
+   "slug": "asmara",
+   "rows": 3,
+   "geo": [
+    15.3381,
+    38.9318
+   ]
+  },
+  {
+   "slug": "astana",
+   "rows": 65,
+   "geo": [
+    51.1801,
+    71.446
+   ]
+  },
+  {
+   "slug": "asuncion",
+   "rows": 33,
+   "geo": [
+    -25.2865,
+    -57.647
+   ]
+  },
+  {
+   "slug": "aswan",
+   "rows": 25,
+   "geo": [
+    24.0908,
+    32.8994
+   ]
+  },
+  {
+   "slug": "atar",
+   "rows": 1,
+   "geo": [
+    20.5188,
+    -13.0464
+   ]
+  },
+  {
+   "slug": "athens",
+   "rows": 262,
+   "geo": [
+    37.9838,
+    23.7278
+   ]
+  },
+  {
+   "slug": "atlanta",
+   "rows": 133,
+   "geo": [
+    33.749,
+    -84.388
+   ]
+  },
+  {
+   "slug": "auckland",
+   "rows": 97,
+   "geo": [
+    -36.8485,
+    174.7635
+   ]
+  },
+  {
+   "slug": "austin",
+   "rows": 114,
+   "geo": [
+    30.2672,
+    -97.7431
+   ]
+  },
+  {
+   "slug": "avarua",
+   "rows": 14,
+   "geo": null
+  },
+  {
+   "slug": "aveiro",
+   "rows": 57,
+   "geo": [
+    40.6457,
+    -8.6464
+   ]
+  },
+  {
+   "slug": "avignon",
+   "rows": 75,
+   "geo": [
+    43.9483,
+    4.8089
+   ]
+  },
+  {
+   "slug": "axum",
+   "rows": 2,
+   "geo": [
+    14.1211,
+    38.7234
+   ]
+  },
+  {
+   "slug": "ayia-napa",
+   "rows": 58,
+   "geo": [
+    34.9821,
+    34.0018
+   ]
+  },
+  {
+   "slug": "ayutthaya",
+   "rows": 65,
+   "geo": null
+  },
+  {
+   "slug": "baalbek",
+   "rows": 4,
+   "geo": [
+    34.0058,
+    36.2181
+   ]
+  },
+  {
+   "slug": "bacalar",
+   "rows": 31,
+   "geo": [
+    18.6811,
+    -88.3933
+   ]
+  },
+  {
+   "slug": "baden-baden",
+   "rows": 58,
+   "geo": [
+    48.7606,
+    8.2398
+   ]
+  },
+  {
+   "slug": "bafoussam",
+   "rows": 6,
+   "geo": [
+    5.4778,
+    10.4176
+   ]
+  },
+  {
+   "slug": "baghdad",
+   "rows": 70,
+   "geo": [
+    33.3406,
+    44.4009
+   ]
+  },
+  {
+   "slug": "baguio",
+   "rows": 59,
+   "geo": [
+    16.4164,
+    120.5931
+   ]
+  },
+  {
+   "slug": "bahir-dar",
+   "rows": 3,
+   "geo": [
+    11.5936,
+    37.3908
+   ]
+  },
+  {
+   "slug": "baie-sainte-anne",
+   "rows": 5,
+   "geo": [
+    -4.32,
+    55.7534
+   ]
+  },
+  {
+   "slug": "baku",
+   "rows": 100,
+   "geo": [
+    40.3777,
+    49.892
+   ]
+  },
+  {
+   "slug": "baltimore",
+   "rows": 45,
+   "geo": [
+    39.2904,
+    -76.6122
+   ]
+  },
+  {
+   "slug": "bamako",
+   "rows": 7,
+   "geo": [
+    12.6091,
+    -7.9752
+   ]
+  },
+  {
+   "slug": "bamberg",
+   "rows": 67,
+   "geo": [
+    49.8987,
+    10.9007
+   ]
+  },
+  {
+   "slug": "bandar-seri-begawan",
+   "rows": 21,
+   "geo": [
+    4.8903,
+    114.9401
+   ]
+  },
+  {
+   "slug": "bandung",
+   "rows": 159,
+   "geo": [
+    -6.9222,
+    107.6069
+   ]
+  },
+  {
+   "slug": "banff",
+   "rows": 50,
+   "geo": [
+    51.1762,
+    -115.5698
+   ]
+  },
+  {
+   "slug": "banfora",
+   "rows": 0,
+   "geo": [
+    10.6406,
+    -4.7528
+   ]
+  },
+  {
+   "slug": "bangkok",
+   "rows": 151,
+   "geo": [
+    13.754,
+    100.5014
+   ]
+  },
+  {
+   "slug": "bangui",
+   "rows": 1,
+   "geo": [
+    4.3612,
+    18.555
+   ]
+  },
+  {
+   "slug": "banja-luka",
+   "rows": 55,
+   "geo": [
+    44.7788,
+    17.2063
+   ]
+  },
+  {
+   "slug": "banjul",
+   "rows": 4,
+   "geo": null
+  },
+  {
+   "slug": "banos",
+   "rows": 26,
+   "geo": [
+    -1.397,
+    -78.4229
+   ]
+  },
+  {
+   "slug": "banska-stiavnica",
+   "rows": 29,
+   "geo": [
+    48.4486,
+    18.91
+   ]
+  },
+  {
+   "slug": "bansko",
+   "rows": 55,
+   "geo": [
+    41.8361,
+    23.4874
+   ]
+  },
+  {
+   "slug": "barcelona",
+   "rows": 373,
+   "geo": [
+    41.3888,
+    2.159
+   ]
+  },
+  {
+   "slug": "barranquilla",
+   "rows": 51,
+   "geo": [
+    10.9685,
+    -74.7813
+   ]
+  },
+  {
+   "slug": "basel",
+   "rows": 74,
+   "geo": [
+    47.5584,
+    7.5733
+   ]
+  },
+  {
+   "slug": "basra",
+   "rows": 14,
+   "geo": [
+    30.5085,
+    47.7804
+   ]
+  },
+  {
+   "slug": "basse-terre",
+   "rows": 23,
+   "geo": null
+  },
+  {
+   "slug": "basseterre",
+   "rows": 13,
+   "geo": [
+    17.2955,
+    -62.725
+   ]
+  },
+  {
+   "slug": "bath",
+   "rows": 108,
+   "geo": [
+    51.3751,
+    -2.3617
+   ]
+  },
+  {
+   "slug": "batumi",
+   "rows": 99,
+   "geo": [
+    41.6408,
+    41.6306
+   ]
+  },
+  {
+   "slug": "beau-vallon",
+   "rows": 5,
+   "geo": [
+    -4.6209,
+    55.4301
+   ]
+  },
+  {
+   "slug": "beersheba",
+   "rows": 45,
+   "geo": [
+    31.2518,
+    34.7913
+   ]
+  },
+  {
+   "slug": "beijing",
+   "rows": 50,
+   "geo": [
+    39.9075,
+    116.3972
+   ]
+  },
+  {
+   "slug": "beira",
+   "rows": 1,
+   "geo": [
+    -19.8436,
+    34.8389
+   ]
+  },
+  {
+   "slug": "beirut",
+   "rows": 81,
+   "geo": [
+    33.8933,
+    35.5016
+   ]
+  },
+  {
+   "slug": "belem",
+   "rows": 46,
+   "geo": [
+    -1.4558,
+    -48.5044
+   ]
+  },
+  {
+   "slug": "belfast",
+   "rows": 107,
+   "geo": [
+    54.5968,
+    -5.9254
+   ]
+  },
+  {
+   "slug": "belgrade",
+   "rows": 171,
+   "geo": [
+    44.804,
+    20.4651
+   ]
+  },
+  {
+   "slug": "belize-city",
+   "rows": 13,
+   "geo": [
+    17.4995,
+    -88.1976
+   ]
+  },
+  {
+   "slug": "belle-mare",
+   "rows": 12,
+   "geo": [
+    -20.1996,
+    57.7786
+   ]
+  },
+  {
+   "slug": "belo-horizonte",
+   "rows": 53,
+   "geo": [
+    -19.9208,
+    -43.9378
+   ]
+  },
+  {
+   "slug": "benghazi",
+   "rows": 4,
+   "geo": [
+    32.1149,
+    20.0686
+   ]
+  },
+  {
+   "slug": "benguela",
+   "rows": 0,
+   "geo": [
+    -12.5767,
+    13.4027
+   ]
+  },
+  {
+   "slug": "benin-city",
+   "rows": 2,
+   "geo": [
+    6.3381,
+    5.6258
+   ]
+  },
+  {
+   "slug": "berat",
+   "rows": 53,
+   "geo": [
+    40.7058,
+    19.9522
+   ]
+  },
+  {
+   "slug": "bergen",
+   "rows": 83,
+   "geo": [
+    60.393,
+    5.3242
+   ]
+  },
+  {
+   "slug": "berlin",
+   "rows": 300,
+   "geo": [
+    52.5244,
+    13.4105
+   ]
+  },
+  {
+   "slug": "bern",
+   "rows": 83,
+   "geo": [
+    46.9481,
+    7.4474
+   ]
+  },
+  {
+   "slug": "bethlehem",
+   "rows": 18,
+   "geo": null
+  },
+  {
+   "slug": "bhimtal",
+   "rows": 18,
+   "geo": [
+    29.346082,
+    79.5519144
+   ]
+  },
+  {
+   "slug": "biarritz",
+   "rows": 37,
+   "geo": [
+    43.4806,
+    -1.5568
+   ]
+  },
+  {
+   "slug": "bilbao",
+   "rows": 150,
+   "geo": [
+    43.2627,
+    -2.9253
+   ]
+  },
+  {
+   "slug": "birgu",
+   "rows": 26,
+   "geo": [
+    35.8916,
+    14.5176
+   ]
+  },
+  {
+   "slug": "birmingham",
+   "rows": 167,
+   "geo": [
+    52.4814,
+    -1.8998
+   ]
+  },
+  {
+   "slug": "bishkek",
+   "rows": 75,
+   "geo": [
+    42.87,
+    74.59
+   ]
+  },
+  {
+   "slug": "bissau",
+   "rows": 2,
+   "geo": [
+    11.8636,
+    -15.5977
+   ]
+  },
+  {
+   "slug": "bitola",
+   "rows": 18,
+   "geo": [
+    41.0323,
+    21.3355
+   ]
+  },
+  {
+   "slug": "blantyre",
+   "rows": 1,
+   "geo": [
+    -15.785,
+    35.0085
+   ]
+  },
+  {
+   "slug": "bled",
+   "rows": 67,
+   "geo": [
+    46.3686,
+    14.1165
+   ]
+  },
+  {
+   "slug": "bloemfontein",
+   "rows": 21,
+   "geo": [
+    -29.1211,
+    26.214
+   ]
+  },
+  {
+   "slug": "bobo-dioulasso",
+   "rows": 2,
+   "geo": [
+    11.1806,
+    -4.2949
+   ]
+  },
+  {
+   "slug": "bocas-del-toro",
+   "rows": 18,
+   "geo": [
+    9.3403,
+    -82.242
+   ]
+  },
+  {
+   "slug": "bodrum",
+   "rows": 68,
+   "geo": null
+  },
+  {
+   "slug": "bogota",
+   "rows": 134,
+   "geo": [
+    4.6097,
+    -74.0817
+   ]
+  },
+  {
+   "slug": "bohinj",
+   "rows": 34,
+   "geo": [
+    46.2722,
+    13.9535
+   ]
+  },
+  {
+   "slug": "bojnice",
+   "rows": 25,
+   "geo": [
+    48.7851,
+    18.5864
+   ]
+  },
+  {
+   "slug": "boquete",
+   "rows": 16,
+   "geo": [
+    8.7802,
+    -82.4414
+   ]
+  },
+  {
+   "slug": "bora-bora",
+   "rows": 15,
+   "geo": null
+  },
+  {
+   "slug": "boracay",
+   "rows": 38,
+   "geo": [
+    11.9801,
+    121.9193
+   ]
+  },
+  {
+   "slug": "bordeaux",
+   "rows": 176,
+   "geo": [
+    44.8412,
+    -0.5805
+   ]
+  },
+  {
+   "slug": "borgo-maggiore",
+   "rows": 6,
+   "geo": [
+    43.9419,
+    12.4474
+   ]
+  },
+  {
+   "slug": "boston",
+   "rows": 111,
+   "geo": [
+    42.3584,
+    -71.0598
+   ]
+  },
+  {
+   "slug": "bouake",
+   "rows": 3,
+   "geo": null
+  },
+  {
+   "slug": "bourton-on-the-water",
+   "rows": 14,
+   "geo": [
+    51.8858,
+    -1.7549
+   ]
+  },
+  {
+   "slug": "brades",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "braga",
+   "rows": 61,
+   "geo": [
+    41.5514,
+    -8.4231
+   ]
+  },
+  {
+   "slug": "bran",
+   "rows": 23,
+   "geo": [
+    45.516,
+    25.371
+   ]
+  },
+  {
+   "slug": "brasilia",
+   "rows": 56,
+   "geo": [
+    -15.7797,
+    -47.9297
+   ]
+  },
+  {
+   "slug": "brasov",
+   "rows": 124,
+   "geo": [
+    45.6486,
+    25.6061
+   ]
+  },
+  {
+   "slug": "bratislava",
+   "rows": 148,
+   "geo": [
+    48.1482,
+    17.1067
+   ]
+  },
+  {
+   "slug": "brazzaville",
+   "rows": 2,
+   "geo": null
+  },
+  {
+   "slug": "bregenz",
+   "rows": 37,
+   "geo": [
+    47.5031,
+    9.7471
+   ]
+  },
+  {
+   "slug": "bremen",
+   "rows": 138,
+   "geo": [
+    53.0758,
+    8.8072
+   ]
+  },
+  {
+   "slug": "brest",
+   "rows": 40,
+   "geo": [
+    52.1089,
+    23.7175
+   ]
+  },
+  {
+   "slug": "bridgetown",
+   "rows": 19,
+   "geo": [
+    13.1073,
+    -59.6202
+   ]
+  },
+  {
+   "slug": "brighton",
+   "rows": 140,
+   "geo": [
+    50.8284,
+    -0.1395
+   ]
+  },
+  {
+   "slug": "brisbane",
+   "rows": 138,
+   "geo": [
+    -27.4679,
+    153.0281
+   ]
+  },
+  {
+   "slug": "bristol",
+   "rows": 148,
+   "geo": [
+    51.4552,
+    -2.5966
+   ]
+  },
+  {
+   "slug": "brno",
+   "rows": 147,
+   "geo": [
+    49.1952,
+    16.608
+   ]
+  },
+  {
+   "slug": "bruges",
+   "rows": 111,
+   "geo": [
+    51.2089,
+    3.2242
+   ]
+  },
+  {
+   "slug": "brussels",
+   "rows": 216,
+   "geo": [
+    50.8505,
+    4.3488
+   ]
+  },
+  {
+   "slug": "bucharest",
+   "rows": 230,
+   "geo": [
+    44.4323,
+    26.1063
+   ]
+  },
+  {
+   "slug": "budapest",
+   "rows": 311,
+   "geo": [
+    47.4984,
+    19.0404
+   ]
+  },
+  {
+   "slug": "budva",
+   "rows": 73,
+   "geo": [
+    42.2872,
+    18.8392
+   ]
+  },
+  {
+   "slug": "buenos-aires",
+   "rows": 142,
+   "geo": [
+    -34.6131,
+    -58.3772
+   ]
+  },
+  {
+   "slug": "bujumbura",
+   "rows": 1,
+   "geo": [
+    -3.3819,
+    29.3614
+   ]
+  },
+  {
+   "slug": "bukavu",
+   "rows": 2,
+   "geo": null
+  },
+  {
+   "slug": "bukhara",
+   "rows": 28,
+   "geo": [
+    39.7703,
+    64.4307
+   ]
+  },
+  {
+   "slug": "bulawayo",
+   "rows": 11,
+   "geo": [
+    -20.15,
+    28.5833
+   ]
+  },
+  {
+   "slug": "burgas",
+   "rows": 69,
+   "geo": [
+    42.5065,
+    27.4689
+   ]
+  },
+  {
+   "slug": "burgos",
+   "rows": 53,
+   "geo": [
+    42.3411,
+    -3.7018
+   ]
+  },
+  {
+   "slug": "bursa",
+   "rows": 113,
+   "geo": null
+  },
+  {
+   "slug": "busan",
+   "rows": 84,
+   "geo": [
+    35.1017,
+    129.03
+   ]
+  },
+  {
+   "slug": "byblos",
+   "rows": 16,
+   "geo": [
+    34.1211,
+    35.6481
+   ]
+  },
+  {
+   "slug": "byron-bay",
+   "rows": 64,
+   "geo": [
+    -28.6499,
+    153.6125
+   ]
+  },
+  {
+   "slug": "cabo-san-lucas",
+   "rows": 36,
+   "geo": [
+    22.8909,
+    -109.9124
+   ]
+  },
+  {
+   "slug": "cadiz",
+   "rows": 71,
+   "geo": [
+    36.5267,
+    -6.2891
+   ]
+  },
+  {
+   "slug": "cairns",
+   "rows": 110,
+   "geo": [
+    -16.9237,
+    145.7661
+   ]
+  },
+  {
+   "slug": "cairo",
+   "rows": 93,
+   "geo": [
+    30.0626,
+    31.2497
+   ]
+  },
+  {
+   "slug": "calabar",
+   "rows": 3,
+   "geo": [
+    4.9589,
+    8.327
+   ]
+  },
+  {
+   "slug": "calgary",
+   "rows": 57,
+   "geo": [
+    51.0501,
+    -114.0853
+   ]
+  },
+  {
+   "slug": "cali",
+   "rows": 53,
+   "geo": [
+    3.4305,
+    -76.5199
+   ]
+  },
+  {
+   "slug": "cambridge",
+   "rows": 118,
+   "geo": [
+    52.2,
+    0.1167
+   ]
+  },
+  {
+   "slug": "campeche",
+   "rows": 33,
+   "geo": [
+    19.8407,
+    -90.5168
+   ]
+  },
+  {
+   "slug": "canberra",
+   "rows": 83,
+   "geo": [
+    -35.2835,
+    149.1281
+   ]
+  },
+  {
+   "slug": "cancun",
+   "rows": 100,
+   "geo": [
+    21.1743,
+    -86.8466
+   ]
+  },
+  {
+   "slug": "canillo",
+   "rows": 16,
+   "geo": [
+    42.5676,
+    1.5976
+   ]
+  },
+  {
+   "slug": "cannes",
+   "rows": 93,
+   "geo": [
+    43.5513,
+    7.0127
+   ]
+  },
+  {
+   "slug": "canterbury",
+   "rows": 50,
+   "geo": [
+    51.279,
+    1.0799
+   ]
+  },
+  {
+   "slug": "cap-haitien",
+   "rows": 4,
+   "geo": [
+    19.7594,
+    -72.1981
+   ]
+  },
+  {
+   "slug": "cape-coast",
+   "rows": 4,
+   "geo": [
+    5.1053,
+    -1.2466
+   ]
+  },
+  {
+   "slug": "cape-maclear",
+   "rows": 1,
+   "geo": [
+    -14.0167,
+    34.85
+   ]
+  },
+  {
+   "slug": "cape-town",
+   "rows": 93,
+   "geo": [
+    -33.9258,
+    18.4232
+   ]
+  },
+  {
+   "slug": "caracas",
+   "rows": 71,
+   "geo": [
+    10.488,
+    -66.8792
+   ]
+  },
+  {
+   "slug": "carcassonne",
+   "rows": 59,
+   "geo": [
+    43.2165,
+    2.3486
+   ]
+  },
+  {
+   "slug": "cardiff",
+   "rows": 112,
+   "geo": [
+    51.48,
+    -3.18
+   ]
+  },
+  {
+   "slug": "cartagena",
+   "rows": 109,
+   "geo": [
+    10.3982,
+    -75.4933
+   ]
+  },
+  {
+   "slug": "casablanca",
+   "rows": 50,
+   "geo": [
+    33.5883,
+    -7.6114
+   ]
+  },
+  {
+   "slug": "cascais",
+   "rows": 54,
+   "geo": [
+    38.6968,
+    -9.4215
+   ]
+  },
+  {
+   "slug": "castries",
+   "rows": 8,
+   "geo": [
+    13.9957,
+    -61.0061
+   ]
+  },
+  {
+   "slug": "cayenne",
+   "rows": 10,
+   "geo": null
+  },
+  {
+   "slug": "cebu-city",
+   "rows": 73,
+   "geo": [
+    10.3167,
+    123.8907
+   ]
+  },
+  {
+   "slug": "cesis",
+   "rows": 26,
+   "geo": [
+    57.3119,
+    25.2746
+   ]
+  },
+  {
+   "slug": "cesky-krumlov",
+   "rows": 52,
+   "geo": [
+    48.8109,
+    14.3152
+   ]
+  },
+  {
+   "slug": "cetinje",
+   "rows": 17,
+   "geo": [
+    42.3906,
+    18.9142
+   ]
+  },
+  {
+   "slug": "chamonix",
+   "rows": 54,
+   "geo": [
+    45.9237,
+    6.8693
+   ]
+  },
+  {
+   "slug": "chania",
+   "rows": 151,
+   "geo": [
+    35.5112,
+    24.0292
+   ]
+  },
+  {
+   "slug": "charleston",
+   "rows": 45,
+   "geo": [
+    32.7763,
+    -79.9327
+   ]
+  },
+  {
+   "slug": "charlestown",
+   "rows": 3,
+   "geo": [
+    17.1333,
+    -62.6167
+   ]
+  },
+  {
+   "slug": "charlotte-amalie",
+   "rows": 16,
+   "geo": null
+  },
+  {
+   "slug": "chefchaouen",
+   "rows": 25,
+   "geo": [
+    35.1688,
+    -5.2636
+   ]
+  },
+  {
+   "slug": "chengdu",
+   "rows": 28,
+   "geo": [
+    30.6667,
+    104.0667
+   ]
+  },
+  {
+   "slug": "chernivtsi",
+   "rows": 34,
+   "geo": [
+    48.2904,
+    25.9324
+   ]
+  },
+  {
+   "slug": "chiang-mai",
+   "rows": 105,
+   "geo": [
+    18.7904,
+    98.9847
+   ]
+  },
+  {
+   "slug": "chiang-rai",
+   "rows": 66,
+   "geo": [
+    19.9086,
+    99.8325
+   ]
+  },
+  {
+   "slug": "chicago",
+   "rows": 140,
+   "geo": [
+    41.85,
+    -87.65
+   ]
+  },
+  {
+   "slug": "chiclayo",
+   "rows": 17,
+   "geo": [
+    -6.7701,
+    -79.855
+   ]
+  },
+  {
+   "slug": "chisinau",
+   "rows": 65,
+   "geo": [
+    47.009,
+    28.8594
+   ]
+  },
+  {
+   "slug": "chittagong",
+   "rows": 55,
+   "geo": [
+    22.3384,
+    91.8317
+   ]
+  },
+  {
+   "slug": "chongqing",
+   "rows": 18,
+   "geo": [
+    29.5603,
+    106.5577
+   ]
+  },
+  {
+   "slug": "christchurch",
+   "rows": 85,
+   "geo": [
+    -43.5333,
+    172.6333
+   ]
+  },
+  {
+   "slug": "christiansted",
+   "rows": 13,
+   "geo": null
+  },
+  {
+   "slug": "chur",
+   "rows": 21,
+   "geo": [
+    46.8499,
+    9.5329
+   ]
+  },
+  {
+   "slug": "cienfuegos",
+   "rows": 4,
+   "geo": [
+    22.1468,
+    -80.4481
+   ]
+  },
+  {
+   "slug": "ciudad-bolivar",
+   "rows": 5,
+   "geo": [
+    8.1237,
+    -63.5469
+   ]
+  },
+  {
+   "slug": "ciudad-de-la-paz",
+   "rows": 1,
+   "geo": [
+    1.5925,
+    10.8236
+   ]
+  },
+  {
+   "slug": "ciudad-del-este",
+   "rows": 2,
+   "geo": [
+    -25.5036,
+    -54.6507
+   ]
+  },
+  {
+   "slug": "cleveland",
+   "rows": 48,
+   "geo": [
+    41.4995,
+    -81.6954
+   ]
+  },
+  {
+   "slug": "cluj-napoca",
+   "rows": 120,
+   "geo": [
+    46.7667,
+    23.6
+   ]
+  },
+  {
+   "slug": "cochabamba",
+   "rows": 30,
+   "geo": [
+    -17.3819,
+    -66.1599
+   ]
+  },
+  {
+   "slug": "cochem",
+   "rows": 25,
+   "geo": [
+    50.1451,
+    7.1638
+   ]
+  },
+  {
+   "slug": "cockburn-town",
+   "rows": 6,
+   "geo": null
+  },
+  {
+   "slug": "coimbra",
+   "rows": 55,
+   "geo": [
+    40.2069,
+    -8.42
+   ]
+  },
+  {
+   "slug": "colmar",
+   "rows": 64,
+   "geo": [
+    48.0808,
+    7.3558
+   ]
+  },
+  {
+   "slug": "cologne",
+   "rows": 202,
+   "geo": [
+    50.9333,
+    6.95
+   ]
+  },
+  {
+   "slug": "colombo",
+   "rows": 87,
+   "geo": [
+    6.9355,
+    79.8487
+   ]
+  },
+  {
+   "slug": "colonia-del-sacramento",
+   "rows": 27,
+   "geo": [
+    -34.4626,
+    -57.8398
+   ]
+  },
+  {
+   "slug": "columbus",
+   "rows": 45,
+   "geo": [
+    39.9612,
+    -82.9988
+   ]
+  },
+  {
+   "slug": "conakry",
+   "rows": 2,
+   "geo": [
+    9.538,
+    -13.6773
+   ]
+  },
+  {
+   "slug": "concepcion",
+   "rows": 47,
+   "geo": [
+    -36.827,
+    -73.0498
+   ]
+  },
+  {
+   "slug": "constanta",
+   "rows": 58,
+   "geo": [
+    44.1807,
+    28.6343
+   ]
+  },
+  {
+   "slug": "constantine",
+   "rows": 11,
+   "geo": [
+    36.365,
+    6.6147
+   ]
+  },
+  {
+   "slug": "copacabana-bolivia",
+   "rows": 11,
+   "geo": null
+  },
+  {
+   "slug": "copan-ruinas",
+   "rows": 10,
+   "geo": [
+    14.8394,
+    -89.1558
+   ]
+  },
+  {
+   "slug": "copenhagen",
+   "rows": 194,
+   "geo": [
+    55.6759,
+    12.5655
+   ]
+  },
+  {
+   "slug": "cordoba-2",
+   "rows": 145,
+   "geo": [
+    37.8916,
+    -4.7728
+   ]
+  },
+  {
+   "slug": "cordoba",
+   "rows": 52,
+   "geo": [
+    -31.4065,
+    -64.1885
+   ]
+  },
+  {
+   "slug": "corfu",
+   "rows": 110,
+   "geo": [
+    39.6244,
+    19.9202
+   ]
+  },
+  {
+   "slug": "cork",
+   "rows": 106,
+   "geo": [
+    51.898,
+    -8.4706
+   ]
+  },
+  {
+   "slug": "cotonou",
+   "rows": 6,
+   "geo": [
+    6.3654,
+    2.4183
+   ]
+  },
+  {
+   "slug": "cox-s-bazar",
+   "rows": 38,
+   "geo": [
+    21.4397,
+    92.0096
+   ]
+  },
+  {
+   "slug": "cuenca-2",
+   "rows": 85,
+   "geo": [
+    40.0667,
+    -2.1333
+   ]
+  },
+  {
+   "slug": "cuenca",
+   "rows": 19,
+   "geo": [
+    -2.8953,
+    -78.9963
+   ]
+  },
+  {
+   "slug": "culebra",
+   "rows": 14,
+   "geo": null
+  },
+  {
+   "slug": "curitiba",
+   "rows": 44,
+   "geo": [
+    -25.4278,
+    -49.2731
+   ]
+  },
+  {
+   "slug": "cusco",
+   "rows": 80,
+   "geo": [
+    -13.5319,
+    -71.967
+   ]
+  },
+  {
+   "slug": "da-nang",
+   "rows": 144,
+   "geo": [
+    16.0678,
+    108.2208
+   ]
+  },
+  {
+   "slug": "daegu",
+   "rows": 48,
+   "geo": [
+    35.871,
+    128.6012
+   ]
+  },
+  {
+   "slug": "dahab",
+   "rows": 27,
+   "geo": [
+    28.4821,
+    34.495
+   ]
+  },
+  {
+   "slug": "dakar",
+   "rows": 26,
+   "geo": [
+    14.6937,
+    -17.4441
+   ]
+  },
+  {
+   "slug": "dakhla",
+   "rows": 2,
+   "geo": null
+  },
+  {
+   "slug": "dallas",
+   "rows": 110,
+   "geo": [
+    32.7831,
+    -96.8067
+   ]
+  },
+  {
+   "slug": "damascus",
+   "rows": 35,
+   "geo": [
+    33.5102,
+    36.2913
+   ]
+  },
+  {
+   "slug": "dammam",
+   "rows": 123,
+   "geo": [
+    26.4344,
+    50.1033
+   ]
+  },
+  {
+   "slug": "dar-es-salaam",
+   "rows": 47,
+   "geo": [
+    -6.8235,
+    39.2695
+   ]
+  },
+  {
+   "slug": "darwin",
+   "rows": 63,
+   "geo": [
+    -12.4611,
+    130.8418
+   ]
+  },
+  {
+   "slug": "davao-city",
+   "rows": 37,
+   "geo": [
+    7.0731,
+    125.6128
+   ]
+  },
+  {
+   "slug": "davos",
+   "rows": 20,
+   "geo": [
+    46.8043,
+    9.8372
+   ]
+  },
+  {
+   "slug": "deauville",
+   "rows": 51,
+   "geo": [
+    49.357,
+    0.0699
+   ]
+  },
+  {
+   "slug": "debrecen",
+   "rows": 63,
+   "geo": [
+    47.5317,
+    21.6244
+   ]
+  },
+  {
+   "slug": "delft",
+   "rows": 44,
+   "geo": [
+    52.0114017,
+    4.35839
+   ]
+  },
+  {
+   "slug": "delphi",
+   "rows": 43,
+   "geo": [
+    38.6252,
+    23.8427
+   ]
+  },
+  {
+   "slug": "denpasar",
+   "rows": 119,
+   "geo": [
+    -8.65,
+    115.2167
+   ]
+  },
+  {
+   "slug": "denver",
+   "rows": 114,
+   "geo": [
+    39.7392,
+    -104.9847
+   ]
+  },
+  {
+   "slug": "derry",
+   "rows": 37,
+   "geo": [
+    54.9981,
+    -7.3093
+   ]
+  },
+  {
+   "slug": "detroit",
+   "rows": 53,
+   "geo": [
+    42.3314,
+    -83.0457
+   ]
+  },
+  {
+   "slug": "dhaka",
+   "rows": 93,
+   "geo": [
+    23.7104,
+    90.4074
+   ]
+  },
+  {
+   "slug": "diani-beach",
+   "rows": 16,
+   "geo": [
+    -4.2777,
+    39.5941
+   ]
+  },
+  {
+   "slug": "dijon",
+   "rows": 55,
+   "geo": [
+    47.3134,
+    5.0139
+   ]
+  },
+  {
+   "slug": "dili",
+   "rows": 6,
+   "geo": [
+    -8.5586,
+    125.5736
+   ]
+  },
+  {
+   "slug": "dinant",
+   "rows": 29,
+   "geo": [
+    50.2581,
+    4.9117
+   ]
+  },
+  {
+   "slug": "dingle",
+   "rows": 43,
+   "geo": [
+    52.1408,
+    -10.2689
+   ]
+  },
+  {
+   "slug": "diyarbakir",
+   "rows": 37,
+   "geo": null
+  },
+  {
+   "slug": "djenne",
+   "rows": 1,
+   "geo": [
+    13.9061,
+    -4.5533
+   ]
+  },
+  {
+   "slug": "djerba",
+   "rows": 5,
+   "geo": [
+    33.8,
+    10.9
+   ]
+  },
+  {
+   "slug": "djibouti-city",
+   "rows": 2,
+   "geo": null
+  },
+  {
+   "slug": "dnipro",
+   "rows": 56,
+   "geo": [
+    48.4666,
+    35.0407
+   ]
+  },
+  {
+   "slug": "dodoma",
+   "rows": 3,
+   "geo": [
+    -6.1722,
+    35.7395
+   ]
+  },
+  {
+   "slug": "doha",
+   "rows": 156,
+   "geo": [
+    25.2855,
+    51.531
+   ]
+  },
+  {
+   "slug": "dolisie",
+   "rows": 0,
+   "geo": null
+  },
+  {
+   "slug": "douala",
+   "rows": 5,
+   "geo": [
+    4.0483,
+    9.7043
+   ]
+  },
+  {
+   "slug": "dresden",
+   "rows": 158,
+   "geo": [
+    51.0509,
+    13.7383
+   ]
+  },
+  {
+   "slug": "druskininkai",
+   "rows": 37,
+   "geo": [
+    54.0157,
+    23.987
+   ]
+  },
+  {
+   "slug": "dublin",
+   "rows": 251,
+   "geo": [
+    53.3331,
+    -6.2489
+   ]
+  },
+  {
+   "slug": "dubrovnik",
+   "rows": 121,
+   "geo": [
+    42.6412,
+    18.1091
+   ]
+  },
+  {
+   "slug": "dudhrej",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "dunedin",
+   "rows": 52,
+   "geo": [
+    -45.8742,
+    170.5036
+   ]
+  },
+  {
+   "slug": "durban",
+   "rows": 61,
+   "geo": [
+    -29.8579,
+    31.0292
+   ]
+  },
+  {
+   "slug": "durres",
+   "rows": 45,
+   "geo": [
+    41.3235,
+    19.4547
+   ]
+  },
+  {
+   "slug": "dushanbe",
+   "rows": 27,
+   "geo": [
+    38.5358,
+    68.779
+   ]
+  },
+  {
+   "slug": "dusseldorf",
+   "rows": 181,
+   "geo": [
+    51.2232,
+    6.7793
+   ]
+  },
+  {
+   "slug": "echternach",
+   "rows": 15,
+   "geo": [
+    49.8121,
+    6.4185
+   ]
+  },
+  {
+   "slug": "edinburgh",
+   "rows": 257,
+   "geo": [
+    55.9521,
+    -3.1965
+   ]
+  },
+  {
+   "slug": "edmonton",
+   "rows": 44,
+   "geo": [
+    53.5501,
+    -113.4687
+   ]
+  },
+  {
+   "slug": "eger",
+   "rows": 61,
+   "geo": [
+    47.9027,
+    20.3733
+   ]
+  },
+  {
+   "slug": "eilat",
+   "rows": 78,
+   "geo": [
+    29.5581,
+    34.9482
+   ]
+  },
+  {
+   "slug": "eindhoven",
+   "rows": 54,
+   "geo": null
+  },
+  {
+   "slug": "el-calafate",
+   "rows": 46,
+   "geo": [
+    -50.3407,
+    -72.2768
+   ]
+  },
+  {
+   "slug": "el-gouna",
+   "rows": 13,
+   "geo": [
+    27.3942,
+    33.6782
+   ]
+  },
+  {
+   "slug": "el-nido",
+   "rows": 45,
+   "geo": [
+    11.1858,
+    119.3956
+   ]
+  },
+  {
+   "slug": "el-tunco",
+   "rows": 15,
+   "geo": null
+  },
+  {
+   "slug": "el-valle-de-anton",
+   "rows": 17,
+   "geo": null
+  },
+  {
+   "slug": "eldoret",
+   "rows": 7,
+   "geo": [
+    0.5204,
+    35.2699
+   ]
+  },
+  {
+   "slug": "encarnacion",
+   "rows": 24,
+   "geo": [
+    -27.3318,
+    -55.8666
+   ]
+  },
+  {
+   "slug": "english-harbour",
+   "rows": 13,
+   "geo": [
+    17.0164,
+    -61.7674
+   ]
+  },
+  {
+   "slug": "entebbe",
+   "rows": 12,
+   "geo": [
+    0.0562,
+    32.4795
+   ]
+  },
+  {
+   "slug": "erbil",
+   "rows": 53,
+   "geo": [
+    36.1912,
+    44.0094
+   ]
+  },
+  {
+   "slug": "esch-sur-alzette",
+   "rows": 13,
+   "geo": [
+    49.4958,
+    5.9806
+   ]
+  },
+  {
+   "slug": "essaouira",
+   "rows": 29,
+   "geo": [
+    31.5125,
+    -9.77
+   ]
+  },
+  {
+   "slug": "evora",
+   "rows": 44,
+   "geo": [
+    38.5659,
+    -7.904
+   ]
+  },
+  {
+   "slug": "exuma",
+   "rows": 6,
+   "geo": [
+    23.5748,
+    -75.8897
+   ]
+  },
+  {
+   "slug": "eze",
+   "rows": 21,
+   "geo": [
+    43.728,
+    7.3619
+   ]
+  },
+  {
+   "slug": "ezulwini",
+   "rows": 4,
+   "geo": [
+    -26.4,
+    31.1667
+   ]
+  },
+  {
+   "slug": "fahaheel",
+   "rows": 14,
+   "geo": null
+  },
+  {
+   "slug": "faisalabad",
+   "rows": 63,
+   "geo": [
+    31.4155,
+    73.0897
+   ]
+  },
+  {
+   "slug": "famagusta",
+   "rows": 17,
+   "geo": [
+    35.1249,
+    33.9413
+   ]
+  },
+  {
+   "slug": "faro",
+   "rows": 52,
+   "geo": [
+    37.0187,
+    -7.9272
+   ]
+  },
+  {
+   "slug": "fes",
+   "rows": 45,
+   "geo": [
+    34.0331,
+    -5.0003
+   ]
+  },
+  {
+   "slug": "fethiye",
+   "rows": 78,
+   "geo": null
+  },
+  {
+   "slug": "flam",
+   "rows": 18,
+   "geo": [
+    60.8371,
+    7.1219
+   ]
+  },
+  {
+   "slug": "flic-en-flac",
+   "rows": 14,
+   "geo": [
+    -20.278,
+    57.372
+   ]
+  },
+  {
+   "slug": "flores",
+   "rows": 9,
+   "geo": [
+    16.9226,
+    -89.8994
+   ]
+  },
+  {
+   "slug": "florianopolis",
+   "rows": 53,
+   "geo": [
+    -27.5967,
+    -48.5492
+   ]
+  },
+  {
+   "slug": "forest-block",
+   "rows": 3,
+   "geo": null
+  },
+  {
+   "slug": "fort-de-france",
+   "rows": 19,
+   "geo": null
+  },
+  {
+   "slug": "fort-portal",
+   "rows": 6,
+   "geo": [
+    0.6617,
+    30.2748
+   ]
+  },
+  {
+   "slug": "fort-william",
+   "rows": 32,
+   "geo": [
+    56.8165,
+    -5.1121
+   ]
+  },
+  {
+   "slug": "fortaleza",
+   "rows": 52,
+   "geo": [
+    -3.7172,
+    -38.5431
+   ]
+  },
+  {
+   "slug": "foz-do-iguacu",
+   "rows": 50,
+   "geo": [
+    -25.5478,
+    -54.5881
+   ]
+  },
+  {
+   "slug": "francistown",
+   "rows": 0,
+   "geo": [
+    -21.17,
+    27.5078
+   ]
+  },
+  {
+   "slug": "frankfurt",
+   "rows": 217,
+   "geo": [
+    50.1155,
+    8.6842
+   ]
+  },
+  {
+   "slug": "freeport",
+   "rows": 8,
+   "geo": [
+    26.5333,
+    -78.7
+   ]
+  },
+  {
+   "slug": "freetown",
+   "rows": 2,
+   "geo": [
+    8.4871,
+    -13.2356
+   ]
+  },
+  {
+   "slug": "freiburg",
+   "rows": 74,
+   "geo": [
+    47.9959,
+    7.8522
+   ]
+  },
+  {
+   "slug": "fukuoka",
+   "rows": 99,
+   "geo": [
+    33.6,
+    130.4167
+   ]
+  },
+  {
+   "slug": "funafuti",
+   "rows": 1,
+   "geo": [
+    -8.5243,
+    179.1942
+   ]
+  },
+  {
+   "slug": "funchal",
+   "rows": 152,
+   "geo": [
+    32.6657,
+    -16.9255
+   ]
+  },
+  {
+   "slug": "fussen",
+   "rows": 55,
+   "geo": [
+    47.5714,
+    10.7017
+   ]
+  },
+  {
+   "slug": "gaborone",
+   "rows": 16,
+   "geo": [
+    -24.6545,
+    25.9086
+   ]
+  },
+  {
+   "slug": "galle",
+   "rows": 58,
+   "geo": [
+    6.0461,
+    80.2103
+   ]
+  },
+  {
+   "slug": "galway",
+   "rows": 101,
+   "geo": [
+    53.2724,
+    -9.051
+   ]
+  },
+  {
+   "slug": "ganja",
+   "rows": 8,
+   "geo": [
+    40.6816,
+    46.3613
+   ]
+  },
+  {
+   "slug": "ganvie",
+   "rows": 0,
+   "geo": [
+    6.4644,
+    2.3929
+   ]
+  },
+  {
+   "slug": "garmisch-partenkirchen",
+   "rows": 68,
+   "geo": [
+    47.4921,
+    11.0958
+   ]
+  },
+  {
+   "slug": "gaza-city",
+   "rows": 3,
+   "geo": null
+  },
+  {
+   "slug": "gaziantep",
+   "rows": 106,
+   "geo": null
+  },
+  {
+   "slug": "gdansk",
+   "rows": 199,
+   "geo": [
+    54.3523,
+    18.6491
+   ]
+  },
+  {
+   "slug": "geiranger",
+   "rows": 19,
+   "geo": [
+    62.1019,
+    7.2072
+   ]
+  },
+  {
+   "slug": "geneva",
+   "rows": 119,
+   "geo": [
+    46.2022,
+    6.1457
+   ]
+  },
+  {
+   "slug": "george-town-2",
+   "rows": 14,
+   "geo": null
+  },
+  {
+   "slug": "george-town-3",
+   "rows": 98,
+   "geo": [
+    5.4112,
+    100.3354
+   ]
+  },
+  {
+   "slug": "georgetown",
+   "rows": 9,
+   "geo": [
+    6.8045,
+    -58.1553
+   ]
+  },
+  {
+   "slug": "ghadames",
+   "rows": 0,
+   "geo": [
+    30.1337,
+    9.5007
+   ]
+  },
+  {
+   "slug": "ghardaia",
+   "rows": 2,
+   "geo": [
+    32.4909,
+    3.6735
+   ]
+  },
+  {
+   "slug": "ghent",
+   "rows": 126,
+   "geo": [
+    51.05,
+    3.7167
+   ]
+  },
+  {
+   "slug": "gibraltar",
+   "rows": 44,
+   "geo": [
+    36.1285933,
+    -5.3474761
+   ]
+  },
+  {
+   "slug": "giethoorn",
+   "rows": 28,
+   "geo": null
+  },
+  {
+   "slug": "girona",
+   "rows": 62,
+   "geo": [
+    41.9831,
+    2.8249
+   ]
+  },
+  {
+   "slug": "giza",
+   "rows": 54,
+   "geo": [
+    30.0094,
+    31.2086
+   ]
+  },
+  {
+   "slug": "gjakova",
+   "rows": 4,
+   "geo": [
+    42.3803,
+    20.4308
+   ]
+  },
+  {
+   "slug": "gjirokaster",
+   "rows": 37,
+   "geo": [
+    40.0758,
+    20.1389
+   ]
+  },
+  {
+   "slug": "glasgow",
+   "rows": 182,
+   "geo": [
+    55.8651,
+    -4.2576
+   ]
+  },
+  {
+   "slug": "gold-coast",
+   "rows": 133,
+   "geo": [
+    -28.0003,
+    153.4309
+   ]
+  },
+  {
+   "slug": "gondar",
+   "rows": 4,
+   "geo": [
+    12.6,
+    37.4667
+   ]
+  },
+  {
+   "slug": "goreme",
+   "rows": 95,
+   "geo": null
+  },
+  {
+   "slug": "gothenburg",
+   "rows": 119,
+   "geo": [
+    57.7072,
+    11.9668
+   ]
+  },
+  {
+   "slug": "gqeberha",
+   "rows": 47,
+   "geo": [
+    -33.9611,
+    25.6149
+   ]
+  },
+  {
+   "slug": "granada-es",
+   "rows": 222,
+   "geo": [
+    37.1882,
+    -3.6067
+   ]
+  },
+  {
+   "slug": "granada",
+   "rows": 21,
+   "geo": [
+    11.9306,
+    -85.9537
+   ]
+  },
+  {
+   "slug": "grand-anse",
+   "rows": 6,
+   "geo": [
+    12.0302,
+    -61.7516
+   ]
+  },
+  {
+   "slug": "grand-baie",
+   "rows": 31,
+   "geo": [
+    -20.0182,
+    57.5802
+   ]
+  },
+  {
+   "slug": "grand-bassam",
+   "rows": 4,
+   "geo": null
+  },
+  {
+   "slug": "graz",
+   "rows": 129,
+   "geo": [
+    47.0673,
+    15.442
+   ]
+  },
+  {
+   "slug": "grindavik",
+   "rows": 28,
+   "geo": [
+    63.8385,
+    -22.4393
+   ]
+  },
+  {
+   "slug": "grindelwald",
+   "rows": 20,
+   "geo": [
+    46.624,
+    8.036
+   ]
+  },
+  {
+   "slug": "grodno",
+   "rows": 34,
+   "geo": [
+    53.6287,
+    23.8942
+   ]
+  },
+  {
+   "slug": "groningen",
+   "rows": 51,
+   "geo": null
+  },
+  {
+   "slug": "guadalajara",
+   "rows": 138,
+   "geo": [
+    20.6774,
+    -103.3475
+   ]
+  },
+  {
+   "slug": "guanajuato",
+   "rows": 32,
+   "geo": [
+    21.0186,
+    -101.2591
+   ]
+  },
+  {
+   "slug": "guangzhou",
+   "rows": 31,
+   "geo": [
+    23.1167,
+    113.25
+   ]
+  },
+  {
+   "slug": "guatemala-city",
+   "rows": 63,
+   "geo": [
+    14.6407,
+    -90.5133
+   ]
+  },
+  {
+   "slug": "guayaquil",
+   "rows": 71,
+   "geo": [
+    -2.1962,
+    -79.8862
+   ]
+  },
+  {
+   "slug": "guilin",
+   "rows": 16,
+   "geo": [
+    25.2802,
+    110.2964
+   ]
+  },
+  {
+   "slug": "guimaraes",
+   "rows": 44,
+   "geo": [
+    41.4444,
+    -8.2962
+   ]
+  },
+  {
+   "slug": "guntur",
+   "rows": 3,
+   "geo": [
+    16.2997,
+    80.4573
+   ]
+  },
+  {
+   "slug": "gustavia",
+   "rows": 3,
+   "geo": null
+  },
+  {
+   "slug": "gyeongju",
+   "rows": 50,
+   "geo": [
+    35.8428,
+    129.2117
+   ]
+  },
+  {
+   "slug": "gyor",
+   "rows": 57,
+   "geo": [
+    47.6833,
+    17.6351
+   ]
+  },
+  {
+   "slug": "gyumri",
+   "rows": 14,
+   "geo": [
+    40.7931,
+    43.8464
+   ]
+  },
+  {
+   "slug": "haarlem",
+   "rows": 40,
+   "geo": null
+  },
+  {
+   "slug": "hadibu",
+   "rows": 1,
+   "geo": [
+    12.6488,
+    54.0189
+   ]
+  },
+  {
+   "slug": "hagatna",
+   "rows": 26,
+   "geo": null
+  },
+  {
+   "slug": "hai-phong",
+   "rows": 64,
+   "geo": null
+  },
+  {
+   "slug": "haifa",
+   "rows": 107,
+   "geo": [
+    32.813,
+    34.9993
+   ]
+  },
+  {
+   "slug": "hail",
+   "rows": 24,
+   "geo": null
+  },
+  {
+   "slug": "hakone",
+   "rows": 62,
+   "geo": [
+    35.1895,
+    139.0265
+   ]
+  },
+  {
+   "slug": "haldwani",
+   "rows": 9,
+   "geo": [
+    29.2182644,
+    79.5129767
+   ]
+  },
+  {
+   "slug": "halifax",
+   "rows": 42,
+   "geo": [
+    44.6427,
+    -63.5769
+   ]
+  },
+  {
+   "slug": "hallstatt",
+   "rows": 42,
+   "geo": [
+    47.5623,
+    13.6491
+   ]
+  },
+  {
+   "slug": "hama",
+   "rows": 6,
+   "geo": [
+    35.1318,
+    36.7578
+   ]
+  },
+  {
+   "slug": "hamburg",
+   "rows": 275,
+   "geo": [
+    53.5507,
+    9.993
+   ]
+  },
+  {
+   "slug": "hamilton",
+   "rows": 19,
+   "geo": null
+  },
+  {
+   "slug": "hammamet",
+   "rows": 6,
+   "geo": [
+    36.4,
+    10.6167
+   ]
+  },
+  {
+   "slug": "hanga-roa",
+   "rows": 19,
+   "geo": [
+    -27.1525,
+    -109.4244
+   ]
+  },
+  {
+   "slug": "hangzhou",
+   "rows": 26,
+   "geo": [
+    30.2936,
+    120.1614
+   ]
+  },
+  {
+   "slug": "hanoi",
+   "rows": 165,
+   "geo": [
+    21.0245,
+    105.8412
+   ]
+  },
+  {
+   "slug": "hanover",
+   "rows": 107,
+   "geo": [
+    52.3705,
+    9.7332
+   ]
+  },
+  {
+   "slug": "harar",
+   "rows": 3,
+   "geo": [
+    9.3139,
+    42.1181
+   ]
+  },
+  {
+   "slug": "harare",
+   "rows": 19,
+   "geo": [
+    -17.8277,
+    31.0534
+   ]
+  },
+  {
+   "slug": "harbin",
+   "rows": 6,
+   "geo": [
+    45.75,
+    126.65
+   ]
+  },
+  {
+   "slug": "harbour-island",
+   "rows": 5,
+   "geo": [
+    25.5022,
+    -76.6363
+   ]
+  },
+  {
+   "slug": "hargeisa",
+   "rows": 0,
+   "geo": [
+    9.56,
+    44.065
+   ]
+  },
+  {
+   "slug": "havana",
+   "rows": 23,
+   "geo": [
+    23.133,
+    -82.383
+   ]
+  },
+  {
+   "slug": "hawalli",
+   "rows": 5,
+   "geo": [
+    29.3328,
+    48.0286
+   ]
+  },
+  {
+   "slug": "hawassa",
+   "rows": 2,
+   "geo": [
+    7.0621,
+    38.4763
+   ]
+  },
+  {
+   "slug": "hebron",
+   "rows": 5,
+   "geo": null
+  },
+  {
+   "slug": "heidelberg",
+   "rows": 75,
+   "geo": [
+    49.4077,
+    8.6908
+   ]
+  },
+  {
+   "slug": "helsing-r",
+   "rows": 20,
+   "geo": [
+    56.0361,
+    12.6136
+   ]
+  },
+  {
+   "slug": "helsingborg",
+   "rows": 33,
+   "geo": [
+    56.0467,
+    12.6944
+   ]
+  },
+  {
+   "slug": "helsinki",
+   "rows": 159,
+   "geo": [
+    60.1695,
+    24.9354
+   ]
+  },
+  {
+   "slug": "heraklion",
+   "rows": 134,
+   "geo": [
+    35.3279,
+    25.1434
+   ]
+  },
+  {
+   "slug": "herceg-novi",
+   "rows": 25,
+   "geo": [
+    42.4531,
+    18.5375
+   ]
+  },
+  {
+   "slug": "hermanus",
+   "rows": 25,
+   "geo": [
+    -34.4187,
+    19.2345
+   ]
+  },
+  {
+   "slug": "heviz",
+   "rows": 51,
+   "geo": [
+    46.7903,
+    17.1841
+   ]
+  },
+  {
+   "slug": "hiroshima",
+   "rows": 79,
+   "geo": [
+    34.4,
+    132.45
+   ]
+  },
+  {
+   "slug": "ho-chi-minh-city",
+   "rows": 159,
+   "geo": [
+    10.823,
+    106.6296
+   ]
+  },
+  {
+   "slug": "hobart",
+   "rows": 79,
+   "geo": [
+    -42.8794,
+    147.3294
+   ]
+  },
+  {
+   "slug": "hofn",
+   "rows": 24,
+   "geo": [
+    64.2539,
+    -15.2121
+   ]
+  },
+  {
+   "slug": "hoi-an",
+   "rows": 148,
+   "geo": [
+    15.8794,
+    108.335
+   ]
+  },
+  {
+   "slug": "holetown",
+   "rows": 17,
+   "geo": [
+    13.1867,
+    -59.6381
+   ]
+  },
+  {
+   "slug": "homs",
+   "rows": 9,
+   "geo": [
+    34.724,
+    36.7256
+   ]
+  },
+  {
+   "slug": "honfleur",
+   "rows": 46,
+   "geo": [
+    49.4198,
+    0.2329
+   ]
+  },
+  {
+   "slug": "hong-kong",
+   "rows": 103,
+   "geo": null
+  },
+  {
+   "slug": "honiara",
+   "rows": 1,
+   "geo": [
+    -9.4333,
+    159.95
+   ]
+  },
+  {
+   "slug": "honolulu",
+   "rows": 97,
+   "geo": [
+    21.3069,
+    -157.8583
+   ]
+  },
+  {
+   "slug": "houston",
+   "rows": 132,
+   "geo": [
+    29.7633,
+    -95.3633
+   ]
+  },
+  {
+   "slug": "hua-hin",
+   "rows": 67,
+   "geo": [
+    12.5707,
+    99.9588
+   ]
+  },
+  {
+   "slug": "hualien",
+   "rows": 95,
+   "geo": [
+    23.9769,
+    121.6044
+   ]
+  },
+  {
+   "slug": "huaraz",
+   "rows": 14,
+   "geo": [
+    -9.5261,
+    -77.5287
+   ]
+  },
+  {
+   "slug": "hue",
+   "rows": 83,
+   "geo": [
+    16.4619,
+    107.5955
+   ]
+  },
+  {
+   "slug": "hurghada",
+   "rows": 74,
+   "geo": [
+    27.2574,
+    33.8129
+   ]
+  },
+  {
+   "slug": "huye",
+   "rows": 1,
+   "geo": [
+    -2.5805,
+    29.716
+   ]
+  },
+  {
+   "slug": "hvar",
+   "rows": 34,
+   "geo": [
+    43.1725,
+    16.4428
+   ]
+  },
+  {
+   "slug": "hydra",
+   "rows": 18,
+   "geo": [
+    37.3498,
+    23.4656
+   ]
+  },
+  {
+   "slug": "iasi",
+   "rows": 70,
+   "geo": [
+    47.1667,
+    27.6
+   ]
+  },
+  {
+   "slug": "ibadan",
+   "rows": 11,
+   "geo": [
+    7.3776,
+    3.9059
+   ]
+  },
+  {
+   "slug": "ibiza",
+   "rows": 99,
+   "geo": [
+    38.9088,
+    1.433
+   ]
+  },
+  {
+   "slug": "incheon",
+   "rows": 60,
+   "geo": [
+    37.4565,
+    126.7052
+   ]
+  },
+  {
+   "slug": "indianapolis",
+   "rows": 48,
+   "geo": [
+    39.7684,
+    -86.158
+   ]
+  },
+  {
+   "slug": "innsbruck",
+   "rows": 92,
+   "geo": [
+    47.2627,
+    11.3945
+   ]
+  },
+  {
+   "slug": "interlaken",
+   "rows": 67,
+   "geo": [
+    46.6839,
+    7.8664
+   ]
+  },
+  {
+   "slug": "inverness",
+   "rows": 47,
+   "geo": [
+    57.4791,
+    -4.224
+   ]
+  },
+  {
+   "slug": "ipoh",
+   "rows": 72,
+   "geo": [
+    4.5841,
+    101.0829
+   ]
+  },
+  {
+   "slug": "iquitos",
+   "rows": 21,
+   "geo": [
+    -3.7481,
+    -73.2529
+   ]
+  },
+  {
+   "slug": "irbid",
+   "rows": 57,
+   "geo": [
+    32.5556,
+    35.85
+   ]
+  },
+  {
+   "slug": "isafjor-ur",
+   "rows": 10,
+   "geo": [
+    66.0747,
+    -23.135
+   ]
+  },
+  {
+   "slug": "isfahan",
+   "rows": 45,
+   "geo": [
+    32.6525,
+    51.6746
+   ]
+  },
+  {
+   "slug": "islamabad",
+   "rows": 111,
+   "geo": [
+    33.7215,
+    73.0433
+   ]
+  },
+  {
+   "slug": "istanbul",
+   "rows": 383,
+   "geo": null
+  },
+  {
+   "slug": "izmir",
+   "rows": 147,
+   "geo": null
+  },
+  {
+   "slug": "jacmel",
+   "rows": 1,
+   "geo": [
+    18.2357,
+    -72.5369
+   ]
+  },
+  {
+   "slug": "jajce",
+   "rows": 18,
+   "geo": [
+    44.342,
+    17.2706
+   ]
+  },
+  {
+   "slug": "jakarta",
+   "rows": 161,
+   "geo": [
+    -6.2146,
+    106.8451
+   ]
+  },
+  {
+   "slug": "jeddah",
+   "rows": 203,
+   "geo": [
+    21.4901,
+    39.1862
+   ]
+  },
+  {
+   "slug": "jeju",
+   "rows": 81,
+   "geo": [
+    33.5097,
+    126.5219
+   ]
+  },
+  {
+   "slug": "jerash",
+   "rows": 17,
+   "geo": [
+    32.2808,
+    35.8993
+   ]
+  },
+  {
+   "slug": "jerez-de-la-frontera",
+   "rows": 66,
+   "geo": [
+    36.6865,
+    -6.1361
+   ]
+  },
+  {
+   "slug": "jericho",
+   "rows": 12,
+   "geo": null
+  },
+  {
+   "slug": "jericoacoara",
+   "rows": 28,
+   "geo": [
+    -2.8002,
+    -40.5164
+   ]
+  },
+  {
+   "slug": "jerusalem",
+   "rows": 133,
+   "geo": [
+    31.769,
+    35.2163
+   ]
+  },
+  {
+   "slug": "jinja",
+   "rows": 10,
+   "geo": [
+    0.439,
+    33.2032
+   ]
+  },
+  {
+   "slug": "johannesburg",
+   "rows": 82,
+   "geo": [
+    -26.2023,
+    28.0436
+   ]
+  },
+  {
+   "slug": "johor-bahru",
+   "rows": 121,
+   "geo": [
+    1.4655,
+    103.7578
+   ]
+  },
+  {
+   "slug": "jounieh",
+   "rows": 9,
+   "geo": [
+    33.9808,
+    35.6178
+   ]
+  },
+  {
+   "slug": "juba",
+   "rows": 0,
+   "geo": [
+    4.8517,
+    31.5825
+   ]
+  },
+  {
+   "slug": "jurmala",
+   "rows": 60,
+   "geo": [
+    56.968,
+    23.7704
+   ]
+  },
+  {
+   "slug": "kabul",
+   "rows": 20,
+   "geo": [
+    34.5281,
+    69.1723
+   ]
+  },
+  {
+   "slug": "kalambaka",
+   "rows": 50,
+   "geo": [
+    39.7044,
+    21.6269
+   ]
+  },
+  {
+   "slug": "kaliningrad",
+   "rows": 64,
+   "geo": [
+    54.7064,
+    20.511
+   ]
+  },
+  {
+   "slug": "kamianets-podilskyi",
+   "rows": 35,
+   "geo": [
+    48.695,
+    26.609
+   ]
+  },
+  {
+   "slug": "kampala",
+   "rows": 49,
+   "geo": [
+    0.3163,
+    32.5822
+   ]
+  },
+  {
+   "slug": "kampot",
+   "rows": 29,
+   "geo": [
+    10.6104,
+    104.1814
+   ]
+  },
+  {
+   "slug": "kanazawa",
+   "rows": 73,
+   "geo": [
+    36.6,
+    136.6167
+   ]
+  },
+  {
+   "slug": "kandy",
+   "rows": 61,
+   "geo": [
+    7.2906,
+    80.6336
+   ]
+  },
+  {
+   "slug": "kano",
+   "rows": 8,
+   "geo": [
+    12.0001,
+    8.5167
+   ]
+  },
+  {
+   "slug": "kansas-city",
+   "rows": 35,
+   "geo": [
+    39.0997,
+    -94.5786
+   ]
+  },
+  {
+   "slug": "kaohsiung",
+   "rows": 147,
+   "geo": [
+    22.6163,
+    120.3133
+   ]
+  },
+  {
+   "slug": "karachi",
+   "rows": 121,
+   "geo": [
+    24.8608,
+    67.0104
+   ]
+  },
+  {
+   "slug": "karakol",
+   "rows": 11,
+   "geo": [
+    42.4905,
+    78.392
+   ]
+  },
+  {
+   "slug": "karatu",
+   "rows": 1,
+   "geo": [
+    -3.3333,
+    35.6667
+   ]
+  },
+  {
+   "slug": "karbala",
+   "rows": 11,
+   "geo": [
+    32.616,
+    44.0249
+   ]
+  },
+  {
+   "slug": "karlovy-vary",
+   "rows": 79,
+   "geo": [
+    50.2327,
+    12.8712
+   ]
+  },
+  {
+   "slug": "kasane",
+   "rows": 2,
+   "geo": [
+    -17.8016,
+    25.1602
+   ]
+  },
+  {
+   "slug": "kathgodam",
+   "rows": 4,
+   "geo": [
+    29.2693264,
+    79.5441198
+   ]
+  },
+  {
+   "slug": "kathmandu",
+   "rows": 90,
+   "geo": [
+    27.7017,
+    85.3206
+   ]
+  },
+  {
+   "slug": "katowice",
+   "rows": 83,
+   "geo": [
+    50.2597,
+    19.0217
+   ]
+  },
+  {
+   "slug": "kaunas",
+   "rows": 103,
+   "geo": [
+    54.9016,
+    23.9091
+   ]
+  },
+  {
+   "slug": "kayseri",
+   "rows": 75,
+   "geo": null
+  },
+  {
+   "slug": "kazan",
+   "rows": 82,
+   "geo": [
+    55.7887,
+    49.1221
+   ]
+  },
+  {
+   "slug": "keren",
+   "rows": 1,
+   "geo": [
+    15.7779,
+    38.4511
+   ]
+  },
+  {
+   "slug": "kerman",
+   "rows": 16,
+   "geo": [
+    30.2832,
+    57.0788
+   ]
+  },
+  {
+   "slug": "key-west",
+   "rows": 44,
+   "geo": [
+    24.5552,
+    -81.7816
+   ]
+  },
+  {
+   "slug": "kharkiv",
+   "rows": 68,
+   "geo": [
+    49.9818,
+    36.2548
+   ]
+  },
+  {
+   "slug": "khartoum",
+   "rows": 11,
+   "geo": [
+    15.5518,
+    32.5324
+   ]
+  },
+  {
+   "slug": "khasab",
+   "rows": 5,
+   "geo": [
+    26.1799,
+    56.2477
+   ]
+  },
+  {
+   "slug": "khiva",
+   "rows": 16,
+   "geo": [
+    41.3856,
+    60.3641
+   ]
+  },
+  {
+   "slug": "khobar",
+   "rows": 72,
+   "geo": [
+    26.2794,
+    50.2083
+   ]
+  },
+  {
+   "slug": "khujand",
+   "rows": 11,
+   "geo": [
+    40.2826,
+    69.6222
+   ]
+  },
+  {
+   "slug": "kigali",
+   "rows": 32,
+   "geo": [
+    -1.95,
+    30.0588
+   ]
+  },
+  {
+   "slug": "kilkenny",
+   "rows": 46,
+   "geo": [
+    52.6542,
+    -7.2522
+   ]
+  },
+  {
+   "slug": "killarney",
+   "rows": 51,
+   "geo": [
+    52.0598,
+    -9.5086
+   ]
+  },
+  {
+   "slug": "kinderdijk",
+   "rows": 14,
+   "geo": null
+  },
+  {
+   "slug": "kingston",
+   "rows": 23,
+   "geo": [
+    17.997,
+    -76.7936
+   ]
+  },
+  {
+   "slug": "kingstown",
+   "rows": 9,
+   "geo": [
+    13.1553,
+    -61.2274
+   ]
+  },
+  {
+   "slug": "kinsale",
+   "rows": 27,
+   "geo": [
+    51.7075,
+    -8.5306
+   ]
+  },
+  {
+   "slug": "kinshasa",
+   "rows": 8,
+   "geo": null
+  },
+  {
+   "slug": "kiruna",
+   "rows": 13,
+   "geo": [
+    67.8557,
+    20.2251
+   ]
+  },
+  {
+   "slug": "kisangani",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "kish-island",
+   "rows": 10,
+   "geo": [
+    26.5374,
+    53.9682
+   ]
+  },
+  {
+   "slug": "kismayo",
+   "rows": 2,
+   "geo": [
+    -0.3582,
+    42.5454
+   ]
+  },
+  {
+   "slug": "kisumu",
+   "rows": 13,
+   "geo": [
+    -0.1022,
+    34.7617
+   ]
+  },
+  {
+   "slug": "kitwe",
+   "rows": 1,
+   "geo": [
+    -12.8024,
+    28.2132
+   ]
+  },
+  {
+   "slug": "klagenfurt",
+   "rows": 48,
+   "geo": [
+    46.6247,
+    14.3053
+   ]
+  },
+  {
+   "slug": "klaipeda",
+   "rows": 56,
+   "geo": [
+    55.7068,
+    21.1391
+   ]
+  },
+  {
+   "slug": "knysna",
+   "rows": 28,
+   "geo": [
+    -34.0363,
+    23.0471
+   ]
+  },
+  {
+   "slug": "kobe",
+   "rows": 100,
+   "geo": [
+    34.6913,
+    135.183
+   ]
+  },
+  {
+   "slug": "koh-samui",
+   "rows": 111,
+   "geo": [
+    9.5467,
+    100.0621
+   ]
+  },
+  {
+   "slug": "konya",
+   "rows": 102,
+   "geo": null
+  },
+  {
+   "slug": "koper",
+   "rows": 33,
+   "geo": [
+    45.5482,
+    13.7296
+   ]
+  },
+  {
+   "slug": "koprivshtitsa",
+   "rows": 15,
+   "geo": [
+    42.6333,
+    24.35
+   ]
+  },
+  {
+   "slug": "korcula",
+   "rows": 21,
+   "geo": [
+    42.9604,
+    17.1352
+   ]
+  },
+  {
+   "slug": "koror",
+   "rows": 9,
+   "geo": null
+  },
+  {
+   "slug": "kosice",
+   "rows": 68,
+   "geo": [
+    48.7144,
+    21.258
+   ]
+  },
+  {
+   "slug": "kota-kinabalu",
+   "rows": 71,
+   "geo": [
+    5.9749,
+    116.0724
+   ]
+  },
+  {
+   "slug": "kotor",
+   "rows": 70,
+   "geo": [
+    42.4207,
+    18.7682
+   ]
+  },
+  {
+   "slug": "kpalime",
+   "rows": 4,
+   "geo": [
+    6.9,
+    0.6333
+   ]
+  },
+  {
+   "slug": "krabi",
+   "rows": 111,
+   "geo": [
+    8.0726,
+    98.9105
+   ]
+  },
+  {
+   "slug": "kragujevac",
+   "rows": 28,
+   "geo": [
+    44.0167,
+    20.9167
+   ]
+  },
+  {
+   "slug": "krakow",
+   "rows": 271,
+   "geo": [
+    50.0614,
+    19.9366
+   ]
+  },
+  {
+   "slug": "kralendijk",
+   "rows": 16,
+   "geo": null
+  },
+  {
+   "slug": "kranjska-gora",
+   "rows": 35,
+   "geo": [
+    46.4569,
+    13.7782
+   ]
+  },
+  {
+   "slug": "kribi",
+   "rows": 2,
+   "geo": [
+    2.9373,
+    9.9077
+   ]
+  },
+  {
+   "slug": "kristiansand",
+   "rows": 32,
+   "geo": [
+    58.1467,
+    7.9956
+   ]
+  },
+  {
+   "slug": "kruje",
+   "rows": 19,
+   "geo": [
+    41.5092,
+    19.7928
+   ]
+  },
+  {
+   "slug": "kuala-lumpur",
+   "rows": 156,
+   "geo": [
+    3.1412,
+    101.6865
+   ]
+  },
+  {
+   "slug": "kuching",
+   "rows": 65,
+   "geo": [
+    1.55,
+    110.3333
+   ]
+  },
+  {
+   "slug": "kumasi",
+   "rows": 18,
+   "geo": [
+    6.6885,
+    -1.6244
+   ]
+  },
+  {
+   "slug": "kunming",
+   "rows": 15,
+   "geo": [
+    25.0389,
+    102.7183
+   ]
+  },
+  {
+   "slug": "kuressaare",
+   "rows": 28,
+   "geo": [
+    58.2538,
+    22.4922
+   ]
+  },
+  {
+   "slug": "kusadasi",
+   "rows": 21,
+   "geo": null
+  },
+  {
+   "slug": "kutaisi",
+   "rows": 46,
+   "geo": [
+    42.2679,
+    42.6946
+   ]
+  },
+  {
+   "slug": "kutna-hora",
+   "rows": 43,
+   "geo": [
+    49.9484,
+    15.2682
+   ]
+  },
+  {
+   "slug": "kuwait-city",
+   "rows": 92,
+   "geo": [
+    29.367,
+    47.9743
+   ]
+  },
+  {
+   "slug": "kyiv",
+   "rows": 170,
+   "geo": [
+    50.4547,
+    30.5238
+   ]
+  },
+  {
+   "slug": "kyoto",
+   "rows": 135,
+   "geo": [
+    35.0211,
+    135.7538
+   ]
+  },
+  {
+   "slug": "kyrenia",
+   "rows": 19,
+   "geo": [
+    35.3363,
+    33.3173
+   ]
+  },
+  {
+   "slug": "la-ceiba",
+   "rows": 9,
+   "geo": [
+    15.7597,
+    -86.7822
+   ]
+  },
+  {
+   "slug": "la-digue",
+   "rows": 10,
+   "geo": [
+    -4.3554,
+    55.8353
+   ]
+  },
+  {
+   "slug": "la-fortuna",
+   "rows": 56,
+   "geo": [
+    10.4709,
+    -84.6453
+   ]
+  },
+  {
+   "slug": "la-paz",
+   "rows": 51,
+   "geo": [
+    -16.5,
+    -68.15
+   ]
+  },
+  {
+   "slug": "la-plata",
+   "rows": 39,
+   "geo": [
+    -34.9213,
+    -57.9544
+   ]
+  },
+  {
+   "slug": "la-rochelle",
+   "rows": 70,
+   "geo": [
+    46.1631,
+    -1.1522
+   ]
+  },
+  {
+   "slug": "la-romana",
+   "rows": 18,
+   "geo": [
+    18.4233,
+    -68.9664
+   ]
+  },
+  {
+   "slug": "la-serena",
+   "rows": 36,
+   "geo": [
+    -29.9059,
+    -71.2501
+   ]
+  },
+  {
+   "slug": "laayoune",
+   "rows": 5,
+   "geo": null
+  },
+  {
+   "slug": "labuan-bajo",
+   "rows": 52,
+   "geo": [
+    -8.4964,
+    119.8877
+   ]
+  },
+  {
+   "slug": "lagos-2",
+   "rows": 70,
+   "geo": [
+    37.102,
+    -8.6742
+   ]
+  },
+  {
+   "slug": "lagos",
+   "rows": 30,
+   "geo": [
+    6.4541,
+    3.3947
+   ]
+  },
+  {
+   "slug": "lahore",
+   "rows": 129,
+   "geo": [
+    31.558,
+    74.3507
+   ]
+  },
+  {
+   "slug": "lalibela",
+   "rows": 3,
+   "geo": [
+    12.0322,
+    39.0476
+   ]
+  },
+  {
+   "slug": "lamu",
+   "rows": 4,
+   "geo": [
+    -2.2717,
+    40.902
+   ]
+  },
+  {
+   "slug": "langkawi",
+   "rows": 73,
+   "geo": [
+    5.6833,
+    115.9333
+   ]
+  },
+  {
+   "slug": "larnaca",
+   "rows": 103,
+   "geo": [
+    34.9221,
+    33.6279
+   ]
+  },
+  {
+   "slug": "las-palmas",
+   "rows": 69,
+   "geo": [
+    28.1018,
+    -15.4157
+   ]
+  },
+  {
+   "slug": "las-vegas",
+   "rows": 141,
+   "geo": [
+    36.175,
+    -115.1372
+   ]
+  },
+  {
+   "slug": "latakia",
+   "rows": 7,
+   "geo": [
+    35.5312,
+    35.7909
+   ]
+  },
+  {
+   "slug": "lausanne",
+   "rows": 93,
+   "geo": [
+    46.516,
+    6.6328
+   ]
+  },
+  {
+   "slug": "lauterbrunnen",
+   "rows": 21,
+   "geo": [
+    46.5931,
+    7.9094
+   ]
+  },
+  {
+   "slug": "leeds",
+   "rows": 143,
+   "geo": [
+    53.7965,
+    -1.5478
+   ]
+  },
+  {
+   "slug": "leiden",
+   "rows": 46,
+   "geo": [
+    52.1518157,
+    4.4811089
+   ]
+  },
+  {
+   "slug": "leipzig",
+   "rows": 158,
+   "geo": [
+    51.3396,
+    12.3713
+   ]
+  },
+  {
+   "slug": "leon-2",
+   "rows": 3,
+   "geo": [
+    12.4353,
+    -86.8786
+   ]
+  },
+  {
+   "slug": "leon-3",
+   "rows": 67,
+   "geo": [
+    42.6,
+    -5.5703
+   ]
+  },
+  {
+   "slug": "leon",
+   "rows": 36,
+   "geo": [
+    21.1218,
+    -101.6825
+   ]
+  },
+  {
+   "slug": "leuven",
+   "rows": 45,
+   "geo": [
+    50.8796,
+    4.7009
+   ]
+  },
+  {
+   "slug": "levi",
+   "rows": 16,
+   "geo": [
+    67.8051,
+    24.7961
+   ]
+  },
+  {
+   "slug": "lhasa",
+   "rows": 6,
+   "geo": [
+    29.65,
+    91.1
+   ]
+  },
+  {
+   "slug": "liberia",
+   "rows": 27,
+   "geo": [
+    10.6352,
+    -85.4378
+   ]
+  },
+  {
+   "slug": "libreville",
+   "rows": 8,
+   "geo": [
+    0.3924,
+    9.4536
+   ]
+  },
+  {
+   "slug": "liege",
+   "rows": 56,
+   "geo": [
+    50.6337,
+    5.5675
+   ]
+  },
+  {
+   "slug": "liepaja",
+   "rows": 58,
+   "geo": [
+    56.5047,
+    21.0109
+   ]
+  },
+  {
+   "slug": "lille",
+   "rows": 159,
+   "geo": [
+    50.6339,
+    3.0551
+   ]
+  },
+  {
+   "slug": "lillehammer",
+   "rows": 17,
+   "geo": [
+    61.1151,
+    10.4663
+   ]
+  },
+  {
+   "slug": "lilongwe",
+   "rows": 3,
+   "geo": [
+    -13.9669,
+    33.7873
+   ]
+  },
+  {
+   "slug": "lima",
+   "rows": 120,
+   "geo": [
+    -12.0432,
+    -77.0282
+   ]
+  },
+  {
+   "slug": "limassol",
+   "rows": 83,
+   "geo": [
+    34.6841,
+    33.0379
+   ]
+  },
+  {
+   "slug": "limbe",
+   "rows": 3,
+   "geo": [
+    4.0236,
+    9.2061
+   ]
+  },
+  {
+   "slug": "limerick",
+   "rows": 57,
+   "geo": [
+    52.6647,
+    -8.6231
+   ]
+  },
+  {
+   "slug": "linz",
+   "rows": 66,
+   "geo": [
+    48.3064,
+    14.2861
+   ]
+  },
+  {
+   "slug": "lisbon",
+   "rows": 321,
+   "geo": [
+    38.7251,
+    -9.1498
+   ]
+  },
+  {
+   "slug": "liverpool",
+   "rows": 157,
+   "geo": [
+    53.4106,
+    -2.9779
+   ]
+  },
+  {
+   "slug": "livingstone",
+   "rows": 10,
+   "geo": [
+    -17.8419,
+    25.8543
+   ]
+  },
+  {
+   "slug": "ljubljana",
+   "rows": 150,
+   "geo": [
+    46.0511,
+    14.5051
+   ]
+  },
+  {
+   "slug": "lome",
+   "rows": 7,
+   "geo": [
+    6.1287,
+    1.2215
+   ]
+  },
+  {
+   "slug": "london",
+   "rows": 355,
+   "geo": [
+    51.5085,
+    -0.1257
+   ]
+  },
+  {
+   "slug": "longyearbyen",
+   "rows": 18,
+   "geo": null
+  },
+  {
+   "slug": "los-angeles",
+   "rows": 124,
+   "geo": [
+    34.0522,
+    -118.2437
+   ]
+  },
+  {
+   "slug": "luanda",
+   "rows": 26,
+   "geo": [
+    -8.8368,
+    13.2343
+   ]
+  },
+  {
+   "slug": "luang-prabang",
+   "rows": 42,
+   "geo": [
+    19.8933,
+    102.1525
+   ]
+  },
+  {
+   "slug": "lubango",
+   "rows": 6,
+   "geo": [
+    -14.9172,
+    13.4925
+   ]
+  },
+  {
+   "slug": "lublin",
+   "rows": 66,
+   "geo": [
+    51.2506,
+    22.5701
+   ]
+  },
+  {
+   "slug": "lubumbashi",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "lucerne",
+   "rows": 79,
+   "geo": [
+    47.0505,
+    8.3064
+   ]
+  },
+  {
+   "slug": "luderitz",
+   "rows": 4,
+   "geo": [
+    -26.6481,
+    15.1538
+   ]
+  },
+  {
+   "slug": "lugano",
+   "rows": 35,
+   "geo": [
+    46.0101,
+    8.96
+   ]
+  },
+  {
+   "slug": "lund",
+   "rows": 30,
+   "geo": [
+    55.7058,
+    13.1932
+   ]
+  },
+  {
+   "slug": "lusail",
+   "rows": 29,
+   "geo": [
+    25.4175,
+    51.5075
+   ]
+  },
+  {
+   "slug": "lusaka",
+   "rows": 19,
+   "geo": [
+    -15.4067,
+    28.2871
+   ]
+  },
+  {
+   "slug": "luxembourg-city",
+   "rows": 82,
+   "geo": null
+  },
+  {
+   "slug": "luxor",
+   "rows": 37,
+   "geo": [
+    25.6989,
+    32.6421
+   ]
+  },
+  {
+   "slug": "lviv",
+   "rows": 145,
+   "geo": [
+    49.8383,
+    24.0232
+   ]
+  },
+  {
+   "slug": "lyon",
+   "rows": 235,
+   "geo": [
+    45.7491,
+    4.8479
+   ]
+  },
+  {
+   "slug": "maastricht",
+   "rows": 52,
+   "geo": null
+  },
+  {
+   "slug": "macau",
+   "rows": 58,
+   "geo": null
+  },
+  {
+   "slug": "madaba",
+   "rows": 17,
+   "geo": [
+    31.716,
+    35.7939
+   ]
+  },
+  {
+   "slug": "madrid",
+   "rows": 325,
+   "geo": [
+    40.4165,
+    -3.7026
+   ]
+  },
+  {
+   "slug": "mahebourg",
+   "rows": 7,
+   "geo": [
+    -20.4081,
+    57.7
+   ]
+  },
+  {
+   "slug": "malabo",
+   "rows": 4,
+   "geo": [
+    3.7558,
+    8.7817
+   ]
+  },
+  {
+   "slug": "malacca",
+   "rows": 77,
+   "geo": [
+    2.196,
+    102.2405
+   ]
+  },
+  {
+   "slug": "malaga",
+   "rows": 234,
+   "geo": [
+    36.7202,
+    -4.4203
+   ]
+  },
+  {
+   "slug": "malbork",
+   "rows": 17,
+   "geo": [
+    54.0359,
+    19.0266
+   ]
+  },
+  {
+   "slug": "malbun",
+   "rows": 3,
+   "geo": [
+    47.1014,
+    9.6099
+   ]
+  },
+  {
+   "slug": "male",
+   "rows": 28,
+   "geo": [
+    4.1752,
+    73.5092
+   ]
+  },
+  {
+   "slug": "malmo",
+   "rows": 89,
+   "geo": [
+    55.6059,
+    13.0007
+   ]
+  },
+  {
+   "slug": "managua",
+   "rows": 24,
+   "geo": [
+    12.1328,
+    -86.2504
+   ]
+  },
+  {
+   "slug": "manama",
+   "rows": 105,
+   "geo": [
+    26.2279,
+    50.5857
+   ]
+  },
+  {
+   "slug": "manaus",
+   "rows": 43,
+   "geo": [
+    -3.1019,
+    -60.025
+   ]
+  },
+  {
+   "slug": "manchester",
+   "rows": 203,
+   "geo": [
+    53.4809,
+    -2.2374
+   ]
+  },
+  {
+   "slug": "mandalay",
+   "rows": 27,
+   "geo": [
+    21.9747,
+    96.0836
+   ]
+  },
+  {
+   "slug": "manila",
+   "rows": 90,
+   "geo": [
+    14.6042,
+    120.9822
+   ]
+  },
+  {
+   "slug": "manzini",
+   "rows": 0,
+   "geo": [
+    -26.4988,
+    31.38
+   ]
+  },
+  {
+   "slug": "maputo",
+   "rows": 30,
+   "geo": [
+    -25.9655,
+    32.5832
+   ]
+  },
+  {
+   "slug": "marbella",
+   "rows": 64,
+   "geo": [
+    36.5154,
+    -4.8858
+   ]
+  },
+  {
+   "slug": "mardin",
+   "rows": 37,
+   "geo": null
+  },
+  {
+   "slug": "maribor",
+   "rows": 40,
+   "geo": [
+    46.5558,
+    15.6459
+   ]
+  },
+  {
+   "slug": "marigot",
+   "rows": 11,
+   "geo": null
+  },
+  {
+   "slug": "marmaris",
+   "rows": 30,
+   "geo": null
+  },
+  {
+   "slug": "marrakech",
+   "rows": 86,
+   "geo": null
+  },
+  {
+   "slug": "marsa-alam",
+   "rows": 23,
+   "geo": [
+    25.0631,
+    34.8901
+   ]
+  },
+  {
+   "slug": "marsaxlokk",
+   "rows": 38,
+   "geo": [
+    35.8421,
+    14.543
+   ]
+  },
+  {
+   "slug": "marseille",
+   "rows": 162,
+   "geo": [
+    43.297,
+    5.3811
+   ]
+  },
+  {
+   "slug": "maseru",
+   "rows": 4,
+   "geo": [
+    -29.3167,
+    27.4833
+   ]
+  },
+  {
+   "slug": "mashhad",
+   "rows": 36,
+   "geo": [
+    36.2981,
+    59.6057
+   ]
+  },
+  {
+   "slug": "massawa",
+   "rows": 0,
+   "geo": [
+    15.6081,
+    39.4746
+   ]
+  },
+  {
+   "slug": "masvingo",
+   "rows": 4,
+   "geo": [
+    -20.0637,
+    30.8277
+   ]
+  },
+  {
+   "slug": "mataram",
+   "rows": 74,
+   "geo": [
+    -8.5833,
+    116.1167
+   ]
+  },
+  {
+   "slug": "maun",
+   "rows": 6,
+   "geo": [
+    -19.9833,
+    23.4167
+   ]
+  },
+  {
+   "slug": "mazatlan",
+   "rows": 41,
+   "geo": [
+    23.2216,
+    -106.4189
+   ]
+  },
+  {
+   "slug": "mbabane",
+   "rows": 11,
+   "geo": [
+    -26.3167,
+    31.1333
+   ]
+  },
+  {
+   "slug": "mbarara",
+   "rows": 1,
+   "geo": [
+    -0.6047,
+    30.6485
+   ]
+  },
+  {
+   "slug": "mbombela",
+   "rows": 21,
+   "geo": [
+    -25.4751,
+    30.9693
+   ]
+  },
+  {
+   "slug": "mbour",
+   "rows": 3,
+   "geo": [
+    14.422,
+    -16.9638
+   ]
+  },
+  {
+   "slug": "mdina",
+   "rows": 35,
+   "geo": [
+    35.8864,
+    14.4031
+   ]
+  },
+  {
+   "slug": "mecca",
+   "rows": 97,
+   "geo": [
+    21.4266,
+    39.8256
+   ]
+  },
+  {
+   "slug": "mechelen",
+   "rows": 41,
+   "geo": [
+    51.0257,
+    4.4776
+   ]
+  },
+  {
+   "slug": "medan",
+   "rows": 102,
+   "geo": [
+    3.5833,
+    98.6667
+   ]
+  },
+  {
+   "slug": "medellin",
+   "rows": 135,
+   "geo": [
+    6.245,
+    -75.5715
+   ]
+  },
+  {
+   "slug": "medina",
+   "rows": 104,
+   "geo": [
+    24.4686,
+    39.6142
+   ]
+  },
+  {
+   "slug": "melbourne",
+   "rows": 162,
+   "geo": [
+    -37.814,
+    144.9633
+   ]
+  },
+  {
+   "slug": "mellie-a",
+   "rows": 37,
+   "geo": [
+    35.9566,
+    14.3626
+   ]
+  },
+  {
+   "slug": "memphis",
+   "rows": 42,
+   "geo": [
+    35.1495,
+    -90.049
+   ]
+  },
+  {
+   "slug": "mendoza",
+   "rows": 49,
+   "geo": [
+    -32.8895,
+    -68.8458
+   ]
+  },
+  {
+   "slug": "menton",
+   "rows": 42,
+   "geo": [
+    43.7765,
+    7.5043
+   ]
+  },
+  {
+   "slug": "merida-venezuela",
+   "rows": 18,
+   "geo": null
+  },
+  {
+   "slug": "merida",
+   "rows": 42,
+   "geo": [
+    20.967,
+    -89.6232
+   ]
+  },
+  {
+   "slug": "mersin",
+   "rows": 49,
+   "geo": null
+  },
+  {
+   "slug": "merzouga",
+   "rows": 10,
+   "geo": [
+    31.33,
+    -4.28
+   ]
+  },
+  {
+   "slug": "mexico-city",
+   "rows": 149,
+   "geo": [
+    19.4285,
+    -99.1277
+   ]
+  },
+  {
+   "slug": "miami",
+   "rows": 141,
+   "geo": [
+    25.7743,
+    -80.1937
+   ]
+  },
+  {
+   "slug": "milos",
+   "rows": 35,
+   "geo": [
+    36.7454,
+    24.4265
+   ]
+  },
+  {
+   "slug": "milwaukee",
+   "rows": 41,
+   "geo": [
+    43.0389,
+    -87.9065
+   ]
+  },
+  {
+   "slug": "mindelo",
+   "rows": 7,
+   "geo": [
+    16.8901,
+    -24.9804
+   ]
+  },
+  {
+   "slug": "minneapolis",
+   "rows": 53,
+   "geo": [
+    44.98,
+    -93.2638
+   ]
+  },
+  {
+   "slug": "minsk",
+   "rows": 101,
+   "geo": [
+    53.9002,
+    27.5665
+   ]
+  },
+  {
+   "slug": "mir",
+   "rows": 1,
+   "geo": [
+    53.4544,
+    26.467
+   ]
+  },
+  {
+   "slug": "misrata",
+   "rows": 6,
+   "geo": [
+    32.3753,
+    15.0925
+   ]
+  },
+  {
+   "slug": "mogadishu",
+   "rows": 5,
+   "geo": [
+    2.0371,
+    45.3438
+   ]
+  },
+  {
+   "slug": "mokhotlong",
+   "rows": 1,
+   "geo": [
+    -29.2894,
+    29.0675
+   ]
+  },
+  {
+   "slug": "mokra-gora",
+   "rows": 12,
+   "geo": [
+    42.8509,
+    20.5247
+   ]
+  },
+  {
+   "slug": "mombasa",
+   "rows": 42,
+   "geo": [
+    -4.0547,
+    39.6636
+   ]
+  },
+  {
+   "slug": "monaco",
+   "rows": 55,
+   "geo": [
+    43.7372,
+    7.4215
+   ]
+  },
+  {
+   "slug": "monemvasia",
+   "rows": 28,
+   "geo": [
+    36.6877,
+    23.0558
+   ]
+  },
+  {
+   "slug": "montanita",
+   "rows": 8,
+   "geo": [
+    -1.8274,
+    -80.7529
+   ]
+  },
+  {
+   "slug": "monte-carlo",
+   "rows": 4,
+   "geo": [
+    43.7398,
+    7.4273
+   ]
+  },
+  {
+   "slug": "montego-bay",
+   "rows": 18,
+   "geo": [
+    18.4712,
+    -77.9188
+   ]
+  },
+  {
+   "slug": "monterrey",
+   "rows": 47,
+   "geo": [
+    25.6843,
+    -100.3172
+   ]
+  },
+  {
+   "slug": "monteverde",
+   "rows": 41,
+   "geo": [
+    10.0999,
+    -83.45
+   ]
+  },
+  {
+   "slug": "montevideo",
+   "rows": 84,
+   "geo": [
+    -34.9033,
+    -56.1882
+   ]
+  },
+  {
+   "slug": "montpellier",
+   "rows": 139,
+   "geo": [
+    43.6109,
+    3.8763
+   ]
+  },
+  {
+   "slug": "montreal",
+   "rows": 144,
+   "geo": [
+    45.5088,
+    -73.5878
+   ]
+  },
+  {
+   "slug": "montreux",
+   "rows": 27,
+   "geo": [
+    46.433,
+    6.9114
+   ]
+  },
+  {
+   "slug": "morelia",
+   "rows": 36,
+   "geo": [
+    19.7008,
+    -101.1844
+   ]
+  },
+  {
+   "slug": "morondava",
+   "rows": 2,
+   "geo": [
+    -20.2918,
+    44.2761
+   ]
+  },
+  {
+   "slug": "moscow",
+   "rows": 159,
+   "geo": [
+    55.752,
+    37.6178
+   ]
+  },
+  {
+   "slug": "moshi",
+   "rows": 7,
+   "geo": [
+    -3.35,
+    37.3333
+   ]
+  },
+  {
+   "slug": "mostar",
+   "rows": 72,
+   "geo": [
+    43.3433,
+    17.8081
+   ]
+  },
+  {
+   "slug": "mosul",
+   "rows": 7,
+   "geo": [
+    36.335,
+    43.1189
+   ]
+  },
+  {
+   "slug": "moundou",
+   "rows": 0,
+   "geo": [
+    8.5744,
+    16.0772
+   ]
+  },
+  {
+   "slug": "moyogalpa",
+   "rows": 10,
+   "geo": [
+    11.5401,
+    -85.698
+   ]
+  },
+  {
+   "slug": "muharraq",
+   "rows": 13,
+   "geo": [
+    26.2714,
+    50.6303
+   ]
+  },
+  {
+   "slug": "mukalla",
+   "rows": 4,
+   "geo": [
+    14.5425,
+    49.1242
+   ]
+  },
+  {
+   "slug": "multan",
+   "rows": 55,
+   "geo": [
+    30.1968,
+    71.4782
+   ]
+  },
+  {
+   "slug": "munich",
+   "rows": 248,
+   "geo": [
+    48.1374,
+    11.5755
+   ]
+  },
+  {
+   "slug": "murcia",
+   "rows": 75,
+   "geo": [
+    37.987,
+    -1.13
+   ]
+  },
+  {
+   "slug": "murmansk",
+   "rows": 38,
+   "geo": [
+    68.9678,
+    33.0992
+   ]
+  },
+  {
+   "slug": "murree",
+   "rows": 19,
+   "geo": [
+    33.9084,
+    73.3903
+   ]
+  },
+  {
+   "slug": "musanze",
+   "rows": 4,
+   "geo": [
+    -1.4998,
+    29.635
+   ]
+  },
+  {
+   "slug": "muscat",
+   "rows": 113,
+   "geo": [
+    23.5841,
+    58.4078
+   ]
+  },
+  {
+   "slug": "mwanza",
+   "rows": 8,
+   "geo": [
+    -2.5167,
+    32.9
+   ]
+  },
+  {
+   "slug": "mykonos",
+   "rows": 60,
+   "geo": [
+    37.4453,
+    25.3287
+   ]
+  },
+  {
+   "slug": "n-djamena",
+   "rows": 2,
+   "geo": [
+    12.1067,
+    15.0444
+   ]
+  },
+  {
+   "slug": "nablus",
+   "rows": 4,
+   "geo": null
+  },
+  {
+   "slug": "nadi",
+   "rows": 25,
+   "geo": [
+    -17.8031,
+    177.4162
+   ]
+  },
+  {
+   "slug": "nafplio",
+   "rows": 62,
+   "geo": [
+    37.5686,
+    22.8069
+   ]
+  },
+  {
+   "slug": "nagoya",
+   "rows": 83,
+   "geo": [
+    35.1815,
+    136.9064
+   ]
+  },
+  {
+   "slug": "naha",
+   "rows": 97,
+   "geo": [
+    26.213,
+    127.6785
+   ]
+  },
+  {
+   "slug": "nairobi",
+   "rows": 81,
+   "geo": [
+    -1.2833,
+    36.8167
+   ]
+  },
+  {
+   "slug": "naivasha",
+   "rows": 10,
+   "geo": [
+    -0.7138,
+    36.4326
+   ]
+  },
+  {
+   "slug": "najaf",
+   "rows": 13,
+   "geo": [
+    32.0259,
+    44.3462
+   ]
+  },
+  {
+   "slug": "nakuru",
+   "rows": 17,
+   "geo": [
+    -0.3072,
+    36.0722
+   ]
+  },
+  {
+   "slug": "namibe",
+   "rows": 1,
+   "geo": [
+    -15.2612,
+    12.1468
+   ]
+  },
+  {
+   "slug": "nampula",
+   "rows": 2,
+   "geo": [
+    -15.1165,
+    39.2666
+   ]
+  },
+  {
+   "slug": "namur",
+   "rows": 42,
+   "geo": [
+    50.4669,
+    4.8675
+   ]
+  },
+  {
+   "slug": "nantes",
+   "rows": 144,
+   "geo": [
+    47.2172,
+    -1.5534
+   ]
+  },
+  {
+   "slug": "nara",
+   "rows": 78,
+   "geo": [
+    34.685,
+    135.8049
+   ]
+  },
+  {
+   "slug": "narva",
+   "rows": 24,
+   "geo": [
+    59.3772,
+    28.1903
+   ]
+  },
+  {
+   "slug": "nashville",
+   "rows": 114,
+   "geo": [
+    36.1659,
+    -86.7844
+   ]
+  },
+  {
+   "slug": "nassau",
+   "rows": 26,
+   "geo": [
+    25.0582,
+    -77.3431
+   ]
+  },
+  {
+   "slug": "natal",
+   "rows": 36,
+   "geo": [
+    -5.795,
+    -35.2094
+   ]
+  },
+  {
+   "slug": "naxos",
+   "rows": 45,
+   "geo": [
+    37.1056,
+    25.3764
+   ]
+  },
+  {
+   "slug": "nazare",
+   "rows": 56,
+   "geo": [
+    39.6029,
+    -9.0684
+   ]
+  },
+  {
+   "slug": "nazareth",
+   "rows": 36,
+   "geo": [
+    32.7009,
+    35.2972
+   ]
+  },
+  {
+   "slug": "ndola",
+   "rows": 10,
+   "geo": [
+    -12.9587,
+    28.6366
+   ]
+  },
+  {
+   "slug": "negombo",
+   "rows": 47,
+   "geo": [
+    7.2083,
+    79.8358
+   ]
+  },
+  {
+   "slug": "negril",
+   "rows": 11,
+   "geo": [
+    18.2684,
+    -78.3481
+   ]
+  },
+  {
+   "slug": "nesebar",
+   "rows": 30,
+   "geo": [
+    42.6592,
+    27.736
+   ]
+  },
+  {
+   "slug": "netanya",
+   "rows": 38,
+   "geo": [
+    32.3329,
+    34.8592
+   ]
+  },
+  {
+   "slug": "new-orleans",
+   "rows": 120,
+   "geo": [
+    29.9547,
+    -90.0751
+   ]
+  },
+  {
+   "slug": "new-york-city",
+   "rows": 151,
+   "geo": [
+    40.7143,
+    -74.006
+   ]
+  },
+  {
+   "slug": "newcastle-upon-tyne",
+   "rows": 145,
+   "geo": [
+    54.9733,
+    -1.614
+   ]
+  },
+  {
+   "slug": "nha-trang",
+   "rows": 122,
+   "geo": [
+    12.2451,
+    109.1943
+   ]
+  },
+  {
+   "slug": "niagara-falls",
+   "rows": 55,
+   "geo": [
+    43.1001,
+    -79.0663
+   ]
+  },
+  {
+   "slug": "niamey",
+   "rows": 3,
+   "geo": [
+    13.5137,
+    2.1098
+   ]
+  },
+  {
+   "slug": "nice",
+   "rows": 182,
+   "geo": [
+    43.7031,
+    7.2661
+   ]
+  },
+  {
+   "slug": "nicosia",
+   "rows": 89,
+   "geo": [
+    35.1728,
+    33.354
+   ]
+  },
+  {
+   "slug": "nikko",
+   "rows": 64,
+   "geo": [
+    36.75,
+    139.6167
+   ]
+  },
+  {
+   "slug": "nis",
+   "rows": 51,
+   "geo": [
+    43.3247,
+    21.9033
+   ]
+  },
+  {
+   "slug": "nitra",
+   "rows": 32,
+   "geo": [
+    48.3076,
+    18.0845
+   ]
+  },
+  {
+   "slug": "nizhny-novgorod",
+   "rows": 46,
+   "geo": [
+    56.3287,
+    44.002
+   ]
+  },
+  {
+   "slug": "nizwa",
+   "rows": 30,
+   "geo": [
+    22.9333,
+    57.5333
+   ]
+  },
+  {
+   "slug": "nosy-be",
+   "rows": 6,
+   "geo": [
+    -13.3,
+    48.255
+   ]
+  },
+  {
+   "slug": "nottingham",
+   "rows": 68,
+   "geo": [
+    52.9536,
+    -1.1505
+   ]
+  },
+  {
+   "slug": "nouakchott",
+   "rows": 3,
+   "geo": [
+    18.0858,
+    -15.9785
+   ]
+  },
+  {
+   "slug": "noumea",
+   "rows": 11,
+   "geo": null
+  },
+  {
+   "slug": "novi-sad",
+   "rows": 113,
+   "geo": [
+    45.2517,
+    19.8369
+   ]
+  },
+  {
+   "slug": "nuku-alofa",
+   "rows": 6,
+   "geo": [
+    -21.1368,
+    -175.2011
+   ]
+  },
+  {
+   "slug": "nungwi",
+   "rows": 14,
+   "geo": [
+    -5.7265,
+    39.2987
+   ]
+  },
+  {
+   "slug": "nuremberg",
+   "rows": 175,
+   "geo": [
+    49.4542,
+    11.0775
+   ]
+  },
+  {
+   "slug": "nuwara-eliya",
+   "rows": 29,
+   "geo": [
+    6.9708,
+    80.7829
+   ]
+  },
+  {
+   "slug": "nyaung-u",
+   "rows": 21,
+   "geo": [
+    21.2006,
+    94.9083
+   ]
+  },
+  {
+   "slug": "nyaungshwe",
+   "rows": 4,
+   "geo": [
+    20.6597,
+    96.9338
+   ]
+  },
+  {
+   "slug": "oaxaca",
+   "rows": 68,
+   "geo": [
+    17.0602,
+    -96.7254
+   ]
+  },
+  {
+   "slug": "obidos",
+   "rows": 22,
+   "geo": [
+    39.3606,
+    -9.1567
+   ]
+  },
+  {
+   "slug": "ocho-rios",
+   "rows": 17,
+   "geo": [
+    18.4076,
+    -77.1031
+   ]
+  },
+  {
+   "slug": "odense",
+   "rows": 43,
+   "geo": [
+    55.3959,
+    10.3883
+   ]
+  },
+  {
+   "slug": "odesa",
+   "rows": 113,
+   "geo": [
+    46.4857,
+    30.7438
+   ]
+  },
+  {
+   "slug": "odz",
+   "rows": 157,
+   "geo": [
+    51.7706,
+    19.4739
+   ]
+  },
+  {
+   "slug": "ohrid",
+   "rows": 61,
+   "geo": [
+    41.117,
+    20.8017
+   ]
+  },
+  {
+   "slug": "oistins",
+   "rows": 12,
+   "geo": [
+    13.0707,
+    -59.5464
+   ]
+  },
+  {
+   "slug": "olinda",
+   "rows": 31,
+   "geo": [
+    -8.0089,
+    -34.8553
+   ]
+  },
+  {
+   "slug": "olomouc",
+   "rows": 78,
+   "geo": [
+    49.5955,
+    17.2518
+   ]
+  },
+  {
+   "slug": "omdurman",
+   "rows": 2,
+   "geo": [
+    15.6445,
+    32.4777
+   ]
+  },
+  {
+   "slug": "oradea",
+   "rows": 54,
+   "geo": [
+    47.0458,
+    21.9183
+   ]
+  },
+  {
+   "slug": "oran",
+   "rows": 19,
+   "geo": [
+    35.6991,
+    -0.6359
+   ]
+  },
+  {
+   "slug": "oranjestad",
+   "rows": 28,
+   "geo": null
+  },
+  {
+   "slug": "ordino",
+   "rows": 21,
+   "geo": [
+    42.5562,
+    1.5332
+   ]
+  },
+  {
+   "slug": "orebro",
+   "rows": 33,
+   "geo": [
+    59.2741,
+    15.2066
+   ]
+  },
+  {
+   "slug": "orhei",
+   "rows": 17,
+   "geo": [
+    47.385,
+    28.8254
+   ]
+  },
+  {
+   "slug": "orlando",
+   "rows": 145,
+   "geo": [
+    28.5383,
+    -81.3792
+   ]
+  },
+  {
+   "slug": "osaka",
+   "rows": 142,
+   "geo": [
+    34.6938,
+    135.5011
+   ]
+  },
+  {
+   "slug": "osh",
+   "rows": 20,
+   "geo": [
+    40.5283,
+    72.7985
+   ]
+  },
+  {
+   "slug": "oshakati",
+   "rows": 1,
+   "geo": [
+    -17.7883,
+    15.7044
+   ]
+  },
+  {
+   "slug": "osijek",
+   "rows": 58,
+   "geo": [
+    45.5507,
+    18.6942
+   ]
+  },
+  {
+   "slug": "oslo",
+   "rows": 157,
+   "geo": [
+    59.9127,
+    10.7461
+   ]
+  },
+  {
+   "slug": "ostend",
+   "rows": 49,
+   "geo": [
+    51.2155,
+    2.927
+   ]
+  },
+  {
+   "slug": "ostrava",
+   "rows": 67,
+   "geo": [
+    49.8347,
+    18.282
+   ]
+  },
+  {
+   "slug": "oswiecim",
+   "rows": 36,
+   "geo": [
+    50.0344,
+    19.2104
+   ]
+  },
+  {
+   "slug": "otavalo",
+   "rows": 9,
+   "geo": [
+    0.2346,
+    -78.2625
+   ]
+  },
+  {
+   "slug": "ottawa",
+   "rows": 57,
+   "geo": [
+    45.4112,
+    -75.6981
+   ]
+  },
+  {
+   "slug": "ouagadougou",
+   "rows": 13,
+   "geo": [
+    12.3657,
+    -1.5339
+   ]
+  },
+  {
+   "slug": "ouidah",
+   "rows": 4,
+   "geo": [
+    6.3631,
+    2.0851
+   ]
+  },
+  {
+   "slug": "oulu",
+   "rows": 42,
+   "geo": [
+    65.0124,
+    25.4682
+   ]
+  },
+  {
+   "slug": "oviedo",
+   "rows": 62,
+   "geo": [
+    43.3603,
+    -5.8448
+   ]
+  },
+  {
+   "slug": "oxford",
+   "rows": 106,
+   "geo": [
+    51.7522,
+    -1.256
+   ]
+  },
+  {
+   "slug": "palanga",
+   "rows": 43,
+   "geo": [
+    55.9175,
+    21.0686
+   ]
+  },
+  {
+   "slug": "palikir",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "palm-beach",
+   "rows": 30,
+   "geo": null
+  },
+  {
+   "slug": "palma-de-mallorca",
+   "rows": 201,
+   "geo": [
+    39.55,
+    2.7333
+   ]
+  },
+  {
+   "slug": "palmyra",
+   "rows": 2,
+   "geo": [
+    34.5624,
+    38.284
+   ]
+  },
+  {
+   "slug": "pamplona",
+   "rows": 55,
+   "geo": [
+    42.8169,
+    -1.6432
+   ]
+  },
+  {
+   "slug": "panajachel",
+   "rows": 18,
+   "geo": [
+    14.7418,
+    -91.1568
+   ]
+  },
+  {
+   "slug": "panama-city",
+   "rows": 84,
+   "geo": [
+    8.9936,
+    -79.5197
+   ]
+  },
+  {
+   "slug": "papeete",
+   "rows": 19,
+   "geo": null
+  },
+  {
+   "slug": "paphos",
+   "rows": 116,
+   "geo": [
+    34.7768,
+    32.4245
+   ]
+  },
+  {
+   "slug": "paracas",
+   "rows": 20,
+   "geo": [
+    -13.8667,
+    -76.2667
+   ]
+  },
+  {
+   "slug": "paramaribo",
+   "rows": 8,
+   "geo": [
+    5.8664,
+    -55.1668
+   ]
+  },
+  {
+   "slug": "paraty",
+   "rows": 43,
+   "geo": [
+    -23.2178,
+    -44.7131
+   ]
+  },
+  {
+   "slug": "paris",
+   "rows": 381,
+   "geo": [
+    48.8534,
+    2.3488
+   ]
+  },
+  {
+   "slug": "parnu",
+   "rows": 47,
+   "geo": [
+    58.3859,
+    24.4971
+   ]
+  },
+  {
+   "slug": "paro",
+   "rows": 12,
+   "geo": [
+    27.4305,
+    89.4133
+   ]
+  },
+  {
+   "slug": "paros",
+   "rows": 30,
+   "geo": [
+    37.0833,
+    25.15
+   ]
+  },
+  {
+   "slug": "patras",
+   "rows": 47,
+   "geo": [
+    38.1511,
+    21.4256
+   ]
+  },
+  {
+   "slug": "pattaya",
+   "rows": 112,
+   "geo": [
+    12.9333,
+    100.8833
+   ]
+  },
+  {
+   "slug": "pecs",
+   "rows": 66,
+   "geo": [
+    46.0762,
+    18.2281
+   ]
+  },
+  {
+   "slug": "peja",
+   "rows": 10,
+   "geo": [
+    42.6591,
+    20.2883
+   ]
+  },
+  {
+   "slug": "pemba",
+   "rows": 2,
+   "geo": [
+    -12.974,
+    40.5177
+   ]
+  },
+  {
+   "slug": "perast",
+   "rows": 13,
+   "geo": [
+    42.4869,
+    18.6992
+   ]
+  },
+  {
+   "slug": "perth",
+   "rows": 121,
+   "geo": [
+    -31.9522,
+    115.8614
+   ]
+  },
+  {
+   "slug": "peshawar",
+   "rows": 43,
+   "geo": [
+    34.008,
+    71.5785
+   ]
+  },
+  {
+   "slug": "philadelphia",
+   "rows": 99,
+   "geo": [
+    39.9524,
+    -75.1636
+   ]
+  },
+  {
+   "slug": "philipsburg",
+   "rows": 13,
+   "geo": null
+  },
+  {
+   "slug": "phnom-penh",
+   "rows": 68,
+   "geo": [
+    11.5625,
+    104.916
+   ]
+  },
+  {
+   "slug": "phoenix",
+   "rows": 71,
+   "geo": [
+    33.4484,
+    -112.074
+   ]
+  },
+  {
+   "slug": "phu-quoc",
+   "rows": 122,
+   "geo": [
+    10.2241,
+    103.9716
+   ]
+  },
+  {
+   "slug": "phuket",
+   "rows": 123,
+   "geo": [
+    7.8906,
+    98.3981
+   ]
+  },
+  {
+   "slug": "piran",
+   "rows": 30,
+   "geo": [
+    45.5278,
+    13.5706
+   ]
+  },
+  {
+   "slug": "pittsburgh",
+   "rows": 47,
+   "geo": [
+    40.4406,
+    -79.9959
+   ]
+  },
+  {
+   "slug": "placencia",
+   "rows": 9,
+   "geo": [
+    16.5142,
+    -88.3665
+   ]
+  },
+  {
+   "slug": "playa-del-carmen",
+   "rows": 86,
+   "geo": [
+    20.6274,
+    -87.0799
+   ]
+  },
+  {
+   "slug": "plitvice-lakes",
+   "rows": 36,
+   "geo": [
+    44.85,
+    15.6167
+   ]
+  },
+  {
+   "slug": "plovdiv",
+   "rows": 103,
+   "geo": [
+    42.1539,
+    24.75
+   ]
+  },
+  {
+   "slug": "plzen",
+   "rows": 74,
+   "geo": [
+    49.6752,
+    13.2746
+   ]
+  },
+  {
+   "slug": "podgorica",
+   "rows": 34,
+   "geo": [
+    42.4412,
+    19.2631
+   ]
+  },
+  {
+   "slug": "pointe-a-pitre",
+   "rows": 10,
+   "geo": null
+  },
+  {
+   "slug": "pokhara",
+   "rows": 61,
+   "geo": [
+    28.2669,
+    83.9685
+   ]
+  },
+  {
+   "slug": "ponce",
+   "rows": 17,
+   "geo": null
+  },
+  {
+   "slug": "ponta-delgada",
+   "rows": 55,
+   "geo": [
+    37.7395,
+    -25.6687
+   ]
+  },
+  {
+   "slug": "porlamar",
+   "rows": 21,
+   "geo": [
+    10.9577,
+    -63.8697
+   ]
+  },
+  {
+   "slug": "port-antonio",
+   "rows": 9,
+   "geo": [
+    18.1789,
+    -76.4522
+   ]
+  },
+  {
+   "slug": "port-au-prince",
+   "rows": 4,
+   "geo": [
+    18.5435,
+    -72.3388
+   ]
+  },
+  {
+   "slug": "port-elizabeth",
+   "rows": 0,
+   "geo": [
+    13.011,
+    -61.2355
+   ]
+  },
+  {
+   "slug": "port-gentil",
+   "rows": 1,
+   "geo": [
+    -0.7193,
+    8.7815
+   ]
+  },
+  {
+   "slug": "port-harcourt",
+   "rows": 9,
+   "geo": [
+    4.7774,
+    7.0134
+   ]
+  },
+  {
+   "slug": "port-louis",
+   "rows": 35,
+   "geo": [
+    -20.1619,
+    57.4989
+   ]
+  },
+  {
+   "slug": "port-moresby",
+   "rows": 4,
+   "geo": [
+    -9.4772,
+    147.1509
+   ]
+  },
+  {
+   "slug": "port-of-spain",
+   "rows": 17,
+   "geo": [
+    10.6667,
+    -61.5189
+   ]
+  },
+  {
+   "slug": "port-vila",
+   "rows": 4,
+   "geo": [
+    -17.7365,
+    168.3137
+   ]
+  },
+  {
+   "slug": "portland",
+   "rows": 103,
+   "geo": [
+    45.5234,
+    -122.6762
+   ]
+  },
+  {
+   "slug": "porto-alegre",
+   "rows": 39,
+   "geo": [
+    -30.0328,
+    -51.2302
+   ]
+  },
+  {
+   "slug": "porto-novo",
+   "rows": 3,
+   "geo": [
+    6.4965,
+    2.6036
+   ]
+  },
+  {
+   "slug": "porto",
+   "rows": 238,
+   "geo": [
+    41.1485,
+    -8.611
+   ]
+  },
+  {
+   "slug": "portree",
+   "rows": 25,
+   "geo": [
+    57.4129,
+    -6.1942
+   ]
+  },
+  {
+   "slug": "portsmouth",
+   "rows": 66,
+   "geo": [
+    50.799,
+    -1.0913
+   ]
+  },
+  {
+   "slug": "porvoo",
+   "rows": 31,
+   "geo": [
+    60.3923,
+    25.6651
+   ]
+  },
+  {
+   "slug": "postojna",
+   "rows": 26,
+   "geo": [
+    45.7743,
+    14.2153
+   ]
+  },
+  {
+   "slug": "potosi",
+   "rows": 10,
+   "geo": [
+    -19.5836,
+    -65.7531
+   ]
+  },
+  {
+   "slug": "potsdam",
+   "rows": 75,
+   "geo": [
+    52.3989,
+    13.0657
+   ]
+  },
+  {
+   "slug": "poznan",
+   "rows": 215,
+   "geo": [
+    52.4069,
+    16.9299
+   ]
+  },
+  {
+   "slug": "prague",
+   "rows": 304,
+   "geo": [
+    50.088,
+    14.4208
+   ]
+  },
+  {
+   "slug": "praia",
+   "rows": 24,
+   "geo": [
+    14.9315,
+    -23.5125
+   ]
+  },
+  {
+   "slug": "pretoria",
+   "rows": 76,
+   "geo": [
+    -25.7449,
+    28.1878
+   ]
+  },
+  {
+   "slug": "pristina",
+   "rows": 30,
+   "geo": [
+    42.6727,
+    21.1669
+   ]
+  },
+  {
+   "slug": "prizren",
+   "rows": 20,
+   "geo": [
+    42.2139,
+    20.7397
+   ]
+  },
+  {
+   "slug": "protaras",
+   "rows": 27,
+   "geo": [
+    35.0125,
+    34.0583
+   ]
+  },
+  {
+   "slug": "providenciales",
+   "rows": 16,
+   "geo": null
+  },
+  {
+   "slug": "pskov",
+   "rows": 32,
+   "geo": [
+    57.8192,
+    28.3318
+   ]
+  },
+  {
+   "slug": "puebla",
+   "rows": 44,
+   "geo": [
+    19.0478,
+    -98.2072
+   ]
+  },
+  {
+   "slug": "puerto-ayora",
+   "rows": 12,
+   "geo": [
+    -0.7402,
+    -90.3138
+   ]
+  },
+  {
+   "slug": "puerto-iguazu",
+   "rows": 69,
+   "geo": [
+    -25.5991,
+    -54.5735
+   ]
+  },
+  {
+   "slug": "puerto-plata",
+   "rows": 25,
+   "geo": [
+    19.7934,
+    -70.6884
+   ]
+  },
+  {
+   "slug": "puerto-princesa",
+   "rows": 33,
+   "geo": [
+    9.7392,
+    118.7353
+   ]
+  },
+  {
+   "slug": "puerto-vallarta",
+   "rows": 74,
+   "geo": [
+    20.617,
+    -105.2302
+   ]
+  },
+  {
+   "slug": "puerto-varas",
+   "rows": 32,
+   "geo": [
+    -41.3195,
+    -72.9854
+   ]
+  },
+  {
+   "slug": "puerto-viejo",
+   "rows": 29,
+   "geo": [
+    10.4001,
+    -85.8193
+   ]
+  },
+  {
+   "slug": "pula",
+   "rows": 71,
+   "geo": [
+    44.8683,
+    13.8481
+   ]
+  },
+  {
+   "slug": "pune-division",
+   "rows": 5,
+   "geo": null
+  },
+  {
+   "slug": "puno",
+   "rows": 19,
+   "geo": [
+    -15.84,
+    -70.022
+   ]
+  },
+  {
+   "slug": "punta-arenas",
+   "rows": 32,
+   "geo": [
+    -53.1628,
+    -70.9092
+   ]
+  },
+  {
+   "slug": "punta-cana",
+   "rows": 33,
+   "geo": [
+    18.5818,
+    -68.4043
+   ]
+  },
+  {
+   "slug": "punta-del-este",
+   "rows": 34,
+   "geo": [
+    -34.9475,
+    -54.9338
+   ]
+  },
+  {
+   "slug": "qingdao",
+   "rows": 12,
+   "geo": [
+    36.0649,
+    120.3804
+   ]
+  },
+  {
+   "slug": "qom",
+   "rows": 13,
+   "geo": [
+    34.6401,
+    50.8764
+   ]
+  },
+  {
+   "slug": "quebec-city",
+   "rows": 62,
+   "geo": null
+  },
+  {
+   "slug": "queenstown",
+   "rows": 69,
+   "geo": [
+    -45.0302,
+    168.6627
+   ]
+  },
+  {
+   "slug": "quepos",
+   "rows": 31,
+   "geo": [
+    9.4306,
+    -84.1623
+   ]
+  },
+  {
+   "slug": "queretaro",
+   "rows": 43,
+   "geo": [
+    20.5881,
+    -100.3881
+   ]
+  },
+  {
+   "slug": "quetzaltenango",
+   "rows": 15,
+   "geo": [
+    14.8446,
+    -91.5232
+   ]
+  },
+  {
+   "slug": "quito",
+   "rows": 87,
+   "geo": [
+    -0.2298,
+    -78.525
+   ]
+  },
+  {
+   "slug": "rabat",
+   "rows": 50,
+   "geo": [
+    34.0132,
+    -6.8326
+   ]
+  },
+  {
+   "slug": "ramallah",
+   "rows": 27,
+   "geo": null
+  },
+  {
+   "slug": "ramnagar",
+   "rows": 21,
+   "geo": [
+    29.3947643,
+    79.1264997
+   ]
+  },
+  {
+   "slug": "recife",
+   "rows": 50,
+   "geo": [
+    -8.0539,
+    -34.8811
+   ]
+  },
+  {
+   "slug": "regensburg",
+   "rows": 75,
+   "geo": [
+    49.0151,
+    12.1016
+   ]
+  },
+  {
+   "slug": "reims",
+   "rows": 61,
+   "geo": [
+    49.2653,
+    4.0285
+   ]
+  },
+  {
+   "slug": "reine",
+   "rows": 17,
+   "geo": [
+    67.9325,
+    13.0895
+   ]
+  },
+  {
+   "slug": "rennes",
+   "rows": 69,
+   "geo": [
+    48.1111,
+    -1.6743
+   ]
+  },
+  {
+   "slug": "rethymno",
+   "rows": 66,
+   "geo": [
+    35.3655,
+    24.4823
+   ]
+  },
+  {
+   "slug": "reykjavik",
+   "rows": 113,
+   "geo": [
+    64.1355,
+    -21.8954
+   ]
+  },
+  {
+   "slug": "rhodes",
+   "rows": 125,
+   "geo": [
+    36.4356,
+    28.222
+   ]
+  },
+  {
+   "slug": "ribe",
+   "rows": 22,
+   "geo": [
+    55.3305,
+    8.7697
+   ]
+  },
+  {
+   "slug": "riffa",
+   "rows": 13,
+   "geo": [
+    26.13,
+    50.555
+   ]
+  },
+  {
+   "slug": "riga",
+   "rows": 141,
+   "geo": [
+    56.946,
+    24.1059
+   ]
+  },
+  {
+   "slug": "rincon",
+   "rows": 21,
+   "geo": null
+  },
+  {
+   "slug": "rio-de-janeiro",
+   "rows": 151,
+   "geo": [
+    -22.9064,
+    -43.1822
+   ]
+  },
+  {
+   "slug": "riyadh",
+   "rows": 222,
+   "geo": [
+    24.6877,
+    46.7219
+   ]
+  },
+  {
+   "slug": "road-town",
+   "rows": 6,
+   "geo": null
+  },
+  {
+   "slug": "roatan",
+   "rows": 17,
+   "geo": [
+    16.3229,
+    -86.5361
+   ]
+  },
+  {
+   "slug": "rodney-bay",
+   "rows": 9,
+   "geo": [
+    14.0686,
+    -60.9473
+   ]
+  },
+  {
+   "slug": "rohtak-division",
+   "rows": 3,
+   "geo": null
+  },
+  {
+   "slug": "ronda",
+   "rows": 56,
+   "geo": [
+    36.7423,
+    -5.1671
+   ]
+  },
+  {
+   "slug": "rosario",
+   "rows": 58,
+   "geo": [
+    -32.9468,
+    -60.6393
+   ]
+  },
+  {
+   "slug": "roseau",
+   "rows": 14,
+   "geo": [
+    15.3017,
+    -61.3881
+   ]
+  },
+  {
+   "slug": "roskilde",
+   "rows": 25,
+   "geo": [
+    55.6415,
+    12.0803
+   ]
+  },
+  {
+   "slug": "rothenburg-ob-der-tauber",
+   "rows": 54,
+   "geo": [
+    49.3788,
+    10.1871
+   ]
+  },
+  {
+   "slug": "rotorua",
+   "rows": 63,
+   "geo": [
+    -38.1387,
+    176.2452
+   ]
+  },
+  {
+   "slug": "rotterdam",
+   "rows": 138,
+   "geo": [
+    51.9225,
+    4.4792
+   ]
+  },
+  {
+   "slug": "rouen",
+   "rows": 75,
+   "geo": [
+    49.4431,
+    1.0993
+   ]
+  },
+  {
+   "slug": "rovaniemi",
+   "rows": 66,
+   "geo": [
+    66.499,
+    25.6887
+   ]
+  },
+  {
+   "slug": "rovinj",
+   "rows": 49,
+   "geo": [
+    45.0827,
+    13.6346
+   ]
+  },
+  {
+   "slug": "rugen",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "sacramento",
+   "rows": 32,
+   "geo": [
+    38.5816,
+    -121.4944
+   ]
+  },
+  {
+   "slug": "saint-emilion",
+   "rows": 32,
+   "geo": [
+    44.8926,
+    -0.1561
+   ]
+  },
+  {
+   "slug": "saint-louis",
+   "rows": 2,
+   "geo": [
+    16.0179,
+    -16.4896
+   ]
+  },
+  {
+   "slug": "saint-petersburg",
+   "rows": 116,
+   "geo": [
+    59.9386,
+    30.3141
+   ]
+  },
+  {
+   "slug": "saipan",
+   "rows": 9,
+   "geo": null
+  },
+  {
+   "slug": "sal-rei",
+   "rows": 7,
+   "geo": [
+    16.1761,
+    -22.9172
+   ]
+  },
+  {
+   "slug": "salalah",
+   "rows": 60,
+   "geo": [
+    17.015,
+    54.0924
+   ]
+  },
+  {
+   "slug": "salamanca",
+   "rows": 111,
+   "geo": [
+    40.9688,
+    -5.6639
+   ]
+  },
+  {
+   "slug": "salento",
+   "rows": 38,
+   "geo": [
+    4.6376,
+    -75.57
+   ]
+  },
+  {
+   "slug": "salisbury",
+   "rows": 36,
+   "geo": [
+    51.0693,
+    -1.7957
+   ]
+  },
+  {
+   "slug": "salmiya",
+   "rows": 28,
+   "geo": null
+  },
+  {
+   "slug": "salt-lake-city",
+   "rows": 43,
+   "geo": [
+    40.7608,
+    -111.8911
+   ]
+  },
+  {
+   "slug": "salta",
+   "rows": 46,
+   "geo": [
+    -24.8065,
+    -65.42
+   ]
+  },
+  {
+   "slug": "salto",
+   "rows": 18,
+   "geo": [
+    -31.3881,
+    -57.9598
+   ]
+  },
+  {
+   "slug": "salvador",
+   "rows": 104,
+   "geo": [
+    -12.9756,
+    -38.491
+   ]
+  },
+  {
+   "slug": "saly",
+   "rows": 2,
+   "geo": null
+  },
+  {
+   "slug": "salzburg",
+   "rows": 125,
+   "geo": [
+    47.7994,
+    13.044
+   ]
+  },
+  {
+   "slug": "samana",
+   "rows": 17,
+   "geo": [
+    19.204,
+    -69.3341
+   ]
+  },
+  {
+   "slug": "samarkand",
+   "rows": 35,
+   "geo": [
+    39.6546,
+    66.9644
+   ]
+  },
+  {
+   "slug": "san-andres-island",
+   "rows": 29,
+   "geo": null
+  },
+  {
+   "slug": "san-antonio",
+   "rows": 50,
+   "geo": [
+    29.4241,
+    -98.4936
+   ]
+  },
+  {
+   "slug": "san-carlos-de-bariloche",
+   "rows": 55,
+   "geo": [
+    -41.1456,
+    -71.3082
+   ]
+  },
+  {
+   "slug": "san-cristobal-de-las-casas",
+   "rows": 33,
+   "geo": [
+    16.7301,
+    -92.6382
+   ]
+  },
+  {
+   "slug": "san-diego",
+   "rows": 130,
+   "geo": [
+    32.7157,
+    -117.1647
+   ]
+  },
+  {
+   "slug": "san-francisco",
+   "rows": 125,
+   "geo": [
+    37.7749,
+    -122.4194
+   ]
+  },
+  {
+   "slug": "san-ignacio",
+   "rows": 21,
+   "geo": [
+    17.1588,
+    -89.0696
+   ]
+  },
+  {
+   "slug": "san-jose",
+   "rows": 79,
+   "geo": [
+    9.9339,
+    -84.0849
+   ]
+  },
+  {
+   "slug": "san-juan-del-sur",
+   "rows": 13,
+   "geo": [
+    11.2529,
+    -85.8705
+   ]
+  },
+  {
+   "slug": "san-juan",
+   "rows": 99,
+   "geo": null
+  },
+  {
+   "slug": "san-marino",
+   "rows": 27,
+   "geo": [
+    43.9367,
+    12.4464
+   ]
+  },
+  {
+   "slug": "san-miguel-de-allende",
+   "rows": 38,
+   "geo": [
+    20.9153,
+    -100.7439
+   ]
+  },
+  {
+   "slug": "san-pedro-de-atacama",
+   "rows": 33,
+   "geo": [
+    -22.9111,
+    -68.2011
+   ]
+  },
+  {
+   "slug": "san-pedro-sula",
+   "rows": 21,
+   "geo": [
+    15.5059,
+    -88.0259
+   ]
+  },
+  {
+   "slug": "san-pedro",
+   "rows": 10,
+   "geo": [
+    17.916,
+    -87.9659
+   ]
+  },
+  {
+   "slug": "san-salvador-de-jujuy",
+   "rows": 22,
+   "geo": [
+    -24.1928,
+    -65.2934
+   ]
+  },
+  {
+   "slug": "san-salvador",
+   "rows": 83,
+   "geo": [
+    13.6893,
+    -89.1872
+   ]
+  },
+  {
+   "slug": "san-sebastian",
+   "rows": 138,
+   "geo": [
+    43.5667,
+    -5.9
+   ]
+  },
+  {
+   "slug": "sana-a",
+   "rows": 11,
+   "geo": [
+    15.4763,
+    44.2197
+   ]
+  },
+  {
+   "slug": "sanaa",
+   "rows": 2,
+   "geo": [
+    15.3545,
+    44.2065
+   ]
+  },
+  {
+   "slug": "sanliurfa",
+   "rows": 65,
+   "geo": null
+  },
+  {
+   "slug": "santa-ana",
+   "rows": 19,
+   "geo": [
+    13.9883,
+    -89.5568
+   ]
+  },
+  {
+   "slug": "santa-cruz-de-la-sierra",
+   "rows": 34,
+   "geo": [
+    -17.7863,
+    -63.1812
+   ]
+  },
+  {
+   "slug": "santa-cruz-de-tenerife",
+   "rows": 156,
+   "geo": [
+    28.4682,
+    -16.2546
+   ]
+  },
+  {
+   "slug": "santa-fe",
+   "rows": 40,
+   "geo": [
+    35.687,
+    -105.9378
+   ]
+  },
+  {
+   "slug": "santa-maria",
+   "rows": 17,
+   "geo": [
+    16.598,
+    -22.9051
+   ]
+  },
+  {
+   "slug": "santa-marta",
+   "rows": 43,
+   "geo": [
+    11.2386,
+    -74.1943
+   ]
+  },
+  {
+   "slug": "santander",
+   "rows": 78,
+   "geo": [
+    43.4659,
+    -3.8049
+   ]
+  },
+  {
+   "slug": "santiago-de-compostela",
+   "rows": 123,
+   "geo": [
+    42.8805,
+    -8.5457
+   ]
+  },
+  {
+   "slug": "santiago-de-cuba",
+   "rows": 4,
+   "geo": [
+    20.0229,
+    -75.8217
+   ]
+  },
+  {
+   "slug": "santiago-de-los-caballeros",
+   "rows": 34,
+   "geo": [
+    19.4504,
+    -70.6908
+   ]
+  },
+  {
+   "slug": "santiago",
+   "rows": 140,
+   "geo": [
+    -33.4569,
+    -70.6483
+   ]
+  },
+  {
+   "slug": "santo-antonio",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "santo-domingo",
+   "rows": 103,
+   "geo": [
+    18.4719,
+    -69.8923
+   ]
+  },
+  {
+   "slug": "santorini",
+   "rows": 102,
+   "geo": [
+    36.4057,
+    25.4568
+   ]
+  },
+  {
+   "slug": "sao-paulo",
+   "rows": 144,
+   "geo": [
+    -23.5475,
+    -46.6361
+   ]
+  },
+  {
+   "slug": "sao-tome",
+   "rows": 6,
+   "geo": null
+  },
+  {
+   "slug": "sapporo",
+   "rows": 96,
+   "geo": [
+    43.0667,
+    141.35
+   ]
+  },
+  {
+   "slug": "sarajevo",
+   "rows": 141,
+   "geo": [
+    43.8486,
+    18.3564
+   ]
+  },
+  {
+   "slug": "sarande",
+   "rows": 42,
+   "geo": [
+    39.8753,
+    20.0048
+   ]
+  },
+  {
+   "slug": "savannah",
+   "rows": 49,
+   "geo": [
+    32.0835,
+    -81.0998
+   ]
+  },
+  {
+   "slug": "savonlinna",
+   "rows": 25,
+   "geo": [
+    61.8699,
+    28.88
+   ]
+  },
+  {
+   "slug": "scarborough",
+   "rows": 11,
+   "geo": [
+    11.1823,
+    -60.7353
+   ]
+  },
+  {
+   "slug": "scottsdale",
+   "rows": 75,
+   "geo": [
+    33.5092,
+    -111.899
+   ]
+  },
+  {
+   "slug": "seattle",
+   "rows": 112,
+   "geo": [
+    47.6062,
+    -122.3321
+   ]
+  },
+  {
+   "slug": "sedona",
+   "rows": 41,
+   "geo": [
+    34.8697,
+    -111.761
+   ]
+  },
+  {
+   "slug": "segovia",
+   "rows": 63,
+   "geo": [
+    40.9481,
+    -4.1184
+   ]
+  },
+  {
+   "slug": "selfoss",
+   "rows": 24,
+   "geo": [
+    63.9331,
+    -20.9971
+   ]
+  },
+  {
+   "slug": "seminyak",
+   "rows": 100,
+   "geo": [
+    -8.6921,
+    115.1604
+   ]
+  },
+  {
+   "slug": "seoul",
+   "rows": 106,
+   "geo": [
+    37.566,
+    126.9784
+   ]
+  },
+  {
+   "slug": "serravalle",
+   "rows": 3,
+   "geo": [
+    43.969,
+    12.4817
+   ]
+  },
+  {
+   "slug": "serrekunda",
+   "rows": 4,
+   "geo": null
+  },
+  {
+   "slug": "seville",
+   "rows": 191,
+   "geo": [
+    37.3828,
+    -5.9732
+   ]
+  },
+  {
+   "slug": "sfax",
+   "rows": 6,
+   "geo": [
+    34.7406,
+    10.7603
+   ]
+  },
+  {
+   "slug": "shanghai",
+   "rows": 48,
+   "geo": [
+    31.2222,
+    121.4581
+   ]
+  },
+  {
+   "slug": "sharm-el-sheikh",
+   "rows": 51,
+   "geo": [
+    27.9158,
+    34.3299
+   ]
+  },
+  {
+   "slug": "sheffield",
+   "rows": 71,
+   "geo": [
+    53.383,
+    -1.4659
+   ]
+  },
+  {
+   "slug": "shenzhen",
+   "rows": 21,
+   "geo": [
+    22.5455,
+    114.0683
+   ]
+  },
+  {
+   "slug": "shiraz",
+   "rows": 35,
+   "geo": [
+    29.6103,
+    52.5311
+   ]
+  },
+  {
+   "slug": "shkoder",
+   "rows": 39,
+   "geo": [
+    42.0683,
+    19.5126
+   ]
+  },
+  {
+   "slug": "shymkent",
+   "rows": 51,
+   "geo": [
+    42.3099,
+    69.6004
+   ]
+  },
+  {
+   "slug": "sibenik",
+   "rows": 48,
+   "geo": [
+    43.7343,
+    15.8942
+   ]
+  },
+  {
+   "slug": "sibiu",
+   "rows": 98,
+   "geo": [
+    45.8,
+    24.15
+   ]
+  },
+  {
+   "slug": "side",
+   "rows": 17,
+   "geo": null
+  },
+  {
+   "slug": "sidon",
+   "rows": 9,
+   "geo": [
+    33.5575,
+    35.3715
+   ]
+  },
+  {
+   "slug": "siem-reap",
+   "rows": 91,
+   "geo": [
+    13.3618,
+    103.8606
+   ]
+  },
+  {
+   "slug": "sighisoara",
+   "rows": 27,
+   "geo": [
+    46.2214,
+    24.7928
+   ]
+  },
+  {
+   "slug": "sigulda",
+   "rows": 40,
+   "geo": [
+    57.1538,
+    24.8595
+   ]
+  },
+  {
+   "slug": "sihanoukville",
+   "rows": 17,
+   "geo": [
+    10.6093,
+    103.5296
+   ]
+  },
+  {
+   "slug": "sinaia",
+   "rows": 36,
+   "geo": [
+    45.35,
+    25.55
+   ]
+  },
+  {
+   "slug": "singapore",
+   "rows": 180,
+   "geo": [
+    1.2897,
+    103.8501
+   ]
+  },
+  {
+   "slug": "sintra",
+   "rows": 95,
+   "geo": [
+    38.4757,
+    -9.3883
+   ]
+  },
+  {
+   "slug": "sitges",
+   "rows": 50,
+   "geo": [
+    41.2351,
+    1.8119
+   ]
+  },
+  {
+   "slug": "skagen",
+   "rows": 28,
+   "geo": [
+    57.7209,
+    10.5839
+   ]
+  },
+  {
+   "slug": "skopje",
+   "rows": 76,
+   "geo": [
+    41.9965,
+    21.4314
+   ]
+  },
+  {
+   "slug": "sliema",
+   "rows": 42,
+   "geo": [
+    35.9125,
+    14.5017
+   ]
+  },
+  {
+   "slug": "sligo",
+   "rows": 48,
+   "geo": [
+    54.2697,
+    -8.4694
+   ]
+  },
+  {
+   "slug": "sochi",
+   "rows": 66,
+   "geo": [
+    43.597,
+    39.7248
+   ]
+  },
+  {
+   "slug": "sofia",
+   "rows": 172,
+   "geo": [
+    42.6975,
+    23.3241
+   ]
+  },
+  {
+   "slug": "sohar",
+   "rows": 15,
+   "geo": [
+    24.3474,
+    56.7094
+   ]
+  },
+  {
+   "slug": "sopot",
+   "rows": 57,
+   "geo": [
+    54.4418,
+    18.56
+   ]
+  },
+  {
+   "slug": "soroca",
+   "rows": 8,
+   "geo": [
+    48.1566,
+    28.2849
+   ]
+  },
+  {
+   "slug": "soufriere",
+   "rows": 13,
+   "geo": [
+    13.8562,
+    -61.0566
+   ]
+  },
+  {
+   "slug": "sousse",
+   "rows": 16,
+   "geo": [
+    35.8254,
+    10.637
+   ]
+  },
+  {
+   "slug": "southampton",
+   "rows": 68,
+   "geo": [
+    50.904,
+    -1.4043
+   ]
+  },
+  {
+   "slug": "spanish-town",
+   "rows": 2,
+   "geo": null
+  },
+  {
+   "slug": "split",
+   "rows": 146,
+   "geo": [
+    43.5089,
+    16.4392
+   ]
+  },
+  {
+   "slug": "st-andrews",
+   "rows": 30,
+   "geo": [
+    56.3387,
+    -2.799
+   ]
+  },
+  {
+   "slug": "st-gallen",
+   "rows": 29,
+   "geo": [
+    47.4239,
+    9.3748
+   ]
+  },
+  {
+   "slug": "st-george-s-2",
+   "rows": 11,
+   "geo": [
+    12.0529,
+    -61.7523
+   ]
+  },
+  {
+   "slug": "st-george-s",
+   "rows": 5,
+   "geo": null
+  },
+  {
+   "slug": "st-ives",
+   "rows": 50,
+   "geo": [
+    50.2086,
+    -5.4875
+   ]
+  },
+  {
+   "slug": "st-john-s-2",
+   "rows": 18,
+   "geo": [
+    47.5649,
+    -52.7093
+   ]
+  },
+  {
+   "slug": "st-john-s",
+   "rows": 8,
+   "geo": null
+  },
+  {
+   "slug": "st-julian-s",
+   "rows": 46,
+   "geo": [
+    35.9186,
+    14.49
+   ]
+  },
+  {
+   "slug": "st-louis",
+   "rows": 50,
+   "geo": [
+    38.6273,
+    -90.1979
+   ]
+  },
+  {
+   "slug": "st-moritz",
+   "rows": 20,
+   "geo": [
+    46.4994,
+    9.8433
+   ]
+  },
+  {
+   "slug": "stanley",
+   "rows": 1,
+   "geo": null
+  },
+  {
+   "slug": "stavanger",
+   "rows": 42,
+   "geo": [
+    58.9701,
+    5.7333
+   ]
+  },
+  {
+   "slug": "stellenbosch",
+   "rows": 28,
+   "geo": [
+    -33.9346,
+    18.8668
+   ]
+  },
+  {
+   "slug": "stirling",
+   "rows": 39,
+   "geo": [
+    56.119,
+    -3.9368
+   ]
+  },
+  {
+   "slug": "stockholm",
+   "rows": 210,
+   "geo": [
+    59.3294,
+    18.0687
+   ]
+  },
+  {
+   "slug": "stone-town",
+   "rows": 23,
+   "geo": [
+    -6.1618,
+    39.1913
+   ]
+  },
+  {
+   "slug": "strasbourg",
+   "rows": 164,
+   "geo": [
+    48.5839,
+    7.7455
+   ]
+  },
+  {
+   "slug": "struga",
+   "rows": 8,
+   "geo": [
+    41.1779,
+    20.6789
+   ]
+  },
+  {
+   "slug": "stuttgart",
+   "rows": 159,
+   "geo": [
+    48.7823,
+    9.177
+   ]
+  },
+  {
+   "slug": "subotica",
+   "rows": 41,
+   "geo": [
+    46.1,
+    19.6667
+   ]
+  },
+  {
+   "slug": "suchitoto",
+   "rows": 6,
+   "geo": [
+    13.9381,
+    -89.0278
+   ]
+  },
+  {
+   "slug": "sucre",
+   "rows": 25,
+   "geo": [
+    -19.0333,
+    -65.2627
+   ]
+  },
+  {
+   "slug": "sulaymaniyah",
+   "rows": 22,
+   "geo": [
+    35.565,
+    45.4329
+   ]
+  },
+  {
+   "slug": "sur",
+   "rows": 11,
+   "geo": [
+    22.5667,
+    59.5289
+   ]
+  },
+  {
+   "slug": "surabaya",
+   "rows": 128,
+   "geo": [
+    -7.2492,
+    112.7508
+   ]
+  },
+  {
+   "slug": "suva",
+   "rows": 10,
+   "geo": [
+    -18.1368,
+    178.4253
+   ]
+  },
+  {
+   "slug": "suzdal",
+   "rows": 21,
+   "geo": [
+    56.4241,
+    40.4498
+   ]
+  },
+  {
+   "slug": "suzhou",
+   "rows": 17,
+   "geo": [
+    33.6361,
+    116.9789
+   ]
+  },
+  {
+   "slug": "svolv-r",
+   "rows": 15,
+   "geo": [
+    68.2342,
+    14.5683
+   ]
+  },
+  {
+   "slug": "swakopmund",
+   "rows": 20,
+   "geo": [
+    -22.6784,
+    14.5266
+   ]
+  },
+  {
+   "slug": "sydney",
+   "rows": 163,
+   "geo": [
+    -33.8678,
+    151.2073
+   ]
+  },
+  {
+   "slug": "sylhet",
+   "rows": 29,
+   "geo": [
+    24.899,
+    91.872
+   ]
+  },
+  {
+   "slug": "szeged",
+   "rows": 66,
+   "geo": [
+    46.253,
+    20.1482
+   ]
+  },
+  {
+   "slug": "szentendre",
+   "rows": 36,
+   "geo": [
+    47.6694,
+    19.0756
+   ]
+  },
+  {
+   "slug": "tabriz",
+   "rows": 31,
+   "geo": [
+    38.08,
+    46.2919
+   ]
+  },
+  {
+   "slug": "tabuk",
+   "rows": 37,
+   "geo": [
+    28.3998,
+    36.5715
+   ]
+  },
+  {
+   "slug": "taichung",
+   "rows": 156,
+   "geo": [
+    24.1469,
+    120.6839
+   ]
+  },
+  {
+   "slug": "taif",
+   "rows": 49,
+   "geo": [
+    21.2703,
+    40.4158
+   ]
+  },
+  {
+   "slug": "tainan",
+   "rows": 145,
+   "geo": [
+    22.9926,
+    120.2051
+   ]
+  },
+  {
+   "slug": "taipei",
+   "rows": 175,
+   "geo": [
+    25.0531,
+    121.5264
+   ]
+  },
+  {
+   "slug": "taiz",
+   "rows": 8,
+   "geo": [
+    13.5795,
+    44.0209
+   ]
+  },
+  {
+   "slug": "takoradi",
+   "rows": 2,
+   "geo": [
+    4.8982,
+    -1.7603
+   ]
+  },
+  {
+   "slug": "tallinn",
+   "rows": 149,
+   "geo": [
+    59.437,
+    24.7535
+   ]
+  },
+  {
+   "slug": "tamale",
+   "rows": 6,
+   "geo": [
+    9.4008,
+    -0.8393
+   ]
+  },
+  {
+   "slug": "tamarindo",
+   "rows": 25,
+   "geo": [
+    10.2991,
+    -85.8411
+   ]
+  },
+  {
+   "slug": "tampa",
+   "rows": 50,
+   "geo": [
+    27.9475,
+    -82.4584
+   ]
+  },
+  {
+   "slug": "tampere",
+   "rows": 88,
+   "geo": [
+    61.4991,
+    23.7871
+   ]
+  },
+  {
+   "slug": "tangier",
+   "rows": 53,
+   "geo": [
+    35.7673,
+    -5.7998
+   ]
+  },
+  {
+   "slug": "tarawa",
+   "rows": 1,
+   "geo": [
+    1.3278,
+    172.977
+   ]
+  },
+  {
+   "slug": "tarragona",
+   "rows": 73,
+   "geo": [
+    41.1191,
+    1.2454
+   ]
+  },
+  {
+   "slug": "tartu",
+   "rows": 55,
+   "geo": [
+    58.3806,
+    26.7251
+   ]
+  },
+  {
+   "slug": "tartus",
+   "rows": 5,
+   "geo": [
+    34.889,
+    35.8866
+   ]
+  },
+  {
+   "slug": "tashkent",
+   "rows": 63,
+   "geo": [
+    41.2647,
+    69.2163
+   ]
+  },
+  {
+   "slug": "taxco",
+   "rows": 23,
+   "geo": [
+    18.5571,
+    -99.6051
+   ]
+  },
+  {
+   "slug": "tbilisi",
+   "rows": 122,
+   "geo": [
+    41.6914,
+    44.8341
+   ]
+  },
+  {
+   "slug": "tegucigalpa",
+   "rows": 30,
+   "geo": [
+    14.0818,
+    -87.2068
+   ]
+  },
+  {
+   "slug": "tehran",
+   "rows": 69,
+   "geo": [
+    35.6944,
+    51.4215
+   ]
+  },
+  {
+   "slug": "tel-aviv",
+   "rows": 182,
+   "geo": [
+    32.0809,
+    34.7806
+   ]
+  },
+  {
+   "slug": "telc",
+   "rows": 19,
+   "geo": [
+    49.1842,
+    15.4527
+   ]
+  },
+  {
+   "slug": "tenali",
+   "rows": 2,
+   "geo": [
+    16.2425,
+    80.6398
+   ]
+  },
+  {
+   "slug": "thane",
+   "rows": 5,
+   "geo": [
+    19.197,
+    72.9635
+   ]
+  },
+  {
+   "slug": "the-hague",
+   "rows": 115,
+   "geo": null
+  },
+  {
+   "slug": "thessaloniki",
+   "rows": 200,
+   "geo": [
+    40.6407,
+    22.9349
+   ]
+  },
+  {
+   "slug": "thimphu",
+   "rows": 20,
+   "geo": [
+    27.4661,
+    89.6419
+   ]
+  },
+  {
+   "slug": "timbuktu",
+   "rows": 1,
+   "geo": [
+    16.7735,
+    -3.0074
+   ]
+  },
+  {
+   "slug": "timisoara",
+   "rows": 110,
+   "geo": [
+    45.7537,
+    21.2257
+   ]
+  },
+  {
+   "slug": "tirana",
+   "rows": 127,
+   "geo": [
+    41.3274,
+    19.8187
+   ]
+  },
+  {
+   "slug": "tiraspol",
+   "rows": 23,
+   "geo": [
+    46.8428,
+    29.6284
+   ]
+  },
+  {
+   "slug": "tivat",
+   "rows": 19,
+   "geo": [
+    42.4362,
+    18.6936
+   ]
+  },
+  {
+   "slug": "tlemcen",
+   "rows": 8,
+   "geo": [
+    34.8783,
+    -1.315
+   ]
+  },
+  {
+   "slug": "toamasina",
+   "rows": 0,
+   "geo": [
+    -18.1492,
+    49.4023
+   ]
+  },
+  {
+   "slug": "tokyo",
+   "rows": 138,
+   "geo": [
+    35.6895,
+    139.6917
+   ]
+  },
+  {
+   "slug": "toledo",
+   "rows": 85,
+   "geo": [
+    39.8581,
+    -4.0226
+   ]
+  },
+  {
+   "slug": "toronto",
+   "rows": 139,
+   "geo": [
+    43.6533,
+    -79.3839
+   ]
+  },
+  {
+   "slug": "torshavn",
+   "rows": 20,
+   "geo": null
+  },
+  {
+   "slug": "torun",
+   "rows": 67,
+   "geo": [
+    53.0138,
+    18.5981
+   ]
+  },
+  {
+   "slug": "toulouse",
+   "rows": 165,
+   "geo": [
+    43.6043,
+    1.4437
+   ]
+  },
+  {
+   "slug": "tozeur",
+   "rows": 5,
+   "geo": [
+    33.9197,
+    8.1335
+   ]
+  },
+  {
+   "slug": "trabzon",
+   "rows": 74,
+   "geo": null
+  },
+  {
+   "slug": "trakai",
+   "rows": 26,
+   "geo": [
+    54.6378,
+    24.9343
+   ]
+  },
+  {
+   "slug": "trebinje",
+   "rows": 35,
+   "geo": [
+    42.712,
+    18.3436
+   ]
+  },
+  {
+   "slug": "triesenberg",
+   "rows": 3,
+   "geo": [
+    47.1181,
+    9.542
+   ]
+  },
+  {
+   "slug": "trinidad",
+   "rows": 11,
+   "geo": [
+    21.7996,
+    -79.9835
+   ]
+  },
+  {
+   "slug": "tripoli-2",
+   "rows": 18,
+   "geo": [
+    32.8874,
+    13.1873
+   ]
+  },
+  {
+   "slug": "tripoli",
+   "rows": 25,
+   "geo": [
+    34.4335,
+    35.8441
+   ]
+  },
+  {
+   "slug": "trogir",
+   "rows": 36,
+   "geo": [
+    43.5125,
+    16.2517
+   ]
+  },
+  {
+   "slug": "troms",
+   "rows": 60,
+   "geo": [
+    69.6489,
+    18.9551
+   ]
+  },
+  {
+   "slug": "trondheim",
+   "rows": 54,
+   "geo": [
+    63.4305,
+    10.3951
+   ]
+  },
+  {
+   "slug": "trujillo",
+   "rows": 23,
+   "geo": [
+    -8.116,
+    -79.03
+   ]
+  },
+  {
+   "slug": "tulum",
+   "rows": 81,
+   "geo": [
+    20.2117,
+    -87.4633
+   ]
+  },
+  {
+   "slug": "tunis",
+   "rows": 51,
+   "geo": [
+    36.819,
+    10.1658
+   ]
+  },
+  {
+   "slug": "turku",
+   "rows": 76,
+   "geo": [
+    60.4515,
+    22.2687
+   ]
+  },
+  {
+   "slug": "tuzla",
+   "rows": 29,
+   "geo": [
+    44.5384,
+    18.6671
+   ]
+  },
+  {
+   "slug": "tyre",
+   "rows": 3,
+   "geo": [
+    33.2733,
+    35.1939
+   ]
+  },
+  {
+   "slug": "ubud",
+   "rows": 144,
+   "geo": [
+    -8.5098,
+    115.2654
+   ]
+  },
+  {
+   "slug": "ulaanbaatar",
+   "rows": 20,
+   "geo": [
+    47.9077,
+    106.8832
+   ]
+  },
+  {
+   "slug": "umea",
+   "rows": 24,
+   "geo": [
+    63.8284,
+    20.2597
+   ]
+  },
+  {
+   "slug": "umhlanga",
+   "rows": 19,
+   "geo": [
+    -29.7253,
+    31.0858
+   ]
+  },
+  {
+   "slug": "uppsala",
+   "rows": 35,
+   "geo": [
+    59.8588,
+    17.6389
+   ]
+  },
+  {
+   "slug": "ushuaia",
+   "rows": 48,
+   "geo": [
+    -54.8108,
+    -68.3159
+   ]
+  },
+  {
+   "slug": "utrecht",
+   "rows": 119,
+   "geo": null
+  },
+  {
+   "slug": "uyuni",
+   "rows": 18,
+   "geo": [
+    -20.4597,
+    -66.825
+   ]
+  },
+  {
+   "slug": "uzhhorod",
+   "rows": 35,
+   "geo": [
+    48.6242,
+    22.2947
+   ]
+  },
+  {
+   "slug": "vaduz",
+   "rows": 10,
+   "geo": [
+    47.1415,
+    9.5215
+   ]
+  },
+  {
+   "slug": "valencia",
+   "rows": 256,
+   "geo": [
+    39.4739,
+    -0.3797
+   ]
+  },
+  {
+   "slug": "valletta",
+   "rows": 120,
+   "geo": [
+    35.8997,
+    14.5148
+   ]
+  },
+  {
+   "slug": "valparaiso",
+   "rows": 44,
+   "geo": [
+    -33.036,
+    -71.6296
+   ]
+  },
+  {
+   "slug": "vancouver",
+   "rows": 134,
+   "geo": [
+    49.2497,
+    -123.1193
+   ]
+  },
+  {
+   "slug": "vang-vieng",
+   "rows": 26,
+   "geo": [
+    18.9235,
+    102.4478
+   ]
+  },
+  {
+   "slug": "varadero",
+   "rows": 13,
+   "geo": [
+    23.1568,
+    -81.2444
+   ]
+  },
+  {
+   "slug": "varna",
+   "rows": 106,
+   "geo": [
+    43.2191,
+    27.9102
+   ]
+  },
+  {
+   "slug": "vatican-city",
+   "rows": 20,
+   "geo": [
+    41.9027,
+    12.4541
+   ]
+  },
+  {
+   "slug": "veliko-tarnovo",
+   "rows": 62,
+   "geo": [
+    43.0812,
+    25.629
+   ]
+  },
+  {
+   "slug": "veliky-novgorod",
+   "rows": 40,
+   "geo": null
+  },
+  {
+   "slug": "veracruz",
+   "rows": 37,
+   "geo": [
+    19.1809,
+    -96.1429
+   ]
+  },
+  {
+   "slug": "versailles",
+   "rows": 64,
+   "geo": [
+    48.8036,
+    2.1342
+   ]
+  },
+  {
+   "slug": "vianden",
+   "rows": 6,
+   "geo": [
+    49.935,
+    6.2089
+   ]
+  },
+  {
+   "slug": "victoria-2",
+   "rows": 43,
+   "geo": [
+    36.0447,
+    14.2412
+   ]
+  },
+  {
+   "slug": "victoria-3",
+   "rows": 26,
+   "geo": [
+    -4.62,
+    55.455
+   ]
+  },
+  {
+   "slug": "victoria-falls",
+   "rows": 11,
+   "geo": [
+    -17.9328,
+    25.8307
+   ]
+  },
+  {
+   "slug": "victoria",
+   "rows": 53,
+   "geo": [
+    48.4359,
+    -123.3516
+   ]
+  },
+  {
+   "slug": "vienna",
+   "rows": 250,
+   "geo": [
+    48.2085,
+    16.3721
+   ]
+  },
+  {
+   "slug": "vientiane",
+   "rows": 39,
+   "geo": [
+    17.9667,
+    102.6
+   ]
+  },
+  {
+   "slug": "vieques",
+   "rows": 21,
+   "geo": null
+  },
+  {
+   "slug": "vik",
+   "rows": 38,
+   "geo": [
+    63.4194,
+    -19.0097
+   ]
+  },
+  {
+   "slug": "vilankulo",
+   "rows": 1,
+   "geo": [
+    -22.0,
+    35.3167
+   ]
+  },
+  {
+   "slug": "villa-de-leyva",
+   "rows": 38,
+   "geo": [
+    5.6341,
+    -73.5244
+   ]
+  },
+  {
+   "slug": "vilnius",
+   "rows": 151,
+   "geo": [
+    54.6892,
+    25.2798
+   ]
+  },
+  {
+   "slug": "vina-del-mar",
+   "rows": 49,
+   "geo": [
+    -33.0246,
+    -71.5518
+   ]
+  },
+  {
+   "slug": "vinales",
+   "rows": 5,
+   "geo": [
+    22.6189,
+    -83.7069
+   ]
+  },
+  {
+   "slug": "visby",
+   "rows": 30,
+   "geo": [
+    57.6409,
+    18.296
+   ]
+  },
+  {
+   "slug": "visegrad",
+   "rows": 34,
+   "geo": [
+    43.7826,
+    19.2926
+   ]
+  },
+  {
+   "slug": "vitebsk",
+   "rows": 34,
+   "geo": [
+    55.1904,
+    30.2049
+   ]
+  },
+  {
+   "slug": "vlore",
+   "rows": 48,
+   "geo": [
+    40.4696,
+    19.4838
+   ]
+  },
+  {
+   "slug": "vysoke-tatry",
+   "rows": 56,
+   "geo": [
+    49.1364,
+    20.2439
+   ]
+  },
+  {
+   "slug": "wadi-musa",
+   "rows": 34,
+   "geo": [
+    30.321,
+    35.4789
+   ]
+  },
+  {
+   "slug": "walvis-bay",
+   "rows": 5,
+   "geo": [
+    -22.9575,
+    14.5053
+   ]
+  },
+  {
+   "slug": "warsaw",
+   "rows": 263,
+   "geo": [
+    52.2298,
+    21.0118
+   ]
+  },
+  {
+   "slug": "washington-dc",
+   "rows": 142,
+   "geo": null
+  },
+  {
+   "slug": "watamu",
+   "rows": 12,
+   "geo": [
+    -3.3533,
+    40.0209
+   ]
+  },
+  {
+   "slug": "waterford",
+   "rows": 45,
+   "geo": [
+    52.2583,
+    -7.1119
+   ]
+  },
+  {
+   "slug": "wau",
+   "rows": 1,
+   "geo": [
+    7.7011,
+    27.9897
+   ]
+  },
+  {
+   "slug": "wellington",
+   "rows": 84,
+   "geo": [
+    -41.2866,
+    174.7756
+   ]
+  },
+  {
+   "slug": "west-bay",
+   "rows": 8,
+   "geo": null
+  },
+  {
+   "slug": "westport",
+   "rows": 35,
+   "geo": [
+    53.8,
+    -9.5167
+   ]
+  },
+  {
+   "slug": "whistler",
+   "rows": 44,
+   "geo": [
+    50.1182,
+    -122.954
+   ]
+  },
+  {
+   "slug": "wieliczka",
+   "rows": 26,
+   "geo": [
+    49.9874,
+    20.0647
+   ]
+  },
+  {
+   "slug": "willemstad",
+   "rows": 38,
+   "geo": null
+  },
+  {
+   "slug": "windermere",
+   "rows": 50,
+   "geo": [
+    54.3809,
+    -2.9071
+   ]
+  },
+  {
+   "slug": "windhoek",
+   "rows": 20,
+   "geo": [
+    -22.5594,
+    17.0832
+   ]
+  },
+  {
+   "slug": "windsor",
+   "rows": 59,
+   "geo": [
+    51.4833,
+    -0.6
+   ]
+  },
+  {
+   "slug": "winnipeg",
+   "rows": 34,
+   "geo": [
+    49.8844,
+    -97.147
+   ]
+  },
+  {
+   "slug": "wroc-aw",
+   "rows": 224,
+   "geo": [
+    51.1029,
+    17.0301
+   ]
+  },
+  {
+   "slug": "wurzburg",
+   "rows": 67,
+   "geo": [
+    49.7939,
+    9.9512
+   ]
+  },
+  {
+   "slug": "xi-an",
+   "rows": 29,
+   "geo": [
+    34.2583,
+    108.9286
+   ]
+  },
+  {
+   "slug": "xiamen",
+   "rows": 13,
+   "geo": [
+    24.4798,
+    118.0819
+   ]
+  },
+  {
+   "slug": "yamoussoukro",
+   "rows": 4,
+   "geo": null
+  },
+  {
+   "slug": "yanbu",
+   "rows": 43,
+   "geo": [
+    24.0895,
+    38.0618
+   ]
+  },
+  {
+   "slug": "yangon",
+   "rows": 39,
+   "geo": [
+    16.8053,
+    96.1561
+   ]
+  },
+  {
+   "slug": "yaounde",
+   "rows": 10,
+   "geo": [
+    3.8667,
+    11.5167
+   ]
+  },
+  {
+   "slug": "yazd",
+   "rows": 25,
+   "geo": [
+    31.8972,
+    54.3675
+   ]
+  },
+  {
+   "slug": "yerevan",
+   "rows": 72,
+   "geo": [
+    40.1776,
+    44.5126
+   ]
+  },
+  {
+   "slug": "yogyakarta",
+   "rows": 120,
+   "geo": [
+    -7.8014,
+    110.3647
+   ]
+  },
+  {
+   "slug": "york",
+   "rows": 120,
+   "geo": [
+    53.9576,
+    -1.0827
+   ]
+  },
+  {
+   "slug": "zaanse-schans",
+   "rows": 31,
+   "geo": null
+  },
+  {
+   "slug": "zabljak",
+   "rows": 16,
+   "geo": [
+    43.1542,
+    19.1232
+   ]
+  },
+  {
+   "slug": "zadar",
+   "rows": 109,
+   "geo": [
+    44.1158,
+    15.2251
+   ]
+  },
+  {
+   "slug": "zagreb",
+   "rows": 181,
+   "geo": [
+    45.8144,
+    15.978
+   ]
+  },
+  {
+   "slug": "zahle",
+   "rows": 17,
+   "geo": [
+    33.8468,
+    35.902
+   ]
+  },
+  {
+   "slug": "zakopane",
+   "rows": 79,
+   "geo": [
+    49.299,
+    19.9489
+   ]
+  },
+  {
+   "slug": "zakynthos",
+   "rows": 61,
+   "geo": [
+    37.7802,
+    20.8956
+   ]
+  },
+  {
+   "slug": "zaragoza",
+   "rows": 155,
+   "geo": [
+    41.6561,
+    -0.8773
+   ]
+  },
+  {
+   "slug": "zell-am-see",
+   "rows": 55,
+   "geo": [
+    47.3231,
+    12.7984
+   ]
+  },
+  {
+   "slug": "zermatt",
+   "rows": 40,
+   "geo": [
+    46.02,
+    7.7486
+   ]
+  },
+  {
+   "slug": "zhangjiajie",
+   "rows": 17,
+   "geo": [
+    29.1294,
+    110.4783
+   ]
+  },
+  {
+   "slug": "zilina",
+   "rows": 47,
+   "geo": [
+    49.2231,
+    18.7394
+   ]
+  },
+  {
+   "slug": "zlatibor",
+   "rows": 35,
+   "geo": [
+    43.6556,
+    19.6633
+   ]
+  },
+  {
+   "slug": "zurich",
+   "rows": 198,
+   "geo": [
+    47.3667,
+    8.55
+   ]
+  }
+ ]
+}
