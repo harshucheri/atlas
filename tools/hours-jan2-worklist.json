@@ -1,0 +1,219 @@
+{
+ "what": "Worklist for the 2 January hours supplement. The lane that produced the 278-row set no longer exists and its per-row file went with it, so the set is rebuilt from the pages.",
+ "generated": "2026-12-29",
+ "rules": [
+  "Run on 2 January, not before: the regular week is hidden behind a 31 Dec and 1 Jan override until then.",
+  "Chunk by city, one city per lease, so a lease failure costs one city and not the day.",
+  "Check the browser pool before each chunk. A shelf or photo lane that needs a lease gets it; hours can wait a day, a publish slot cannot.",
+  "A week that still reads as a holiday override on 2 January is NOT written as a normal week. The row goes back on the owed list with the date it was read.",
+  "A page with no weekday table, and a table that comes back with every day empty, are both no-table with their own note. Neither is a closure."
+ ],
+ "named_today": [
+  {
+   "city": "ubud",
+   "row": 80,
+   "name": "Wild Vegan Healing Restaurant"
+  },
+  {
+   "city": "ubud",
+   "row": 109,
+   "name": "U Fun Field- Swing zipline & more"
+  },
+  {
+   "city": "atlanta",
+   "row": 4,
+   "name": "The Oddities Museum, Inc"
+  },
+  {
+   "city": "atlanta",
+   "row": 35,
+   "name": "Wagyu House | Atlanta"
+  },
+  {
+   "city": "atlanta",
+   "row": 51,
+   "name": "Lazy Betty"
+  },
+  {
+   "city": "atlanta",
+   "row": 88,
+   "name": "Baraka Shawarma Atlanta"
+  },
+  {
+   "city": "atlanta",
+   "row": 100,
+   "name": "The Municipal Market"
+  },
+  {
+   "city": "atlanta",
+   "row": 112,
+   "name": "The Big Ketch Saltwater Grill - Buckhead"
+  },
+  {
+   "city": "atlanta",
+   "row": 122,
+   "name": "H&W Steakhouse"
+  },
+  {
+   "city": "taipei",
+   "row": 26,
+   "name": "Taïrroir"
+  },
+  {
+   "city": "taipei",
+   "row": 103,
+   "name": "Gatsby Plus"
+  },
+  {
+   "city": "taipei",
+   "row": 122,
+   "name": "Wild Donkey"
+  },
+  {
+   "city": "taipei",
+   "row": 136,
+   "name": "Miniatures Museum of Taiwan"
+  },
+  {
+   "city": "kyoto",
+   "row": 6,
+   "name": "Kyoto Tonkatsu Katsuda Sanjo Kawaramachi"
+  },
+  {
+   "city": "kyoto",
+   "row": 16,
+   "name": "Pound Sanjo-Kiyamachi"
+  },
+  {
+   "city": "kyoto",
+   "row": 18,
+   "name": "Coco Hana"
+  },
+  {
+   "city": "kyoto",
+   "row": 20,
+   "name": "GYUKATSU Kyoto Katsugyu Kawaramachi-Takoyakushi"
+  },
+  {
+   "city": "kyoto",
+   "row": 24,
+   "name": "craft dining upit"
+  },
+  {
+   "city": "kyoto",
+   "row": 26,
+   "name": "Coffee-kan - Kyoto Nishiki Takakura-dori"
+  },
+  {
+   "city": "kyoto",
+   "row": 33,
+   "name": "ホットサンド専門店 'OHANABATAKE 祇園店"
+  },
+  {
+   "city": "kyoto",
+   "row": 40,
+   "name": "Katsu"
+  },
+  {
+   "city": "kyoto",
+   "row": 43,
+   "name": "Yakimeshi to Men Kyoto"
+  },
+  {
+   "city": "kyoto",
+   "row": 48,
+   "name": "Kyoto Yakiniku enen Pontocho"
+  },
+  {
+   "city": "kyoto",
+   "row": 57,
+   "name": "KAZ-RYU"
+  },
+  {
+   "city": "kyoto",
+   "row": 63,
+   "name": "Söt Coffee Kyoto Shichijo"
+  },
+  {
+   "city": "kyoto",
+   "row": 69,
+   "name": "GYUKATSU Kyoto Katsugyu Teramachi Kyogoku"
+  },
+  {
+   "city": "kyoto",
+   "row": 78,
+   "name": "Sugarhill Kyoto"
+  }
+ ],
+ "pool_rows_without_hours": {
+  "lecce": 55,
+  "nantes": 82,
+  "funchal": 64,
+  "san-sebastian": 68,
+  "bremen": 25,
+  "abu-dhabi": 85,
+  "toronto": 110,
+  "washington-dc": 121,
+  "osaka": 121,
+  "ubud": 123,
+  "atlanta": 104,
+  "taipei": 154,
+  "kyoto": 121
+ },
+ "order": [
+  [
+   "taipei",
+   154
+  ],
+  [
+   "ubud",
+   123
+  ],
+  [
+   "washington-dc",
+   121
+  ],
+  [
+   "osaka",
+   121
+  ],
+  [
+   "kyoto",
+   121
+  ],
+  [
+   "toronto",
+   110
+  ],
+  [
+   "atlanta",
+   104
+  ],
+  [
+   "abu-dhabi",
+   85
+  ],
+  [
+   "nantes",
+   82
+  ],
+  [
+   "san-sebastian",
+   68
+  ],
+  [
+   "funchal",
+   64
+  ],
+  [
+   "lecce",
+   55
+  ],
+  [
+   "bremen",
+   25
+  ]
+ ],
+ "total_named": 27,
+ "total_pool": 1233
+}
