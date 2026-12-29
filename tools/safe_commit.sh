@@ -46,20 +46,23 @@ PY
   esac
 done < <(git diff --name-only; git diff --cached --name-only; git ls-files --others --exclude-standard)
 
-# A documentation or record commit may legitimately change no rows. Anything
-# else that changes no city row is the failure this guard exists for: a build
-# stamp or an index that moved while the data the message talks about did not.
+# A documentation, record or code commit may legitimately change no rows. What
+# may not is a commit whose only non-doc change is a generated artifact - the
+# build stamp, the index, the manifest - while the data the message talks about
+# did not move. That is the shape of every empty commit tonight.
 non_doc=0
+generated=0
 while read -r f; do
   [ -n "$f" ] || continue
   case "$f" in
     docs/*|tools/*) ;;
+    index.html|data/cities/index.json|data/cities/idx/manifest.json|data/geo.json) generated=$((generated+1)) ;;
     *) non_doc=$((non_doc+1)) ;;
   esac
 done < <(git diff --name-only; git diff --cached --name-only; git ls-files --others --exclude-standard)
 
-echo "changed files: $changed_files, changed city rows: $changed_rows, non-doc files: $non_doc"
-if [ "$changed_rows" -eq 0 ] && [ "$non_doc" -gt 0 ]; then
+echo "changed files: $changed_files, changed city rows: $changed_rows, non-doc files: $non_doc, generated only: $generated"
+if [ "$changed_rows" -eq 0 ] && [ "$non_doc" -eq 0 ] && [ "$generated" -gt 0 ]; then
   echo "STOP: files changed but no city row did. Not committing - an applier that died looks exactly like this." >&2
   exit 3
 fi

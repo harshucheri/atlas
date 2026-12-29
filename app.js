@@ -4921,9 +4921,15 @@ function menuBlock(row) {
        page that holds a hundred and fifty-two is a real check on a fraction, and
        a reader who is not told will take the whole list as verified. The line
        says how much was read, in the same voice as the price note. */
-    menuCoverage(row) ? h('p', { class: 'menu-sub' }, menuCoverage(row)) : null);
+    pricesSuspect ? null : (menuCoverage(row) ? h('p', { class: 'menu-sub' }, menuCoverage(row)) : null));
 
-  if (raw.length) {
+  /* Main, 29 Dec: a flagged venue shows the sentence and the footer, nothing
+     else. Its parse is known to be wrong - wrapped lines split into two dishes,
+     each half taking its own line's price - and a list like that reads as a
+     broken app. The list comes back when the parse passes a wrap test; until
+     then the sentence is the honest page, and the counts go with the list
+     because a count is a claim about the list. */
+  if (raw.length && !pricesSuspect) {
     const cur = row.menu_currency || 'INR';
     const priceCur = displayCurrency();
     /* A menu quoted in one currency, read by someone whose chip says another:
@@ -5075,16 +5081,23 @@ function menuBlock(row) {
     }
     buildList();
     box.append(list);
-    if (link) {
-      box.append(h('a', { class: 'compare-row', href: link, target: '_blank', rel: 'noopener noreferrer' },
-        h('span', { class: 'cr-app' }, 'See the full menu'),
-        h('span', { class: 'cr-price' }, ''),
-        h('span', { class: 'cr-note' }, 'leaves the app'),
-        h('span', { class: 'cr-go' }, icon('out'))));
-    }
-    if (row.menu_checked) box.append(h('p', { class: 'menuchecked' }, `Menu read ${niceDate(row.menu_checked)}`));
-    return box;
   }
+  /* A flagged venue still needs a way to the real menu, so the link stays even
+     though the list does not. */
+  if (link) {
+    box.append(h('a', { class: 'compare-row', href: link, target: '_blank', rel: 'noopener noreferrer' },
+      h('span', { class: 'cr-app' }, 'See the full menu'),
+      h('span', { class: 'cr-price' }, ''),
+      h('span', { class: 'cr-note' }, 'leaves the app'),
+      h('span', { class: 'cr-go' }, icon('out'))));
+  }
+  /* The footer: the coverage line in the same voice as the price sentence, then
+     the read date. A flagged venue gets this and the sentence and nothing else. */
+  if (pricesSuspect && menuCoverage(row)) box.append(h('p', { class: 'menu-sub' }, menuCoverage(row)));
+  if (row.menu_checked) box.append(h('p', { class: 'menuchecked' }, `Menu read ${niceDate(row.menu_checked)}`));
+  /* With a list, or flagged, the block above is the whole menu. With neither,
+     fall through to the single route to where the menu lives. */
+  if (raw.length || pricesSuspect) return box;
 
   /* no dishes: one clear way to the menu where it lives */
   const m = menuFor(row);
