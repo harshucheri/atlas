@@ -40,8 +40,11 @@ def main(argv):
             covered = rec.get('dishes_matched')
             total_rows = rec.get('live_rows')
             hit = [r for r in rows if r.get('name') == venue]
-            if len(hit) != 1 or not isinstance(covered, int) or not isinstance(total_rows, int):
-                print('  skip', fn, 'rows matched', len(hit))
+            if len(hit) != 1:
+                print('  skip %s: %d rows match that name' % (fn, len(hit)))
+                continue
+            if not isinstance(covered, int) or not isinstance(total_rows, int):
+                print('  skip %s: the record carries no coverage numbers (legacy read)' % fn)
                 continue
             r = hit[0]
             r['menu_verified'] = {'covered': covered, 'total': total_rows}
