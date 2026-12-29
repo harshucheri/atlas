@@ -4907,6 +4907,12 @@ function menuBlock(row) {
   const link = (row.menu_link || '').trim();
   const src = String(row.menu_source || '').trim();
   const delivery = /swiggy|zomato|delivery|takeaway/i.test(src);
+  /* A fused rupee glyph turns a printed 395 into a stored 3,395, and the
+     figure is indistinguishable from a real one on the page. Where the venue
+     is flagged, no price is drawn at all: a menu without a price is a gap a
+     reader can see, and a wrong price is a number he acts on. The flag is the
+     venue's, because the glyph is a property of how that menu was printed. */
+  const pricesSuspect = !!(row.menu_prices_suspect || row.menu_prices_unverified);
   const box = h('div', { class: 'menu' },
     h('p', { class: 'menu-head' }, delivery ? 'Delivery menu' : 'Menu'),
     delivery ? h('p', { class: 'menu-sub' }, 'Prices as the delivery app lists them, not the price at the table.') : null,
@@ -4928,12 +4934,6 @@ function menuBlock(row) {
       if (!(typeof n === 'number' && n > 0)) return '';
       return convertMoney(n, cur, priceCur) || money(n, cur);
     };
-    /* A fused rupee glyph turns a printed 395 into a stored 3,395, and the
-       figure is indistinguishable from a real one on the page. Where the venue
-       is flagged, no price is drawn at all: a menu without a price is a gap a
-       reader can see, and a wrong price is a number he acts on. The flag is the
-       venue's, because the glyph is a property of how that menu was printed. */
-    const pricesSuspect = !!(row.menu_prices_suspect || row.menu_prices_unverified);
     const anyPrice = !pricesSuspect && raw.some(m => typeof m.price === 'number' && m.price > 0);
     /* The menu's own sections, in the menu's own order. The section travels in
        the data as "sec"; reading only "section" flattened every menu into one
