@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 22,
+ "count": 28,
  "pairs": [
   {
    "city": "hyderabad",
@@ -472,6 +472,151 @@
    "how": "same name with and without a city suffix; pages not opened, so no link is asserted and the pair is marked only",
    "established_on": "2026-12-29",
    "status": "marked only, no link asserted, never merged"
+  },
+  {
+   "city": "Riyadh",
+   "kind_of_duplicate": "name_collision_not_duplicate",
+   "rows": [
+    {
+     "row": 18,
+     "name": "BOULEVARD WORLD",
+     "area": "حي حطين",
+     "place_id": "ChIJ74TT-jPjLj4R4xUdpM4dmVg",
+     "has_week": false
+    },
+    {
+     "row": 162,
+     "name": "Boulevard World",
+     "area": "Al Aqiq",
+     "place_id": "ChIJ4TqxoXPjLj4Rj0-3CepNlxY",
+     "has_week": false
+    }
+   ],
+   "how": "different place ids and different areas: the same name on two different venues, so this is a name collision and must never be merged",
+   "established_on": "2026-12-29",
+   "status": "name collision, never merged"
+  },
+  {
+   "city": "Riyadh",
+   "kind_of_duplicate": "name_collision_not_duplicate",
+   "rows": [
+    {
+     "row": 81,
+     "name": "Shawarma House",
+     "area": "Al Yarmuk",
+     "place_id": "ChIJm8BbKlz-Lj4Rf6E-1OFiADo",
+     "has_week": false
+    },
+    {
+     "row": 135,
+     "name": "Shawarma House",
+     "area": "Prince Mamduh Bin Abdulaziz St",
+     "place_id": "ChIJnYdlVSADLz4Rt5-YdQdeyJQ",
+     "has_week": false
+    }
+   ],
+   "how": "different place ids and different areas: the same name on two different venues, so this is a name collision and must never be merged",
+   "established_on": "2026-12-29",
+   "status": "name collision, never merged"
+  },
+  {
+   "city": "Riyadh",
+   "kind_of_duplicate": "name_collision_not_duplicate",
+   "rows": [
+    {
+     "row": 89,
+     "name": "Shrimp Shack",
+     "area": "",
+     "place_id": "ChIJW6ko-eQDLz4R5EFpENZC6hw",
+     "has_week": false
+    },
+    {
+     "row": 102,
+     "name": "Shrimp Shack",
+     "area": "King Abdulaziz Rd",
+     "place_id": "ChIJF49zXT_jLj4RG9j4NXzYYQs",
+     "has_week": false
+    },
+    {
+     "row": 131,
+     "name": "Shrimp Shack",
+     "area": "PMQM",
+     "place_id": "ChIJTSPoZwADLz4RBd6T0cQGBts",
+     "has_week": false
+    }
+   ],
+   "how": "different place ids and different areas: the same name on two different venues, so this is a name collision and must never be merged",
+   "established_on": "2026-12-29",
+   "status": "name collision, never merged"
+  },
+  {
+   "city": "Riyadh",
+   "kind_of_duplicate": "name_collision_not_duplicate",
+   "rows": [
+    {
+     "row": 104,
+     "name": "Mama Noura",
+     "area": "",
+     "place_id": "ChIJDe8DD0QdLz4RB6Bw0Hqr3OM",
+     "has_week": false
+    },
+    {
+     "row": 133,
+     "name": "Mama Noura",
+     "area": "prince faisal، As Sulimaniyah",
+     "place_id": "ChIJz6fBg3EDLz4RYzStY6neLrU",
+     "has_week": false
+    }
+   ],
+   "how": "different place ids and different areas: the same name on two different venues, so this is a name collision and must never be merged",
+   "established_on": "2026-12-29",
+   "status": "name collision, never merged"
+  },
+  {
+   "city": "Riyadh",
+   "kind_of_duplicate": "name_collision_not_duplicate",
+   "rows": [
+    {
+     "row": 137,
+     "name": "مطعم بيراديز الهندي - العليا peradiz",
+     "area": "",
+     "place_id": "ChIJnaTU3fcDLz4RbR_iTZYH290",
+     "has_week": false
+    },
+    {
+     "row": 144,
+     "name": "مطعم بيراديز الهندي - قرطبه peradiz",
+     "area": "Qurtubah",
+     "place_id": "ChIJ66pyICn9Lj4RdPwFGbk1xrE",
+     "has_week": false
+    }
+   ],
+   "how": "different place ids and different areas: the same name on two different venues, so this is a name collision and must never be merged",
+   "established_on": "2026-12-29",
+   "status": "name collision, never merged"
+  },
+  {
+   "city": "Riyadh",
+   "kind_of_duplicate": "name_collision_not_duplicate",
+   "rows": [
+    {
+     "row": 184,
+     "name": "King Salman Science Oasis",
+     "area": "Al Raed",
+     "place_id": "ChIJXeGPPvYcLz4RsWgK1-n7Pkg",
+     "has_week": false
+    },
+    {
+     "row": 210,
+     "name": "King Salman Science Oasis",
+     "area": "",
+     "place_id": "ChIJj47TxA8DLz4RnQmZn5fIaB8",
+     "has_week": false
+    }
+   ],
+   "how": "different place ids and different areas: the same name on two different venues, so this is a name collision and must never be merged",
+   "established_on": "2026-12-29",
+   "status": "name collision, never merged"
   }
  ]
 }
