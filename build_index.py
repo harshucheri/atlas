@@ -32,6 +32,16 @@ if os.path.exists(_MOVE_GATE):
         sys.stderr.write('\nbuild stopped: the move-pass transfer check failed.\n')
         sys.exit(1)
 
+# A menu reissue rewrites whole rows; this proves a key the patch never mentions
+# survives the rewrite, which is how the provenance notes were lost on 29 Dec.
+_KEYS_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'venue_menu_keys_check.py')
+if os.path.exists(_KEYS_GATE):
+    _k = subprocess.run([sys.executable, _KEYS_GATE], capture_output=True, text=True)
+    sys.stderr.write(_k.stdout)
+    if _k.returncode != 0:
+        sys.stderr.write('\nbuild stopped: the menu-row key check failed.\n')
+        sys.exit(1)
+
 _HOURS_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'hours_regression_check.py')
 if os.path.exists(_HOURS_GATE):
     _r = subprocess.run([sys.executable, _HOURS_GATE], capture_output=True, text=True)

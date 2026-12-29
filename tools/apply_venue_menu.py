@@ -13,6 +13,7 @@ idx_hint = (patch.get('venue_key') or {}).get('index')
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile  # noqa: E402
+from menurow import merge_item  # noqa: E402
 
 city_path = os.path.join(REPO, 'data', 'cities', city + '.json')
 doc, rows, dump, shape = cityfile.load(city_path)
@@ -72,6 +73,13 @@ if not apply:
     print('dry run; pass --apply to write')
     sys.exit(0)
 
+old_by_name = {}
+for it in (row.get('menu') or []):
+    k = (it.get('printed_name') or it.get('dish') or '').strip().lower()
+    if k:
+        old_by_name[k] = it
+items = [merge_item(old_by_name.get((i.get('printed_name') or i.get('dish') or '').strip().lower()), i)
+         for i in items]
 row['menu'] = items
 row['menu_marks'] = marks
 row['menu_checked'] = '2026-12-29'
