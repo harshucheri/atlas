@@ -1,0 +1,14 @@
+{
+ "venue": "Ivorry Cafe & Bar",
+ "city": "delhi",
+ "layout": "side-by-side-sections",
+ "evidence": "Page 16 prints two sections side by side, COFFEE & TEA COLLECTION left and SOFT BEVERAGES right, with a vertical rule between them. Read as printed, left: Green Tea 299, Jasmine Tea 299, Pure Chamomile Tea 299, Cappuccino 299, Cafe Latte 289, Americano 229, Espresso (Single) 199. Right: Espresso Tonic 329, Red Bull 279, Canned Juice 199, Coke 149, Diet Coke 149, Sprite 149, Ginger Ale 149, Tonic Water 149, Sparkling Water 329, Mineral Water 149. All seventeen match the live rows exactly, name and price, so the live read took each column on its own and did not cross the gutter. The candidate read in /tmp/menu/delhi.imagemenus.json did cross it ('Green Tea 2299| Espresso Tonic =' at 329); that candidate was never merged and the live menu does not carry it.",
+ "images": [
+  "/tmp/menu/probe/ivorry_p16.jpeg"
+ ],
+ "dishes_matched": 17,
+ "pages_cached": 28,
+ "live_rows": 152,
+ "built_against": "origin bf16299a0",
+ "note": "Page read 29 Dec. The menu is live and survives the gate on this page. Pages 1 (packages), 18, 22 and 24 also print side-by-side blocks; the live rows sampled from the beverage page match, so the gutter is being handled, but the food pages are not yet read page by page."
+}
