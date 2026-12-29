@@ -1,0 +1,69 @@
+# Menu merge guards: what they hold and what they miss
+
+The merge that turns OCR'd menu text into dish rows has five guards. All of
+them hold a row out of the menu and write it to
+`/tmp/menu/review-<city>-names.json`; none of them rewrites a name. A held row
+is a gap a reader can see and a reviewer can fix, which is the direction we
+want: a wrong name is invisible and permanent.
+
+Measured on Delhi, 29 December, 17,703 dishes across 216 menus.
+
+## The guards
+
+1. **Footer and boilerplate.** Lines about taxes, GST, service charge,
+   disclaimers, allergens, timings, licences and addresses never become dishes.
+   Before this guard, "Government taxes as applicable" was stored as a dish at
+   38.
+2. **Glyph strip.** Leading icon characters, and glyphs inside a name, are
+   replaced with a space before the name is judged.
+3. **Digit rule.** A digit adjacent to a letter is an OCR artefact, because that
+   is what a misread glyph looks like: "DEWAR'S I5", "U8 Nizami", "2e2-s10k".
+   Held: 445 names. A name that carries a number the page really prints, such as
+   1800 Tequila or Jack Daniels Old No. 7, is left alone. The first version of
+   this rule held every name containing a digit, 2,645 names across 181 venues,
+   and was thrown out for exactly that reason.
+4. **Prose rule.** A dish line is a name and a price. Two or more function words
+   in one name means a description ran together with its dish: "Served with
+   granola, nuts and seasonal fresh", "estates of Darjeeling that are plucked
+   with". Identified 232 rows. Two of them are real dishes, "FRUITS OF THE SEA"
+   and "REST OF THE WORLD - RED WINE", and they are on the review list rather
+   than in the menu, which is the cost of the rule stated plainly.
+5. **Venue-name and section-title match.** A name matching its own venue, or its
+   block heading, is a heading that leaked in. This guard is inert on Delhi: it
+   found zero rows, because our section field holds coarse API labels, Food
+   8,827 rows, Bar 5,710, Beverages 2,724, and never the printed block headings
+   the page shows.
+
+## What is not caught
+
+**Printed block headings.** CHAATS, SOUPS & SALADS, ESPRESSO BAR: a heading
+printed on the page in the same column as the dishes can still be stored as a
+dish. No rule we have catches it. The heading reader that could read them off
+the page image is not wired into the merge, deliberately: it would be machinery
+for a handful of rows, and the page read is already the final gate before a
+venue ships.
+
+**Letter gibberish without a digit.** "aaa he Burmese Pepper Soup", "Recon ae
+Drees hh hea eee" pass every rule above. A vowel heuristic was tried and
+rejected: it flagged 8 dishes city-wide and missed both examples. The corpus
+check below is the working answer.
+
+## The corpus check
+
+`/tmp/menu/vocabcheck.py <city>` builds its vocabulary from every stored dish
+name in the atlas, currently 25,149 words, and flags a name with two or more
+long words that appear nowhere in it. Delhi: 72 of 17,703 flagged. About a
+quarter of those are real words or real foreign dish names, "CHARKHA MUSEUM",
+"Dabeli Patakha Wheels", which is the false-flag rate to expect while the corpus
+is still growing; those words will appear in other venues' menus as more cities
+are read. It is a review flag, never a block, and it is not tuned on one city.
+
+## After the guards
+
+Delhi: 214 eat rows with a menu, 17,471 dishes, 692 names held across 149
+venues. The 232-row drop from 17,703 is the prose rule doing its job, at a cost
+of 2 real dishes now on the review list.
+
+Every venue still has to pass the page gate before it ships: read at least one
+of its pages as an image, match a run of dishes and prices exactly, and leave
+the venue empty if any price in its read is fused.
