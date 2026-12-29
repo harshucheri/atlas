@@ -57,3 +57,31 @@ have a box; 96 of them are weak. A city with no box is a refusal, never an assum
 
 Use it on every repair in every city. Rebuild the boxes with `python3 tools/city_bbox.py build`
 when a city gains rows with coordinates.
+
+## The name rule, with the thresholds and the cases that set them (2026-12-29)
+
+A landed page passes the name test when, after lowercasing and dropping stopwords (the, a, an, at,
+of, and):
+
+1. the title's tokens are a prefix of the row's tokens, or the row's are a prefix of the title's;
+2. or one is a suffix of the other;
+3. or the first tokens are equal AND the token overlap (Jaccard) is at least 0.6.
+
+All three are needed, and the reason is the cases that pass and the cases that fail.
+
+Passes because Google publishes the shorter name:
+- "Microgravity" for "Microgravity Gaming Hub" (prefix)
+- "Masti Zone" for "Masti Zone - Esplanade Mall" (prefix)
+- "SkyJumper Trampoline and Amusement Park" for "SkyJumper Amusement Park" (first token equal, overlap 0.75)
+- "I Dig History" for "Exploration At: I Dig History" (suffix)
+
+Fails, and must keep failing:
+- "Lets Pickle - The Pickle Ball Club" against "The Pickle Club" - first tokens differ ("lets" vs
+  "pickle"), so the overlap branch never runs.
+- "Mio Play By Wooray" against "Wooray Kids Playzone" - first tokens differ ("mio" vs "wooray").
+- "Get Nail'd" against "The Gel & War Mega" - nothing in common.
+
+Do not loosen these to make one row pass. A looser rule - any shared token, or a substring test -
+accepts both wrong-venue cases above, and the whole point of the rule is that it refuses them.
+If a row will not pass, it goes to left_named with the reason, which is a visible gap; a wrong venue
+is an invisible error.
