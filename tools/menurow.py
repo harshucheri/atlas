@@ -8,6 +8,13 @@ Main, 29 Dec: preserving unknown keys on write is the other half of refusing
 unknown keys on read.
 """
 
+import re
+
+
+def slug(name):
+    """The one filename a venue's read record gets, shared by the gate and the applier."""
+    return re.sub(r'[^a-z0-9]+', '-', (name or '').lower()).strip('-')
+
 
 def merge_item(old, new):
     """Return `new` with every key of `old` it does not mention carried over."""
@@ -29,6 +36,7 @@ LAYOUTS = {
     'crossed': 'two columns of separate sections read across the gutter - REFUSED, names and prices come from different items',
     'side-by-side-sections': 'two sections side by side, each column read on its own and matched to its own prices',
     'section_header': 'one price printed above a group of rows',
+    'mixed': 'more than one price layout across the deck - each row records its own price_layout, and the venue-level value is this rather than a claim about every page',
     'unknown': 'column layout not established - REFUSED',
 }
 

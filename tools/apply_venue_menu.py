@@ -13,7 +13,7 @@ idx_hint = (patch.get('venue_key') or {}).get('index')
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile  # noqa: E402
-from menurow import merge_item, PATCH_LAYOUTS  # noqa: E402
+from menurow import merge_item, PATCH_LAYOUTS, slug  # noqa: E402
 
 city_path = os.path.join(REPO, 'data', 'cities', city + '.json')
 doc, rows, dump, shape = cityfile.load(city_path)
@@ -144,7 +144,7 @@ mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
 os.makedirs(os.path.dirname(mp), exist_ok=True)
 open(mp, 'w', encoding='utf-8').write(json.dumps(items, ensure_ascii=False, indent=0) + '\n')
 pr = os.path.join(REPO, 'tools', 'menu', 'pagereads', city,
-                  venue.lower().replace(' ', '-').replace('&', 'and')[:60] + '.json')
+                  slug(venue)[:60] + '.json')
 os.makedirs(os.path.dirname(pr), exist_ok=True)
 json.dump(patch, open(pr, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open(pr, 'a', encoding='utf-8').write('\n')

@@ -16,7 +16,7 @@ Exit 0 when every venue passes, 1 when any is refused.
 import datetime, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from menurow import LAYOUTS  # noqa: E402  one vocabulary, shared with the applier
+from menurow import LAYOUTS, slug  # noqa: E402  one vocabulary and one slug, shared with the applier
 
 
 REPO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)))
@@ -60,9 +60,6 @@ def menu_rows(city, name):
             m = r.get('menu')
             return len(m) if isinstance(m, list) else 0
     return None
-
-def slug(name):
-    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
 
 def check(city, name):
     p = os.path.join(read_dir(city), '%s.json' % slug(name))
