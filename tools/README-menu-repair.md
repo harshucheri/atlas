@@ -192,3 +192,67 @@ Pending, next to the marks change (ruled 29 Dec, not built yet):
   second belongs to the non-veg one. The same place as the other heading note.
 - Do not build it until `price_nonveg` is actually in a city file. Until then
   the case cannot arise. As of 29 Dec no city file carries the field.
+
+## A menu that does not exist at origin: the same patch shape
+
+A venue with no `data/menus/<city>/<row>.json` at origin needs no special patch
+type. The applier keys on the venue name, creates the menu file if it is absent,
+and writes the row's own copy in the same commit. In the patch, the only
+difference is that `stored_menu_reconciliation` carries zeros: `stored_rows` 0,
+`matched` 0, `corrected` 0, `retired` 0, `entries` [].
+
+The patch object:
+
+    {
+      "patch_type": "venue_menu_repair",
+      "city": "<lowercase slug naming data/cities/<city>.json>",
+      "venue": "<the row's name exactly as stored>",
+      "venue_key": {"name": ..., "index": <int or null>, "city_file": ...,
+                    "source_commit": ..., "read_at": ..., "menu_source": ...,
+                    "link": ...},
+      "coverage": {"pages_in_deck": .., "pages_read": .., "pages_with_rows": ..,
+                   "row_count": .., "rows_by_section": {"Food": .., "Beverages": ..},
+                   "rows_in_patch": .., "rows_excluded_as_seasonal": 0,
+                   "rows_landing_in_city_file": .., "rows_in_stored_menu": 0,
+                   "rows_in_deck": .., "note": "..."},
+      "rows": [ {dish, name, printed_name, price, currency, veg, veg_source,
+                 veg_basis, sec, page_index, page_id, page_url}, ... ],
+      "stored_menu_reconciliation": {...},
+      "duplicate_check": {...}, "glyph_checks": {...},
+      "name_provenance": "...", "bar_layout": {...}, "notes": [...]
+    }
+
+`rows[]`, per printed dish:
+
+- `dish` and `name` and `printed_name`: the name as printed on the page.
+- `price`: an integer, no currency symbol, no thousands separator.
+- `currency`: `"INR"` (the menu file stores it per item).
+- `veg`: `veg`, `non-veg`, `egg`, or `unknown`.
+- `veg_source`: `printed` when the page prints a mark, `none` when it prints
+  none, `guessed` only if something was inferred - and a guessed mark must never
+  be shipped as printed.
+- `veg_basis`: the sentence that shows the evidence, page and printed context.
+- `sec`: `Food` or `Beverages`. `page_index`: 1-based. `page_id`, `page_url` as read.
+
+Two writes, one commit:
+
+1. `data/menus/<city>/<row index>.json` - a JSON array of
+   `{item, dish, price, currency, veg, veg_source, sec, page}`, one object per
+   dish, `item` and `dish` both the printed name, serialised with
+   `json.dumps(items, ensure_ascii=False, indent=0)` plus a newline. That is the
+   shape the existing menu files carry.
+2. The city row: `row.menu` = the same array, `row.menu_marks` =
+   `{"printed": n, "guessed": n, "unknown": n}` counted from the rows written,
+   `row.menu_checked` = the read date, `row.has_menu` = 1.
+
+Why both, from the app rather than from habit: `app.js` fetches
+`data/menus/<slug>/<i>.json` for a row, and it uses the row's own menu when that
+is already an array (`row.has_menu && !Array.isArray(row.menu)`). The file serves
+anything that reads the file; the inline copy is what the page renders. A row
+with one and not the other renders differently depending on which path reads it.
+
+Identity is the exact name. `venue_key.index` may be null and is only a hint -
+the applier matches by name and refuses when the name matches zero rows or more
+than one. `tools/apply_venue_menu.py <patch.json> [--apply]` does the whole
+thing, and the commit goes through `tools/safe_commit.sh`, whose message states
+the items written and the marks read back from the file.
