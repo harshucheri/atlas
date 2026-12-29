@@ -16294,11 +16294,56 @@
   "hours": "Mon 6pm-10:30pm; Tue 6pm-10:30pm; Wed 6pm-10:30pm; Thu closed; Fri 5pm-11:30pm; Sat 12:30pm-2am; Sun 12:30pm-10:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=M%E2%80%99arrecreo+Pizzeria&query_place_id=ChIJuSe3n1k1GQ0RP__YvO0HCxM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Pizza restaurant in Lisboa; open Mon–Wed 18:00–22:30; open Sat 12:30–02:00; open Sun 12:30–22:30; holiday hours listed Thu/Fri.",
   "state": "Lisbon",
   "photo_file": "photos/lisbon/marrecreo-pizzeria.jpg",
   "hours_week": {
+   "mon": [
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "18:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "17:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:30",
+     "02:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:30",
+     "22:30"
+    ]
+   ]
+  },
+  "area_clean": "Lisboa",
+  "google_hours_week": {
    "mon": [
     [
      "18:00",
@@ -16337,7 +16382,8 @@
     ]
    ]
   },
-  "area_clean": "Lisboa"
+  "hours_source": "official",
+  "hours_note": "marrecreo.com/contactos: Quinta-feira 18:00/22:30 (Thursday written from the venue own site; other days untouched)"
  },
  {
   "name": "Butchers",
@@ -16486,6 +16532,69 @@
      "23:00"
     ]
    ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ]
+  },
+  "area_clean": "Lisboa",
+  "google_hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
    "thu": [],
    "fri": [
     [
@@ -16518,7 +16627,7 @@
     ]
    ]
   },
-  "area_clean": "Lisboa"
+  "why": "Thursday closure dropped: Google's week was the only evidence for it, and every venue-site read that has settled one of these found the day open. The day is not asserted either way."
  },
  {
   "name": "The Food Temple",
@@ -19148,6 +19257,45 @@
      "23:30"
     ]
    ],
+   "fri": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ]
+  },
+  "area_clean": "Lisboa",
+  "google_hours_week": {
+   "mon": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:30"
+    ]
+   ],
    "thu": [],
    "fri": [
     [
@@ -19168,7 +19316,7 @@
     ]
    ]
   },
-  "area_clean": "Lisboa"
+  "why": "Thursday closure dropped: Google's week was the only evidence for it, and every venue-site read that has settled one of these found the day open. The day is not asserted either way."
  },
  {
   "name": "Que Pasa - Brunch all day",

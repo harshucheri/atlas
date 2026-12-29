@@ -9578,6 +9578,53 @@
      "23:30"
     ]
    ],
+   "fri": [
+    [
+     "20:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "13:30",
+     "17:00"
+    ],
+    [
+     "19:00",
+     "23:45"
+    ]
+   ],
+   "sun": [
+    [
+     "13:30",
+     "17:00"
+    ],
+    [
+     "19:00",
+     "23:15"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "google_hours_week": {
+   "mon": [
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
    "thu": [],
    "fri": [
     [
@@ -9606,7 +9653,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "why": "Thursday closure dropped: Google's week was the only evidence for it, and every venue-site read that has settled one of these found the day open. The day is not asserted either way."
  },
  {
   "name": "El Social",
@@ -14302,6 +14349,45 @@
      "00:00"
     ]
    ],
+   "fri": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "google_hours_week": {
+   "mon": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "13:00",
+     "00:00"
+    ]
+   ],
    "thu": [],
    "fri": [
     [
@@ -14322,7 +14408,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "why": "Thursday closure dropped: Google's week was the only evidence for it, and every venue-site read that has settled one of these found the day open. The day is not asserted either way."
  },
  {
   "name": "Naomi",
@@ -18654,12 +18740,61 @@
   "hours": "Mon 1:30pm-4pm, 7pm-11:30pm; Tue 1:30pm-11:30pm; Wed 1:30pm-11:30pm; Thu closed; Fri 1:30pm-12am; Sat 1:30pm-11:30pm; Sun 1:30pm-11:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Yakiniku+Rikyu&query_place_id=ChIJsQ-PeJEoQg0R3ZTsV-2UKxE",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Japanese restaurant.",
   "state": "Community of Madrid",
   "photo_file": "photos/madrid/yakiniku-rikyu.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
+   "mon": [
+    [
+     "13:30",
+     "16:00"
+    ],
+    [
+     "19:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "13:30",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "13:30",
+     "23:30"
+    ]
+   ],
+   "thu": [
+    [
+     "13:30",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "13:30",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "13:30",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "13:30",
+     "23:30"
+    ]
+   ]
+  },
+  "hours_source": "official",
+  "google_hours_week": {
    "mon": [
     [
      "13:30",
@@ -18702,7 +18837,7 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_note": "yakinikurikyu.es/contacto: jueves 13:30-23:30 (Thursday written from the venue own site; other days untouched)"
  },
  {
   "name": "Saddle Madrid",
