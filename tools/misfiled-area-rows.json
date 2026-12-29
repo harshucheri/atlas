@@ -16,6 +16,14 @@
    "kind": "sight",
    "area": "Ornate temple with tiered towers",
    "note": "the area field holds a description of a temple, not an area, so the row search asks for a park using temple words; field-content fault for the area-chip pass"
+  },
+  {
+   "city": "bengaluru",
+   "row": 11,
+   "name": "Scary House",
+   "kind": "activity",
+   "area": "BTM Layout",
+   "note": "the row records BTM Layout and the place page it links to prints Ashok Nagar, Bengaluru 560025; either the area is wrong or the link resolved to a different branch of the same name. Field-content fault for the area-chip pass. The place also reads Permanently closed on that page, so the row wants closed: true before it stays in the browse list."
   }
  ]
 }
