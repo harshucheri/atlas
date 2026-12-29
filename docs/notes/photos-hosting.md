@@ -111,3 +111,7 @@ A row with no curated `photo_file` still draws a picture: `rowImages()` falls ba
 ## A search link that does not open its place panel
 
 Some Maps search links land on the results list rather than opening the place panel, and a plain harvest reads an empty panel. Opening the search and clicking through to the place works where the harvest did not. Use that route for a search-link row instead of recording it as frameless - it is what produced the Jehangir Art Gallery frontage on 29 Dec.
+
+## A listing page's gallery may not be on the food-delivery CDN
+
+Two cities lost rows to the same mistake on 29 Dec: the gallery for a district.in event page sits on the platform's own CDN (cdn.district.in), not on the swiggy/zomato image host the harvest was reading. "The page carries no venue gallery" was really "no gallery on the CDN I was looking at". Before a listing page is blanked for having no gallery, check the platform's own CDN - Delhi recovered five rows and Jaipur ten that way.
