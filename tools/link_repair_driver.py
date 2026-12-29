@@ -11,6 +11,11 @@ the place page, so the name and coordinates come out of the current URL and the
 place id out of a JS read of the page. The unconfident case - a result list - is
 NOT solved: see the note in tools/link-repair-plan.md. Until it is, this script
 records 'unknown' for those rows rather than attaching an id it did not see.
+
+Two rules from the owner before this read touches a city: prove it on rows already
+resolved the confident way and require the same place_id back, and on a list take the
+first result only when its name matches under the prefix-suffix-overlap rule - else
+read the top three and refuse when none matches.
 """
 import json, os, re, subprocess, sys, time, unicodedata, urllib.parse
 

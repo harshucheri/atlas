@@ -150,3 +150,14 @@ A `search/?api=1&query=` link behaves two ways and the driver must handle both.
 
 Rows already repaired in noida by this route: 3 Superco, 4 Happy Hoppers,
 17 PlayAll Sector 141. The other 34 targets are untouched.
+
+### Before a new read touches a city (owner's rule, 2026-12-29)
+
+Prove the new read against rows already resolved the confident way, where the right
+place_id is known, and require the same answer back. A list read is trustworthy only
+once it agrees with the route that already works.
+
+On a result list, take the first result only when its name matches under the
+prefix-suffix-overlap rule; otherwise read the top three and refuse when none
+matches. The failure to guard against is not "no candidates found" - it is "the first
+result is a different place and looks close enough".
