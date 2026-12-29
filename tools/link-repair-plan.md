@@ -130,3 +130,23 @@ for a same-name pair that must stay apart.
 Counts: photo_file rows and any-frame rows come from tools/count_photos.py, one
 formula over the whole set, every time. Reports name the formula so a move in the
 numbers is a move in the data.
+
+## Reading a maps search result (2026-12-29)
+
+A `search/?api=1&query=` link behaves two ways and the driver must handle both.
+
+1. When the query is confident, maps redirects straight to a place page. The
+   current URL then carries `/maps/place/<name>/` and `!3d..!4d..`, so the name and
+   the coordinates come from the URL itself; the place id comes from a JS read of
+   the page (`ChIJ` match).
+2. When it is not, the page is a result list. Reading that list out of the
+   accessibility tree as `link "name" href="https://www.google.com/maps/place/..."`
+   only worked on some pages in the noida batch - 17 of 20 rows came back with no
+   candidates, while the same regex found five on another row minutes earlier. The
+   list is rendered late and its anchors are not consistently in the first
+   snapshot. The next attempt should wait for a result selector, or click the first
+   result by ref and then read the place page as in case 1, rather than scraping
+   anchors.
+
+Rows already repaired in noida by this route: 3 Superco, 4 Happy Hoppers,
+17 PlayAll Sector 141. The other 34 targets are untouched.
