@@ -1476,6 +1476,146 @@
     "state": "Uttar Pradesh",
     "area_clean": "Phoenix Palassio Mall, Gomti Nagar"
    }
+  },
+  {
+   "city": "bhopal",
+   "retired_row_index": 80,
+   "retired_place_id": null,
+   "kept_row_index": 71,
+   "kept_name": "Mantar Restaurant",
+   "kept_place_id": null,
+   "why": "same place at the same coordinates (0 m) in the 2026-12-29 duplicate read",
+   "preserved": {
+    "hours": false,
+    "photo": false,
+    "area": false
+   },
+   "retired_row": {
+    "name": "Mantar Restaurant",
+    "city": "Bhopal",
+    "country": "India",
+    "area": "Hoshangabad Road",
+    "kind": "eat",
+    "category": "Restaurant",
+    "rating": 4.0,
+    "review_count": null,
+    "veg": "",
+    "price_note": "about ₹1000 for two",
+    "hours": "",
+    "link": "https://www.district.in/dining/bhopal/mantar-restaurant-hoshangabad-road",
+    "source": "district",
+    "last_checked": "2026-12-29",
+    "description": "North Indian, Continental restaurant in Hoshangabad Road",
+    "veg_flag": "",
+    "veg_level": "",
+    "state": "Madhya Pradesh",
+    "area_clean": "Hoshangabad Road"
+   }
+  },
+  {
+   "city": "indore",
+   "retired_row_index": 249,
+   "retired_place_id": null,
+   "kept_row_index": 73,
+   "kept_name": "Little Monk",
+   "kept_place_id": "2a0f9e2e53b3d676",
+   "why": "same place at the same coordinates (0 m) in the 2026-12-29 duplicate read",
+   "preserved": {
+    "hours": false,
+    "photo": false,
+    "area": false
+   },
+   "retired_row": {
+    "name": "Little Monk",
+    "city": "Indore",
+    "country": "India",
+    "area": "MR 10 Road",
+    "kind": "eat",
+    "category": "Restaurant",
+    "rating": 4.1,
+    "review_count": null,
+    "veg": "",
+    "price_note": "about ₹1000 for two",
+    "hours": "",
+    "link": "https://www.district.in/dining/indore/little-monk-mr-10-road",
+    "source": "district",
+    "last_checked": "2026-12-29",
+    "description": "North Indian, South Indian restaurant in MR 10 Road",
+    "veg_flag": "",
+    "veg_level": "",
+    "state": "Madhya Pradesh",
+    "area_clean": "MR 10 Road"
+   }
+  },
+  {
+   "city": "indore",
+   "retired_row_index": 154,
+   "retired_place_id": null,
+   "kept_row_index": 106,
+   "kept_name": "Berlin - Haus de Gourmet",
+   "kept_place_id": "9e7224eec36edec0",
+   "why": "same place at the same coordinates (0 m) in the 2026-12-29 duplicate read",
+   "preserved": {
+    "hours": false,
+    "photo": false,
+    "area": false
+   },
+   "retired_row": {
+    "name": "Berlin - Haus De Gourmet",
+    "city": "Indore",
+    "country": "India",
+    "area": "High Street Apollo",
+    "kind": "eat",
+    "category": "Restaurant",
+    "rating": 4.4,
+    "review_count": null,
+    "veg": "",
+    "price_note": "about ₹3500 for two",
+    "hours": "",
+    "link": "https://www.district.in/dining/indore/berlin-haus-de-gourmet-vijay-nagar",
+    "source": "district",
+    "last_checked": "2026-12-29",
+    "description": "Italian, Japanese restaurant in High Street Apollo",
+    "veg_flag": "",
+    "veg_level": "",
+    "state": "Madhya Pradesh",
+    "area_clean": "High Street Apollo"
+   }
+  },
+  {
+   "city": "indore",
+   "retired_row_index": 132,
+   "retired_place_id": null,
+   "kept_row_index": 100,
+   "kept_name": "The Village By Maa Ki Rasoi",
+   "kept_place_id": "db3f59a3b17d15d8",
+   "why": "same place at the same coordinates (0 m) in the 2026-12-29 duplicate read",
+   "preserved": {
+    "hours": false,
+    "photo": false,
+    "area": false
+   },
+   "retired_row": {
+    "name": "The Village - By Maa Ki Rasoi",
+    "city": "Indore",
+    "country": "India",
+    "area": "Sudama Nagar",
+    "kind": "eat",
+    "category": "Restaurant",
+    "rating": 4.6,
+    "review_count": null,
+    "veg": "",
+    "price_note": "about ₹1500 for two",
+    "hours": "",
+    "link": "https://www.district.in/dining/indore/the-village-by-maa-ki-rasoi-sudama-nagar",
+    "source": "district",
+    "last_checked": "2026-12-29",
+    "description": "North Indian restaurant in Sudama Nagar",
+    "veg_flag": "",
+    "veg_level": "",
+    "state": "Madhya Pradesh",
+    "area_clean": "Sudama Nagar"
+   }
   }
  ],
  "note": "A chain with branches in several malls is where this defect clusters: sweep a city for chains by name prefix rather than by coordinates, because two branches of one chain are kilometres apart and two tenants of one mall are metres apart."
