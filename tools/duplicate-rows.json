@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 3,
+ "count": 4,
  "pairs": [
   {
    "city": "hyderabad",
@@ -66,6 +66,25 @@
     }
    ],
    "how": "the same temple spelled a letter apart - Siddhivinayaka and Siddhivinayak - with the same week (the hours lane flagged it)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged"
+  },
+  {
+   "city": "gurgaon",
+   "kind": "shared_source",
+   "rows": [
+    {
+     "row": 44,
+     "name": "SkyJumper Kids | Metro World Mall - Gurugram",
+     "link": "https://www.google.com/maps/search/?api=1&query=SkyJumper+Kids+%7C+Metro+World+Mall+-+Gurugram"
+    },
+    {
+     "row": 108,
+     "name": "SkyJumper Amusement Park | M3M Broadway - Gurugram",
+     "link": "https://www.district.in/events/skyjumper-amusement-park-m3m-broadway-gurugram-buy-tickets"
+    }
+   ],
+   "how": "two SkyJumper branches (Metro World Mall and M3M Broadway) resolve to the same brand place page; the branch evidence is the gallery title each row returned, so this is a shared source rather than one venue twice",
    "established_on": "2026-12-29",
    "status": "recorded, not merged"
   }
