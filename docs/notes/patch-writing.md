@@ -48,3 +48,15 @@ reporting a merge. And when a batch bundles fields you were not asked to write,
 diff them against the rows first: if they already agree there is nothing to
 decide, and if they disagree you have found a real question instead of a
 bookkeeping one.
+
+## Count the changed rows before the commit runs
+
+An applier can die before it writes - a city name in the wrong case is enough -
+and if the commit line runs anyway it produces a commit whose message describes
+work that never happened. That is how d46a99162 went out on 29 Dec, one commit
+before the real one (95d6dd70f) did the work.
+
+So: print the number of rows changed, assert it is above zero, and only then
+commit. A zero stops the commit and sends you back to the applier. The check
+costs one line and it is the difference between a history that records what
+happened and one that records what was intended.
