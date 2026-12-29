@@ -88,6 +88,15 @@ dish renamed by a spell-checker is worse than the typo:
 - Doubled spaces, trailing separators and stray end punctuation come off.
 - Anything ambiguous is left as the menu prints it.
 
+## Tasting notes
+
+A beer or wine list prints the name, then a shouted run of tasting words, then
+sometimes a country: `Budweiser Premium SMOOTH. MALTY. CRISP. Lager Usa`. The
+name is what comes before the shouted run. That split is applied before the case
+pass, because the case pass would otherwise quieten the very shouting it keys
+on. A line whose head would be a single word is left whole and the patch builder
+drops it, rather than storing a name with its tasting note attached.
+
 ## The sanity check
 
 A name is refused when it is under three characters, starts lower case, starts

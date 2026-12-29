@@ -510,10 +510,35 @@ def tidy(name):
     return name
 
 
+def split_descriptor(name):
+    """Cut a printed tasting note off the end of a name.
+
+    A beer or wine list prints the name, then a run of shouted tasting words,
+    then sometimes a country: "Budweiser Premium SMOOTH. MALTY. CRISP. Lager
+    Usa". The name is what comes before the shouted run; the notes are not a
+    dish and the app counts them as a broken name. If the split would leave
+    fewer than two words, the line is left alone and the caller drops it.
+    """
+    toks = name.split()
+    if len(toks) < 3:
+        return name
+    for i in range(1, len(toks)):
+        w = toks[i]
+        ws = w.strip('.,')
+        shout = len(ws) >= 3 and ws.isupper() and ws.isalpha()
+        nxt = toks[i + 1] if i + 1 < len(toks) else ''
+        if shout and (w.endswith('.') or (nxt and nxt.strip('.,').isupper() and nxt.isalpha())):
+            head = ' '.join(toks[:i]).strip(' -–—.,;:')
+            if len(head.split()) >= 2:
+                return head
+            return name
+    return name
+
+
 def finish(name):
     if name == name.lower():
         name = name[0].upper() + name[1:]
-    return tidy(name)
+    return tidy(split_descriptor(name))
 
 
 def group_lines(words):
