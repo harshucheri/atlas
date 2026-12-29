@@ -1828,9 +1828,18 @@ function saveButton(entry, row, i) {
 /* Photos that come with the data: a single image, or up to five for the strip.
    Anything that fails to load falls back to the cover block, never a broken
    image and never a shifted layout. */
+/* A contributor's profile picture is not a photograph of the place. Google's
+   galleries sometimes lead with one, and a face in the hero is worse than no
+   picture at all: the row falls back to the drawn state rather than showing a
+   stranger as the venue. */
+const AVATAR_URL = /googleusercontent\.com\/(?:a-|a\/ACg8oc)/i;
+
 function rowImages(row) {
   const out = [];
-  const push = u => { u = (u || '').trim(); if (u && out.indexOf(u) < 0) out.push(u); };
+  const push = u => {
+    u = (u || '').trim();
+    if (u && !AVATAR_URL.test(u) && out.indexOf(u) < 0) out.push(u);
+  };
   /* The curated frame first. A photo_file is a picture someone chose for this
      venue under the venue-as-subject rule, served from a repo we control; the
      remote imgs/img/photo are the base ingest, unvetted and hotlinked, and they
