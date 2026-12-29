@@ -652,7 +652,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sicily+Blue+Dream/data=!4m7!3m6!1s0x1319e5000a776771:0xba03a61add2d86dc!8m2!3d38.1250775!4d13.3719573!16s%2Fg%2F11xkvbn45b!19sChIJcWd3CgDlGRMR3IYt3RqmA7o",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Boat excursions from Palermo along the coast.",
   "state": "Sicily",
   "photo_file": "photos/palermo/sicily-blue-dream.webp",
@@ -664,7 +664,52 @@
    "photos/palermo/sicily-blue-dream-4.webp",
    "photos/palermo/sicily-blue-dream-5.webp"
   ],
-  "area_clean": "Kalsa"
+  "area_clean": "Kalsa",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_note": "A boat operator’s office hours rather than departure times; the boat sails to its own schedule."
  },
  {
   "name": "RistHome – Private Chef & Cooking Classes Palermo",
@@ -683,7 +728,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/RistHome+%E2%80%93+Private+Chef+%26+Cooking+Classes+Palermo/data=!4m7!3m6!1s0x41bb9f3ebd11eef9:0x8bc495ec25db9315!8m2!3d38.1164648!4d13.3635056!16s%2Fg%2F11sssmj4tp!19sChIJ-e4RvT6fu0ERFZPbJeyVxIs",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Private chef dinners and cooking classes in Palermo.",
   "state": "Sicily",
   "photo_file": "photos/palermo/risthome-private-chef-cooking-classes-palermo.webp",
@@ -695,7 +740,52 @@
    "photos/palermo/risthome-private-chef-cooking-classes-palermo-4.webp",
    "photos/palermo/risthome-private-chef-cooking-classes-palermo-5.webp"
   ],
-  "area_clean": "Ballaro"
+  "area_clean": "Ballaro",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_note": "A 24-hour week on a private chef is the booking line, not a kitchen open all night; shipped as printed and marked as the operator’s hours."
  },
  {
   "name": "A casa di Cilla - Sicilian Cooking Class & Market Tour",
@@ -714,7 +804,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/A+casa+di+Cilla+-+Sicilian+Cooking+Class+%26+Market+Tour/data=!4m7!3m6!1s0x1319ef938152aa9d:0x676796e3a6debe68!8m2!3d38.1236554!4d13.3510128!16s%2Fg%2F11xf0_3718!19sChIJnapSgZPvGRMRaL7epuOWZ2c",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Sicilian cooking class with a market visit.",
   "state": "Sicily",
   "photo_file": "photos/palermo/a-casa-di-cilla-sicilian-cooking-class-market-tour.webp",
@@ -726,7 +816,49 @@
    "photos/palermo/a-casa-di-cilla-sicilian-cooking-class-market-tour-4.webp",
    "photos/palermo/a-casa-di-cilla-sicilian-cooking-class-market-tour-5.webp"
   ],
-  "area_clean": "Politeama"
+  "area_clean": "Politeama",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "15:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "15:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "15:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "15:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "15:00"
+    ]
+   ]
+  },
+  "hours_note": "Friday reads 'Closed, Holiday hours', which is not a closed day, so Friday is recorded as unknown.",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  }
  },
  {
   "name": "Streaty street food tours of Italy",
@@ -745,7 +877,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Streaty+street+food+tours+of+Italy/data=!4m7!3m6!1s0x1319ef433116f853:0x4430a6f49834430d!8m2!3d38.12431!4d13.357915!16s%2Fg%2F11f3pcq4m1!19sChIJU_gWMUPvGRMRDUM0mPSmMEQ",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Street food walking tours of Palermo.",
   "state": "Sicily",
   "photo_file": "photos/palermo/streaty-street-food-tours-of-italy.webp",
@@ -757,7 +889,79 @@
    "photos/palermo/streaty-street-food-tours-of-italy-4.webp",
    "photos/palermo/streaty-street-food-tours-of-italy-5.webp"
   ],
-  "area_clean": "Politeama"
+  "area_clean": "Politeama",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Freely Tours - Palermo Free Walking Tours",
@@ -776,7 +980,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Freely+Tours+-+Palermo+Free+Walking+Tours/data=!4m7!3m6!1s0x1319ef45814a0745:0x2656bf7b75542445!8m2!3d38.1224784!4d13.3467005!16s%2Fg%2F11hrczhwjv!19sChIJRQdKgUXvGRMRRSRUdXu_ViY",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Free walking tours of Palermo's old town.",
   "state": "Sicily",
   "photo_file": "photos/palermo/freely-tours-palermo-free-walking-tours.webp",
@@ -788,7 +992,32 @@
    "photos/palermo/freely-tours-palermo-free-walking-tours-4.webp",
    "photos/palermo/freely-tours-palermo-free-walking-tours-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "10:30",
+     "12:30"
+    ]
+   ],
+   "tue": [
+    [
+     "18:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "12:30"
+    ]
+   ],
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": []
+  },
+  "hours_note": "A walking-tour operator’s booking hours; tours run to their own timetable."
  },
  {
   "name": "Towns of Italy | Tourist Hub & Cooking School | Palermo",
@@ -807,7 +1036,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Towns+of+Italy+%7C+Tourist+Hub+%26+Cooking+School+%7C+Palermo/data=!4m7!3m6!1s0x1319efd65587cffb:0x463f70caa19bb625!8m2!3d38.1194697!4d13.354534!16s%2Fg%2F11y1c0phdg!19sChIJ-8-HVdbvGRMRJbabocpwP0Y",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Cooking school and tourist hub in central Palermo.",
   "state": "Sicily",
   "photo_file": "photos/palermo/towns-of-italy-tourist-hub-cooking-school-palermo.webp",
@@ -819,7 +1048,52 @@
    "photos/palermo/towns-of-italy-tourist-hub-cooking-school-palermo-4.webp",
    "photos/palermo/towns-of-italy-tourist-hub-cooking-school-palermo-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ],
+   "thu": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "18:30"
+    ]
+   ]
+  },
+  "hours_note": "A tour and cooking-school operator’s office hours; classes run to their own timetable."
  },
  {
   "name": "Palermo Experiences | Boat e Quad Tour a Palermo",
@@ -838,7 +1112,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Palermo+Experiences+%7C+Boat+e+Quad+Tour+a+Palermo/data=!4m7!3m6!1s0x1319e59e05a6e407:0x7a6c39a690dab911!8m2!3d38.1225147!4d13.3697056!16s%2Fg%2F11vhw4xxt5!19sChIJB-SmBZ7lGRMREbnakKY5bHo",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Boat and quad tours around Palermo and Mondello.",
   "state": "Sicily",
   "photo_file": "photos/palermo/palermo-experiences-boat-e-quad-tour-a-palermo.webp",
@@ -850,7 +1124,52 @@
    "photos/palermo/palermo-experiences-boat-e-quad-tour-a-palermo-4.webp",
    "photos/palermo/palermo-experiences-boat-e-quad-tour-a-palermo-5.webp"
   ],
-  "area_clean": "Kalsa"
+  "area_clean": "Kalsa",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_note": "A 24-hour week on a tour operator is its booking line rather than vehicles running all night; shipped as printed and marked as the operator’s hours."
  },
  {
   "name": "Siciliandays",
@@ -869,7 +1188,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Siciliandays/data=!4m7!3m6!1s0x1319e8c1a97199a9:0xf59ed38f2ec200f0!8m2!3d38.1223821!4d13.3459657!16s%2Fg%2F1trzsp8b!19sChIJqZlxqcHoGRMR8ADCLo_TnvU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Sicilian cooking classes in Palermo.",
   "state": "Sicily",
   "photo_file": "photos/palermo/siciliandays.webp",
@@ -881,7 +1200,52 @@
    "photos/palermo/siciliandays-4.webp",
    "photos/palermo/siciliandays-5.webp"
   ],
-  "area_clean": "Zisa"
+  "area_clean": "Zisa",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ]
+  },
+  "hours_note": "A tour operator’s office hours rather than departure times."
  },
  {
   "name": "Seica Boat – Boat Tours from Palermo",
@@ -912,7 +1276,8 @@
    "photos/palermo/seica-boat-boat-tours-from-palermo-4.webp",
    "photos/palermo/seica-boat-boat-tours-from-palermo-5.webp"
   ],
-  "area_clean": "Kalsa"
+  "area_clean": "Kalsa",
+  "hours_note": "no hours table on the page; no week and no closed claim"
  },
  {
   "name": "Ape Tour Palermo Luxury",
@@ -7397,7 +7762,8 @@
    "photos/palermo/la-vucciria-vucciria-4.webp",
    "photos/palermo/la-vucciria-vucciria-5.webp"
   ],
-  "area_clean": "Vucciria"
+  "area_clean": "Vucciria",
+  "hours_note": "La Vucciria is the old market quarter, a district rather than a venue, so it takes no hours; the row belongs with the neighbourhood rows rather than the sights."
  },
  {
   "name": "Zisa Palace",
