@@ -5415,7 +5415,7 @@ async function renderPlace(slug, rawIdx) {
               : (todayHours.length ? sortedWindows(todayHours).map(prettyWindow).join(', ') : 'closed today'))),
           h('div', { class: 'wh-list' }, DAY_KEYS.map(k => h('div', { class: 'wh-row' },
             h('span', { class: 'wh-d' }, DAY_NAME[k]),
-            dayCell(row, week, k)))))) : null,
+            dayCell(row, week, k))))) : null,
         h('div', { class: 'detail-rating' },
           row.rating != null ? h('span', { class: 'big' }, Number(row.rating).toFixed(1)) : null,
           icon('star', 'fill'),
