@@ -4,10 +4,11 @@
 "dish": "Mushroom Soup",
 "price": 349,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 349, with the printed description \"Velvety mushroom broth with garlic bread\". The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words mushroom are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Broccoli Soup",
@@ -17,17 +18,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 369, with the printed description \"Silken broccoli soup with toasted garlic bread\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Smoked Chicken Soup",
 "dish": "Smoked Chicken Soup",
 "price": 399,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 399, with the printed description \"Smoky chicken broth served with garlic bread\". The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Minestrone Soup - Veg",
@@ -37,7 +40,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 as one line carrying two prices across two variants, \"MINESTRONE SOUP VEG - 349 | NON-VEG - 369\", at the veg price 349, with the printed description \"Slow-simmered Italian soup with herbs and seasonal vegetables.\" Two variants at two prices are two rows, so the veg one is this row. The line prints VEG as the venue's own classification of this variant, so the diet is printed rather than inferred."
 },
 {
 "item": "Minestrone Soup - Non-Veg",
@@ -47,7 +51,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "the second variant of that same printed line in the SOUPS block on page 1, at its own printed price 369, with the same description. The line prints NON-VEG as the venue's own classification, so the diet is printed rather than inferred."
 },
 {
 "item": "Greek Salad",
@@ -57,7 +62,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SALADS block on page 1 at the printed price 369, with the printed description \"Fresh garden vegetables with feta and olive oil dressing\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Fruit Salad",
@@ -67,7 +73,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SALADS block on page 1 at the printed price 299, with the printed description \"A selection of fresh seasonal fruits\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Caesar Salad - Veg",
@@ -77,7 +84,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SALADS block on page 1 as one line carrying two prices, \"CAESAR SALAD VEG - 349 | N-VEG - 369\", at the veg price 349, with the printed description \"Crisp lettuce, parmesan, and croutons in classic caesar dressing.\" Two variants at two prices are two rows. The line prints VEG as the venue's own classification, so the diet is printed rather than inferred."
 },
 {
 "item": "Caesar Salad - N-Veg",
@@ -87,7 +95,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "the second variant of that same printed line in the SALADS block on page 1, at its own printed price 369, with the same description. The line prints N-VEG as the venue's own classification, so the diet is printed rather than inferred."
 },
 {
 "item": "Fries",
@@ -97,7 +106,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 249, with the printed description \"Classic salted fries served with ketchup\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Peri-Peri Fries",
@@ -107,7 +117,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 289, with the printed description \"Fries tossed in peri-peri seasoning, served with chili garlic sauce\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cheesy Fries",
@@ -117,17 +128,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 319, with the printed description \"Fries tossed in peri-peri seasoning, served with in-house cheese sauce\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Chicken Fries",
 "dish": "Chicken Fries",
 "price": 359,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SOUPS block on page 1 at the printed price 359, with the printed description \"Fries tossed in peri-peri seasoning with chicken chunks, served with mayonnaise\". The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Veg Nachos",
@@ -137,7 +150,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the fries and nachos group on page 1 at the printed price 349, with the printed description \"In-house crispy tortilla chips with jalapeños, olives, and cheese overload. Served with sour cream & salsa\". The dish name itself prints VEG, the venue's own classification on the line, so the diet is printed rather than inferred."
 },
 {
 "item": "N.Veg Nachos",
@@ -147,7 +161,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the fries and nachos group on page 1 at the printed price 369, with no printed description. The dish name itself prints N.VEG, the venue's own classification on the line, so the diet is printed rather than inferred."
 },
 {
 "item": "Potato Slider",
@@ -157,7 +172,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SLIDERS block on page 1 at the printed price 369, with the printed description \"Toasted mini burger topped with a potato patty and cheese, served with potato wedges\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Falafel Slider",
@@ -167,17 +183,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SLIDERS block on page 1 at the printed price 389, with the printed description \"Toasted mini burger topped with falafel and cheese, served with potato wedges\". The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Crispy Chicken Slider",
 "dish": "Crispy Chicken Slider",
 "price": 419,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 0
+"page": 0,
+"veg_basis": "printed in the SLIDERS block on page 1 at the printed price 419, with the printed description \"Toasted mini burger topped with crispy chicken and cheese served with potato wedges\". The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Raggi Pizza",
@@ -187,7 +205,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the ARTISAN PIZZAS (THIN CRUST) block on page 2 at the printed price 799, with the printed description \"Raggi base, pesto sauce, and seasonal vegetables.\" The block prints a small leaf beside the name, which on this deck is the cafe's own mark rather than a legend the page explains; the page prints no legend, so no mark is claimed and the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Jowar Pizza",
@@ -197,57 +216,63 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the ARTISAN PIZZAS (THIN CRUST) block on page 2 at the printed price 789, with the printed description \"Jowar base, rocket leaves, burrata cheese & sundried tomato.\" No legend is printed on the page, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Bajra Pizza With Tofu",
 "dish": "Bajra Pizza With Tofu",
 "price": 849,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the ARTISAN PIZZAS (THIN CRUST) block on page 2 at the printed price 849, with the printed description \"Bajra base topped with protein-rich tofu.\" No legend is printed, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words tofu are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Raggi Wrap With Tofu",
 "dish": "Raggi Wrap With Tofu",
 "price": 529,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the WRAPS block on page 2 at the printed price 529, with no printed description. No legend is printed on the page, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words tofu are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Jowar Wrap With Cottage Cheese",
 "dish": "Jowar Wrap With Cottage Cheese",
 "price": 439,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the WRAPS block on page 2 at the printed price 439, with no printed description. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words cheese are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Bajra Wrap With Baby Spinach & Mushroom",
 "dish": "Bajra Wrap With Baby Spinach & Mushroom",
 "price": 439,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the WRAPS block on page 2 at the printed price 439, with no printed description. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words mushroom, spinach are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Mushroom Ragu",
 "dish": "Mushroom Ragu",
 "price": 689,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the PASTAS block on page 2, whose heading carries the line \"(MADE WITH WHOLESOME WHEAT FLOUR PASTA)\", at the printed price 689, with no printed description. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words mushroom are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Pesto Pasta",
@@ -257,7 +282,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 1
+"page": 1,
+"veg_basis": "printed in the PASTAS block on page 2 at the printed price 699, with no printed description. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Veggie Open Taost",
@@ -267,17 +293,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the OPEN TOAST (SOURDOUGH / GARLIC BREAD) block on page 3 at the printed price 299, with the printed description \"Oven-toasted bread topped with cheese and english vegetables.\" The name is printed \"TAOST\" and is kept as printed. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Pesto Mushroom Toast",
 "dish": "Pesto Mushroom Toast",
 "price": 319,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the OPEN TOAST block on page 3 at the printed price 319, with the printed description \"Oven-toasted bread topped with pesto, mushrooms, and parmesan cheese.\" No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words mushroom are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Avocado Toast",
@@ -287,87 +315,96 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the OPEN TOAST block on page 3 at the printed price 389, with the printed description \"Oven-toasted bread topped with guacamole.\" The page prints one orphan description line between this dish and the one above it - \"BREAD TOPPED WITH CHEESE AND ENGLISH VEGETABLES.\" with no name and no price of its own - which is a printed defect: it is recorded in the page note, not as a row. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Grilled Paneer Steak Mushroom Sandwich",
 "dish": "Grilled Paneer Steak Mushroom Sandwich",
 "price": 389,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the SANDWICHES block on page 3 at the printed price 389, with the printed description \"Sautéed spinach and sundried tomatoes with mushroom sauce on grilled paneer steak.\" No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words mushroom, paneer are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Exotic Veg Sandwich",
 "dish": "Exotic Veg Sandwich",
 "price": 369,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "printed",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the SANDWICHES block on page 3 at the printed price 369, with the printed description \"Vegetables tossed in balsamic vinegar, topped with fresh basil pesto.\" The name prints veg, so the mark is printed."
 },
 {
 "item": "Ham & Cheese Sandwich",
 "dish": "Ham & Cheese Sandwich",
 "price": 389,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the SANDWICHES block on page 3 at the printed price 389, with the printed description \"Grilled ham and cheese with mayo.\" No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words ham are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Peri-Peri Chicken Sandwich",
 "dish": "Peri-Peri Chicken Sandwich",
 "price": 409,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 2
+"page": 2,
+"veg_basis": "printed in the SANDWICHES block on page 3 at the printed price 409, with the printed description \"Spicy marinated chicken with bell peppers and cheese.\" No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Herb Chicken Breast",
 "dish": "Herb Chicken Breast",
 "price": 589,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the CONTINENTAL & SEAFOOD block on page 4 at the printed price 589, with the printed description \"Herb-marinated chicken with mashed potatoes and sautéed vegetables.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Lamb Chop",
 "dish": "Lamb Chop",
 "price": 989,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the CONTINENTAL & SEAFOOD block on page 4 at the printed price 989, with the printed description \"Tender herb-marinated lamb with mashed potatoes and vegetables.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words lamb are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Grilled Fish (Lemon Butter Sauce)",
 "dish": "Grilled Fish (Lemon Butter Sauce)",
 "price": 629,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the CONTINENTAL & SEAFOOD block on page 4 at the printed price 629, with the printed description \"Grilled fish served with lemon butter sauce, vegetables, and mashed potatoes.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words fish are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Fish & Chips",
 "dish": "Fish & Chips",
 "price": 569,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the CONTINENTAL & SEAFOOD block on page 4 at the printed price 569, with the printed description \"Crispy fish fillet with tartar sauce and fries.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words fish are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Grilled Pomfret",
@@ -377,17 +414,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the CONTINENTAL & SEAFOOD block on page 4 at the printed price 749, with the printed description \"Grilled pomfret with bell peppers, hash browns, and lemon butter sauce.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cottage Cheese Steak",
 "dish": "Cottage Cheese Steak",
 "price": 589,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the MAINS block on page 4 at the printed price 589, with the printed description \"Grilled paneer steak with mashed potatoes and sautéed vegetables.\" The page prints no diet mark, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words cheese are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Enchiladas - Veg",
@@ -397,7 +436,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the ENCHILADAS (BAKED TORTILLA) block on page 4 as one line with two prices, \"VEG - 429 | NON-VEG 489\", at the veg price 429, with the printed description \"Cheese-baked tortillas with a flavourful filling.\" The variant word VEG is printed in the line itself, which is a printed mark; two variants at two prices are two rows."
 },
 {
 "item": "Enchiladas - Non-Veg",
@@ -407,7 +447,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "second variant of the same printed line in the ENCHILADAS (BAKED TORTILLA) block on page 4 at its own printed price 489, same description. NON-VEG is printed in the line, a printed mark."
 },
 {
 "item": "MunchingVeg Burger",
@@ -417,97 +458,107 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the BURGERS block on page 4 at the printed price 269, with the printed description \"Vegetable patty with cheese and sautéed mushrooms\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cottage Cheese Burger",
 "dish": "Cottage Cheese Burger",
 "price": 319,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the BURGERS block on page 4 at the printed price 319, with the printed description \"Peri-peri marinated paneer on a bed of crispy iceberg lettuce with cheese.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words cheese are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Grilled Chicken Burger",
 "dish": "Grilled Chicken Burger",
 "price": 369,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the BURGERS block on page 4 at the printed price 369, with the printed description \"Grilled chicken with cheese on a bed of crispy iceberg lettuce.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Chicken Double Decker",
 "dish": "Chicken Double Decker",
 "price": 379,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the BURGERS block on page 4 at the printed price 379, with the printed description \"Two layers of chicken patty with double cheese on a bed of crispy iceberg lettuce.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Fish Burger",
 "dish": "Fish Burger",
 "price": 399,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the BURGERS block on page 4 at the printed price 399, with the printed description \"Crispy fish with cheese, served with tartar sauce.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words fish are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Lamb Burger",
 "dish": "Lamb Burger",
 "price": 429,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the BURGERS block on page 4 at the printed price 429, with the printed description \"Juicy ground lamb patty seasoned with herbs and Mediterranean spices.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words lamb are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Grilled Paneer Wrap",
 "dish": "Grilled Paneer Wrap",
 "price": 359,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the WRAPS block on page 4 at the printed price 359, with the printed description \"Paneer marinated in spicy seasoning with sautéed veggies, chipotle, and mayo.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words paneer are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Grilled Chicken Wrap",
 "dish": "Grilled Chicken Wrap",
 "price": 409,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the WRAPS block on page 4 at the printed price 409, with the printed description \"Spicy marinated chicken with sautéed vegetables, chipotle, and mayo.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Paneer Shawarma",
 "dish": "Paneer Shawarma",
 "price": 399,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the WRAPS block on page 4 at the printed price 399, with the printed description \"Paneer marinated in in-house shawarma spices, served with hummus and salsa.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words paneer are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Chicken Shawarma",
 "dish": "Chicken Shawarma",
 "price": 429,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 3
+"page": 3,
+"veg_basis": "printed in the WRAPS block on page 4 at the printed price 429, with the printed description \"Chicken marinated in shawarma spices, served with hummus and salsa.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Spaghetti Aglio E Olio",
@@ -517,7 +568,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 499, with the printed description \"Spaghetti tossed with garlic, olive oil, chili, sundried tomatoes, and parmesan.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Arrabbiata",
@@ -527,7 +579,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 509, with the printed description \"Pasta in a spicy arrabbiata sauce with basil, olives, and parmesan.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Alfredo",
@@ -537,7 +590,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 469, with the printed description \"Creamy parmesan pasta with mushrooms and olives.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Mixed Sauce",
@@ -547,7 +601,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 509, with the printed description \"Pasta in a rich blend of sauces with fresh vegetables.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Pesto Pasta",
@@ -557,7 +612,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 549, with the printed description \"Basil pesto pasta finished with a creamy touch.\" The same dish name is printed again on page 2 under PASTAS at 699, so the venue prints two prices for it; both are recorded with their page, and the conflict is flagged in the patch rather than resolved here. No diet mark is printed. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Classic Margherita",
@@ -567,7 +623,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the VEGETARIAN PIZZAS block on page 5 at the printed price 449, with the printed description \"Mozzarella, basil, and sundried tomatoes.\". The block heading itself prints VEGETARIAN, which is a printed mark, so the diet is printed rather than inferred."
 },
 {
 "item": "Farm Fresh Pizza",
@@ -577,7 +634,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the VEGETARIAN PIZZAS block on page 5 at the printed price 549, with the printed description \"Seasonal vegetables with mozzarella and sundried tomatoes.\". The block heading itself prints VEGETARIAN, which is a printed mark, so the diet is printed rather than inferred."
 },
 {
 "item": "Three Bell Pepper & Paneer",
@@ -587,7 +645,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the VEGETARIAN PIZZAS block on page 5 at the printed price 579, with the printed description \"Bell peppers, paneer, and mozzarella cheese.\". The block heading itself prints VEGETARIAN, which is a printed mark, so the diet is printed rather than inferred."
 },
 {
 "item": "Al Funghi",
@@ -597,7 +656,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the VEGETARIAN PIZZAS block on page 5 at the printed price 519, with the printed description \"Sautéed mushrooms with mozzarella.\". The block heading itself prints VEGETARIAN, which is a printed mark, so the diet is printed rather than inferred."
 },
 {
 "item": "Mexican Green Wave",
@@ -607,7 +667,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the VEGETARIAN PIZZAS block on page 5 at the printed price 509, with the printed description \"Bell peppers, jalapeños, corn, kidney beans, onion and mozzarella.\". The block heading itself prints VEGETARIAN, which is a printed mark, so the diet is printed rather than inferred."
 },
 {
 "item": "Chicken Pepperoni",
@@ -617,7 +678,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the NON-VEGETARIAN PIZZAS block on page 5 at the printed price 629, with the printed description \"Chicken pepperoni with mozzarella and rich tomato sauce.\". The block heading itself prints NON-VEGETARIAN, which is a printed mark."
 },
 {
 "item": "Pesto Pollo",
@@ -627,7 +689,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the NON-VEGETARIAN PIZZAS block on page 5 at the printed price 599, with the printed description \"Chicken, basil pesto, and mozzarella cheese.\". The block heading itself prints NON-VEGETARIAN, which is a printed mark."
 },
 {
 "item": "Spicy Chicken&Mushroom",
@@ -637,7 +700,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the NON-VEGETARIAN PIZZAS block on page 5 at the printed price 599, with the printed description \"Spiced chicken, sautéed mushrooms, and mozzarella.\". The block heading itself prints NON-VEGETARIAN, which is a printed mark."
 },
 {
 "item": "Ragi Pizza",
@@ -647,7 +711,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 799, with the printed description \"Ragi base with pesto sauce and seasonal vegetables.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Jowar Pizza",
@@ -657,17 +722,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 799, with the printed description \"Jowar base with rocket leaves, burrata cheese, and sundried tomatoes.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Bajra Pizza With Tofu",
 "dish": "Bajra Pizza With Tofu",
 "price": 849,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 4
+"page": 4,
+"veg_basis": "printed in the PASTA block on page 5 at the printed price 849, with the printed description \"Bajra base topped with protein rich tofu.\" The page prints no diet mark on this line, so the diet is empty. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words tofu are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Lebanese Veg Platter",
@@ -677,7 +744,8 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 649, with the printed contents \"Falafel, croquettes, cheese rolls, ita, lavash, fattoush salad, hummus, and labneh.\" The dish's own printed name carries the word VEG, which is a printed mark on this deck, so the diet is printed."
 },
 {
 "item": "Lebanese Non-Veg Platter",
@@ -687,7 +755,8 @@
 "veg": "non-veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 709, with the printed contents \"Kib bey, peri-peri chicken, Lebanese chicken, pita, lavash, fattoush salad, hummus, and labneh.\" The name prints NON-VEG, which is a printed mark."
 },
 {
 "item": "Veg Sizzler",
@@ -697,17 +766,19 @@
 "veg": "veg",
 "veg_source": "printed",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the SIZZLERS block on page 6 at the printed price 649, with the printed contents \"Cottage cheese steak with sautéed vegetables and Mexican rice.\" The name prints VEG, a printed mark."
 },
 {
 "item": "Chicken Sizzler",
 "dish": "Chicken Sizzler",
 "price": 699,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "non-veg",
+"veg_source": "guessed",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the SIZZLERS block on page 6 at the printed price 699, with the printed contents \"Grilled chicken breast with sautéed vegetables and Mexican rice.\" The page prints no diet mark, so the diet is empty even though the name says chicken. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words chicken are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "White Chocolate Waffle",
@@ -717,7 +788,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 309, with the printed description \"White chocolate waffle with berries and vanilla ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Dark Chocolate Waffle",
@@ -727,7 +799,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 319, with the printed description \"Dark chocolate waffle with berries and vanilla ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Nutella Waffle",
@@ -737,7 +810,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 379, with the printed description \"Nutella waffle with berries and vanilla ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Honey Pancake",
@@ -747,7 +821,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 269, with the printed description \"Honey pancakes with berries and ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Maple Pancake",
@@ -757,7 +832,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 299, with the printed description \"Maple pancakes with berries and ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Chocolate Pancake",
@@ -767,7 +843,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 309, with the printed description \"Chocolate pancakes with berries and ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Nutella Pancake",
@@ -777,7 +854,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 369, with the printed description \"Nutella pancakes with berries and ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Brownie Sizzler",
@@ -787,7 +865,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Food",
-"page": 5
+"page": 5,
+"veg_basis": "printed in the SPECIAL DESSERTS block on page 6 at the printed price 309, with the printed description \"Warm brownie sizzler with ice cream.\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Spanish Latte - Iced",
@@ -797,7 +876,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the SIGNATURE BLENDS (MILK BASED) block on page 7 as one line carrying two printed prices, \"ICED/HOT\", at the iced price 391. The two ways of serving are at different prices, so each is its own row with the way in the name. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Spanish Latte - Hot",
@@ -807,7 +887,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed on the same line of the SIGNATURE BLENDS (MILK BASED) block on page 7 at the hot price 299. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Matcha Latte - Iced",
@@ -817,7 +898,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the SIGNATURE BLENDS (MILK BASED) block on page 7 as one line carrying two printed prices, \"ICED/HOT\", at the iced price 399. The two ways of serving are at different prices, so each is its own row with the way in the name. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Matcha Latte - Hot",
@@ -827,7 +909,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed on the same line of the SIGNATURE BLENDS (MILK BASED) block on page 7 at the hot price 369. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Pistachio Latte - Iced",
@@ -837,7 +920,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the SIGNATURE BLENDS (MILK BASED) block on page 7 as one line carrying two printed prices, \"ICED/HOT\", at the iced price 399. The two ways of serving are at different prices, so each is its own row with the way in the name. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Pistachio Latte - Hot",
@@ -847,7 +931,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed on the same line of the SIGNATURE BLENDS (MILK BASED) block on page 7 at the hot price 369. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "English Toffee Popcorn Latte - Iced",
@@ -857,7 +942,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the SIGNATURE BLENDS (MILK BASED) block on page 7 as one line carrying two printed prices, \"ICED/HOT\", at the iced price 319. The two ways of serving are at different prices, so each is its own row with the way in the name. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "English Toffee Popcorn Latte - Hot",
@@ -867,17 +953,19 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed on the same line of the SIGNATURE BLENDS (MILK BASED) block on page 7 at the hot price 299. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Strawberry Cheese Latte",
 "dish": "Strawberry Cheese Latte",
 "price": 319,
 "currency": "INR",
-"veg": "unknown",
-"veg_source": "none",
+"veg": "veg",
+"veg_source": "guessed",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the SIGNATURE BLENDS (MILK BASED) block on page 7 at the printed price 319, with no iced/hot variant printed. No diet mark on the page. No mark is printed on this line. The mark is derived from the dish name under tools/README-menu-repair.md's rule - the words cheese are on the list - and is recorded as veg_source guessed, so the app draws it as our reading and not as the kitchen's claim."
 },
 {
 "item": "Espresso",
@@ -887,7 +975,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 169 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Americano",
@@ -897,7 +986,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 199 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cappuccino",
@@ -907,7 +997,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 249 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Café Latte",
@@ -917,7 +1008,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 239 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cortado",
@@ -927,7 +1019,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 219 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Flat White",
@@ -937,7 +1030,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 239 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Mocha",
@@ -947,7 +1041,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 259 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Affogato",
@@ -957,7 +1052,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 269 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "French Vanilla",
@@ -967,7 +1063,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 239 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Macchiato",
@@ -977,7 +1074,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 219 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Peanut Butter Cappuccino",
@@ -987,7 +1085,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 6
+"page": 6,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Tropical Espresso Tonic",
@@ -997,7 +1096,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Berry Cran & Coffee",
@@ -1007,7 +1107,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 309 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Peach Espresso Tonic",
@@ -1017,7 +1118,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Made With Malta",
@@ -1027,7 +1129,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 309 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Wild Elderflower Tonic",
@@ -1037,7 +1140,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 309 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Coconut Cloud Coffee (Iced)",
@@ -1047,7 +1151,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 349 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Vanilla Cardamom Cloud Latte",
@@ -1057,7 +1162,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 369 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Rose Cloud Iced Cappuccino",
@@ -1067,7 +1173,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 349 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Malai Coconut Shake",
@@ -1077,7 +1184,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 349 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Kaskada Habibi",
@@ -1087,7 +1195,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 309 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Signature Frappe",
@@ -1097,7 +1206,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Bengaluru Cold Coffee",
@@ -1107,7 +1217,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Belgian Frappe",
@@ -1117,7 +1228,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Chocochip Mocha Frappe",
@@ -1127,7 +1239,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "French Vanilla Frappe",
@@ -1137,7 +1250,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Crunchy Hazelnut Frappe",
@@ -1147,7 +1261,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Caramel Frappe",
@@ -1157,7 +1272,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Irish Frappe",
@@ -1167,7 +1283,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Coconut Frappe",
@@ -1177,7 +1294,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Iced Americano",
@@ -1187,7 +1305,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 209 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Iced Latte",
@@ -1197,7 +1316,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 229 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Iced Mocha",
@@ -1207,7 +1327,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 269 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Iced Vietnamese Coffee",
@@ -1217,7 +1338,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 319 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Iced Coffee Lime Soda",
@@ -1227,7 +1349,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 299 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Iced Ocean Latte",
@@ -1237,7 +1360,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 7
+"page": 7,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 299 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Ferrero Shake",
@@ -1247,7 +1371,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 389 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Kitkat Shake",
@@ -1257,7 +1382,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Salted Caramel Crunch",
@@ -1267,7 +1393,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Lotus Biscoff Shake",
@@ -1277,7 +1404,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 369 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Strawberry Shake",
@@ -1287,7 +1415,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Mango Shake",
@@ -1297,7 +1426,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Mixed Berry Shake",
@@ -1307,7 +1437,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 369 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Oreo Shake",
@@ -1317,7 +1448,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the SHAKES block on page 9 as one line with two variants at two prices, \"OREO SHAKE / OREO BROWNIE SHAKE 279/309\", at the 279 price. Two variants at two prices are two rows, so each carries its variant in the name. The page prints no diet mark. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Oreo Brownie Shake",
@@ -1327,7 +1459,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "second variant of the same printed line in the SHAKES block on page 9 at its own printed price 309. No diet mark on the page. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Chia Seeds & Strawberry",
@@ -1337,7 +1470,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 379 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cocoa, Dates & Nibs",
@@ -1347,7 +1481,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 379 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Mixed Berry Blast",
@@ -1357,7 +1492,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 379 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Alphonso Mango Smoothie",
@@ -1367,7 +1503,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 399 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Summer Berry Yogurt Smoothie",
@@ -1377,7 +1514,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 399 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Watermelon Juice",
@@ -1387,7 +1525,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Orange Juice",
@@ -1397,7 +1536,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Pineapple Juice",
@@ -1407,7 +1547,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Mixed Fruit Juice",
@@ -1417,7 +1558,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Dare To Detox",
@@ -1427,7 +1569,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the COLD PRESS JUICES block on page 9 at the printed price 339, with the printed contents \"Cucumber, Beetroot, Apple, and Carrot.\" No diet mark on the page. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Blueberry & Basil",
@@ -1437,7 +1580,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 299 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Blue Pea Coconut Malta",
@@ -1447,7 +1591,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 289 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Virgin Mojito",
@@ -1457,7 +1602,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 269 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Green Apple Mojito",
@@ -1467,7 +1613,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 269 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Watermelon Mojito",
@@ -1477,7 +1624,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 269 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Cucumber Exotic",
@@ -1487,7 +1635,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 299 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Rose Lychee Cooler",
@@ -1497,7 +1646,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 299 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Spicy Ginger Fizz",
@@ -1507,7 +1657,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 349, with the printed description \"Mint, spices & ginger fizz\" The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Hibiscus Iced Tea",
@@ -1517,7 +1668,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Chamomile Refresher",
@@ -1527,7 +1679,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Blue Pea Iced Tea",
@@ -1537,7 +1690,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Lemon Iced Tea",
@@ -1547,7 +1701,8 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 259 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 },
 {
 "item": "Peach Iced Tea",
@@ -1557,6 +1712,7 @@
 "veg": "unknown",
 "veg_source": "none",
 "sec": "Beverages",
-"page": 8
+"page": 8,
+"veg_basis": "printed in the PLATTERS block on page 6 at the printed price 279 The page prints no diet mark on this line, so the diet is empty. No printed mark and no diet word in the dish name under the repair doc's word lists, so the field stays empty."
 }
 ]
