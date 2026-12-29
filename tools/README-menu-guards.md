@@ -1,5 +1,12 @@
 # Menu merge guards: what they hold and what they miss
 
+> This file in the repo is the base. A lane that keeps its own copy will send a
+> whole file cut at some earlier commit; treat it as a diff and merge the new
+> sections into this one. Laying it over the top deletes whatever landed after
+> the copy was taken - on 29 Dec that would have removed the resolution
+> paragraph, the legend and block rules, and the fourth cause. Main's ruling,
+> 29 Dec.
+
 The merge that turns OCR'd menu text into dish rows has five guards. All of
 them hold a row out of the menu and write it to
 `/tmp/menu/review-<city>-names.json`; none of them rewrites a name. A held row
