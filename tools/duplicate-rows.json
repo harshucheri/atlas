@@ -1,7 +1,7 @@
 {
  "what": "Rows that are the same place twice in one city file. Recorded only - no merge is made until there is a rule for which of the two survives.",
  "generated": "2026-12-29",
- "count": 16,
+ "count": 17,
  "pairs": [
   {
    "city": "hyderabad",
@@ -322,6 +322,32 @@
     }
    ],
    "how": "Ramlila Maidan appears twice with different place ids, so probably two venues sharing a name (flagged by the photo lane, Ghaziabad batch)",
+   "established_on": "2026-12-29",
+   "status": "recorded, not merged - needs a decision"
+  },
+  {
+   "city": "palermo",
+   "rows": [
+    {
+     "row": 75,
+     "name": "Church of Saint Mary 'dell'Ammiraglio'",
+     "link": "https://www.google.com/maps/place/Church+of+Saint+Mary+%27dell%27Ammiraglio%27/data=!4m7!3m6!1s0x1319e58b09b120fb:0xbe7b5c8233a6627b!8m2!3d38.1147661!4d13.3628684!16zL20vMGN4a2J0!19sChIJ-yCxCYvlGRMRe2KmM4Jce74",
+     "kind": "sight"
+    },
+    {
+     "row": 105,
+     "name": "Ponte dell'Ammiraglio",
+     "link": "https://www.google.com/maps/place/Ponte+dell%27Ammiraglio/data=!4m7!3m6!1s0x1319e59a09614f05:0x70d9f4d9e603d27f!8m2!3d38.1050761!4d13.3750231!16s%2Fg%2F122n5qdc!19sChIJBU9hCZrlGRMRf9ID5tn02XA",
+     "kind": "sight"
+    },
+    {
+     "row": 226,
+     "name": "La Martorana",
+     "link": "https://www.google.com/maps/place/La+Martorana/data=!4m7!3m6!1s0x1319e51014fa810d:0xf046ecdc4cee7f9c!8m2!3d38.1169047!4d13.3647249!16s%2Fg%2F11l3rxxqqm!19sChIJDYH6FBDlGRMRnH_uTNzsRvA",
+     "kind": "sight"
+    }
+   ],
+   "how": "La Martorana and the Church of Saint Mary dell'Ammiraglio are the same church under two links; both rows now carry a note saying so (found by the hours lane, Palermo 18)",
    "established_on": "2026-12-29",
    "status": "recorded, not merged - needs a decision"
   }
