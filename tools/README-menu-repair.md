@@ -178,6 +178,18 @@ deck's page 3 carries 3,364 characters and five rows). Where the guard cannot
 decide, the judgement is a person's: row count against what the pages visibly
 hold.
 
+**What a guard sweep does and does not certify.** Running the guard over the page
+images reads each deck fresh, and a fresh read returns far fewer rows than the
+shipped menu holds - Rooh gives 15 rows over 10 pages against 224 shipped items,
+because the shipped menu came from a fuller read than the reader alone gives. So a
+sweep says whether the reader can read the deck; it does not say whether the
+shipped menu is right. The shipped menus were checked the other way, venue by
+venue: read the deck's own identity, then compare the rows against it. Measured on
+Delhi and Gurgaon on 29 December, the sweep's distribution runs 42 to 189
+characters of OCR text per row against a threshold of 400, so the threshold is a
+floor with no deck near it rather than a line drawn through the data - and that is
+the useful thing it establishes: the guard will not condemn working decks.
+
 Illustrated poster menus are beyond it. The Big Chill Noida prints its burgers
 page as decorative script on a painted background and tesseract returns one
 mangled row for thirteen dishes. Those venues are reported, not half-written.
