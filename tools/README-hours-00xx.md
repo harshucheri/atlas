@@ -53,3 +53,17 @@ Some pages parse cleanly into a week that cannot be true. Nothing ships on those
 Six catches so far: two Wroclaw restaurants, a museum and a market in Mumbai, a temple, and Wet n Joy's water park printing 13:00-15:00 every day. The venue decides what is implausible, not the duration: thirty minutes on a fountain is a real show slot, two hours on a water park is a parse of the wrong block.
 
 The kind guard can be wrong in the other direction. "Kitchen" was mapped to eat, so three cooking schools whose pages call them somebody's kitchen were being rejected as restaurants - a false positive that would have quietly emptied a whole class of rows. The word is out of the vocabulary; restaurant, cafe, bakery, brewery, bar, pub, diner, bistro and pizzeria stay, because they still catch the case the guard exists for.
+
+## Palermo's Holiday hours pattern
+
+Five rows in Palermo carry a Friday or Thursday whose page reads "Closed, Holiday
+hours" - Villa Zito, Palazzo Butera, No Mafia Memorial, the Museum of Geology
+(both Thursday and Friday) and Palazzo Branciforte. Every one is recorded as an
+unknown day rather than a closed day, and the note on the row says which.
+
+That is a standing feature of Palermo's Google data, not a run of bad luck: a
+holiday annotation beside a closure means the page has told us the day is not
+ordinary, and printing it as closed would put a wrong closing day on a live page.
+Expect the count to keep rising as the city is read, and do not treat a new one
+as a fresh defect. A plain "Closed" with no annotation is a closed day and ships
+as one - the distinction is the annotation, not the word Closed.
