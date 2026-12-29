@@ -290,6 +290,23 @@ is how a reader ends up inventing marks for drinks.
   on the page says what it means, the row is unknown, and the unknown is
   recorded with the symbol described so the next reader knows why it stayed
   unmarked.
+- Find the page by a dish name, never by position. Take a dish whose mark
+  you are checking, find the page whose text carries that name, and read that
+  page. Picking a page by number lands on covers, logo panels and drinks
+  lists, which carry no marks at all - the same waste that cost two lanes a
+  fetch each tonight. The stored rows carry a page tag and the cached page
+  text gives the lookup.
+- Before accepting a mark, ask whether the deck uses both symbols and whether
+  the proportions are plausible for the venue. A mark that appears on every
+  row is not telling you anything - that is the Cafe Delhi Heights failure,
+  where a coloured panel was read as an icon and the whole deck came out
+  non-veg.
+- A square is the FSSAI veg / non-veg mark and needs no legend in India: green
+  square for veg, brown or red square for non-veg. Where a row's mark comes
+  from that convention the basis says so, naming the convention rather than a
+  venue legend. Anything else - a bare dot, a letter, a coloured circle - needs
+  a legend on the deck, and without one the row is unknown with the symbol
+  described.
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
