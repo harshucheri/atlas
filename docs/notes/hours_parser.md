@@ -85,3 +85,16 @@ Measured during the 2026-12-29 audit, so the next person does not have to derive
 a full refresh of every live hours row costs about 24 hours of browser time; a quarter of the
 corpus costs about six. That price is the reason there is no standing refresh cycle. Work is
 spent where a row is being read anyway, or where a sampled error names it, not on a sweep.
+
+## The Riyadh goldset: a cross-implementation check
+
+`tests/hours_riyadh_goldset.jsonl` holds 131 hand-read Riyadh rows with the raw
+per-day page text and the parsed week side by side, captured on 29 December 2026
+during the Riyadh pass. It is a cross-implementation check rather than a second
+copy of the same logic: the lane that built it ran the existing `tools/hours_parse.py`
+against these rows and got 131 agreements and 0 disagreements, and its own patch
+builder imports nothing from `hours_parse.py`, so the two implementations are
+independent. That is the evidence the parser here can be trusted at scale, and it
+is the benchmark the hours programme is measured against. `raw` is the per-day cell
+text exactly as captured, never tidied; compare a parser's output against `week`,
+and use `unknown_days` and `hours_note` to see what was refused and why.
