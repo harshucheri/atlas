@@ -292,8 +292,6 @@
      "01:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "10:30",
@@ -313,7 +311,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Canyoning | Climbing | Hiking | Adventure Tours | wildit",
@@ -480,8 +483,6 @@
      "00:30"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "10:30",
@@ -501,7 +502,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Ribeira do Porto",
@@ -1650,7 +1656,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -1670,7 +1675,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Sandeman Porto",
@@ -2493,7 +2502,6 @@
      "19:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -2513,7 +2521,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Church of Saint Francis",
@@ -3226,7 +3238,6 @@
      "15:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -3241,7 +3252,11 @@
    ],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Jardim dos Sentimentos",
@@ -3376,7 +3391,6 @@
      "16:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -3396,7 +3410,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Parque de Serralves",
@@ -3786,8 +3804,6 @@
      "18:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -3807,7 +3823,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Chapel of Souls",
@@ -5517,8 +5538,6 @@
      "22:30"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -5528,7 +5547,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Bolhão a Gosto - Comida Tradicional",
@@ -5571,7 +5595,6 @@
      "18:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "09:00",
@@ -5591,7 +5614,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Fat Guy's Pizza by ROCKY’S",
@@ -5930,7 +5957,6 @@
      "15:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -5950,7 +5976,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Muro do Bacalhau",
@@ -5993,7 +6023,6 @@
      "15:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -6013,7 +6042,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "The Yeatman Hotel",
@@ -6329,8 +6362,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -6353,7 +6384,12 @@
    ],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Caves Cálem",
@@ -6863,8 +6899,6 @@
      "00:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "18:00",
@@ -6874,7 +6908,12 @@
    "sun": [],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Marisqueira Antiga",
@@ -6981,8 +7020,6 @@
      "00:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:00",
@@ -7002,7 +7039,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Indian Garden Restaurant",
@@ -7433,7 +7475,6 @@
      "16:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "08:00",
@@ -7448,7 +7489,11 @@
    ],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Zenith - Brunch & Cocktails Bar",
@@ -7925,7 +7970,6 @@
      "19:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7949,7 +7993,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "LOOK.Sharp Cafe Porto | Coworking | Events | Retail",
@@ -8072,7 +8120,6 @@
      "23:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -8095,7 +8142,11 @@
    ],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "My Coffee Porto",
@@ -8612,8 +8663,6 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "19:00",
@@ -8633,7 +8682,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Green Diamond Indian Restaurant & Bar",
@@ -8992,8 +9046,6 @@
      "00:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -9008,7 +9060,12 @@
    ],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Flow Restaurant & Bar",
@@ -9446,7 +9503,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:30",
@@ -9461,7 +9517,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Restaurante Antiqvvm",
@@ -9508,7 +9568,6 @@
      "23:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:30",
@@ -9522,7 +9581,11 @@
    "sun": [],
    "mon": []
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "House of coffee porto",
@@ -9637,7 +9700,6 @@
      "23:00"
     ]
    ],
-   "fri": [],
    "sat": [],
    "sun": [
     [
@@ -9652,7 +9714,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Casa das Ostras",
@@ -10372,7 +10438,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -10392,7 +10457,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "La Salumeria Porto",
@@ -10692,7 +10761,6 @@
      "18:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "08:00",
@@ -10712,7 +10780,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Nata Lisboa",
@@ -11233,7 +11305,6 @@
      "15:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "09:00",
@@ -11253,7 +11324,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Borboleta",
@@ -11280,8 +11355,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "17:00",
@@ -11305,7 +11378,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "STORY",
@@ -11780,7 +11858,6 @@
      "15:00"
     ]
    ],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -11790,7 +11867,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "New Wok - Porto",
@@ -12718,7 +12799,6 @@
      "15:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -12738,7 +12818,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Cantinho do Avillez",
@@ -13061,7 +13145,6 @@
      "16:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "09:00",
@@ -13084,7 +13167,11 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Breakfast Lovers São Bento",
@@ -13749,8 +13836,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -13760,7 +13845,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Antonio Mezzero Porto",
@@ -14068,8 +14158,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "17:30",
@@ -14089,7 +14177,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "HotHot Malatang",
@@ -14300,8 +14393,6 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:30",
@@ -14315,7 +14406,12 @@
     ]
    ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Casa Viúva",
@@ -14782,7 +14878,6 @@
      "15:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:30",
@@ -14805,7 +14900,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Cafeína",
@@ -15127,7 +15226,6 @@
      "22:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "15:00",
@@ -15146,7 +15244,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Uata?! Burger",

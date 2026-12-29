@@ -110,7 +110,6 @@
      "20:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -129,7 +128,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Enigmatic Lyon - Live Escape Game",
@@ -922,7 +925,6 @@
      "16:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "09:00",
@@ -940,7 +942,11 @@
      "18:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Croix du Nivolet",
@@ -2625,7 +2631,6 @@
      "17:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:30",
@@ -2639,7 +2644,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Museum of Fine Arts of Lyon",
@@ -2684,7 +2693,6 @@
      "18:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -2703,7 +2711,11 @@
      "18:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Place des Terreaux",
@@ -2993,7 +3005,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "11:00",
@@ -3007,7 +3018,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Fresco \"The library of the city\"",
@@ -3643,8 +3658,6 @@
      "17:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -3657,7 +3670,12 @@
    ],
    "sun": [],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Lyon Zoo",
@@ -3847,7 +3865,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:30",
@@ -3861,7 +3878,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Traboule et Cour des Voraces",
@@ -4232,7 +4253,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:30",
@@ -4246,7 +4266,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Le Petit Musée de Guignol",
@@ -6507,7 +6531,6 @@
      "22:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "11:45",
@@ -6538,7 +6561,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Noucadémie Xi'an",
@@ -6882,7 +6909,6 @@
      "19:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "08:30",
@@ -6901,7 +6927,11 @@
      "19:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Romantico Da Antonio e Marco",
@@ -7180,7 +7210,6 @@
      "00:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7198,7 +7227,11 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Restaurant Le Musée",
@@ -7328,7 +7361,6 @@
      "23:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7351,7 +7383,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "L'Osteria Lyon St. Nizier",
@@ -7724,8 +7760,6 @@
      "21:30"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -7747,7 +7781,12 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Falcone",
@@ -7839,7 +7878,6 @@
      "21:30"
     ]
    ],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -7852,7 +7890,11 @@
      "21:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "NIHON SUSHI",
@@ -7979,8 +8021,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -7989,7 +8029,12 @@
      "19:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "L'Alexandrin",
@@ -8154,8 +8199,6 @@
      "22:30"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -8178,7 +8221,12 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "INDEGO",
@@ -8323,8 +8371,6 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -8355,7 +8401,12 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Le Bœuf d'Argent",
@@ -8482,8 +8533,6 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "19:30",
@@ -8492,7 +8541,12 @@
    ],
    "sun": [],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Stile Italiano",
@@ -8840,8 +8894,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:00",
@@ -8854,7 +8906,12 @@
    ],
    "sun": [],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Le Bouchon de l'Opéra",
@@ -9156,7 +9213,6 @@
      "22:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -9175,7 +9231,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Shiyo - Grand Hôtel-Dieu",
@@ -9237,7 +9297,6 @@
      "22:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "11:45",
@@ -9268,7 +9327,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Bartholomé : votre brunch",
@@ -10204,7 +10267,6 @@
      "14:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -10235,7 +10297,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "L'abri du dragon",
@@ -10297,7 +10363,6 @@
      "22:30"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -10320,7 +10385,11 @@
      "22:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Notre Maison",
@@ -10530,7 +10599,6 @@
      "14:00"
     ]
    ],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -10543,7 +10611,11 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Arsenic",
@@ -11226,7 +11298,6 @@
      "21:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -11239,7 +11310,11 @@
    ],
    "sun": [],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Milonga Restaurante",
@@ -11518,7 +11593,6 @@
      "21:15"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -11531,7 +11605,11 @@
    ],
    "sun": [],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Takao Takano",
@@ -12285,8 +12363,6 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "11:45",
@@ -12317,7 +12393,12 @@
      "22:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Burger Addict Lyon 3",
@@ -12707,7 +12788,6 @@
      "21:00"
     ]
    ],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -12720,7 +12800,11 @@
      "21:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "La Mère Jean",
@@ -12891,7 +12975,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
    "fri": [
     [
      "09:00",
@@ -12916,7 +12999,11 @@
      "13:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Senkichi",
@@ -13531,7 +13618,6 @@
      "00:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "19:30",
@@ -13550,7 +13636,11 @@
      "00:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Chez Song",
@@ -14950,7 +15040,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "10:00",
@@ -14969,7 +15058,11 @@
      "18:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Au Petit Bouchon Chez Georges",
@@ -15003,8 +15096,6 @@
   "hours_week": {
    "tue": [],
    "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [],
    "sun": [],
    "mon": [
@@ -15021,7 +15112,12 @@
      "21:30"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "MOMENTO",
@@ -15126,8 +15222,6 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
      "12:00",
@@ -15140,7 +15234,12 @@
    ],
    "sun": [],
    "mon": []
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours",
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Royal Burger",
@@ -16057,7 +16156,6 @@
      "17:00"
     ]
    ],
-   "fri": [],
    "sat": [
     [
      "07:30",
@@ -16076,7 +16174,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "fri": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "Boat Hermes Restaurant (Restaurant Cruises in Lyon)",
@@ -16655,7 +16757,6 @@
      "02:00"
     ]
    ],
-   "thu": [],
    "fri": [
     [
      "11:00",
@@ -16680,7 +16781,11 @@
      "23:00"
     ]
    ]
-  }
+  },
+  "unknown_days": {
+   "thu": "Closed, Holiday hours"
+  },
+  "hours_note": "day dropped because the raw line reads Closed with a Holiday hours note: unknown, not a closure"
  },
  {
   "name": "YAAFA TERREAUX",
