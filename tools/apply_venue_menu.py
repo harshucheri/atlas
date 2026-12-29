@@ -88,6 +88,9 @@ for e in patch['rows']:
         items[-1]['price_alts'] = e['price_alts']
     if e.get('price_flag'):
         items[-1]['price_flag'] = e['price_flag']
+    if e.get('price') is None:
+        items[-1]['price'] = None
+        items[-1].setdefault('price_flag', 'not_printed')
     if e.get('price_layout'):
         items[-1]['price_layout'] = e['price_layout']
 bad_layout = sorted({e.get('price_layout') for e in patch['rows']
