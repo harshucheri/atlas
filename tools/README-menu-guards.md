@@ -61,6 +61,20 @@ Drees hh hea eee" pass every rule above. A vowel heuristic was tried and
 rejected: it flagged 8 dishes city-wide and missed both examples. The corpus
 check below is the working answer.
 
+**A stored menu that belongs to another business.** Every row in it is internally
+consistent: names are words, prices sit in the right band, no glyph is fused, no
+name wraps, no description runs on. Wrap repair, glyph fixing, the price band and
+the plausibility pass all pass it, because there is nothing wrong with the rows.
+What is wrong is the venue. Cafe Saka, Delhi, stored 182 rows of tandoori and
+kebab dishes against a continental cafe deck; Wafflesome, Delhi, stored a
+tea-house list naming Music & Mountains and Waverly Convent teas against a waffle
+shop. Neither is in the duplicate-menu clusters, so the corpus does not hold the
+same menu twice - a wrong deck was attached to the venue. The only test that
+catches it is identity, and identity has to be read: the venue's own name, logo,
+address or phone on the deck itself. A similarity score over OCR text is not that
+test, because the decks that OCR worst (white type on black, photo layouts) score
+lowest whether or not the menu is theirs.
+
 ## The corpus check
 
 `/tmp/menu/vocabcheck.py <city>` builds its vocabulary from every stored dish
@@ -178,18 +192,30 @@ Four causes, four fixes:
 3. a second price column fused with INR  pick the rupee column
 4. an icon run read as the price         mask the icon block before OCR
 
-## A whole menu can belong to another venue
+## The fifth cause: a menu that belongs to another business
 
-Cafe Saka, Delhi, row 399, 29 Dec. The stored menu held 182 rows of tandoori and
-kebab dishes - tandoori mushroom, paneer, galouti kebab, chicken seekh kebab -
-and the printed deck was the cafe's own continental, pizza, pasta and drinks list
-under its own logo on all nine pages. Zero of the 182 matched a printed name,
-none was a rename, and all 182 retired. Forty-seven of them also carried
-four-digit prices beginning with 8, which is the rupee glyph read as an 8.
+The four causes above are all ways for a stored price or name to be wrong inside a
+menu that is the venue's own. The fifth is different in kind: the stored menu is
+someone else's, so no repair inside it can be right.
 
-That is the fifth stored menu found to belong to something else, and the largest.
-So the merge gate checks the deck's own identity before any row-level comparison:
-a logo, a page header, a phone number, an address that matches the row. A deck
-that cannot be tied to the venue is refused whole rather than reconciled dish by
-dish, because a name-similarity score against another venue's menu produces
-confident answers to the wrong question.
+How to tell, and what not to trust:
+
+- **Not a similarity threshold.** A screen was run over 54 of Delhi's 87 candidate
+  venues, OCRing up to four pages of each deck and scoring every stored row against
+  every printed name. 25 venues reached 0.70 or better and are certainly their own
+  menu (lowest 0.711). But Cafe Amudham scored 0.60 on a two-page deck that is
+  entirely its own, and Wafflesome scored 0.50 on a deck whose white-on-black pages
+  yielded 8 printed names for 70 rows. A 0.7 line cannot separate those from a
+  foreign menu; it separates decks that OCR well from decks that do not.
+- **The usable signal is binary, not a score.** One stored row matching a printed
+  name at 0.90 or better anywhere in the deck means the menu is the venue's. Zero
+  matches at 0.70 across the whole deck, with the deck's text read, means it is
+  not. Anything between the two is unread, not foreign. A partial deck can never
+  produce a foreign verdict: if the deck was not read to its end, zero matches is
+  unread, not foreign.
+- **The verdict comes from the deck's identity, read by eye.** The name, logo,
+  address or phone printed on the deck, recorded in the patch before any
+  replacement. A foreign stored menu plus an unread deck is two unknowns.
+- **Then replace, never repair.** A foreign stored menu has no rows worth
+  reconciling: every stored row is retired with its nearest printed name and the
+  similarity, and the patch header says the stored list was another business's.
