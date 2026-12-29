@@ -1,0 +1,666 @@
+{
+ "city": "bhiwandi",
+ "generated": "2026-12-29",
+ "sha": "7246e64416162ad4fac07998d436dc6070c95799",
+ "what": "Link corrections for rows whose link was a maps search query. Only the link field changes.",
+ "counts": {
+  "attempted": 41,
+  "resolved": 26,
+  "left": 9,
+  "city_bare_search_links_at_sha": 0
+ },
+ "resolved": [
+  {
+   "row": 1,
+   "name": "Dave & Buster's | Infiniti Mall - Andheri",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/dave-and-busters-infiniti-mall-andheri-mumbai-2025-buy-tickets",
+   "seen": "Dave & Buster's Mumbai",
+   "cat": "Bowling alley",
+   "coords": [
+    19.1413138,
+    72.8311369
+   ],
+   "ftid": "0x3be7b792c1fc922b:0x289d988cffdda1ce",
+   "place_link": "https://www.google.com/maps/place/Dave+%26+Buster%27s+Mumbai/data=!4m7!3m6!1s0x3be7b792c1fc922b:0x289d988cffdda1ce!8m2!3d19.1413138!4d72.8311369!16s%2Fg%2F11x967rm15",
+   "name_match": "head-name (identical token set)",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "mumbai",
+    "address": "Address: 4th floor, Mahaavir Ratan, Phase D, Shastri Nagar, Andheri West, Mumbai, Maharashtra 400053, India"
+   },
+   "branch_unproven": true
+  },
+  {
+   "row": 2,
+   "name": "AVI Smart Park",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/avi-smart-park-dec-2025-buy-tickets",
+   "seen": "AVI Smart Park",
+   "cat": "Indoor playground",
+   "coords": [
+    19.129079,
+    72.8279361
+   ],
+   "ftid": "0x3be7b7daa33a7b75:0x4993c94ea47c3911",
+   "place_link": "https://www.google.com/maps/place/AVI+Smart+Park/data=!4m7!3m6!1s0x3be7b7daa33a7b75:0x4993c94ea47c3911!8m2!3d19.129079!4d72.8279361!16s%2Fg%2F11vzxq3djt",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "mumbai",
+    "address": "Address: 101, 102, 103, 104. 1st floor, Adani Western Height, Metro Station, JP Rd, above Tirumala showroom, near D. N . Nagar, Sahayog Nagar, Bhudargarh Colony, Andheri West, Mumbai, Maharashtra 4000"
+   }
+  },
+  {
+   "row": 4,
+   "name": "Water Kingdom | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/water-kingdom-mumbai-2025-buy-tickets",
+   "seen": "Water Kingdom by EsselWorld",
+   "cat": "Water park",
+   "coords": [
+    19.2314895,
+    72.8075257
+   ],
+   "ftid": "0x3be7b158c07de9a1:0x32baf35dc9c8af10",
+   "place_link": "https://www.google.com/maps/place/Water+Kingdom+by+EsselWorld/data=!4m7!3m6!1s0x3be7b158c07de9a1:0x32baf35dc9c8af10!8m2!3d19.2314895!4d72.8075257!16s%2Fg%2F11byl2xp6l",
+   "name_match": "head-name (prefix)",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: Global Pagoda Road, Essel world Amusement Park, Borivali West, Mumbai, Maharashtra 400091, India"
+   }
+  },
+  {
+   "row": 6,
+   "name": "EsselWorld Fish Paradise",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/esselworld-fish-paradise-nov18-2025-buy-tickets",
+   "seen": "EsselWorld Fish Paradise",
+   "cat": "Tourist attraction",
+   "coords": [
+    19.2338625,
+    72.8044459
+   ],
+   "ftid": "0x3be7b1a98078cb3b:0xbab2c8bfb6bcf21c",
+   "place_link": "https://www.google.com/maps/place/EsselWorld+Fish+Paradise/data=!4m7!3m6!1s0x3be7b1a98078cb3b:0xbab2c8bfb6bcf21c!8m2!3d19.2338625!4d72.8044459!16s%2Fg%2F11nqq12003",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "mumbai",
+    "address": "Address: Global Pagoda Road, Essel world Amusement Park, Borivali West, Mumbai, Maharashtra 400091, India"
+   }
+  },
+  {
+   "row": 7,
+   "name": "Champions Shooting Range | Chembur West",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/champions-shooting-range-chembur-west-mumbai-2025-buy-tickets",
+   "seen": "Champion's Shooting Range Chembur West",
+   "cat": "Shooting range",
+   "coords": [
+    19.0695843,
+    72.9065093
+   ],
+   "ftid": "0x3be7c78d7ee65821:0x8f5e754eb2ac50e1",
+   "place_link": "https://www.google.com/maps/place/Champion%27s+Shooting+Range+Chembur+West/data=!4m7!3m6!1s0x3be7c78d7ee65821:0x8f5e754eb2ac50e1!8m2!3d19.0695843!4d72.9065093!16s%2Fg%2F11qwyn6btr",
+   "name_match": "squashed prefix",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "mumbai",
+    "address": "Address: 6, Road No. 1, Chembur gymkhana, Chembur West, Sector 3, Chedda Nagar, Mumbai, Maharashtra 400089, India"
+   }
+  },
+  {
+   "row": 8,
+   "name": "India Boats",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/india-boats-dec13-2026-buy-tickets",
+   "seen": "India Boats",
+   "cat": "Boat rental service",
+   "coords": [
+    19.1314864,
+    72.8557022
+   ],
+   "ftid": "0x3be7c82decc82e0d:0x3435fb136000746a",
+   "place_link": "https://www.google.com/maps/place/India+Boats/data=!4m7!3m6!1s0x3be7c82decc82e0d:0x3435fb136000746a!8m2!3d19.1314864!4d72.8557022!16s%2Fg%2F11bxb9pfp9",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "mumbai",
+    "address": "Address: 803, Western Express Hwy, Saraswati Baug, Shankarwadi, Jogeshwari East, Mumbai, Maharashtra 400060, India"
+   }
+  },
+  {
+   "row": 10,
+   "name": "Gamera PlayVerse",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/gamera-playverse-jun28-2025-buy-tickets",
+   "seen": "Gamera",
+   "cat": "Video game store",
+   "coords": [
+    19.1206817,
+    73.00747
+   ],
+   "ftid": "0x3be7c1004f13ac5d:0x607c607596fd2746",
+   "place_link": "https://www.google.com/maps/place/Gamera/data=!4m7!3m6!1s0x3be7c1004f13ac5d:0x607c607596fd2746!8m2!3d19.1206817!4d73.00747!16s%2Fg%2F11xcy0s1b0",
+   "name_match": "prefix",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "navi-mumbai",
+    "address": "Address: 1st Floor, Aurum Square, Reliance Corporate Park, MIDC Industrial Area, Ghansoli, Navi Mumbai, Maharashtra 400710, India"
+   },
+   "category_discrepancy": "the page category reads Video game store, a retail category for a gaming venue"
+  },
+  {
+   "row": 11,
+   "name": "Play 'N' Learn - R City Mall Ghatkopar | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/play-n-learn-r-city-mall-ghatkopar-mumbai-may-2025-buy-tickets",
+   "seen": "Play 'N' Learn R City Ghatkopar",
+   "cat": "Indoor playground",
+   "coords": [
+    19.100207,
+    72.9161726
+   ],
+   "ftid": "0x3be7c7daf8ad7a17:0xa05f25b07bc4c0ca",
+   "place_link": "https://www.google.com/maps/place/Play+%27N%27+Learn+R+City+Ghatkopar/data=!4m7!3m6!1s0x3be7c7daf8ad7a17:0xa05f25b07bc4c0ca!8m2!3d19.100207!4d72.9161726!16s%2Fg%2F11ldvvws8f",
+   "name_match": "first token + jaccard 0.75",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: UNIT NO. F, R CITY MALL, UNIT NO. F-18, A 1,2 & 3, FIRST FLOOR, R CITY MALL First Floor, 18, A 1, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+   }
+  },
+  {
+   "row": 12,
+   "name": "Jus Jumpin | R City Mall | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/jus-jumpin-r-city-mall-mumbai-jan3-2026-buy-tickets",
+   "seen": "Jus Jumpin || Kids Activity & Soft Play Zone",
+   "cat": "Children's amusement center",
+   "coords": [
+    19.0999483,
+    72.9168899
+   ],
+   "ftid": "0x3be7c72e3f79e581:0x329bfdf93fbaa010",
+   "place_link": "https://www.google.com/maps/place/Jus+Jumpin+%7C%7C+Kids+Activity+%26+Soft+Play+Zone/data=!4m7!3m6!1s0x3be7c72e3f79e581:0x329bfdf93fbaa010!8m2!3d19.0999483!4d72.9168899!16s%2Fg%2F11yspfmj5w",
+   "name_match": "head-name (identical token set)",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: 2nd Floor, R CITY MALL, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+   },
+   "branch_unproven": true
+  },
+  {
+   "row": 13,
+   "name": "Snow Kingdom | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/snow-kingdom-mumbai-2025-buy-tickets",
+   "seen": "Snow Kingdom (Mumbai)",
+   "cat": "Indoor snowcenter",
+   "coords": [
+    19.0995978,
+    72.9159242
+   ],
+   "ftid": "0x3be7c7cf58fb7689:0x981149f839504678",
+   "place_link": "https://www.google.com/maps/place/Snow+Kingdom+%28Mumbai%29/data=!4m7!3m6!1s0x3be7c7cf58fb7689:0x981149f839504678!8m2!3d19.0995978!4d72.9159242!16s%2Fg%2F11df0m4vfc",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: R City Mall, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+   }
+  },
+  {
+   "row": 14,
+   "name": "KidZania | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/kidzania-mumbai-buy-tickets",
+   "seen": "KidZania Mumbai",
+   "cat": "Children's amusement center",
+   "coords": [
+    19.0998014,
+    72.9169863
+   ],
+   "ftid": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
+   "place_link": "https://www.google.com/maps/place/KidZania+Mumbai/data=!4m7!3m6!1s0x3be7c7c8ac3720db:0x96250075b4db6a9a!8m2!3d19.0998014!4d72.9169863!16s%2Fg%2F11btww352r",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: 3rd Floor, North Wing, R City Mall, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+   }
+  },
+  {
+   "row": 15,
+   "name": "KidZania Mumbai Open House",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/kidzania-open-house-sep26-2026-buy-tickets",
+   "seen": "KidZania Mumbai",
+   "cat": "Children's amusement center",
+   "coords": [
+    19.0998014,
+    72.9169863
+   ],
+   "ftid": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
+   "place_link": "https://www.google.com/maps/place/KidZania+Mumbai/data=!4m7!3m6!1s0x3be7c7c8ac3720db:0x96250075b4db6a9a!8m2!3d19.0998014!4d72.9169863!16s%2Fg%2F11btww352r",
+   "name_match": "prefix",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: 3rd Floor, North Wing, R City Mall, Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India"
+   }
+  },
+  {
+   "row": 17,
+   "name": "SHOTT | NESCO Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/shott-nesco-mumbai-jul18-2025-buy-tickets",
+   "seen": "SHOTT Nesco",
+   "cat": "Bowling alley",
+   "coords": [
+    19.1513501,
+    72.8536987
+   ],
+   "ftid": "0x3be7b7007f9f23cb:0xcf9517b4415b77c",
+   "place_link": "https://www.google.com/maps/place/SHOTT+Nesco/data=!4m7!3m6!1s0x3be7b7007f9f23cb:0xcf9517b4415b77c!8m2!3d19.1513501!4d72.8536987!16s%2Fg%2F11ydd34k58",
+   "name_match": "prefix",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: Gate 2, Western Express Hwy, NESCO, Goregaon East, Mumbai, Maharashtra 400063, India"
+   }
+  },
+  {
+   "row": 18,
+   "name": "SkyJumper Amusement Park | Ambernath",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/sky-jumper-trampoline-park-ambernath-buy-tickets",
+   "seen": "SkyJumper Trampoline and Amusement Park",
+   "cat": "Amusement park",
+   "coords": [
+    19.2082925,
+    73.1961998
+   ],
+   "ftid": "0x3be79301f3cd7c75:0xf084b93e024e3260",
+   "place_link": "https://www.google.com/maps/place/SkyJumper+Trampoline+and+Amusement+Park/data=!4m7!3m6!1s0x3be79301f3cd7c75:0xf084b93e024e3260!8m2!3d19.2082925!4d73.1961998!16s%2Fg%2F11yc7wts50",
+   "name_match": "first token + jaccard 0.60",
+   "route": "direct",
+   "branch_unproven": true
+  },
+  {
+   "row": 19,
+   "name": "Monteria Village",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/monteria-village-2026-buy-tickets",
+   "seen": "MONTERIA VILLAGE",
+   "cat": null,
+   "coords": [
+    18.8624269,
+    73.2746487
+   ],
+   "ftid": "0x3be7e3148d540ae9:0x76a30ba9e009c53b",
+   "place_link": "https://www.google.com/maps/place/MONTERIA+VILLAGE/data=!4m7!3m6!1s0x3be7e3148d540ae9:0x76a30ba9e009c53b!8m2!3d18.8624269!4d73.2746487!16s%2Fg%2F11pf020lm8",
+   "name_match": "identical token set",
+   "route": "direct",
+   "day_trip": true,
+   "day_trip_km": 19.3
+  },
+  {
+   "row": 20,
+   "name": "Zingverse | Kalyan",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/zingverseart-science-museum-2025-buy-tickets",
+   "seen": "Zingverse",
+   "cat": "Amusement center",
+   "coords": [
+    19.2292174,
+    73.1230526
+   ],
+   "ftid": "0x3be795a43d58e0d5:0x22726e22a5cfca78",
+   "place_link": "https://www.google.com/maps/place/Zingverse/data=!4m7!3m6!1s0x3be795a43d58e0d5:0x22726e22a5cfca78!8m2!3d19.2292174!4d73.1230526!16s%2Fg%2F11mm7ppxv8",
+   "name_match": "prefix",
+   "route": "list",
+   "branch_unproven": true
+  },
+  {
+   "row": 23,
+   "name": "BOUNCE Inc | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/bounce-inc-mumbai-buy-tickets",
+   "seen": "BOUNCE Inc Mumbai",
+   "cat": "Amusement park",
+   "coords": [
+    19.184753,
+    72.8341927
+   ],
+   "ftid": "0x3be7b740dbc13477:0xfe64bab56bf09db0",
+   "place_link": "https://www.google.com/maps/place/BOUNCE+Inc+Mumbai/data=!4m7!3m6!1s0x3be7b740dbc13477:0xfe64bab56bf09db0!8m2!3d19.184753!4d72.8341927!16s%2Fg%2F11h5m5ypjx",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "mumbai",
+    "address": "Address: 4th, Mahaavir Ratan, Link Rd, Malad, Mindspace, Malad West, Mumbai, Maharashtra 400064, India"
+   }
+  },
+  {
+   "row": 26,
+   "name": "Imagicaa Theme Park",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/imagicaa-theme-park-khopoli-2025-buy-tickets",
+   "seen": "Imagicaa",
+   "cat": "Theme park",
+   "coords": [
+    18.7679561,
+    73.2823395
+   ],
+   "ftid": "0x3be8062553ab1ead:0x2e7e55c634a33f71",
+   "place_link": "https://www.google.com/maps/place/Imagicaa/data=!4m7!3m6!1s0x3be8062553ab1ead:0x2e7e55c634a33f71!8m2!3d18.7679561!4d73.2823395!16s%2Fm%2F0pb5r_7",
+   "name_match": "prefix",
+   "route": "list",
+   "day_trip": true,
+   "day_trip_km": 29.9
+  },
+  {
+   "row": 29,
+   "name": "BK Waterpark: Happiness Ka Naya Destination!",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/bk-waterpark-happiness-ka-naya-destination-may30-2025-buy-tickets",
+   "seen": "BK Waterpark",
+   "cat": "Water park",
+   "coords": [
+    19.151028,
+    73.0601435
+   ],
+   "ftid": "0x3be7bf8bb6798f7f:0x2aacf2e74b33985c",
+   "place_link": "https://www.google.com/maps/place/BK+Waterpark/data=!4m7!3m6!1s0x3be7bf8bb6798f7f:0x2aacf2e74b33985c!8m2!3d19.151028!4d73.0601435!16s%2Fg%2F11b7hg9kk2",
+   "name_match": "prefix",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "thane",
+    "address": "Address: Near Kokan King Restaurant Padle- Diaghar road Kalyan- Shil highway, Post, Padle Gaon, Thane, Maharashtra 421204, India"
+   }
+  },
+  {
+   "row": 30,
+   "name": "Visava Amusement Park & Resort | Panvel",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/visava-amusement-park-resort-nov-2025-buy-tickets",
+   "seen": "Visava Resort & Amusement Park – Panvel's Premier Resort",
+   "cat": null,
+   "coords": [
+    18.8799339,
+    73.103823
+   ],
+   "ftid": "0x3be7e7109a3cb283:0xd1a8bc5c5a832ec",
+   "place_link": "https://www.google.com/maps/place/Visava+Resort+%26+Amusement+Park+%E2%80%93+Panvel%27s+Premier+Resort/data=!4m7!3m6!1s0x3be7e7109a3cb283:0xd1a8bc5c5a832ec!8m2!3d18.8799339!4d73.103823!16s%2Fg%2F11fj4c03_t",
+   "name_match": "first token + jaccard 0.71",
+   "route": "direct",
+   "day_trip": true,
+   "day_trip_km": 17.3
+  },
+  {
+   "row": 31,
+   "name": "No Escape Room | Powai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/noescaperoom-powai-may18-2025-buy-tickets",
+   "seen": "No Escape Room Powai - Local Mystery room",
+   "cat": "Escape room center",
+   "coords": [
+    19.1237391,
+    72.9101427
+   ],
+   "ftid": "0x3be7c7c1570d1acb:0x457ffc026be67aa8",
+   "place_link": "https://www.google.com/maps/place/No+Escape+Room+Powai+-+Local+Mystery+room/data=!4m7!3m6!1s0x3be7c7c1570d1acb:0x457ffc026be67aa8!8m2!3d19.1237391!4d72.9101427!16s%2Fg%2F11vrcl0pxs",
+   "name_match": "prefix",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "mumbai",
+    "address": "Address: 1st floor, Orchard Ave, beside Maruti Service centre, Panchkutir Ganesh Nagar, Powai, Mumbai, Maharashtra 400076, India"
+   }
+  },
+  {
+   "row": 32,
+   "name": "Nandi Baag Resort",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/nandi-baag-resort-jun1-2026-buy-tickets",
+   "seen": "Nandi Baag Resort",
+   "cat": null,
+   "coords": [
+    18.9418974,
+    73.4342126
+   ],
+   "ftid": "0x3be7f9f3a7d535a5:0xc9413fd5f1ef945a",
+   "place_link": "https://www.google.com/maps/place/Nandi+Baag+Resort/data=!4m7!3m6!1s0x3be7f9f3a7d535a5:0xc9413fd5f1ef945a!8m2!3d18.9418974!4d73.4342126!16s%2Fg%2F11qncr_0vc",
+   "name_match": "identical token set",
+   "route": "direct",
+   "day_trip": true,
+   "day_trip_km": 20.9
+  },
+  {
+   "row": 33,
+   "name": "Timezone | R Mall - Thane",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/timezone-r-mall-thane-buy-tickets",
+   "seen": "Timezone R Mall Thane",
+   "cat": "Amusement center",
+   "coords": [
+    19.230086,
+    72.9771422
+   ],
+   "ftid": "0x3be7b958e747cfd7:0xab2b85c5331495fb",
+   "place_link": "https://www.google.com/maps/place/Timezone+R+Mall+Thane/data=!4m7!3m6!1s0x3be7b958e747cfd7:0xab2b85c5331495fb!8m2!3d19.230086!4d72.9771422!16s%2Fg%2F11d_1cgxlp",
+   "name_match": "identical token set",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "thane",
+    "address": "Address: 400607, Dokali Naka, Dhokali, Thane West, Thane, Maharashtra 400607, India"
+   }
+  },
+  {
+   "row": 34,
+   "name": "The Game Palacio | Thane",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/the-game-palacio-thane-2025-buy-tickets",
+   "seen": "The Game Palacio",
+   "cat": "Bowling alley",
+   "coords": [
+    19.2081757,
+    72.9708793
+   ],
+   "ftid": "0x3be7b909f0b35e17:0x607f0df33f7af365",
+   "place_link": "https://www.google.com/maps/place/The+Game+Palacio/data=!4m7!3m6!1s0x3be7b909f0b35e17:0x607f0df33f7af365!8m2!3d19.2081757!4d72.9708793!16s%2Fg%2F11y5yvfs33",
+   "name_match": "prefix",
+   "route": "direct",
+   "address_city_matches_name": {
+    "city": "thane",
+    "address": "Address: 2nd Floor, Lake shore Mall, Eastern Express Highway, Service Rd, West, Thane, Maharashtra 400601, India"
+   }
+  },
+  {
+   "row": 35,
+   "name": "Adventure Picnic at Rocksport Yeoor Hills",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/adventure-picnic-at-rocksport-thane-2025-buy-tickets",
+   "seen": "Rocksport Yeoor Hills",
+   "cat": "Adventure sports center",
+   "coords": [
+    19.2349128,
+    72.940345
+   ],
+   "ftid": "0x3be79911ed403169:0x9002dec0b24edd9",
+   "place_link": "https://www.google.com/maps/place/Rocksport+Yeoor+Hills/data=!4m7!3m6!1s0x3be79911ed403169:0x9002dec0b24edd9!8m2!3d19.2349128!4d72.940345!16s%2Fg%2F11fk4pml76",
+   "name_match": "suffix",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "thane",
+    "address": "Address: Baba Ashram, near Swanand, Ronchapada, Yeoor Hills, Thane West, Thane, Maharashtra 400606, India"
+   }
+  },
+  {
+   "row": 38,
+   "name": "ResQRoom | Vashi",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/resqroom-vashi-dec-2025-buy-tickets",
+   "seen": "ResQRoom | Escape Games | Vashi - Navi Mumbai",
+   "cat": "Escape room center",
+   "coords": [
+    19.0842625,
+    73.0069935
+   ],
+   "ftid": "0x3be7c196f7ab52ed:0x46f0a62d0826e332",
+   "place_link": "https://www.google.com/maps/place/ResQRoom+%7C+Escape+Games+%7C+Vashi+-+Navi+Mumbai/data=!4m7!3m6!1s0x3be7c196f7ab52ed:0x46f0a62d0826e332!8m2!3d19.0842625!4d73.0069935!16s%2Fg%2F11x6hrqvzs",
+   "name_match": "head-name (identical token set)",
+   "route": "direct",
+   "address_names_other_city": {
+    "city": "navi-mumbai",
+    "address": "Address: Office no 14, 2nd Floor, Metro Centonic, Plot No 18, Phase 2, Sector 19, Vashi, Navi Mumbai, Maharashtra 400703, India"
+   }
+  }
+ ],
+ "left": [
+  {
+   "row": 0,
+   "name": "GameCraft Gaming Cafe",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/gamecraft-oct-2025-buy-tickets",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 3,
+   "name": "SGNP Nature Treasure Hunt",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/sgnp-nature-treasure-hunt-jan3-2027-buy-tickets",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 21,
+   "name": "Amoeba I Phoenix Kurla",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/amoeba-i-phoenix-kurla-jun-2025-buy-tickets",
+   "seen": "Amoeba Sports Bar",
+   "cat": "Sports bar",
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 22,
+   "name": "Museum of Solutions (MuSo)",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/museum-of-solutions-muso-sep-2025-buy-tickets",
+   "seen": "Museum of Solutions (MuSo) - A Must-Visit Children’s Museum",
+   "cat": "Children's museum",
+   "reason": "the page is a sight, the row is an activity"
+  },
+  {
+   "row": 24,
+   "name": "Royal Garden",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/royal-garden-2025-buy-tickets",
+   "seen": "Royal Garden Resort",
+   "cat": null,
+   "coords": [
+    19.3182807,
+    72.8979968
+   ],
+   "reason": "the page gave no category, and a 2-word name agrees only by prefix"
+  },
+  {
+   "row": 25,
+   "name": "Fun Unlimited | Mumbai",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/fun-unlimited-mumbai-2025-buy-tickets",
+   "seen": "Results",
+   "cat": null,
+   "reason": "the page title does not match the row name under the rule"
+  },
+  {
+   "row": 28,
+   "name": "Wet n Joy | Glow Garden, Water Park & Amusement Park",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/wet-n-joy-water-park--amusement-park-buy-tickets",
+   "seen": "Wet’nJoy Water Park & Amusement Park",
+   "cat": "Water park",
+   "coords": [
+    18.7625715,
+    73.5140102
+   ],
+   "reason": "the place sits outside the bhiwandi box"
+  },
+  {
+   "row": 36,
+   "name": "Jus Jumpin | R Mall",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/jus-jumpin-r-mall-thane-feb14-2026-buy-tickets",
+   "reason": "the search returned a result list and no result page was opened; the list offered: Jus Jumpin || Kids Activity, Soft Play, Trampoline & Birthday Party Zo; Timezone R Mall Thane; Jus Jumpin || Kids Activity & Soft Play Zone; R Mall Thane"
+  },
+  {
+   "row": 39,
+   "name": "Magnum Water Park & Resort",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/magnum-water-park-resort-mumbai-2025-buy-tickets",
+   "seen": "Magnum waterpark & resort",
+   "cat": "Water park",
+   "coords": [
+    19.4471844,
+    72.7592564
+   ],
+   "reason": "the place sits outside the bhiwandi box"
+  }
+ ],
+ "misfiled": [
+  {
+   "row": 5,
+   "name": "Essel World Bird Park",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/esselworld-bird-park-2025-buy-tickets",
+   "seen": "EsselWorld Bird Park",
+   "cat": "Bird watching area",
+   "coords": [
+    19.2357926,
+    72.8033874
+   ],
+   "row_city": "bhiwandi",
+   "address_city": "mumbai",
+   "address": "Address: Essel world Amusement Park,Global Pagoda Road Gorai Village, Borivali West, Mumbai, Maharashtra 400091, India",
+   "reason": "outside the bhiwandi box, and the address names mumbai"
+  },
+  {
+   "row": 16,
+   "name": "Jungle Adventure Park",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/jungle-adventure-park-2026-buy-tickets",
+   "seen": "Jungle Adventure Park",
+   "cat": "Children's amusement center",
+   "coords": [
+    18.957074,
+    72.8149666
+   ],
+   "row_city": "bhiwandi",
+   "address_city": "mumbai",
+   "address": "Address: Lower Ground Floor, Anjali Building, AR Rangnekar Rd, next to French Bridge, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra 400004, India",
+   "reason": "outside the bhiwandi box, and the address names mumbai"
+  },
+  {
+   "row": 37,
+   "name": "Juice Adventures",
+   "kind": "activity",
+   "old_link": "https://www.district.in/events/juice-adventures-mumbai-2025-buy-tickets",
+   "seen": "Juice Adventures",
+   "cat": "Adventure sports center",
+   "coords": [
+    19.2985539,
+    72.7861284
+   ],
+   "row_city": "bhiwandi",
+   "address_city": "mumbai",
+   "address": "Address: Pali Chowk Rd, Bhayandar, Dongri, Uttan, Mumbai, Mira Bhayandar, Maharashtra 401106, India",
+   "reason": "outside the bhiwandi box, and the address names mumbai"
+  }
+ ]
+}

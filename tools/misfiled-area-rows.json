@@ -1,5 +1,5 @@
 {
- "what": "Rows that are areas rather than venues, flagged for the area-chip pass. Not changed here.",
+ "what": "Rows that are areas rather than venues, and rows whose own place page names a city other than the file they sit in while their name does not carry that city. Flagged for the area-chip pass. Not changed here.",
  "rows": [
   {
    "city": "mumbai",
@@ -68,6 +68,33 @@
    "place_page_title": "Mystery Rooms - Kartar Bhawan, Ferozepur Road, LDH",
    "place_address": "near, Kartar Bhawan 1 Lahore - Kasur Road, Punjab Agricultural Univ Rd, Ludhiana, Punjab 141001",
    "note": "the row sits in the Chandigarh city file and its own place page prints an address in ludhiana (near, Kartar Bhawan 1 Lahore - Kasur Road, Punjab Agricultural Univ Rd, Ludhiana, Punjab 141001); out of the city on its own evidence, not by inference"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 5,
+   "name": "Essel World Bird Park",
+   "kind": "activity",
+   "category": "Bird watching area",
+   "address_city": "mumbai",
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Essel world Amusement Park,Global Pagoda Road Gorai Village, Borivali West, Mumbai, Maharashtra 400091, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 16,
+   "name": "Jungle Adventure Park",
+   "kind": "activity",
+   "category": "Children's amusement center",
+   "address_city": "mumbai",
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Lower Ground Floor, Anjali Building, AR Rangnekar Rd, next to French Bridge, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra 400004, India"
+  },
+  {
+   "city": "bhiwandi",
+   "row": 37,
+   "name": "Juice Adventures",
+   "kind": "activity",
+   "category": "Adventure sports center",
+   "address_city": "mumbai",
+   "note": "the row sits in the bhiwandi file and its own place page prints an address in mumbai: Address: Pali Chowk Rd, Bhayandar, Dongri, Uttan, Mumbai, Mira Bhayandar, Maharashtra 401106, India"
   }
  ]
 }
