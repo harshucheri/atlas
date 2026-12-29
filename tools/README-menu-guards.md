@@ -199,7 +199,7 @@ Four causes, four fixes:
 3. a second price column fused with INR  pick the rupee column
 4. an icon run read as the price         mask the icon block before OCR
 
-## The fifth cause: a menu that belongs to another business
+## The fifth cause: a menu that is not this venue's current menu
 
 The four causes above are all ways for a stored price or name to be wrong inside a
 menu that is the venue's own. The fifth is different in kind: the stored menu is
@@ -207,19 +207,30 @@ someone else's, so no repair inside it can be right.
 
 How to tell, and what not to trust:
 
-- **Not a similarity threshold.** A screen was run over 54 of Delhi's 87 candidate
+- **Not a similarity threshold.** A screen was run over all 87 of Delhi's candidate
   venues, OCRing up to four pages of each deck and scoring every stored row against
-  every printed name. 25 venues reached 0.70 or better and are certainly their own
-  menu (lowest 0.711). But Cafe Amudham scored 0.60 on a two-page deck that is
-  entirely its own, and Wafflesome scored 0.50 on a deck whose white-on-black pages
-  yielded 8 printed names for 70 rows. A 0.7 line cannot separate those from a
-  foreign menu; it separates decks that OCR well from decks that do not.
+  every printed name. Under a 0.70 line 25 venues looked like their own menu and 4
+  looked foreign, but the line separates decks that OCR well from decks that do not:
+  Wafflesome is foreign and scored 0.50 because its white-on-black pages gave OCR 8
+  names for 70 rows, and venues that are certainly their own score from 0.93 to 1.00
+  with no case in between. Cafe Amudham is the worked example: 0.60 over its whole
+  two-page deck, and the deck, read, is a South Indian card under the venue's own
+  peacock logo while its 71 stored rows are a European brunch list - sourdough
+  toasts, omelette, penne alfredo - so the header above says "not this venue's
+  current menu" rather than another business's, because the rows cannot tell an
+  old menu of this venue from a stranger's and the fix is the same either way.
 - **The usable signal is binary, not a score.** One stored row matching a printed
   name at 0.90 or better anywhere in the deck means the menu is the venue's. Zero
   matches at 0.70 across the whole deck, with the deck's text read, means it is
   not. Anything between the two is unread, not foreign. A partial deck can never
   produce a foreign verdict: if the deck was not read to its end, zero matches is
   unread, not foreign.
+- **A screen that can only clear, never condemn.** The two-page screen over 44
+  venues cleared none of them, and the reason was the reading, not the menus:
+  thirteen of those decks gave OCR no printed name at all, so "shares nothing
+  with the stored rows" is what the reader sees whether the menu is the venue's
+  or a stranger's. A test whose only possible verdict is a pass has to be read
+  that way, and a deck with no printed name is unread, not foreign.
 - **The verdict comes from the deck's identity, read by eye.** The name, logo,
   address or phone printed on the deck, recorded in the patch before any
   replacement. A foreign stored menu plus an unread deck is two unknowns.
