@@ -277,6 +277,19 @@ Cafe De Flora derives one row of its 145, garlic bread with cheese, and leaves
 the other 62 empty for the same reason. Reading 106 empty rows as a job half done
 is how a reader ends up inventing marks for drinks.
 
+- A page can carry more than one mark system at once, and each has to be read
+  separately. The Big Chill prints dots for egg content, a circled symbol for
+  alcohol, and printed headings for veg, all on one card. Reading a dot as a
+  veg mark where the page's own sentence defines it as egg wrote 26 desserts
+  as non-veg - an error in the direction that tells a vegetarian not to eat
+  something he can.
+- An icon is a veg mark only when the page's legend or its section headings
+  say so. Where a page explains its marks in words, the words win, exactly as
+  a printed price beats a badge.
+- A mark we cannot name is not a mark. If a page prints a symbol and nothing
+  on the page says what it means, the row is unknown, and the unknown is
+  recorded with the symbol described so the next reader knows why it stayed
+  unmarked.
 - One page load per venue is expected. Correct beats fast.
 
 ## Counting
