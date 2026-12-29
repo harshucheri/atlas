@@ -81,3 +81,24 @@ Every venue still has to pass the page gate before it ships: read at least one
 of its pages as an image, match a run of dishes and prices exactly, and leave
 the venue empty if any price in its read is fused. Fewer venues with a page read
 is worth more than more venues with a guess.
+
+## Three causes of a four-digit price, kept apart
+
+A four-digit price in a menu is not one thing. Three causes are known, and only
+the first is a glyph problem:
+
+1. **The rupee sign read as a leading digit.** Page prints 395, row stores 3395.
+   Read as 3, %, 7 or 2 depending on size. No text layer exists to fall back on
+   (District serves page images only), and re-OCR at three times scale does not
+   fix it.
+2. **A genuine price.** Indian Accent's Johnnie Walker Blue at 3150 and Guppy's
+   Villa Sandi Prosecco at 3700 are real, page-verified. Nanking's Steam Boat at
+   3000 is a real hot pot.
+3. **A second price column fused with the rupee column.** K3, Delhi, prints INR
+   and Bonvoy Points side by side: 1199 / 3450, 1499 / 4314, 1599 / 4602. The
+   stored row for XO Scallop and Asparagus reads 3699, which is neither the INR
+   price nor the points value. A loyalty-points, second-currency or per-portion
+   column will do this, and the currency-fused signature will flag it as a glyph
+   problem when it is layout.
+
+The signature finds all three. The page read is the only thing that says which.
