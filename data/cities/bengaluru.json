@@ -278,7 +278,8 @@
   "description": "Haunted house attraction at Vega City Mall, BTM Layout, ₹200.",
   "state": "Karnataka",
   "area_clean": "BTM Layout",
-  "source_detail": "Bengaluru: things to do"
+  "source_detail": "Bengaluru: things to do",
+  "photo_note": "Frameless. The link is a Google search query with no place id. Resolved by hand: the top results are Horror house and House of scary, neither an exact match for this row, so it stays blank rather than taking a stranger's photo."
  },
  {
   "name": "Vision Cricket Academy",
@@ -322,7 +323,9 @@
   "veg_flag": "",
   "veg_level": "",
   "state": "Karnataka",
-  "area_clean": "Chickpet"
+  "area_clean": "Chickpet",
+  "photo_note": "Frameless. Kind mismatch: a district.in event listing for a trek on a date, not a venue with a place page.",
+  "blank_kind": "kind_mismatch"
  },
  {
   "name": "Discovate Studios | Bengaluru",
@@ -545,16 +548,65 @@
   "review_count": 1035,
   "veg": "",
   "price_note": "",
-  "hours": "",
+  "hours": "Mon 05:00-23:00; Tue 05:00-23:00; Wed 05:00-23:00; Thu 05:00-23:00; Fri 05:00-23:00; Sat 05:00-23:00; Sun 05:00-23:00",
   "link": "https://www.google.com/maps/search/?api=1&query=%28ISOB%29+i-SPORTS+School+Of+Badminton+Bengaluru+Hennur+Gardens+Bengaluru",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-29",
   "veg_flag": "",
   "veg_level": "",
   "description": "Badminton courts and coaching at Hennur Gardens.",
   "state": "Karnataka",
   "area_clean": "Hennur Gardens",
-  "source_detail": "Bengaluru: things to do"
+  "source_detail": "Bengaluru: things to do",
+  "photo_file": "photos/bengaluru/isob-i-sports-school-of-badminton.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:",
+  "hours_week": {
+   "mon": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "23:00"
+    ]
+   ]
+  }
  },
  {
   "name": "Ocean World",
@@ -576,7 +628,8 @@
   "description": "Aquarium attraction in Hoodi, ₹200.",
   "state": "Karnataka",
   "area_clean": "Hoodi",
-  "source_detail": "Bengaluru: things to do"
+  "source_detail": "Bengaluru: things to do",
+  "photo_note": "Frameless. The link is a Google search query with no place id. Resolved by hand to Ocean World Aquariums, an aquarium-supply shop on 1st Main Cross Rd: its only two photos are tanks with price tags and a hand holding glasses. No room, no frontage."
  },
  {
   "name": "Tiger 5 Sports - Prestige Shantiniketan",
@@ -1142,7 +1195,8 @@
   "description": "Escape room session where you join a mixed team, Kalyan Nagar, ₹999.",
   "state": "Karnataka",
   "area_clean": "Kalyan Nagar",
-  "source_detail": "Bengaluru: things to do"
+  "source_detail": "Bengaluru: things to do",
+  "photo_note": "Frameless. The link is a Google search query with no place id. Resolved by hand: the top results are Dare 2 Escape, The Amazing Escape, Mystery Rooms and Mystery Owl, none matching this row's name."
  },
  {
   "name": "Bangalore Football Turf",
@@ -1972,7 +2026,9 @@
   "description": "Guided night trek to Skandagiri for sunrise, ₹1,599.",
   "state": "Karnataka",
   "area_clean": "RR Nagar",
-  "source_detail": "Bengaluru: things to do"
+  "source_detail": "Bengaluru: things to do",
+  "photo_note": "Frameless. Kind mismatch: a trek is an activity on a date, not a venue, and the page's pictures are of the trek.",
+  "blank_kind": "kind_mismatch"
  },
  {
   "name": "Racepace Go-Karting",
@@ -7488,7 +7544,9 @@
   "city": "Bengaluru",
   "kind": "activity",
   "area_clean": "Rajarajeshwari Nagar",
-  "source": "district"
+  "source": "district",
+  "photo_note": "Frameless. Kind mismatch: a district.in event listing for a weekend trip, not a venue.",
+  "blank_kind": "kind_mismatch"
  },
  {
   "link": "https://www.district.in/events/naturetrails-kanakapura-psr-enthrals-buy-tickets",
@@ -7509,7 +7567,9 @@
   "veg_flag": "",
   "veg_level": "",
   "city": "Bengaluru",
-  "area_clean": ""
+  "area_clean": "",
+  "photo_note": "Frameless. Kind mismatch: a district.in event listing, not a venue.",
+  "blank_kind": "kind_mismatch"
  },
  {
   "link": "https://www.district.in/events/uttari-betta-trek-by-roamwild-oct23-2026-buy-tickets",
@@ -225900,7 +225960,8 @@
   "menu": [],
   "no_menu_reason": "not read yet",
   "i": 473,
-  "area_clean": "Uttarahalli"
+  "area_clean": "Uttarahalli",
+  "photo_note": "Frameless. A Zomato listing, not a Google place page. Held until the publish lane settles provenance for non-Google galleries."
  },
  {
   "name": "Old Mill Brewing Co",
