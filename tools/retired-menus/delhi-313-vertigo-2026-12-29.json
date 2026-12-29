@@ -1,0 +1,349 @@
+{
+ "city": "delhi",
+ "row": 313,
+ "venue": "Vertigo - Rooftop Restro Bar",
+ "replaced_on": "2026-12-29",
+ "reason": "full menu replacement: the stored 47 rows had almost no usable names, so no per-dish patch could key on them",
+ "menu_source": "https://www.district.in/dining/ncr/vertigo-rooftop-restro-bar-sector-12-dwarka-new-delhi",
+ "new_rows": 242,
+ "retired_rows": 47,
+ "skipped": [
+  {
+   "row": "VERTIGO RICE - NON-VEG / VEG",
+   "printed": "Rs 169 / Rs 389",
+   "why": "the page labels the pair NON-VEG / VEG in that order but prices 169 then 389. Taking the order at face value makes the non-veg rice cheaper than the veg rice by 220, which is the reverse of every other row on the page. The mapping cannot be read off the page, so it goes to the skipped list rather than into a guess.",
+   "page": "food-p6-rice-noodles"
+  }
+ ],
+ "retired_stored_rows": [
+  {
+   "index": 0,
+   "stored_item": "Vv ADD CHICKEN - %",
+   "stored_price": 69,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null
+  },
+  {
+   "index": 1,
+   "stored_item": "f VEG SIZZLER /",
+   "stored_price": 439,
+   "stored_veg": "veg",
+   "matched_handread_name": null
+  },
+  {
+   "index": 2,
+   "stored_item": "GOAN FISH TIKKA F El CHICKEN",
+   "stored_price": 65,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "FISH TIKKA"
+  },
+  {
+   "index": 3,
+   "stored_item": "rl © HARIYALI CHICKEN TIKKA",
+   "stored_price": 539,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null
+  },
+  {
+   "index": 4,
+   "stored_item": "5 © MURGH MALAI TIKKA El TANGRI",
+   "stored_price": 89,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "MURGH MALAI TIKKA"
+  },
+  {
+   "index": 5,
+   "stored_item": "a @ MURGH TANDOORI",
+   "stored_price": 149,
+   "stored_veg": "non-veg",
+   "matched_handread_name": null
+  },
+  {
+   "index": 6,
+   "stored_item": "RED SAUCE PASTA",
+   "stored_price": 379,
+   "stored_veg": "unknown",
+   "matched_handread_name": "RED SAUCE PASTA"
+  },
+  {
+   "index": 7,
+   "stored_item": "ALFREDO PASTA 2379",
+   "stored_price": 3379,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ALFREDO PASTA"
+  },
+  {
+   "index": 8,
+   "stored_item": "f= PESTO PASTA",
+   "stored_price": 8379,
+   "stored_veg": "unknown",
+   "matched_handread_name": "PESTO PASTA"
+  },
+  {
+   "index": 9,
+   "stored_item": "MAC N CHEESE 3379",
+   "stored_price": 2359,
+   "stored_veg": "veg",
+   "matched_handread_name": "MAC N CHEESE"
+  },
+  {
+   "index": 10,
+   "stored_item": "DOUBLE DECKER VEG PATTY",
+   "stored_price": 2309,
+   "stored_veg": "veg",
+   "matched_handread_name": null
+  },
+  {
+   "index": 11,
+   "stored_item": "MARGHERITA SANDWICH",
+   "stored_price": 2249,
+   "stored_veg": "unknown",
+   "matched_handread_name": "MARGHERITA SANDWICH"
+  },
+  {
+   "index": 12,
+   "stored_item": "MUSHROOM PANINI &",
+   "stored_price": 359,
+   "stored_veg": "veg",
+   "matched_handread_name": "MUSHROOM PANINI"
+  },
+  {
+   "index": 13,
+   "stored_item": "Gl FRIED RICE",
+   "stored_price": 333,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 14,
+   "stored_item": "SHAHI PANEER 5; ) PANEER BUTTER",
+   "stored_price": 47,
+   "stored_veg": "veg",
+   "matched_handread_name": "SHAHI PANEER"
+  },
+  {
+   "index": 15,
+   "stored_item": "PANEER LABABDAR El PALAK PANEER",
+   "stored_price": 479,
+   "stored_veg": "veg",
+   "matched_handread_name": "PANEER LABABDAR"
+  },
+  {
+   "index": 16,
+   "stored_item": "SOYA CHAAP El SOYA TAWA CHAAP",
+   "stored_price": 35,
+   "stored_veg": "veg",
+   "matched_handread_name": "SOYA TAWA CHAAP"
+  },
+  {
+   "index": 17,
+   "stored_item": "is El DAL TADKA ) = MIX",
+   "stored_price": 44,
+   "stored_veg": "veg",
+   "matched_handread_name": "DAL TADKA"
+  },
+  {
+   "index": 18,
+   "stored_item": "KEEMA NAAN WITH GRAVY",
+   "stored_price": 2259,
+   "stored_veg": "non-veg",
+   "matched_handread_name": "KEEMA NAAN WITH GRAVY"
+  },
+  {
+   "index": 19,
+   "stored_item": "f& PAPAD (2 PCS) 249",
+   "stored_price": 259,
+   "stored_veg": "veg",
+   "matched_handread_name": "PAPAD (2 PCS)"
+  },
+  {
+   "index": 20,
+   "stored_item": "MASALA PAPAD",
+   "stored_price": 159,
+   "stored_veg": "veg",
+   "matched_handread_name": "MASALA PAPAD"
+  },
+  {
+   "index": 21,
+   "stored_item": "ICE CREAM",
+   "stored_price": 299,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 22,
+   "stored_item": "PEACH ICE TEA",
+   "stored_price": 2230,
+   "stored_veg": "unknown",
+   "matched_handread_name": "PEACH ICE TEA"
+  },
+  {
+   "index": 23,
+   "stored_item": "re STRAWBERRY ICE TEA",
+   "stored_price": 2239,
+   "stored_veg": "unknown",
+   "matched_handread_name": "STRAWBERRY ICE TEA"
+  },
+  {
+   "index": 24,
+   "stored_item": "GREEN APPLE ICE TEA",
+   "stored_price": 2239,
+   "stored_veg": "unknown",
+   "matched_handread_name": "GREEN APPLE ICE TEA"
+  },
+  {
+   "index": 25,
+   "stored_item": "ICED AMERICANO",
+   "stored_price": 2239,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ICED AMERICANO"
+  },
+  {
+   "index": 26,
+   "stored_item": "ICED MOCHA",
+   "stored_price": 2239,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ICED MOCHA"
+  },
+  {
+   "index": 27,
+   "stored_item": "FRESH LIME SODA",
+   "stored_price": 2169,
+   "stored_veg": "unknown",
+   "matched_handread_name": "FRESH LIME SODA"
+  },
+  {
+   "index": 28,
+   "stored_item": "TEA / COFFEE Z119 LASSI",
+   "stored_price": 2189,
+   "stored_veg": "veg",
+   "matched_handread_name": "TEA / COFFEE"
+  },
+  {
+   "index": 29,
+   "stored_item": "TONIC WATER",
+   "stored_price": 2139,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TONIC WATER"
+  },
+  {
+   "index": 30,
+   "stored_item": "SODA / FLAVOUR SODA",
+   "stored_price": 2149,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SODA"
+  },
+  {
+   "index": 31,
+   "stored_item": "ICE BUCKET",
+   "stored_price": 249,
+   "stored_veg": "unknown",
+   "matched_handread_name": "ICE BUCKET"
+  },
+  {
+   "index": 32,
+   "stored_item": "Jack Daniel's Bele) Johnnie Walker Black",
+   "stored_price": 599,
+   "stored_veg": "unknown",
+   "matched_handread_name": "JACK DANIEL'S"
+  },
+  {
+   "index": 33,
+   "stored_item": "ela e1UCclmcx|",
+   "stored_price": 119,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 34,
+   "stored_item": "Teacher's Highland",
+   "stored_price": 399,
+   "stored_veg": "unknown",
+   "matched_handread_name": "TEACHER'S HIGHLAND"
+  },
+  {
+   "index": 35,
+   "stored_item": "ela eca aT iRcy Biel) Black Dog",
+   "stored_price": 399,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 36,
+   "stored_item": "fo)eRSTaiatag",
+   "stored_price": 379,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 37,
+   "stored_item": "Ponrntisg",
+   "stored_price": 379,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 38,
+   "stored_item": "Highburry",
+   "stored_price": 279,
+   "stored_veg": "unknown",
+   "matched_handread_name": "HIGHBURRY"
+  },
+  {
+   "index": 39,
+   "stored_item": "Nicer",
+   "stored_price": 279,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 40,
+   "stored_item": "Red Wine Sangria",
+   "stored_price": 79,
+   "stored_veg": "unknown",
+   "matched_handread_name": "RED WINE SANGRIA"
+  },
+  {
+   "index": 41,
+   "stored_item": "cern (aia i) Screwdriver",
+   "stored_price": 429,
+   "stored_veg": "unknown",
+   "matched_handread_name": "SCREWDRIVER"
+  },
+  {
+   "index": 42,
+   "stored_item": "rae mata sila)",
+   "stored_price": 399,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  },
+  {
+   "index": 43,
+   "stored_item": "Bloody Mary",
+   "stored_price": 399,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BLOODY MARY"
+  },
+  {
+   "index": 44,
+   "stored_item": "Budweiser Magnum",
+   "stored_price": 549,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BUDWEISER MAGNUM"
+  },
+  {
+   "index": 45,
+   "stored_item": "Budweiser Premium",
+   "stored_price": 549,
+   "stored_veg": "unknown",
+   "matched_handread_name": "BUDWEISER PREMIUM"
+  },
+  {
+   "index": 46,
+   "stored_item": "CTU Rais",
+   "stored_price": 699,
+   "stored_veg": "unknown",
+   "matched_handread_name": null
+  }
+ ]
+}
