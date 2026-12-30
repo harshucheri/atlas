@@ -49,7 +49,8 @@ PHOTOS = '/tmp/atlas-photos'
 PLACE_ID = re.compile(r'place_id[=:]([A-Za-z0-9_-]{10,})')
 MIN_W, MIN_H = 800, 500
 MIN_ROWS, MAX_ROWS = 200, 2000
-FIELDS = ('photo_file', 'photo_source', 'photo_bulk')
+FIELDS = ('photo_file', 'photo_source', 'photo_bulk',
+          'credit', 'image_source', 'frame_note', 'image_license')
 LOG = os.path.join(REPO, 'tools', 'photo-bulk-log.jsonl')
 UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/126.0 Safari/537.36')
@@ -122,18 +123,25 @@ def main(argv):
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--photos', default=PHOTOS)
     ap.add_argument('--allow-small', action='store_true')
+    ap.add_argument('--curated', action='store_true')
     a = ap.parse_args(argv[1:])
 
     per_city, total = {}, 0
     for f in a.patch:
         d = json.load(open(f, encoding='utf-8'))
-        rows = d.get('rows') or []
+        if isinstance(d, list):
+            # a curated-lane patch is a bare list of rows; the bulk shape is an object
+            d, rows = {}, d
+        else:
+            rows = d.get('rows') or []
         default_city = (d.get('city') or '').strip()
         if not rows:
             print('REFUSING: %s carries no rows' % f, file=sys.stderr)
             return 3
         for r in rows:
             city = (r.get('city') or default_city or '').strip()
+            if not city and (r.get('photo_file') or '').startswith('photos/'):
+                city = r['photo_file'].split('/')[1]      # old-shape row: the path names the city
             if not city:
                 print('REFUSING: %s has a row with no city, and the slice names none' % f,
                       file=sys.stderr)
@@ -158,7 +166,7 @@ def main(argv):
         doc, rows, dump, shape = cityfile.load(p)
         plans[city] = (p, doc, rows, dump, shape, items)
         for want, f in items:
-            pid = (want.get('place_id') or '').strip()
+            pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             pf = (want.get('photo_file') or '').strip()
             if not pid or not pf:
                 problems.append('%s: a patch row names no place_id or no photo_file' % city)
@@ -176,7 +184,7 @@ def main(argv):
                 continue
             base = os.path.basename(pf)
             want_slug = slug(row.get('name'))
-            if not re.fullmatch(re.escape(want_slug) + r'(-\d+)?\.webp', base):
+            if not a.curated and not re.fullmatch(re.escape(want_slug) + r'(-\d+)?\.webp', base):
                 problems.append('%s: photo_file %r is not the slug of %r'
                                 % (city, base, row.get('name', '')[:40]))
                 continue
@@ -194,7 +202,7 @@ def main(argv):
                 problems.append('%s: %s is not a readable webp after download' % (city, base))
                 continue
             w, h = size
-            if w < MIN_W or h < MIN_H:
+            if not a.curated and (w < MIN_W or h < MIN_H):
                 problems.append('%s: %s is %dx%d, under %dx%d' % (city, base, w, h, MIN_W, MIN_H))
                 continue
     if problems:
@@ -207,7 +215,7 @@ def main(argv):
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         filled = framed = 0
         for want, f in items:
-            pid = want['place_id'].strip()
+            pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             row = [r for r in rows if place_id(r.get('link')) == pid][0]
             if (row.get('photo_file') or '').strip():
                 framed += 1
@@ -215,7 +223,12 @@ def main(argv):
             before = {k: v for k, v in row.items() if k not in FIELDS}
             row['photo_file'] = want['photo_file'].strip()
             row['photo_source'] = (want.get('photo_source') or 'google-maps-place-bulk').strip()
-            row['photo_bulk'] = True
+            if not a.curated:
+                row['photo_bulk'] = True
+            for k in ('credit', 'image_source', 'frame_note', 'image_license'):
+                v = (want.get(k) or '').strip() if isinstance(want.get(k), str) else want.get(k)
+                if v:
+                    row[k] = v
             after = {k: v for k, v in row.items() if k not in FIELDS}
             if before != after:
                 print('REFUSING: a row outside %s changed; nothing written' % (FIELDS,), file=sys.stderr)
