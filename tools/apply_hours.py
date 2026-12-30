@@ -104,7 +104,7 @@ for r in rows:
     _p = _pid(r.get('link'))
     if _p:
         by_pid.setdefault(_p, r)
-applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]
+applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
@@ -160,6 +160,7 @@ for pr in d['rows']:
         applied+=1
     elif _existing and not _overwrite:
         kept.append(r.get('name') or pr.get('link'))
+        kept_detail.append((r.get('name') or pr.get('link'), norm(r.get('hours_week')), new))
     else:
         old=norm(r.get('hours_week'))
         changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
@@ -243,6 +244,14 @@ _mode = str(d.get('mode') or '').strip().lower()
 if kept:
     print('%s: %d row(s) already carried a week and this patch does not declare overwrite - week left alone: %s'
           % (city, len(kept), ', '.join(str(x)[:40] for x in kept[:4])))
+    # A fill patch carries no replaces block, so there is nothing in it to check the row
+    # against. For those, the row's own week is the only evidence, and a refusal is worth
+    # nothing unless it says both weeks: what the row holds and what the patch would have
+    # written over it.
+    if _mode == 'fill':
+        for _k in kept_detail:
+            print('  REFUSED (fill onto a filled row): %s\n    row holds:   %s\n    patch would: %s'
+                  % (_k[0], json.dumps(_k[1], sort_keys=True), json.dumps(_k[2], sort_keys=True)))
 if applied == 0 and kept and _mode != 'note':
     raise SystemExit('%s: every row in this patch already carries a week and the patch does not declare '
                      'overwrite - refusing the batch. A correction says overwrite: true (or mode correct).' % city)
