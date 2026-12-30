@@ -15,6 +15,7 @@ Usage:
 """
 import argparse
 import json
+import unicodedata
 import os
 import sys
 
@@ -25,8 +26,14 @@ import patch_counts
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def fold(s):
-    return ''.join(ch for ch in str(s or '').lower() if ch.isalnum())
+# A city name folds to the ASCII stem its file is named for. The folding itself lives in
+# cityfile so every applier resolves a name the same way: accents and the letters with no
+# decomposition fold first, and the index's own city names are consulted before the stems,
+# because wroc-aw.json and odz.json were created with the L-stroke lost while their index
+# entries still read Wrocław and Łódź. The stored value is never rewritten - a row keeps the
+# name its source printed and only the comparison folds. Seven cities and 90 rows were
+# refused on 30 December because the fold kept the accents.
+fold = cityfile.fold_name
 
 
 def main(argv):
@@ -36,10 +43,11 @@ def main(argv):
     ap.add_argument('--apply', action='store_true')
     a = ap.parse_args(argv[1:])
 
-    p = os.path.join(REPO, 'data', 'cities', a.city + '.json')
-    if not os.path.exists(p):
+    stem = cityfile.resolve_city(a.city)
+    if not stem:
         print('REFUSING: no city file for %r' % a.city, file=sys.stderr)
         return 3
+    p = os.path.join(REPO, 'data', 'cities', stem + '.json')
     doc, rows, dump, shape = cityfile.load(p)
     have = {}
     for r in rows:
@@ -68,7 +76,7 @@ def main(argv):
             if link in seen:
                 problems.append('%s: %r appears twice in the batch' % (os.path.basename(f), name[:40]))
                 continue
-            if fold(r.get('city')) and fold(r.get('city')) != fold(a.city):
+            if fold(r.get('city')) and cityfile.resolve_city(r.get('city')) != stem:
                 problems.append('%s: %r names the city %r' % (os.path.basename(f), name[:40], r.get('city')))
                 continue
             seen[link] = name

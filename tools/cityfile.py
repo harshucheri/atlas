@@ -138,3 +138,58 @@ if __name__ == '__main__':
             print('  ' + b)
         raise SystemExit(1)
     print('every file reproduced')
+
+
+# --- city name resolution -------------------------------------------------
+# A lane names a city the way its source prints it - "Kraków", "Łódź", "Düsseldorf" - and
+# the file stem is ASCII, or in two cases not: wroc-aw.json and odz.json were created with
+# the L-stroke lost, and their index entries still carry the real names. So the name a lane
+# sends is resolved against the index's own city names first, then against the stems, with
+# accents folded on both sides. The stored city value on a row is never rewritten: only the
+# comparison folds, because a row keeps the name its source printed.
+_FOLD_MAP = str.maketrans({'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', 'þ': 'th',
+                           'æ': 'ae', 'œ': 'oe', 'ß': 'ss', 'ı': 'i'})
+
+CITY_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        'data', 'cities')
+
+
+def fold_name(s):
+    import unicodedata
+    text = unicodedata.normalize('NFKD', str(s or '').lower().translate(_FOLD_MAP))
+    text = ''.join(ch for ch in text if not unicodedata.combining(ch))
+    return ''.join(ch for ch in text.lower() if ch.isalnum())
+
+
+def city_names():
+    """folded city name -> file stem, from data/cities/index.json."""
+    out = {}
+    try:
+        doc = json.load(open(os.path.join(CITY_DIR, 'index.json'), encoding='utf-8'))
+    except Exception:
+        return out
+    for it in doc.get('index') or []:
+        if not isinstance(it, dict):
+            continue
+        stem = (it.get('file') or '').replace('.json', '')
+        if stem:
+            out.setdefault(fold_name(it.get('city')), stem)
+    return out
+
+
+def resolve_city(name):
+    """Return the file stem for a city name or stem, or None when neither matches."""
+    want = fold_name(name)
+    if not want:
+        return None
+    names = city_names()
+    if want in names:
+        return names[want]
+    try:
+        stems = [f[:-5] for f in os.listdir(CITY_DIR) if f.endswith('.json')]
+    except OSError:
+        return None
+    for s in stems:
+        if fold_name(s) == want:
+            return s
+    return None

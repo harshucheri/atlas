@@ -80,8 +80,9 @@ def main(argv):
     if not city or not isinstance(patch, list) or not patch:
         print('REFUSING: patch carries no city or no rows', file=sys.stderr)
         return 2
-    path = os.path.join(CITIES, city + '.json')
-    if not os.path.exists(path):
+    stem = cityfile.resolve_city(city)
+    path = os.path.join(CITIES, (stem or city) + '.json')
+    if not stem or not os.path.exists(path):
         print('REFUSING: no city file for %s' % city, file=sys.stderr)
         return 2
     doc, rows, dump, shape = cityfile.load(path)

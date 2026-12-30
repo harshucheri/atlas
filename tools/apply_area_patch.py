@@ -63,8 +63,9 @@ def main(argv):
     problems, plans, skipped = [], {}, 0
     filled_total = same_total = 0
     for city, items in sorted(per_city.items()):
-        p = os.path.join(REPO, 'data', 'cities', city + '.json')
-        if not os.path.exists(p):
+        stem = cityfile.resolve_city(city)
+        p = os.path.join(REPO, 'data', 'cities', (stem or city) + '.json')
+        if not stem or not os.path.exists(p):
             problems.append('%s: no such city file' % city)
             continue
         doc, rows, dump, shape = cityfile.load(p)
