@@ -10,7 +10,10 @@ The area is a chip on the city page, so the applier refuses more than it accepts
 
 A patch row may carry a note: it lands as area_note on the row, so a chip whose
 derivation is not obvious keeps its evidence, and it never overwrites a note the
-row already carries.
+row already carries. A row with a note and no area is a note-only row: it
+annotates an area that is already there and never touches the area value, which is
+how a many-to-one resolution (a PLZ that straddles two Ortsteile, a postcode that
+resolves to a merged freguesia) gets its inference onto the row after the fact.
 
 A row that already carries the same area is counted and left alone.
 
@@ -66,8 +69,9 @@ def main(argv):
         for want, f in items:
             link = (want.get('link') or '').strip()
             area = (want.get('area') or '').strip()
-            if not link or not area:
-                problems.append('%s: a patch row names no link or no area' % city)
+            note = (want.get('note') or '').strip()
+            if not link or (not area and not note):
+                problems.append('%s: a patch row names no link and no area or note' % city)
                 continue
             pid = place_id(link)
             if pid:
@@ -79,6 +83,14 @@ def main(argv):
                                 % (city, (pid or link)[:44], len(hits)))
                 continue
             cur = (hits[0].get('area') or '').strip()
+            if not area and note:
+                # A note-only row annotates an area that is already there. Where a value is
+                # inferred rather than exact, the inference travels with it, and a note that
+                # lives only in a lane's message is lost the moment anyone reads the file.
+                if not cur:
+                    problems.append('%s: %r carries no area to annotate'
+                                    % (city, hits[0].get('name', '')[:40]))
+                continue
             if cur and cur != area:
                 problems.append('%s: %r already carries the area %r and the patch says %r'
                                 % (city, hits[0].get('name', '')[:40], cur, area))
@@ -89,13 +101,19 @@ def main(argv):
         return 3
 
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
-        filled = same = 0
+        filled = same = noted = 0
         for want, f in items:
             link = want['link'].strip()
-            area = want['area'].strip()
+            area = (want.get('area') or '').strip()
             pid = place_id(link)
             row = ([r for r in rows if place_id(r.get('link')) == pid] if pid
                    else [r for r in rows if (r.get('link') or '').strip() == link])[0]
+            if not area:
+                note = (want.get('note') or '').strip()
+                if note and not (row.get('area_note') or '').strip():
+                    row['area_note'] = note
+                    noted += 1
+                continue
             if (row.get('area') or '').strip() == area:
                 same += 1
                 continue
@@ -110,9 +128,9 @@ def main(argv):
                 elif not row.get('area_note'):
                     row['area_note'] = note
             filled += 1
-        print('%-14s patch %2d  filled %2d  already set %2d  rows %d'
-              % (city, len(items), filled, same, len(rows)))
-        if a.apply and filled:
+        print('%-14s patch %2d  filled %2d  already set %2d  noted %2d  rows %d'
+              % (city, len(items), filled, same, noted, len(rows)))
+        if a.apply and (filled or noted):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
     if not a.apply:
         print('dry run; nothing written')
