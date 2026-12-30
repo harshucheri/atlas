@@ -1991,13 +1991,23 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
      no photograph. A later rule hides them for the covered case, where the picture
      already says what the place is; here the tile is the whole card face, so they
      are put back and the tile reads as a deliberate thing rather than a caption
-     waiting for a picture. */
+     waiting for a picture.
+     The strip is the tile's own surface, not a dark band: the covered case paints it
+     as an overlay over a photograph, and on a bare tile that reads as a cropped image
+     with the label clipped inside it. The heart sits at the tile's top right, so the
+     strip reserves that corner rather than running underneath it. */
   display: flex;
-  padding-right: 26px;
+  align-items: center;
+  gap: 6px;
+  min-height: 16px;
+  padding: 0 34px 0 0;
+  background: transparent;
+  position: static;
 }
 .place-art > .tn .tn-mark { display: flex; }
 .place-art > .tn .tn-cat {
   display: block;
+  background: transparent;
   color: color-mix(in srgb, var(--tint, var(--ink3)) 62%, var(--ink));
   opacity: 1;
   font-size: 8.5px;
