@@ -189,6 +189,33 @@ def framed_row(r):
     return False
 
 
+def _inputs_digest(root):
+    """A digest of everything this build reads, so a second run with no changes
+    rewrites nothing.
+
+    30 Dec: the stamp moved on every run, so a build that ran twice - once before
+    a refused apply, once before the commit - shipped v456 while the commit
+    message said v455. The rule "one build, immediately before the commit" was
+    already written down and was forgotten on a tired night, which is what rules
+    do. A version that only moves when an input moved cannot double-count."""
+    import hashlib
+    h = hashlib.sha256()
+    paths = []
+    for f in sorted(glob.glob(os.path.join(CITY_DIR, '*.json'))):
+        if os.path.basename(f) in ('index.json', 'search.json'):
+            continue
+        paths.append(f)
+    for name in ('app.js', 'styles.css'):
+        f = os.path.join(root, name)
+        if os.path.exists(f):
+            paths.append(f)
+    for f in paths:
+        h.update(os.path.relpath(f, root).encode())
+        with open(f, 'rb') as fh:
+            for chunk in iter(lambda: fh.read(1 << 20), b''):
+                h.update(chunk)
+    return h.hexdigest()
+
 def bump_page_stamp():
     """The build stamp in the page names the state of the site. A data-only
     change used to leave it where it was, so nobody reading the page could tell
@@ -255,6 +282,15 @@ def bump_page_stamp():
 
 
 def main():
+    root_dir = os.path.dirname(os.path.abspath(__file__))
+    try:
+        _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
+    except (OSError, ValueError):
+        _prev = {}
+    _digest = _inputs_digest(root_dir)
+    if _prev.get('inputs') == _digest:
+        print('inputs unchanged since %s; nothing rewritten' % (_prev.get('cut') or 'the last build'))
+        return
     index_path = os.path.join(CITY_DIR, 'index.json')
     index = json.load(open(index_path))
     entries = {e['file']: e for e in index['index']}
@@ -436,7 +472,8 @@ def main():
     # The city count is the list the app draws, not the number of files on disk:
     # an empty file is not a city on the front page.
     manifest = {'cut': stamp + ' / %d rows live' % rows_total, 'cities': len(index['index']),
-                'rows': rows_total, 'areas': area_total, 'attrs': attrs, 'cats': len(cats)}
+                'rows': rows_total, 'areas': area_total, 'attrs': attrs, 'cats': len(cats),
+                'inputs': _digest}
     with open(os.path.join(IDX, 'manifest.json'), 'w') as fh:
         json.dump(manifest, fh, ensure_ascii=False, separators=(',', ':'))
 
