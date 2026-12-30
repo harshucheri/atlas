@@ -246,6 +246,17 @@ week, and a patch that says both cannot be read. When a later patch fills a held
 applier clears `hours_hold` and the `held (...)` note, so a filled row never carries a stale
 hold.
 
+A hold and a named-empty are different answers and the difference is not stylistic. A hold means we
+could not find out; a named-empty means we found out there is nothing. A beach publishes no hours
+because it has none to publish - nothing to open, nothing to close - so once the page has actually
+been read and shows no hours table, the honest state is a named-empty saying so, not a hold. A hold
+on such a row is outstanding work that will never resolve, and a city that reports twenty holds when
+it has twenty finished rows reads worse than it is.
+
+So the rule is: read the page, and if the page is read and has no hours, that is named-empty; hold
+only what the read could not settle - a control not clicked, a label set that does not cover the
+week, two panels that disagree.
+
 The count to report is therefore three numbers, not a rate: filled, named-empty (read, page has
 no hours table) and held (read, deliberately not shipped). A row with neither a week nor a note
 is unambiguously never read.
