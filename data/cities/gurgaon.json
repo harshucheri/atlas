@@ -12,7 +12,7 @@
   "price_note": "₹1,100",
   "link": "https://www.google.com/maps/place/Kartomania+International+Circuit/@28.4078558,77.0562018,13z/data=!4m10!1m2!2m1!1sKartomania+International+Circuit+Gurgaon!3m6!1s0x390d2100068932d3:0xd90d9bf553848314!8m2!3d28.4225244!4d77.1343922!15sCihLYXJ0b21hbmlhIEludGVybmF0aW9uYWwgQ2lyY3VpdCBHdXJnYW9uWioiKGthcnRvbWFuaWEgaW50ZXJuYXRpb25hbCBjaXJjdWl0IGd1cmdhb26SAQ5jYXJfcmFjZV90cmFja5oBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQya3hObHBWY0VsUmFsSlRWRzFTWmxGNlkzcGxiRTQxVTFSQ2MwNVZSUkFC4AEA-gEECAAQRg!16s%2Fg%2F11yqw6dkvs",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Go-karting circuit in Baliawas, ₹1,100.",
@@ -20,24 +20,6 @@
   "area_clean": "Baliawas",
   "note": "Hours read from the place page on 2026-12-29.",
   "hours_week": {
-   "mon": [
-    [
-     "13:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "13:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "13:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "13:00",
@@ -61,6 +43,24 @@
      "12:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "13:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "13:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "13:00",
+     "22:00"
+    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -69,7 +69,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 13:00-22:00; Tue 13:00-22:00; Wed 13:00-22:00; Thu 13:00-22:00; Fri 13:00-22:00; Sat 12:00-22:00; Sun 12:00-22:00"
+  "hours": "Mon 13:00-22:00; Tue 13:00-22:00; Wed 13:00-22:00; Thu 13:00-22:00; Fri 13:00-22:00; Sat 12:00-22:00; Sun 12:00-22:00",
+  "resolved_place_id": "0x390d2100068932d3:0xd90d9bf553848314",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Yansh Adventure Motorsports | Gurugram",
@@ -85,25 +88,12 @@
   "hours": "Mon 10:00-17:00; Tue closed; Wed 10:00-17:00; Thu 10:00-17:00; Fri 10:00-17:00; Sat 09:00-17:00; Sun 07:00-17:00",
   "link": "https://www.google.com/maps/place/Yansh+Adventure+Motorsports+Gurugram/@28.4220646,77.1482144,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1ff427044901:0x7469488a9b6427e8!8m2!3d28.4220646!4d77.1482144!16s%2Fg%2F11h40yt3wc",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "ATV and dirt-bike motorsport rides in Baliawas, ₹590.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "17:00"
-    ]
-   ],
-   "tue": [],
-   "wed": [
-    [
-     "10:00",
-     "17:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -127,6 +117,19 @@
      "07:00",
      "17:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "10:00",
+     "17:00"
+    ]
    ]
   },
   "area_clean": "Baliawas",
@@ -135,7 +138,10 @@
   "photo_file": "photos/gurgaon/yansh-adventure-motorsports-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d1ff427044901:0x7469488a9b6427e8",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "The Hidden Hour Gurugram (M3M 65th Avenue)",
@@ -367,30 +373,12 @@
   "hours": "Mon 14:00-23:00; Tue 14:00-23:00; Wed 14:00-23:00; Thu 14:00-23:00; Fri 14:00-23:45; Sat 14:00-23:00; Sun 14:00-23:00",
   "link": "https://www.google.com/maps/place/Turbo+Track+%7C+Go-Karting+Venue/@28.4173031,77.1227376,17z/data=!3m1!4b1!4m6!3m5!1s0x390d215cc2cbf365:0xde578d99f406f5c8!8m2!3d28.4173031!4d77.1227376!16s%2Fg%2F11x78glc2q",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Go-karting track in Balola, ₹699.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "14:00",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "14:00",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "14:00",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "14:00",
@@ -414,6 +402,24 @@
      "14:00",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "14:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "14:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "14:00",
+     "23:00"
+    ]
    ]
   },
   "area_clean": "Balola",
@@ -422,7 +428,10 @@
   "photo_file": "photos/gurgaon/turbo-track-go-karting.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d215cc2cbf365:0xde578d99f406f5c8",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "De Adventure Park - farms",
@@ -506,30 +515,12 @@
   "hours": "Mon 11:00-23:00; Tue 11:00-23:00; Wed 11:00-23:00; Thu 11:00-23:00; Fri 11:00-23:00; Sat 11:00-23:00; Sun 11:00-23:00",
   "link": "https://www.google.com/maps/place/Urban+Racer/@28.417036,77.121799,17z/data=!3m1!4b1!4m6!3m5!1s0x390d21003382befb:0x6be5167d287773b8!8m2!3d28.417036!4d77.121799!16s%2Fg%2F11yxhnxhdf",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Go-karting track in Balola, ₹600.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -553,6 +544,24 @@
      "11:00",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
    ]
   },
   "area_clean": "Balola",
@@ -561,7 +570,10 @@
   "photo_file": "photos/gurgaon/urban-racer-ultimate-go-karting-experience.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d21003382befb:0x6be5167d287773b8",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Oh My Game Ardee Mall - Family Entertainment Centre",
@@ -650,42 +662,12 @@
   "hours": "Mon 06:00-11:00, 15:00-19:00; Tue 06:00-11:00, 15:00-19:00; Wed 06:00-11:00, 15:00-19:00; Thu 06:00-11:00, 15:00-19:00; Fri 06:00-11:00, 15:00-19:00; Sat 06:00-11:00, 15:00-19:00; Sun 06:00-11:00, 15:00-19:00",
   "link": "https://www.google.com/maps/place/Gurgaon+Horse+Club/@28.4041603,77.1356062,17z/data=!3m1!4b1!4m6!3m5!1s0x390d21f47bc010ff:0x3ae841e93bce9d8c!8m2!3d28.4041603!4d77.1356062!16s%2Fg%2F11k7lyfwv_",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Horse riding lessons and club rides in Bandhwari, ₹500.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "11:00"
-    ],
-    [
-     "15:00",
-     "19:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "11:00"
-    ],
-    [
-     "15:00",
-     "19:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "11:00"
-    ],
-    [
-     "15:00",
-     "19:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -725,6 +707,36 @@
      "15:00",
      "19:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "19:00"
+    ]
    ]
   },
   "area_clean": "Bandhwari",
@@ -733,7 +745,10 @@
   "photo_file": "photos/gurgaon/gurgaon-horse-club.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d21f47bc010ff:0x3ae841e93bce9d8c",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "FUZOLO",
@@ -885,30 +900,12 @@
   "hours": "Mon 12:00-22:00; Tue 12:00-22:00; Wed 12:00-22:00; Thu 12:00-22:00; Fri 12:00-22:00; Sat 12:00-22:00; Sun 12:00-22:00",
   "link": "https://www.google.com/maps/place/The+Pink+Falcon/@28.4798492,77.0907212,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1900319f4133:0xd253c1922f5d1ae6!8m2!3d28.4798492!4d77.0907212!16s%2Fg%2F11x_7hr99j",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Adventure games venue in Gurugram, ₹349.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "12:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "12:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "12:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "12:00",
@@ -932,6 +929,24 @@
      "12:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
    ]
   },
   "area_clean": "Gurugram",
@@ -941,7 +956,10 @@
   "photo_file": "photos/gurgaon/pink-falcon-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d1900319f4133:0xd253c1922f5d1ae6",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Turbo Drift | Gurugram - Next-Level Gaming & Adrenaline",
@@ -956,31 +974,13 @@
   "price_note": "₹3,196",
   "link": "https://www.google.com/maps/place/Turbo+Drift/@28.3227352,76.9007668,17z/data=!3m1!4b1!4m6!3m5!1s0x390d3faa5da333cf:0x8840e16c14a7d781!8m2!3d28.3227352!4d76.9007668!16s%2Fg%2F11sv_ksbkj",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor drift racing and gaming experience, ₹3,196.",
   "state": "Haryana",
   "area_clean": "Manasar",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "01:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "01:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "01:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1004,6 +1004,24 @@
      "08:00",
      "01:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -1013,7 +1031,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 11:00-01:00; Tue 11:00-01:00; Wed 11:00-01:00; Thu 11:00-01:00; Fri 11:00-01:00; Sat 11:00-01:00; Sun 08:00-01:00"
+  "hours": "Mon 11:00-01:00; Tue 11:00-01:00; Wed 11:00-01:00; Thu 11:00-01:00; Fri 11:00-01:00; Sat 11:00-01:00; Sun 08:00-01:00",
+  "resolved_place_id": "0x390d3faa5da333cf:0x8840e16c14a7d781",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Inner Game Tennis Academy",
@@ -1119,30 +1140,12 @@
   "hours": "Mon 13:00-23:30; Tue 13:00-23:30; Wed 13:00-23:30; Thu 13:00-23:30; Fri 13:00-23:30; Sat 13:00-23:30; Sun 13:00-23:30",
   "link": "https://www.google.com/maps/place/Speedomania+-+Go+karting/@28.4877433,76.9925826,17z/data=!3m1!4b1!4m6!3m5!1s0x390d17f2dbcda63d:0x5291fdbe849a0418!8m2!3d28.4877433!4d76.9925826!16s%2Fg%2F11ywk1b39g",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Go-karting track in Sector 103, ₹799.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "13:00",
-     "23:30"
-    ]
-   ],
-   "tue": [
-    [
-     "13:00",
-     "23:30"
-    ]
-   ],
-   "wed": [
-    [
-     "13:00",
-     "23:30"
-    ]
-   ],
    "thu": [
     [
      "13:00",
@@ -1166,6 +1169,24 @@
      "13:00",
      "23:30"
     ]
+   ],
+   "mon": [
+    [
+     "13:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "13:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "13:00",
+     "23:30"
+    ]
    ]
   },
   "area_clean": "",
@@ -1174,7 +1195,10 @@
   "photo_file": "photos/gurgaon/speedomania-go-karting-gurgaon-delhi-ncr.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d17f2dbcda63d:0x5291fdbe849a0418",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Strike The Ball | Sector 10A",
@@ -1255,31 +1279,13 @@
   "price_note": "",
   "link": "https://www.google.com/maps/place/Pickle+Roar/@28.4787887,77.0433905,17z/data=!3m1!4b1!4m6!3m5!1s0x390d194110a95d45:0xe5df5787da316c69!8m2!3d28.4787887!4d77.0433905!16s%2Fg%2F11xn92h69y",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Pickleball courts in Sector 13, booked by the hour.",
   "state": "Haryana",
   "area_clean": "",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -1303,6 +1309,24 @@
      "06:00",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "23:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -1312,7 +1336,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": ""
+  "hours": "",
+  "resolved_place_id": "0x390d194110a95d45:0xe5df5787da316c69",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "The Hidden Hour Gurugram (MGF Metropolis Mall)",
@@ -1598,30 +1625,12 @@
   "hours": "Mon 12:00-22:00; Tue 12:00-22:00; Wed 12:00-22:00; Thu 12:00-22:00; Fri 12:00-22:00; Sat 12:00-22:00; Sun 12:00-22:00",
   "link": "https://www.google.com/maps/place/ISKATE+by+Roseate/@28.5033266,77.0974575,17z/data=!3m1!4b1!4m6!3m5!1s0x390d194c1b04576d:0x3b227e670b4382d5!8m2!3d28.5033266!4d77.0974575!16s%2Fg%2F119vcn_0k",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "description": "Ice skating rink at the Roseate, Sector 24.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "12:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "12:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "12:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "12:00",
@@ -1645,6 +1654,24 @@
      "12:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:00"
+    ]
    ]
   },
   "note": "The source printed no opening time for Mon, Tue, Wed, Thu, Fri, Sat, Sun; left blank rather than shown as open from midnight.",
@@ -1652,7 +1679,10 @@
   "photo_file": "photos/gurgaon/iskate-by-roseate.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d194c1b04576d:0x3b227e670b4382d5",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Fun N Food WaterPark",
@@ -1758,30 +1788,12 @@
   "hours": "Mon 11:00-21:00; Tue 11:00-21:00; Wed 11:00-21:00; Thu 11:00-21:00; Fri 11:00-21:00; Sat 11:00-21:00; Sun 11:00-21:00",
   "link": "https://www.google.com/maps/place/I+Dig+History/@28.503869,77.0974325,17z/data=!3m1!4b1!4m6!3m5!1s0x390d194bf9100001:0x9158c8823a07cd01!8m2!3d28.503869!4d77.0974325!16s%2Fg%2F11dxd46df1",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "description": "Dinosaur fossil dig and archaeology play session in Sector 24.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1805,6 +1817,24 @@
      "11:00",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:00"
+    ]
    ]
   },
   "area_clean": "",
@@ -1812,7 +1842,10 @@
   "photo_file": "photos/gurgaon/exploration-at-i-dig-history.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d194bf9100001:0x9158c8823a07cd01",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Timezone | MGF Mall - Gurugram",
@@ -1828,30 +1861,12 @@
   "hours": "Mon 11:00-22:00; Tue 11:00-22:00; Wed 11:00-22:00; Thu 11:00-22:00; Fri 11:00-22:00; Sat 11:00-22:00; Sun 11:00-22:00",
   "link": "https://www.google.com/maps/place/Timezone+MGF+Metropolitan+Mall/@28.4786254,77.063766,15z/data=!3m1!5s0x390d19268754ce6b:0xd1da45d143330d71!4m10!1m2!2m1!1sTimezone+Gurgaon!3m6!1s0x390d19a10787c4ff:0x5ea6dd3cd5d038f9!8m2!3d28.4786254!4d77.0817904!15sChBUaW1lem9uZSBHdXJnYW9uWhIiEHRpbWV6b25lIGd1cmdhb26SARBhbXVzZW1lbnRfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5mZVUxSGRXbDNSUkFC4AEA-gEECAAQRA!16s%2Fg%2F11rd2hthh7",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Arcade with video games and bowling at MGF Mall, ₹500.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1875,6 +1890,24 @@
      "11:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -1882,7 +1915,10 @@
   "photo_file": "photos/gurgaon/timezone-mgf-mall-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d19a10787c4ff:0x5ea6dd3cd5d038f9",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Kids Play Zone: Zig Zag Zoh | Gurugram",
@@ -1897,31 +1933,13 @@
   "price_note": "₹800",
   "link": "https://www.google.com/maps/place/Zig+Zag+Zoh/@28.4769462,77.0942667,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1941e6a21ef5:0x11a7297677c441ee!8m2!3d28.4769462!4d77.0942667!16s%2Fg%2F11jspcfcqt",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Kids play zone with slides and soft play in Sector 26A, ₹800.",
   "state": "Haryana",
   "area_clean": "",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "20:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "20:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "20:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1945,6 +1963,24 @@
      "11:00",
      "20:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "20:30"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -1954,7 +1990,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 11:00-20:30; Tue 11:00-20:30; Wed 11:00-20:30; Thu 11:00-20:30; Fri 11:00-20:30; Sat 11:00-20:30; Sun 11:00-20:30"
+  "hours": "Mon 11:00-20:30; Tue 11:00-20:30; Wed 11:00-20:30; Thu 11:00-20:30; Fri 11:00-20:30; Sat 11:00-20:30; Sun 11:00-20:30",
+  "resolved_place_id": "0x390d1941e6a21ef5:0x11a7297677c441ee",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Tickle Wickle – Kids Play Area",
@@ -1970,30 +2009,12 @@
   "hours": "Mon 10:30-20:30; Tue 10:30-20:30; Wed 10:30-20:30; Thu 10:30-20:30; Fri 10:30-20:30; Sat 10:30-20:30; Sun 10:30-20:30",
   "link": "https://www.google.com/maps/place/Tickle+Wickle/@28.4648484,77.0954893,17z/data=!3m1!4b1!4m6!3m5!1s0x390d19d4934e436f:0xcf70f2152eaee561!8m2!3d28.4648484!4d77.0954893!16s%2Fg%2F11t8gvykd7",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Kids play area with rides and soft play in Sector 26A, ₹700.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "10:30",
-     "20:30"
-    ]
-   ],
-   "tue": [
-    [
-     "10:30",
-     "20:30"
-    ]
-   ],
-   "wed": [
-    [
-     "10:30",
-     "20:30"
-    ]
-   ],
    "thu": [
     [
      "10:30",
@@ -2017,6 +2038,24 @@
      "10:30",
      "20:30"
     ]
+   ],
+   "mon": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "20:30"
+    ]
    ]
   },
   "area_clean": "",
@@ -2025,7 +2064,10 @@
   "photo_file": "photos/gurgaon/tickle-wickle-kids-play-area.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d19d4934e436f:0xcf70f2152eaee561",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Kids Play zone: At Celesta Fiesta",
@@ -2108,7 +2150,7 @@
   "price_note": "₹1,400",
   "link": "https://www.google.com/maps/place/Microgravity/@28.4796804,77.0906683,17z/data=!3m1!4b1!4m6!3m5!1s0x390d199d9c123383:0x535cc999718e7567!8m2!3d28.4796804!4d77.0906683!16s%2Fg%2F11r3s058nr",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "VR gaming zone with PC and console stations in Sector 28, ₹1,400.",
@@ -2116,24 +2158,6 @@
   "area_clean": "",
   "note": "Hours read from the place page on 2026-12-29.",
   "hours_week": {
-   "mon": [
-    [
-     "12:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "12:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "12:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "12:00",
@@ -2157,6 +2181,24 @@
      "12:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "21:00"
+    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -2165,7 +2207,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 12:00-21:00; Tue 12:00-21:00; Wed 12:00-21:00; Thu 12:00-21:00; Fri 12:00-21:00; Sat 12:00-22:00; Sun 12:00-22:00"
+  "hours": "Mon 12:00-21:00; Tue 12:00-21:00; Wed 12:00-21:00; Thu 12:00-21:00; Fri 12:00-21:00; Sat 12:00-22:00; Sun 12:00-22:00",
+  "resolved_place_id": "0x390d199d9c123383:0x535cc999718e7567",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Future Forward Sports",
@@ -2252,30 +2297,12 @@
   "hours": "Mon 11:00-22:00; Tue 11:00-22:00; Wed 11:00-22:00; Thu 11:00-22:00; Fri 11:00-22:00; Sat 11:00-22:00; Sun 11:00-22:00",
   "link": "https://www.google.com/maps/place/Masti+Zone/@28.4539972,76.9927461,17z/data=!3m1!4b1!4m6!3m5!1s0x390d17b0fb6426fb:0xcaeb56366c3b9ee7!8m2!3d28.4539972!4d76.9927461!16s%2Fg%2F11k48kn7wr",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Trampoline, bumper cars and laser tag at Esplanade Mall, ₹700.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -2299,6 +2326,24 @@
      "11:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -2307,7 +2352,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "photo_note": "Masti Zone Esplanade Mall: the picture came from the Masti Zone brand page, not a page for this branch; the gallery title read was \"Masti Zone - Esplanade Mall\"."
+  "photo_note": "Masti Zone Esplanade Mall: the picture came from the Masti Zone brand page, not a page for this branch; the gallery title read was \"Masti Zone - Esplanade Mall\".",
+  "resolved_place_id": "0x390d17b0fb6426fb:0xcaeb56366c3b9ee7",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Rangmanch Farms",
@@ -2351,30 +2399,12 @@
   "price_note": "",
   "link": "https://www.google.com/maps/place/ULTREX+RECREATIONAL+CLUB/@28.4556827,77.0623672,17z/data=!3m1!4b1!4m6!3m5!1s0x390d1945da90dd4d:0x8a1ad56c5d521d36!8m2!3d28.4556827!4d77.0623672!16s%2Fg%2F11h84ktmtq",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Recreational club in Sector 41 with courts and a pool.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -2398,6 +2428,24 @@
      "06:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "22:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -2407,7 +2455,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 06:00-22:00; Tue 06:00-22:00; Wed 06:00-22:00; Thu 06:00-22:00; Fri 06:00-22:00; Sat 06:00-22:00; Sun 06:00-22:00"
+  "hours": "Mon 06:00-22:00; Tue 06:00-22:00; Wed 06:00-22:00; Thu 06:00-22:00; Fri 06:00-22:00; Sat 06:00-22:00; Sun 06:00-22:00",
+  "resolved_place_id": "0x390d1945da90dd4d:0x8a1ad56c5d521d36",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Gallant Play Arena South City 1",
@@ -2517,31 +2568,13 @@
   "price_note": "",
   "link": "https://www.google.com/maps/place/Deva+Swimming+Institute+%7C+Swimming+Pool+in+Gurugram/@28.4710059,77.0417373,14z/data=!4m10!1m2!2m1!1sDeva+Swimming+Institute+Gurgaon!3m6!1s0x390d19f25f1e3e6f:0x413a503f804a3684!8m2!3d28.4756312!4d77.0756671!15sCh9EZXZhIFN3aW1taW5nIEluc3RpdHV0ZSBHdXJnYW9uWiEiH2RldmEgc3dpbW1pbmcgaW5zdGl0dXRlIGd1cmdhb26SAQ1zd2ltbWluZ19wb29smgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJzMVNrMXFXVEZVYTBwMFYwVnNObHBzY0cxV1IxWXdaVzFrYkUwd1JSQULgAQD6AQQIABAw!16s%2Fg%2F11t_lw0_kw",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Swimming pool with coached batches in Sector 41.",
   "state": "Haryana",
   "area_clean": "",
   "hours_week": {
-   "mon": [
-    [
-     "05:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "05:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "05:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "05:00",
@@ -2565,6 +2598,24 @@
      "05:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "22:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -2574,7 +2625,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 05:00-22:00; Tue 05:00-22:00; Wed 05:00-22:00; Thu 05:00-22:00; Fri 05:00-22:00; Sat 05:00-22:00; Sun 05:00-22:00"
+  "hours": "Mon 05:00-22:00; Tue 05:00-22:00; Wed 05:00-22:00; Thu 05:00-22:00; Fri 05:00-22:00; Sat 05:00-22:00; Sun 05:00-22:00",
+  "resolved_place_id": "0x390d19f25f1e3e6f:0x413a503f804a3684",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Wooray Kids Playzone: Gurugram Version",
@@ -2796,30 +2850,12 @@
   "hours": "Mon 12:00-23:00; Tue 12:00-23:00; Wed 12:00-23:00; Thu 12:00-23:00; Fri 12:00-23:00; Sat 12:00-23:00; Sun 12:00-23:00",
   "link": "https://www.google.com/maps/place/Game+On+Board+(Gurgaon+Board+Game+Cafe)/@28.4249303,77.0685413,17z/data=!3m1!4b1!4m6!3m5!1s0x390d2383b03c07db:0xfb556996196df222!8m2!3d28.4249303!4d77.0685413!16s%2Fg%2F11wp8vybrn",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Board game cafe in Sector 51, ₹99.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "12:00",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "12:00",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "12:00",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "12:00",
@@ -2843,6 +2879,24 @@
      "12:00",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "23:00"
+    ]
    ]
   },
   "area_clean": "",
@@ -2852,7 +2906,10 @@
   "photo_file": "photos/gurgaon/game-on-board-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d2383b03c07db:0xfb556996196df222",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "JNS Sports Academy",
@@ -3131,12 +3188,30 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Amoeba+Metro+mall+-+Gurugram/@28.4287806,77.0634742,14z/data=!3m1!5s0x390d22011340cf7b:0xf34a17d1dabb9200!4m10!1m2!2m1!1sAmoeba+Gurgaon!3m6!1s0x390d194b7ff31651:0xc4864894a202dae!8m2!3d28.4287806!4d77.0995231!15sCg5BbW9lYmEgR3VyZ2FvbiIDiAEBWhAiDmFtb2ViYSBndXJnYW9ukgEUZW50ZXJ0YWlubWVudF9hZ2VuY3maASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTjBNbEJ1WmtoM0VBReABAPoBBAgAEEI!16s%2Fg%2F11s4yn1mz5",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Arcade games and bowling in Sector 56, ₹318.",
   "state": "Haryana",
   "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:30"
+    ]
+   ],
    "sun": [
     [
      "11:00",
@@ -3160,24 +3235,6 @@
      "11:00",
      "22:30"
     ]
-   ],
-   "thu": [
-    [
-     "11:00",
-     "22:30"
-    ]
-   ],
-   "fri": [
-    [
-     "11:00",
-     "22:30"
-    ]
-   ],
-   "sat": [
-    [
-     "11:00",
-     "22:30"
-    ]
    ]
   },
   "area_clean": "",
@@ -3186,7 +3243,10 @@
   "photo_file": "photos/gurgaon/amoeba-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d194b7ff31651:0xc4864894a202dae",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Ryders Sports Academy",
@@ -3272,31 +3332,13 @@
   "price_note": "₹500",
   "link": "https://www.google.com/maps/place/Passion+Horse+Riding+Club+(PASSION)/@28.4036744,77.1201268,17z/data=!3m1!4b1!4m6!3m5!1s0x390d2101a36c7e97:0x9a1ca253e0a6339b!8m2!3d28.4036744!4d77.1201268!16s%2Fg%2F11sm4k9h2l",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Horse riding lessons and trail rides in Sector 59, ₹500.",
   "state": "Haryana",
   "area_clean": "",
   "hours_week": {
-   "mon": [
-    [
-     "05:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "05:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "05:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "05:00",
@@ -3320,6 +3362,24 @@
      "05:00",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "21:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -3329,7 +3389,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 05:00-21:00; Tue 05:00-21:00; Wed 05:00-21:00; Thu 05:00-21:00; Fri 05:00-21:00; Sat 05:00-21:00; Sun 05:00-21:00"
+  "hours": "Mon 05:00-21:00; Tue 05:00-21:00; Wed 05:00-21:00; Thu 05:00-21:00; Fri 05:00-21:00; Sat 05:00-21:00; Sun 05:00-21:00",
+  "resolved_place_id": "0x390d2101a36c7e97:0x9a1ca253e0a6339b",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "F9 Go Karting | Sector 59",
@@ -3442,52 +3505,52 @@
   "hours": "Mon 06:00-24:00; Tue 06:00-24:00; Wed 06:00-24:00; Thu 06:00-24:00; Fri 06:00-24:00; Sat 06:00-24:00; Sun 06:00-24:00",
   "link": "https://www.google.com/maps/place/Padel+Rushh/@28.4029243,77.0784249,17z/data=!3m1!4b1!4m6!3m5!1s0x390d2305f8df0259:0x9af96277c254557f!8m2!3d28.4029243!4d77.0784249!16s%2Fg%2F11w8r6fbz7",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Padel courts in Sector 65, booked by the hour.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "24:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "24:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "24:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
-     "24:00"
+     "00:00"
     ]
    ],
    "fri": [
     [
      "06:00",
-     "24:00"
+     "00:00"
     ]
    ],
    "sat": [
     [
      "06:00",
-     "24:00"
+     "00:00"
     ]
    ],
    "sun": [
     [
      "06:00",
-     "24:00"
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "00:00"
     ]
    ]
   },
@@ -3497,7 +3560,10 @@
   "photo_file": "photos/gurgaon/padel-rushh.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d2305f8df0259:0x9af96277c254557f",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on mon,tue,wed,thu,fri,sat,sun; previous week was {\"mon\": [[\"06:00\", \"24:00\"]], \"tue\": [[\"06:00\", \"24:00\"]], \"wed\": [[\"06:00\", \"24:00\"]], \"thu\": [[\"06:00\", \"24:00\"]], \"fri\": [[\"06:00\", \"24:00\"]], \"sat\": [[\"06:00\", \"24:00\"]], \"sun\": [[\"06:00\", \"24:00\"]]}"
  },
  {
   "name": "Sportyzo Sports Academy | Sector - 65",
@@ -3584,52 +3650,52 @@
   "hours": "Mon 12:00-24:00; Tue 12:00-24:00; Wed 12:00-24:00; Thu 12:00-24:00; Fri 12:00-24:00; Sat 12:00-24:00; Sun 12:00-24:00",
   "link": "https://www.google.com/maps/place/Underdoggs+Arena/@28.40581,77.0661353,17z/data=!3m1!4b1!4m6!3m5!1s0x390d236fb181ac07:0x7c586d20dd6edcd0!8m2!3d28.40581!4d77.0661353!16s%2Fg%2F11z9f40cdn",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Sports bar with an arena for turf and games in Sector 65, ₹599.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "12:00",
-     "24:00"
-    ]
-   ],
-   "tue": [
-    [
-     "12:00",
-     "24:00"
-    ]
-   ],
-   "wed": [
-    [
-     "12:00",
-     "24:00"
-    ]
-   ],
    "thu": [
     [
      "12:00",
-     "24:00"
+     "00:00"
     ]
    ],
    "fri": [
     [
      "12:00",
-     "24:00"
+     "00:00"
     ]
    ],
    "sat": [
     [
      "12:00",
-     "24:00"
+     "00:00"
     ]
    ],
    "sun": [
     [
      "12:00",
-     "24:00"
+     "00:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "00:00"
     ]
    ]
   },
@@ -3639,7 +3705,10 @@
   "photo_file": "photos/gurgaon/underdoggs-arena-activities-pass.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d236fb181ac07:0x7c586d20dd6edcd0",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on mon,tue,wed,thu,fri,sat,sun; previous week was {\"mon\": [[\"12:00\", \"24:00\"]], \"tue\": [[\"12:00\", \"24:00\"]], \"wed\": [[\"12:00\", \"24:00\"]], \"thu\": [[\"12:00\", \"24:00\"]], \"fri\": [[\"12:00\", \"24:00\"]], \"sat\": [[\"12:00\", \"24:00\"]], \"sun\": [[\"12:00\", \"24:00\"]]}"
  },
  {
   "name": "Jus Jumpin | M3M Route 65 Mall | Gurugram",
@@ -3654,30 +3723,12 @@
   "price_note": "₹1,000",
   "link": "https://www.google.com/maps/place/Jus+Jumpin/@28.3980472,77.0746814,17z/data=!3m1!4b1!4m6!3m5!1s0x390d231ab49d0571:0xcca24dad8b4faf52!8m2!3d28.3980472!4d77.0746814!16s%2Fg%2F11nw11dcy9",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Trampoline park at M3M Route 65 Mall, ₹1,000.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -3701,6 +3752,24 @@
      "11:00",
      "21:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:30"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -3710,7 +3779,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 11:00-21:30; Tue 11:00-21:30; Wed 11:00-21:30; Thu 11:00-21:30; Fri 11:00-21:30; Sat 11:00-21:30; Sun 11:00-21:30"
+  "hours": "Mon 11:00-21:30; Tue 11:00-21:30; Wed 11:00-21:30; Thu 11:00-21:30; Fri 11:00-21:30; Sat 11:00-21:30; Sun 11:00-21:30",
+  "resolved_place_id": "0x390d231ab49d0571:0xcca24dad8b4faf52",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Camp Wild Retreat at Aravali Valley",
@@ -3823,30 +3895,12 @@
   "hours": "Mon 11:00-22:00; Tue 11:00-22:00; Wed 11:00-22:00; Thu 11:00-22:00; Fri 11:00-22:00; Sat 11:00-22:00; Sun 11:00-22:00",
   "link": "https://www.google.com/maps/place/72+Mad+Street,+Gurugram/@28.3821416,77.0550926,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23d4fa0e5747:0x672620475de828e7!8m2!3d28.3821416!4d77.0550926!16s%2Fg%2F11njn7gy96",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Gaming centre with arcade games, bowling and VR in Sector 67, ₹199.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -3870,6 +3924,24 @@
      "11:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
    ]
   },
   "area_clean": "",
@@ -3878,7 +3950,10 @@
   "photo_file": "photos/gurgaon/72-mad-street-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d23d4fa0e5747:0x672620475de828e7",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Bumble Tumble, Sector 83",
@@ -3893,31 +3968,13 @@
   "price_note": "₹500",
   "link": "https://www.google.com/maps/place/Bumble+Tumble+83/@28.3926915,76.8952377,13z/data=!3m1!5s0x390d3d752a07ca4d:0xe2783c29bdce66fc!4m10!1m2!2m1!1sBumble+Tumble+Gurgaon!3m6!1s0x390d3da87ed12829:0x27e90a651bb67458!8m2!3d28.3926915!4d76.9673355!15sChVCdW1ibGUgVHVtYmxlIEd1cmdhb25aFyIVYnVtYmxlIHR1bWJsZSBndXJnYW9ukgERaW5kb29yX3BsYXlncm91bmSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUmlORzgyU3pkQlJSQULgAQD6AQQIABBC!16s%2Fg%2F11kqczfr1q",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Kids play zone in Sector 67, ₹500.",
   "state": "Haryana",
   "area_clean": "",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -3941,6 +3998,24 @@
      "10:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -3950,7 +4025,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 10:00-22:00; Tue 10:00-22:00; Wed 10:00-22:00; Thu 10:00-22:00; Fri 10:00-22:00; Sat 10:00-22:00; Sun 10:00-22:00"
+  "hours": "Mon 10:00-22:00; Tue 10:00-22:00; Wed 10:00-22:00; Thu 10:00-22:00; Fri 10:00-22:00; Sat 10:00-22:00; Sun 10:00-22:00",
+  "resolved_place_id": "0x390d3da87ed12829:0x27e90a651bb67458",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Smaaash | Airia Mall - Gurugram",
@@ -3966,30 +4044,12 @@
   "hours": "Mon 11:30-23:00; Tue 11:30-23:00; Wed 11:30-23:00; Thu 11:30-23:00; Fri 11:30-23:00; Sat 10:00-23:00; Sun 11:30-23:00",
   "link": "https://www.google.com/maps/place/Smaaash+Airia+Mall/@28.3825312,77.0527501,17z/data=!3m1!4b1!4m6!3m5!1s0x390d2373e428f737:0x28288e6564e6aca7!8m2!3d28.3825312!4d77.0527501!16s%2Fg%2F11sgc34mbj",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Arcade, VR games and bowling at Airia Mall, ₹349.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "11:30",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:30",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:30",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "11:30",
@@ -4013,6 +4073,24 @@
      "11:30",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "23:00"
+    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -4020,7 +4098,10 @@
   "photo_file": "photos/gurgaon/smaaash-airia-mall-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d2373e428f737:0x28288e6564e6aca7",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Challenge Rooms | Prison Island Gurugram",
@@ -4036,12 +4117,36 @@
   "hours": "Mon 11:00-23:00; Tue 11:00-23:00; Wed 11:00-23:00; Thu 11:00-23:00; Fri 11:00-24:00; Sat 11:00-24:00; Sun 11:00-24:00",
   "link": "https://www.google.com/maps/place/Challenge+Rooms/@28.6423298,76.840231,11z/data=!4m10!1m2!2m1!1sChallenge+Rooms+Gurgaon!3m6!1s0x390d03f31815677b:0xa2edb0bfdcda56ce!8m2!3d28.6423298!4d77.1286221!15sChdDaGFsbGVuZ2UgUm9vbXMgR3VyZ2FvbloZIhdjaGFsbGVuZ2Ugcm9vbXMgZ3VyZ2FvbpIBEXJlY3JlYXRpb25fY2VudGVymgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDI1Sk5VMTZSbWhXYkVwS1l6RkdhMU5WWkRWaVIyeEdXbGRTVEZKSFl4QULgAQD6AQQIABBK!16s%2Fg%2F11vm6jj_4q",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Challenge-room games at Prison Island, Sector 70, ₹1,000.",
   "state": "Haryana",
   "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -4059,30 +4164,6 @@
      "11:00",
      "23:00"
     ]
-   ],
-   "thu": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
-   "fri": [
-    [
-     "11:00",
-     "24:00"
-    ]
-   ],
-   "sat": [
-    [
-     "11:00",
-     "24:00"
-    ]
-   ],
-   "sun": [
-    [
-     "11:00",
-     "24:00"
-    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -4090,7 +4171,10 @@
   "photo_file": "photos/gurgaon/challenge-rooms-prison-island-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d03f31815677b:0xa2edb0bfdcda56ce",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on fri,sat,sun; previous week was {\"mon\": [[\"11:00\", \"23:00\"]], \"tue\": [[\"11:00\", \"23:00\"]], \"wed\": [[\"11:00\", \"23:00\"]], \"thu\": [[\"11:00\", \"23:00\"]], \"fri\": [[\"11:00\", \"24:00\"]], \"sat\": [[\"11:00\", \"24:00\"]], \"sun\": [[\"11:00\", \"24:00\"]]}"
  },
  {
   "name": "SkyRider- Gaming Arena | Gurugram",
@@ -4105,31 +4189,13 @@
   "price_note": "₹1,000",
   "link": "https://www.google.com/maps/place/Skyrider+Gaming+Arena/@28.3908365,77.0256789,17z/data=!4m10!1m2!2m1!1sSkyRider-+Gaming+Arena+Gurgaon!3m6!1s0x390d2395fd37b239:0x789aa80e8368b444!8m2!3d28.3908365!4d77.030185!15sCh5Ta3lSaWRlci0gR2FtaW5nIEFyZW5hIEd1cmdhb25aHyIdc2t5cmlkZXIgZ2FtaW5nIGFyZW5hIGd1cmdhb26SARBhbXVzZW1lbnRfY2VudGVymgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4c1NtUldUakpVV0ZwbVRqSlNXRTB4U2tOVWJGa3dZek5zYldOc1JSQULgAQD6AQQIABBM!16s%2Fg%2F11xmxtm6z4",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Bowling, arcade games and party rooms in Sector 70, ₹1,000.",
   "state": "Haryana",
   "area_clean": "",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -4153,6 +4219,24 @@
      "11:00",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
@@ -4162,7 +4246,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_license": "",
-  "hours": "Mon 11:00-23:00; Tue 11:00-23:00; Wed 11:00-23:00; Thu 11:00-23:00; Fri 11:00-23:00; Sat 11:00-23:00; Sun 11:00-23:00"
+  "hours": "Mon 11:00-23:00; Tue 11:00-23:00; Wed 11:00-23:00; Thu 11:00-23:00; Fri 11:00-23:00; Sat 11:00-23:00; Sun 11:00-23:00",
+  "resolved_place_id": "0x390d2395fd37b239:0x789aa80e8368b444",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Court Haus | 1011 Sports",
@@ -4178,30 +4265,12 @@
   "hours": "Mon 06:00-23:30; Tue 06:00-23:30; Wed 06:00-23:30; Thu 06:00-23:30; Fri 06:00-23:30; Sat 06:00-23:30; Sun 06:00-23:30",
   "link": "https://www.google.com/maps/place/Court+Haus/@28.3936241,77.0304494,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23fa6fde808b:0xa9afe29c6e6b60e0!8m2!3d28.3936241!4d77.0304494!16s%2Fg%2F11z6v3fp9q",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Sports courts in Sector 70, booked by the hour.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "23:30"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "23:30"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "23:30"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -4225,6 +4294,24 @@
      "06:00",
      "23:30"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "23:30"
+    ]
    ]
   },
   "area_clean": "",
@@ -4233,7 +4320,10 @@
   "photo_file": "photos/gurgaon/court-haus-1011-sports.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d23fa6fde808b:0xa9afe29c6e6b60e0",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "BOUNCE Inc | Gurugram",
@@ -4249,34 +4339,16 @@
   "hours": "Mon 10:00-22:00; Tue 16:00-22:00; Wed 10:00-22:00; Thu 10:00-23:00; Fri 10:00-22:00; Sat 10:00-23:00; Sun 10:00-22:00",
   "link": "https://www.google.com/maps/place/BOUNCE+Inc+Gurugram/@28.402151,77.0080489,17z/data=!3m1!4b1!4m6!3m5!1s0x390d3d4cf4559e61:0x52de27c3649eae1c!8m2!3d28.402151!4d77.0080489!16s%2Fg%2F11xzc7ffyh",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor trampoline park in Sector 73 with foam pits, ₹799.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "16:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
-     "23:00"
+     "00:00"
     ]
    ],
    "fri": [
@@ -4296,6 +4368,24 @@
      "10:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:00"
+    ]
    ]
   },
   "source_detail": "Gurgaon: things to do",
@@ -4303,7 +4393,10 @@
   "photo_file": "photos/gurgaon/bounce-inc-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d3d4cf4559e61:0x52de27c3649eae1c",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on tue,thu; previous week was {\"mon\": [[\"10:00\", \"22:00\"]], \"tue\": [[\"16:00\", \"22:00\"]], \"wed\": [[\"10:00\", \"22:00\"]], \"thu\": [[\"10:00\", \"23:00\"]], \"fri\": [[\"10:00\", \"22:00\"]], \"sat\": [[\"10:00\", \"23:00\"]], \"sun\": [[\"10:00\", \"22:00\"]]}"
  },
  {
   "name": "Dubai Fieldz",
@@ -4319,30 +4412,12 @@
   "hours": "Mon 00:00-24:00; Tue 00:00-24:00; Wed 00:00-24:00; Thu 00:00-24:00; Fri 00:00-24:00; Sat 00:00-24:00; Sun 00:00-24:00",
   "link": "https://www.google.com/maps/place/Dubai+Fieldz/@28.4124234,77.0112151,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23a3b9fab563:0xdb1e3bec4aae080e!8m2!3d28.4124234!4d77.0112151!16s%2Fg%2F11ysctn4gq",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Sports turf in Sector 74, booked by the hour.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "tue": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "wed": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
    "thu": [
     [
      "00:00",
@@ -4366,6 +4441,24 @@
      "00:00",
      "24:00"
     ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
    ]
   },
   "area_clean": "",
@@ -4374,7 +4467,10 @@
   "photo_file": "photos/gurgaon/dubai-fieldz.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d23a3b9fab563:0xdb1e3bec4aae080e",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Kartomania | Sector 83 | Gurugram",
@@ -4390,30 +4486,12 @@
   "hours": "Mon 13:00-22:00; Tue 13:00-22:00; Wed 13:00-22:00; Thu 13:00-22:00; Fri 13:00-22:00; Sat 12:00-22:00; Sun 12:00-22:00",
   "link": "https://www.google.com/maps/place/Kartomania/@28.3931872,76.9780114,17z/data=!3m1!4b1!4m6!3m5!1s0x390d3d7f2b30bf65:0xc56829af0bc09146!8m2!3d28.3931872!4d76.9780114!16s%2Fg%2F11tshvp7k6",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Go-karting track in Sector 83, ₹560.",
   "state": "Haryana",
   "hours_week": {
-   "mon": [
-    [
-     "13:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "13:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "13:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "13:00",
@@ -4437,6 +4515,24 @@
      "12:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "13:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "13:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "13:00",
+     "22:00"
+    ]
    ]
   },
   "area_clean": "",
@@ -4446,7 +4542,10 @@
   "photo_file": "photos/gurgaon/kartomania-sector-83-gurugram.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
-  "image_license": ""
+  "image_license": "",
+  "resolved_place_id": "0x390d3d7f2b30bf65:0xc56829af0bc09146",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Sunset Point - Mangar",
