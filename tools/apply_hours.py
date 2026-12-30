@@ -1,6 +1,7 @@
 import json,os,sys,zipfile,re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import patch_counts
 # The date a write records is the date it was made. This was hardcoded to
 # 2026-12-29, which stamped every later batch with a day that had already passed.
 from datetime import datetime, timezone, timedelta
@@ -135,6 +136,9 @@ summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_da
 print(summary)
 if applied == 0:
     raise SystemExit('nothing changed - refusing to write, and refusing to call it a batch')
+_rc = patch_counts.reconcile(city, len(d['rows']), applied, 0, len(missing), applying=not DRY)
+if _rc:
+    raise SystemExit('refusing to write: the patch and the file disagree')
 if DRY:
     print('dry run; nothing written')
     raise SystemExit(0)

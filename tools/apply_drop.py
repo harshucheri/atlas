@@ -23,6 +23,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import patch_counts
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOG = os.path.join(REPO, 'data', 'reports', 'city-integrity-log.json')
@@ -98,6 +99,11 @@ def main(argv):
         print('REFUSING: %d problem(s); nothing was written' % len(problems), file=sys.stderr)
         return 3
     if not drops:
+        # Every row the patch names is already gone: the drop has been done. Say so and
+        # pass, rather than reporting a refusal that reads like a failed patch.
+        if missing and not problems:
+            print('every row in this patch is already absent - the drop has been done')
+            return 0
         print('REFUSING: no row in this patch is present; nothing to drop', file=sys.stderr)
         return 3
 
@@ -120,7 +126,13 @@ def main(argv):
         print('%-18s %d -> %d  (%d dropped)' % (slug, before, len(crow), len(items)))
         if a.apply:
             cityfile.write(p, doc, dump, expected=len(crow), changed=len(crow))
+    # A delete patch that names a row the tree no longer holds has already been done,
+    # not failed: absence is the end state a drop asks for. So the missing rows count as
+    # "already" and only a link matching more than one row is unmatched.
+    rc = patch_counts.reconcile('drop', len(rows), len(drops), len(missing), 0, applying=a.apply)
     print('%d row(s) dropped, %d named row(s) not present' % (len(drops), len(missing)))
+    if rc and a.apply:
+        return rc
     if a.apply and log:
         lg = json.load(open(LOG, encoding='utf-8'))
         lg['entries'].extend(log)
