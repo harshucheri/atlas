@@ -43,8 +43,8 @@ curated frame with a bulk one.
 - `name` must normalise to the row's name (case and punctuation folded). A place id
   that resolves to a different venue is a wrong frame, not a rename.
 - `photo_file` is `photos/<city>/<slug>.webp`, where `<slug>` is the row's name
-  lowercased with every non-alphanumeric run turned into `-`. A collision inside one
-  city takes `-2`, `-3`.
+  lowercased with diacritics folded and every non-alphanumeric run turned into `-`
+  ("Raw Love Café" is `raw-love-cafe`). A collision inside one city takes `-2`, `-3`.
 - `source_url` is required when the file is not already in the photos repo: the
   applier downloads it, converts to webp, and enforces 800x500 on the downloaded
   bytes. Fetch the source at its natural size; do not upscale.
@@ -59,6 +59,16 @@ Every other key on the row must come out byte-identical, and the applier refuses
 whole slice if one does not. Each applied row is appended to
 `tools/photo-bulk-log.jsonl` with its source URL, bytes on disk, real dimensions and a
 sha256, so a wrong frame can be traced and pulled.
+
+## The curated door
+
+A curated-lane patch runs with `--curated`: a bare list of link-keyed rows, no size
+floor, the file's own basename accepted, `credit`, `image_source`, `frame_note` and
+`image_license` written when present, and no `photo_bulk`.
+
+`--curated` refuses any row that carries `photo_source: google-maps-place-bulk` or
+`photo_bulk: true`. The two paths must not cross: the curated door has no floor, and a
+bulk row coming through it is how 30,000 gallery thumbs would land unfiltered.
 
 ## Sizes
 

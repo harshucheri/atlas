@@ -39,6 +39,7 @@ import re
 import sys
 import tempfile
 import time
+import unicodedata
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -62,7 +63,12 @@ def place_id(link):
 
 
 def slug(name):
-    return re.sub(r'[^a-z0-9]+', '-', (name or '').lower()).strip('-')
+    # Fold diacritics before slugging: a lane writes raw-love-cafe.webp for "Raw Love
+    # Café", and a rule that only worked without the accent refused those rows on the
+    # bulk path for a reason that looks like a name mismatch and is really a diacritic.
+    folded = unicodedata.normalize('NFKD', name or '')
+    folded = ''.join(ch for ch in folded if not unicodedata.combining(ch))
+    return re.sub(r'[^a-z0-9]+', '-', folded.lower()).strip('-')
 
 
 def norm(name):
@@ -168,6 +174,13 @@ def main(argv):
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             pf = (want.get('photo_file') or '').strip()
+            if a.curated and (want.get('photo_bulk') or
+                              (want.get('photo_source') or '').strip() == 'google-maps-place-bulk'):
+                # The curated door has no size floor. A bulk row must never come through it:
+                # that is the one mistake here that would put gallery thumbs in unfiltered.
+                problems.append('%s: a bulk row (%s) in a --curated slice; bulk and curated do not mix'
+                                % (city, want.get('name', '')[:40]))
+                continue
             if not pid or not pf:
                 problems.append('%s: a patch row names no place_id or no photo_file' % city)
                 continue
