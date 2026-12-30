@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 318,
+ "entries_today": 325,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5664,6 +5664,104 @@
    "date": "2026-12-30",
    "retired": false,
    "kept_at": null
+  },
+  {
+   "row": "كون العالم للسفر والسياحة",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - its own site sells flights, visas and packages rather than its own trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
+  },
+  {
+   "row": "Moonway Tour",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - its own site sells flights, visas and packages rather than its own trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
+  },
+  {
+   "row": "Travel Gate Travel & Tourism",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - its own site sells flights, visas and packages rather than its own trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
+  },
+  {
+   "row": "Pinoy Tourism KSA",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - its own site sells flights, visas and packages rather than its own trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
+  },
+  {
+   "row": "All Times Travel",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - its own site sells flights, visas and packages rather than its own trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
+  },
+  {
+   "row": "شواطىء المحيط للسياحة والسفر",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - searched for its own site, Instagram and Facebook; nothing found that says it runs trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
+  },
+  {
+   "row": "إقلاع للسفر والسياحة",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit; office selling flights, visas and packages - its own site sells flights, visas and packages rather than its own trips",
+   "source": "retire-riyadh-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "a 7-day week"
+   ]
   }
  ]
 }
