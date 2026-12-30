@@ -123,3 +123,14 @@ The deferral lives in `tools/hours-owed-jan2.json`, which carries the per-city
 count and, where it is known, the split between holiday-override rows and rows
 with no table. Run the supplement on 2 January, not before: until then the
 override is still on the page.
+
+## "Open 24 hours" on a venue that cannot be (30 December)
+
+Where a listing says "open 24 hours" for a venue that could not plausibly be continuously
+open - an office, a travel agency, a shop - treat it as the listing's default rather than
+as something the business prints, and find a second source before writing it. A mosque or a
+park can be open around the clock; a travel agency cannot.
+
+The Amman batch had one: a travel office whose listing said 24 hours, whose own site printed
+no hours at all, and whose hours on a mirror of Google's data were 9 to 21. It was cut from
+the batch rather than written, and the batch was reissued as a byte-identical subset.
