@@ -18,6 +18,7 @@ carries menu_marks with the printed and unknown counts.
 Usage: python3 tools/apply_menu_repair.py <patch.json> [--apply]
 """
 import argparse
+import collections
 import json
 import os
 import sys
@@ -55,6 +56,12 @@ def mark_menu(menu):
     return out, printed, guessed, unknown
 
 
+def dish_key(d):
+    """Everything a diet-mark repair must not touch: the dish, its name, its price."""
+    return (str(d.get('item') or ''), str(d.get('dish') or ''), str(d.get('price') or ''),
+            str(d.get('currency') or ''), str(d.get('sec') or ''))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('patch')
@@ -71,6 +78,7 @@ def main():
     city_path = os.path.join(REPO, 'data', 'cities', city + '.json')
     rows = json.load(open(city_path))
     applied = 0
+    refused = 0
     for v in venues:
         idx = v.get('row')
         i = v.get('i')
@@ -84,6 +92,21 @@ def main():
             print('note: patch i %r differs from row %r; the app fetches <row>.json, '
                   'so the row index wins' % (i, idx))
         mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
+        # A diet-mark repair may only move diet marks. If the patch would add, drop or
+        # reprice a dish against the file the app fetches, the slice is not a mark repair
+        # and the venue is refused rather than written - a repair that quietly restores a
+        # different deck is the same fault as a wrong frame.
+        if os.path.exists(mp):
+            cur = json.load(open(mp))
+            curc = collections.Counter(dish_key(d) for d in cur if isinstance(d, dict))
+            newc = collections.Counter(dish_key(d) for d in v.get('menu') or [] if isinstance(d, dict))
+            if curc != newc:
+                print('REFUSING %s (row %s): the patch would move dishes or prices - file %d, patch %d, '
+                      '%d only in the file, %d only in the patch'
+                      % (v.get('venue'), idx, sum(curc.values()), sum(newc.values()),
+                         sum((curc - newc).values()), sum((newc - curc).values())), file=sys.stderr)
+                refused += 1
+                continue
         if a.apply:
             os.makedirs(os.path.dirname(mp), exist_ok=True)
             open(mp, 'w').write(json.dumps(menu, ensure_ascii=False, indent=0) + '\n')
@@ -100,7 +123,8 @@ def main():
         body = (json.dumps(rows, ensure_ascii=False, separators=(',', ':'))
                 if was_compact else json.dumps(rows, ensure_ascii=False, indent=1) + '\n')
         open(city_path, 'w').write(body)
-    print(json.dumps({'applied': applied, 'of': len(venues), 'wrote': bool(a.apply)}, indent=1))
+    print(json.dumps({'applied': applied, 'refused': refused, 'of': len(venues),
+                      'wrote': bool(a.apply)}, indent=1))
     return 0
 
 
