@@ -101,3 +101,53 @@ def first_set(labels):
     if not runs: return [], False
     best=max(runs, key=len)
     return best, False
+
+
+def all_sets(labels):
+    """Return every complete seven-day set of weekday labels on the page, in page order.
+
+    A page can carry more than one panel: opening hours, aarti/darshan times, a
+    suggested-hours block, a section's own hours. first_set answers "which comes
+    first"; this answers "how many panels are there", which is the question that
+    decides whether the page can be settled without a human."""
+    DAYW=('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
+    sets=[]; cur=[]; seen=set()
+    for l in labels or []:
+        d=next((w for w in DAYW if l.startswith(w)), None)
+        if not d: continue
+        if d in seen:
+            if len(seen)==7: sets.append(cur)
+            cur=[]; seen=set()
+        seen.add(d); cur.append(l)
+        if len(seen)==7:
+            sets.append(cur); cur=[]; seen=set()
+    return sets
+
+
+def decide(labels):
+    """Decide what a page's label list can settle. Returns a dict:
+
+      status  'ok'               one complete seven-day set; use week
+              'two-panels'       two sets; the aarti case - the FIRST set is the venue's, use week
+              'needs_human_read' three or more sets; the first set is not reliably the venue's,
+                                 so nothing is chosen - read the page's own Hours control
+              'incomplete'       no complete seven-day set; a read failure to re-read, never "no hours"
+      week    the parsed week when status is ok or two-panels, else None
+      panels  every set as (parsed_week, raw_text_week), in page order
+      panel_count  number of complete seven-day sets seen
+
+    A row that cannot be decided from the labels alone says so and waits. It must not
+    get the first set and look settled: on a page with three panels the first set is as
+    likely to be a suggested or section panel as the venue's own hours."""
+    sets=all_sets(labels)
+    panels=[]
+    for s in sets:
+        w,t=parse_labels(s)
+        panels.append((w,t))
+    if not sets:
+        return {'status':'incomplete','week':None,'panels':[],'panel_count':0}
+    if len(sets)==1:
+        return {'status':'ok','week':panels[0][0],'panels':panels,'panel_count':1}
+    if len(sets)==2:
+        return {'status':'two-panels','week':panels[0][0],'panels':panels,'panel_count':2}
+    return {'status':'needs_human_read','week':None,'panels':panels,'panel_count':len(sets)}

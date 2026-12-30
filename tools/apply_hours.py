@@ -64,7 +64,12 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             'expected_hours_week',
             # 30 Dec: a provenance patch names the week it was cut against as `replaces`.
             # It is the same precondition as prior_state, not a source name.
-            'replaces'}
+            'replaces',
+            # 30 Dec: the parser stopped guessing on pages that carry three or more complete
+            # seven-day panels. Such a row ships needs_human_read with the panel count and the
+            # status instead of a week, so the batch must be able to carry those keys; the
+            # panels themselves stay in the lane's record and the row's note.
+            'needs_human_read','panel_count','panel_status'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -145,8 +150,15 @@ for pr in d['rows']:
     _existing = bool(r.get('hours_week'))
     _overwrite = (d.get('overwrite') is True
                   or str(d.get('mode') or '').strip().lower() in ('correct', 'overwrite', 'fix'))
-    new=norm(pr['hours_week'])
-    if _existing and not _overwrite:
+    # A patch may carry no week at all. A flag-only row (needs_human_read with its panel
+    # count and status) says something about the row and leaves its week exactly as it is:
+    # that is not a missing week to be filled, and it must not blank one either. It counts
+    # as a row this run wrote, because the file changes on account of it.
+    _has_week = 'hours_week' in pr
+    new=norm(pr.get('hours_week')) if _has_week else norm(r.get('hours_week'))
+    if not _has_week:
+        applied+=1
+    elif _existing and not _overwrite:
         kept.append(r.get('name') or pr.get('link'))
     else:
         old=norm(r.get('hours_week'))
@@ -170,6 +182,12 @@ for pr in d['rows']:
     # notes existed in the patch and nowhere on the row. Main's rule is that a
     # note has to be in the patch to land - it also has to be read.
     if pr.get('hours_note'): r['hours_note']=pr['hours_note']
+    # A row the parser could not decide says so on the row, and is not a row with a
+    # missing week: it is a row that knows it cannot be decided. Written explicitly,
+    # because a whitelisted key that nothing writes is accepted and then dropped - the
+    # batch would report success with the flag nowhere on the row.
+    for k in ('needs_human_read','panel_count','panel_status'):
+        if k in pr and pr[k] is not None: r[k]=pr[k]
     und=pr.get('unknown_days')
     if und is not None: r['unknown_days']=und if und else None
     ud=r.get('unknown_days')
