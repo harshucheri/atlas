@@ -1,8 +1,9 @@
 {
  "generated": "2026-12-30",
+ "revised": "2026-12-30, same day: the first version of this file was wrong about two frames and is corrected here rather than quietly replaced.",
  "city": "utrecht",
  "row_numbers": "1-based positions in data/cities/utrecht.json, 119 rows",
- "what": "What the Utrecht photo pass recorded beyond the patch: one known misbucket, and the two rows left without a frame.",
+ "what": "What the Utrecht photo pass recorded beyond the patch: one known misbucket, one blank row, and one correction to this file's own first account.",
  "misbucket": [
   {
    "row": 119,
@@ -10,15 +11,28 @@
    "place_id": "ChIJm9-PPzlFxkcR9tPkYqUmRa8",
    "area": "Woudenberg",
    "kind": "eat",
-   "note": "A Woudenberg venue sitting in the Utrecht city file. Left in place and left unframed on purpose: a Woudenberg photo on the Utrecht page would make the misbucket harder to see, and moving a row between city files is a structural change. Recorded here so whichever pass next touches Utrecht or Woudenberg reads it as known rather than as a new find. The area field already says Woudenberg, so the area facet shows it."
+   "framed": true,
+   "note": "A Woudenberg venue sitting in the Utrecht city file. It carries its frame like any other row - framing an existing row is photos work and nothing else - and it stays where it is, because moving a row between city files is a structural change. Recorded here so whichever pass next touches Utrecht or Woudenberg reads it as known rather than as a new find. The area field already says Woudenberg, so the area facet is honest about it."
   }
  ],
  "blank_rows": {
-  "28": "Pandhof van de Dom",
   "87": "Restaurant Blauw Utrecht"
  },
  "blanks": {
-  "28": "no frame in either Utrecht patch. photos/utrecht/pandhof-van-de-dom.webp is already tracked in the photos repo from an earlier pass and nothing points at it; left unwired until the lane confirms it is the right frame for this row.",
   "87": "every tile a dish or a table close-up; the venue publishes no room or frontage frame."
+ },
+ "corrections": [
+  {
+   "row": 28,
+   "name": "Pandhof van de Dom",
+   "note": "This file first said this row carried no frame and that its frame sat unused in the photos repo. Both were wrong: the row has carried photos/utrecht/pandhof-van-de-dom.webp since before the Utrecht pass, with its provenance on the row - Wikimedia Commons (CC BY-SA 4.0), credit Pieter van Everdingen, source the Commons file page. It is not in the Utrecht patch because it never needed one. The frame was opened and read: the Pandhof entrance from the Dom square, the carved tympanum with the horseman relief, the two doors open onto the cloister walk and its garden, portrait 640x1138. Nothing was wired and nothing needed to be."
+  }
+ ],
+ "counts": {
+  "rows": 119,
+  "framed": 118,
+  "blank": 1,
+  "hotel_rows": 0,
+  "hours_written": 0
  }
 }
