@@ -8,6 +8,10 @@ The area is a chip on the city page, so the applier refuses more than it accepts
     because the row's own value came from a reading and this patch is a second opinion;
   - a patch whose city does not exist, or whose row count changes.
 
+A patch row may carry a note: it lands as area_note on the row, so a chip whose
+derivation is not obvious keeps its evidence, and it never overwrites a note the
+row already carries.
+
 A row that already carries the same area is counted and left alone.
 
 Usage:
@@ -96,6 +100,15 @@ def main(argv):
                 same += 1
                 continue
             row['area'] = area
+            note = (want.get('note') or '').strip()
+            if note:
+                # a chip whose derivation is not obvious travels with its evidence; the note is
+                # written once and never overwrites a note the row already carries
+                if row.get('area_note') and row['area_note'].strip() != note:
+                    print('%s: %r already carries an area_note; left alone'
+                          % (city, row.get('name', '')[:40]))
+                elif not row.get('area_note'):
+                    row['area_note'] = note
             filled += 1
         print('%-14s patch %2d  filled %2d  already set %2d  rows %d'
               % (city, len(items), filled, same, len(rows)))
