@@ -43,6 +43,7 @@ MAX_BAND_PX = 200
 UNIFORM_TOLERANCE = 3
 UNIFORM_FRACTION = 0.995
 BAND_CONTRAST = 12.0
+BAND_MAX_WIDTH_FRACTION = 0.06
 BAND_BACKGROUND_FRACTION = 0.70
 
 
@@ -59,6 +60,14 @@ def analyse(path):
         med_last = np.median(last)
         if np.mean(np.abs(last - med_last) <= UNIFORM_TOLERANCE) < UNIFORM_FRACTION:
             continue          # the strip does not end on a flat edge, so it is not a band
+        # A label band is a thin strip. Measured on the positives and on the first false
+        # positive: the three label bands are 17, 18 and 18 px on 750-1000px frames, which is
+        # 1.7-2.4% of the width; the frame that tripped it wrongly (a venue's own white awning)
+        # is 125px, 12.5% of its width. Height alone therefore separates them, and the cap is
+        # set from that evidence rather than from a rule about flatness - a gate that fires on
+        # awnings, skies and white walls gets overridden until the override means nothing.
+        if k > max(8, BAND_MAX_WIDTH_FRACTION * w):
+            continue
         below = a[k:k + 40]
         if abs(float(np.median(below)) - float(np.median(a[:k]))) < BAND_CONTRAST:
             continue          # the strip is the same tone as the photograph, so not a label
