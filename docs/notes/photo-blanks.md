@@ -20,3 +20,17 @@ silent absence. Four rows went blank in New Orleans rather than ship a panorama 
 plate, and eighteen were re-picked after the frame check caught 22 wrong images
 including a skull sculpture for Carousel Gardens and a Mardi Gras figure for the
 Presbytere.
+
+## A frame that shows the venue's branding is a blank
+
+Puerto Vallarta, 30 December: four rows whose galleries did have a "room" frame, and
+every one was damaged rather than absent - a butterfly sanctuary whose frames are all
+close-ups and a chrysalis case, two places whose only room shot is a dark window with a
+car in it, and an Outback whose only room frame is a branded wordmark wall. A second
+pass rebuilt or blanked five more for the same reason: a marketing poster reading
+"El Sabor" with product photos on it, and a street shot with a parked car.
+
+The rule: a frame that shows the venue's branding, its products or the street rather
+than the venue is a blank, not a weak keep. It is the same judgement as the panorama
+rule and it belongs in the same place, because both are about what a card is for - the
+thing a reader would walk into.
