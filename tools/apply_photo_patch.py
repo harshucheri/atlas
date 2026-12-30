@@ -241,6 +241,8 @@ def main(argv):
             _hk = sorted(k for k in r if str(k).lower().startswith('hours'))
             if _hk:
                 hours_keys.append('%s: %s' % (r.get('name') or r.get('link'), ', '.join(_hk)))
+            if d.get('replace') is True and 'replace' not in r:
+                r = dict(r, replace=True)      # a whole addendum may declare itself a replace
             per_city.setdefault(city, []).append((r, f))
             total += 1
     if total > MAX_ROWS:
@@ -296,7 +298,15 @@ def main(argv):
                 continue
             row = hits[0]
             if (row.get('photo_file') or '').strip():
-                continue                      # already framed: counted, never overwritten
+                if not want.get('replace'):
+                    continue                  # already framed: counted, never overwritten
+                # A replace swaps the bytes at a path the row already points at. Anything else
+                # is a re-point, which this tool does not do: the frame would move under a name
+                # that still describes the old picture.
+                if pf != row['photo_file']:
+                    problems.append('%s: replace names %r but the row points at %r'
+                                    % (city, pf, row['photo_file']))
+                    continue
             if not (want.get('name') or '').strip():
                 # A lane may send no name at all. The place id still has to land on one row, and
                 # the file's own name has to be this row's name with the punctuation folded away
@@ -344,10 +354,10 @@ def main(argv):
         return 3
 
     log = []
-    filled_total = framed_total = noted_total = 0
+    filled_total = framed_total = noted_total = replaced_total = 0
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         stem = cityfile.resolve_city(city) or city
-        filled = framed = noted = 0
+        filled = framed = noted = replaced = 0
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             row = [r for r in rows if place_id(r.get('link')) == pid][0]
@@ -367,6 +377,30 @@ def main(argv):
                     noted += 1
                 else:
                     framed += 1
+                continue
+            if (row.get('photo_file') or '').strip() and want.get('replace'):
+                # An addendum that swaps a frame: the bytes at the row's own path are new, so the
+                # row is written even though photo_file does not change, and the log records the
+                # bytes that are now there rather than the ones that were.
+                disk_r = os.path.join(a.photos, stem, os.path.basename(row['photo_file']))
+                if not os.path.exists(disk_r):
+                    problems.append('%s: replace for %s has no file on disk'
+                                    % (city, os.path.basename(row['photo_file'])))
+                    continue
+                for k in ('credit', 'image_source', 'frame_note', 'image_license'):
+                    v = (want.get(k) or '').strip() if isinstance(want.get(k), str) else want.get(k)
+                    if v:
+                        row[k] = v
+                with open(disk_r, 'rb') as fh:
+                    blob_r = fh.read()
+                w_r, h_r = image_size(disk_r)
+                log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
+                            'photo_file': row['photo_file'], 'source_url': '',
+                            'width': w_r, 'height': h_r, 'bytes': len(blob_r),
+                            'sha256': hashlib.sha256(blob_r).hexdigest()[:16],
+                            'replaced': True,
+                            'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
+                replaced += 1
                 continue
             if (row.get('photo_file') or '').strip():
                 # A note is not an image. An addendum sent after its patch carries frame_note
@@ -418,12 +452,13 @@ def main(argv):
         filled_total += filled
         framed_total += framed
         noted_total += noted
-        print('%-16s patch %3d  filled %3d  already framed %3d  note only %3d  rows %d'
-              % (city, len(items), filled, framed, noted, len(rows)))
-        if a.apply and (filled or noted):
+        replaced_total += replaced
+        print('%-16s patch %3d  filled %3d  already framed %3d  note only %3d  replaced %3d  rows %d'
+              % (city, len(items), filled, framed, noted, replaced, len(rows)))
+        if a.apply and (filled or noted or replaced):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
-    rc = patch_counts.reconcile('photo', total, filled_total + noted_total, framed_total, 0,
-                                applying=a.apply)
+    rc = patch_counts.reconcile('photo', total, filled_total + noted_total + replaced_total,
+                                framed_total, 0, applying=a.apply)
     if a.apply and log:
         with open(LOG, 'a', encoding='utf-8') as f:
             for rec in log:
