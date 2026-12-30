@@ -69,7 +69,8 @@ def main(argv):
         for want, f in items:
             link = (want.get('link') or '').strip()
             area = (want.get('area') or '').strip()
-            note = (want.get('note') or '').strip()
+            # The lane writes the inference as area_note; earlier patches called it note.
+            note = (want.get('note') or want.get('area_note') or '').strip()
             if not link or (not area and not note):
                 problems.append('%s: a patch row names no link and no area or note' % city)
                 continue
@@ -109,16 +110,22 @@ def main(argv):
             row = ([r for r in rows if place_id(r.get('link')) == pid] if pid
                    else [r for r in rows if (r.get('link') or '').strip() == link])[0]
             if not area:
-                note = (want.get('note') or '').strip()
+                note = (want.get('note') or want.get('area_note') or '').strip()
                 if note and not (row.get('area_note') or '').strip():
                     row['area_note'] = note
                     noted += 1
                 continue
             if (row.get('area') or '').strip() == area:
                 same += 1
+                # The area is already right; the note may still be missing, which is the
+                # case when a corrected patch lands over one applied without notes.
+                note = (want.get('note') or want.get('area_note') or '').strip()
+                if note and not (row.get('area_note') or '').strip():
+                    row['area_note'] = note
+                    noted += 1
                 continue
             row['area'] = area
-            note = (want.get('note') or '').strip()
+            note = (want.get('note') or want.get('area_note') or '').strip()
             if note:
                 # a chip whose derivation is not obvious travels with its evidence; the note is
                 # written once and never overwrites a note the row already carries
