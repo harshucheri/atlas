@@ -47,7 +47,10 @@ import cityfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = '/tmp/atlas-photos'
-PLACE_ID = re.compile(r'place_id[=:]([A-Za-z0-9_-]{10,})')
+# A link spells the place id three ways: ?query_place_id=, ?q=place_id:, and the /maps/place/
+# permalink, where it rides in the data parameter as !19s<id>. Pisa's links are the third
+# shape and truncate on navigation, so the id is read out of the string, never by opening it.
+PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 MIN_W, MIN_H = 800, 500
 MIN_ROWS, MAX_ROWS = 200, 2000
 FIELDS = ('photo_file', 'photo_source', 'photo_bulk',
@@ -69,6 +72,10 @@ def slug(name):
     folded = unicodedata.normalize('NFKD', name or '')
     folded = ''.join(ch for ch in folded if not unicodedata.combining(ch))
     return re.sub(r'[^a-z0-9]+', '-', folded.lower()).strip('-')
+
+
+def base_name(want):
+    return os.path.basename((want.get('photo_file') or '').strip())
 
 
 def norm(name):
@@ -191,7 +198,18 @@ def main(argv):
             row = hits[0]
             if (row.get('photo_file') or '').strip():
                 continue                      # already framed: counted, never overwritten
-            if norm(want.get('name')) != norm(row.get('name')):
+            if not (want.get('name') or '').strip():
+                # A lane may send no name at all. The place id still has to land on one row, and
+                # the file's own name has to be this row's name with the punctuation folded away
+                # ("L'Assaggio Ristorante" -> lassaggio-ristorante.webp), so a frame for another
+                # venue cannot arrive attached to this one.
+                got = re.sub(r'[^a-z0-9]', '', os.path.splitext(base_name(want))[0])
+                exp = re.sub(r'[^a-z0-9]', '', slug(row.get('name')))
+                if not got or got != exp:
+                    problems.append('%s: %s does not name the row %r and the patch gives no name'
+                                    % (city, base_name(want), row.get('name', '')[:40]))
+                    continue
+            elif norm(want.get('name')) != norm(row.get('name')):
                 problems.append('%s: place %s is %r in the tree and %r in the patch'
                                 % (city, pid[:30], row.get('name', '')[:40], want.get('name', '')[:40]))
                 continue
