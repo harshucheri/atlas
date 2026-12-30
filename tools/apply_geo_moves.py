@@ -40,6 +40,9 @@ def main(argv):
     ap.add_argument('patch', nargs='+')
     ap.add_argument('--retired')
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--chain', action='store_true',
+                    help='the patch was cut before an earlier file in the same chain moved these cities; '
+                         'every city must then carry an explicit --expect, which replaces the sha count check')
     ap.add_argument('--expect', action='append', default=[],
                     help='city=rows the caller expects after the pass; a mismatch refuses')
     a = ap.parse_args(argv[1:])
@@ -72,12 +75,25 @@ def main(argv):
 
     cities = sorted({m['from_city'] for m in moves} | {d['from_city'] for d in deletes} |
                     {m['to_city'] for m in moves} | {d['to_city'] for d in deletes})
+    chained = a.chain
+    want_all = {}
+    for item in a.expect:
+        if '=' in item:
+            k, v = item.split('=', 1)
+            want_all[k] = int(v)
+    if chained:
+        missing = [c for c in cities if c not in want_all]
+        if missing:
+            print('REFUSING: --chain needs an --expect for every city in the patch; missing %s' % missing, file=sys.stderr)
+            return 2
     docs = {}
     for c in cities:
         doc, rows, dump, shape = cityfile.load(os.path.join(REPO, 'data', 'cities', c + '.json'))
         docs[c] = (doc, rows, dump, shape)
         old = rows_at(sha, c)
-        if len(old) != len(rows):
+        if chained:
+            print('%s: %d rows now, cut at %s with %d - checked by --expect instead' % (c, len(rows), sha[:9], len(old)))
+        elif len(old) != len(rows):
             print('REFUSING: %s had %d rows at %s and has %d now - re-cut the patch'
                   % (c, len(old), sha[:9], len(rows)), file=sys.stderr)
             return 3

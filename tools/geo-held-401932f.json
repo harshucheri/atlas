@@ -1,21 +1,42 @@
 {
  "sha": "401932f",
  "generated": "2026-12-30",
- "what": "The two moves held out of the ahmedabad/ludhiana/pune/kolkata/surat/faridabad batch: one venue recorded in two source files, so a move of both would duplicate it in the target. Held for a decision, not deleted.",
- "held": [
+ "what": "The two moves held out of the ahmedabad/ludhiana/pune/kolkata/surat/faridabad batch: one venue recorded in two source files, so a move of both would have written it into the target twice. Main's decision of 30 Dec: the copy in the nearer source city moves and every other copy deletes, ties to the lower row index in the alphabetically first source city.",
+ "decided": [
   {
-   "from_city": "jalandhar",
-   "row": 1,
-   "name": "Masti Zone - Wave Mall | Ludhiana",
-   "to_city": "ludhiana",
-   "why": "the same venue, name, address and link, sits in both jalandhar row 1 and moga row 1; moving both would write it into ludhiana twice"
-  },
+   "venue": "Masti Zone - Wave Mall | Ludhiana",
+   "moved": {
+    "from_city": "jalandhar",
+    "row_at_401932f": 1,
+    "row_when_applied": 0,
+    "to_city": "ludhiana",
+    "landed_at": 27
+   },
+   "retired": {
+    "from_city": "moga",
+    "row_at_401932f": 1,
+    "row_when_applied": 0,
+    "kept_at": "ludhiana 27"
+   },
+   "why": "jalandhar and moga are effectively equidistant from ludhiana, so the tie-break settles it: jalandhar is alphabetically first"
+  }
+ ],
+ "still_held": [
   {
-   "from_city": "moga",
-   "row": 1,
-   "name": "Masti Zone - Wave Mall | Ludhiana",
-   "to_city": "ludhiana",
-   "why": "same pair as jalandhar row 1"
+   "venue": "Sudo Play Game Zone",
+   "copies": [
+    {
+     "from_city": "tumakuru",
+     "row": 19
+    },
+    {
+     "from_city": "vijayapura",
+     "row": 21
+    }
+   ],
+   "to_city": "bengaluru",
+   "decision": "tumakuru moves, vijayapura deletes - tumakuru is the nearer of the two",
+   "why_not_applied": "waits for the bengaluru cluster to come back consolidated; not to be applied out of this record on its own"
   }
  ]
 }

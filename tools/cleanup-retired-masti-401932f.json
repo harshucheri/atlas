@@ -1,0 +1,20 @@
+{
+ "sha": "401932f",
+ "generated": "2026-12-30",
+ "count": 1,
+ "what": "One row retired outside the delivered cluster record: the moga copy of a venue that now lives in ludhiana from the jalandhar copy.",
+ "retired": [
+  {
+   "city": "moga",
+   "row": 0,
+   "row_at_401932f": 1,
+   "name": "Masti Zone - Wave Mall | Ludhiana",
+   "kept_as": {
+    "city": "ludhiana",
+    "row": 27,
+    "name": "Masti Zone - Wave Mall | Ludhiana"
+   },
+   "why": "one venue recorded in both jalandhar and moga; the nearer source city moves and the other copy deletes"
+  }
+ ]
+}
