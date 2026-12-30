@@ -4090,14 +4090,14 @@ async function renderCity(slug, tab, area) {
 
     if (!tabRows.length) {
       const label = kindMeta(kind).plural;
-      rail.innerHTML = ''; rail.hidden = true;
+      picker.innerHTML = ''; picker.hidden = true;
       list.append(h('div', { class: 'empty' },
         h('h2', null, `No ${label} here yet`),
         h('p', null, `Nothing in ${entry.city} is filed under ${label} yet.`)));
       return;
     }
     if (!shown.length) {
-      rail.innerHTML = ''; rail.hidden = true;
+      picker.innerHTML = ''; picker.hidden = true;
       /* The bar is the list now, so a city can hold rows and draw none. That is
          not an empty tab and must not read as one: say how many places are being
          held back and why, in plain words, because a blank page looks like a bug
