@@ -142,7 +142,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Prashant+Mhatre+Swimming+Academy/data=!4m7!3m6!1s0x3be7c9737f5b82c3:0xbc7ea3eb81b79593!8m2!3d19.1090166!4d72.8895433!16s%2Fg%2F11h4z17gyv",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Swimming pool in Andheri East open for lap swimming and lessons.",
@@ -152,68 +152,47 @@
   "area_clean": "Andheri East",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "tue": [
-    [
-     "06:00",
-     "10:00"
-    ],
-    [
-     "16:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "10:00"
-    ],
-    [
-     "16:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
-     "06:00",
-     "10:00"
-    ],
-    [
-     "16:00",
-     "22:00"
+     "10:00",
+     "16:00"
     ]
    ],
    "fri": [
     [
-     "06:00",
-     "10:00"
-    ],
-    [
-     "16:00",
-     "22:00"
+     "10:00",
+     "16:00"
     ]
    ],
    "sat": [
     [
-     "06:00",
-     "10:00"
-    ],
-    [
-     "16:00",
-     "22:00"
+     "10:00",
+     "16:00"
     ]
    ],
    "sun": [
     [
-     "06:00",
-     "10:00"
-    ],
-    [
-     "16:00",
-     "22:00"
+     "10:00",
+     "16:00"
     ]
    ],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "16:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "16:00"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7c9737f5b82c3:0xbc7ea3eb81b79593",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on tue,wed,thu,fri,sat,sun; previous week was {\"tue\": [[\"06:00\", \"10:00\"], [\"16:00\", \"22:00\"]], \"wed\": [[\"06:00\", \"10:00\"], [\"16:00\", \"22:00\"]], \"thu\": [[\"06:00\", \"10:00\"], [\"16:00\", \"22:00\"]], \"fri\": [[\"06:00\", \"10:00\"], [\"16:00\", \"22:00\"]], \"sat\": [[\"06:00\", \"10:00\"], [\"16:00\", \"22:00\"]], \"sun\": [[\"06:00\", \"10:00\"], [\"16:00\", \"22:00\"]], \"mon\": []}"
  },
  {
   "name": "Lucky Sports Hub",
@@ -229,7 +208,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Lucky+Sports+Hub/data=!4m7!3m6!1s0x3be7c97495f1abe1:0x3fae0a3943f082f6!8m2!3d19.1089712!4d72.8906221!16s%2Fg%2F11ylc11zjf",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Multi-sport courts in Andheri East, slots from ₹800.",
@@ -239,24 +218,6 @@
   "area_clean": "Andheri East",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "tue": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "wed": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
    "thu": [
     [
      "00:00",
@@ -280,8 +241,29 @@
      "00:00",
      "24:00"
     ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c97495f1abe1:0x3fae0a3943f082f6",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Five Nine Turf",
@@ -297,7 +279,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Five+Nine+Turf/data=!4m7!3m6!1s0x3be7c92226152917:0xd32094bd18f5fc24!8m2!3d19.1091081!4d72.8835519!16s%2Fg%2F11nmp2h_j_",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Turf ground in Marol, Andheri East, booked by the hour.",
@@ -307,24 +289,6 @@
   "area_clean": "Andheri East",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "tue": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "wed": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
    "thu": [
     [
      "00:00",
@@ -348,8 +312,29 @@
      "00:00",
      "24:00"
     ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c92226152917:0xd32094bd18f5fc24",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Kondivite - Buddhist Caves",
@@ -494,7 +479,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Game+Craft/data=!4m7!3m6!1s0x3be7c9c154411e13:0x39d24fa1c3c52182!8m2!3d19.1278294!4d72.8291873!16s%2Fg%2F11wvfq8s4l",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Gaming cafe with PC and console stations in Andheri West, ₹100.",
@@ -504,24 +489,6 @@
   "area_clean": "Andheri West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "tue": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "wed": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
    "thu": [
     [
      "00:00",
@@ -545,8 +512,29 @@
      "00:00",
      "24:00"
     ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c9c154411e13:0x39d24fa1c3c52182",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Dave & Buster's | Infiniti Mall - Andheri",
@@ -562,7 +550,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Dave+%26+Buster%27s+Mumbai/data=!4m7!3m6!1s0x3be7b792c1fc922b:0x289d988cffdda1ce!8m2!3d19.1413138!4d72.8311369!16s%2Fg%2F11x967rm15",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Arcade games and bowling at Infiniti Mall, Andheri West, ₹99.",
@@ -572,24 +560,6 @@
   "area_clean": "Andheri West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "00:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "00:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "00:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -613,13 +583,34 @@
      "11:00",
      "00:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "00:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "00:00"
+    ]
    ]
   },
   "branch_proven": {
    "km": 0.03,
    "at": "Infiniti Mall, Andheri",
    "source": "resolver geometry pass, 29 Dec"
-  }
+  },
+  "resolved_place_id": "0x3be7b792c1fc922b:0x289d988cffdda1ce",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "AVI Smart Park",
@@ -635,7 +626,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/AVI+Smart+Park/data=!4m7!3m6!1s0x3be7b7daa33a7b75:0x4993c94ea47c3911!8m2!3d19.129079!4d72.8279361!16s%2Fg%2F11vzxq3djt",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Kids play park in Andheri West with rides and play equipment, ₹900.",
@@ -645,24 +636,6 @@
   "area_clean": "Andheri West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -686,8 +659,29 @@
      "11:00",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b7daa33a7b75:0x4993c94ea47c3911",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Leo Tennis Academy",
@@ -793,7 +787,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/The+Game+Palacio/data=!4m7!3m6!1s0x3be7c916712e22d1:0x4d1f6c997460c88c!8m2!3d19.0605375!4d72.8344829!16s%2Fg%2F11nylrl06k",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Bowling alley and arcade in Bandra West, ₹944.",
@@ -803,24 +797,6 @@
   "area_clean": "Bandra West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "01:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "01:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "01:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -844,13 +820,34 @@
      "11:00",
      "01:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "01:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:30"
+    ]
    ]
   },
   "branch_proven": {
    "km": 0.53,
    "at": "Bandra West",
    "source": "resolver geometry pass, 29 Dec"
-  }
+  },
+  "resolved_place_id": "0x3be7c916712e22d1:0x4d1f6c997460c88c",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "SGNP Nature Treasure Hunt",
@@ -889,7 +886,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Water+Kingdom+by+EsselWorld/data=!4m7!3m6!1s0x3be7b158c07de9a1:0x32baf35dc9c8af10!8m2!3d19.2314895!4d72.8075257!16s%2Fg%2F11byl2xp6l",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Water park with slides, a wave pool and rain dance, ₹1,294.",
@@ -899,24 +896,6 @@
   "area_clean": "Borivali West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -940,8 +919,29 @@
      "10:00",
      "18:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b158c07de9a1:0x32baf35dc9c8af10",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Essel World Bird Park",
@@ -957,7 +957,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/EsselWorld+Bird+Park/data=!4m7!3m6!1s0x3be7b158a9b42d19:0x2ce238927158ba4d!8m2!3d19.2357926!4d72.8033874!16s%2Fg%2F11g8xbzvpy",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Walk-through bird park with aviaries and bird shows, ₹400.",
@@ -967,24 +967,6 @@
   "area_clean": "Borivali West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -1008,8 +990,29 @@
      "10:00",
      "18:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b158a9b42d19:0x2ce238927158ba4d",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "EsselWorld Fish Paradise",
@@ -1025,7 +1028,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/EsselWorld+Fish+Paradise/data=!4m7!3m6!1s0x3be7b1a98078cb3b:0xbab2c8bfb6bcf21c!8m2!3d19.2338625!4d72.8044459!16s%2Fg%2F11nqq12003",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Walk-through aquarium with freshwater and marine tanks, ₹500.",
@@ -1036,24 +1039,6 @@
   "area_clean": "Borivali West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -1077,8 +1062,29 @@
      "10:00",
      "18:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b1a98078cb3b:0xbab2c8bfb6bcf21c",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "India Boats",
@@ -1094,7 +1100,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/India+Boats/data=!4m7!3m6!1s0x3be7d17e69137509:0xce3e04cbafedb34f!8m2!3d18.9218381!4d72.8336751!16s%2Fg%2F11g4hmbyjt",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Private yacht charters from Jetty No. 5 at the Gateway of India, ₹8,999.",
@@ -1104,24 +1110,6 @@
   "area_clean": "Colaba",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "09:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "09:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "09:00",
@@ -1145,8 +1133,29 @@
      "09:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "22:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7d17e69137509:0xce3e04cbafedb34f",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Midnight Cycling Mumbai - Treks and Trails",
@@ -1226,7 +1235,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Gamera/data=!4m7!3m6!1s0x3be7c1004f13ac5d:0x607c607596fd2746!8m2!3d19.1206817!4d73.00747!16s%2Fg%2F11xcy0s1b0",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Arcade with VR and video games in Ghansoli, ₹149.",
@@ -1236,24 +1245,6 @@
   "area_clean": "Ghansoli",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1277,8 +1268,29 @@
      "11:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c1004f13ac5d:0x607c607596fd2746",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Jus Jumpin | R City Mall | Mumbai",
@@ -1294,7 +1306,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Jus+Jumpin+%7C%7C+Kids+Activity+%26+Soft+Play+Zone/data=!4m7!3m6!1s0x3be7c72e3f79e581:0x329bfdf93fbaa010!8m2!3d19.0999483!4d72.9168899!16s%2Fg%2F11yspfmj5w",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Trampoline park at R City Mall, Ghatkopar, ₹750.",
@@ -1304,24 +1316,6 @@
   "area_clean": "Ghatkopar West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1345,13 +1339,34 @@
      "11:00",
      "21:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:30"
+    ]
    ]
   },
   "branch_proven": {
    "km": 0.04,
    "at": "R City Mall",
    "source": "resolver geometry pass, 29 Dec"
-  }
+  },
+  "resolved_place_id": "0x3be7c72e3f79e581:0x329bfdf93fbaa010",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Snow Kingdom | Mumbai",
@@ -1367,7 +1382,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Snow+Kingdom+%28Mumbai%29/data=!4m7!3m6!1s0x3be7c7cf58fb7689:0x981149f839504678!8m2!3d19.0995978!4d72.9159242!16s%2Fg%2F11df0m4vfc",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor snow park with snow slides and a snow play area, ₹700.",
@@ -1377,24 +1392,6 @@
   "area_clean": "Ghatkopar West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1418,8 +1415,29 @@
      "11:00",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c7cf58fb7689:0x981149f839504678",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "KidZania | Mumbai",
@@ -1498,7 +1516,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/KidZania+Mumbai/data=!4m7!3m6!1s0x3be7c7c8ac3720db:0x96250075b4db6a9a!8m2!3d19.0998014!4d72.9169863!16s%2Fg%2F11btww352r",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Open-house entry to the KidZania role-play city, ₹1,416.",
@@ -1508,18 +1526,6 @@
   "area_clean": "Ghatkopar West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "tue": [
-    [
-     "10:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -1544,8 +1550,23 @@
      "21:00"
     ]
    ],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Jungle Adventure Park",
@@ -1561,7 +1582,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Jungle+Adventure+Park/data=!4m7!3m6!1s0x3be7cf94f58fefc5:0x1773183de59575fa!8m2!3d18.957074!4d72.8149666!16s%2Fg%2F11wfkdl0c8",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Children's amusement centre at Girgaon Chowpatty with rides and play equipment, ₹200.",
@@ -1571,24 +1592,6 @@
   "area_clean": "Girgaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1612,8 +1615,29 @@
      "11:00",
      "21:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:30"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7cf94f58fefc5:0x1773183de59575fa",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "SHOTT | NESCO Mumbai",
@@ -1629,7 +1653,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/SHOTT+Nesco/data=!4m7!3m6!1s0x3be7b7007f9f23cb:0xcf9517b4415b77c!8m2!3d19.1513501!4d72.8536987!16s%2Fg%2F11ydd34k58",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Bowling, arcade games and food at NESCO, Goregaon, ₹131.",
@@ -1639,24 +1663,6 @@
   "area_clean": "Goregaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "01:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "01:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "01:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1680,8 +1686,29 @@
      "11:00",
      "01:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "01:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "01:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b7007f9f23cb:0xcf9517b4415b77c",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Play 'N' Learn - Oberoi Mall | Mumbai",
@@ -1697,7 +1724,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Play+%27N%27+Learn+%2C+Oberoi+Mall+Mumbai/data=!4m7!3m6!1s0x3be7b74851be3591:0xc4038b25c3d0f541!8m2!3d19.1741057!4d72.8605071!16s%2Fg%2F11sxyp5xm9",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor play-and-learn zone at Oberoi Mall, Goregaon, ₹800.",
@@ -1707,24 +1734,6 @@
   "area_clean": "Goregaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -1748,8 +1757,29 @@
      "11:00",
      "21:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:30"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b74851be3591:0xc4038b25c3d0f541",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Mumbai Filmcity Tour with Bollywood Park",
@@ -1833,7 +1863,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Gold+Vision+Shooting+Academy/data=!4m7!3m6!1s0x3be7b7a600d519bf:0x9ab91bd08056d244!8m2!3d19.1544081!4d72.8441129!16s%2Fg%2F11q4h_rwg1",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Air pistol and rifle shooting range with crash courses, ₹799.",
@@ -1843,18 +1873,6 @@
   "area_clean": "Goregaon West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "tue": [
-    [
-     "08:00",
-     "22:30"
-    ]
-   ],
-   "wed": [
-    [
-     "08:00",
-     "22:30"
-    ]
-   ],
    "thu": [
     [
      "08:00",
@@ -1879,8 +1897,23 @@
      "22:30"
     ]
    ],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "22:30"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7b7a600d519bf:0x9ab91bd08056d244",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "TSG Sports Arena | Harmony Mall",
@@ -1896,7 +1929,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/TSG+Sports+Arena+%40+Harmony+Mall/data=!4m7!3m6!1s0x3be7b75eafde3bc7:0x30a43c2532fddfd0!8m2!3d19.1574302!4d72.8348666!16s%2Fg%2F11t_yglv_r",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor sports arena at Harmony Mall, Goregaon West, booked by the hour.",
@@ -1906,6 +1939,30 @@
   "area_clean": "Goregaon West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
    "mon": [
     [
      "00:00",
@@ -1923,32 +1980,11 @@
      "00:00",
      "24:00"
     ]
-   ],
-   "thu": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "fri": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "sat": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "sun": [
-    [
-     "00:00",
-     "24:00"
-    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b75eafde3bc7:0x30a43c2532fddfd0",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "SkyJumper Amusement Park | Ambernath",
@@ -2351,7 +2387,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/BOUNCE+Inc+Mumbai/data=!4m7!3m6!1s0x3be7b740dbc13477:0xfe64bab56bf09db0!8m2!3d19.184753!4d72.8341927!16s%2Fg%2F11h5m5ypjx",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor trampoline park with wall-to-wall trampolines and foam pits, ₹799.",
@@ -2361,24 +2397,6 @@
   "area_clean": "Malad West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -2402,8 +2420,29 @@
      "10:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b740dbc13477:0xfe64bab56bf09db0",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Mihir Sen Sports Complex",
@@ -2419,7 +2458,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Mihir+Sen+Sports+Complex/data=!4m7!3m6!1s0x3be7b1367f7b39d3:0x405da45421b5cd5d!8m2!3d19.2638528!4d72.8739754!16s%2Fg%2F11v5tjdcp0",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Sports complex in Mira Road with courts and grounds for hire.",
@@ -2429,24 +2468,6 @@
   "area_clean": "",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "23:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "23:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "23:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -2470,8 +2491,29 @@
      "06:00",
      "23:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "23:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b1367f7b39d3:0x405da45421b5cd5d",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Royal Garden",
@@ -2579,7 +2621,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Imagicaa/data=!4m7!3m6!1s0x3be8062553ab1ead:0x2e7e55c634a33f71!8m2!3d18.7679561!4d73.2823395!16s%2Fm%2F0pb5r_7",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Theme park near Lonavala with rides, shows and a water park, ₹589.",
@@ -2591,24 +2633,6 @@
   "area_clean": "",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "19:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "19:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "19:30"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -2632,10 +2656,31 @@
      "11:00",
      "19:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "19:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "19:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "19:30"
+    ]
    ]
   },
   "day_trip": true,
-  "day_trip_km": 24.8
+  "day_trip_km": 24.8,
+  "resolved_place_id": "0x3be8062553ab1ead:0x2e7e55c634a33f71",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Wet n Joy | Glow Garden, Water Park & Amusement Park",
@@ -2673,7 +2718,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/BK+Waterpark/data=!4m7!3m6!1s0x3be7bf8bb6798f7f:0x2aacf2e74b33985c!8m2!3d19.151028!4d73.0601435!16s%2Fg%2F11b7hg9kk2",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Water park with slides and a wave pool in Padle Gaon, ₹849.",
@@ -2683,24 +2728,6 @@
   "area_clean": "Padle Gaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -2724,8 +2751,29 @@
      "10:00",
      "18:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7bf8bb6798f7f:0x2aacf2e74b33985c",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Visava Amusement Park & Resort | Panvel",
@@ -2765,7 +2813,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/No+Escape+Room+Powai+-+Local+Mystery+room/data=!4m7!3m6!1s0x3be7c7c1570d1acb:0x457ffc026be67aa8!8m2!3d19.1237391!4d72.9101427!16s%2Fg%2F11vrcl0pxs",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Escape room and mystery room challenges in Powai, ₹850.",
@@ -2775,24 +2823,6 @@
   "area_clean": "Powai",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:30",
-     "21:30"
-    ]
-   ],
-   "tue": [
-    [
-     "11:30",
-     "21:30"
-    ]
-   ],
-   "wed": [
-    [
-     "11:30",
-     "21:30"
-    ]
-   ],
    "thu": [
     [
      "11:30",
@@ -2816,8 +2846,29 @@
      "11:30",
      "21:30"
     ]
+   ],
+   "mon": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "11:30",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "11:30",
+     "21:30"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c7c1570d1acb:0x457ffc026be67aa8",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Mini Mandir Making Powai Mumbai",
@@ -2946,7 +2997,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Rage+Room+Mumbai/data=!4m7!3m6!1s0x3be7c9000be4fe17:0x4b1987ce83f1aad1!8m2!3d19.1006113!4d72.8800232!16s%2Fg%2F11vryj6cnd",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Rage room where you smash crockery and old electronics, ₹500.",
@@ -2956,44 +3007,47 @@
   "area_clean": "Saki Naka",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "tue": [
-    [
-     "09:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
-     "09:00",
+     "10:00",
      "21:00"
     ]
    ],
    "fri": [
     [
-     "09:00",
+     "10:00",
      "21:00"
     ]
    ],
    "sat": [
     [
-     "09:00",
+     "10:00",
      "21:00"
     ]
    ],
    "sun": [
     [
-     "09:00",
+     "10:00",
      "21:00"
     ]
    ],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7c9000be4fe17:0x4b1987ce83f1aad1",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on tue,wed,thu,fri,sat,sun; previous week was {\"tue\": [[\"09:00\", \"21:00\"]], \"wed\": [[\"09:00\", \"21:00\"]], \"thu\": [[\"09:00\", \"21:00\"]], \"fri\": [[\"09:00\", \"21:00\"]], \"sat\": [[\"09:00\", \"21:00\"]], \"sun\": [[\"09:00\", \"21:00\"]], \"mon\": []}"
  },
  {
   "name": "The Spirit Field Cricket Turf",
@@ -3009,7 +3063,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/The+Spirit+Field/data=!4m7!3m6!1s0x3be7c92bc3bfb647:0xef4180fd3aeb91cf!8m2!3d19.0989813!4d72.879392!16s%2Fg%2F11h6m8jf8m",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Cricket turf in Saki Naka booked by the hour.",
@@ -3017,6 +3071,30 @@
   "area_clean": "Saki Naka",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
    "mon": [
     [
      "00:00",
@@ -3034,37 +3112,16 @@
      "00:00",
      "24:00"
     ]
-   ],
-   "thu": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "fri": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "sat": [
-    [
-     "00:00",
-     "24:00"
-    ]
-   ],
-   "sun": [
-    [
-     "00:00",
-     "24:00"
-    ]
    ]
   },
   "photo_file": "photos/mumbai/the-spirit-field-cricket-turf.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps",
   "image_license": "",
-  "image_source": "https://maps.google.com/?cid=17240202673654567375"
+  "image_source": "https://maps.google.com/?cid=17240202673654567375",
+  "resolved_place_id": "0x3be7c92bc3bfb647:0xef4180fd3aeb91cf",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Juice Adventures",
@@ -3104,7 +3161,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Urban+padel+%26+pickleball+-+Powai+-Vikhroli/data=!4m7!3m6!1s0x3be7c768d40af889:0xb27017c25c7813a5!8m2!3d19.1156987!4d72.9170135!16s%2Fg%2F11ml9h2n37",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Padel and pickleball courts in Powai, booked by the hour.",
@@ -3114,24 +3171,6 @@
   "area_clean": "Vikhroli West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "02:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "02:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "02:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -3155,8 +3194,29 @@
      "06:00",
      "02:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "02:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "02:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "02:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c768d40af889:0xb27017c25c7813a5",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Magnum Water Park & Resort",
@@ -3196,7 +3256,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Wheelofit/data=!4m7!3m6!1s0x3be7b71b2f9f0f63:0x9ae7d5b22958f246!8m2!3d19.0084084!4d72.8218642!16s%2Fg%2F11vbs0dsj2",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Guided midnight cycle ride along the Worli sea face, ₹149.",
@@ -3207,24 +3267,6 @@
   "area_clean": "Worli",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "17:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "17:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "17:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -3243,8 +3285,29 @@
      "17:00"
     ]
    ],
-   "sun": []
-  }
+   "sun": [],
+   "mon": [
+    [
+     "11:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "17:00"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7b71b2f9f0f63:0x9ae7d5b22958f246",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Bandra Worli Sealink View Point",
@@ -4086,7 +4149,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Mahakali+Caves/data=!4m7!3m6!1s0x3be7c82074c3942f:0x20ac48d1ab4e8ed7!8m2!3d19.1300798!4d72.8731738",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -4101,24 +4164,6 @@
   "area_clean": "Andheri East",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "09:00",
-     "17:00"
-    ]
-   ],
-   "tue": [
-    [
-     "09:00",
-     "17:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:00",
-     "17:00"
-    ]
-   ],
    "thu": [
     [
      "09:00",
@@ -4142,8 +4187,29 @@
      "09:00",
      "17:00"
     ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "17:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c82074c3942f:0x20ac48d1ab4e8ed7",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Lokhandwala Market",
@@ -4482,7 +4548,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Jari+Mari+Mata+Temple/data=!4m7!3m6!1s0x3be7c912e2f3c275:0xb9617d23847dd86d!8m2!3d19.0569733!4d72.8364726!16s%2Fg%2F1tfbrbwq",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -4493,36 +4559,6 @@
   "area_clean": "Bandra West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "08:00",
-     "12:30"
-    ],
-    [
-     "15:00",
-     "20:30"
-    ]
-   ],
-   "tue": [
-    [
-     "08:00",
-     "12:30"
-    ],
-    [
-     "15:00",
-     "20:30"
-    ]
-   ],
-   "wed": [
-    [
-     "08:00",
-     "12:30"
-    ],
-    [
-     "15:00",
-     "20:30"
-    ]
-   ],
    "thu": [
     [
      "08:00",
@@ -4562,8 +4598,41 @@
      "15:00",
      "20:30"
     ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "15:00",
+     "20:30"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c912e2f3c275:0xb9617d23847dd86d",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Bandra hill road market",
@@ -4628,7 +4697,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Linking+Road+Market/data=!4m7!3m6!1s0x3be7c9ca185602d1:0x38fb62625d82de7d!8m2!3d19.0653716!4d72.834428!16s%2Fg%2F11ghf7ykvm",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -4639,24 +4708,6 @@
   "area_clean": "Bandra West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -4680,8 +4731,29 @@
      "11:00",
      "22:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c9ca185602d1:0x38fb62625d82de7d",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Sion Hillock Fort",
@@ -4697,7 +4769,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sion+Hillock+Fort/data=!4m7!3m6!1s0x3be7c8cee87a9f77:0x662e461e1dd9a04b!8m2!3d19.0465923!4d72.8676819!16s%2Fg%2F11f7hj285l",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -4708,36 +4780,6 @@
   "area_clean": "Bandra West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "12:00"
-    ],
-    [
-     "16:00",
-     "20:30"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "12:00"
-    ],
-    [
-     "16:00",
-     "20:30"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "12:00"
-    ],
-    [
-     "16:00",
-     "20:30"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -4777,8 +4819,41 @@
      "16:00",
      "20:30"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7c8cee87a9f77:0x662e461e1dd9a04b",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Bombay Bazar",
@@ -4861,7 +4936,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Gandhi+Market/data=!4m7!3m6!1s0x3be7cf2ea1b465a9:0x1348a1a8ac24bb2f!8m2!3d19.0315155!4d72.8587135!16s%2Fg%2F1txc5hvs",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -4909,7 +4984,9 @@
     ]
    ],
    "sun": []
-  }
+  },
+  "hours_hold": "reverify",
+  "hours_note": "reverify: the re-read returned a weekday label set that does not cover all seven days, so the shipped week could not be confirmed"
  },
  {
   "name": "Sea link view point",
@@ -5399,7 +5476,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Kanheri+Caves/data=!4m7!3m6!1s0x3be7b9e6e177d16d:0xf5677ab36922b95f!8m2!3d19.2078604!4d72.9048071",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -5414,18 +5491,6 @@
   "area_clean": "Borivali East",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "tue": [
-    [
-     "08:00",
-     "17:30"
-    ]
-   ],
-   "wed": [
-    [
-     "08:00",
-     "17:30"
-    ]
-   ],
    "thu": [
     [
      "08:00",
@@ -5450,8 +5515,23 @@
      "17:30"
     ]
    ],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "08:00",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "17:30"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7b9e6e177d16d:0xf5677ab36922b95f",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Sanjay Gandhi National Park",
@@ -5467,7 +5547,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sanjay+Gandhi+National+Park/data=!4m7!3m6!1s0x3be7b0c88c663f99:0xd3d9a423d95dbc06!8m2!3d19.232779!4d72.8717923!16s%2Fg%2F11g718q5tq",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -5480,18 +5560,6 @@
   "area_clean": "Borivali East",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "tue": [
-    [
-     "08:00",
-     "17:00"
-    ]
-   ],
-   "wed": [
-    [
-     "08:00",
-     "17:00"
-    ]
-   ],
    "thu": [
     [
      "08:00",
@@ -5516,8 +5584,23 @@
      "17:00"
     ]
    ],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "17:00"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7b0c88c663f99:0xd3d9a423d95dbc06",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Sunset Point",
@@ -5557,7 +5640,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Global+Vipassana+Pagoda/data=!4m7!3m6!1s0x3be7b158222067c7:0x4ce86be376e098ba!8m2!3d19.2282034!4d72.8058891!16s%2Fm%2F026krwc",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -5572,24 +5655,6 @@
   "area_clean": "Borivali West",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "09:00",
-     "19:00"
-    ]
-   ],
-   "tue": [
-    [
-     "09:00",
-     "19:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:00",
-     "19:00"
-    ]
-   ],
    "thu": [
     [
      "09:00",
@@ -5613,8 +5678,29 @@
      "09:00",
      "19:00"
     ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b158222067c7:0x4ce86be376e098ba",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Water Kingdom by EsselWorld",
@@ -6467,7 +6553,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Chhatrapati+Shivaji+Maharaj+Vastu+Sangrahalaya/data=!4m7!3m6!1s0x3be7d1c3eaf8b127:0x44e72610553e9253!8m2!3d18.9269015!4d72.8326916",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -6481,24 +6567,6 @@
   "area_clean": "Colaba Causeway",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:15",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:15",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:15",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "10:15",
@@ -6522,8 +6590,29 @@
      "10:15",
      "18:00"
     ]
+   ],
+   "mon": [
+    [
+     "10:15",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:15",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:15",
+     "18:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7d1c3eaf8b127:0x44e72610553e9253",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Rajabai Clock Tower Mumbai",
@@ -6689,7 +6778,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Jehangir+Art+Gallery/data=!4m7!3m6!1s0x3be7d1c3ba603009:0x760bf8abce5639f6!8m2!3d18.9273983!4d72.8316856",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -6700,24 +6789,6 @@
   "area_clean": "Colaba Causeway",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
    "thu": [
     [
      "11:00",
@@ -6741,13 +6812,34 @@
      "11:00",
      "19:00"
     ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "19:00"
+    ]
    ]
   },
   "photo_file": "photos/mumbai/jehangir-art-gallery.webp",
   "photo_source": "google-maps-place",
   "credit": "Google Maps",
   "image_license": "",
-  "image_source": "https://www.google.com/maps/place/Jehangir+Art+Gallery/@18.9273983,72.8316856,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7d1c3ba603009:0x760bf8abce5639f6!8m2!3d18.9273983!4d72.8316856!16zL20vMDU0ODdu"
+  "image_source": "https://www.google.com/maps/place/Jehangir+Art+Gallery/@18.9273983,72.8316856,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7d1c3ba603009:0x760bf8abce5639f6!8m2!3d18.9273983!4d72.8316856!16zL20vMDU0ODdu",
+  "resolved_place_id": "0x3be7d1c3ba603009:0x760bf8abce5639f6",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Hutatma Memorial Statue",
@@ -6921,7 +7013,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Manish+Market/data=!4m7!3m6!1s0x3be7ce3b45a3ffff:0xf6db63710a9c2cea!8m2!3d18.9470709!4d72.8355632!16s%2Fg%2F11dym7kw8t",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -6932,24 +7024,6 @@
   "area_clean": "Colaba Causeway",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "22:00"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -6968,8 +7042,29 @@
      "22:00"
     ]
    ],
-   "sun": []
-  }
+   "sun": [],
+   "mon": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:00"
+    ]
+   ]
+  },
+  "resolved_place_id": "0x3be7ce3b45a3ffff:0xf6db63710a9c2cea",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Fort George",
@@ -7464,7 +7559,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shree+Babulnath+Mandir%2C+Mumbai/data=!4m7!3m6!1s0x3be7ce0966bc544b:0x4ef0294279e779d!8m2!3d18.958776!4d72.8085168",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -7602,7 +7697,8 @@
     ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "reverify: the re-read needed the See more hours control, which the harness did not read, so the shipped week could not be confirmed",
+  "hours_hold": "reverify"
  },
  {
   "name": "ISKCON Chowpatty (Sri Sri Radha Gopinath Mandir)",
@@ -7618,7 +7714,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/ISKCON+Chowpatty+%28Sri+Sri+Radha+Gopinath+Mandir%29/data=!4m7!3m6!1s0x3be7ce149515d2bf:0xf3fa5a603c457435!8m2!3d18.9576799!4d72.8097855!16s%2Fg%2F1td7rm3x",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -7629,84 +7725,6 @@
   "area_clean": "Girgaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "05:00",
-     "05:30"
-    ],
-    [
-     "07:45",
-     "08:15"
-    ],
-    [
-     "10:00",
-     "10:30"
-    ],
-    [
-     "12:30",
-     "13:00"
-    ],
-    [
-     "16:30",
-     "17:00"
-    ],
-    [
-     "19:00",
-     "19:30"
-    ]
-   ],
-   "tue": [
-    [
-     "05:00",
-     "05:30"
-    ],
-    [
-     "07:45",
-     "08:15"
-    ],
-    [
-     "10:00",
-     "10:30"
-    ],
-    [
-     "12:30",
-     "13:00"
-    ],
-    [
-     "16:30",
-     "17:00"
-    ],
-    [
-     "19:00",
-     "19:30"
-    ]
-   ],
-   "wed": [
-    [
-     "05:00",
-     "05:30"
-    ],
-    [
-     "07:45",
-     "08:15"
-    ],
-    [
-     "10:00",
-     "10:30"
-    ],
-    [
-     "12:30",
-     "13:00"
-    ],
-    [
-     "16:30",
-     "17:00"
-    ],
-    [
-     "19:00",
-     "19:30"
-    ]
-   ],
    "thu": [
     [
      "05:00",
@@ -7714,11 +7732,11 @@
     ],
     [
      "07:45",
-     "08:15"
+     "09:30"
     ],
     [
      "10:00",
-     "10:30"
+     "11:50"
     ],
     [
      "12:30",
@@ -7726,11 +7744,15 @@
     ],
     [
      "16:30",
-     "17:00"
+     "18:25"
     ],
     [
      "19:00",
-     "19:30"
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
     ]
    ],
    "fri": [
@@ -7740,11 +7762,11 @@
     ],
     [
      "07:45",
-     "08:15"
+     "09:30"
     ],
     [
      "10:00",
-     "10:30"
+     "11:50"
     ],
     [
      "12:30",
@@ -7752,11 +7774,15 @@
     ],
     [
      "16:30",
-     "17:00"
+     "18:25"
     ],
     [
      "19:00",
-     "19:30"
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
     ]
    ],
    "sat": [
@@ -7766,11 +7792,11 @@
     ],
     [
      "07:45",
-     "08:15"
+     "09:30"
     ],
     [
      "10:00",
-     "10:30"
+     "11:50"
     ],
     [
      "12:30",
@@ -7778,11 +7804,15 @@
     ],
     [
      "16:30",
-     "17:00"
+     "18:25"
     ],
     [
      "19:00",
-     "19:30"
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
     ]
    ],
    "sun": [
@@ -7792,11 +7822,29 @@
     ],
     [
      "07:45",
-     "08:15"
+     "09:30"
     ],
     [
      "10:00",
-     "10:30"
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "05:30"
+    ],
+    [
+     "07:45",
+     "09:30"
+    ],
+    [
+     "10:00",
+     "11:50"
     ],
     [
      "12:30",
@@ -7804,15 +7852,81 @@
     ],
     [
      "16:30",
-     "17:00"
+     "18:25"
     ],
     [
      "19:00",
-     "19:30"
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "05:30"
+    ],
+    [
+     "07:45",
+     "09:30"
+    ],
+    [
+     "10:00",
+     "11:50"
+    ],
+    [
+     "12:30",
+     "13:00"
+    ],
+    [
+     "16:30",
+     "18:25"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "05:30"
+    ],
+    [
+     "07:45",
+     "09:30"
+    ],
+    [
+     "10:00",
+     "11:50"
+    ],
+    [
+     "12:30",
+     "13:00"
+    ],
+    [
+     "16:30",
+     "18:25"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ],
+    [
+     "20:50",
+     "21:05"
     ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "re-read at the row's own feature id (?ftid=); week changed on mon,tue,wed,thu,fri,sat,sun; previous week was {\"mon\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]], \"tue\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]], \"wed\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]], \"thu\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]], \"fri\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]], \"sat\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]], \"sun\": [[\"05:00\", \"05:30\"], [\"07:45\", \"08:15\"], [\"10:00\", \"10:30\"], [\"12:30\", \"13:00\"], [\"16:30\", \"17:00\"], [\"19:00\", \"19:30\"]]}",
+  "resolved_place_id": "0x3be7ce149515d2bf:0xf3fa5a603c457435",
+  "hours_source": "google_maps"
  },
  {
   "name": "Babu Amichand Panalal Adishwarji Shwetambar Jain Temple",
@@ -7828,7 +7942,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Babu+Amichand+Panalal+Adishwarji+Shwetambar+Jain+Temple/data=!4m7!3m6!1s0x3be7cdfce5d4183d:0x65b900f42c8f1413!8m2!3d18.9491918!4d72.798893!16s%2Fg%2F11bvt8kdwc",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -7839,24 +7953,6 @@
   "area_clean": "Girgaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -7880,9 +7976,29 @@
      "06:00",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "21:00"
+    ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged",
+  "resolved_place_id": "0x3be7cdfce5d4183d:0x65b900f42c8f1413",
+  "hours_source": "google_maps"
  },
  {
   "name": "Shri Mahalakshmi Devi Temple",
@@ -7898,7 +8014,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Mahalakshmi+Devi+Temple/data=!4m7!3m6!1s0x3be7ce6ce5383ed1:0xe20c7a512463dd62!8m2!3d18.9774442!4d72.8064233",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -7980,7 +8096,8 @@
     ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "reverify: the re-read needed the See more hours control, which the harness did not read, so the shipped week could not be confirmed",
+  "hours_hold": "reverify"
  },
  {
   "name": "Shri Mumba Devi",
@@ -7996,7 +8113,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Mumba+Devi/data=!4m7!3m6!1s0x3be7cfecc763321b:0x9853129a582225b2!8m2!3d18.951962!4d72.8307607",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -8007,24 +8124,6 @@
   "area_clean": "Girgaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:30",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:30",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:30",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "06:30",
@@ -8048,9 +8147,29 @@
      "06:30",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:30",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "21:00"
+    ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged",
+  "resolved_place_id": "0x3be7cfecc763321b:0x9853129a582225b2",
+  "hours_source": "google_maps"
  },
  {
   "name": "Kalbadevi Temple",
@@ -8397,7 +8516,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Priyadarshini+Park/data=!4m7!3m6!1s0x3be7cde10fe97ac3:0x19f9e3894e2b8919!8m2!3d18.9570666!4d72.7989051!16s%2Fg%2F11fx8vcqd6",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -8408,36 +8527,6 @@
   "area_clean": "Girgaon",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "11:30"
-    ],
-    [
-     "16:00",
-     "21:00"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "11:30"
-    ],
-    [
-     "16:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "11:30"
-    ],
-    [
-     "16:00",
-     "21:00"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -8477,8 +8566,41 @@
      "16:00",
      "21:00"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7cde10fe97ac3:0x19f9e3894e2b8919",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Shri Walkeshwar Temple",
@@ -9460,7 +9582,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/ISKCON+Temple%2C+Juhu/data=!4m7!3m6!1s0x3be7c9e83c34362f:0x6d7c69d4f830e48!8m2!3d19.113016!4d72.826576!16s%2Fg%2F1td08dd5",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -9542,7 +9664,8 @@
     ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "reverify: the re-read needed the See more hours control, which the harness did not read, so the shipped week could not be confirmed",
+  "hours_hold": "reverify"
  },
  {
   "name": "Versova Beach",
@@ -9866,7 +9989,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Murugan+Temple%2C+Chembur+West/data=!4m7!3m6!1s0x3be7c622e3ffffff:0x6e317e1c185cd140!8m2!3d19.0682068!4d72.9062068!16s%2Fg%2F124ydvs89",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -9877,36 +10000,6 @@
   "area_clean": "Kurla",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "06:00",
-     "11:00"
-    ],
-    [
-     "17:00",
-     "20:30"
-    ]
-   ],
-   "tue": [
-    [
-     "06:00",
-     "11:00"
-    ],
-    [
-     "17:00",
-     "20:30"
-    ]
-   ],
-   "wed": [
-    [
-     "06:00",
-     "11:00"
-    ],
-    [
-     "17:00",
-     "20:30"
-    ]
-   ],
    "thu": [
     [
      "06:00",
@@ -9946,9 +10039,41 @@
      "17:00",
      "20:30"
     ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged",
+  "resolved_place_id": "0x3be7c622e3ffffff:0x6e317e1c185cd140",
+  "hours_source": "google_maps"
  },
  {
   "name": "Shri Saibaba's Temple",
@@ -10395,7 +10520,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Nehru+Centre+Art+Gallery/data=!4m7!3m6!1s0x3be7ce8634d4888f:0x9131625422b8957e!8m2!3d18.988739!4d72.8154526!16s%2Fg%2F11bv18syfx",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10406,6 +10531,30 @@
   "area_clean": "Lower Parel",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
    "mon": [
     [
      "11:00",
@@ -10423,32 +10572,11 @@
      "11:00",
      "19:00"
     ]
-   ],
-   "thu": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "fri": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "sat": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "sun": [
-    [
-     "11:00",
-     "19:00"
-    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7ce8634d4888f:0x9131625422b8957e",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Dr. Bhau Daji Lad Museum",
@@ -10464,7 +10592,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Dr.+Bhau+Daji+Lad+Museum/data=!4m7!3m6!1s0x3be7ce5b428e70af:0x79efde6c140c2e05!8m2!3d18.9789889!4d72.8348153!16s%2Fm%2F06w4mwg",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10479,18 +10607,6 @@
   "area_clean": "Lower Parel",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "17:30"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "17:30"
-    ]
-   ],
    "thu": [
     [
      "10:00",
@@ -10515,8 +10631,23 @@
      "17:30"
     ]
    ],
+   "mon": [
+    [
+     "10:00",
+     "17:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "17:30"
+    ]
+   ],
    "wed": []
-  }
+  },
+  "resolved_place_id": "0x3be7ce5b428e70af:0x79efde6c140c2e05",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Museum of Solutions (MuSo) - A Must-Visit Children’s Museum",
@@ -10594,7 +10725,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Nehru+Science+Centre/data=!4m7!3m6!1s0x3be7b626f2261433:0xf8b02d339247653b!8m2!3d18.9918142!4d72.8207246!16s%2Fm%2F02rhsrl",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10608,24 +10739,6 @@
   "area_clean": "Lower Parel",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "09:30",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "09:30",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:30",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "09:30",
@@ -10649,8 +10762,29 @@
      "09:30",
      "18:00"
     ]
+   ],
+   "mon": [
+    [
+     "09:30",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "18:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b626f2261433:0xf8b02d339247653b",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Lalbaug Market",
@@ -11232,7 +11366,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Mandapeshwar+Caves/data=!4m7!3m6!1s0x3be7b0e067fef5a5:0x30015efe06786113!8m2!3d19.2450396!4d72.8536315",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -11246,24 +11380,6 @@
   "area_clean": "",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "09:00",
-     "17:00"
-    ]
-   ],
-   "tue": [
-    [
-     "09:00",
-     "17:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:00",
-     "17:00"
-    ]
-   ],
    "thu": [
     [
      "09:00",
@@ -11287,8 +11403,29 @@
      "09:00",
      "17:00"
     ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "17:00"
+    ]
    ]
-  }
+  },
+  "resolved_place_id": "0x3be7b0e067fef5a5:0x30015efe06786113",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Band Stand",
@@ -12829,7 +12966,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shree+Siddhivinayak+Temple/data=!4m7!3m6!1s0x3be7cec0d851ebc3:0xcc61876914526329!8m2!3d19.0169538!4d72.8303939",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -12840,24 +12977,6 @@
   "area_clean": "Worli",
   "source_detail": "Mumbai: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "07:00",
-     "19:00"
-    ]
-   ],
-   "tue": [
-    [
-     "07:00",
-     "19:00"
-    ]
-   ],
-   "wed": [
-    [
-     "07:00",
-     "19:00"
-    ]
-   ],
    "thu": [
     [
      "07:00",
@@ -12881,9 +13000,29 @@
      "07:00",
      "19:00"
     ]
+   ],
+   "mon": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "19:00"
+    ]
    ]
   },
-  "hours_note": "Google's printed week for a place of worship; services can restrict entry."
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged",
+  "resolved_place_id": "0x3be7cec0d851ebc3:0xcc61876914526329",
+  "hours_source": "google_maps"
  },
  {
   "name": "Shri Prabhadevi Temple",
@@ -94804,42 +94943,12 @@
   },
   "link": "https://www.google.com/maps/place/Wasabi+by+Morimoto/data=!4m7!3m6!1s0x3be7d1c3068bf0e5:0xd5a3edef65c4dd4d!8m2!3d18.9225176!4d72.8332413!16s%2Fg%2F11rqx4wgj",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Colaba, ₹11,000 for two.",
   "state": "Maharashtra",
   "hours_week": {
-   "mon": [
-    [
-     "12:30",
-     "14:45"
-    ],
-    [
-     "19:00",
-     "23:45"
-    ]
-   ],
-   "tue": [
-    [
-     "12:30",
-     "14:45"
-    ],
-    [
-     "19:00",
-     "23:45"
-    ]
-   ],
-   "wed": [
-    [
-     "12:30",
-     "14:45"
-    ],
-    [
-     "19:00",
-     "23:45"
-    ]
-   ],
    "thu": [
     [
      "12:30",
@@ -94879,6 +94988,36 @@
      "19:00",
      "23:45"
     ]
+   ],
+   "mon": [
+    [
+     "12:30",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "23:45"
+    ]
+   ],
+   "tue": [
+    [
+     "12:30",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "23:45"
+    ]
+   ],
+   "wed": [
+    [
+     "12:30",
+     "14:45"
+    ],
+    [
+     "19:00",
+     "23:45"
+    ]
    ]
   },
   "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHwAxSz2mMb94icPfdSLwb4L1Wqu4yu5OTGBRX9fft4UZkseqT_e9LDbVXUA39sl6Du2-eoSmKdU7gbwjiWmPKZdQFaaRtzi9T9gVArhtfoYGpuRNm3P6JkSpsXdP9gFtfJdHB--3qadtn",
@@ -94890,7 +95029,10 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps",
   "image_license": "",
-  "image_source": "https://www.google.com/maps/place/Wasabi+by+Morimoto/@18.9225176,72.8332413,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7d1c3068bf0e5:0xd5a3edef65c4dd4d!8m2!3d18.9225176!4d72.8332413!16s%2Fg%2F11rqx4wgj"
+  "image_source": "https://www.google.com/maps/place/Wasabi+by+Morimoto/@18.9225176,72.8332413,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7d1c3068bf0e5:0xd5a3edef65c4dd4d!8m2!3d18.9225176!4d72.8332413!16s%2Fg%2F11rqx4wgj",
+  "resolved_place_id": "0x3be7d1c3068bf0e5:0xd5a3edef65c4dd4d",
+  "hours_source": "google_maps",
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
  },
  {
   "name": "Bombay Brasserie",

@@ -48,6 +48,21 @@ The city index's `rows` counted rows that were not closed, because a packed reco
 eighth field when a row is closed. Bengaluru read 861 against 862 in the file, and the name
 said rows. `rows` now counts every row, with `open` and `closed` beside it.
 
+## A transform that filters on emptiness cannot tell a value from an absence
+The Mumbai ftid re-cut had the closures right in the parser and dropped them in the builder: the
+comprehension that assembled the week kept a day only when it had values, so a printed closure -
+an empty list, which is a fact - left the week as if it had never been there. Ten rows would have
+lost a closed day and shipped looking merely unstated. The first patch also carried
+`closure_days_kept: 0` while ten of its own rows held a closure, so the count that existed to
+prove the preservation could not have caught it.
+
+## A patch that matches the same row twice reads as two writes
+Mumbai holds one place twice under two names with an identical link. A 51-row patch carrying both
+matched the same row both times, because a link with no query id and no `!19s` resolves by exact
+link and the last row wins. The run reported 51 changed, 0 unmatched - a clean count over one row
+written twice and one left untouched, still unproven and still looking verified. The applier
+counts patch rows, not distinct rows.
+
 ## A run that said "written" and wrote nothing
 A new counter was missing from the condition that saves the file, so the applier reported
 success and left the row untouched. The row is the only evidence.
