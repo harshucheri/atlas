@@ -70065,14 +70065,14 @@
     "dish": "Smoked Chicken Salad",
     "price": 625,
     "currency": "INR",
-    "veg": "unknown",
-    "veg_source": "none",
+    "veg": "non-veg",
+    "veg_source": "printed",
     "sec": "Salads",
     "page": 1,
     "page_url": "https://b.zmtcdn.com/data/menus/618/18953618/8f71dd178e1a3f9c11d0d340307fe4b0.jpg",
     "page_id": "8f71dd178e1a3f9c11d0d340307fe4b0",
-    "veg_basis": "the salad panel prints no diet dot or word on any line, though the name says chicken",
-    "note": "the words name chicken but the page prints no mark, so the row is left unknown rather than claiming a diet the venue did not state",
+    "veg_basis": "the dish's own printed name says 'Chicken', which names its diet",
+    "note": "the words name chicken but the page prints no mark, so the row is left unknown rather than claiming a diet the venue did not state; the page prints no dot on this line, so the diet is carried from the words in the name rather than from a mark",
     "price_layout": "single"
    },
    {
@@ -72459,14 +72459,14 @@
     "dish": "Firecrackers Paneer",
     "price": 745,
     "currency": "INR",
-    "veg": "unknown",
-    "veg_source": "none",
+    "veg": "veg",
+    "veg_source": "printed",
     "sec": "Asians Mains",
     "page": 4,
     "page_url": "https://b.zmtcdn.com/data/menus/618/18953618/7c7375c0382781673797b20566df1560.jpg",
     "page_id": "7c7375c0382781673797b20566df1560",
-    "veg_basis": "the line carries no diet dot and no diet words",
-    "note": "printed with no dot and no diet word",
+    "veg_basis": "the dish's own printed name says 'Paneer', which names its diet",
+    "note": "printed with no dot and no diet word; the page prints no dot on this line, so the diet is carried from the words in the name rather than from a mark",
     "price_layout": "single"
    },
    {
@@ -73116,13 +73116,13 @@
     "price": 815,
     "currency": "INR",
     "veg": "non-veg",
-    "veg_source": "none",
+    "veg_source": "printed",
     "sec": "Rice, Noodles & Bread",
     "page": 4,
     "page_url": "https://b.zmtcdn.com/data/menus/618/18953618/7c7375c0382781673797b20566df1560.jpg",
     "page_id": "7c7375c0382781673797b20566df1560",
-    "veg_basis": "the line prints no dot, and its own words name chicken",
-    "note": "printed with no dot; the name says chicken",
+    "veg_basis": "the dish's own printed name says 'Chicken', which names its diet",
+    "note": "printed with no dot; the name says chicken; the page prints no dot on this line, so the diet is carried from the words in the name rather than from a mark",
     "price_layout": "single"
    },
    {
@@ -77623,9 +77623,9 @@
   "i": 77,
   "area_clean": "South City 2",
   "menu_marks": {
-   "printed": 195,
+   "printed": 198,
    "guessed": 0,
-   "unknown": 249
+   "unknown": 246
   }
  },
  {
