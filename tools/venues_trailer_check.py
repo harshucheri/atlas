@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Check a commit's `venues:` trailer against what the commit actually changed.
+
+The tree is the record of what was done; the message is the record of why. A message
+that claims work its diff does not contain makes every later pass read the tree wrong
+in a way that leaves no trace - on 30 December one did exactly that, claiming a venue's
+199 rows were retired and rebuilt when its diff never touched the row, and a wrong
+price stayed live for twelve hours because everyone believed it was fixed.
+
+So every commit names the venues it touches, one per line:
+
+    venues: delhi/272 Tamra
+    venues: delhi/273 Shang Palace
+
+and this check holds the list to the diff, three ways:
+
+  1. every venue in the trailer must have a row that differs between the parent and
+     the commit, or be present in one and absent from the other;
+  2. every row that changed in the commit's city files must be named in the trailer;
+  3. a venue named in the message that is a row in the city files the commit touches,
+     and that the trailer does not name, is a failure.
+
+Check 3 is the one that catches the 30 December case, and it stays cheap by looking
+only at the row names of the files the commit touched rather than at every name in the
+tree.
+
+Usage:
+  python3 tools/venues_trailer_check.py                 # the last 20 commits
+  python3 tools/venues_trailer_check.py --range A..B
+  python3 tools/venues_trailer_check.py --since <rev>   # from <rev> to HEAD
+Exit 1 when any commit fails. A commit with no trailer is reported and skipped, so
+history written before this convention does not fail every push; the moment a commit
+carries a trailer it is held to it.
+"""
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP = ('index.json', 'search.json', 'suggest.json', 'geo.json',
+        'url-only.json', 'url-only-sources.json')
+TRAILER = re.compile(r'^\s*venues:\s*(.+?)\s*$', re.I | re.M)
+
+
+def sh(*args):
+    return subprocess.check_output(['git', '-C', REPO] + list(args)).decode('utf-8', 'replace')
+
+
+def rows_at(rev, path):
+    try:
+        doc = json.loads(sh('show', '%s:%s' % (rev, path)))
+    except Exception:
+        return None
+    rows = doc.get('rows') if isinstance(doc, dict) else doc
+    return rows if isinstance(rows, list) else None
+
+
+def main(argv):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--range', default=None)
+    ap.add_argument('--since', default=None)
+    ap.add_argument('--count', type=int, default=20)
+    a = ap.parse_args(argv[1:])
+    if a.range:
+        revs = [c for c in sh('rev-list', a.range).split() if c]
+    elif a.since:
+        revs = [c for c in sh('rev-list', '%s..HEAD' % a.since).split() if c]
+    else:
+        revs = [c for c in sh('rev-list', '-n', str(a.count), 'HEAD').split() if c]
+    revs.reverse()
+    failures, no_trailer, checked = [], 0, 0
+    for c in revs:
+        msg = sh('log', '-1', '--format=%s%n%n%b', c)
+        named = []
+        for line in TRAILER.findall(msg):
+            for part in re.split(r'[;,]', line):
+                part = part.strip()
+                if not part or part.lower() in ('none', 'no venue', '-'):
+                    continue
+                m = re.match(r'^([\w-]+)/(\S+)\s+(.+)$', part)
+                if not m:
+                    failures.append('%s: trailer entry %r is not "city/row Name"' % (c, part))
+                    continue
+                named.append((m.group(1), m.group(2), m.group(3).strip()))
+        if not named:
+            if TRAILER.search(msg) and re.search(r'venues:\s*(none|-)', msg, re.I):
+                named = []
+            else:
+                no_trailer += 1
+                continue
+        checked += 1
+        files = [f for f in sh('show', '--name-only', '--format=', c).split('\n')
+                 if f.startswith('data/cities/') and f.endswith('.json') and '/idx/' not in f]
+        old_rows, new_rows = {}, {}
+        for f in files:
+            old_rows[f] = rows_at(c + '^', f)
+            new_rows[f] = rows_at(c, f)
+        # 1. each named venue must differ
+        for city, _row, venue in named:
+            path = 'data/cities/%s.json' % city
+            if path not in old_rows:
+                failures.append('%s: trailer names %s/%s but the commit does not touch %s'
+                                % (c, city, venue, path))
+                continue
+            o = [r for r in (old_rows[path] or []) if isinstance(r, dict) and (r.get('name') or '') == venue]
+            n = [r for r in (new_rows[path] or []) if isinstance(r, dict) and (r.get('name') or '') == venue]
+            if len(o) == len(n) and all(x == y for x, y in zip(o, n)):
+                failures.append('%s: trailer names %s in %s but its row is unchanged'
+                                % (c, venue, city))
+        # 2. every changed row must be named
+        named_set = {(city, venue) for city, _r, venue in named}
+        for f in files:
+            o, n = old_rows.get(f), new_rows.get(f)
+            if o is None or n is None:
+                continue
+            city = os.path.basename(f)[:-5]
+            on = [r for r in o if isinstance(r, dict)]
+            nn = [r for r in n if isinstance(r, dict)]
+            changed = set()
+            oi = {(r.get('name') or ''): r for r in on}
+            ni = {(r.get('name') or ''): r for r in nn}
+            for k in set(oi) | set(ni):
+                if oi.get(k) != ni.get(k):
+                    changed.add(k)
+            for k in changed:
+                if (city, k) not in named_set:
+                    failures.append('%s: %s in %s changed but the trailer does not name it'
+                                    % (c, k or '(unnamed row)', city))
+            # 3. a venue the message names, present in these files, absent from the trailer
+            low = re.sub(r'\s+', ' ', msg.lower())
+            for k in set(oi) | set(ni):
+                if not k or (city, k) in named_set:
+                    continue
+                if len(k) >= 6 and k.lower() in low:
+                    failures.append('%s: the message names %r in %s but the trailer does not'
+                                    % (c, k, city))
+    if failures:
+        print('venues trailer: %d problem(s) across %d commit(s) with a trailer' % (len(failures), checked))
+        for f in failures[:40]:
+            print('  ' + f)
+        if no_trailer:
+            print('  (%d commit(s) without a trailer were skipped)' % no_trailer)
+        return 1
+    print('venues trailer: %d commit(s) with a trailer, every one matches its diff'
+          % checked + (' (%d without a trailer skipped)' % no_trailer if no_trailer else ''))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
