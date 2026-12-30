@@ -111,6 +111,12 @@ def main(argv):
         r['credit'] = p.get('credit', '')
         r['image_license'] = p.get('image_license', '')
         r['image_source'] = p.get('image_source', '')
+        # 30 Dec: a patch may justify a frame - an exception, or a row where the obvious room
+        # frame was rejected and why. It is optional and most rows will not have one, which is
+        # the point: a note on every row makes the exceptions invisible. Carried so the reason
+        # travels with the artifact rather than living in a working file.
+        if p.get('frame_note'):
+            r['frame_note'] = p['frame_note']
         changed += 1
 
     # 3. the blanks
