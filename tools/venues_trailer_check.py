@@ -46,7 +46,8 @@ TRAILER = re.compile(r'^\s*venues:\s*(.+?)\s*$', re.I | re.M)
 
 
 def sh(*args):
-    return subprocess.check_output(['git', '-C', REPO] + list(args)).decode('utf-8', 'replace')
+    return subprocess.check_output(['git', '-C', REPO] + list(args),
+                                    stderr=subprocess.DEVNULL).decode('utf-8', 'replace')
 
 
 def rows_at(rev, path):
@@ -75,17 +76,25 @@ def main(argv):
     for c in revs:
         msg = sh('log', '-1', '--format=%s%n%n%b', c)
         named = []
+        created = []
         for line in TRAILER.findall(msg):
             for part in re.split(r'[;,]', line):
                 part = part.strip()
                 if not part or part.lower() in ('none', 'no venue', '-'):
+                    continue
+                # A created city names every row in the file at once: `sangli/* created`.
+                # It is allowed only when the file did not exist at the parent commit, so an
+                # edit cannot hide behind a wildcard.
+                if re.match(r'^([\w-]+)/\*\s+created$', part):
+                    city = re.match(r'^([\w-]+)/\*', part).group(1)
+                    created.append(city)
                     continue
                 m = re.match(r'^([\w-]+)/(\S+)\s+(.+)$', part)
                 if not m:
                     failures.append('%s: trailer entry %r is not "city/row Name"' % (c, part))
                     continue
                 named.append((m.group(1), m.group(2), m.group(3).strip()))
-        if not named:
+        if not named and not created:
             if TRAILER.search(msg) and re.search(r'venues:\s*(none|-)', msg, re.I):
                 named = []
             else:
@@ -100,6 +109,8 @@ def main(argv):
             new_rows[f] = rows_at(c, f)
         # 1. each named venue must differ
         for city, _row, venue in named:
+            if not venue:
+                continue
             path = 'data/cities/%s.json' % city
             if path not in old_rows:
                 failures.append('%s: trailer names %s/%s but the commit does not touch %s'
@@ -110,6 +121,14 @@ def main(argv):
             if len(o) == len(n) and all(x == y for x, y in zip(o, n)):
                 failures.append('%s: trailer names %s in %s but its row is unchanged'
                                 % (c, venue, city))
+        for city in created:
+            path = 'data/cities/%s.json' % city
+            if old_rows.get(path) is not None:
+                failures.append('%s: trailer says %s/* created but the file existed at the parent' % (c, city))
+                continue
+            for r in (new_rows.get(path) or []):
+                if isinstance(r, dict):
+                    named.append((city, '', r.get('name') or ''))
         # 2. every changed row must be named
         named_set = {(city, venue) for city, _r, venue in named}
         for f in files:
