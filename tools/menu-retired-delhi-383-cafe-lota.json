@@ -1,0 +1,471 @@
+{
+ "city": "delhi",
+ "row": 383,
+ "venue": "Cafe Lota",
+ "venue_key": {
+  "name": "Cafe Lota",
+  "index": 123,
+  "publisher_row": 383,
+  "area": "Pragati Maidan, New Delhi",
+  "city_file": "data/cities/delhi.json",
+  "source_commit": "5cfd4bed453911658ad848bfcd7e3674bc6c682d",
+  "read_at": "2026-12-30T08:40+05:30",
+  "menu_source": null,
+  "menu_checked": null,
+  "row_note": "the publisher's row numbering is the city-file list position counted from zero: Cafe Lota is list position 384, publisher row 383, and the file's own 'i' field is 123."
+ },
+ "patch": "cafelota_full_patch-8754e91b.json",
+ "counts": {
+  "stored_rows": 63,
+  "matched": 0,
+  "corrected": 0,
+  "retired": 63,
+  "unmatched": 0
+ },
+ "provenance": {
+  "finding": "the 63 rows stored on this venue are not Cafe Lota's menu. None of them appears on the venue's own 16-page deck at any price, and the list reads as a bar and small-plates menu with OCR debris in the names. The venue is itself a collision victim: someone else's list was filed against it."
+ },
+ "retired": [
+  {
+   "old_item": "White rum, lime, mint, sugar PINEAPPLE",
+   "old_price": 375,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "LIIT (Tropical/ Classic) 875/2625 WATERMELON",
+   "old_price": 375,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "sec, orange juice CHOCOLATE VANILLA",
+   "old_price": 395,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "BeeYoung pilsner, tequila silver, COLD COFFEE",
+   "old_price": 395,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "AMERICANO",
+   "old_price": 265,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "Mango Juice, cardamom, ginger COKE CAN",
+   "old_price": 215,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "DIET COKE CAN",
+   "old_price": 215,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "GARDEN OF EDEN",
+   "old_price": 215,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "aa RED BULL CAN",
+   "old_price": 345,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "Orange juice, pineapple juice, lime, FRESH LIME",
+   "old_price": 245,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "VIRGIN MOJITO",
+   "old_price": 325,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SUMMER SURPRISE",
+   "old_price": 325,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "TAMARIND SPRITZER",
+   "old_price": 365,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SOM TUM",
+   "old_price": 525,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "LOADED PAPAD",
+   "old_price": 395,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SPRING ROLLS",
+   "old_price": 495,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SADA BAHAR TIKKI",
+   "old_price": 545,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "ero CORN SHAMMI POPSICLES",
+   "old_price": 595,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "CHILI BASIL FISH ©",
+   "old_price": 875,
+   "old_veg": "non-veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "TRUFFLE PARMESAN FRIES",
+   "old_price": 525,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "eres irate ae AJWAINI FISH TIKKA ©",
+   "old_price": 845,
+   "old_veg": "non-veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "een eRe ee kegs CHICKEN SATAY oO",
+   "old_price": 625,
+   "old_veg": "non-veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "VEGETARIAN BEER BUDDY PLATTER",
+   "old_price": 995,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "NON VEGETARIAN BEER BUDDY PLATTER O....s",
+   "old_price": 1295,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "VEGETARIAN TANDOORI PLATTER",
+   "old_price": 1245,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "NON VEGETARIAN TANDOORI PLATTER 0",
+   "old_price": 1595,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "VEGETARIAN MEDITERRANEAN PLATTER",
+   "old_price": 1195,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "PIZZA MARGHERITA",
+   "old_price": 695,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "GOURMET FARMHOUSE",
+   "old_price": 725,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "TOM YUM PIZZA",
+   "old_price": 725,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "CHICKEN TIKKA PIZZA",
+   "old_price": 775,
+   "old_veg": "non-veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "NO KISSING TONIGHT ©... oo",
+   "old_price": 775,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "ALFREDO (KI)",
+   "old_price": 685,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "PINK SAUCE CK",
+   "old_price": 685,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "KOREAN ROSE SPAGHETTI",
+   "old_price": 635,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "PANEER MAKHANI",
+   "old_price": 595,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "WOK TOSSED NOODLES",
+   "old_price": 125,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "ROTI",
+   "old_price": 95,
+   "old_veg": "veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "Udon Upgrade for Noodles",
+   "old_price": 275,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "Chicken",
+   "old_price": 125,
+   "old_veg": "non-veg",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "JASMINE RICE",
+   "old_price": 325,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "TRUFFLESOME",
+   "old_price": 695,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "NEGRONI",
+   "old_price": 695,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "Vodka, fresh apple juice, beetroot BLOODY MARY",
+   "old_price": 695,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SULA SHIRAZ",
+   "old_price": 685,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SULA ZINFANDEL",
+   "old_price": 575,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "Because why not? DON JULIO REPOSADO",
+   "old_price": 1095,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "GLENFIDDICH",
+   "old_price": 55,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "LAPHROAIG",
+   "old_price": 435,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "TEACHERS HIGHLAND",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "DEWAR’S WHITE LABEL",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "HIBIKI",
+   "old_price": 1645,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "MAKER’S MARK 655/3275 JAMUN DRY GIN",
+   "old_price": 545,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SUNTORY TOKI 599/2999 ROKU",
+   "old_price": 655,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "HAPUSA",
+   "old_price": 595,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "JIM BEAM ORANGE",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "BOMBAY SAPPHIRE",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "JIM BEAM WHITE",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "GREATER THAN",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "VODKA SAMSARA",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "GREY GOOSE",
+   "old_price": 635,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "HAKU JAPANESE CRAFT 595/2995 BACARDI WHITE",
+   "old_price": 385,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  },
+  {
+   "old_item": "SMIRNOFF 385/1895 OLD MONK",
+   "old_price": 325,
+   "old_veg": "unknown",
+   "disposition": "retired",
+   "reason": "this stored row is not Cafe Lota's. The venue's own 16-page deck prints no dish of this name at any price, and none of the 63 stored rows appears anywhere on it - 0 by name at the stored price, 0 by name at any price, 0 by price. The stored list is a bar and small-plates menu (LIIT 875/2625, Virgin Mojito 325, Summer Surprise 325, Tamarind Spritzer 365, Som Tum 525, Loaded Papad 395, Spring Rolls 495, Truffle Parmesan Fries 525, Beer Buddy Platters 995 and 1295, Chili Basil Fish 875, Ajwaini Fish Tikka 845, Chicken Satay 625) with OCR debris inside the names, filed against a regional Indian kitchen at the Crafts Museum. The deck is confirmed as this venue's by its own name in two dish names and by an outside menu page (Justdial) naming three of its distinctive dishes at this address, so it is the stored list that is foreign here and every one of the 63 retires."
+  }
+ ]
+}

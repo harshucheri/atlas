@@ -357,11 +357,16 @@ row['menu_checked'] = TODAY
 # fault that no longer exists, and the renderer draws no prices at all for a flagged
 # venue. Cleared here, with the fact printed, rather than left for a later pass.
 _cleared = []
-if patch.get('images'):
+# 30 Dec: a patch may nest its page images under page_images{note, images} instead of
+# carrying them at the top level. Cafe Lota's did, so this branch was skipped and the
+# venue shipped with menu_checked set and menu_from empty - a row that says when it was
+# read and not what was read. Both shapes count now.
+_imgs = patch.get('images') or ((patch.get('page_images') or {}).get('images') or [])
+if _imgs:
     for _f in ('menu_prices_suspect', 'menu_prices_unverified'):
         if row.pop(_f, None) is not None:
             _cleared.append(_f)
-    _read = 'district menu page images, read by eye, %d pages' % len(patch['images'])
+    _read = 'district menu page images, read by eye, %d pages' % len(_imgs)
     if row.get('menu_from') != _read:
         row['menu_from'] = _read
     print('venue fields: menu_from set to the deck read, menu_checked %s%s'
