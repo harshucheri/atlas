@@ -1,4 +1,10 @@
 import json,subprocess,sys,re,time,os,urllib.parse
+# 30 Dec: this file carried its own day-keyed parse, so a page with two weekday blocks
+# (opening hours plus aarti or darshan timings) let the second overwrite the first. It now
+# takes the first complete week through the single shared parser, and records the label list
+# it parsed from, so no run of this tool can produce the old week by accident.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hours_parse import first_set
 def jcli(*a,timeout=120):
     p=subprocess.run(['tools',*a],capture_output=True,text=True,timeout=timeout)
     try: return json.loads(p.stdout)
@@ -141,8 +147,13 @@ try:
             got=o
             if o.get('labels') or o.get('rows'): break
         rec={'name':r['name'],'kind':r.get('kind'),'link':r.get('link'),'pid':pid,'title':(got or {}).get('title',''),'h1':(got or {}).get('h1','')}
-        week,raw=parse_labels((got or {}).get('labels',[]))
+        _labels=(got or {}).get('labels',[])
+        _week_labels,_complete=first_set(_labels)
+        week,raw=parse_labels(_week_labels)
         if not week: week,raw=parse_rows((got or {}).get('rows',[]))
+        rec['labels']=_labels
+        rec['label_count']=len(_labels)
+        rec['labels_complete']=_complete
         rec['raw']=raw
         rec['hours_week']=week if (week and any(v for v in week.values())) else None
         rec['sent']=(got or {}).get('sent','')
