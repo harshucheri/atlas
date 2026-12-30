@@ -1972,3 +1972,33 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
   content: ''; position: absolute; inset: 18px; border: 1px solid var(--line2);
   border-radius: 10px; pointer-events: none;
 }
+
+/* 3 · a place with no photograph still has to look like a place.
+   The tile is what a card draws under its picture, and for a row that has none it
+   is the whole card face - so it carries the venue's own name over a tint of its
+   kind, not a bare rectangle. A grid of these should read as a grid of venues
+   whose pictures have not arrived, which is what it is. The earlier rules that
+   stripped the tint and the padding for the covered case are overridden here. */
+.place-art > .tn {
+  padding: 11px 12px 10px;
+  gap: 6px;
+  justify-content: flex-start;
+  background: color-mix(in srgb, var(--tint, var(--ink3)) 14%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--tint, var(--ink3)) 22%, var(--line));
+}
+.place-art > .tn .tn-name {
+  margin-top: auto;
+  font-family: var(--serif, Georgia, serif);
+  font-size: 15px;
+  line-height: 1.18;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+@media (max-width: 640px) {
+  .place-art > .tn { padding: 9px 10px 8px; }
+  .place-art > .tn .tn-name { font-size: 13.5px; -webkit-line-clamp: 2; }
+}

@@ -2011,10 +2011,16 @@ function emptyArt(row, entry) {
      under the card. */
   const kind = canonKind(row.kind);
   const cat = String(row.category || '').trim() || kindMeta(kind).label;
+  /* The venue's own name goes on the tile, not only a mark. A row can be real and
+     still have no photograph - the District builds land whole cities before the
+     photo lanes reach them - and a plain rectangle reads as a broken image rather
+     than as a place whose picture has not arrived. The name is what the reader is
+     looking at; the tile says it. */
   return h('div', { class: 'tn tn-' + kind },
     h('span', { class: 'tn-top' },
       h('span', { class: 'tn-mark' }, icon(glyphFor(row))),
-      cat ? h('span', { class: 'tn-cat' }, cat) : null));
+      cat ? h('span', { class: 'tn-cat' }, cat) : null),
+    row.name ? h('span', { class: 'tn-name' }, String(row.name).trim()) : null);
 }
 
 function placeCard(entry, row, i, opts) {
@@ -3822,8 +3828,15 @@ async function renderCity(slug, tab, area) {
     const tier = tierRows.length;
     const names = Array.from(new Set(tierRows.map(listingSource)));
     const rest = total - kept - tier;
-    let line = `${num(kept)} of ${num(total)} clear ${bar}.`;
-    if (tier) line += ` ${num(tier)} from ${names.join(' and ')} listings with no review counts yet.`;
+    /* A row with no review count is unknown, not unqualified. Counting it in the
+       denominator says "0 of 76 clear the bar" about a tab where 76 rows were
+       never tested, which is true and reads as a failure. The denominator is the
+       rows that carry a count; the untested ones are named separately below it. */
+    const tested = total - tier;
+    let line = tested
+      ? `${num(kept)} of ${num(tested)} with a review count clear ${bar}.`
+      : `None of the ${num(total)} here carries a review count to test against ${bar}.`;
+    if (tier) line += ` ${num(tier)} from ${names.join(' and ')} listings with no review counts yet, shown under All areas and out of the rating filters.`;
     if (rest > 0) line += ' The rest sit below the line.';
     return line;
   };
