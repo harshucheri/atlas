@@ -137,6 +137,12 @@ for e in patch['rows']:
         items[-1]['page_url'] = e['page_url']
     if e.get('page_id'):
         items[-1]['page_id'] = e['page_id']
+    # The name exactly as the page printed it, where that differs from the name the
+    # row is filed under: accents, the deck's own spellings and typos. It was consumed
+    # and dropped, so the only surviving name was the normalised one and a reader could
+    # not check the row against the page.
+    if e.get('printed_name') and e['printed_name'] != e.get('dish'):
+        items[-1]['printed_name'] = e['printed_name']
     # A derived mark carries the words that produced it, so a reader can check
     # the reading rather than take it.
     if e.get('veg_basis'):
@@ -299,7 +305,26 @@ if _vn:
 elif 'menu_note' in patch and 'menu_note' in row:
     row.pop('menu_note')
     _note_state = 'cleared by the patch'
-row['menu_checked'] = '2026-12-29'
+# The venue-level fields about the menu belong to whoever writes the menu. The date
+# was hardcoded to 2026-12-29, which stamped every later read with a day that had
+# passed; it is the date of the write now.
+from datetime import datetime, timezone, timedelta
+TODAY = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
+row['menu_checked'] = TODAY
+# A deck read page by page as images supersedes an OCR-era fault flag. Leaving
+# menu_prices_suspect on a menu that was just read from its own page images asserts a
+# fault that no longer exists, and the renderer draws no prices at all for a flagged
+# venue. Cleared here, with the fact printed, rather than left for a later pass.
+_cleared = []
+if patch.get('images'):
+    for _f in ('menu_prices_suspect', 'menu_prices_unverified'):
+        if row.pop(_f, None) is not None:
+            _cleared.append(_f)
+    _read = 'district menu page images, read by eye, %d pages' % len(patch['images'])
+    if row.get('menu_from') != _read:
+        row['menu_from'] = _read
+    print('venue fields: menu_from set to the deck read, menu_checked %s%s'
+          % (TODAY, (', cleared ' + ' and '.join(_cleared)) if _cleared else ''))
 # 29 Dec, Main's ruling: has_menu 1 means the venue has a menu in either form,
 # 0 means it has none. A venue we just wrote a menu for has one.
 row['has_menu'] = 1
