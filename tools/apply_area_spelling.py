@@ -79,9 +79,16 @@ def main(argv):
         n = 0
         for how, job in jobs:
             target = job.get('area') or job.get('to')
-            if not target:
+            blanking = bool(job.get('blank'))
+            if not target and not blanking:
                 problems.append('%s: job carries no target area: %r' % (slug, job))
                 continue
+            if blanking:
+                # A blank is a decision, so it needs a reason and it only lands on the value the
+                # patch names: a row whose area has moved on is reported, never blanked blind.
+                if not (job.get('area_note') or job.get('note') or '').strip():
+                    problems.append('%s: a blank with no reason: %r' % (slug, job.get('name')))
+                    continue
             hits = []
             if how == 'link':
                 want = place_id(job['link'])
@@ -111,6 +118,13 @@ def main(argv):
                 problems.append('%s: %s carries %r not %r - left alone'
                                 % (slug, row.get('name'), row.get('area'), job['from']))
                 skipped += 1
+                continue
+            if blanking:
+                row['area'] = ''
+                note = (job.get('area_note') or job.get('note') or '').strip()
+                if note and not (row.get('area_note') or '').strip():
+                    row['area_note'] = note
+                n += 1
                 continue
             row['area'] = target
             note = (job.get('area_note') or '').strip()
