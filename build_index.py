@@ -423,6 +423,41 @@ def sync_menu_files(root, verbose=True):
     return wrote, added, removed, kept_files
 
 
+def verify_page_script(root):
+    """The page must name an app file that exists and is in the repository.
+
+    index.html loads ./app.v<stamp>.js, a copy the build writes whenever app.js
+    changes. On 30 December the build wrote app.v502.js and the commit that
+    carried index.html did not carry the copy, so the live page fetched a 404 and
+    showed nothing for ten minutes while every build number read correctly. A
+    build stamp that is right while the page cannot boot is the same shape as the
+    stamp and precache bugs: two things that must agree with nobody checking.
+    Existing in the working tree is not enough - an untracked copy never deploys.
+    """
+    html_path = os.path.join(root, 'index.html')
+    try:
+        html = open(html_path, encoding='utf-8').read()
+    except OSError as e:
+        print('index.html unreadable: %s' % e)
+        return 1
+    refs = re.findall(r'src="\./(app\.v\d+\.js)"', html)
+    if not refs:
+        print('index.html names no versioned app file')
+        return 1
+    name = refs[0]
+    path = os.path.join(root, name)
+    if not os.path.exists(path):
+        print('index.html names %s and the file is not in the tree' % name)
+        return 1
+    chk = subprocess.run(['git', '-C', root, 'ls-files', '--error-unmatch', name],
+                  stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if chk.returncode != 0:
+        print('index.html names %s and the file is not tracked - it will not deploy' % name)
+        return 1
+    print('page script: %s exists and is tracked' % name)
+    return 0
+
+
 def verify_menu_files(root):
     """Fail when a fragment disagrees with the row it is served for."""
     bad = []
@@ -608,7 +643,8 @@ def main():
     root_dir = os.path.dirname(os.path.abspath(__file__))
     if '--verify' in sys.argv[1:]:
         rc = verify_stamp(root_dir)
-        return verify_menu_files(root_dir) or rc
+        rc = verify_menu_files(root_dir) or rc
+        return verify_page_script(root_dir) or rc
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
     except (OSError, ValueError):
