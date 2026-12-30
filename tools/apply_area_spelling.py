@@ -106,12 +106,24 @@ def main(argv):
             if a.apply:
                 cityfile.write(path, doc, dump, expected=n, changed=n)
         print('%-14s %d of %d' % (slug, n, len(jobs)))
-    print('changed %d, left alone %d, unmatched %d' % (changed, skipped, missing))
+    total = sum(len(v) for v in by_city.values())
+    print('changed %d, left alone %d, unmatched %d, patch rows %d'
+          % (changed, skipped, missing, total))
     for p in problems[:15]:
         print('  ' + p)
     if not a.apply:
         print('dry run; nothing written')
-    return 3 if missing else 0
+        return 3 if missing else 0
+    # Every patch row is meant to land. A count that reconciles to less than the
+    # patch asked for is a failure, not a quiet partial: on 30 Dec a merge matched
+    # 0 of 68 rows because the patch keyed on one URL shape and the tree stored
+    # another, and the applier reported a clean zero. A silent success is worse than
+    # an error, because nothing downstream can tell it from having worked.
+    if changed != total:
+        print('REFUSING: patch carries %d rows and %d landed, %d left alone, %d unmatched'
+              % (total, changed, skipped, missing))
+        return 3
+    return 0
 
 
 if __name__ == '__main__':
