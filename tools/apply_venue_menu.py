@@ -10,6 +10,18 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 patch_path = sys.argv[1]
 apply = '--apply' in sys.argv
 
+# An applier that reports on a tree it did not read is the same failure as one that runs
+# clean on zero rows. The menu lane's first --apply ran against a stale working tree and
+# mis-reported, so every run now prints the commit it is actually standing on, next to the
+# sha the patch was cut from.
+try:
+    import subprocess
+    _HEAD = subprocess.check_output(['git', '-C', REPO, 'rev-parse', '--short', 'HEAD'],
+                                    stderr=subprocess.DEVNULL).decode().strip()
+except Exception:
+    _HEAD = 'unknown'
+print('HEAD AT APPLY: %s' % _HEAD)
+
 patch = json.load(open(patch_path, encoding='utf-8'))
 for need in ('city', 'venue', 'rows'):
     if need not in patch:
