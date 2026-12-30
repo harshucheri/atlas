@@ -68,3 +68,18 @@ tab-level switch. The code says the same: `passes()` line 1508.
 disagrees with the row count. Two cities where every row cleared the bar produced
 numbers that fitted both wrong models, and one city where a single row failed settled
 it. Read the filter function before modelling the filter.
+
+## What the code enforces, in one line per gate
+
+- **A place (dining)**: no entry under 700 ratings; at 700 it needs 4.7; the
+  requirement falls in a straight line to 4.2 at 1,000 ratings; above 1,000 it stays
+  at 4.2. Written out in `eatFloorRating`, nothing rounds it.
+- **A sight**: the same sliding shape, 150 ratings at 4.4 down to 500 ratings at 4.1.
+- **An activity**: more than 4.2 with at least 150 reviews. Strict, so exactly 4.2 fails.
+- **A hotel**: 8.3 or above on its own 10-point scale with 500 reviews.
+- **`passes()` is applied per row** to build the list: any row failing `meetsFloor`
+  returns false before the user's filters are read. The bar is per row, not per tab.
+  A tab draws "No place here clears the bar yet" only when every row in it fails.
+
+Read these off `app.js` (`KIND_FLOOR`, `eatFloorRating`, `meetsFloor`, `passes`), and
+`tools/photo_drawn.py --selftest` fails if the copy drifts from them.
