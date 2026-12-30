@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Apply a city's photo patch, refusing any frame that carries an annotation band.
+
+One step instead of a hand-written script per city: the frames are checked for a baked
+label strip, the rows are written by link (never by bare index), the blanks are recorded
+with their reasons, and the city file is written only when the changed-row count matches
+the patch.
+
+The band check is blocking. A frame with a label band pasted across its top passes every
+other check the pipeline has - the file exists, the bytes are healthy, the photograph is
+the right venue - and it is the one defect that survives a contact sheet. The override
+names the exact file it excuses and needs a reason; the reason is printed so it can go
+into the commit message, because an override nobody can read is a silent flag.
+
+Usage:
+  tools/apply_city_photos.py toledo patch.json blanks.json            # dry run
+  tools/apply_city_photos.py toledo patch.json blanks.json --apply
+  tools/apply_city_photos.py toledo patch.json blanks.json --apply \
+      --allow-band photos/toledo/x.webp='real crop, top rows are a white wall'
+
+Exit 2 on a bad argument or unreadable file, 3 when the patch is refused, 0 otherwise.
+"""
+import argparse
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cityfile
+import photo_band_gate
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PHOTOS = os.environ.get('ATLAS_PHOTOS', '/tmp/atlas-photos')
+CLASSES = ('wrong-venue', 'no-room-frame', 'no-venue-frame')
+
+
+def main(argv):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('city')
+    ap.add_argument('patch')
+    ap.add_argument('blanks')
+    ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--allow-band', action='append', default=[])
+    a = ap.parse_args(argv[1:])
+
+    allowed = {}
+    for item in a.allow_band:
+        if '=' not in item:
+            print('REFUSING: --allow-band needs FILE=REASON, got %r' % item, file=sys.stderr)
+            return 2
+        f, reason = item.split('=', 1)
+        if not reason.strip():
+            print('REFUSING: --allow-band for %s carries no reason' % f, file=sys.stderr)
+            return 2
+        allowed[f] = reason.strip()
+
+    patch = json.load(open(a.patch, encoding='utf-8'))
+    blanks_in = json.load(open(a.blanks, encoding='utf-8'))
+    path = os.path.join(REPO, 'data', 'cities', a.city + '.json')
+    doc, rows, dump, shape = cityfile.load(path)
+    print('shape', shape, 'rows', len(rows))
+
+    # 1. the band gate, before anything else looks at the patch
+    bands, overridden = [], []
+    for p in patch:
+        f = p['photo_file']
+        full = os.path.join(PHOTOS, f)
+        if not os.path.exists(full):
+            print('REFUSING: missing file %s' % f, file=sys.stderr)
+            return 2
+        try:
+            r = photo_band_gate.analyse(full)
+        except Exception as exc:
+            print('REFUSING: cannot read %s: %s' % (f, exc), file=sys.stderr)
+            return 2
+        if r['band']:
+            if f in allowed:
+                overridden.append((f, allowed[f]))
+            else:
+                bands.append(r)
+    if bands:
+        for r in bands:
+            print('REFUSING: %s carries a %dpx annotation band %s'
+                  % (r['file'], r['band']['band_px'], json.dumps(r['band'])), file=sys.stderr)
+        print('REFUSING: %d frame(s) carry a label band; nothing was written. Override a real crop '
+              'with --allow-band FILE=REASON and put that reason in the commit message.' % len(bands),
+              file=sys.stderr)
+        return 3
+    for f, reason in overridden:
+        print('band override: %s - %s' % (f, reason))
+
+    # 2. the rows, keyed on link
+    by = {}
+    for i, r in enumerate(rows):
+        by.setdefault(r.get('link'), []).append(i)
+    changed = 0
+    for p in patch:
+        idxs = by.get(p['link'], [])
+        if len(idxs) != 1:
+            print('REFUSING: link matches %d rows: %s' % (len(idxs), p['name']), file=sys.stderr)
+            return 3
+        if not p['photo_file'].startswith('photos/' + a.city + '/'):
+            print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
+            return 3
+        r = rows[idxs[0]]
+        if r.get('photo_file'):
+            print('REFUSING: row already framed: %s' % r['name'], file=sys.stderr)
+            return 3
+        r['photo_file'] = p['photo_file']
+        r['photo_source'] = p.get('photo_source', '')
+        r['credit'] = p.get('credit', '')
+        r['image_license'] = p.get('image_license', '')
+        r['image_source'] = p.get('image_source', '')
+        changed += 1
+
+    # 3. the blanks
+    blanks = []
+    patch_links = {p['link'] for p in patch}
+    for k, v in sorted(blanks_in.items(), key=lambda x: int(x[0])):
+        i = int(k)
+        r = rows[i]
+        if r.get('link') in patch_links:
+            print('REFUSING: blank row also in patch: %s' % r['name'], file=sys.stderr)
+            return 3
+        if r.get('photo_file'):
+            print('REFUSING: blank row already framed: %s' % r['name'], file=sys.stderr)
+            return 3
+        reason = v if isinstance(v, str) else (v.get('reason') or '')
+        tok = reason.split(' ')[0].rstrip(':')
+        blanks.append({'idx': i, 'link': r.get('link'), 'name': r.get('name'), 'kind': r.get('kind'),
+                       'blank_class': tok if tok in CLASSES else '', 'reason': reason})
+
+    print('patch rows %d, framed %d, blanks %d, covered %d of %d'
+          % (len(patch), changed, len(blanks), changed + len(blanks), len(rows)))
+    if changed == 0:
+        print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
+              file=sys.stderr)
+        return 3
+    for b in blanks:
+        print('  blank %d %s | %s | %s' % (b['idx'], b['name'], b['blank_class'], b['reason'][:70]))
+    if not a.apply:
+        print('dry run')
+        return 0
+    cityfile.write(path, doc, dump, expected=changed, changed=changed)
+    out = os.path.join(REPO, 'tools', 'blanks-%s-01.json' % a.city)
+    open(out, 'w', encoding='utf-8').write(json.dumps(blanks, ensure_ascii=False, indent=1) + '\n')
+    print('wrote %s and %s' % (path, out))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
