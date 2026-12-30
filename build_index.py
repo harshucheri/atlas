@@ -281,6 +281,35 @@ def bump_page_stamp():
     print('stamp v%d%s' % (nxt, (' with ' + shipped) if shipped else ''))
 
 
+def report_dirty_outputs():
+    """Say out loud when the build's own output is sitting uncommitted.
+
+    The build writes hundreds of files that are not the ones a person thinks to
+    `git add` - the per-city place files, the search shards, the area chips.
+    Five cluster commits went out carrying the city files and the manifest while
+    these stayed behind, so the live search index still described rows that had
+    been deleted. This is a report, not a refusal: the build has to run before
+    anything is committed, so a dirty tree here is normal until the commit lands.
+    """
+    try:
+        out = subprocess.run(['git', 'status', '--porcelain', '--', 'data', 'index.html'],
+                             capture_output=True, text=True, timeout=60, cwd=os.getcwd())
+    except (OSError, subprocess.SubprocessError):
+        return
+    if out.returncode != 0:
+        return
+    rows = [l[3:].strip() for l in out.stdout.splitlines() if l.strip()]
+    if not rows:
+        print('build outputs: nothing uncommitted under data/ or index.html')
+        return
+    print('BUILD OUTPUTS UNCOMMITTED: %d file(s) under data/ or index.html - commit them with the '
+          'city files, not just the manifest:' % len(rows))
+    for r in rows[:6]:
+        print('   ', r)
+    if len(rows) > 6:
+        print('    ... and %d more' % (len(rows) - 6))
+
+
 def main():
     root_dir = os.path.dirname(os.path.abspath(__file__))
     try:
@@ -290,6 +319,7 @@ def main():
     _digest = _inputs_digest(root_dir)
     if _prev.get('inputs') == _digest:
         print('inputs unchanged since %s; nothing rewritten' % (_prev.get('cut') or 'the last build'))
+        report_dirty_outputs()
         return
     index_path = os.path.join(CITY_DIR, 'index.json')
     index = json.load(open(index_path))
@@ -486,6 +516,7 @@ def main():
     slug_guard(entries)
     bump_page_stamp()
     print('built', manifest, 'generated', index['generated'])
+    report_dirty_outputs()
 
 if __name__ == '__main__':
     main()
