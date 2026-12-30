@@ -34,6 +34,17 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEPARATORS = re.compile(r'[|,\-\u2013\u2014]+')
 
 
+def same_venue(a, b):
+    """True when two rows are the same venue by address area, rating and review count."""
+    if not isinstance(a, dict) or not isinstance(b, dict):
+        return False
+    for k in ('area', 'rating', 'review_count'):
+        va, vb = a.get(k), b.get(k)
+        if va in (None, '', 0) or vb in (None, '', 0) or va != vb:
+            return False
+    return True
+
+
 def norm_name(n):
     """Fold a venue name for comparison: case, then pipe, dash, comma and spacing.
 
@@ -159,6 +170,12 @@ def main(argv):
                 d['_match'] = 'normalised'
             elif (d['from_city'], d['row'], d['name'], d['to_city'], d['target_row']) in allowed:
                 d['_match'] = 'owner'
+            elif d.get('intra_city_duplicate') and d['from_city'] == d['to_city'] and same_venue(rows[d['row']], trows[d['target_row']]):
+                # Two rows for one venue, spelled differently ("SNOW CITY" and "Snow City |
+                # Indore"). The names differ by a word, which is not enough on its own, so the
+                # patch has to carry intra_city_duplicate and the rows themselves have to agree
+                # on area, rating and review count before the weaker row may go.
+                d['_match'] = 'duplicate-evidence'
             else:
                 problems.append('target %s row %d holds %r, not %r - the delete would lose the venue'
                                 % (d['to_city'], d['target_row'], tname, d['name']))

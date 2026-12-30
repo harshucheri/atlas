@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 325,
+ "entries_today": 327,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5762,6 +5762,32 @@
    "lost": [
     "a 7-day week"
    ]
+  },
+  {
+   "row": "SNOW CITY",
+   "from": "indore.json",
+   "to": null,
+   "retired": true,
+   "kept_at": "Snow City | Indore (indore.json)",
+   "why": "the same venue as indore's 'Snow City | Indore': same address area Bicholi Mardana, same rating 4.2 and same 3095 reviews; this row carries no price_note and the keeper does",
+   "source": "link-patch-snow-city-3192362ee-54436d32.json",
+   "sha": "3192362ee",
+   "date": "2026-12-30",
+   "match": "duplicate-evidence",
+   "lost": []
+  },
+  {
+   "row": "Snow City | Indore",
+   "from": "ujjain.json",
+   "to": null,
+   "retired": true,
+   "kept_at": "Snow City | Indore (indore.json)",
+   "why": "the same district.in slug snow-city-indore-2026-buy-tickets as indore's keeper; the venue is in Indore, not Ujjain",
+   "source": "link-patch-snow-city-3192362ee-54436d32.json",
+   "sha": "3192362ee",
+   "date": "2026-12-30",
+   "match": "name",
+   "lost": []
   }
  ]
 }
