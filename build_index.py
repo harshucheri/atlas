@@ -322,8 +322,88 @@ def report_dirty_outputs():
         print('    ... and %d more' % (len(rows) - 6))
 
 
+def write_stamp_record(manifest_cut, inputs_digest, root):
+    """Tie the stamp a build wrote to the data it was built from.
+
+    The failure this exists for: on 30 Dec the shards and city files were
+    committed and the page stamp was not, so clients holding the old stamp kept
+    the old shards against new data - a silent wrong app. A record that names
+    both the stamp and the input digest is what --verify can check after a
+    commit, and it is also the only place that says which commit a stamp belongs
+    to.
+    """
+    page = 0
+    try:
+        m = re.search(r'id="build">v(\d+)<', open(os.path.join(root, 'index.html'), encoding='utf-8').read())
+        page = int(m.group(1)) if m else 0
+    except OSError:
+        pass
+    head = ''
+    try:
+        head = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], capture_output=True,
+                              text=True, timeout=30, cwd=root).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        pass
+    rec = {'cut': manifest_cut, 'page_stamp': page, 'inputs': inputs_digest,
+           'head_at_build': head, 'built_at': time.strftime('%Y-%m-%dT%H:%M:%S', time.gmtime())}
+    with open(os.path.join(IDX, 'build-stamp.json'), 'w') as fh:
+        json.dump(rec, fh, ensure_ascii=False, indent=1)
+    print('stamp record: %s page v%d inputs %s (head at build %s)'
+          % (manifest_cut, page, inputs_digest[:12], head or 'unknown'))
+    return rec
+
+
+def verify_stamp(root):
+    """Fail loudly when the page stamp does not name the data in the tree.
+
+    Three ways it can disagree, each of which is a silent wrong app rather than an
+    error a reader would notice:
+      - the data changed since the last build, so the stamp names older data;
+      - index.html's stamp is not the one the last build wrote;
+      - the build's own outputs are sitting uncommitted, so the commit that carries
+        the data does not carry the stamp that goes with it.
+    """
+    rp = os.path.join(IDX, 'build-stamp.json')
+    try:
+        rec = json.load(open(rp, encoding='utf-8'))
+    except (OSError, ValueError):
+        print('STAMP VERIFY FAILED: no build-stamp.json; run build_index.py first', file=sys.stderr)
+        return 3
+    now = _inputs_digest(root)
+    if now != rec.get('inputs'):
+        print('STAMP VERIFY FAILED: data changed since the build at %s; the stamp %s names older data'
+              % (rec.get('built_at'), rec.get('cut')), file=sys.stderr)
+        return 3
+    try:
+        m = re.search(r'id="build">v(\d+)<', open(os.path.join(root, 'index.html'), encoding='utf-8').read())
+        page = int(m.group(1)) if m else 0
+    except OSError:
+        page = 0
+    if page != rec.get('page_stamp'):
+        print('STAMP VERIFY FAILED: index.html says v%s, the last build wrote v%s'
+              % (page, rec.get('page_stamp')), file=sys.stderr)
+        return 3
+    try:
+        out = subprocess.run(['git', 'status', '--porcelain', '--', 'data', 'index.html'],
+                             capture_output=True, text=True, timeout=60, cwd=root)
+        dirty = [l[3:].strip() for l in out.stdout.splitlines() if l.strip()]
+    except (OSError, subprocess.SubprocessError):
+        dirty = []
+    if dirty:
+        print('STAMP VERIFY FAILED: %d build output(s) uncommitted, so the commit carrying the data '
+              'does not carry the stamp:' % len(dirty), file=sys.stderr)
+        for d in dirty[:8]:
+            print('   ', d, file=sys.stderr)
+        return 3
+    print('stamp verify ok: page v%s names inputs %s, all committed'
+          % (rec.get('page_stamp'), (rec.get('inputs') or '')[:12]))
+    return 0
+
+
 def main():
     root_dir = os.path.dirname(os.path.abspath(__file__))
+    if '--verify' in sys.argv[1:]:
+        return verify_stamp(root_dir)
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
     except (OSError, ValueError):
@@ -331,8 +411,9 @@ def main():
     _digest = _inputs_digest(root_dir)
     if _prev.get('inputs') == _digest:
         print('inputs unchanged since %s; nothing rewritten' % (_prev.get('cut') or 'the last build'))
+        write_stamp_record(_prev.get('cut') or '', _digest, root_dir)
         report_dirty_outputs()
-        return
+        return 0
     index_path = os.path.join(CITY_DIR, 'index.json')
     index = json.load(open(index_path))
     entries = {e['file']: e for e in index['index']}
@@ -527,8 +608,9 @@ def main():
         json.dump(index, fh, ensure_ascii=False, indent=1)
     slug_guard(entries)
     bump_page_stamp()
+    write_stamp_record(stamp, _digest, root_dir)
     print('built', manifest, 'generated', index['generated'])
     report_dirty_outputs()
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
