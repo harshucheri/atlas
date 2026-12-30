@@ -66,10 +66,35 @@ if _src:
         sys.exit(3)
     _oldrows = _old['rows'] if isinstance(_old, dict) else _old
     if len(_oldrows) != len(rows):
-        print('REFUSING: %s had %d rows at %s and has %d now - the patch addresses rows that '
-              'may have moved. Re-cut it against current main.' % (city, len(_oldrows), _src[:9], len(rows)),
-              file=sys.stderr)
-        sys.exit(3)
+        # A city can also grow under a patch without any row moving: the hotel batch appended
+        # rows to files that had none, and a menu patch cut before that refused on a count that
+        # changed for a reason that cannot have moved the venue. The override names the growth,
+        # and then the applier proves it: every row the patch's city file had at the cut sha
+        # must still hold the same name at the same index, and the growth must be exactly the
+        # number declared. A reorder fails that test; an append passes it.
+        _appended = None
+        for _i, _a in enumerate(sys.argv):
+            if _a == '--rows-appended' and _i + 1 < len(sys.argv):
+                try:
+                    _appended = int(sys.argv[_i + 1])
+                except ValueError:
+                    _appended = None
+        _grew = len(rows) - len(_oldrows)
+        if _appended is None or _appended != _grew:
+            print('REFUSING: %s had %d rows at %s and has %d now - the patch addresses rows that '
+                  'may have moved. Re-cut it against current main, or name the growth with '
+                  '--rows-appended N and let this applier prove the old rows did not move.'
+                  % (city, len(_oldrows), _src[:9], len(rows)), file=sys.stderr)
+            sys.exit(3)
+        _moved = [(i, _oldrows[i].get('name'), rows[i].get('name'))
+                  for i in range(len(_oldrows))
+                  if _oldrows[i].get('name') != rows[i].get('name')]
+        if _moved:
+            print('REFUSING: %s grew by %d but %d of its original rows changed name - the growth '
+                  'is not an append: %s' % (city, _grew, len(_moved), _moved[:3]), file=sys.stderr)
+            sys.exit(3)
+        print('%s grew by %d appended rows since %s; all %d original rows still hold their names'
+              % (city, _grew, _src[:9], len(_oldrows)))
     print('patch cut from %s; %s still has its %d rows' % (_src[:9], city, len(rows)))
     # A count alone cannot see a reorder: sharjah lost three rows and had the rest moved, and
     # a city that swaps two rows keeps its count and re-points every index under it. So the
