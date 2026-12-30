@@ -1,4 +1,18 @@
 {
- "49": "no-venue-frame gallery is pizza only, no room or frontage frame",
- "50": "no-venue-frame gallery is pizza only, no room or frontage frame"
+ "generated": "2026-12-30",
+ "city": "caracas",
+ "what": "What the Caracas photo pass recorded beyond the patch: two blanks, and the four frames that are small because they are all the venue publishes.",
+ "blanks": {
+  "49": "no-venue-frame gallery is pizza only, no room or frontage frame",
+  "50": "no-venue-frame gallery is pizza only, no room or frontage frame"
+ },
+ "small_frames": {
+  "note": "Four frames sit under 900px on the long edge. Each is the only frame its venue publishes, so they are the right frame of the right thing, not a failure: a later pass must not blank them for size alone, and must not upscale them.",
+  "rows": {
+   "quinta-de-anauco.webp": "640x640, square source",
+   "brasero-restaurant.webp": "828x466",
+   "pizzeria-romana.webp": "810x540",
+   "the-bistro-house.webp": "810x540"
+  }
+ }
 }
