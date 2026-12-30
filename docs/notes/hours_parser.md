@@ -134,3 +134,45 @@ park can be open around the clock; a travel agency cannot.
 The Amman batch had one: a travel office whose listing said 24 hours, whose own site printed
 no hours at all, and whose hours on a mirror of Google's data were 9 to 21. It was cut from
 the batch rather than written, and the batch was reissued as a byte-identical subset.
+
+## A midnight open on an office is the same rule (30 December)
+
+The rule is about plausibility, not about the phrase "24 hours". A travel agency in Amman
+prints Friday as 12 AM to 10 PM: a midnight open on an office reads as a listing artifact the
+same way a 24-hour claim does, and the same test settles it - could this venue be open at
+midnight on purpose? A shop can, on a late-night street; an office that opens at 9 on every
+other day cannot.
+
+It ships as printed, because it is what the listing says, and the row says what it is: the
+note on the row states that the Friday midnight open reads as a listing artifact. A printed
+oddity that is recorded stays a fact with its caveat; one that is silently "corrected" leaves
+nothing for the next pass to check.
+
+## A narrow window is not a mistake, and an internally odd week is not one either (30 December)
+
+Two Amman rows test the same rule from the other side: a printed week that looks wrong to a
+reader but is what the venue publishes.
+
+A burger place prints 8 to 11 AM every day - a three-hour day. A pass that widened it to
+something that looks like a restaurant's hours would be inventing. It ships as printed.
+
+King Abdullah I Mosque prints 3:20 AM to 10:30 PM on six days and open 24 hours on Friday.
+That is internally odd, and it is what the listing says, so it ships as printed with the note
+on the row. The prayer-anchored pair repeated seven times is the same fact in a plainer form.
+
+The rule underneath all of these: ship what the venue publishes, put the oddity in the row's
+note, and never "correct" a printed time to a more plausible one. A later pass can then see
+the oddity and check it; a silent correction leaves nothing to check.
+
+## A name the title test cannot handle is not a name that failed it (30 December)
+
+One Amman row, GG Amman, has a two-letter venue name: every token in it is generic, so the
+page-title test drops the whole name and has nothing left to compare. The test did not fail;
+it could not run.
+
+That row ships because the corroboration is what decides: the title matches the row name
+exactly and the address matches. The row's note says which test was bypassed and why, so the
+next pass does not read the note as a weak match.
+
+The distinction to keep: a name the test cannot handle needs corroboration from another
+field; a name the test handled and rejected needs a second source or a blank.
