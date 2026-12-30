@@ -434,6 +434,13 @@ def main(argv):
                 v = (want.get(k) or '').strip() if isinstance(want.get(k), str) else want.get(k)
                 if v:
                     row[k] = v
+            # A row that was blanked and now has a frame cannot keep a note saying it has none.
+            # The note goes when the frame arrives, unless the patch names a replacement.
+            if not (want.get('frame_note') or '').strip():
+                if (row.get('frame_note') or '').startswith('blanked:'):
+                    row.pop('frame_note', None)
+                    print('note: %s lost its blanked note as it gained a frame'
+                          % (row.get('name') or pid)[:70])
             after = {k: v for k, v in row.items() if k not in FIELDS}
             if before != after:
                 print('REFUSING: a row outside %s changed; nothing written' % (FIELDS,), file=sys.stderr)
