@@ -1872,7 +1872,7 @@
    "thu": [
     [
      "09:00",
-     "05:00"
+     "21:00"
     ]
    ],
    "fri": [
@@ -1894,7 +1894,8 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "hours_note": "Replaces a week that printed 09:00-05:00 on all seven days. The page now prints Thursday 09:00-21:00 and 09:00-05:00 on the other six days. This is the page moving, not a parse change: the row's page carries a single seven-day block and the Thursday line is different from what was read when the row was filled."
  },
  {
   "name": "GameOn Pro Sports Turf",
