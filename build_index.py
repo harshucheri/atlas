@@ -881,9 +881,11 @@ def write_photo_versions(root, photos_root=None):
         return 0
     os.makedirs(out_dir, exist_ok=True)
     written = 0
+    # Keyed by the PHOTO directory, not the city slug: a city's frames need not live in a
+    # folder named after it (playa-del-carmen's are under photos/playa/, santa-cruz-de-
+    # tenerife's under photos/tenerife/), and a map written only for folders that match a
+    # city file left those two cities' frames unversioned.
     for city, files in sorted(by_city.items()):
-        if not os.path.exists(os.path.join(root, 'data', 'cities', city + '.json')):
-            continue
         path = os.path.join(out_dir, city + '.json')
         body = json.dumps(dict(sorted(files.items())), ensure_ascii=False,
                           separators=(',', ':'))
@@ -895,7 +897,7 @@ def write_photo_versions(root, photos_root=None):
         if old != body:
             open(path, 'w', encoding='utf-8').write(body)
             written += 1
-    print('photo versions: %d cities, %d rewritten' % (len(by_city), written))
+    print('photo versions: %d photo folders, %d rewritten' % (len(by_city), written))
     return written
 
 

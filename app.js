@@ -32,15 +32,14 @@ function heroURL(u) {
    writes one small map per city; until it arrives a URL simply has no version. */
 const PHOTO_V = Object.create(null);
 const PHOTO_V_LOADING = new Map();
-function loadPhotoVersions(file) {
-  if (PHOTO_V_LOADING.has(file)) return PHOTO_V_LOADING.get(file);
-  const slug = String(file || '').replace(/\.json$/, '');
-  const p = fetch(dq('data/photov/' + slug + '.json'), { cache: 'default' })
+function loadPhotoVersions(dir) {
+  if (PHOTO_V_LOADING.has(dir)) return PHOTO_V_LOADING.get(dir);
+  const p = fetch(dq('data/photov/' + dir + '.json'), { cache: 'default' })
     .then(res => (res.ok ? res.json() : {}))
     .then(d => { for (const k in d) PHOTO_V[k] = d[k]; return d; })
     .catch(() => ({}))
-    .finally(() => PHOTO_V_LOADING.delete(file));
-  PHOTO_V_LOADING.set(file, p);
+    .finally(() => PHOTO_V_LOADING.delete(dir));
+  PHOTO_V_LOADING.set(dir, p);
   return p;
 }
 function photoURL(own) {
@@ -49,7 +48,12 @@ function photoURL(own) {
   /* The map is keyed by file name and fetched per city, which is the same directory
      the path names: photos/<city>/<file>. */
   const v = PHOTO_V[p.slice(p.lastIndexOf('/') + 1)];
-  return PHOTO_BASE + p + (v ? '?v=' + v : '');
+  /* No map for this folder means no per-file hash. Fall back to the data version rather
+     than to nothing: an unversioned URL is the one that can serve a replaced frame for
+     ever, and a version that changes with the build is still a version. */
+  const fallback = (typeof DATA_V === 'string' && DATA_V && DATA_V !== 'dev') ? DATA_V : '';
+  const tag = v || fallback;
+  return PHOTO_BASE + p + (tag ? '?v=' + tag : '');
 }
 function photoLocal(own) {
   const p = String(own || '').trim().replace(/^\/+/, '');
@@ -1049,8 +1053,16 @@ async function loadCity(file) {
       const list = (Array.isArray(rows) ? rows : []).map(normalizeRow);
       state.rows.set(file, list);
       /* The photo versions are waited for, not raced: a frame rendered before the
-         map arrives would go out without its version and be cached that way. */
-      await loadPhotoVersions(file);
+         map arrives would go out without its version and be cached that way. The map is
+         keyed by photo folder, and a city's frames may sit in a folder not named after it,
+         so every folder its rows point at is loaded. */
+      const dirs = new Set();
+      for (const r of list) {
+        const own = String((r && r.photo_file) || '').trim().replace(/^\/+/, '');
+        const parts = own.split('/');
+        if (parts.length > 2 && parts[0] === 'photos') dirs.add(parts[1]);
+      }
+      await Promise.all([...dirs].map(d => loadPhotoVersions(d)));
       return state.rows.get(file);
     })
     .finally(() => state.loading.delete(file));
