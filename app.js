@@ -2984,8 +2984,19 @@ function paintSugPanel(raw) {
     })
     .slice(0, 3);
   const citySlugs = new Set(cities.map(c => c.slug));
+  /* An area is a thing he can type on its own. "Chandni Chowk" names no city,
+     so the city-first rule used to leave the panel with places only - the
+     neighbourhood he typed was unreachable even though its rows were right
+     there. An area whose own name matches strongly is offered whatever city it
+     sits in, labelled with that city; an area that only matches weakly still
+     needs its city to have matched, so "old" cannot drag in every Old
+     Something in the tree. */
   const areas = (state.search.areaIndex || [])
-    .filter(x => areaScore(x.name, q) >= 40 && citySlugs.has(x.slug))
+    .filter(x => {
+      const sc = areaScore(x.name, q);
+      if (sc < 40) return false;
+      return citySlugs.has(x.slug) || sc >= 70;
+    })
     .sort((x, y) => areaScore(y.name, q) - areaScore(x.name, q) || cityRows(y.slug) - cityRows(x.slug) || y.n - x.n)
     .slice(0, 3);
 
