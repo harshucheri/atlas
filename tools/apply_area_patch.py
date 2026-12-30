@@ -46,6 +46,7 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('patch', nargs='+')
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--allow-unmatched', action='store_true')
     a = ap.parse_args(argv[1:])
 
     per_city = {}
@@ -58,7 +59,7 @@ def main(argv):
             return 3
         per_city.setdefault(city, []).extend((r, f) for r in rows)
 
-    problems, plans = [], {}
+    problems, plans, skipped = [], {}, 0
     for city, items in sorted(per_city.items()):
         p = os.path.join(REPO, 'data', 'cities', city + '.json')
         if not os.path.exists(p):
@@ -80,8 +81,14 @@ def main(argv):
             else:
                 hits = [r for r in rows if (r.get('link') or '').strip() == link]
             if len(hits) != 1:
-                problems.append('%s: the place %s matches %d rows, not 1'
-                                % (city, (pid or link)[:44], len(hits)))
+                msg = '%s: the place %s matches %d rows, not 1' % (city, (pid or link)[:44], len(hits))
+                if a.allow_unmatched:
+                    # A lane can emit a malformed place id (place_id:<venue name>).
+                    # Those rows are named and skipped; the rest of the slice still lands.
+                    print('not matched, skipped: %s' % msg)
+                    skipped += 1
+                    continue
+                problems.append(msg)
                 continue
             cur = (hits[0].get('area') or '').strip()
             if not area and note:
@@ -107,8 +114,11 @@ def main(argv):
             link = want['link'].strip()
             area = (want.get('area') or '').strip()
             pid = place_id(link)
-            row = ([r for r in rows if place_id(r.get('link')) == pid] if pid
-                   else [r for r in rows if (r.get('link') or '').strip() == link])[0]
+            found = ([r for r in rows if place_id(r.get('link')) == pid] if pid
+                     else [r for r in rows if (r.get('link') or '').strip() == link])
+            if len(found) != 1:
+                continue          # named and skipped in the validation pass
+            row = found[0]
             if not area:
                 note = (want.get('note') or want.get('area_note') or '').strip()
                 if note and not (row.get('area_note') or '').strip():
@@ -135,8 +145,8 @@ def main(argv):
                 elif not row.get('area_note'):
                     row['area_note'] = note
             filled += 1
-        print('%-14s patch %2d  filled %2d  already set %2d  noted %2d  rows %d'
-              % (city, len(items), filled, same, noted, len(rows)))
+        print('%-14s patch %2d  filled %2d  already set %2d  noted %2d  skipped %2d  rows %d'
+              % (city, len(items), filled, same, noted, skipped, len(rows)))
         if a.apply and (filled or noted):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
     if not a.apply:

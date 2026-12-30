@@ -3852,6 +3852,17 @@ async function renderCity(slug, tab, area) {
     /* Hotels carry no area of their own, so an area picker over them is a row of
        chips that cannot narrow anything. */
     if (kind === 'hotel') { picker.hidden = true; picker.innerHTML = ''; return; }
+    /* A rail needs three names and no single name covering more than half the
+       rows. Regensburg is the case: 43 of 59 rows in one Altstadt chip, so the
+       only thing a rail can offer is "all of it", which filters nothing and reads
+       as a city with no areas. The rows keep their area and their note either
+       way - the evidence is never damaged to tidy a rail. */
+    const biggest = items.reduce((m, it) => Math.max(m, it[1].length), 0);
+    if (items.length < 3 || (total > 0 && biggest > total / 2)) {
+      picker.hidden = true;
+      picker.innerHTML = '';
+      return;
+    }
     picker.hidden = false;
     const keep = picker.scrollLeft;
     picker.innerHTML = '';
