@@ -1,0 +1,24 @@
+{
+ "generated": "2026-12-30",
+ "city": "utrecht",
+ "row_numbers": "1-based positions in data/cities/utrecht.json, 119 rows",
+ "what": "What the Utrecht photo pass recorded beyond the patch: one known misbucket, and the two rows left without a frame.",
+ "misbucket": [
+  {
+   "row": 119,
+   "name": "Ribhouse Texas Woudenberg",
+   "place_id": "ChIJm9-PPzlFxkcR9tPkYqUmRa8",
+   "area": "Woudenberg",
+   "kind": "eat",
+   "note": "A Woudenberg venue sitting in the Utrecht city file. Left in place and left unframed on purpose: a Woudenberg photo on the Utrecht page would make the misbucket harder to see, and moving a row between city files is a structural change. Recorded here so whichever pass next touches Utrecht or Woudenberg reads it as known rather than as a new find. The area field already says Woudenberg, so the area facet shows it."
+  }
+ ],
+ "blank_rows": {
+  "28": "Pandhof van de Dom",
+  "87": "Restaurant Blauw Utrecht"
+ },
+ "blanks": {
+  "28": "no frame in either Utrecht patch. photos/utrecht/pandhof-van-de-dom.webp is already tracked in the photos repo from an earlier pass and nothing points at it; left unwired until the lane confirms it is the right frame for this row.",
+  "87": "every tile a dish or a table close-up; the venue publishes no room or frontage frame."
+ }
+}
