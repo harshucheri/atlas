@@ -4921,40 +4921,52 @@ function menuBlock(row) {
   const link = (row.menu_link || '').trim();
   const src = String(row.menu_source || '').trim();
   const delivery = /swiggy|zomato|delivery|takeaway/i.test(src);
-  /* A fused rupee glyph turns a printed 395 into a stored 3,395, and the
-     figure is indistinguishable from a real one on the page. Where the venue
-     is flagged, no price is drawn at all: a menu without a price is a gap a
-     reader can see, and a wrong price is a number he acts on. The flag is the
-     venue's, because the glyph is a property of how that menu was printed. */
-  const pricesSuspect = !!(row.menu_prices_suspect || row.menu_prices_unverified);
+  /* Two different problems, and until 30 December one switch answered both.
+     A fused rupee glyph turns a printed 395 into a stored 3,395, and the figure is
+     indistinguishable from a real one on the page; a wrapped dish name splits into
+     two rows, each half taking its own line's price. Either way the stored list is
+     known to be wrong, and a list like that reads as a broken app, so it is
+     suppressed - menu_prices_suspect, set only where the defect is present.
+     A venue whose list has not been checked against its own deck is a different
+     claim: the list is as stored and may be right. Hiding 5,307 dishes on 48 venues
+     because nobody had checked them was a menu that could not be used, so that state
+     now renders the list with a caution - menu_prices_unverified. */
+  const pricesSuppressed = !!row.menu_prices_suspect;
+  const pricesCaution = !pricesSuppressed && !!row.menu_prices_unverified;
   const box = h('div', { class: 'menu' },
     h('p', { class: 'menu-head' }, delivery ? 'Delivery menu' : 'Menu'),
     delivery ? h('p', { class: 'menu-sub' }, 'Prices as the delivery app lists them, not the price at the table.') : null,
-    pricesSuspect ? h('p', { class: 'menu-sub' }, 'Prices on this menu are being checked against the printed page and are not shown until they are.') : null,
+    /* Neither state leaves the page as a note and nothing else: the dish count
+       says what is missing, so the page reads as a venue with a menu being
+       rebuilt rather than a venue with no menu at all. */
+    pricesSuppressed ? h('p', { class: 'menu-sub' },
+      (rawAll.length ? rawAll.length + (rawAll.length === 1 ? ' dish' : ' dishes') + ', being rebuilt from the printed page. ' : '')
+      + 'Prices and names are withheld until the rebuild is checked against the venue\u2019s own menu.') : null,
+    pricesCaution ? h('p', { class: 'menu-sub' }, 'Prices and names on this menu are as stored from the menu images and have not been checked against the venue\u2019s own menu. Treat them as a guide.') : null,
     /* A menu read in part is not a menu read. Seventeen dishes checked against a
        page that holds a hundred and fifty-two is a real check on a fraction, and
        a reader who is not told will take the whole list as verified. The line
        says how much was read, in the same voice as the price note. */
-    pricesSuspect ? null : (menuCoverage(row) ? h('p', { class: 'menu-sub' }, menuCoverage(row)) : null));
+    pricesSuppressed ? null : (menuCoverage(row) ? h('p', { class: 'menu-sub' }, menuCoverage(row)) : null));
 
-  /* Main, 29 Dec: a flagged venue shows the sentence and the footer, nothing
-     else. Its parse is known to be wrong - wrapped lines split into two dishes,
-     each half taking its own line's price - and a list like that reads as a
-     broken app. The list comes back when the parse passes a wrap test; until
-     then the sentence is the honest page, and the counts go with the list
-     because a count is a claim about the list. */
-  if (raw.length && !pricesSuspect) {
+  /* Main, 29 Dec: a venue whose parse is known to be wrong shows the sentence and
+     the footer, nothing else - wrapped lines split into two dishes, each half taking
+     its own line's price, and a list like that reads as a broken app. The list comes
+     back when the parse passes a wrap test; until then the sentence is the honest
+     page, and the counts go with the list because a count is a claim about the list.
+     A venue that is merely unchecked is not in that state: it renders its list. */
+  if (raw.length && !pricesSuppressed) {
     const cur = row.menu_currency || 'INR';
     const priceCur = displayCurrency();
     /* A menu quoted in one currency, read by someone whose chip says another:
        the figure follows the chip and the line below the head says what it was
        converted from. */
     const dishPrice = n => {
-      if (pricesSuspect) return '';
+      if (pricesSuppressed) return '';
       if (!(typeof n === 'number' && n > 0)) return '';
       return convertMoney(n, cur, priceCur) || money(n, cur);
     };
-    const anyPrice = !pricesSuspect && raw.some(m => typeof m.price === 'number' && m.price > 0);
+    const anyPrice = !pricesSuppressed && raw.some(m => typeof m.price === 'number' && m.price > 0);
     /* The menu's own sections, in the menu's own order. The section travels in
        the data as "sec"; reading only "section" flattened every menu into one
        run of dishes. A section of three items is three lines: nothing padded,
@@ -5112,11 +5124,11 @@ function menuBlock(row) {
   }
   /* The footer: the coverage line in the same voice as the price sentence, then
      the read date. A flagged venue gets this and the sentence and nothing else. */
-  if (pricesSuspect && menuCoverage(row)) box.append(h('p', { class: 'menu-sub' }, menuCoverage(row)));
+  if (pricesSuppressed && menuCoverage(row)) box.append(h('p', { class: 'menu-sub' }, menuCoverage(row)));
   if (row.menu_checked) box.append(h('p', { class: 'menuchecked' }, `Menu read ${niceDate(row.menu_checked)}`));
   /* With a list, or flagged, the block above is the whole menu. With neither,
      fall through to the single route to where the menu lives. */
-  if (raw.length || pricesSuspect) return box;
+  if (raw.length || pricesSuppressed) return box;
 
   /* no dishes: one clear way to the menu where it lives */
   const m = menuFor(row);

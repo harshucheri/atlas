@@ -1,0 +1,212 @@
+{
+ "what": "Venues whose stored menu is suppressed because the wrapped-line defect is present in it. Each needs its own deck read before the list can be shown; until then the page shows the sentence and the dish count. A venue that is merely unchecked is not on this list - it renders its list with a caution.",
+ "measured": "2026-12-30",
+ "how": "tools/menu/wrapcheck.py counts candidate rows per venue: a name that opens with a conjunction, a bare component word, or a description run with commas or a price inside it. A candidate is not a confirmed defect; the deck decides.",
+ "venues": [
+  {
+   "city": "bengaluru",
+   "row": 557,
+   "venue": "Iris Cafe & Kitchen",
+   "stored_items": 121,
+   "candidates": 22
+  },
+  {
+   "city": "bengaluru",
+   "row": 478,
+   "venue": "Nuage",
+   "stored_items": 93,
+   "candidates": 10
+  },
+  {
+   "city": "delhi",
+   "row": 290,
+   "venue": "Cé La Vie Kitchen & Bar",
+   "stored_items": 84,
+   "candidates": 9
+  },
+  {
+   "city": "mumbai",
+   "row": 308,
+   "venue": "Romano's - JW Marriott Mumbai Sahar",
+   "stored_items": 167,
+   "candidates": 9
+  },
+  {
+   "city": "bengaluru",
+   "row": 765,
+   "venue": "Aurum Brew Works",
+   "stored_items": 215,
+   "candidates": 6
+  },
+  {
+   "city": "gurgaon",
+   "row": 173,
+   "venue": "Houz Cafe & Bar",
+   "stored_items": 48,
+   "candidates": 6
+  },
+  {
+   "city": "mumbai",
+   "row": 385,
+   "venue": "Al Ayamna",
+   "stored_items": 140,
+   "candidates": 5
+  },
+  {
+   "city": "bengaluru",
+   "row": 552,
+   "venue": "Nandhana Palace",
+   "stored_items": 38,
+   "candidates": 4
+  },
+  {
+   "city": "bengaluru",
+   "row": 752,
+   "venue": "Omega IX Cocktail Bar And Global Kitchen",
+   "stored_items": 87,
+   "candidates": 4
+  },
+  {
+   "city": "hyderabad",
+   "row": 250,
+   "venue": "Tre-Forni Restaurant And Bar - Park Hyatt",
+   "stored_items": 259,
+   "candidates": 4
+  },
+  {
+   "city": "mumbai",
+   "row": 409,
+   "venue": "The Bluebop Cafe & Bar",
+   "stored_items": 87,
+   "candidates": 4
+  },
+  {
+   "city": "delhi",
+   "row": 331,
+   "venue": "Big Yellow Door",
+   "stored_items": 58,
+   "candidates": 3
+  },
+  {
+   "city": "mumbai",
+   "row": 595,
+   "venue": "Rikē - Terrace Bar & Grill",
+   "stored_items": 121,
+   "candidates": 3
+  },
+  {
+   "city": "mumbai",
+   "row": 599,
+   "venue": "The Backyard Brew",
+   "stored_items": 160,
+   "candidates": 3
+  },
+  {
+   "city": "noida",
+   "row": 140,
+   "venue": "Moti Mahal Fine Dining & Bar",
+   "stored_items": 104,
+   "candidates": 3
+  },
+  {
+   "city": "bengaluru",
+   "row": 743,
+   "venue": "SOMA - A LIFETREE CONCEPT",
+   "stored_items": 65,
+   "candidates": 2
+  },
+  {
+   "city": "bengaluru",
+   "row": 836,
+   "venue": "Orah Brew Garden",
+   "stored_items": 144,
+   "candidates": 2
+  },
+  {
+   "city": "mumbai",
+   "row": 427,
+   "venue": "Cafe Mommy Joon",
+   "stored_items": 52,
+   "candidates": 2
+  },
+  {
+   "city": "mumbai",
+   "row": 510,
+   "venue": "Monis Bar And Restaurant",
+   "stored_items": 127,
+   "candidates": 2
+  },
+  {
+   "city": "bengaluru",
+   "row": 510,
+   "venue": "Bramble",
+   "stored_items": 155,
+   "candidates": 1
+  },
+  {
+   "city": "bengaluru",
+   "row": 528,
+   "venue": "Garci",
+   "stored_items": 130,
+   "candidates": 1
+  },
+  {
+   "city": "delhi",
+   "row": 288,
+   "venue": "Lord Of The Drinks",
+   "stored_items": 260,
+   "candidates": 1
+  },
+  {
+   "city": "delhi",
+   "row": 312,
+   "venue": "NAO - Next Asian Outing",
+   "stored_items": 184,
+   "candidates": 1
+  },
+  {
+   "city": "delhi",
+   "row": 350,
+   "venue": "Daisy Mae - Cantina",
+   "stored_items": 199,
+   "candidates": 1
+  },
+  {
+   "city": "delhi",
+   "row": 357,
+   "venue": "Jamun",
+   "stored_items": 87,
+   "candidates": 1
+  },
+  {
+   "city": "faridabad",
+   "row": 165,
+   "venue": "Tama Brewery & World Kitchen",
+   "stored_items": 76,
+   "candidates": 1
+  },
+  {
+   "city": "mumbai",
+   "row": 423,
+   "venue": "Hakkasan",
+   "stored_items": 104,
+   "candidates": 1
+  },
+  {
+   "city": "mumbai",
+   "row": 494,
+   "venue": "Roxanne's Bar & All Day Diner",
+   "stored_items": 135,
+   "candidates": 1
+  },
+  {
+   "city": "noida",
+   "row": 105,
+   "venue": "Roastery Coffee House",
+   "stored_items": 130,
+   "candidates": 1
+  }
+ ],
+ "total": 29,
+ "items_hidden": 3630
+}
