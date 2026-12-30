@@ -36,9 +36,10 @@ LAYOUTS = {
     'crossed': 'two columns of separate sections read across the gutter - REFUSED, names and prices come from different items',
     'side-by-side-sections': 'two sections side by side, each column read on its own and matched to its own prices',
     'section_header': 'one price printed above a group of rows',
+    'three_column_measure': 'three price columns on one line - a measure (60 ml), a bottle price and a discounted bottle price - each figure carried under its printed label, the smallest measure as the row price',
     'mixed': 'more than one price layout across the deck - each row records its own price_layout, and the venue-level value is this rather than a claim about every page',
     'unknown': 'column layout not established - REFUSED',
 }
 
 # What a patch may name. The refusal-only values stay out of it.
-PATCH_LAYOUTS = {'single', 'two_column_portion', 'section_header'}
+PATCH_LAYOUTS = {'single', 'two_column_portion', 'section_header', 'three_column_measure'}
