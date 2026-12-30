@@ -12,6 +12,9 @@ So every commit names the venues it touches, one per line:
     venues: delhi/272 Tamra
     venues: delhi/273 Shang Palace
 
+A name may contain a comma, so entries are separated by ';' and not by ','. A city created
+whole names every row at once with `venues: sangli/* created`.
+
 and this check holds the list to the diff, three ways:
 
   1. every venue in the trailer must have a row that differs between the parent and
@@ -42,7 +45,7 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = ('index.json', 'search.json', 'suggest.json', 'geo.json',
         'url-only.json', 'url-only-sources.json')
-TRAILER = re.compile(r'^\s*venues:\s*(.+?)\s*$', re.I | re.M)
+TRAILER = re.compile(r'^[ \t]*venues:[ \t]*(\S.*?)[ \t]*$', re.I | re.M)
 
 
 def sh(*args):
@@ -78,7 +81,7 @@ def main(argv):
         named = []
         created = []
         for line in TRAILER.findall(msg):
-            for part in re.split(r'[;,]', line):
+            for part in re.split(r';', line):
                 part = part.strip()
                 if not part or part.lower() in ('none', 'no venue', '-'):
                     continue
