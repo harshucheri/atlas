@@ -20,6 +20,7 @@ Exit 2 on a bad argument, 3 when the patch is refused, 0 otherwise.
 """
 import argparse
 import json
+import re
 import os
 import subprocess
 import sys
@@ -28,6 +29,23 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+SEPARATORS = re.compile(r'[|,\-\u2013\u2014]+')
+
+
+def norm_name(n):
+    """Fold a venue name for comparison: case, then pipe, dash, comma and spacing.
+
+    Two rows can be the same venue and spell it differently - 'Bumble Tumble | Sector 83' against
+    'Bumble Tumble, Sector 83', 'Tingaland - A Planet of Adventure' against 'Tingaland A planet of
+    adventure'. Main's rule of 30 Dec: case folded and those four characters treated as separators,
+    with the rule that matched recorded on the delete. A name that differs by a word is still a
+    question and still refuses.
+    """
+    n = (n or '').lower()
+    n = SEPARATORS.sub(' ', n)
+    return ' '.join(n.split())
 
 
 def rows_at(sha, city):
@@ -40,6 +58,8 @@ def main(argv):
     ap.add_argument('patch', nargs='+')
     ap.add_argument('--retired')
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--allow', help='a JSON file of owner-decided near-name deletes: entries whose '
+                                    'target row is the keeper even though the name differs by a word')
     ap.add_argument('--chain', action='store_true',
                     help='the patch was cut before an earlier file in the same chain moved these cities; '
                          'every city must then carry an explicit --expect, which replaces the sha count check')
@@ -99,6 +119,12 @@ def main(argv):
             return 3
         print('%s: %d rows, unchanged since %s' % (c, len(rows), sha[:9]))
 
+    allowed = set()
+    if a.allow:
+        for r in json.load(open(a.allow, encoding='utf-8')).get('allowed') or []:
+            allowed.add((r['from_city'], r['row'], r['name'], r['to_city'], r['target_row']))
+        print('%d owner-decided near-name delete(s) allowed from %s' % (len(allowed), os.path.basename(a.allow)))
+
     problems = []
     # every referenced row still carries the name the patch expects
     for d in deletes:
@@ -109,11 +135,33 @@ def main(argv):
         if rows[d['row']].get('name') != d['name']:
             problems.append('%s row %d holds %r, not %r' % (d['from_city'], d['row'], rows[d['row']].get('name'), d['name']))
         trows = docs[d['to_city']][1]
+        if d.get('target_row') is None and d.get('target_name'):
+            # a patch may name the keeper without an index; the name must be unique in that city
+            hits = [i for i, r in enumerate(trows) if r.get('name') == d['target_name']]
+            if len(hits) == 1:
+                d['target_row'] = hits[0]
+                d['_match'] = 'name'
+                print('  %s row %s: the keeper %r is at %s row %d, resolved by name'
+                      % (d['from_city'], d['row'], d['target_name'][:44], d['to_city'], hits[0]))
+            elif not hits:
+                problems.append('delete of %r names a keeper %r that %s does not hold'
+                                % (d['name'], d['target_name'], d['to_city']))
+                continue
+            else:
+                problems.append('delete of %r names a keeper %r that %s holds %d times'
+                                % (d['name'], d['target_name'], d['to_city'], len(hits)))
+                continue
         if d.get('target_row') is None or not (0 <= d['target_row'] < len(trows)):
             problems.append('delete of %r names no valid target row' % d['name'])
         elif trows[d['target_row']].get('name') != d['name']:
-            problems.append('target %s row %d holds %r, not %r - the delete would lose the venue'
-                            % (d['to_city'], d['target_row'], trows[d['target_row']].get('name'), d['name']))
+            tname = trows[d['target_row']].get('name')
+            if norm_name(tname) == norm_name(d['name']):
+                d['_match'] = 'normalised'
+            elif (d['from_city'], d['row'], d['name'], d['to_city'], d['target_row']) in allowed:
+                d['_match'] = 'owner'
+            else:
+                problems.append('target %s row %d holds %r, not %r - the delete would lose the venue'
+                                % (d['to_city'], d['target_row'], tname, d['name']))
     for m in moves:
         rows = docs[m['from_city']][1]
         if not (0 <= m['row'] < len(rows)):
@@ -156,7 +204,10 @@ def main(argv):
     print('before:', before)
     print('deletes %d, moves %d' % (len(deletes), len(moves)))
     for d in sorted(deletes, key=lambda x: -x['row']):
-        print('  delete %s %d %s (kept at %s %d)' % (d['from_city'], d['row'], d['name'][:44], d['to_city'], d['target_row']))
+        print('  delete %s %d %s (kept at %s %d)%s'
+              % (d['from_city'], d['row'], d['name'][:44], d['to_city'], d['target_row'],
+                 ' [name matched normalised]' if d.get('_match') == 'normalised'
+                 else (' [owner-decided near-name]' if d.get('_match') == 'owner' else '')))
     for m in moves:
         print('  move   %s %d %s -> %s' % (m['from_city'], m['row'], m['name'][:44], m['to_city']))
     # the counts the caller expects, computed before anything is written. Checking after the

@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 260,
+ "entries_today": 318,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -4818,6 +4818,852 @@
    "source": "two-deletes-2026-12-30",
    "sha": "93c685d01",
    "date": "2026-12-30"
+  },
+  {
+   "row": "Jumping Kingdom Trampoline Park",
+   "from": "aligarh.json",
+   "to": "greater-noida.json",
+   "retired": true,
+   "kept_at": {
+    "city": "greater-noida",
+    "row": 15,
+    "name": "Jumping Kingdom"
+   },
+   "why": "outside the aligarh box, and the address names greater noida | decided: owner decided: greater-noida row 15 Jumping Kingdom is the keeper; the target holds the venue under a near name",
+   "source": "link-patch-aligarh-moves-50374538b-2759c690.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Day Outing at Madhavgarh Farms..!!",
+   "from": "alwar.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 71,
+    "name": "MadhavGarh Farms"
+   },
+   "why": "outside the alwar box, and the address names gurugram | decided: owner decided: gurgaon row 71 MadhavGarh Farms is the keeper",
+   "source": "link-patch-alwar-moves-50374538b-a6892940.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Bumble Tumble | Sector 83",
+   "from": "alwar.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 57,
+    "name": "Bumble Tumble, Sector 83"
+   },
+   "why": "outside the alwar box, and the address names gurugram",
+   "source": "link-patch-alwar-moves-50374538b-a6892940.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "BounceUp | Vadodara",
+   "from": "bharuch.json",
+   "to": "vadodara.json",
+   "retired": true,
+   "kept_at": {
+    "city": "vadodara",
+    "row": 34,
+    "name": "BounceUp | Vadodara"
+   },
+   "why": "the row name says vadodara",
+   "source": "link-patch-bharuch-moves-50374538b-14fdf8e6.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Timezone | Inorbit Mall - Vadodara",
+   "from": "bharuch.json",
+   "to": "vadodara.json",
+   "retired": true,
+   "kept_at": {
+    "city": "vadodara",
+    "row": 35,
+    "name": "Timezone | Inorbit Mall - Vadodara"
+   },
+   "why": "the row name says vadodara",
+   "source": "link-patch-bharuch-moves-50374538b-14fdf8e6.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Aravali Horse Riding Club",
+   "from": "bhiwadi.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 196,
+    "name": "Aravali Horse Riding Club"
+   },
+   "why": "no city box, and the address names gurugram",
+   "source": "link-patch-bhiwadi-moves-50374538b-c52e8dad.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Bumble Tumble | Sector 83",
+   "from": "bhiwadi.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 57,
+    "name": "Bumble Tumble, Sector 83"
+   },
+   "why": "no city box, and the address names gurugram",
+   "source": "link-patch-bhiwadi-moves-50374538b-c52e8dad.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Sky Adventure: At Veda Adventures",
+   "from": "bhiwadi.json",
+   "to": "noida.json",
+   "retired": true,
+   "kept_at": {
+    "city": "noida",
+    "row": 151,
+    "name": "Sky Adventure: At Veda Adventures"
+   },
+   "why": "no city box, and the address names noida",
+   "source": "link-patch-bhiwadi-moves-50374538b-c52e8dad.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Garden | Navi Mumbai",
+   "from": "bhiwandi.json",
+   "to": "navi-mumbai.json",
+   "retired": true,
+   "kept_at": {
+    "city": "navi-mumbai",
+    "row": 38,
+    "name": "The Game Garden | Navi Mumbai"
+   },
+   "why": "the row name says navi-mumbai",
+   "source": "link-patch-bhiwandi-moves-50374538b-76124e5f.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Masti Zone - Amayra Emporio | Mohali",
+   "from": "chandigarh.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 6,
+    "name": "Masti Zone - Amayra Emporio | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-chandigarh-moves-50374538b-3acf3daa.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Tingaland - A Planet of Adventure",
+   "from": "faridabad.json",
+   "to": "delhi.json",
+   "retired": true,
+   "kept_at": {
+    "city": "delhi",
+    "row": 47,
+    "name": "Tingaland A planet of adventure"
+   },
+   "why": "the name is generic and the place is 35 km from the faridabad centre",
+   "source": "link-patch-faridabad-moves-50374538b-6c28af28.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Amritsar",
+   "from": "jalandhar.json",
+   "to": "amritsar.json",
+   "retired": false,
+   "kept_at": null,
+   "why": "the row name says amritsar",
+   "source": "link-patch-jalandhar-moves-50374538b-d011a502.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Fun n Food Village Thrillz Patiala | Gaming Zone",
+   "from": "karnal.json",
+   "to": "patiala.json",
+   "retired": true,
+   "kept_at": {
+    "city": "patiala",
+    "row": 2,
+    "name": "Fun n Food Village Thrillz Patiala | Gaming Zone"
+   },
+   "why": "the row name says patiala",
+   "source": "link-patch-karnal-moves-50374538b-bf8007b2.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Chandigarh",
+   "from": "ludhiana.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 1,
+    "name": "HopUp | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-ludhiana-moves-50374538b-650ccdbb.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Palacio | Chandigarh",
+   "from": "ludhiana.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 6,
+    "name": "The Game Palacio | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-ludhiana-moves-50374538b-650ccdbb.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "SkyJumper Amusement Park | Jalandhar",
+   "from": "ludhiana.json",
+   "to": "jalandhar.json",
+   "retired": true,
+   "kept_at": {
+    "city": "jalandhar",
+    "row": 0,
+    "name": "SkyJumper Amusement Park | Jalandhar"
+   },
+   "why": "the row name says jalandhar",
+   "source": "link-patch-ludhiana-moves-50374538b-650ccdbb.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "PartyDay by HopUp | Mohali",
+   "from": "ludhiana.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 1,
+    "name": "PartyDay by HopUp | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-ludhiana-moves-50374538b-650ccdbb.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Fun n Food Village Thrillz Patiala | Gaming Zone",
+   "from": "ludhiana.json",
+   "to": "patiala.json",
+   "retired": true,
+   "kept_at": {
+    "city": "patiala",
+    "row": 2,
+    "name": "Fun n Food Village Thrillz Patiala | Gaming Zone"
+   },
+   "why": "the row name says patiala",
+   "source": "link-patch-ludhiana-moves-50374538b-650ccdbb.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Jumping Kingdom Trampoline Park",
+   "from": "meerut.json",
+   "to": "greater-noida.json",
+   "retired": true,
+   "kept_at": {
+    "city": "greater-noida",
+    "row": 15,
+    "name": "Jumping Kingdom"
+   },
+   "why": "outside the meerut box, and the address names ghaziabad | decided: owner decided: greater-noida row 15 Jumping Kingdom is the keeper",
+   "source": "link-patch-meerut-moves-50374538b-d20908e8.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Chandigarh",
+   "from": "mohali.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 1,
+    "name": "HopUp | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-mohali-moves-50374538b-84ac41e1.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Palacio | Chandigarh",
+   "from": "mohali.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 6,
+    "name": "The Game Palacio | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-mohali-moves-50374538b-84ac41e1.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Fun n Food Village Thrillz Patiala | Gaming Zone",
+   "from": "mohali.json",
+   "to": "patiala.json",
+   "retired": true,
+   "kept_at": {
+    "city": "patiala",
+    "row": 2,
+    "name": "Fun n Food Village Thrillz Patiala | Gaming Zone"
+   },
+   "why": "the row name says patiala",
+   "source": "link-patch-mohali-moves-50374538b-84ac41e1.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "BounceUp | Vadodara",
+   "from": "nadiad.json",
+   "to": "vadodara.json",
+   "retired": true,
+   "kept_at": {
+    "city": "vadodara",
+    "row": 34,
+    "name": "BounceUp | Vadodara"
+   },
+   "why": "the row name says vadodara",
+   "source": "link-patch-nadiad-moves-50374538b-2312a69a.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Timezone | Inorbit Mall - Vadodara",
+   "from": "nadiad.json",
+   "to": "vadodara.json",
+   "retired": true,
+   "kept_at": {
+    "city": "vadodara",
+    "row": 35,
+    "name": "Timezone | Inorbit Mall - Vadodara"
+   },
+   "why": "the row name says vadodara",
+   "source": "link-patch-nadiad-moves-50374538b-2312a69a.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Aravali Horse Riding Club",
+   "from": "palwal.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 196,
+    "name": "Aravali Horse Riding Club"
+   },
+   "why": "no city box, and the address names gurugram",
+   "source": "link-patch-palwal-moves-50374538b-b2399b02.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Day Outing at Madhavgarh Farms..!!",
+   "from": "palwal.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 71,
+    "name": "MadhavGarh Farms"
+   },
+   "why": "no city box, and the address names gurugram | decided: owner decided: gurgaon row 71 MadhavGarh Farms is the keeper",
+   "source": "link-patch-palwal-moves-50374538b-b2399b02.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Zooper India Trampoline Park",
+   "from": "palwal.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 195,
+    "name": "Zooper India Trampoline Park"
+   },
+   "why": "no city box, and the address names gurugram",
+   "source": "link-patch-palwal-moves-50374538b-b2399b02.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Chandigarh",
+   "from": "panchkula.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 1,
+    "name": "HopUp | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-panchkula-moves-50374538b-27e6b6fd.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Palacio | Chandigarh",
+   "from": "panchkula.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 6,
+    "name": "The Game Palacio | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-panchkula-moves-50374538b-27e6b6fd.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "SkyJumper Amusement Park | Oxford Street - Chandigarh",
+   "from": "panchkula.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 9,
+    "name": "SkyJumper Amusement Park | Oxford Street - Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-panchkula-moves-50374538b-27e6b6fd.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "PartyDay by HopUp | Mohali",
+   "from": "panchkula.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 1,
+    "name": "PartyDay by HopUp | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-panchkula-moves-50374538b-27e6b6fd.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Masti Zone - Amayra Emporio | Mohali",
+   "from": "panchkula.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 6,
+    "name": "Masti Zone - Amayra Emporio | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-panchkula-moves-50374538b-27e6b6fd.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Fun n Food Village Thrillz Patiala | Gaming Zone",
+   "from": "panchkula.json",
+   "to": "patiala.json",
+   "retired": true,
+   "kept_at": {
+    "city": "patiala",
+    "row": 2,
+    "name": "Fun n Food Village Thrillz Patiala | Gaming Zone"
+   },
+   "why": "the row name says patiala",
+   "source": "link-patch-panchkula-moves-50374538b-27e6b6fd.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Chandigarh",
+   "from": "patiala.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 1,
+    "name": "HopUp | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-patiala-moves-50374538b-cc058433.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Palacio | Chandigarh",
+   "from": "patiala.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 6,
+    "name": "The Game Palacio | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-patiala-moves-50374538b-cc058433.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "PartyDay by HopUp | Mohali",
+   "from": "patiala.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 1,
+    "name": "PartyDay by HopUp | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-patiala-moves-50374538b-cc058433.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Masti Zone - Amayra Emporio | Mohali",
+   "from": "patiala.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 6,
+    "name": "Masti Zone - Amayra Emporio | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-patiala-moves-50374538b-cc058433.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Blaaze | Tagore Garden",
+   "from": "rohtak.json",
+   "to": "delhi.json",
+   "retired": true,
+   "kept_at": {
+    "city": "delhi",
+    "row": 82,
+    "name": "BLAAZE - PACIFIC TAGORE GARDEN"
+   },
+   "why": "outside the rohtak box, and the address names new delhi | decided: owner decided: delhi row 82 BLAAZE - PACIFIC TAGORE GARDEN keeps the venue, both source rows are retired",
+   "source": "link-patch-rohtak-moves-50374538b-26c9ab1c.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Aravali Horse Riding Club",
+   "from": "rohtak.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 196,
+    "name": "Aravali Horse Riding Club"
+   },
+   "why": "outside the rohtak box, and the address names gurugram",
+   "source": "link-patch-rohtak-moves-50374538b-26c9ab1c.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Day Outing at Madhavgarh Farms..!!",
+   "from": "rohtak.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 71,
+    "name": "MadhavGarh Farms"
+   },
+   "why": "outside the rohtak box, and the address names gurugram | decided: owner decided: gurgaon row 71 MadhavGarh Farms is the keeper",
+   "source": "link-patch-rohtak-moves-50374538b-26c9ab1c.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Zooper India Trampoline Park",
+   "from": "rohtak.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 195,
+    "name": "Zooper India Trampoline Park"
+   },
+   "why": "outside the rohtak box, and the address names gurugram",
+   "source": "link-patch-rohtak-moves-50374538b-26c9ab1c.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Chandigarh",
+   "from": "shimla.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 1,
+    "name": "HopUp | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-shimla-moves-50374538b-9e10355e.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Palacio | Chandigarh",
+   "from": "shimla.json",
+   "to": "chandigarh.json",
+   "retired": true,
+   "kept_at": {
+    "city": "chandigarh",
+    "row": 6,
+    "name": "The Game Palacio | Chandigarh"
+   },
+   "why": "the row name says chandigarh",
+   "source": "link-patch-shimla-moves-50374538b-9e10355e.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "PartyDay by HopUp | Mohali",
+   "from": "shimla.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 1,
+    "name": "PartyDay by HopUp | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-shimla-moves-50374538b-9e10355e.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Masti Zone - Amayra Emporio | Mohali",
+   "from": "shimla.json",
+   "to": "mohali.json",
+   "retired": true,
+   "kept_at": {
+    "city": "mohali",
+    "row": 6,
+    "name": "Masti Zone - Amayra Emporio | Mohali"
+   },
+   "why": "the row name says mohali",
+   "source": "link-patch-shimla-moves-50374538b-9e10355e.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Tingaland - A Planet of Adventure",
+   "from": "sonipat.json",
+   "to": "delhi.json",
+   "retired": true,
+   "kept_at": {
+    "city": "delhi",
+    "row": 47,
+    "name": "Tingaland A planet of adventure"
+   },
+   "why": "the name is generic and the place is 38 km from the sonipat centre",
+   "source": "link-patch-sonipat-moves-50374538b-0ac376fe.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Blaaze | Tagore Garden",
+   "from": "sonipat.json",
+   "to": "delhi.json",
+   "retired": true,
+   "kept_at": {
+    "city": "delhi",
+    "row": 82,
+    "name": "BLAAZE - PACIFIC TAGORE GARDEN"
+   },
+   "why": "the name is generic and the place is 40 km from the sonipat centre | decided: owner decided: delhi row 82 BLAAZE - PACIFIC TAGORE GARDEN keeps the venue, both source rows are retired",
+   "source": "link-patch-sonipat-moves-50374538b-0ac376fe.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Aravali Horse Riding Club",
+   "from": "sonipat.json",
+   "to": "gurgaon.json",
+   "retired": true,
+   "kept_at": {
+    "city": "gurgaon",
+    "row": 196,
+    "name": "Aravali Horse Riding Club"
+   },
+   "why": "outside the sonipat box, and the address names gurugram",
+   "source": "link-patch-sonipat-moves-50374538b-0ac376fe.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Sky Adventure: At Veda Adventures",
+   "from": "sonipat.json",
+   "to": "noida.json",
+   "retired": true,
+   "kept_at": {
+    "city": "noida",
+    "row": 151,
+    "name": "Sky Adventure: At Veda Adventures"
+   },
+   "why": "outside the sonipat box, and the address names noida",
+   "source": "link-patch-sonipat-moves-50374538b-0ac376fe.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Sudo Play Game Zone",
+   "from": "vijayapura.json",
+   "to": "bengaluru.json",
+   "retired": true,
+   "kept_at": {
+    "city": "bengaluru",
+    "row": 848,
+    "name": "Sudo Play Game Zone"
+   },
+   "why": "outside the vijayapura box, and the address names bengaluru | decided: owner decided: tumakuru copy moves into bengaluru, so the vijayapura copy is retired against that move",
+   "source": "link-patch-vijayapura-moves-50374538b-886855f8.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "Ground Adventures: At Veda Adventures",
+   "from": "vrindavan.json",
+   "to": "noida.json",
+   "retired": true,
+   "kept_at": {
+    "city": "noida",
+    "row": 152,
+    "name": "Ground Adventures: At Veda Adventures"
+   },
+   "why": "outside the vrindavan box, and the address names noida",
+   "source": "link-patch-vrindavan-moves-50374538b-473b6498.json",
+   "sha": "8d5a4bd1",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "HopUp | Amritsar",
+   "from": "moga.json",
+   "to": "amritsar.json",
+   "retired": true,
+   "kept_at": {
+    "city": "amritsar",
+    "row": null,
+    "name": "HopUp | Amritsar"
+   },
+   "why": "the row name says amritsar | decided: owner decided: jalandhar is the nearer source city, so its copy moves into amritsar and this one is retired against that move; amritsar holds no HopUp row of its own",
+   "source": "link-patch-moga-moves-3192362ee.json",
+   "sha": "HEAD",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "72 Mad Street | Bathinda",
+   "from": "moga.json",
+   "to": "bathinda.json",
+   "retired": true,
+   "kept_at": {
+    "city": "bathinda",
+    "row": 1,
+    "name": "72 Mad Street | Bathinda"
+   },
+   "why": "the row name says bathinda",
+   "source": "link-patch-moga-moves-3192362ee.json",
+   "sha": "HEAD",
+   "date": "2026-12-30"
+  },
+  {
+   "row": "The Game Palacio | Lower Parel",
+   "from": "lonavala.json",
+   "to": "mumbai.json",
+   "why": "outside the lonavala box, and the address names mumbai",
+   "source": "link-patch-lonavala-moves-087093d.json",
+   "date": "2026-12-30",
+   "retired": false,
+   "kept_at": null,
+   "sha": "9f8a7ed38"
+  },
+  {
+   "row": "Laser Shooter | Enter the Battlefield | Odeon Mall",
+   "from": "nalgonda.json",
+   "to": "hyderabad.json",
+   "why": "outside the nalgonda box, and the address names hyderabad",
+   "source": "link-patch-nalgonda-moves-087093d.json",
+   "date": "2026-12-30",
+   "retired": false,
+   "kept_at": null,
+   "sha": "9f8a7ed38"
+  },
+  {
+   "row": "Bustterz Gaming & Bowling| Tattva Mall",
+   "from": "nalgonda.json",
+   "to": "hyderabad.json",
+   "why": "outside the nalgonda box, and the address names hyderabad",
+   "source": "link-patch-nalgonda-moves-087093d.json",
+   "date": "2026-12-30",
+   "retired": false,
+   "kept_at": null,
+   "sha": "9f8a7ed38"
+  },
+  {
+   "row": "Amoeba | City Centre 2 | West Bengal",
+   "from": "nabadwip.json",
+   "to": "kolkata.json",
+   "why": "the row name says kolkata",
+   "source": "link-patch-nabadwip-moves-401932f.json",
+   "sha": "9f8a7ed38",
+   "date": "2026-12-30",
+   "retired": false,
+   "kept_at": null
+  },
+  {
+   "row": "Masti Zone - Wave Mall | Ludhiana",
+   "from": "jalandhar.json",
+   "to": "ludhiana.json",
+   "why": "one venue in two source files; the nearer source city moves and the other copy retires",
+   "source": "geo-held-401932f.json",
+   "sha": "9f8a7ed38",
+   "date": "2026-12-30",
+   "retired": false,
+   "kept_at": null
   }
  ]
 }

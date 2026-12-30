@@ -1,0 +1,68 @@
+{
+ "what": "Deletes whose target row is the keeper even though its name differs by a word rather than by case or punctuation. Each is a decision of the owner, quoted, not a rule of the applier.",
+ "allowed": [
+  {
+   "from_city": "aligarh",
+   "row": 1,
+   "name": "Jumping Kingdom Trampoline Park",
+   "to_city": "greater-noida",
+   "target_row": 15,
+   "target_name": "Jumping Kingdom",
+   "why": "main, 30 Dec: the target holds a near-name keeper and this is a valid delete, keeper named in the entry"
+  },
+  {
+   "from_city": "alwar",
+   "row": 0,
+   "name": "Day Outing at Madhavgarh Farms..!!",
+   "to_city": "gurgaon",
+   "target_row": 71,
+   "target_name": "MadhavGarh Farms",
+   "why": "main, 30 Dec: the target holds a near-name keeper and this is a valid delete, keeper named in the entry"
+  },
+  {
+   "from_city": "meerut",
+   "row": 0,
+   "name": "Jumping Kingdom Trampoline Park",
+   "to_city": "greater-noida",
+   "target_row": 15,
+   "target_name": "Jumping Kingdom",
+   "why": "main, 30 Dec: the target holds a near-name keeper and this is a valid delete, keeper named in the entry"
+  },
+  {
+   "from_city": "palwal",
+   "row": 2,
+   "name": "Day Outing at Madhavgarh Farms..!!",
+   "to_city": "gurgaon",
+   "target_row": 71,
+   "target_name": "MadhavGarh Farms",
+   "why": "main, 30 Dec: the target holds a near-name keeper and this is a valid delete, keeper named in the entry"
+  },
+  {
+   "from_city": "rohtak",
+   "row": 8,
+   "name": "Blaaze | Tagore Garden",
+   "to_city": "delhi",
+   "target_row": 82,
+   "target_name": "BLAAZE - PACIFIC TAGORE GARDEN",
+   "why": "main, 30 Dec: identical district.in link slug, delhi row 82 is the one to keep"
+  },
+  {
+   "from_city": "rohtak",
+   "row": 4,
+   "name": "Day Outing at Madhavgarh Farms..!!",
+   "to_city": "gurgaon",
+   "target_row": 71,
+   "target_name": "MadhavGarh Farms",
+   "why": "main, 30 Dec: the target holds a near-name keeper and this is a valid delete, keeper named in the entry"
+  },
+  {
+   "from_city": "sonipat",
+   "row": 13,
+   "name": "Blaaze | Tagore Garden",
+   "to_city": "delhi",
+   "target_row": 82,
+   "target_name": "BLAAZE - PACIFIC TAGORE GARDEN",
+   "why": "main, 30 Dec: identical district.in link slug, delhi row 82 is the one to keep"
+  }
+ ]
+}
