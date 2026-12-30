@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 336,
+ "entries_today": 337,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5893,6 +5893,18 @@
    "kept_at": null,
    "why": "travel agency office, not a place to visit - the object on the row is an office, so a week does not make it a place",
    "source": "retire-lahore-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "King Salman Science Oasis",
+   "from": "riyadh.json",
+   "to": null,
+   "retired": true,
+   "kept_at": "King Salman Science Oasis (riyadh.json, area Al Raed, link tail WgK1-n7Pkg, carrying the week that matches the page read)",
+   "why": "duplicate twin of the row that keeps the venue; this one has no area and a different link tail",
+   "source": "retire-riyadh-02.json",
    "sha": "HEAD",
    "date": "2026-12-30",
    "lost": []
