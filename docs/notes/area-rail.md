@@ -4,11 +4,20 @@ The area rail on a city page is drawn from `row.area`. The app decides whether t
 draw it at render time (app.js, `drawPicker`), on two conditions:
 
 - at least three distinct names, and
-- no single name covering more than half the rows.
+- at least three rows outside the largest name.
 
 Fail either and the picker is hidden. The rows keep their area values and their
 notes either way: a suppressed rail damages no evidence, it only stops the page
 drawing a filter that cannot narrow anything.
+
+The second condition used to be "no single name covering more than half the rows",
+which is wrong in both directions. Utrecht's Dining tab is 58 rows across 8 areas
+with Binnenstad holding 79 per cent - half the rows fail that test, yet 12 places
+sit in the other 7 chips and the rail is worth drawing. Regensburg's Dining tab is
+33 rows with one Altstadt name and almost nothing outside it, and that is the case
+that should lose its rail. Both fail "largest over half"; only one deserves to.
+How lopsided a city is remains worth reporting, and the patches still report it; it
+just does not decide the rail.
 
 ## The test runs per tab, not per city
 

@@ -3852,13 +3852,19 @@ async function renderCity(slug, tab, area) {
     /* Hotels carry no area of their own, so an area picker over them is a row of
        chips that cannot narrow anything. */
     if (kind === 'hotel') { picker.hidden = true; picker.innerHTML = ''; return; }
-    /* A rail needs three names and no single name covering more than half the
-       rows. Regensburg is the case: 43 of 59 rows in one Altstadt chip, so the
-       only thing a rail can offer is "all of it", which filters nothing and reads
-       as a city with no areas. The rows keep their area and their note either
-       way - the evidence is never damaged to tidy a rail. */
+    /* A rail needs three names AND at least three rows outside the largest one.
+       The count of names alone is not enough, and neither is a share: Utrecht's
+       Dining tab is 58 rows across 8 areas with Binnenstad holding 79 per cent,
+       which leaves 12 places in the other 7 chips - a rail worth drawing.
+       Regensburg's is 33 rows with one Altstadt name and almost nothing outside
+       it, which is a rail offering "all of it" and reading as a city with no
+       areas. Both fail a "largest over half" test; only Regensburg deserves to.
+       How lopsided a city is stays worth reporting, it just does not decide this.
+       The rows keep their area and their note either way - the evidence is never
+       damaged to tidy a rail. */
     const biggest = items.reduce((m, it) => Math.max(m, it[1].length), 0);
-    if (items.length < 3 || (total > 0 && biggest > total / 2)) {
+    const outside = Math.max(0, total - biggest);
+    if (items.length < 3 || outside < 3) {
       picker.hidden = true;
       picker.innerHTML = '';
       return;
