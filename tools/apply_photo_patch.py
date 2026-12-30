@@ -206,7 +206,7 @@ def main(argv):
                                 % (u[:80], len(owners), ', '.join(sorted(o for o in owners if o))[:60]))
         return problems
 
-    per_city, total = {}, 0
+    per_city, total, hours_keys = {}, 0, []
     _placeholder_problems = refuse_placeholders(a.patch)
     if _placeholder_problems:
         for pr in _placeholder_problems[:20]:
@@ -234,6 +234,13 @@ def main(argv):
                 print('REFUSING: %s has a row with no city, and the slice names none' % f,
                       file=sys.stderr)
                 return 3
+            # A photo patch has no business carrying a week. San Francisco and Tirana both
+            # arrived with an hours key on every row; the applier ignored it because hours is
+            # not in FIELDS, which is the silent drop this tool refuses everywhere else. A
+            # non-empty one later would be dropped the same way, so the batch is refused now.
+            _hk = sorted(k for k in r if str(k).lower().startswith('hours'))
+            if _hk:
+                hours_keys.append('%s: %s' % (r.get('name') or r.get('link'), ', '.join(_hk)))
             per_city.setdefault(city, []).append((r, f))
             total += 1
     if total > MAX_ROWS:
@@ -247,6 +254,15 @@ def main(argv):
     if total < MIN_ROWS and not (a.allow_small or a.curated):
         print('REFUSING: %d rows is under the %d-row slice floor; pass --allow-small for a test slice'
               % (total, MIN_ROWS), file=sys.stderr)
+        return 3
+
+    if hours_keys:
+        for _h in hours_keys[:10]:
+            print('REFUSING: %s carries an hours key on a photo patch - a photo patch has no '
+                  'business with a week, and dropping the key silently is how it would be lost'
+                  % _h, file=sys.stderr)
+        print('REFUSING: %d row(s) carry hours keys; nothing was written' % len(hours_keys),
+              file=sys.stderr)
         return 3
 
     problems, plans = [], {}
