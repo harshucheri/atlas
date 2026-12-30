@@ -318,25 +318,64 @@ for pr in d['rows']:
 # rows blank with no note - the exact thing this lane is judged on. The reason goes on the row when
 # the row has none of its own.
 named_empty = 0; cleared_holds = 0
-for line in d.get('no_table') or []:
-    if ' - ' not in line:
-        print('no_table line with no reason separator, skipped: %r' % line[:60])
-        continue
-    # A venue name can itself contain ' - ' ("Zoo - Park View City"), so splitting the line
-    # on the first ' - ' names the wrong row and the reason is lost. Match the longest row
-    # name that is a prefix of the line and is followed by the separator.
-    cand = [(len((r.get('name') or '').strip()), r) for r in doc
-            if (r.get('name') or '').strip() and line.startswith((r.get('name') or '').strip() + ' - ')]
-    if not cand:
-        print('no_table line names no row, skipped: %r' % line[:60])
-        continue
-    cand.sort(key=lambda t: -t[0])
-    nm = cand[0][1].get('name').strip()
-    reason = line[len(nm) + 3:]
-    hits = [r for r in doc if (r.get('name') or '').strip() == nm]
-    if len(hits) != 1:
-        print('no_table names %r, which matches %d rows; left alone' % (nm, len(hits)))
-        continue
+def _ident(link):
+    """The row's own place identity, whichever spelling the link uses."""
+    m = _pid(link)
+    if m:
+        return m
+    m = re.search(r'ChIJ[A-Za-z0-9_-]{10,}', link or '')
+    if m:
+        return m.group(0)
+    m = re.search(r'1s0x[0-9a-f]+:0x[0-9a-f]+', link or '')
+    return m.group(0) if m else ''
+
+
+for entry in d.get('no_table') or []:
+    # A named-empty used to be addressable only by name, and a name is not an identity: goa holds
+    # two rows called "Colva Beach", so a line naming that row addressed neither. An entry may now
+    # be an object carrying place_id or link, and the id is preferred when it is there. A plain
+    # string behaves exactly as before, so every patch already written stays valid.
+    if isinstance(entry, dict):
+        nm = (entry.get('name') or '').strip()
+        reason = (entry.get('reason') or '').strip()
+        _p = (entry.get('place_id') or '').strip()
+        _l = (entry.get('link') or '').strip()
+        if not reason:
+            print('no_table entry carries no reason, skipped: %r' % (nm or _p or _l)[:60])
+            continue
+        if _p:
+            hits = [r for r in doc if _ident(r.get('link')) == _p
+                    or (r.get('resolved_place_id') or '').strip() == _p]
+        elif _l:
+            hits = [r for r in doc if (r.get('link') or '').strip() == _l]
+        elif nm:
+            hits = [r for r in doc if (r.get('name') or '').strip() == nm]
+        else:
+            hits = []
+        if len(hits) != 1:
+            print('no_table entry for %r matches %d rows; left alone' % (nm or _p or _l, len(hits)))
+            continue
+        nm = (hits[0].get('name') or nm).strip()
+    else:
+        line = entry
+        if ' - ' not in line:
+            print('no_table line with no reason separator, skipped: %r' % line[:60])
+            continue
+        # A venue name can itself contain ' - ' ("Zoo - Park View City"), so splitting the line
+        # on the first ' - ' names the wrong row and the reason is lost. Match the longest row
+        # name that is a prefix of the line and is followed by the separator.
+        cand = [(len((r.get('name') or '').strip()), r) for r in doc
+                if (r.get('name') or '').strip() and line.startswith((r.get('name') or '').strip() + ' - ')]
+        if not cand:
+            print('no_table line names no row, skipped: %r' % line[:60])
+            continue
+        cand.sort(key=lambda t: -t[0])
+        nm = cand[0][1].get('name').strip()
+        reason = line[len(nm) + 3:]
+        hits = [r for r in doc if (r.get('name') or '').strip() == nm]
+        if len(hits) != 1:
+            print('no_table names %r, which matches %d rows; left alone' % (nm, len(hits)))
+            continue
     _row = hits[0]
     # A named-empty is the later answer to a question a hold left open: a hold says we could not
     # find out, a named-empty says we found out there is nothing. A row carrying both contradicts

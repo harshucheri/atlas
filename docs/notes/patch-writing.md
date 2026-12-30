@@ -262,9 +262,13 @@ found out there is nothing. They are the same row at two moments and the later o
 a row carrying both contradicts itself. The named-empty writes its reason, drops `hours_hold` and
 replaces the held note, and a row that already carries a note of its own keeps it.
 
-A no_table line is keyed on the row's name, so two rows sharing a name cannot be addressed by one -
-the applier says which name matched how many rows and leaves them alone. Give those rows a patch row
-keyed on the link or the place id instead.
+A no_table entry is a plain string - "<name> - <reason>" - or an object carrying `name`, `reason` and
+optionally `place_id` or `link`. A name is not an identity: Goa holds two rows called "Colva Beach",
+so a line naming that row addressed neither until the entry could carry an id. When an object
+carries a place id the applier addresses that row exactly, matching either the id in its link or the
+`resolved_place_id` on the row; a link does the same by exact link. A plain string behaves as it
+always did and can only address a name that is unique in the city, and the applier says which name
+matched how many rows and leaves them alone when it cannot.
 
 The count to report is therefore three numbers, not a rate: filled, named-empty (read, page has
 no hours table) and held (read, deliberately not shipped). A row with neither a week nor a note
