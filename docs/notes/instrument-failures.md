@@ -33,8 +33,10 @@ Surat and Brussels landed, the build stamp read 689, and github.io still served 
 city files. raw.githubusercontent.com had the new rows about 45 seconds earlier. A stale Pages
 read after a push is a deploy in flight, not a failed write, and the difference matters because
 the natural response to "the write did not land" is to apply the patch again. A double-applied
-fill is harmless; a double-applied replace is not. Prove the commit on raw first, then look at
-Pages for the render.
+fill is harmless; a double-applied replace is not. The proof of the commit is the commit: read it
+back with `git show <sha>:<path>`. raw is a second opinion and it too can lag a few seconds - on
+the Brussels push it still served the old rows ten seconds in - so retry it rather than believing
+the first read either way. Pages is for the render, not for the write.
 
 ## A fetch that succeeded and a lookup that missed
 The photo-version map was fetched with a 200 and every photo URL still went out without a
