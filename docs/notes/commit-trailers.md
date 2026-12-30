@@ -24,3 +24,24 @@ The check runs before a push over the commits being pushed (the pre-push hook), 
 hand over the last twenty:
 
     python3 tools/venues_trailer_check.py
+
+## Two markers, and one commit that carries a malformed trailer
+
+A close-out does two things the plain form cannot express: it retires a row, and it names
+rows it looked at and deliberately left alone. Both have a marker, and both are checked
+against the diff rather than taken from the message:
+
+    venues: amman/7 Sun Tours retired      the row must be absent from the commit's file
+    venues: amman/24 Alwakeel Travel kept  the row is exempt from the changed-row test
+
+`retired` fails if the row is still there, and `kept` only exempts a row from having
+changed - it does not exempt a row the trailer never names. Neither marker is a way to
+name a row the commit did not look at.
+
+**8ccac3c1d carries a malformed trailer and is left that way.** Its retirement lines were
+written as `venues: amman/Sun Tours retired`, putting the venue name where the row index
+belongs, so the check read "Tours retired" as a name and failed the commit. The diff is
+correct and the retirements landed; the message is wrong. It is not rewritten because
+rewriting a pushed commit to make a check green is worse than a red check with a note. The
+check was asleep for nothing - it caught the commit, the commit was pushed anyway, and this
+paragraph is the record of that.
