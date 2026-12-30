@@ -312,6 +312,29 @@ for _it in (row.get('menu') or []):
         _old_notes.append((_it.get('dish'), _it.get('price'), _it.get('sec'), _it['note']))
         _it.pop('note', None)
 
+# A patch re-applied to its own output must be idempotent. The rows it wrote carry notes the
+# patch itself states, and those notes have no entry in its reconciliation because they were
+# never stored judgements - they are this read. Without this, running the same patch twice
+# refuses the second time with every note listed as unmatched.
+def _note_key(d, p_, s_, n_):
+    try:
+        p_ = round(float(p_), 2)
+    except (TypeError, ValueError):
+        pass
+    return (str(d or '').strip(), p_, str(s_ or '').strip(), str(n_ or '').strip())
+
+
+_own = set()
+for _e in patch['rows']:
+    _n = (_e.get('note') or _e.get('row_note') or '').strip()
+    if _n:
+        _own.add(_note_key(_e.get('dish'), _e.get('price'), _e.get('sec'), _n))
+if _own:
+    _before = len(_old_notes)
+    _old_notes = [t for t in _old_notes if _note_key(*t) not in _own]
+    if len(_old_notes) != _before:
+        print('notes already this patch\'s own: %d of %d, not treated as stored'
+              % (_before - len(_old_notes), _before))
 old_by_name = {}
 for it in (row.get('menu') or []):
     k = (it.get('printed_name') or it.get('dish') or '').strip().lower()

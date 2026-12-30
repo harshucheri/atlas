@@ -1,0 +1,174 @@
+{
+ "city": "mumbai",
+ "row": 575,
+ "venue": "Oh! Calcutta",
+ "venue_key": {
+  "name": "Oh! Calcutta",
+  "index": 575,
+  "city_file": "data/cities/mumbai.json",
+  "source_commit": "c0fb9e8df0101dbecd5399bce9cb1d0163349a83",
+  "read_at": "2026-12-30",
+  "menu_source": "https://www.district.in/dining/mumbai/oh-calcutta-tardeo",
+  "link": "https://www.district.in/dining/mumbai/oh-calcutta-tardeo"
+ },
+ "patch": "patch-mumbai-oh-calcutta-d5a6dc4d.json",
+ "counts": {
+  "stored_rows": 170,
+  "matched": 154,
+  "corrected": 154,
+  "retired": 16,
+  "unmatched": null
+ },
+ "provenance": {
+  "finding": "the stored rows are this venue's own menu read badly: every retired row either prints on the deck at a higher figure or is an OCR fragment of a line that is there"
+ },
+ "venue_note": "16 stored rows retired because the deck does not print them: 9 print the same name at a different figure and 7 are OCR fragments of lines that are on the deck. This is the same card read badly, not another venue's menu - every deck figure is higher than the stored one (Longitude 77 stored at 77 against 725, Tanqueray 10 at 10 against 575, Monkey 47 at 47 against 795), which is OCR digit loss beside the name rather than an older edition.",
+ "retired": [
+  {
+   "stored_item": "Longitude",
+   "stored_price": 77,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Longitude 77' on page 6, at 725 and not at the stored 77. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Groc",
+   "stored_price": 675,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The stored name is the OCR of Ciroc, which the deck prints at 675 on the bar card's vodka page (page 8). The fragment shares no token with the printed name, so it is retired here and the deck line is carried in the re-cut as Ciroc at 675.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Tanqueray",
+   "stored_price": 10,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Tanqueray 10' on page 9, at 575 and not at the stored 10. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Monkey",
+   "stored_price": 47,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Monkey 47' on page 9, at 795 and not at the stored 47. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "BYTHE GLASS",
+   "stored_price": 945,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "This is not a dish: it is the words BY THE GLASS, which the deck prints under Black Tower Riesling and Black Tower Pinot Noir with the figure 945. Both wines are carried in the re-cut with the glass as its own row named 'By The Glass'.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Bianes (Spain)",
+   "stored_price": 4695,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The stored name is the OCR of the tail of Campo Viejo Tempranillo Blanco (Spain), which the deck prints at 4695 on the imported white wine page (page 12). The deck line is carried in the re-cut at 4695.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Hilsa Fish Finge",
+   "stored_price": 75,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Hilsa Fish Fingers' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "2® Calcutta Fish Fry (Bhetki)",
+   "stored_price": 75,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Calcutta Fish Fry (Bhetki)' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "6% Bhetki Gondhoraj",
+   "stored_price": 75,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Bhetki Gondhoraj' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "c< Aam Ada Grilled Bhetki",
+   "stored_price": 75,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Aam Ada Grilled Bhetki' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Tlisher Jhol",
+   "stored_price": 875,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The stored name is the OCR of Iilisher Jhol, which the deck prints as Iilisher Jhol (Hilsa Curry On Bone) at 875 on page 24. The deck line is carried in the re-cut at 875.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "4 @/) Prawn Pulao",
+   "stored_price": 505,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Prawn Pulao' on page 29, at 595 and not at the stored 505. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Government taxes as applicable",
+   "stored_price": 38,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "This is the deck's footer line Government taxes as applicable, read as a row by the old OCR pass. It is not a dish and the re-cut does not carry it.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "sweet sweet Bengal. (1@ Rosogollar Payesh",
+   "stored_price": 235,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "This is the Mishti page's own prose ('sweet sweet Bengal') fused with the line Rosogollar Payesh, which the deck prints at 235 on page 31. The deck line is carried in the re-cut at 235.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "Sweet Ending) {6 Nolen Gurer (Frozen Dessert)",
+   "stored_price": 295,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "This is the Mishti page's own words ('Sweet Ending') fused with the line Nolen Gurer (Frozen Dessert), which the deck prints at 295 on page 31. The deck line is carried in the re-cut at 295.",
+   "disposition": "retired"
+  },
+  {
+   "stored_item": "6 Ont Calcutta Dessert Platter",
+   "stored_price": 35,
+   "stored_note": null,
+   "matched_in_deck": false,
+   "action": "retired",
+   "reason": "The deck prints a line with this name, 'Oh! Calcutta Dessert Platter' on page 31, at 375 and not at the stored 35. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure.",
+   "disposition": "retired"
+  }
+ ],
+ "kept": [],
+ "release": "the retired rows stay here as the record of what the venue printed before. If the venue prints them again, a fresh read supersedes this file."
+}
