@@ -1,3 +1,5 @@
+# DEPRECATED: tools/hours_pull_pids.py is the harvester. This file is kept only so an old run
+# cannot silently use the day-keyed parse; it calls first_set like the current harvester does.
 import json,subprocess,sys,re,time,os,urllib.parse
 # 30 Dec: this file carried its own day-keyed parse, so a page with two weekday blocks
 # (opening hours plus aarti or darshan timings) let the second overwrite the first. It now
