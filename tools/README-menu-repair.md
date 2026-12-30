@@ -571,3 +571,12 @@ owner would be a guess. The reason on every row says what was compared and what 
 and the note lists the closest candidates rather than pretending there were none. The venue
 is then rebuilt from its own deck in the same patch, so the retire and the replace land
 together: a foreign menu is retired only when there is a real one to put in its place.
+
+## Two standards for a diet mark (30 December)
+
+The statutory marks - the green filled dot for vegetarian and the brown triangle for
+non-vegetarian - are printed evidence even when the card carries no legend naming them,
+because Indian food regulation defines them. Any other coloured bullet is a house mark and
+needs the card's own words before it means anything; that is the Di Ghent rule of this
+morning. Two different marks, two different standards: the statutory pair is read from the
+dot itself, a house mark is read from the legend.
