@@ -95,6 +95,27 @@ for pr in d['rows']:
     if any(v==[] for v in new.values()): closures+=1
     r['last_checked']=TODAY
     applied+=1
+# A batch carries its named-empty reasons in no_table, one line per row: "<name> - <reason>".
+# Nothing read that list until 30 Dec, so patches 13, 15 and 16 landed their weeks and left sixteen
+# rows blank with no note - the exact thing this lane is judged on. The reason goes on the row when
+# the row has none of its own.
+named_empty = 0
+for line in d.get('no_table') or []:
+    if ' - ' not in line:
+        print('no_table line with no reason separator, skipped: %r' % line[:60])
+        continue
+    nm, reason = line.split(' - ', 1)
+    hits = [r for r in doc if (r.get('name') or '').strip() == nm.strip()]
+    if len(hits) != 1:
+        print('no_table names %r, which matches %d rows; left alone' % (nm, len(hits)))
+        continue
+    if hits[0].get('hours_note'):
+        continue
+    hits[0]['hours_note'] = reason.strip()
+    named_empty += 1
+if named_empty:
+    print('%d named-empty reason(s) written onto rows that had none' % named_empty)
+
 summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} "
            f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
 print(summary)
