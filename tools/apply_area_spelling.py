@@ -96,7 +96,16 @@ def main(argv):
                 continue
             row = hits[0]
             if row.get('area') == target:
-                already += 1
+                # The value is already right; the note that says where it came from may still be
+                # missing, which is what a re-run after a merge looks like. The note is written
+                # once and never overwrites one the row already carries. A row that gains its
+                # note counts as changed, not as already, so the reconciler still adds up.
+                note = (job.get('area_note') or '').strip()
+                if note and not (row.get('area_note') or '').strip():
+                    row['area_note'] = note
+                    n += 1
+                else:
+                    already += 1
                 continue
             if row.get('area') != job['from']:
                 problems.append('%s: %s carries %r not %r - left alone'
@@ -104,6 +113,9 @@ def main(argv):
                 skipped += 1
                 continue
             row['area'] = target
+            note = (job.get('area_note') or '').strip()
+            if note and not (row.get('area_note') or '').strip():
+                row['area_note'] = note
             n += 1
         if n:
             changed += n
