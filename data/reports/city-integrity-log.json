@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 327,
+ "entries_today": 333,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5787,6 +5787,78 @@
    "sha": "3192362ee",
    "date": "2026-12-30",
    "match": "name",
+   "lost": []
+  },
+  {
+   "row": "Casino Sweets & Fast Food",
+   "from": "jammu.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "fails the eat standard: a sweet shop, not a cafe or dining room (his words, 27 Dec: sweet shops come out)",
+   "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Zamindara Dhaba",
+   "from": "jammu.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "fails the eat standard: a dhaba, not a cafe or dining room (his words, 27 Dec: dhabas come out)",
+   "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Punjabi Dhaba",
+   "from": "madurai.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "fails the eat standard: a dhaba, not a cafe or dining room (his words, 27 Dec: dhabas come out)",
+   "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Aao Ji Haryana Dhaba",
+   "from": "prayagraj.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "fails the eat standard: a dhaba, not a cafe or dining room (his words, 27 Dec: dhabas come out)",
+   "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Madho Da Dhaba",
+   "from": "prayagraj.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "fails the eat standard: a dhaba, not a cafe or dining room (his words, 27 Dec: dhabas come out)",
+   "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Sharma's Punjabi Dhaba",
+   "from": "thiruvananthapuram.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "fails the eat standard: a dhaba, not a cafe or dining room (his words, 27 Dec: dhabas come out)",
+   "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
    "lost": []
   }
  ]
