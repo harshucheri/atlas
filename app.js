@@ -5145,6 +5145,35 @@ function menuBlock(row) {
 
 /* ---------- one hotel ---------- */
 
+/* A city's hotels can live in the city file rather than in the hotels layer -
+   Aosta keeps all ten there, with no data/hotels/aosta.json at all. A card drawn
+   from the city file carries that row's place in the file as its id, so the
+   detail view has to look in both places the list draws from. Looking only in
+   the layer found nothing, sent the reader back to the list, and a card that
+   bounces you to where you started reads as a dead click. */
+async function hotelRowsFor(slug, entry) {
+  const out = [];
+  const seen = new Set();
+  const base = await loadCity(entry.file);
+  for (let i = 0; i < base.length; i++) {
+    const r = base[i];
+    if (canonKind(r.kind) !== 'hotel') continue;
+    r._i = i;
+    const k = rowLinkKey(r);
+    if (k) seen.add(k);
+    out.push(r);
+  }
+  const layer = await loadHotels(slug, entry);
+  for (let j = 0; j < layer.length; j++) {
+    const r = layer[j];
+    const k = rowLinkKey(r);
+    if (k && seen.has(k)) continue;
+    if (r._i == null) r._i = 'h' + j;
+    out.push(r);
+  }
+  return out;
+}
+
 async function renderHotel(slug, idx) {
   const entry = findEntry(slug);
   if (!entry) { go('#/'); return; }
@@ -5162,7 +5191,7 @@ async function renderHotel(slug, idx) {
     h('a', { class: 'backbtn', href: `#/city/${slug}/hotels` }, icon('back'), entry.city),
     h('div', { style: 'margin-top:20px' }, skeletonCards(3))));
 
-  const hotels = await loadHotels(slug, entry);
+  const hotels = await hotelRowsFor(slug, entry);
   if (token !== routeToken) return;
   const key = String(idx).replace(/^h/, '');
   const row = hotels.find((r, i) => String(r._i == null ? '' : r._i).replace(/^h/, '') === key || String(i) === key);
@@ -5284,6 +5313,26 @@ async function renderHotel(slug, idx) {
         blurb ? h('p', { class: 'desc' }, blurb) : null,
         row.address ? h('p', { class: 'hotel-addr' }, row.address) : null,
         compare,
+        (function () {
+          /* One way out, and it opens this hotel rather than a search that might
+             land on its neighbour: the row's own link is the hotel's page on the
+             site that supplied it. A row with no link says so instead of showing
+             a button that goes nowhere. */
+          const url = String((row.link || '').trim());
+          const host = (function () {
+            try { return new URL(url).hostname.replace(/^www\./, ''); } catch (e) { return ''; }
+          })();
+          if (!/^https?:/i.test(url)) {
+            return h('p', { class: 'detail-note' }, 'This hotel is not linked yet.');
+          }
+          const booking = /booking\.com$/i.test(host);
+          const label = booking ? 'Open this hotel on Booking.com' : 'Open this hotel\u2019s page';
+          /* the host is a second line only when the label has not already named it */
+          return h('a', {
+            class: 'btn btn-primary hotel-open', href: url,
+            target: '_blank', rel: 'noopener noreferrer'
+          }, label, (!booking && host) ? h('span', { class: 'hotel-open-host' }, host) : null);
+        })(),
         h('p', { class: 'detail-note' }, 'A guide, not a booking. Worth a call before you go.'))));
   restoreScroll(screen);
 }
