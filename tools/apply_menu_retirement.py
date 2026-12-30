@@ -24,6 +24,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import patch_counts
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -75,6 +76,12 @@ def main():
             print('REFUSING: %s' % pr, file=sys.stderr)
         print('REFUSING: %d problem(s); nothing was written' % len(problems), file=sys.stderr)
         return 3
+    # A retirement has no "already" case: the patch names the stored row count it was cut
+    # against, so a second application fails the count check above rather than passing as a
+    # no-op. The reconciliation line is here so every applier reports the same four numbers.
+    rc = patch_counts.reconcile('menu-retirement', len(venues), len(plans), 0, 0, applying=a.apply)
+    if rc:
+        return rc
 
     city_docs = {}
     for v, mp, stored in plans:
