@@ -17,6 +17,21 @@ It refuses anything it cannot place exactly:
 Only the named field is touched, and only by removing it. Nothing else in the row changes
 except the reason it leaves behind.
 
+The reason can go stale, so a second shape rewrites one note and nothing else:
+
+    {"kind_of_patch": "note", "mode": "note", "key": "link",
+     "field": "hours_note",
+     "rows": [{"name": "...", "link": "...", "hours_note": "what the row is now"}]}
+
+That branch takes a note field (hours_note, area_note, price_note_note, description_note),
+places one row by place id or, when the patch carries no link, by exact name, refuses a row
+that still carries the value the note is about (a note-only correction is for a blanked row),
+and refuses text the row already has. It exists because a patch nothing knows is a refusal,
+and because the hours applier refuses to write at all when no row changed - so a batch that
+fills nothing would otherwise drop its named-empty reason on the floor, leaving the row
+looking unexamined to the next pass. 30 Dec: BoxPark's note still said its week shipped as
+printed after the week was blanked, and Lahore's gap batch carried a reason it could not write.
+
 Usage: tools/apply_field_blank.py <city> <patch.json> [--apply]
 """
 import argparse
