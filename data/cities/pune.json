@@ -1572,13 +1572,88 @@
   "hours": "Monsoon, 7-10 AM",
   "link": "https://www.google.com/maps/search/?api=1&query=Taljai+hill&query_place_id=ChIJK_MFGarqwjsRRwAbstpFDXc",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park, free.",
   "state": "Maharashtra",
   "photo_file": "photos/pune/taljai-hill.jpg",
-  "photo_source": "Google Maps place page, venue gallery"
+  "photo_source": "Google Maps place page, venue gallery",
+  "resolved_place_id": "ChIJK_MFGarqwjsRRwAbstpFDXc",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "8 to 80 park",
@@ -3167,14 +3242,15 @@
   "hours": "4-8 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Dive+Ghat+Pune+Maharashtra&query_place_id=ChIJkerOrdrowjsRIC1PJwTR4sw",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Hill pass on the road to Pandharpur with switchbacks and valley views.",
   "state": "Maharashtra",
   "photo_file": "photos/pune/dive-ghat-pune-maharashtra.jpg",
   "photo_source": "Google Maps place page, venue gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
  },
  {
   "name": "Sri Ahobila Mutt's Sri Balaji Mandir",
@@ -3286,14 +3362,80 @@
   "hours": "9:30 AM-12:30 PM or 4-6 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=National+War+Memorial+Southern+Command&query_place_id=ChIJgVqCMK3BwjsRjC8iwuadUZ8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "War memorial for the Southern Command, with a museum of captured armour.",
   "state": "Maharashtra",
   "photo_file": "photos/pune/national-war-memorial-southern-command.jpg",
   "photo_source": "Google Maps place page, venue gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJgVqCMK3BwjsRjC8iwuadUZ8",
+  "hours_week": {
+   "thu": [
+    [
+     "08:30",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:30",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:30"
+    ]
+   ],
+   "sat": [
+    [
+     "08:30",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:30",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:30"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:30"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "08:30",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "19:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Mahasadhu Shree Morya Gosavi Maharaj Sanjivan Samadhi Mandir",
