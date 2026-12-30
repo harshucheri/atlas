@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 337,
+ "entries_today": 338,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5908,6 +5908,21 @@
    "sha": "HEAD",
    "date": "2026-12-30",
    "lost": []
+  },
+  {
+   "row": "Maa Ki Rasoi",
+   "from": "indore.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "duplicate of The Village By Maa Ki Rasoi (row 99), same venue as two Google rows: this one 4,773 reviews, the kept one 5,154 and the fuller name; neither row carried a District link, so the District identity is a fresh insert for that lane, not a merge",
+   "source": "indore-dup.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": [
+    "photo_file",
+    "hours_week"
+   ]
   }
  ]
 }
