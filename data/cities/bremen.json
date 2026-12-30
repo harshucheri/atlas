@@ -2561,7 +2561,7 @@
   "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Wuseum&query_place_id=ChIJOUsOV_cnsUcREG9-Qj4TkFM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-30",
   "description": "Museum in Bremen-Östliche Vorstadt.",
   "state": "",
   "area_clean": "Bremen-Östliche Vorstadt",
@@ -2570,15 +2570,8 @@
   "credit": "Google Maps contributor",
   "image_license": "",
   "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJOUsOV_cnsUcREG9-Qj4TkFM",
-  "hours_week": {
-   "mon": [],
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
-   "sat": [],
-   "sun": []
-  }
+  "hours_week": {},
+  "hours_note": "every day was an empty list, which the app reads as closed every day"
  },
  {
   "name": "Focke Museum",

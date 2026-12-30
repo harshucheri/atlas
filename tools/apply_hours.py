@@ -11,6 +11,7 @@ Usage: tools/apply_hours.py <city> <batch.zip>
 import json,os,sys,zipfile,re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import hours_gate
 import patch_counts
 # The date a write records is the date it was made. This was hardcoded to
 # 2026-12-29, which stamped every later batch with a day that had already passed.
@@ -45,14 +46,22 @@ def detect(raw,d):
     return None
 def body_of(doc):
     return '['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in doc)+']'
-def norm(hw): return {k:[list(x) for x in v] for k,v in (hw or {}).items()}
+# A day may hold a list of windows, or null - and null is not an empty list: an empty list
+# is a printed closure, null is a day with nothing printed at all. Coercing null to [] here
+# would make the two compare equal and let a patch land on a row it was not cut against.
+def norm(hw): return {k:([list(x) for x in v] if isinstance(v,(list,tuple)) else v)
+                     for k,v in (hw or {}).items()}
 KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','hours_source',
             'unknown_days','why','source','source_url','source_quote','kind',
             # Conversion patches (24:15 -> overnight, empty tables) carry three more keys:
             # place_id is the key they arrive on, prior_state is the bad value the patch was
             # cut against, converted_from_patch is provenance. The first two are used here;
             # the third is recorded by the lane's own patch file and adds nothing to the row.
-            'place_id','prior_state','converted_from_patch'}
+            'place_id','prior_state','converted_from_patch',
+            # 30 Dec: the conversion patches name the week they were cut against as
+            # expected_hours_week. Without it in this list the whole batch is refused as
+            # carrying an unknown key, which is how 142 rows would have died on arrival.
+            'expected_hours_week'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -100,6 +109,12 @@ for pr in d['rows']:
     # fault, it is not a general write.
     # prior_state is a description of the bad value, not a week table: compare it only
     # when it is a table, and otherwise trust the place-id match.
+    # The precondition the fix patches carry: the row must still hold the week the patch was
+    # cut against. The hours lane was writing to these same files while the patches were
+    # built and four rows moved under them inside two minutes, so this is not decorative.
+    if 'expected_hours_week' in pr and norm(r.get('hours_week')) != norm(pr['expected_hours_week']):
+        raise SystemExit('%s: the row\'s week is not the expected_hours_week the patch was cut '
+                         'against - refusing the batch' % (r.get('name') or pr.get('link')))
     if isinstance(pr.get('prior_state'), dict) and norm(r.get('hours_week')) != norm(pr['prior_state']):
         raise SystemExit('%s: the row\'s week is not the prior_state the patch was cut against - refusing'
                          % (r.get('name') or pr.get('link')))
@@ -135,6 +150,12 @@ for pr in d['rows']:
             if k in new and new[k]: del ud[k]
         if not ud: r.pop('unknown_days',None)
     elif 'unknown_days' in r and r['unknown_days'] is None: r.pop('unknown_days',None)
+    # The gate is a gate here, not an audit later: a week that would read as a false closure,
+    # or close when it opens, never reaches the file.
+    _bad = hours_gate.check_week(new)
+    if _bad:
+        raise SystemExit('%s: the patch would write a week the gate refuses (%s) - refusing the batch'
+                         % (r.get('name') or pr.get('link'), '; '.join(_bad)))
     if any(v==[] for v in new.values()): closures+=1
     r['last_checked']=TODAY
     applied+=1
@@ -177,6 +198,22 @@ if applied == 0:
 _rc = patch_counts.reconcile(city, len(d['rows']), applied, 0, len(missing), applying=not DRY)
 if _rc:
     raise SystemExit('refusing to write: the patch and the file disagree')
+# Every row in the file, not just the patched ones: a file that leaves here with a bad table
+# anywhere in it is the defect this batch exists to remove.
+_fail = []
+for _r in doc:
+    if not isinstance(_r, dict):
+        continue
+    for _msg in hours_gate.check_week(_r.get('hours_week')):
+        _fail.append('%s: %s' % (_r.get('name') or '?', _msg))
+if _fail:
+    for _f in _fail[:10]:
+        print('  GATE %s' % _f, file=sys.stderr)
+    raise SystemExit('%s: %d row(s) in the file fail the hours gate - refusing to write'
+                     % (city, len(_fail)))
+_advisory = sum(1 for _r in doc if isinstance(_r, dict) and hours_gate.advisories(_r.get('hours_week')))
+if _advisory:
+    print('%s: %d row(s) carry a long-day advisory (reported, not refused)' % (city, _advisory))
 if DRY:
     print('dry run; nothing written')
     raise SystemExit(0)

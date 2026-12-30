@@ -25914,7 +25914,7 @@
   },
   "link": "https://www.district.in/dining/pune/farro-koregaon-park",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-30",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Koregaon Park, ₹3,500 for two.",
@@ -25922,11 +25922,31 @@
   "photo_file": "photos/pune/farro-koregaon-park.jpg",
   "photo_source": "District listing photo",
   "hours_week": {
-   "sun": [
+   "tue": [
     [
-     "00:00",
-     "00:00"
-    ],
+     "19:00",
+     "23:59"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "23:59"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "23:59"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "23:59"
+    ]
+   ],
+   "sat": [
     [
      "12:00",
      "15:30"
@@ -25936,51 +25956,7 @@
      "23:59"
     ]
    ],
-   "tue": [
-    [
-     "00:00",
-     "00:00"
-    ],
-    [
-     "19:00",
-     "23:59"
-    ]
-   ],
-   "wed": [
-    [
-     "00:00",
-     "00:00"
-    ],
-    [
-     "19:00",
-     "23:59"
-    ]
-   ],
-   "thu": [
-    [
-     "00:00",
-     "00:00"
-    ],
-    [
-     "19:00",
-     "23:59"
-    ]
-   ],
-   "fri": [
-    [
-     "00:00",
-     "00:00"
-    ],
-    [
-     "19:00",
-     "23:59"
-    ]
-   ],
-   "sat": [
-    [
-     "00:00",
-     "00:00"
-    ],
+   "sun": [
     [
      "12:00",
      "15:30"
@@ -25991,7 +25967,8 @@
     ]
    ]
   },
-  "area_clean": "Koregaon Park"
+  "area_clean": "Koregaon Park",
+  "hours_note": "dropped 6 zero-length window(s); a window that closes when it opens is not hours"
  },
  {
   "name": "Smoor",
