@@ -165,7 +165,11 @@ def main(argv):
         print('REFUSING: %d rows is over the %d-row slice ceiling' % (total, MAX_ROWS),
               file=sys.stderr)
         return 3
-    if total < MIN_ROWS and not a.allow_small:
+    # The curated door has no size floor - line 186 said so while this line refused a
+    # 113-row curated slice. A curated lane sends a city, not a slice, and a city can be
+    # 80 rows. The floor exists to stop a bulk slice arriving in pieces, so it applies to
+    # bulk only.
+    if total < MIN_ROWS and not (a.allow_small or a.curated):
         print('REFUSING: %d rows is under the %d-row slice floor; pass --allow-small for a test slice'
               % (total, MIN_ROWS), file=sys.stderr)
         return 3
