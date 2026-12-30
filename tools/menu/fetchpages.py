@@ -6,10 +6,27 @@ import district
 def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
+def _repo_rows(city):
+    """The city file, from this repo first and the lane's clone second.
+
+    These tools used to read only /tmp/atlasrepo. Where that path does not exist,
+    git returns nothing, and a caller that turned nothing into [] reported a clean
+    zero for a file it never read - the same fault that made wrapcheck print
+    "0 candidate rows in 0 venues". A city file that cannot be read is a refusal.
+    """
+    here = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    for path in (os.path.join(here, 'data', 'cities', '%s.json' % city),
+                 '/tmp/atlasrepo/data/cities/%s.json' % city):
+        if os.path.exists(path):
+            doc = json.load(open(path, encoding='utf-8'))
+            rows = doc['rows'] if isinstance(doc, dict) else doc
+            if rows:
+                return rows
+    raise SystemExit('%s: no city file found in this repo or the lane clone - refusing to report zero'
+                     % city)
+
 def link_for(city, name):
-    out = subprocess.run(['git', '-C', '/tmp/atlasrepo', 'show', 'origin/main:data/cities/%s.json' % city],
-                         capture_output=True, text=True).stdout
-    for r in json.loads(out):
+    for r in _repo_rows(city):
         if isinstance(r, dict) and (r.get('name') or '').strip().lower() == name.strip().lower():
             return r.get('link'), len(r.get('menu') or [])
     return None, 0

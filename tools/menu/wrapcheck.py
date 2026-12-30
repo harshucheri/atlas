@@ -20,7 +20,7 @@ Three shapes, each narrow on purpose:
 
 Usage: python3 wrapcheck.py <city> [<city> ...]
 """
-import json, re, subprocess, sys
+import json, os, re, sys
 
 LEAD = ('and', 'or', 'of', 'with', 'on', 'in', 'to')
 BARE = set('''marinara cheese cheddar mozzarella parmesan cream butter garlic herbs sauce
@@ -53,10 +53,23 @@ def shape(name, sec=''):
         return 'price inside name'
     return None
 
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
 def rows_for(city):
-    out = subprocess.run(['git', '-C', '/tmp/atlasrepo', 'show', 'origin/main:data/cities/%s.json' % city],
-                         capture_output=True, text=True).stdout
-    return json.loads(out) if out else []
+    # This read used to come from a hardcoded /tmp/atlasrepo, which does not exist
+    # everywhere the check runs. `git show` then returned nothing, the rows came back
+    # empty, and the check printed "0 candidate rows in 0 venues" - which reads as a
+    # pass. A city file that cannot be read is a refusal now, never a zero.
+    path = os.path.join(REPO, 'data', 'cities', '%s.json' % city)
+    if not os.path.exists(path):
+        raise SystemExit('%s: no city file at %s - refusing to report zero candidates for a file that was never read'
+                         % (city, path))
+    doc = json.load(open(path, encoding='utf-8'))
+    rows = doc['rows'] if isinstance(doc, dict) else doc
+    if not rows:
+        raise SystemExit('%s: the city file holds no rows - refusing to report zero candidates' % city)
+    return rows
 
 def main(cities):
     total_rows = total_hits = 0

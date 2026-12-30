@@ -11,8 +11,31 @@ import difflib, json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, '/tmp/menu')
 import district, mask_icons, fetchpages
 
-OCR = '/tmp/atlasrepo/tools/district_ocr.py'
+_HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OCR = (os.path.join(_HERE, 'tools', 'district_ocr.py')
+       if os.path.exists(os.path.join(_HERE, 'tools', 'district_ocr.py'))
+       else '/tmp/atlasrepo/tools/district_ocr.py')
 CACHE = '/tmp/menu/rebuild-cache'
+
+def _repo_rows(city):
+    """The city file, from this repo first and the lane's clone second.
+
+    These tools used to read only /tmp/atlasrepo. Where that path does not exist,
+    git returns nothing, and a caller that turned nothing into [] reported a clean
+    zero for a file it never read - the same fault that made wrapcheck print
+    "0 candidate rows in 0 venues". A city file that cannot be read is a refusal.
+    """
+    here = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    for path in (os.path.join(here, 'data', 'cities', '%s.json' % city),
+                 '/tmp/atlasrepo/data/cities/%s.json' % city):
+        if os.path.exists(path):
+            doc = json.load(open(path, encoding='utf-8'))
+            rows = doc['rows'] if isinstance(doc, dict) else doc
+            if rows:
+                return rows
+    raise SystemExit('%s: no city file found in this repo or the lane clone - refusing to report zero'
+                     % city)
+
 
 def norm(s):
     return re.sub(r'[^a-z0-9]+', ' ', (s or '').lower()).strip()
@@ -56,9 +79,7 @@ def diff(city, name):
     out = rebuild(city, name)
     if not out:
         print('%-30s no District link' % name); return
-    live = subprocess.run(['git', '-C', '/tmp/atlasrepo', 'show', 'origin/main:data/cities/%s.json' % city],
-                          capture_output=True, text=True).stdout
-    rec = next((r for r in json.loads(live) if isinstance(r, dict) and (r.get('name') or '').strip() == name), None)
+    rec = next((r for r in _repo_rows(city) if isinstance(r, dict) and (r.get('name') or '').strip() == name), None)
     menu = (rec or {}).get('menu') or []
     names = [norm(i['name']) for i in out['items'] if i.get('name')]
     same = diffp = missing = 0
