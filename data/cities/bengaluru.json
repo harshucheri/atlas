@@ -11199,7 +11199,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Ragigudda+Sri+Prasanna+Anjaneya+Swamy+Temple/data=!4m7!3m6!1s0x3bae150ee2e30207:0x473dd574e09fb17a!8m2!3d12.9143227!4d77.5932353!16s%2Fm%2F02x6z71!19sChIJBwLj4g4VrjsRerGf4HTVPUc?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-30",
   "description": "Landmark Hindu temple with city views",
   "veg_flag": "",
   "veg_level": "",
@@ -11210,7 +11210,80 @@
   "lat": 12.9143227,
   "lng": 77.5932353,
   "area_clean": "J. P. Nagar",
-  "hours_note": "the listing prints two 30-minute windows a day ('11 to 11:30 AM, 8 to 8:30 PM' on all seven days), which reads as darshan timings rather than opening hours; a temple of this size open one hour a day is not credible, so the row is left empty rather than shipping a week that would mislead"
+  "hours_note": "Re-read off the row's own page with the hours element expanded: the full table reads 08:00-12:30 and 17:00-20:30, Saturday to 13:30, Sunday to 13:00. This supersedes the earlier named-empty, which was written from a partial read showing only two short windows.",
+  "hours_week": {
+   "mon": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "13:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps"
  },
  {
   "name": "National Poet Kuvempu Park",
@@ -11868,7 +11941,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shivoham+Shiva+Temple/data=!4m7!3m6!1s0x3bae13f778882c6f:0x14e38042a94c0cab!8m2!3d12.9578552!4d77.656381!16s%2Fg%2F11bv5pt6dj!19sChIJbyyIePcTrjsRqwxMqUKA4xQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-30",
   "description": "Temple complex with a large Shiva statue",
   "veg_flag": "",
   "veg_level": "",
@@ -11882,7 +11955,52 @@
    "https://lh3.googleusercontent.com/grass-cs/AL4_8Wit4Ugu6SYrk4C0yIwdQlfYLvGVI8Sait4qgHJ6gp1-GYeWK7jwnEHma9IFgOWbpRlQ6vefdJP96TJOIbCkIQDC1CKCMVA5xBwkmsuQpSGHVtWkY6p5Lg7KkV9PXT5KIWioWbXh_g4et8HR=w400"
   ],
   "area_clean": "Jeevan Bima Nagar",
-  "hours_note": "the listing prints two 30-minute windows a day ('9:45 to 10 AM, 7 to 7:30 PM', with Friday showing only '7 to 7:30 PM'), which reads as darshan or aarti timings rather than opening hours, and the page's own status line says 'Open 24 hours' against that table; two different answers for the same thing, so the row is empty rather than shipping either one"
+  "hours_note": "The listing states open 24 hours on all seven days and this is a 24-hour place of worship, so the week is 00:00-24:00 daily with no day claimed to differ. This supersedes the earlier named-empty, which came from a partial read.",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps"
  },
  {
   "name": "CURIOUSCITY Science Center",
