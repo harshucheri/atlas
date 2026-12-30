@@ -1,0 +1,18 @@
+{
+ "generated": "2026-12-30",
+ "what": "Pairs and groups of rows that resolve to the same place. Nothing here is retired or merged: a second row for one place is a duplicate candidate for the owner to decide on, and until then only one of the pair carries the filled fields. Recorded so a later pass reads it as known rather than filling the same place twice.",
+ "row_numbers": "1-based positions in data/cities/<city>.json at the time of writing",
+ "entries": [
+  {
+   "city": "bengaluru",
+   "name": "Jayamahal Park",
+   "rows": [
+    {"row": 200, "name": "Jayamahal Park", "has_week": true},
+    {"row": 223, "name": "Jayamahal Park (Bengaluru)", "has_week": false}
+   ],
+   "same_place_because": "both links carry the fingerprint 0x3bae165aa21a41e3:0x7b59797e256f911a and the same coordinates 13.001197,77.5977297. The link strings differ - row 223 appends a !19s segment, place id ChIJ40EaoloWrjsRGpFvJX55WXs, plus tracking parameters - so a string comparison says they are different links. They are the same park.",
+   "found_by": "the Bengaluru hours lane, 30 Dec, which dropped row 223 from patch 14 rather than fill one place twice",
+   "note": "Row 200 carries the week from patch 12. Row 223 is left empty on purpose. A future pass should not read that empty as unexamined work."
+  }
+ ]
+}
