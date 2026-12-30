@@ -72,3 +72,19 @@ normalised to its identity - a place id, a feature id, a search query, or a path
 string dropped - so that tracking parameters do not split a group and two pages of one site do
 not join one.
 
+## The one real duplicate, and the two that are not
+
+Of the three groups, Hyderabad is the only duplicated venue: "Qutub Shahi Tombs" at row 223 and
+"Qutb Shahi Tombs" at row 231, one place link, two spellings. Neither carries a week, so nothing is
+marked, and that is the point to remember later: if a future pass fills one of those two rows, the
+city will read as a place with hours beside a place with none, and the second one is not a gap. It
+is a spelling. It gets resolved by the owner's decision to retire one row, not by a fill.
+
+Mumbai's KidZania pair is a duplicate place under two names and is marked `reverify` on both rows.
+Dubai's pair is one source page behind two different museums, which is a shared source rather than
+a duplicate, and only Al Shindagha carries a week so only it is marked.
+
+The disambiguation that lets a patch reach one row of a pair is exact name equality, character for
+character - no case folding, no normalising, no prefix, no trimming. A patch whose name does not
+match exactly falls through to the refusal, which is a safe failure.
+

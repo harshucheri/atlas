@@ -148,8 +148,12 @@ for pr in d['rows']:
     # When a link names more than one row, the name is the only other fact that can settle which
     # one this is - but only when it settles it. Two rows that share a link and a name stay a
     # refusal, because then nothing on the patch distinguishes them.
-    if len(cand) > 1 and (pr.get('name') or '').strip():
-        _byname = [x for x in cand if (x.get('name') or '').strip() == (pr.get('name') or '').strip()]
+    # Main's condition, 31 Dec: exact equality, character for character - not case-folded, not
+    # normalised, not a prefix, and not whitespace-trimmed either. Anything softer is the name
+    # matching that put 58 Surat weeks on the wrong rows, one layer down. A patch whose name does
+    # not match exactly falls through to the refusal, which is a safe failure rather than a guess.
+    if len(cand) > 1 and pr.get('name'):
+        _byname = [x for x in cand if x.get('name') == pr.get('name')]
         if len(_byname) == 1:
             cand = _byname
     # One patch row, more than one possible target: the applier cannot know which row the week
