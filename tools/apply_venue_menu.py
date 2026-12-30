@@ -571,3 +571,42 @@ json.dump(record, open(pr, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open(pr, 'a', encoding='utf-8').write('\n')
 print('menu_note: %s' % _note_state)
 print('wrote %s (%d items) and %s' % (mp, len(json.load(open(mp))), pr))
+
+# 30 Dec: a retirement record has to be written by the replace itself. A second file sent
+# afterwards has no state to verify against - Pa Pa Ya's 59 rows left with the replace, so a
+# retirement pass arriving later could only refuse. So the replace writes the record of what
+# it dropped, here, in the same run: the row's index in the stored menu, its name, price and
+# section, and the kind the patch gives for it. Nothing is written when nothing was retired.
+_rec = patch.get('stored_menu_reconciliation') or {}
+_retired_n = _rec.get('retired') or 0
+if _retired_n and old_items:
+    import re as _re2
+    _slug = _re2.sub(r'[^a-z0-9]+', '-', (row.get('name') or 'venue').lower()).strip('-')
+    _rd = os.path.join(REPO, 'tools', 'retired-menus')
+    os.makedirs(_rd, exist_ok=True)
+    _by_key = {}
+    for _e in (_rec.get('entries') or []):
+        _by_key.setdefault((_e.get('stored_item'), _price_key(_e.get('stored_price'))), _e)
+    _rows = []
+    for _i, _it in enumerate(old_items):
+        _nm = _it.get('dish') or _it.get('name') or _it.get('printed_name')
+        _pr = _it.get('price')
+        _e = _by_key.get((_nm, _price_key(_pr))) or {}
+        _rows.append({'index': _i, 'name': _nm, 'price': _pr,
+                      'sec': _it.get('sec') or _it.get('page_section'),
+                      'veg': _it.get('veg'),
+                      'retirement_kind': _e.get('retirement_kind') or _rec.get('retirement_kind'),
+                      'collision_owner': _e.get('collision_owner'),
+                      'reason': _e.get('reason') or _rec.get('reason')})
+    _out = {'city': city, 'row': idx, 'venue': row.get('name'),
+            'replaced_on': TODAY if 'TODAY' in globals() else patch.get('read_at'),
+            'patch': os.path.basename(patch_path), 'counts': _rec,
+            'venue_note': patch.get('venue_note'),
+            'provenance': patch.get('provenance'),
+            'retired_rows': _rows, 'kept': []}
+    _rp = os.path.join(_rd, '%s-%d-%s.json' % (city, idx, _slug))
+    with open(_rp, 'w', encoding='utf-8') as _fh:
+        json.dump(_out, _fh, ensure_ascii=False, indent=1)
+    print('retirement record written: %s (%d rows, kind %s)'
+          % (os.path.relpath(_rp, REPO), len(_rows),
+             sorted({r['retirement_kind'] for r in _rows if r['retirement_kind']}) or 'none stated'))
