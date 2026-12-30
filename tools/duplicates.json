@@ -7,12 +7,39 @@
    "city": "bengaluru",
    "name": "Jayamahal Park",
    "rows": [
-    {"row": 200, "name": "Jayamahal Park", "has_week": true},
-    {"row": 223, "name": "Jayamahal Park (Bengaluru)", "has_week": false}
+    {
+     "row": 200,
+     "name": "Jayamahal Park",
+     "has_week": true
+    },
+    {
+     "row": 223,
+     "name": "Jayamahal Park (Bengaluru)",
+     "has_week": false
+    }
    ],
    "same_place_because": "both links carry the fingerprint 0x3bae165aa21a41e3:0x7b59797e256f911a and the same coordinates 13.001197,77.5977297. The link strings differ - row 223 appends a !19s segment, place id ChIJ40EaoloWrjsRGpFvJX55WXs, plus tracking parameters - so a string comparison says they are different links. They are the same park.",
    "found_by": "the Bengaluru hours lane, 30 Dec, which dropped row 223 from patch 14 rather than fill one place twice",
    "note": "Row 200 carries the week from patch 12. Row 223 is left empty on purpose. A future pass should not read that empty as unexamined work."
+  },
+  {
+   "city": "bengaluru",
+   "name": "Bull Temple / Shri Doddabasavanna Temple",
+   "rows": [
+    {
+     "row": 158,
+     "name": "Shri Doddabasavanna Temple - Basavanagudi",
+     "has_week": true
+    },
+    {
+     "row": 243,
+     "name": "Bull Temple (Shri Doddabasavanna Temple)",
+     "has_week": true
+    }
+   ],
+   "same_place_because": "the names and the area say one temple, and both rows carry the same week. What the file does NOT show is one listing: the two links carry different fingerprints (0x3bae15cc5aead55f:0x3408320f99f27d44 against 0x3bae158c9f666051:0x203c12375cab6149) and coordinates about twenty metres apart (12.9420315,77.5681024 against 12.9418463,77.5679632). Two listings for one temple is the likely reading; it is not a proven one.",
+   "found_by": "the Bengaluru hours lane, 30 Dec, which filled both rather than leave a known venue blank",
+   "note": "Both rows carry the same true week, which is a smaller wrongness than one known venue sitting blank, and the duplicate predates this work. If they are one venue the owner may want one row; nothing is merged here."
   }
  ]
 }
