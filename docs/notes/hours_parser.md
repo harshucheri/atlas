@@ -176,3 +176,36 @@ next pass does not read the note as a weak match.
 
 The distinction to keep: a name the test cannot handle needs corroboration from another
 field; a name the test handled and rejected needs a second source or a blank.
+
+## A patch overwrites only when it says so (30 December)
+
+The applier used to write a patch's week over whatever the row already held, add_only or not. The
+only thing standing between a fill patch and someone's real hours was the gate - a person reading
+it - which works while one person reads every patch and stops the moment a patch arrives from a
+lane that did not read the thread. A backfill aimed at empty rows would quietly rewrite every
+filled row it touched.
+
+Now: a row that already carries `hours_week` keeps it unless the patch declares `overwrite: true`
+or names `mode` as correct, overwrite or fix. A fill patch that lands on filled rows is refused
+outright with that reason. A `mode: note` patch still lands its note and leaves the week alone.
+
+The three corrections of 30 December - BTM Park, Life Park and the Big Barrel note - were applied
+before this rule existed. Under it, BTM Park and Life Park would have been rejected until they said
+overwrite, which is the right outcome: they were corrections and they should have declared it.
+
+`applies_to` is accepted as either the city name or the file path, and normalised to the name with
+a printed line. The canonical form is the city name; the path is tolerated because the lane writes
+it consistently and a hand fix per batch is a tax that teaches nobody anything.
+
+## An unchanged stamp is not a failed build (30 December)
+
+Two builds in a row produced the same `page_stamp` and the same `inputs` hash while both city files
+had changed. The pages picked both changes up anyway.
+
+The reason is where each surface reads from: a place page fetches `data/cities/<city>.json` at run
+time, so an hours edit reaches it as soon as the city file deploys. `data/cities/idx/places/<city>.json`
+is the search index - it carries name, kind and rating, not hours - so an hours-only change leaves
+it untouched, and `build_index.py` can legitimately rewrite nothing but the stamp's own timestamp.
+
+The check that settles it is the live page, not the diff. An unchanged idx is expected for an
+hours-only change; rebuilding to "fix" it wastes an hour and risks a stamp nobody needed.

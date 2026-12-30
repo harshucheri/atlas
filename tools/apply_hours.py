@@ -68,8 +68,17 @@ d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
 # The batch names the city twice: applies_to is the atlas city, cities is the builder's
 # working copy, which can be called anything (lahore_mini.json for lahore). Either is
 # evidence of the city; the per-row link match below is what actually places a row.
-assert ((d.get('applies_to') or '').strip() == city
-        or any(c.endswith(f'{city}.json') for c in d.get('cities', []))), (city, d.get('cities'), d.get('applies_to'))
+# applies_to arrives two ways: the city name, or the file path. Both mean the city, so both
+# are accepted and normalised here rather than failing and needing a hand fix per batch.
+# The canonical form is the city name; a path is accepted and reported so the lane can see it.
+_raw_to = (d.get('applies_to') or '').strip()
+_to = _raw_to[:-5] if _raw_to.endswith('.json') else _raw_to
+if _to.startswith('data/cities/'):
+    _to = _to.rsplit('/', 1)[-1]
+assert (_to == city
+        or any(str(c).endswith(f'{city}.json') for c in d.get('cities', []))), (city, d.get('cities'), d.get('applies_to'))
+if _raw_to != city:
+    print('applies_to %r normalised to %r - the canonical form is the city name' % (_raw_to, city))
 p=f'data/cities/{city}.json'
 doc,rows,dump,shape=cityfile.load(p)
 print('layout:',shape)
@@ -87,7 +96,7 @@ for r in rows:
     _p = _pid(r.get('link'))
     if _p:
         by_pid.setdefault(_p, r)
-applied=changed_days=closures=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]
+applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
@@ -122,11 +131,24 @@ for pr in d['rows']:
     # one, the row takes it; when it does not, the row keeps the name it has.
     if pr.get('name') and r.get('name')!=pr['name']:
         renamed.append(pr['name']); r['name']=pr['name']
-    old=norm(r.get('hours_week')); new=norm(pr['hours_week'])
-    changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
-    if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
-        r['google_hours_week']=old
-    r['hours_week']=new
+    # A patch overwrites an existing week only when it says overwrite on it. A fill patch that
+    # lands on a row which already has hours leaves those hours alone: otherwise a backfill
+    # aimed at empty rows quietly rewrites every filled row it touches, and the gate is a
+    # human reading it rather than a rule. Corrections declare themselves with overwrite:true
+    # or mode correct/overwrite/fix. Notes and sources still land either way.
+    _existing = bool(r.get('hours_week'))
+    _overwrite = (d.get('overwrite') is True
+                  or str(d.get('mode') or '').strip().lower() in ('correct', 'overwrite', 'fix'))
+    new=norm(pr['hours_week'])
+    if _existing and not _overwrite:
+        kept.append(r.get('name') or pr.get('link'))
+    else:
+        old=norm(r.get('hours_week'))
+        changed_days+=sum(1 for k in set(old)|set(new) if old.get(k)!=new.get(k))
+        if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
+            r['google_hours_week']=old
+        r['hours_week']=new
+        applied+=1
     if pr.get('source'): r['hours_source']=pr['source']
     # A patch may name the source field directly. Frankfurt and Granada, 30 Dec,
     # rebuilt with a source on every row and used this key; the applier would have
@@ -158,7 +180,7 @@ for pr in d['rows']:
                          % (r.get('name') or pr.get('link'), '; '.join(_bad)))
     if any(v==[] for v in new.values()): closures+=1
     r['last_checked']=TODAY
-    applied+=1
+    touched+=1
 # A batch carries its named-empty reasons in no_table, one line per row: "<name> - <reason>".
 # Nothing read that list until 30 Dec, so patches 13, 15 and 16 landed their weeks and left sixteen
 # rows blank with no note - the exact thing this lane is judged on. The reason goes on the row when
@@ -193,9 +215,16 @@ if named_empty:
 summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} "
            f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
 print(summary)
-if applied == 0:
+_mode = str(d.get('mode') or '').strip().lower()
+if kept:
+    print('%s: %d row(s) already carried a week and this patch does not declare overwrite - week left alone: %s'
+          % (city, len(kept), ', '.join(str(x)[:40] for x in kept[:4])))
+if applied == 0 and kept and _mode != 'note':
+    raise SystemExit('%s: every row in this patch already carries a week and the patch does not declare '
+                     'overwrite - refusing the batch. A correction says overwrite: true (or mode correct).' % city)
+if touched == 0:
     raise SystemExit('nothing changed - refusing to write, and refusing to call it a batch')
-_rc = patch_counts.reconcile(city, len(d['rows']), applied, 0, len(missing), applying=not DRY)
+_rc = patch_counts.reconcile(city, len(d['rows']), applied, len(kept), len(missing), applying=not DRY)
 if _rc:
     raise SystemExit('refusing to write: the patch and the file disagree')
 # Every row in the file, not just the patched ones: a file that leaves here with a bad table
@@ -217,4 +246,4 @@ if _advisory:
 if DRY:
     print('dry run; nothing written')
     raise SystemExit(0)
-cityfile.write(p,doc,dump,expected=len(d['rows']),changed=applied)
+cityfile.write(p,doc,dump,expected=len(d['rows']),changed=touched)
