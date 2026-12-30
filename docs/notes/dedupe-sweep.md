@@ -18,6 +18,26 @@ that settles which of two Google rows is the venue's primary one. On a tie, or w
 no counts, keep the fuller name, since it contains the other. Row 78 was retired with
 its name and review count recorded in data/reports/city-integrity-log.json.
 
+## A venue has identities, not rows
+
+Main's correction, and the rule the Indore case teaches: when a second source for a
+place arrives, it enriches the keeper rather than adding a row. The first attempt at
+Indore inserted the District row beside the Google row, which put the same restaurant
+in the same neighbourhood twice and split its identity across two counts - the exact
+fault the dedupe existed to prevent, arriving from the other direction.
+
+So the kept row (98, "The Village By Maa Ki Rasoi", 5,154 reviews, with its frame)
+now carries the District identity itself: district_link, district_slug
+(the-village-by-maa-ki-rasoi-sudama-nagar) and district_name, the name District
+prints. The inserted row was removed and Indore is back to 248 rows with one row for
+the venue. There is no earlier row in the tree carrying a second venue link, so these
+three key names are new; anything that keys on a District venue should read
+district_slug.
+
+The test for one place is the address and the name together, not the source. A
+matching neighbourhood and a name that contains the other is a merge; anything less is
+a question.
+
 ## The sweep this implies, not yet run
 
 If one venue is doubled this way, others are. A routine sweep should pair rows inside
