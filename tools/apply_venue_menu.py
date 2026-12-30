@@ -147,8 +147,12 @@ for n, e in enumerate(patch['rows']):
     if alts is not None:
         if not (isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)):
             problems.append('%s: price_alts is not a list of {label, price}' % label)
-    if e.get('printed_mark') not in (None, 'none', 'veg', 'non-veg', 'nonveg', 'egg'):
-        problems.append('%s: printed_mark is %r, not none, veg, non-veg or egg' % (label, e.get('printed_mark')))
+    # 'unknown' is a real value: a page that prints a mark its own legend does not name.
+    # The diet stays unknown and the mark is recorded as unnamed rather than guessed at,
+    # which is the honest state for the amber square on Coast Cafe's cake page.
+    if e.get('printed_mark') not in (None, 'none', 'veg', 'non-veg', 'nonveg', 'egg', 'unknown'):
+        problems.append('%s: printed_mark is %r, not none, veg, non-veg, egg or unknown'
+                        % (label, e.get('printed_mark')))
     for flag in ('jain', 'vegan', 'gluten_free', 'egg', 'retail', 'seasonal', 'chefs_special'):
         if e.get(flag) not in (None, True, False):
             problems.append('%s: %s is %r, not a boolean' % (label, flag, e.get(flag)))
