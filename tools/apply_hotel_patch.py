@@ -12,6 +12,9 @@ applier fixes, and it is deliberately narrow about both:
     file must have a namesake in another file the patch names. A file that still holds a
     hotel nobody else has is refused, whatever the patch says.
 
+A fill may also append to a list field (a photo the other copy has and this one does not),
+and it appends only values the row does not already carry.
+
 A row is found by its exact link, then by its folded name; more than one match is a
 refusal rather than a pick. A field the patch fills that already carries a different
 value is a refusal, and a field that already carries the patch's value is counted as
@@ -103,8 +106,15 @@ def main(argv):
                     already += 1
                 else:
                     problems.append('%s: %r already carries %s=%r' % (target, row.get('name', '')[:40], k, str(have)[:30]))
-            if n:
-                pass
+            for k, vals in (want.get('append') or {}).items():
+                have = row.get(k)
+                if not isinstance(have, list):
+                    problems.append('%s: %r has no %s list to append to' % (target, row.get('name', '')[:40], k))
+                    continue
+                extra = [v for v in vals if v not in have]
+                if extra:
+                    row[k] = have + extra
+                    n += 1
         changed += n
         print('%-32s filled %d fields' % (target, n))
         if a.apply and n:
