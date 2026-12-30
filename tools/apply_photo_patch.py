@@ -251,7 +251,10 @@ def main(argv):
 
     problems, plans = [], {}
     for city, items in sorted(per_city.items()):
-        p = os.path.join(REPO, 'data', 'cities', city + '.json')
+        stem = cityfile.resolve_city(city) or city   # a slice may name the city in title case
+        if stem != city:
+            print('note: city %r resolved to %s' % (city, stem), file=sys.stderr)
+        p = os.path.join(REPO, 'data', 'cities', stem + '.json')
         if not os.path.exists(p):
             problems.append('%s: no such city file' % city)
             continue
@@ -298,10 +301,10 @@ def main(argv):
                 problems.append('%s: photo_file %r is not the slug of %r'
                                 % (city, base, row.get('name', '')[:40]))
                 continue
-            if not pf.startswith('photos/%s/' % city):
-                problems.append('%s: photo_file %r is outside photos/%s/' % (city, pf, city))
+            if not pf.startswith('photos/%s/' % stem):
+                problems.append('%s: photo_file %r is outside photos/%s/' % (city, pf, stem))
                 continue
-            disk = os.path.join(a.photos, city, base)
+            disk = os.path.join(a.photos, stem, base)
             if not os.path.exists(disk):
                 ok, why, w, h = fetch((want.get('source_url') or '').strip(), disk)
                 if not ok:
@@ -324,6 +327,7 @@ def main(argv):
     log = []
     filled_total = framed_total = 0
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
+        stem = cityfile.resolve_city(city) or city
         filled = framed = 0
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
@@ -344,11 +348,11 @@ def main(argv):
             if before != after:
                 print('REFUSING: a row outside %s changed; nothing written' % (FIELDS,), file=sys.stderr)
                 return 3
-            disk = os.path.join(a.photos, city, os.path.basename(row['photo_file']))
+            disk = os.path.join(a.photos, stem, os.path.basename(row['photo_file']))
             with open(disk, 'rb') as fh:
                 blob = fh.read()
             w, h = image_size(disk)
-            log.append({'city': city, 'place_id': pid, 'name': row.get('name'),
+            log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
                         'photo_file': row['photo_file'],
                         'source_url': (want.get('source_url') or '').strip(),
                         'width': w, 'height': h, 'bytes': len(blob),
