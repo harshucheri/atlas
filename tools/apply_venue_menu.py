@@ -143,8 +143,12 @@ if 'index' in _vk:
     print('row identity: name match at position %d, i field %r, patch index %r (%s)'
           % (idx, rows[idx].get('i'), _vk['index'], 'array position' if _by_pos else 'file i field'))
 row = rows[idx]
-old_items = len(row.get('menu') or [])
-print('row %d %s: stored items %d' % (idx, row['name'], old_items))
+# The stored menu itself, not its length: the retirement block below enumerates it to write
+# the record of what the replace dropped, and an integer there raised a TypeError after the
+# menu and the city file had already been written - the tree then showed a rebuilt menu with
+# the deleted rows unrecorded, which is the worst of both. Main, 30 Dec.
+old_items = row.get('menu') or []
+print('row %d %s: stored items %d' % (idx, row['name'], len(old_items)))
 
 # The keys this applier consumes. A patch row carrying anything else is a
 # failure, not a skip: a field nobody reads is a field the lane thinks landed.

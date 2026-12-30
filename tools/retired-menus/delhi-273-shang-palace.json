@@ -1,0 +1,2648 @@
+{
+ "city": "delhi",
+ "row": 273,
+ "venue": "Shang Palace",
+ "replaced_on": "2026-12-30",
+ "patch": "patch-delhi-shang-palace-461f42b9.json",
+ "counts": {
+  "stored_rows": 146,
+  "matched": 12,
+  "corrected": 12,
+  "retired": 134,
+  "entries": [
+   {
+    "stored_item": "DOUNAN BLOSSOM ©",
+    "stored_price": 400,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Dounan Blossom' on page 2, at 1400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "ASTRAGALUS SOUR",
+    "stored_price": 400,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Astragalus Sour' on page 2, at 1400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "HIBIKI HARMONY",
+    "stored_price": 300,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Hibiki Harmony' on page 4, at 2500 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hibiki Harmony' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "NIKKA YOICHI SINGLE MALT 2",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Nikka Yoichi Single Malt' on page 4, at 2600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Nikka Yoichi Single Malt 2' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "YAMAZAKI",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Yamazaki, 12 YO' on page 4, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Yamazaki' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "HIBIKI HARMONY 2",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Hibiki Harmony' on page 4, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hibiki Harmony' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "NIKKA MIYAGIKYO SINGLE MALT 2",
+    "stored_price": 400,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Nikka Miyagikyo Single Malt' on page 4, at 2400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Nikka Miyagikyo Single Malt 2' at 400 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MOUTAI PRINCE",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Moutai Prince 53' on page 4, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Moutai Prince' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AKASHI SINGLE MALT 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Akashi Single Malt' on page 4, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Akashi Single Malt 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SUNTORY TOKI 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Suntory Toki' on page 4, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Suntory Toki 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AQVA DI GIN, SPICED 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aqva Di Gin, Spiced' on page 6, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aqva Di Gin, Spiced 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AQVA DI GIN, FLORAL 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aqva Di Gin, Floral' on page 6, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aqva Di Gin, Floral 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AQVA DIN GIN, CITRUS 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aqva Din Gin, Citrus' on page 6, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "CRAFTERS, AROMATIC FLOWER GIN 1",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Crafters, Aromatic Flower Gin' on page 6, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Crafters, Aromatic Flower Gin 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CRAFTERS, LONDON DRY GIN 1",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Crafters, London Dry Gin' on page 6, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Crafters, London Dry Gin 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "HENDRICKS (FOLRA/ ADORA/ OASIUM/ NEPTUNIA 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Hendricks (Folra/ Adora/ Oasium/ Neptunia)' on page 6, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hendricks (Folra Adora/ Oasium/ Neptunia) 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SABATINI, ITALIAN CRAFT GIN 1",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Sabatini, Italian Craft Gin' on page 6, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Sabatini, Italian Craft Gin 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "HENDRICK’S 1",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Hendrick's\" on page 6, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hendrick’s 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ROKU, JAPANESE CRAFT GIN 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Roku, Japanese Craft Gin' on page 6, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Roku, Japanese Craft Gin 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "WENNEKER DRY GIN 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Wenneker Dry Gin' on page 6, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Wenneker Dry Gin 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TANQUERAY NO. TEN 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Tanqueray No. Ten' on page 6, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Tanqueray No. Ten 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BOMBAY SAPPHIRE 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Bombay Sapphire' on page 6, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bombay Sapphire 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CAMBRIDGE DRY GIN 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Cambridge Dry Gin' on page 6, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Cambridge Dry Gin 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TANQUERAY 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Tanqueray' on page 6, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Tanqueray No. Ten 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SIP SMITH, LONDON DRY GIN 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Sip Smith, London Dry Gin' on page 6, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Sip Smith, London Dry Gin 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MACALLAN",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Macallan, 18 YO' on page 8, at 8200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Macallan' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "THE BALVENIE",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'The Balvenie, 21 YO' on page 8, at 7700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Balvenie' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GLENFIDDICH",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GLENFIDDICH",
+    "stored_price": 300,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MACALLAN",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Macallan, 18 YO' on page 8, at 8200 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Macallan' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "LONGMORN",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Longmorn, 16 YO' on page 8, at 3500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Longmorn' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GLENFIDDICH",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "THE SINGLETON OF DUFFTOWN",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'The Singleton Of Dufftown, 18 YO' on page 8, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Singleton Of Dufftown' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BALVENIE CARIBBEAN CASK",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Balvenie Caribbean Cask, 14 YO' on page 8, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Balvenie Caribbean Cask' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MACALLAN",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Macallan, 18 YO' on page 8, at 8200 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Macallan' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GLENFIDDICH",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "THE SINGLETON OF DUFFTOWN",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'The Singleton Of Dufftown, 18 YO' on page 8, at 2500 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Singleton Of Dufftown' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BALVENIE DOUBLEWOOD",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Balvenie Doublewood, 12 YO' on page 8, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Balvenie Doublewood' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AULTMORE",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aultmore, 12 YO' on page 8, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aultmore' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "THE SINGLETON OF DUFFTOWN",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'The Singleton Of Dufftown, 18 YO' on page 8, at 2500 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Singleton Of Dufftown' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CRAIGELLACHIE",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Craigellachie, 13 YO' on page 8, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Craigellachie' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BERRY’S CAOL ILA",
+    "stored_price": 300,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Berry's Caol Ila, 18 YO\" on page 9, at 4300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Berry’s Caol Ila' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BERRY’S BUNNAHABHAIN",
+    "stored_price": 300,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Berry's Bunnahabhain, 18 YO\" on page 9, at 4300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Berry’s Bunnahabhain' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BRUICHLADDICH 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Bruichladdich' on page 9, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bruichladdich 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TALISKER STORM 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Talisker Storm' on page 9, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Talisker Storm 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TALISKER SINGLE MALT",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Talisker Single Malt, 10 YO' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Talisker Single Malt' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "LAPHROAIG",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Laphroaig, 10 YO' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Laphroaig' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "LAPHROAIG SELECT 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Laphroaig Select' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Laphroaig Select 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ROYAL BRACKLA",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Royal Brackla, 18 YO' on page 9, at 2700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Brackla' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ABERFELDY",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aberfeldy, 21 YO' on page 9, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aberfeldy' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BALBLAIR",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Balblair, 12 YO' on page 9, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Balblair' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ROYAL BRACKLA",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Royal Brackla, 18 YO' on page 9, at 2700 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Brackla' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GLENMORANGIE",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Glenmorangie, 10 YO' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenmorangie' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ABERFELDY",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aberfeldy, 21 YO' on page 9, at 2500 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aberfeldy' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SCAPA SKIREN 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Scapa Skiren' on page 9, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Scapa Skiren 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ROYAL SALUTE, STONE OF DESTINY",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Royal Salute, Stone Of Destiny, 38 YO' on page 10, at 8200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Salute, Stone Of Destiny' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BALLANTINE’S",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Ballantine's, 30 YO\" on page 10, at 5700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"Ballantine's\" at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "JOHNNIE WALKER AND SONS, KING GEORGE 5",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Johnnie Walker And Sons, King George' on page 10, at 5700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker And Sons, King George 5' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "JOHNNIE WALKER BLUE LABEL 4",
+    "stored_price": 300,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Johnnie Walker Blue Label' on page 10, at 4300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker Blue Label 4' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ROYAL SALUTE",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Royal Salute, 21 YO' on page 10, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Salute' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BALLANTINE’S",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Ballantine's, 30 YO\" on page 10, at 5700 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"Ballantine's\" at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "JOHNNIE WALKER GOLD LABEL RESERVE 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Johnnie Walker Gold Label Reserve' on page 10, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker Gold Label Reserve 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SMOKEY MONKEY 1",
+    "stored_price": 400,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Smokey Monkey' on page 10, at 1400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Smokey Monkey 1' at 400 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MONKEY SHOULDER BLENDED MALT 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Monkey Shoulder Blended Malt' on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Monkey Shoulder Blended Malt 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "JOHNNIE WALKER BLACK LABEL 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Johnnie Walker Black Label' on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker Black Label 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "D'YAVOL INCEPTION WHISKY 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"D'Yavol Inception Whisky\" on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"D'yavol Inception Whisky 1\" at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "JOHNNIE WALKER WHITE WALKER 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Johnnie Walker White Walker' on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker White Walker 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "RAMPUR, DOUBLE CASK INDIAN SINGLE MALT 1",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Rampur, Double Cask Indian Single Malt' on page 11, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Rampur, Double Cask Indian Single Malt 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "INDRI, TRINI, INDIAN SINGLE MALT 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Indri, Trini, Indian Single Malt' on page 11, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Indri, Trini, Indian Single Malt 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SAZERAC RYE WHISKEY 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Sazerac Rye Whiskey' on page 11, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Sazerac Rye Whiskey 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MAKER'S MARK 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Maker's Mark\" on page 11, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Maker’s Mark 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GENTLEMAN JACK 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Gentleman Jack' on page 11, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Gentleman Jack 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CANADIAN CLUB 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Canadian Club' on page 12, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Canadian Club 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TEELING SINGLE MALT 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Teeling Single Malt' on page 12, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Teeling Single Malt 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TEELING BATCH 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Teeling Batch' on page 12, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Teeling Batch 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BELUGA GOLD LINE 3",
+    "stored_price": 300,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Beluga Gold Line' on page 13, at 3300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Beluga Gold Line 3' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BELUGA ALLURE 2",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Beluga Allure' on page 13, at 2700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Beluga Allure 2' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "D'YAVOL VODKA 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"D'Yavol Vodka\" on page 13, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"D'yavol Vodka 1\" at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BELUGA SILVER 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Beluga Silver' on page 13, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Beluga Silver 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ROBERTO CAVALLI PREMIUM 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Roberto Cavalli Premium' on page 13, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Roberto Cavalli Premium 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BELVEDERE 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Belvedere' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Belvedere 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "KREMLIN AWARD CLASSIC 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Kremlin Award Classic' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Kremlin Award Classic 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ABSOLUT ELYX 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Absolut Elyx' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Absolut Elyx 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ciROC 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Ciroc' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Ciroc 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GREY GOOSE 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Grey Goose' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Grey Goose 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "SKULL X VODKA 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Skull X Vodka' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Skull X Vodka 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "HAKU VODKA 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Haku Vodka' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Haku Vodka 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "TOFFEE VODKA",
+    "stored_price": 1100,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Toffee Vodka' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "SMOKE ANISEED",
+    "stored_price": 1100,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Smoke Aniseed' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "SMOKE CLASSIC",
+    "stored_price": 1100,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Smoke Classic' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "STOLICHNAYA",
+    "stored_price": 1100,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Stolichnaya' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "ABSOLUT FLAVOURS 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Absolut Flavours' on page 13, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Absolut Flavours 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "KOMOS ANEJO CRISTALINO 5",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Komos Anejo Cristalino' on page 14, at 5700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Komos Anejo Cristalino 5' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "KOMOS REPOSADO 5",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Komos Reposado' on page 14, at 5100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Komos Reposado 5' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "PATRON EL ALTO 4",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Patron El Alto' on page 14, at 4600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron El Alto 4' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "EL CRISTIANO EXTRA ANEJO 3",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'El Cristiano Extra Anejo' on page 14, at 3900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('El Cristiano Extra Anejo 3' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CODIGO",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "No line on any of the 55 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Codigo' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "EL CRISTIANO REPOSADO 2",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'El Cristiano Reposado' on page 14, at 2200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('El Cristiano Reposado 2' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "PATRON ANEJO 2",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Patron Anejo' on page 14, at 2100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron Anejo 2' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "DON JULIO BLANCO 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Don Julio Blanco' on page 14, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Don Julio Blanco 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "DON JULIO REPOSADO 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Don Julio Reposado' on page 14, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Don Julio Reposado 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CORRALEJO REPOSADO 1",
+    "stored_price": 900,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Corralejo Reposado' on page 14, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Corralejo Reposado 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "EL CRISTIANO SILVER 1",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'El Cristiano Silver' on page 14, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('EI Cristiano Silver 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ESPOLON REPOSADO 1",
+    "stored_price": 700,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Espolon Reposado' on page 14, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Espolon Reposado 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "PATRON REPOSADO 1",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Patron Reposado' on page 14, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron Reposado 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "PATRON SILVER 1",
+    "stored_price": 600,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Patron Silver' on page 14, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron Silver 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "LOCA LOKA BLANCO 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Loca Loka Blanco' on page 14, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Loca Loka Blanco 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BACARDI, 8 YO 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Bacardi, 8 YO' on page 15, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bacardi, 8 YO 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "HAVANA CLUB, 7 YO 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Havana Club, 7 YO' on page 15, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Havana Club, 7 YO 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "APPLETON",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Appleton, 12 YO' on page 15, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Appleton' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BACARDI BLACK",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Bacardi Black' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "BACARDI CARTA BLANCA",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Bacardi Carta Blanca' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "CAPTAIN MORGAN GOLD",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Captain Morgan Gold' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "OLD MONK",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Old Monk' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "REMY MARTIN XO 8",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Remy Martin XO' on page 15, at 8200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Remy Martin XO 8' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BISQUIT XO 4",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Bisquit XO' on page 15, at 4100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bisquit XO 4' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "REMY MARTIN V.S.0.P 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Remy Martin V.S.O.P' on page 15, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Remy Martin XO 8' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BISQUIT V.S.0.P 1",
+    "stored_price": 500,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Bisquit V.S.O.P' on page 15, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bisquit XO 4' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "EL RECUERDO MEZCAL 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'El Recuerdo Mezcal' on page 16, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('EI Recuerdo Mezcal 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "HENNESSY V.S.0.P 1",
+    "stored_price": 450,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Hennessy V.S.O.P' on page 16, at 1450 and not at the stored 450. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "HENNESSY V.S",
+    "stored_price": 1100,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Hennessy V.S' on page 16 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "JAGERMEISTER 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Jagermeister' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Jagermeister 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "COINTREAU 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Cointreau' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Cointreau 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "BAILEY’S IRISH CREAM 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Bailey's Irish Cream\" on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bailey’s Irish Cream 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "ANTICA SAMBUCA CLASSIC 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Antica Sambuca Classic' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Antica Sambuca Classic 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "GALLOS CUATRO PISCO 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Gallos Cuatro Pisco' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Gallos Cuatro Pisco 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AMARULA 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Amarula' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Amarula 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "FLOR DE CANA SPRESSO 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Flor De Cana Spresso' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Flor De Cana Spresso 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "AMALFI LIMONCELLO 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Amalfi Limoncello' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Amalfi Limoncello 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "WENNEKER FLAVORED LIQUEUR 1",
+    "stored_price": 200,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Wenneker Flavored Liqueur' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Wenneker Flavored Liqueur 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "APEROL 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Aperol' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aperol 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CAMPARI 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Campari' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Campari 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "RICARD 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Ricard' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Ricard 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MARTINI ROSSO 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Martini Rosso' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Rosso 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MARTINI BIANCO 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Martini Bianco' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Bianco 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MARTINI FIERO 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Martini Fiero' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Fiero 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "CINZANO VERMOUTH ROSSO 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Cinzano Vermouth Rosso' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Cinzano Vermouth Rosso 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "MARTINI EXTRA DRY 1",
+    "stored_price": 100,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Martini Extra Dry' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Extra Dry 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+   },
+   {
+    "stored_item": "IMPORTED BEER",
+    "stored_price": 2185,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Imported Beer' on page 19, at 800 and not at the stored 2185. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "DOMESTIC BEER",
+    "stored_price": 160,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Domestic Beer' on page 19, at 700 and not at the stored 160. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "BERRY MULE €175",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Berry Mule' on page 34 in the section 'Beverages' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "ASIAN SOUR",
+    "stored_price": 2175,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'Asian Sour' on page 34, at 800 and not at the stored 2175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "MONK'S MADE",
+    "stored_price": 2175,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, \"Monk's Made\" on page 34, at 800 and not at the stored 2175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   },
+   {
+    "stored_item": "PASSION FRUIT MOJITO S175",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Passion Fruit Mojito' on page 34 in the section 'Beverages' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "HONGSE ROYAL €175",
+    "stored_price": 800,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Hongse Royal' on page 34 in the section 'Beverages' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+   },
+   {
+    "stored_item": "wf THE ORCHID",
+    "stored_price": 2175,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The deck prints a line with this name, 'The Orchid' on page 34, at 800 and not at the stored 2175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+   }
+  ]
+ },
+ "venue_note": null,
+ "provenance": null,
+ "retired_rows": [
+  {
+   "index": 0,
+   "name": "DOUNAN BLOSSOM ©",
+   "price": 400,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Dounan Blossom' on page 2, at 1400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 1,
+   "name": "ASTRAGALUS SOUR",
+   "price": 400,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Astragalus Sour' on page 2, at 1400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 2,
+   "name": "HIBIKI HARMONY",
+   "price": 300,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Hibiki Harmony' on page 4, at 2500 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hibiki Harmony' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 3,
+   "name": "NIKKA YOICHI SINGLE MALT 2",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Nikka Yoichi Single Malt' on page 4, at 2600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Nikka Yoichi Single Malt 2' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 4,
+   "name": "YAMAZAKI",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Yamazaki, 12 YO' on page 4, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Yamazaki' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 5,
+   "name": "HIBIKI HARMONY 2",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Hibiki Harmony' on page 4, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hibiki Harmony' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 6,
+   "name": "NIKKA MIYAGIKYO SINGLE MALT 2",
+   "price": 400,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Nikka Miyagikyo Single Malt' on page 4, at 2400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Nikka Miyagikyo Single Malt 2' at 400 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 7,
+   "name": "MOUTAI PRINCE",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Moutai Prince 53' on page 4, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Moutai Prince' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 8,
+   "name": "AKASHI SINGLE MALT 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Akashi Single Malt' on page 4, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Akashi Single Malt 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 9,
+   "name": "SUNTORY TOKI 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Suntory Toki' on page 4, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Suntory Toki 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 10,
+   "name": "AQVA DI GIN, SPICED 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aqva Di Gin, Spiced' on page 6, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aqva Di Gin, Spiced 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 11,
+   "name": "AQVA DI GIN, FLORAL 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aqva Di Gin, Floral' on page 6, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aqva Di Gin, Floral 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 12,
+   "name": "AQVA DIN GIN, CITRUS 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aqva Din Gin, Citrus' on page 6, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 13,
+   "name": "CRAFTERS, AROMATIC FLOWER GIN 1",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Crafters, Aromatic Flower Gin' on page 6, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Crafters, Aromatic Flower Gin 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 14,
+   "name": "CRAFTERS, LONDON DRY GIN 1",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Crafters, London Dry Gin' on page 6, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Crafters, London Dry Gin 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 15,
+   "name": "HENDRICKS (FOLRA/ ADORA/ OASIUM/ NEPTUNIA 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Hendricks (Folra/ Adora/ Oasium/ Neptunia)' on page 6, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hendricks (Folra Adora/ Oasium/ Neptunia) 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 16,
+   "name": "SABATINI, ITALIAN CRAFT GIN 1",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Sabatini, Italian Craft Gin' on page 6, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Sabatini, Italian Craft Gin 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 17,
+   "name": "HENDRICK’S 1",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Hendrick's\" on page 6, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Hendrick’s 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 18,
+   "name": "ROKU, JAPANESE CRAFT GIN 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Roku, Japanese Craft Gin' on page 6, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Roku, Japanese Craft Gin 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 19,
+   "name": "WENNEKER DRY GIN 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Wenneker Dry Gin' on page 6, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Wenneker Dry Gin 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 20,
+   "name": "TANQUERAY NO. TEN 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Tanqueray No. Ten' on page 6, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Tanqueray No. Ten 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 21,
+   "name": "BOMBAY SAPPHIRE 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Bombay Sapphire' on page 6, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bombay Sapphire 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 22,
+   "name": "CAMBRIDGE DRY GIN 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Cambridge Dry Gin' on page 6, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Cambridge Dry Gin 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 23,
+   "name": "TANQUERAY 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Tanqueray' on page 6, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Tanqueray No. Ten 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 24,
+   "name": "SIP SMITH, LONDON DRY GIN 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Sip Smith, London Dry Gin' on page 6, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Sip Smith, London Dry Gin 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 25,
+   "name": "MACALLAN",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Macallan, 18 YO' on page 8, at 8200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Macallan' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 26,
+   "name": "THE BALVENIE",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'The Balvenie, 21 YO' on page 8, at 7700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Balvenie' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 27,
+   "name": "GLENFIDDICH",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 28,
+   "name": "GLENFIDDICH",
+   "price": 300,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 29,
+   "name": "MACALLAN",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Macallan, 18 YO' on page 8, at 8200 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Macallan' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 30,
+   "name": "LONGMORN",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Longmorn, 16 YO' on page 8, at 3500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Longmorn' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 31,
+   "name": "GLENFIDDICH",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 32,
+   "name": "THE SINGLETON OF DUFFTOWN",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'The Singleton Of Dufftown, 18 YO' on page 8, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Singleton Of Dufftown' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 33,
+   "name": "BALVENIE CARIBBEAN CASK",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Balvenie Caribbean Cask, 14 YO' on page 8, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Balvenie Caribbean Cask' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 34,
+   "name": "MACALLAN",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Macallan, 18 YO' on page 8, at 8200 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Macallan' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 35,
+   "name": "GLENFIDDICH",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Glenfiddich, 23 YO' on page 8, at 7700 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenfiddich' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 36,
+   "name": "THE SINGLETON OF DUFFTOWN",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'The Singleton Of Dufftown, 18 YO' on page 8, at 2500 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Singleton Of Dufftown' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 37,
+   "name": "BALVENIE DOUBLEWOOD",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Balvenie Doublewood, 12 YO' on page 8, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Balvenie Doublewood' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 38,
+   "name": "AULTMORE",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aultmore, 12 YO' on page 8, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aultmore' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 39,
+   "name": "THE SINGLETON OF DUFFTOWN",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'The Singleton Of Dufftown, 18 YO' on page 8, at 2500 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('The Singleton Of Dufftown' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 40,
+   "name": "CRAIGELLACHIE",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Craigellachie, 13 YO' on page 8, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Craigellachie' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 41,
+   "name": "BERRY’S CAOL ILA",
+   "price": 300,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Berry's Caol Ila, 18 YO\" on page 9, at 4300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Berry’s Caol Ila' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 42,
+   "name": "BERRY’S BUNNAHABHAIN",
+   "price": 300,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Berry's Bunnahabhain, 18 YO\" on page 9, at 4300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Berry’s Bunnahabhain' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 43,
+   "name": "BRUICHLADDICH 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Bruichladdich' on page 9, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bruichladdich 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 44,
+   "name": "TALISKER STORM 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Talisker Storm' on page 9, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Talisker Storm 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 45,
+   "name": "TALISKER SINGLE MALT",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Talisker Single Malt, 10 YO' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Talisker Single Malt' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 46,
+   "name": "LAPHROAIG",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Laphroaig, 10 YO' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Laphroaig' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 47,
+   "name": "LAPHROAIG SELECT 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Laphroaig Select' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Laphroaig Select 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 48,
+   "name": "ROYAL BRACKLA",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Royal Brackla, 18 YO' on page 9, at 2700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Brackla' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 49,
+   "name": "ABERFELDY",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aberfeldy, 21 YO' on page 9, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aberfeldy' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 50,
+   "name": "BALBLAIR",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Balblair, 12 YO' on page 9, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Balblair' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 51,
+   "name": "ROYAL BRACKLA",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Royal Brackla, 18 YO' on page 9, at 2700 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Brackla' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 52,
+   "name": "GLENMORANGIE",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Glenmorangie, 10 YO' on page 9, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Glenmorangie' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 53,
+   "name": "ABERFELDY",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aberfeldy, 21 YO' on page 9, at 2500 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aberfeldy' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 54,
+   "name": "SCAPA SKIREN 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Scapa Skiren' on page 9, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Scapa Skiren 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 55,
+   "name": "ROYAL SALUTE, STONE OF DESTINY",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Royal Salute, Stone Of Destiny, 38 YO' on page 10, at 8200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Salute, Stone Of Destiny' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 56,
+   "name": "BALLANTINE’S",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Ballantine's, 30 YO\" on page 10, at 5700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"Ballantine's\" at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 57,
+   "name": "JOHNNIE WALKER AND SONS, KING GEORGE 5",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Johnnie Walker And Sons, King George' on page 10, at 5700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker And Sons, King George 5' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 58,
+   "name": "JOHNNIE WALKER BLUE LABEL 4",
+   "price": 300,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Johnnie Walker Blue Label' on page 10, at 4300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker Blue Label 4' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 59,
+   "name": "ROYAL SALUTE",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Royal Salute, 21 YO' on page 10, at 2500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Royal Salute' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 60,
+   "name": "BALLANTINE’S",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Ballantine's, 30 YO\" on page 10, at 5700 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"Ballantine's\" at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 61,
+   "name": "JOHNNIE WALKER GOLD LABEL RESERVE 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Johnnie Walker Gold Label Reserve' on page 10, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker Gold Label Reserve 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 62,
+   "name": "SMOKEY MONKEY 1",
+   "price": 400,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Smokey Monkey' on page 10, at 1400 and not at the stored 400. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Smokey Monkey 1' at 400 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 63,
+   "name": "MONKEY SHOULDER BLENDED MALT 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Monkey Shoulder Blended Malt' on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Monkey Shoulder Blended Malt 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 64,
+   "name": "JOHNNIE WALKER BLACK LABEL 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Johnnie Walker Black Label' on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker Black Label 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 65,
+   "name": "D'YAVOL INCEPTION WHISKY 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"D'Yavol Inception Whisky\" on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"D'yavol Inception Whisky 1\" at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 66,
+   "name": "JOHNNIE WALKER WHITE WALKER 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Johnnie Walker White Walker' on page 10, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Johnnie Walker White Walker 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 67,
+   "name": "RAMPUR, DOUBLE CASK INDIAN SINGLE MALT 1",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Rampur, Double Cask Indian Single Malt' on page 11, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Rampur, Double Cask Indian Single Malt 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 68,
+   "name": "INDRI, TRINI, INDIAN SINGLE MALT 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Indri, Trini, Indian Single Malt' on page 11, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Indri, Trini, Indian Single Malt 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 69,
+   "name": "SAZERAC RYE WHISKEY 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Sazerac Rye Whiskey' on page 11, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Sazerac Rye Whiskey 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 70,
+   "name": "MAKER'S MARK 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Maker's Mark\" on page 11, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Maker’s Mark 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 71,
+   "name": "GENTLEMAN JACK 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Gentleman Jack' on page 11, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Gentleman Jack 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 72,
+   "name": "CANADIAN CLUB 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Canadian Club' on page 12, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Canadian Club 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 73,
+   "name": "TEELING SINGLE MALT 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Teeling Single Malt' on page 12, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Teeling Single Malt 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 74,
+   "name": "TEELING BATCH 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Teeling Batch' on page 12, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Teeling Batch 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 75,
+   "name": "BELUGA GOLD LINE 3",
+   "price": 300,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Beluga Gold Line' on page 13, at 3300 and not at the stored 300. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Beluga Gold Line 3' at 300 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 76,
+   "name": "BELUGA ALLURE 2",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Beluga Allure' on page 13, at 2700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Beluga Allure 2' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 77,
+   "name": "D'YAVOL VODKA 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"D'Yavol Vodka\" on page 13, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card (\"D'yavol Vodka 1\" at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 78,
+   "name": "BELUGA SILVER 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Beluga Silver' on page 13, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Beluga Silver 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 79,
+   "name": "ROBERTO CAVALLI PREMIUM 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Roberto Cavalli Premium' on page 13, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Roberto Cavalli Premium 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 80,
+   "name": "BELVEDERE 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Belvedere' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Belvedere 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 81,
+   "name": "KREMLIN AWARD CLASSIC 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Kremlin Award Classic' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Kremlin Award Classic 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 82,
+   "name": "ABSOLUT ELYX 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Absolut Elyx' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Absolut Elyx 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 83,
+   "name": "ciROC 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Ciroc' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Ciroc 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 84,
+   "name": "GREY GOOSE 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Grey Goose' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Grey Goose 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 85,
+   "name": "SKULL X VODKA 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Skull X Vodka' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Skull X Vodka 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 86,
+   "name": "HAKU VODKA 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Haku Vodka' on page 13, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Haku Vodka 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 87,
+   "name": "TOFFEE VODKA",
+   "price": 1100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Toffee Vodka' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 88,
+   "name": "SMOKE ANISEED",
+   "price": 1100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Smoke Aniseed' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 89,
+   "name": "SMOKE CLASSIC",
+   "price": 1100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Smoke Classic' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 90,
+   "name": "STOLICHNAYA",
+   "price": 1100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Stolichnaya' on page 13 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 91,
+   "name": "ABSOLUT FLAVOURS 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Absolut Flavours' on page 13, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Absolut Flavours 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 92,
+   "name": "KOMOS ANEJO CRISTALINO 5",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Komos Anejo Cristalino' on page 14, at 5700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Komos Anejo Cristalino 5' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 93,
+   "name": "KOMOS REPOSADO 5",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Komos Reposado' on page 14, at 5100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Komos Reposado 5' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 94,
+   "name": "PATRON EL ALTO 4",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Patron El Alto' on page 14, at 4600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron El Alto 4' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 95,
+   "name": "EL CRISTIANO EXTRA ANEJO 3",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'El Cristiano Extra Anejo' on page 14, at 3900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('El Cristiano Extra Anejo 3' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 96,
+   "name": "CODIGO",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "No line on any of the 55 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Codigo' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 97,
+   "name": "EL CRISTIANO REPOSADO 2",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'El Cristiano Reposado' on page 14, at 2200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('El Cristiano Reposado 2' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 98,
+   "name": "PATRON ANEJO 2",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Patron Anejo' on page 14, at 2100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron Anejo 2' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 99,
+   "name": "DON JULIO BLANCO 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Don Julio Blanco' on page 14, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Don Julio Blanco 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 100,
+   "name": "DON JULIO REPOSADO 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Don Julio Reposado' on page 14, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Don Julio Reposado 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 101,
+   "name": "CORRALEJO REPOSADO 1",
+   "price": 900,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Corralejo Reposado' on page 14, at 1900 and not at the stored 900. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Corralejo Reposado 1' at 900 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 102,
+   "name": "EL CRISTIANO SILVER 1",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'El Cristiano Silver' on page 14, at 1800 and not at the stored 800. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('EI Cristiano Silver 1' at 800 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 103,
+   "name": "ESPOLON REPOSADO 1",
+   "price": 700,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Espolon Reposado' on page 14, at 1700 and not at the stored 700. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Espolon Reposado 1' at 700 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 104,
+   "name": "PATRON REPOSADO 1",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Patron Reposado' on page 14, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron Reposado 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 105,
+   "name": "PATRON SILVER 1",
+   "price": 600,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Patron Silver' on page 14, at 1600 and not at the stored 600. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Patron Silver 1' at 600 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 106,
+   "name": "LOCA LOKA BLANCO 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Loca Loka Blanco' on page 14, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Loca Loka Blanco 1' at 500 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 107,
+   "name": "BACARDI, 8 YO 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Bacardi, 8 YO' on page 15, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bacardi, 8 YO 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 108,
+   "name": "HAVANA CLUB, 7 YO 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Havana Club, 7 YO' on page 15, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Havana Club, 7 YO 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 109,
+   "name": "APPLETON",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Appleton, 12 YO' on page 15, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Appleton' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 110,
+   "name": "BACARDI BLACK",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Bacardi Black' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 111,
+   "name": "BACARDI CARTA BLANCA",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Bacardi Carta Blanca' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 112,
+   "name": "CAPTAIN MORGAN GOLD",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Captain Morgan Gold' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 113,
+   "name": "OLD MONK",
+   "price": 800,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Old Monk' on page 15 in the section 'Bar' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 114,
+   "name": "REMY MARTIN XO 8",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Remy Martin XO' on page 15, at 8200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Remy Martin XO 8' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 115,
+   "name": "BISQUIT XO 4",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Bisquit XO' on page 15, at 4100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bisquit XO 4' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 116,
+   "name": "REMY MARTIN V.S.0.P 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Remy Martin V.S.O.P' on page 15, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Remy Martin XO 8' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 117,
+   "name": "BISQUIT V.S.0.P 1",
+   "price": 500,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Bisquit V.S.O.P' on page 15, at 1500 and not at the stored 500. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bisquit XO 4' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 118,
+   "name": "EL RECUERDO MEZCAL 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'El Recuerdo Mezcal' on page 16, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('EI Recuerdo Mezcal 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 119,
+   "name": "HENNESSY V.S.0.P 1",
+   "price": 450,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Hennessy V.S.O.P' on page 16, at 1450 and not at the stored 450. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 120,
+   "name": "HENNESSY V.S",
+   "price": 1100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Hennessy V.S' on page 16 in the section 'Bar' at the same figure, 1100. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 121,
+   "name": "JAGERMEISTER 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Jagermeister' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Jagermeister 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 122,
+   "name": "COINTREAU 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Cointreau' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Cointreau 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 123,
+   "name": "BAILEY’S IRISH CREAM 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Bailey's Irish Cream\" on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Bailey’s Irish Cream 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 124,
+   "name": "ANTICA SAMBUCA CLASSIC 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Antica Sambuca Classic' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Antica Sambuca Classic 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 125,
+   "name": "GALLOS CUATRO PISCO 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Gallos Cuatro Pisco' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Gallos Cuatro Pisco 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 126,
+   "name": "AMARULA 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Amarula' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Amarula 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 127,
+   "name": "FLOR DE CANA SPRESSO 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Flor De Cana Spresso' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Flor De Cana Spresso 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 128,
+   "name": "AMALFI LIMONCELLO 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Amalfi Limoncello' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Amalfi Limoncello 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 129,
+   "name": "WENNEKER FLAVORED LIQUEUR 1",
+   "price": 200,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Wenneker Flavored Liqueur' on page 17, at 1200 and not at the stored 200. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Wenneker Flavored Liqueur 1' at 200 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 130,
+   "name": "APEROL 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Aperol' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Aperol 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 131,
+   "name": "CAMPARI 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Campari' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Campari 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 132,
+   "name": "RICARD 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Ricard' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Ricard 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 133,
+   "name": "MARTINI ROSSO 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Martini Rosso' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Rosso 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 134,
+   "name": "MARTINI BIANCO 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Martini Bianco' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Bianco 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 135,
+   "name": "MARTINI FIERO 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Martini Fiero' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Fiero 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 136,
+   "name": "CINZANO VERMOUTH ROSSO 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Cinzano Vermouth Rosso' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Cinzano Vermouth Rosso 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 137,
+   "name": "MARTINI EXTRA DRY 1",
+   "price": 100,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Martini Extra Dry' on page 18, at 1100 and not at the stored 100. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure. This stored name is not a dish on Shang Palace's own deck: it is one of the 199 rows of Tamra's card ('Martini Extra Dry 1' at 100 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Tamra's own record is not touched by this patch."
+  },
+  {
+   "index": 138,
+   "name": "IMPORTED BEER",
+   "price": 2185,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Imported Beer' on page 19, at 800 and not at the stored 2185. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 139,
+   "name": "DOMESTIC BEER",
+   "price": 160,
+   "sec": "Bar",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Domestic Beer' on page 19, at 700 and not at the stored 160. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 140,
+   "name": "BERRY MULE €175",
+   "price": 800,
+   "sec": "Beverages",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Berry Mule' on page 34 in the section 'Beverages' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 141,
+   "name": "ASIAN SOUR",
+   "price": 2175,
+   "sec": "Beverages",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'Asian Sour' on page 34, at 800 and not at the stored 2175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 142,
+   "name": "MONK'S MADE",
+   "price": 2175,
+   "sec": "Beverages",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, \"Monk's Made\" on page 34, at 800 and not at the stored 2175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "index": 143,
+   "name": "PASSION FRUIT MOJITO S175",
+   "price": 800,
+   "sec": "Beverages",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Passion Fruit Mojito' on page 34 in the section 'Beverages' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 144,
+   "name": "HONGSE ROYAL €175",
+   "price": 800,
+   "sec": "Beverages",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints this line as 'Hongse Royal' on page 34 in the section 'Beverages' at the same figure, 800. The stored row was read by the old OCR pass and carried no page basis."
+  },
+  {
+   "index": 145,
+   "name": "wf THE ORCHID",
+   "price": 2175,
+   "sec": "Beverages",
+   "veg": "unknown",
+   "retirement_kind": null,
+   "collision_owner": null,
+   "reason": "The deck prints a line with this name, 'The Orchid' on page 34, at 800 and not at the stored 2175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  }
+ ],
+ "kept": []
+}
