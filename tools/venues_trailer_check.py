@@ -96,7 +96,20 @@ def main(argv):
                 if not m:
                     failures.append('%s: trailer entry %r is not "city/row Name"' % (c, part))
                     continue
-                named.append((m.group(1), m.group(2), m.group(3).strip()))
+                venue = m.group(3).strip()
+                # A retirement names the row that is gone: `venues: amman/Sun Tours retired`.
+                # The word is a marker, not part of the name, and the row must be absent from
+                # the commit's file while present in the parent's.
+                retired = bool(re.search(r'\s+retired$', venue, re.I))
+                if retired:
+                    venue = re.sub(r'\s+retired$', '', venue, flags=re.I).strip()
+                # `venues: amman/24 Alwakeel Travel kept` names a row the commit looked at and
+                # deliberately did not change - a close-out report mentions those, and check 3
+                # would otherwise fail every commit that says why a row stays.
+                kept = bool(re.search(r'\s+kept$', venue, re.I))
+                if kept:
+                    venue = re.sub(r'\s+kept$', '', venue, flags=re.I).strip()
+                named.append((m.group(1), m.group(2), venue, retired, kept))
         if not named and not created:
             if TRAILER.search(msg) and re.search(r'venues:\s*(none|-)', msg, re.I):
                 named = []
@@ -111,7 +124,7 @@ def main(argv):
             old_rows[f] = rows_at(c + '^', f)
             new_rows[f] = rows_at(c, f)
         # 1. each named venue must differ
-        for city, _row, venue in named:
+        for city, _row, venue, retired, kept in named:
             if not venue:
                 continue
             path = 'data/cities/%s.json' % city
@@ -121,6 +134,13 @@ def main(argv):
                 continue
             o = [r for r in (old_rows[path] or []) if isinstance(r, dict) and (r.get('name') or '') == venue]
             n = [r for r in (new_rows[path] or []) if isinstance(r, dict) and (r.get('name') or '') == venue]
+            if kept:
+                continue
+            if retired:
+                if n:
+                    failures.append('%s: trailer says %s in %s is retired but the row is still there'
+                                    % (c, venue, city))
+                continue
             if len(o) == len(n) and all(x == y for x, y in zip(o, n)):
                 failures.append('%s: trailer names %s in %s but its row is unchanged'
                                 % (c, venue, city))
@@ -131,9 +151,9 @@ def main(argv):
                 continue
             for r in (new_rows.get(path) or []):
                 if isinstance(r, dict):
-                    named.append((city, '', r.get('name') or ''))
+                    named.append((city, '', r.get('name') or '', False, False))
         # 2. every changed row must be named
-        named_set = {(city, venue) for city, _r, venue in named}
+        named_set = {(city, venue) for city, _r, venue, _x, _y in named}
         for f in files:
             o, n = old_rows.get(f), new_rows.get(f)
             if o is None or n is None:
