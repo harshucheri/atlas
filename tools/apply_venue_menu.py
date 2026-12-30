@@ -329,6 +329,31 @@ print('keys consumed: %s' % ', '.join(sorted(seen & CONSUMED)))
 if unknown_keys:
     print('REFUSING: patch rows carry keys this applier does not consume: %s' % ', '.join(unknown_keys), file=sys.stderr)
     sys.exit(3)
+# 30 Dec: a section-scoped re-cut. The patch carries only the rows that were read, and names
+# the sections it did not read in carried_sections. Those sections' stored rows ride through
+# this apply exactly as they are - not re-read, not repaired, not retired. A patch that
+# re-cut one section used to have to restate the untouched sections as if it had read them,
+# and a whole-deck patch built from a section read would retire them silently. This is the
+# narrow form: the patch describes what was read, the applier preserves what was not.
+_carried_sections = set(x for x in (patch.get('carried_sections') or []) if x)
+_carried_rows = 0
+# The rows this run actually carried, by identity. The attribution guard below exempts these
+# and nothing else: keying the exemption on the section alone would also excuse a row that WAS
+# read and came back with no page_url, which is the silent deletion that guard exists to stop.
+_carried_ids = set()
+if _carried_sections:
+    _have = {((i.get('dish') or '').strip().lower(), i.get('price')) for i in items}
+    for _st in (row.get('menu') or []):
+        if (_st.get('sec') or '') not in _carried_sections:
+            continue
+        if ((_st.get('dish') or _st.get('item') or '').strip().lower(), _st.get('price')) in _have:
+            continue
+        _c = dict(_st)
+        _c['note'] = ((_c.get('note') or '').strip() + ' Not re-read in this pass: the %s section was re-cut from the deck and this row is in the %r section, which was not read. It stands exactly as stored.' % (', '.join(sorted(_carried_sections)) or 're-cut', _c.get('sec') or '')).strip()
+        items.append(_c); _carried_ids.add(id(_c)); _carried_rows += 1
+    print('carried %d stored rows unchanged from the sections not re-read: %s'
+          % (_carried_rows, ', '.join(sorted(_carried_sections))))
+
 marks = {'printed': sum(1 for i in items if i['veg_source'] == 'printed'),
          'guessed': sum(1 for i in items if i['veg_source'] == 'guessed'),
          'unknown': sum(1 for i in items if i['veg_source'] in ('', 'none'))}
@@ -337,7 +362,9 @@ print('sections %s' % json.dumps({s: sum(1 for i in items if i['sec'] == s) for 
 
 # A menu file with no page_url on its items cannot be attributed later. This is
 # the failure that made all 155 unfetched files unattributable at once.
-sourceless = [i['dish'] for i in items if not (i.get('page_url') or i.get('page_id'))]
+sourceless = [i['dish'] for i in items
+              if not (i.get('page_url') or i.get('page_id'))
+              and id(i) not in _carried_ids]
 if sourceless:
     print('REFUSING: %d of %d items carry no page_url or page_id, first is %r - a menu '
           'file that does not record its deck cannot be attributed later'
