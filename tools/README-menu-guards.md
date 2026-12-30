@@ -237,3 +237,20 @@ How to tell, and what not to trust:
 - **Then replace, never repair.** A foreign stored menu has no rows worth
   reconciling: every stored row is retired with its nearest printed name and the
   similarity, and the patch header says the stored list was another business's.
+
+## A key whitelist is a guard, not a formatting check (30 December)
+
+Every applier refuses a patch row carrying a key it does not consume. That reads like
+tidiness and it is not: on 30 December a marks-only patch - city, venue, four rows of diet
+marks and names - was offered to the venue-menu applier, which found the right row, printed
+"stored items 278", and would have replaced a 278-item menu with those four rows. The only
+thing that stopped it was the whitelist refusing six keys it had never seen.
+
+So: a key whitelist stops a patch being read as a whole-document replacement, and it is
+load-bearing wherever an applier writes a document rather than a field. Keep it strict, and
+when a new patch shape arrives, write the applier for that shape rather than widening the
+keys of one that writes something bigger.
+
+The order matters too: that applier read the row and reported what it held before it
+decided. An applier that refuses before reading cannot tell you what it would have
+destroyed.

@@ -15171,13 +15171,21 @@
    },
    {
     "item": "e BRUSCHETTA AL POMODORO 6 &",
-    "dish": "e BRUSCHETTA AL POMODORO 6 &",
+    "dish": "BRUSCHETTA AL POMODORO",
     "price": 980,
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "guessed",
-    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored."
+    "veg_source": "printed",
+    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored.",
+    "name_was": "e BRUSCHETTA AL POMODORO 6 &",
+    "veg_was": "veg",
+    "veg_source_was": "guessed",
+    "printed_mark": "veg",
+    "veg_basis": "the dish line opens with the printed green filled dot, the statutory vegetarian mark, at the left margin before the name; the red-brown triangle sits on SALUMERIA and BRUSCHETTA AL PROSCIUTTO DE PARMA on the same page, so the two marks are used in opposition.",
+    "page_url": "https://b.zmtcdn.com/data/dining_catalog/866/2985ff30fed0bcc76a0bffdfa42b1866.png",
+    "page_index": 0,
+    "name_note": "the stored string carries OCR debris - a leading stray \"e\" from the mark glyph, and a trailing \"6\" or \"6 &\" - and the deck prints \"BRUSCHETTA AL POMODORO\" at 980 on page 0. The price is right as printed and is unchanged."
    },
    {
     "item": "BRUSCHETTA E FUNGHI",
@@ -15186,8 +15194,16 @@
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "guessed",
-    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored."
+    "veg_source": "printed",
+    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored.",
+    "name_was": "BRUSCHETTA E FUNGHI",
+    "veg_was": "veg",
+    "veg_source_was": "guessed",
+    "printed_mark": "veg",
+    "veg_basis": "the dish line opens with the printed green filled dot, the statutory vegetarian mark, at the left margin before the name; the red-brown triangle sits on SALUMERIA and BRUSCHETTA AL PROSCIUTTO DE PARMA on the same page, so the two marks are used in opposition.",
+    "page_url": "https://b.zmtcdn.com/data/dining_catalog/866/2985ff30fed0bcc76a0bffdfa42b1866.png",
+    "page_index": 0,
+    "name_note": "the stored string is already the printed name; checked its leading characters against the deck at 2400px and there is no stray glyph. Unchanged."
    },
    {
     "item": "ARANCINI 8 &",
@@ -15631,23 +15647,39 @@
    },
    {
     "item": "e OVEN ROASTED FOREST MUSHROOM & 6",
-    "dish": "e OVEN ROASTED FOREST MUSHROOM & 6",
+    "dish": "OVEN ROASTED FOREST MUSHROOM",
     "price": 480,
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "guessed",
-    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored."
+    "veg_source": "printed",
+    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored.",
+    "name_was": "e OVEN ROASTED FOREST MUSHROOM & 6",
+    "veg_was": "veg",
+    "veg_source_was": "guessed",
+    "printed_mark": "veg",
+    "veg_basis": "the sides page prints the green filled dot against every one of its seven lines, including this one, and no triangle anywhere on the page.",
+    "page_url": "https://b.zmtcdn.com/data/dining_catalog/944/7d4239d6c87725f47c9ff35c67ca2944.png",
+    "page_index": 9,
+    "name_note": "the stored string carries OCR debris - a leading stray \"e\" from the mark glyph, and a trailing \"6\" or \"6 &\" - and the deck prints \"OVEN ROASTED FOREST MUSHROOM\" at 480 on page 9. The price is right as printed and is unchanged."
    },
    {
     "item": "ROASTED ROSEMARY POTATO 6",
-    "dish": "ROASTED ROSEMARY POTATO 6",
+    "dish": "ROASTED ROSEMARY POTATO",
     "price": 480,
     "currency": "INR",
     "veg": "veg",
     "sec": "Food",
-    "veg_source": "guessed",
-    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored."
+    "veg_source": "printed",
+    "note": "Not re-read in this pass: the Beverages, Food section was re-cut from the deck and this row is in the 'Food' section, which was not read. It stands exactly as stored.",
+    "name_was": "ROASTED ROSEMARY POTATO 6",
+    "veg_was": "veg",
+    "veg_source_was": "guessed",
+    "printed_mark": "veg",
+    "veg_basis": "the sides page prints the green filled dot against every one of its seven lines, including this one, and no triangle anywhere on the page.",
+    "page_url": "https://b.zmtcdn.com/data/dining_catalog/944/7d4239d6c87725f47c9ff35c67ca2944.png",
+    "page_index": 9,
+    "name_note": "the stored string carries OCR debris - a leading stray \"e\" from the mark glyph, and a trailing \"6\" or \"6 &\" - and the deck prints \"ROASTED ROSEMARY POTATO\" at 480 on page 9. The price is right as printed and is unchanged."
    },
    {
     "item": "e¢ MASHED POTATOS&",
@@ -15677,8 +15709,8 @@
   "i": 11,
   "area_clean": "Banjara Hills",
   "menu_marks": {
-   "printed": 0,
-   "guessed": 4,
+   "printed": 4,
+   "guessed": 0,
    "unknown": 274
   },
   "menu_prices_suspect_note": "currency-fused: the rupee sign before prices was read as a leading digit on this menu (stored price = 3 followed by the printed price). Venue-level flag only; the menu is untouched.",
