@@ -1,0 +1,78 @@
+{
+ "city": "faridabad",
+ "row": 147,
+ "venue": "Leisure Valley park",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJVxCG2wDeDDkR2eRMgseL_Oo sits on row 106 ('Leisure Valley park') and row 147 ('Leisure Valley park'). Kept row 106. A link-string dedupe cannot see this pair - the !19s permalink and the query_place_id form never string-match - so the place id is the only key that finds it.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to the same place id; kept row 106 carries 7 day(s) of hours, retired row 147 carries 7",
+ "source": "retire-pairs-faridabad.json",
+ "retired_row": {
+  "name": "Leisure Valley park",
+  "city": "Faridabad",
+  "country": "India",
+  "area": "",
+  "kind": "sight",
+  "category": "Park",
+  "rating": 4.1,
+  "review_count": 1179,
+  "veg": "",
+  "veg_level": "",
+  "veg_flag": "",
+  "veg_source": "",
+  "price_note": "",
+  "hours": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=Leisure+Valley+park&query_place_id=ChIJVxCG2wDeDDkR2eRMgseL_Oo",
+  "source": "google_maps",
+  "last_checked": "2026-12-26",
+  "description": "Park and garden in Sector 9.",
+  "state": "Haryana",
+  "hours_week": {
+   "sun": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ]
+  },
+  "area_clean": ""
+ },
+ "release": "This row may return only if its keeper leaves the file, and then with the keeper's place id retired first."
+}

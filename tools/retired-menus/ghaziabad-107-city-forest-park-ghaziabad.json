@@ -1,0 +1,80 @@
+{
+ "city": "ghaziabad",
+ "row": 107,
+ "venue": "City Forest Park-Ghaziabad",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJAcC6MY7wDDkRO9vzVykIkW8 sits on row 161 ('City Forest Park-Ghaziabad') and row 107 ('City Forest Park-Ghaziabad'). Kept row 161. A link-string dedupe cannot see this pair - the !19s permalink and the query_place_id form never string-match - so the place id is the only key that finds it.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to the same place id; kept row 161 carries 7 day(s) of hours, retired row 107 carries 7",
+ "source": "retire-pairs-ghaziabad.json",
+ "retired_row": {
+  "name": "City Forest Park-Ghaziabad",
+  "city": "Ghaziabad",
+  "country": "India",
+  "area": "Mohan Nagar",
+  "kind": "sight",
+  "category": "Park",
+  "rating": 4.1,
+  "review_count": 4447,
+  "veg": "",
+  "veg_level": "",
+  "veg_flag": "",
+  "veg_source": "",
+  "price_note": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=City+Forest+Park-Ghaziabad&query_place_id=ChIJAcC6MY7wDDkRO9vzVykIkW8",
+  "source": "google_maps",
+  "last_checked": "2026-12-26",
+  "description": "Park and garden in Mohan Nagar.",
+  "state": "Uttar Pradesh",
+  "photo_file": "photos/ghaziabad/city-forest-park-ghaziabad.webp",
+  "photo_source": "Google Maps place gallery",
+  "area_clean": "Mohan Nagar",
+  "hours_week": {
+   "mon": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ]
+  },
+  "note": "Hours read from the place page on 2026-12-29."
+ },
+ "release": "This row may return only if its keeper leaves the file, and then with the keeper's place id retired first."
+}

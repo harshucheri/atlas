@@ -1,0 +1,80 @@
+{
+ "city": "faridabad",
+ "row": 140,
+ "venue": "Parson Temple, Faridabad, village Ankhir",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJPcO7axPeDDkRmZmc5PN0Fmk sits on row 103 ('Parson Temple, Faridabad, village Ankhir') and row 140 ('Parson Temple, Faridabad, village Ankhir'). Kept row 103. A link-string dedupe cannot see this pair - the !19s permalink and the query_place_id form never string-match - so the place id is the only key that finds it.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to the same place id; kept row 103 carries 7 day(s) of hours, retired row 140 carries 7",
+ "source": "retire-pairs-faridabad.json",
+ "retired_row": {
+  "name": "Parson Temple, Faridabad, village Ankhir",
+  "city": "Faridabad",
+  "country": "India",
+  "area": "",
+  "kind": "sight",
+  "category": "Temple",
+  "rating": 4.5,
+  "review_count": 1376,
+  "veg": "",
+  "veg_level": "",
+  "veg_flag": "",
+  "veg_source": "",
+  "price_note": "",
+  "hours": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=Parson+Temple%2C+Faridabad%2C+village+Ankhir&query_place_id=ChIJPcO7axPeDDkRmZmc5PN0Fmk",
+  "source": "google_maps",
+  "last_checked": "2026-12-26",
+  "description": "Place of worship in Sector 88.",
+  "state": "Haryana",
+  "photo_file": "photos/faridabad/parson-temple-faridabad-village-ankhir-110.jpg",
+  "photo_source": "Google Maps place page, venue gallery",
+  "hours_week": {
+   "sun": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ]
+  },
+  "area_clean": ""
+ },
+ "release": "This row may return only if its keeper leaves the file, and then with the keeper's place id retired first."
+}

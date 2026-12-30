@@ -1,0 +1,80 @@
+{
+ "city": "faridabad",
+ "row": 40,
+ "venue": "Raja Nahar Singh Palace",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJRxAFBIPbDDkRNOOgQucbyQQ sits on row 83 ('Raja Nahar Singh Palace') and row 40 ('Raja Nahar Singh Palace'). Kept row 83. A link-string dedupe cannot see this pair - the !19s permalink and the query_place_id form never string-match - so the place id is the only key that finds it.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to the same place id; kept row 83 carries 7 day(s) of hours, retired row 40 carries 7",
+ "source": "retire-pairs-faridabad.json",
+ "retired_row": {
+  "name": "Raja Nahar Singh Palace",
+  "city": "Faridabad",
+  "country": "India",
+  "area": "Ballabhgarh",
+  "kind": "sight",
+  "category": "Fort and palace",
+  "rating": 4.2,
+  "review_count": 4041,
+  "veg": "",
+  "veg_level": "",
+  "veg_flag": "",
+  "veg_source": "",
+  "price_note": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=Raja+Nahar+Singh+Palace&query_place_id=ChIJRxAFBIPbDDkRNOOgQucbyQQ",
+  "source": "google_maps",
+  "last_checked": "2026-12-26",
+  "description": "Historical landmark in Ballabhgarh.",
+  "state": "Haryana",
+  "photo_file": "photos/faridabad/raja-nahar-singh-palace.jpg",
+  "photo_source": "Google Maps place page, venue gallery",
+  "area_clean": "Ballabhgarh",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ]
+  },
+  "note": "Hours read from the place page on 2026-12-29."
+ },
+ "release": "This row may return only if its keeper leaves the file, and then with the keeper's place id retired first."
+}

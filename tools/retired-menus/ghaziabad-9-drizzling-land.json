@@ -1,0 +1,83 @@
+{
+ "city": "ghaziabad",
+ "row": 9,
+ "venue": "Drizzling Land",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJwQcqDVjxDDkRE1P2nBQDC4I sits on row 46 ('Drizzling Land') and row 9 ('Drizzling Land'). Kept row 46. A link-string dedupe cannot see this pair - the !19s permalink and the query_place_id form never string-match - so the place id is the only key that finds it.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to the same place id; kept row 46 carries 7 day(s) of hours, retired row 9 carries 7",
+ "source": "retire-pairs-ghaziabad.json",
+ "retired_row": {
+  "name": "Drizzling Land",
+  "city": "Ghaziabad",
+  "country": "India",
+  "area": "Duhai",
+  "kind": "activity",
+  "category": "Water park",
+  "rating": 4.3,
+  "review_count": 9451,
+  "veg": "",
+  "veg_level": "",
+  "veg_flag": "",
+  "veg_source": "",
+  "price_note": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=Drizzling+Land&query_place_id=ChIJwQcqDVjxDDkRE1P2nBQDC4I",
+  "source": "google_maps",
+  "last_checked": "2026-12-26",
+  "description": "Water park in Duhai with slides, pools and rain dance.",
+  "state": "Uttar Pradesh",
+  "area_clean": "Duhai",
+  "hours_week": {
+   "mon": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  },
+  "note": "Hours read from the place page on 2026-12-29.",
+  "photo_file": "photos/ghaziabad/drizzling-land.webp",
+  "photo_source": "google-maps-place",
+  "credit": "Google Maps contributor",
+  "image_license": "",
+  "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJwQcqDVjxDDkRE1P2nBQDC4I"
+ },
+ "release": "This row may return only if its keeper leaves the file, and then with the keeper's place id retired first."
+}

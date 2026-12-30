@@ -1,0 +1,32 @@
+{
+ "city": "kannur",
+ "row": 27,
+ "venue": "St. Angelo Fort Kannur",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJRRq9OcQipDsRRhZJXN5mnek sits on row 8 ('St. Angelo Fort') and row 27 ('St. Angelo Fort Kannur'). Kept row 8. A link-string dedupe cannot see this pair - the !19s permalink and the query_place_id form never string-match - so the place id is the only key that finds it.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to the same place id; kept row 8 carries 0 day(s) of hours, retired row 27 carries 0",
+ "source": "retire-pairs-kannur.json",
+ "retired_row": {
+  "name": "St. Angelo Fort Kannur",
+  "city": "Kannur",
+  "country": "India",
+  "area": "",
+  "kind": "sight",
+  "category": "Landmark",
+  "rating": 4.4,
+  "review_count": 13219,
+  "veg": "",
+  "price_note": "Ticketed (price not stated)",
+  "hours": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=St.+Angelo+Fort+Kannur&query_place_id=ChIJRRq9OcQipDsRRhZJXN5mnek",
+  "source": "beauty_index",
+  "last_checked": "2026-12-25",
+  "veg_flag": "",
+  "veg_level": "",
+  "description": "Monument in V93C+MPF, Ticketed (price not stated).",
+  "state": "Kerala"
+ },
+ "release": "This row may return only if its keeper leaves the file, and then with the keeper's place id retired first."
+}
