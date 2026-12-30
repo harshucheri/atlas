@@ -40,7 +40,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
-assert any(c.endswith(f'{city}.json') for c in d.get('cities',[])),(city,d.get('cities'))
+# The batch names the city twice: applies_to is the atlas city, cities is the builder's
+# working copy, which can be called anything (lahore_mini.json for lahore). Either is
+# evidence of the city; the per-row link match below is what actually places a row.
+assert ((d.get('applies_to') or '').strip() == city
+        or any(c.endswith(f'{city}.json') for c in d.get('cities', []))), (city, d.get('cities'), d.get('applies_to'))
 p=f'data/cities/{city}.json'
 doc,rows,dump,shape=cityfile.load(p)
 print('layout:',shape)
@@ -104,8 +108,18 @@ for line in d.get('no_table') or []:
     if ' - ' not in line:
         print('no_table line with no reason separator, skipped: %r' % line[:60])
         continue
-    nm, reason = line.split(' - ', 1)
-    hits = [r for r in doc if (r.get('name') or '').strip() == nm.strip()]
+    # A venue name can itself contain ' - ' ("Zoo - Park View City"), so splitting the line
+    # on the first ' - ' names the wrong row and the reason is lost. Match the longest row
+    # name that is a prefix of the line and is followed by the separator.
+    cand = [(len((r.get('name') or '').strip()), r) for r in doc
+            if (r.get('name') or '').strip() and line.startswith((r.get('name') or '').strip() + ' - ')]
+    if not cand:
+        print('no_table line names no row, skipped: %r' % line[:60])
+        continue
+    cand.sort(key=lambda t: -t[0])
+    nm = cand[0][1].get('name').strip()
+    reason = line[len(nm) + 3:]
+    hits = [r for r in doc if (r.get('name') or '').strip() == nm]
     if len(hits) != 1:
         print('no_table names %r, which matches %d rows; left alone' % (nm, len(hits)))
         continue
