@@ -223,6 +223,12 @@ for e in patch['rows']:
         items[-1]['note'] = e['note']
     if e.get('row_note'):
         items[-1]['note'] = e['row_note']
+    # A patch that states a mark states it even when the answer is 'none'. merge_item
+    # carries any key the new item does not mention, so without this the old mark came
+    # back and a correction that removed one could not land - Coast Cafe's 35 and The Big
+    # Tree's 64 both wrote nothing but a reordering until this existed.
+    if 'printed_mark' in e:
+        items[-1]['_mark_stated'] = True
     if e.get('printed_mark') and e['printed_mark'] != 'none':
         # 30 Dec: the lane writes 'nonveg' on some patches and 'non-veg' on others for the
         # same printed mark. The app stores one value; normalising here keeps the record
@@ -304,7 +310,15 @@ for it in (row.get('menu') or []):
     k = (it.get('printed_name') or it.get('dish') or '').strip().lower()
     if k:
         old_by_name[k] = it
-items = [merge_item(old_by_name.get((i.get('printed_name') or i.get('dish') or '').strip().lower()), i)
+def _merge(old, new):
+    out = merge_item(old, new)
+    if new.get('_mark_stated') and 'printed_mark' not in new:
+        out.pop('printed_mark', None)
+    out.pop('_mark_stated', None)
+    return out
+
+
+items = [_merge(old_by_name.get((i.get('printed_name') or i.get('dish') or '').strip().lower()), i)
          for i in items]
 row['menu'] = items
 # The lane's row_notes block: qualifiers it recorded against a dish, its price and
