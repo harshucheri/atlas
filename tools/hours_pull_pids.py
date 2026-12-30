@@ -11,13 +11,13 @@ def city_rows(slug,L,T,limit=5000):
           "const KS=%s;"
           "const rr=rows.filter(x=>KS.includes(x.kind));"
           "const sel=AUD? rr.filter(x=>x.hours_week&&Object.values(x.hours_week).some(v=>v&&v.length)) : rr.filter(x=>!x.hours_week && !(x.hours && (typeof x.hours!=='object'||Object.keys(x.hours).length)) );"
-          "return JSON.stringify(sel.slice(0,%d).map(x=>{const m=/query_place_id=([A-Za-z0-9_-]+)/.exec(x.link||'');const L=m?('https://www.google.com/maps/search/?api=1&query_place_id='+m[1]):'';return [x.name,x.kind||'',L,AUD?JSON.stringify(x.hours_week):''];}));") % (slug,'true' if os.environ.get('AUDIT')=='1' else 'false',json.dumps(os.environ.get('KS','["sight","activity"]')),limit)
+          "return JSON.stringify(sel.slice(0,%d).map(x=>{const m=/query_place_id=([A-Za-z0-9_-]+)/.exec(x.link||'');const L=m?('https://www.google.com/maps/search/?api=1&query_place_id='+m[1]):'';return [x.name,x.kind||'',L,AUD?JSON.stringify(x.hours_week):'',x.link||''];}));") % (slug,'true' if os.environ.get('AUDIT')=='1' else 'false',json.dumps(os.environ.get('KS','["sight","activity"]')),limit)
     x=jcli('cloud_browser','execute-js','--lease-id',L,'--tab-id',str(T),'--script',js,'--json',timeout=90)
     c=x.get('content')
     if not c: return None
     try: arr=json.loads(c)
     except Exception: return None
-    return [{'name':a[0],'kind':a[1],'link':a[2],'live':(json.loads(a[3]) if len(a)>3 and a[3] else None)} for a in arr]
+    return [{'name':a[0],'kind':a[1],'link':a[2],'live':(json.loads(a[3]) if len(a)>3 and a[3] else None),'rawlink':(a[4] if len(a)>4 else a[2])} for a in arr]
 import sys as _sys, os as _os
 _d = _os.path.dirname(_os.path.abspath(__file__)) if '__file__' in globals() else _os.getcwd()
 _sys.path.insert(0, _d)
@@ -87,6 +87,8 @@ if os.environ.get('AUDIT')=='1':
 else:
     sel=[r for r in rows if r.get('kind') in kinds and pidof(r) not in done and tries.get(pidof(r),0)<int(os.environ.get('MAXTRIES','2'))]
     if names: sel=[r for r in sel if r['name'] in names]
+if os.environ.get('MAPSONLY')=='1':
+    sel=[r for r in sel if 'google.com/maps' in ((r.get('rawlink') or r.get('link')) or '')]
 targets=set(t for t in os.environ.get('TARGETS','').split(',') if t)
 if targets:
     sel=[r for r in sel if any(t in (r.get('link') or '') for t in targets)]
