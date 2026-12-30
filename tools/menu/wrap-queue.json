@@ -1,212 +1,557 @@
 {
- "what": "Venues whose stored menu is suppressed because the wrapped-line defect is present in it. Each needs its own deck read before the list can be shown; until then the page shows the sentence and the dish count. A venue that is merely unchecked is not on this list - it renders its list with a caution.",
+ "what": "Venues whose stored menu is withheld because the defect is present in it. Each needs its own deck read before the list can be shown; until then the page states the dish count and says the list is being rebuilt. A venue whose list is merely unchecked is not on this list - it renders its list with a caution, and there is one of those: Pasta Street, bengaluru.",
  "measured": "2026-12-30",
- "how": "tools/menu/wrapcheck.py counts candidate rows per venue: a name that opens with a conjunction, a bare component word, or a description run with commas or a price inside it. A candidate is not a confirmed defect; the deck decides.",
+ "how": "Two detectors, because one was not enough. tools/menu/wrapcheck.py finds the wrapped-line defect (a name opening with a conjunction, a bare component word, a description run). A second test finds glyph fusion in the name itself: a leading digit, @ # or %, an F429/R725 price fused into the text, or a four-digit run. The wrap test alone called 19 venues clean that the fusion test then caught 17 of - Jamavar's first row reads \"4 Attukal Soup\", with the rupee sign stored as a 4.",
  "venues": [
-  {
-   "city": "bengaluru",
-   "row": 557,
-   "venue": "Iris Cafe & Kitchen",
-   "stored_items": 121,
-   "candidates": 22
-  },
-  {
-   "city": "bengaluru",
-   "row": 478,
-   "venue": "Nuage",
-   "stored_items": 93,
-   "candidates": 10
-  },
-  {
-   "city": "delhi",
-   "row": 290,
-   "venue": "Cé La Vie Kitchen & Bar",
-   "stored_items": 84,
-   "candidates": 9
-  },
-  {
-   "city": "mumbai",
-   "row": 308,
-   "venue": "Romano's - JW Marriott Mumbai Sahar",
-   "stored_items": 167,
-   "candidates": 9
-  },
   {
    "city": "bengaluru",
    "row": 765,
    "venue": "Aurum Brew Works",
    "stored_items": 215,
-   "candidates": 6
-  },
-  {
-   "city": "gurgaon",
-   "row": 173,
-   "venue": "Houz Cafe & Bar",
-   "stored_items": 48,
-   "candidates": 6
-  },
-  {
-   "city": "mumbai",
-   "row": 385,
-   "venue": "Al Ayamna",
-   "stored_items": 140,
-   "candidates": 5
-  },
-  {
-   "city": "bengaluru",
-   "row": 552,
-   "venue": "Nandhana Palace",
-   "stored_items": 38,
-   "candidates": 4
-  },
-  {
-   "city": "bengaluru",
-   "row": 752,
-   "venue": "Omega IX Cocktail Bar And Global Kitchen",
-   "stored_items": 87,
-   "candidates": 4
-  },
-  {
-   "city": "hyderabad",
-   "row": 250,
-   "venue": "Tre-Forni Restaurant And Bar - Park Hyatt",
-   "stored_items": 259,
-   "candidates": 4
-  },
-  {
-   "city": "mumbai",
-   "row": 409,
-   "venue": "The Bluebop Cafe & Bar",
-   "stored_items": 87,
-   "candidates": 4
-  },
-  {
-   "city": "delhi",
-   "row": 331,
-   "venue": "Big Yellow Door",
-   "stored_items": 58,
-   "candidates": 3
-  },
-  {
-   "city": "mumbai",
-   "row": 595,
-   "venue": "Rikē - Terrace Bar & Grill",
-   "stored_items": 121,
-   "candidates": 3
-  },
-  {
-   "city": "mumbai",
-   "row": 599,
-   "venue": "The Backyard Brew",
-   "stored_items": 160,
-   "candidates": 3
-  },
-  {
-   "city": "noida",
-   "row": 140,
-   "venue": "Moti Mahal Fine Dining & Bar",
-   "stored_items": 104,
-   "candidates": 3
-  },
-  {
-   "city": "bengaluru",
-   "row": 743,
-   "venue": "SOMA - A LIFETREE CONCEPT",
-   "stored_items": 65,
-   "candidates": 2
-  },
-  {
-   "city": "bengaluru",
-   "row": 836,
-   "venue": "Orah Brew Garden",
-   "stored_items": 144,
-   "candidates": 2
-  },
-  {
-   "city": "mumbai",
-   "row": 427,
-   "venue": "Cafe Mommy Joon",
-   "stored_items": 52,
-   "candidates": 2
-  },
-  {
-   "city": "mumbai",
-   "row": 510,
-   "venue": "Monis Bar And Restaurant",
-   "stored_items": 127,
-   "candidates": 2
-  },
-  {
-   "city": "bengaluru",
-   "row": 510,
-   "venue": "Bramble",
-   "stored_items": 155,
-   "candidates": 1
+   "fused_names": 67,
+   "fused_examples": [
+    "BAR BITES (@|Ultimate Trio Of Bruschetta =",
+    "TESTE URGEE aerate (@|Harissa Paneer Skewe",
+    "4] BBQ Wings"
+   ]
   },
   {
    "city": "bengaluru",
    "row": 528,
    "venue": "Garci",
    "stored_items": 130,
-   "candidates": 1
+   "fused_names": 49,
+   "fused_examples": [
+    "Tom Kha Phak Veg © @@ %",
+    "Silken Tofu Manchow @ @ & 3",
+    "Golden Harvest Bowl «cf @@% Amy) %"
+   ]
   },
   {
-   "city": "delhi",
-   "row": 288,
-   "venue": "Lord Of The Drinks",
-   "stored_items": 260,
-   "candidates": 1
+   "city": "bengaluru",
+   "row": 706,
+   "venue": "Jamavar - The Leela Palace",
+   "stored_items": 313,
+   "fused_names": 48,
+   "fused_examples": [
+    "4] Chicken Mulligatawny Soup",
+    "4 Attukal Soup",
+    "e] Paan Palak ki Chaat ¥ @"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 510,
+   "venue": "Bramble",
+   "stored_items": 155,
+   "fused_names": 34,
+   "fused_examples": [
+    "7 SINE CS",
+    "CLASSIC FISH FINGERS - @ *",
+    "PERI-PERICHICKENWINGS- @)"
+   ]
   },
   {
    "city": "delhi",
    "row": 312,
    "venue": "NAO - Next Asian Outing",
    "stored_items": 184,
-   "candidates": 1
+   "fused_names": 34,
+   "fused_examples": [
+    "e] PEANUT MASALA #",
+    "eo) CHEESE FRIES %",
+    "2) FISH FINGER"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 743,
+   "venue": "SOMA - A LIFETREE CONCEPT",
+   "stored_items": 65,
+   "fused_names": 28,
+   "fused_examples": [
+    "Cream of Spinach & Roasted Garlic %",
+    "Creamed Sweet Corn %",
+    "Crispy Lotus Stem %"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 809,
+   "venue": "Poco A Poco - Global Food & Music",
+   "stored_items": 290,
+   "fused_names": 28,
+   "fused_examples": [
+    "Brownie Sundae %",
+    "lGoey Brownie %",
+    "ElMinestrone Soup %"
+   ]
   },
   {
    "city": "delhi",
    "row": 350,
    "venue": "Daisy Mae - Cantina",
    "stored_items": 199,
-   "candidates": 1
+   "fused_names": 27,
+   "fused_examples": [
+    "CHOCOLATE %",
+    "CHOCOLATE & BROWNIE %",
+    "NUTELLA %"
+   ]
+  },
+  {
+   "city": "hyderabad",
+   "row": 250,
+   "venue": "Tre-Forni Restaurant And Bar - Park Hyatt",
+   "stored_items": 259,
+   "fused_names": 27,
+   "fused_examples": [
+    "FORMAGGI MISTI § § @",
+    "a SALUMERIA 6 @ WA",
+    "e INSALATA DIPERE, CAPRINOENOCI§ @® AY"
+   ]
   },
   {
    "city": "delhi",
    "row": 357,
    "venue": "Jamun",
    "stored_items": 87,
-   "candidates": 1
+   "fused_names": 26,
+   "fused_examples": [
+    "TawaRoti <%199 Malabar Paratha %",
+    "I) * Roomali Roti %249 » Tawa",
+    "j © Choice of Raita %"
+   ]
   },
   {
-   "city": "faridabad",
-   "row": 165,
-   "venue": "Tama Brewery & World Kitchen",
+   "city": "bengaluru",
+   "row": 557,
+   "venue": "Iris Cafe & Kitchen",
+   "stored_items": 121,
+   "fused_names": 24,
+   "fused_examples": [
+    "Caffeine content less than 1.5% PAS-CIOCK CON",
+    "HAZELNUT LATTE %195 WITH HONEY",
+    "eee Panko Avocado Uramaki %"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 308,
+   "venue": "Romano's - JW Marriott Mumbai Sahar",
+   "stored_items": 167,
+   "fused_names": 21,
+   "fused_examples": [
+    "i Lobster Risotto [4] @ ©)",
+    "1 Norwegian Saimen [4] @®",
+    "Malian Rocket Salad [6] © @"
+   ]
+  },
+  {
+   "city": "delhi",
+   "row": 288,
+   "venue": "Lord Of The Drinks",
+   "stored_items": 260,
+   "fused_names": 20,
+   "fused_examples": [
+    "ACTIVATED CHARCOAL COFFEE <%",
+    "HAZELNUT COLD COFFEE <%",
+    "OHC's SCHNITZEL CAESAR SALAD %"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 373,
+   "venue": "Punjab Grill",
+   "stored_items": 96,
+   "fused_names": 20,
+   "fused_examples": [
+    "CAIPIROSKA %",
+    "4 Fonte",
+    "6 © Saker ea Jim Beam (Black/Orange/Honey)"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 599,
+   "venue": "The Backyard Brew",
+   "stored_items": 160,
+   "fused_names": 20,
+   "fused_examples": [
+    "Pistachio, Mascarpone & White Chocolate Mousse %",
+    "Almond Croissant %320 S'mores Cheesecake",
+    "Latte %260 Affogato"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 661,
+   "venue": "Barbecue By Punjab Grill",
    "stored_items": 76,
-   "candidates": 1
+   "fused_names": 19,
+   "fused_examples": [
+    "8 GOL GAPPE *",
+    "DAHI PAPDI CHAAT #",
+    "Q@ @ TOKRICHAAT"
+   ]
+  },
+  {
+   "city": "hyderabad",
+   "row": 259,
+   "venue": "Levant",
+   "stored_items": 31,
+   "fused_names": 14,
+   "fused_examples": [
+    "Bastia sheesh (Lebanese) @",
+    "BALKA SHEESH (Turkish) @",
+    "SAMMAK TAHINAH (Lebanese) @"
+   ]
+  },
+  {
+   "city": "noida",
+   "row": 100,
+   "venue": "Chica Loca By Sunny Leone",
+   "stored_items": 90,
+   "fused_names": 14,
+   "fused_examples": [
+    "JAPANESE TOFU & SESAME %",
+    "4] WOK-TOSSED CASHEW CHICKEN",
+    "4] FISH AND CHIPS"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 247,
+   "venue": "The Stables - Peninsula Redpine",
+   "stored_items": 141,
+   "fused_names": 13,
+   "fused_examples": [
+    "e@ Masala Peanut",
+    "e@ Chilly Paneer Bao - 2pcs",
+    "Sushi Boat - Non Veg %"
+   ]
   },
   {
    "city": "mumbai",
    "row": 423,
    "venue": "Hakkasan",
    "stored_items": 104,
-   "candidates": 1
+   "fused_names": 13,
+   "fused_examples": [
+    "a6 Whole peking duck with pancake %8",
+    "PERTBRS Wild mushroom clear soup %",
+    "with crab meat %"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 812,
+   "venue": "Punjab Grill",
+   "stored_items": 63,
+   "fused_names": 10,
+   "fused_examples": [
+    "DAHI PAPDI CHAAT #",
+    "MASALA PAPAD #",
+    "TAMATAR SHORBA #"
+   ]
+  },
+  {
+   "city": "gurgaon",
+   "row": 142,
+   "venue": "Asper",
+   "stored_items": 59,
+   "fused_names": 9,
+   "fused_examples": [
+    "DENWITBIER SPICY. CITRUSY.LIGHT. Witbier (Belgium = 549-789-7299",
+    "CITRUSY. REFRESHING. FAINTSPICY. = Lager @ storia",
+    "HOPPY. CLEAN. MILDLY SWEET, a: -—PaleLager @"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 478,
+   "venue": "Nuage",
+   "stored_items": 93,
+   "fused_names": 8,
+   "fused_examples": [
+    "3 efig white omelette macle with spinach",
+    "CREAM CHEESE, EGG & PESTO %",
+    "sauteed mushrooms, mashed potato and grilled %"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 752,
+   "venue": "Omega IX Cocktail Bar And Global Kitchen",
+   "stored_items": 87,
+   "fused_names": 8,
+   "fused_examples": [
+    "38 ba Lemon Iced Tea",
+    "oy ait Teacher's Highland Cream %389",
+    "Stn ml Botte Amrut Two indies 2969"
+   ]
   },
   {
    "city": "mumbai",
-   "row": 494,
-   "venue": "Roxanne's Bar & All Day Diner",
-   "stored_items": 135,
-   "candidates": 1
+   "row": 307,
+   "venue": "Ummrao Saaj - Courtyard By Marriott",
+   "stored_items": 130,
+   "fused_names": 8,
+   "fused_examples": [
+    "a Galouti khaste 79.3gm 1749kcal",
+    "Palak dudhiya 219gm 2416kcal",
+    "fa] Murgh goli kebab 210m 5542kcat"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 409,
+   "venue": "The Bluebop Cafe & Bar",
+   "stored_items": 87,
+   "fused_names": 8,
+   "fused_examples": [
+    "parmesan cheese. parsiey served with @ TENDERLOIN",
+    "4 CHOCOLATE RASPBERRY CAKE",
+    "1 ©\" AVOCADO & FETA SALAD"
+   ]
+  },
+  {
+   "city": "delhi",
+   "row": 272,
+   "venue": "Amour Bistro",
+   "stored_items": 17,
+   "fused_names": 7,
+   "fused_examples": [
+    "NUGGEKAISOUP @ ©",
+    "4| JUMBO MAN3JI (POMFRET)",
+    "4 LOBSTER"
+   ]
+  },
+  {
+   "city": "delhi",
+   "row": 290,
+   "venue": "Cé La Vie Kitchen & Bar",
+   "stored_items": 84,
+   "fused_names": 6,
+   "fused_examples": [
+    "R725, R795 TIKKA MAKHANI",
+    "R945 Cuny Leaves, Malabar Paratha",
+    "COLD BREW @"
+   ]
+  },
+  {
+   "city": "faridabad",
+   "row": 165,
+   "venue": "Tama Brewery & World Kitchen",
+   "stored_items": 76,
+   "fused_names": 6,
+   "fused_examples": [
+    "4) OLD FASHIONED",
+    "4 CLASSIC MARTINI (VODKA / GIN)",
+    "4 JAGER BOMB Jagermeister, Red Bull"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 293,
+   "venue": "DOWNTOWN 29",
+   "stored_items": 99,
+   "fused_names": 6,
+   "fused_examples": [
+    "Kingfisher Premium 3240",
+    "Sula Sauvignon Blanc %",
+    "The Source Grenache Rosé %"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 713,
+   "venue": "Maayaa",
+   "stored_items": 33,
+   "fused_names": 5,
+   "fused_examples": [
+    "chicken %",
+    "A) Pomfret (1 Pieces) %",
+    "Mutton Biriyani %"
+   ]
+  },
+  {
+   "city": "gurgaon",
+   "row": 137,
+   "venue": "RYU Rooftop Bar",
+   "stored_items": 102,
+   "fused_names": 5,
+   "fused_examples": [
+    "1800 RESERVA ANEJO",
+    "4 Choice of tofu & vegetables 9",
+    "CRYSTAL PRAWN %"
+   ]
   },
   {
    "city": "noida",
    "row": 105,
    "venue": "Roastery Coffee House",
    "stored_items": 130,
-   "candidates": 1
+   "fused_names": 5,
+   "fused_examples": [
+    "Chocolate Blend #",
+    "Ice pour Over Coffee #",
+    "9 Cheesy Chicken Sausage Garlic Bread +"
+   ]
+  },
+  {
+   "city": "noida",
+   "row": 140,
+   "venue": "Moti Mahal Fine Dining & Bar",
+   "stored_items": 104,
+   "fused_names": 5,
+   "fused_examples": [
+    "The Original 1920 Paneer Makhani",
+    "The Original 1920 Butter Chicken",
+    "Chilli Garlic Hakka Noodles (VEG/CHICKEN)_#"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 552,
+   "venue": "Nandhana Palace",
+   "stored_items": 38,
+   "fused_names": 4,
+   "fused_examples": [
+    "MUSHROOM - MANCHURIAN/CHILLI: %",
+    "of pepper embedded in masala mutton. @",
+    "i @ NANDHANA CHICKEN ROAST"
+   ]
+  },
+  {
+   "city": "delhi",
+   "row": 382,
+   "venue": "Good Food Cafe",
+   "stored_items": 44,
+   "fused_names": 4,
+   "fused_examples": [
+    "1 enu MALAI KOFTA 469",
+    "wy UTTAPAM MUSHROOM APPE @)",
+    "KEERAIKOOTU @"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 385,
+   "venue": "Al Ayamna",
+   "stored_items": 140,
+   "fused_names": 4,
+   "fused_examples": [
+    "2 Murg Turki Tikka (6 Pes)",
+    "2 Murg Lebnani Tikka (6 Pes)",
+    "Q@ Chicken Barra Tandoori"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 546,
+   "venue": "Harley's Fine Baking",
+   "stored_items": 18,
+   "fused_names": 3,
+   "fused_examples": [
+    "Belgium Chocolate Medovik Shake %",
+    "eee Lao ® Classic Margherita Pizza %",
+    "Spinach & Corn Sandwich %"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 766,
+   "venue": "Helen & Lorena's Place",
+   "stored_items": 38,
+   "fused_names": 3,
+   "fused_examples": [
+    "3 GOLDEN SAFFRON RISOTTO",
+    "45 a @ SPANISH BEAN DIP WITH",
+    "A ‘ @ HERB MUSHROOM PIL PIL"
+   ]
+  },
+  {
+   "city": "delhi",
+   "row": 331,
+   "venue": "Big Yellow Door",
+   "stored_items": 58,
+   "fused_names": 3,
+   "fused_examples": [
+    "1 GREEK GARDEN SALAD",
+    "i PULLED cHicicne gApunes vin @ SIGNATURE",
+    "1 MEXICAN VEG WRAP eazs © DRAGON"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 494,
+   "venue": "Roxanne's Bar & All Day Diner",
+   "stored_items": 135,
+   "fused_names": 2,
+   "fused_examples": [
+    "e' @ Cocktails at",
+    "1959 GEWURZTRAMINER"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 510,
+   "venue": "Monis Bar And Restaurant",
+   "stored_items": 127,
+   "fused_names": 2,
+   "fused_examples": [
+    "BS Uieeen @etesren erm AT Kemer (oced",
+    "Miler o oO K@iira cout"
+   ]
+  },
+  {
+   "city": "bengaluru",
+   "row": 836,
+   "venue": "Orah Brew Garden",
+   "stored_items": 144,
+   "fused_names": 1,
+   "fused_examples": [
+    "Carlsberg Smooth +8590"
+   ]
+  },
+  {
+   "city": "gurgaon",
+   "row": 173,
+   "venue": "Houz Cafe & Bar",
+   "stored_items": 48,
+   "fused_names": 1,
+   "fused_examples": [
+    "BUILD YOUR OWN EGGS $90 @GD CHOCOLATE"
+   ]
+  },
+  {
+   "city": "mumbai",
+   "row": 427,
+   "venue": "Cafe Mommy Joon",
+   "stored_items": 52,
+   "fused_names": 1,
+   "fused_examples": [
+    "3567, MOMMYJOON"
+   ]
+  },
+  {
+   "city": "gurgaon",
+   "row": 110,
+   "venue": "Diablo",
+   "stored_items": 0,
+   "fused_names": 0,
+   "fused_examples": []
+  },
+  {
+   "city": "mumbai",
+   "row": 595,
+   "venue": "Rikē - Terrace Bar & Grill",
+   "stored_items": 121,
+   "fused_names": 0,
+   "fused_examples": []
   }
  ],
- "total": 29,
- "items_hidden": 3630
+ "total": 47,
+ "items_withheld": 5270
 }
