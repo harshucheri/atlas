@@ -13339,6 +13339,65 @@
    },
    "expected_complete": true,
    "note": "closed days still count as days, so a week with two printed blocks is complete when the seven days are all present"
+  },
+  {
+   "id": "special-hours-banner-first",
+   "source": "google maps place page, Andarena Cafe, Riyadh, 31 Dec 2026: a special-hours banner prints as the first weekday line, with no times on it",
+   "labels": [
+    "Monday, January 4 to Tuesday, January 5",
+    "Monday, 7 AM to 11 PM, Copy open hours",
+    "Tuesday, 7 AM to 11 PM, Copy open hours",
+    "Wednesday, 7 AM to 11 PM, Copy open hours",
+    "Thursday, 7 AM to 11 PM, Copy open hours",
+    "Friday, 7 AM to 12 AM, Copy open hours",
+    "Saturday, 7 AM to 11 PM, Copy open hours",
+    "Sunday, 7 AM to 11 PM, Copy open hours"
+   ],
+   "expected": {
+    "mon": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "tue": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "wed": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "thu": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "fri": [
+     [
+      "07:00",
+      "00:00"
+     ]
+    ],
+    "sat": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "sun": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ]
+   },
+   "expected_complete": true
   }
  ]
 }

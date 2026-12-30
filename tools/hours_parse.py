@@ -87,6 +87,7 @@ def first_set(labels):
     DAYW=('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
     runs=[]; cur=[]; seen=set()
     for l in labels or []:
+        if _is_date_banner(l): continue
         d=next((w for w in DAYW if l.startswith(w)), None)
         if not d: continue
         if d in seen:
@@ -103,6 +104,16 @@ def first_set(labels):
     return best, False
 
 
+
+DATERANGE=re.compile(r'\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}\s*(?:to|-|–)\s*', re.I)
+
+def _is_date_banner(label):
+    """True for a special-hours header such as "Monday, January 4 to Tuesday, January 5".
+
+    Such a line starts with a weekday name and a date range but carries no times; treating it
+    as the first day of a week makes first_set return an empty week and hide the real one."""
+    return bool(DATERANGE.search(label or '')) and not re.search(r'\d{1,2}\s*(AM|PM)', label or '', re.I)
+
 def all_sets(labels):
     """Return every complete seven-day set of weekday labels on the page, in page order.
 
@@ -113,6 +124,7 @@ def all_sets(labels):
     DAYW=('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
     sets=[]; cur=[]; seen=set()
     for l in labels or []:
+        if _is_date_banner(l): continue
         d=next((w for w in DAYW if l.startswith(w)), None)
         if not d: continue
         if d in seen:
