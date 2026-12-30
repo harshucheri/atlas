@@ -138,6 +138,7 @@ try:
         rec['hours_week']=week if (week and any(v for v in week.values())) else None
         rec['sent']=(got or {}).get('sent','')
         rec['add_hours']=bool((got or {}).get('addh'))
+        rec['labels']=_labels
         rec['label_count']=len(_labels)
         rec['labels_complete']=_complete
         rec['addr']=(got or {}).get('addr','')
