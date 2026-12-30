@@ -223,7 +223,12 @@ def _inputs_digest(root):
         if os.path.basename(f) in ('index.json', 'search.json'):
             continue
         paths.append(f)
-    for name in ('app.js', 'styles.css'):
+    # The build's own logic is an input. A build that decides it has nothing to do because
+    # only its code changed will ship yesterday's answer under today's commit, and the
+    # commit message will say the change is in - the same shape as a photo map that fetched
+    # fine and versioned nothing.
+    for name in ('app.js', 'styles.css', 'build_index.py',
+                 'tools/hours_gate.py', 'tools/menukey.py'):
         f = os.path.join(root, name)
         if os.path.exists(f):
             paths.append(f)
