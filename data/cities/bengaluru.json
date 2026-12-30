@@ -1135,7 +1135,8 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "district",
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/events/haunted-asylum-escape-room-mysteries-and-lasers-bannerghatta-road-2026-buy-tickets and its hours came from that page, not from Maps. The week is unchanged."
  },
  {
   "name": "Prison Break Escape room | Mysteries and Lasers | Bannerghatta Road",
@@ -1586,7 +1587,8 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "district",
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/game-theory-double-road-indiranagar-game-theory-double-road-indiranagar-badminton-court-pickleball-basketball-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
  },
  {
   "name": "Aquarium Paradise | Bengaluru",
@@ -1958,7 +1960,8 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "district",
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/gameon-pro-sports-turf-kalkere-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
  },
  {
   "name": "Yash Sports Arena",
@@ -2026,7 +2029,8 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "district",
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/yash-sports-arena-new-kalkere-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
  },
  {
   "name": "The Grid | Kalyan Nagar",
@@ -2256,7 +2260,8 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "district",
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/dawn-of-aqua-warriors-kalyan-nagar-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
  },
  {
   "name": "Adventure Picnic at Rocksport Kanakpura",
@@ -75777,7 +75782,7 @@
   "hours": "",
   "link": "https://www.district.in/dining/bangalore/chowman-indiranagar-bangalore",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-30",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Indiranagar, ₹1,200 for two.",
@@ -76377,7 +76382,9 @@
    "printed": 0,
    "guessed": 7,
    "unknown": 49
-  }
+  },
+  "hours_source": "district",
+  "hours_note": "hours_source corrected to district: this row links to https://www.district.in/dining/bangalore/chowman-indiranagar-bangalore, so the hours a reader gets when they tap through are district's, and those are the hours it carries. District prints mon 11:45-17:00,17:45-23:59; tue 11:45-17:00,17:45-23:59; wed 11:45-17:00,17:45-23:59; thu 11:45-17:00,17:45-23:59; fri 00:00-01:00,11:45-17:00,17:45-23:59; sat 11:45-17:00,17:45-23:59; sun 11:45-17:00,17:45-23:59. The Google Maps page for the same venue prints wed 11:45-17:00,17:45-00:00; thu 11:45-17:00,17:45-02:00; fri 11:45-17:00,17:45-01:00; sat 11:45-17:00,17:45-00:00; sun 11:45-17:00,17:45-00:00; mon 11:45-17:00,17:45-23:00; tue 11:45-17:00,17:45-23:00. The two sources disagree on mon, tue, thu, fri; the row follows its own link."
  },
  {
   "name": "Lucky Chan - Dimsum & Sushi Parlour",
@@ -182268,7 +182275,7 @@
   "hours": "",
   "link": "https://www.district.in/dining/bangalore/lupa-mg-road-bangalore",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-30",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in MG Road, ₹2,500 for two.",
@@ -182560,7 +182567,9 @@
    "printed": 0,
    "guessed": 1,
    "unknown": 18
-  }
+  },
+  "hours_source": "district",
+  "hours_note": "hours_source corrected to district: this row links to https://www.district.in/dining/bangalore/lupa-mg-road-bangalore, so the hours a reader gets when they tap through are district's, and those are the hours it carries. District prints mon 00:00-01:00,12:00-15:30,19:00-23:59; tue 00:00-01:00,12:00-15:30,19:00-23:59; wed 00:00-01:00,12:00-15:30,19:00-23:59; thu 00:00-01:00,12:00-15:30,19:00-23:59; fri 00:00-01:00,12:00-15:30,19:00-23:59; sat 00:00-01:00,12:00-15:30,19:00-23:59; sun 00:00-01:00,12:00-16:00,19:00-23:59. The Google Maps page for the same venue prints wed 12:00-15:30,19:00-01:00; thu 12:00-15:30,19:00-01:00; fri 12:00-15:30,19:00-01:00; sat 12:00-15:30,19:00-01:00; sun 12:00-16:00,19:00-01:00; mon 12:00-15:30,19:00-01:00; tue 12:00-15:30,19:00-01:00. The two sources disagree on mon, tue, wed, thu, fri, sat, sun; the row follows its own link."
  },
  {
   "name": "Pinxx - Royal Orchid Central",
@@ -199712,7 +199721,7 @@
   "hours": "",
   "link": "https://www.district.in/dining/bangalore/citrus-the-leela-palace-airport-road",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-30",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Old Airport Road, ₹5,800 for two.",
@@ -200157,7 +200166,9 @@
    "printed": 0,
    "guessed": 19,
    "unknown": 20
-  }
+  },
+  "hours_source": "district",
+  "hours_note": "hours_source corrected to district: this row links to https://www.district.in/dining/bangalore/citrus-the-leela-palace-airport-road, so the hours a reader gets when they tap through are district's, and those are the hours it carries. District prints mon 07:00-10:00,12:00-22:00; tue 07:00-10:00,12:00-22:00; wed 07:00-10:00,12:00-22:00; thu 07:00-10:00,12:00-22:00; fri 07:00-10:00,12:00-22:00; sat 07:00-10:00,12:00-22:00; sun 07:00-10:00,12:00-22:00. The Google Maps page for the same venue prints wed 12:00-15:30,19:00-22:30; thu 12:00-15:30,19:00-22:30; fri 12:00-15:30,19:00-22:30; sat 12:00-15:30,19:00-22:30; sun 12:30-16:00,19:00-22:30; mon 12:00-15:30,19:00-22:30; tue 12:00-15:30,19:00-22:30. The two sources disagree on mon, tue, wed, thu, fri, sat, sun; the row follows its own link."
  },
  {
   "name": "46 Ounces",
@@ -250357,7 +250368,7 @@
   "hours": "",
   "link": "https://www.district.in/dining/bangalore/punjab-beat-1-whitefield-bangalore",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-30",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Whitefield, ₹1,000 for two.",
@@ -251126,7 +251137,9 @@
    "printed": 0,
    "guessed": 35,
    "unknown": 40
-  }
+  },
+  "hours_source": "district",
+  "hours_note": "hours_source corrected to district: this row links to https://www.district.in/dining/bangalore/punjab-beat-1-whitefield-bangalore, so the hours a reader gets when they tap through are district's, and those are the hours it carries. District prints mon 11:30-15:30,18:30-22:30; tue 11:30-15:30,18:30-22:30; wed 11:30-15:30,18:30-22:30; thu 11:30-15:30,18:30-22:30; fri 11:30-15:30,18:30-23:30; sat 11:30-15:30,18:30-23:30; sun 11:30-15:30,18:30-23:30. The Google Maps page for the same venue prints wed 11:30-15:30,18:30-22:30; thu 11:30-15:30,18:30-22:30; fri 11:30-15:30,18:30-23:30; sat 11:30-15:30,18:30-23:30; sun 11:30-15:30,18:30-23:30; mon 11:30-15:30,18:30-22:30; tue 11:30-15:30,18:30-22:30. The two sources agree on the week."
  },
  {
   "name": "Whitefield SOCIAL",

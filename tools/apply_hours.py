@@ -61,7 +61,10 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # 30 Dec: the conversion patches name the week they were cut against as
             # expected_hours_week. Without it in this list the whole batch is refused as
             # carrying an unknown key, which is how 142 rows would have died on arrival.
-            'expected_hours_week'}
+            'expected_hours_week',
+            # 30 Dec: a provenance patch names the week it was cut against as `replaces`.
+            # It is the same precondition as prior_state, not a source name.
+            'replaces'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -126,6 +129,9 @@ for pr in d['rows']:
                          'against - refusing the batch' % (r.get('name') or pr.get('link')))
     if isinstance(pr.get('prior_state'), dict) and norm(r.get('hours_week')) != norm(pr['prior_state']):
         raise SystemExit('%s: the row\'s week is not the prior_state the patch was cut against - refusing'
+                         % (r.get('name') or pr.get('link')))
+    if isinstance(pr.get('replaces'), dict) and norm(r.get('hours_week')) != norm(pr['replaces']):
+        raise SystemExit('%s: the row\'s week is not the week this patch says it replaces - refusing'
                          % (r.get('name') or pr.get('link')))
     # A patch that keys on the link need not repeat the name. When it does carry
     # one, the row takes it; when it does not, the row keeps the name it has.
