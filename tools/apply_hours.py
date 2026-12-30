@@ -37,7 +37,12 @@ def body_of(doc):
     return '['+',\n'.join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in doc)+']'
 def norm(hw): return {k:[list(x) for x in v] for k,v in (hw or {}).items()}
 KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','hours_source',
-            'unknown_days','why','source','source_url','source_quote','kind'}
+            'unknown_days','why','source','source_url','source_quote','kind',
+            # Conversion patches (24:15 -> overnight, empty tables) carry three more keys:
+            # place_id is the key they arrive on, prior_state is the bad value the patch was
+            # cut against, converted_from_patch is provenance. The first two are used here;
+            # the third is recorded by the lane's own patch file and adds nothing to the row.
+            'place_id','prior_state','converted_from_patch'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -80,6 +85,14 @@ for pr in d['rows']:
         cand=[x for x in rows if x.get('name')==pr['name']]
         if cand: r=cand[0]
         else: missing.append(pr.get('name') or pr['link']); continue
+    # A conversion patch names the bad value it was cut against. A row whose week has
+    # moved since then is refused rather than overwritten: the patch corrects one named
+    # fault, it is not a general write.
+    # prior_state is a description of the bad value, not a week table: compare it only
+    # when it is a table, and otherwise trust the place-id match.
+    if isinstance(pr.get('prior_state'), dict) and norm(r.get('hours_week')) != norm(pr['prior_state']):
+        raise SystemExit('%s: the row\'s week is not the prior_state the patch was cut against - refusing'
+                         % (r.get('name') or pr.get('link')))
     # A patch that keys on the link need not repeat the name. When it does carry
     # one, the row takes it; when it does not, the row keeps the name it has.
     if pr.get('name') and r.get('name')!=pr['name']:
