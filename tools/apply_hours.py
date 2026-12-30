@@ -69,7 +69,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # seven-day panels. Such a row ships needs_human_read with the panel count and the
             # status instead of a week, so the batch must be able to carry those keys; the
             # panels themselves stay in the lane's record and the row's note.
-            'needs_human_read','panel_count','panel_status'}
+            'needs_human_read','panel_count','panel_status',
+            # 31 Dec: a fill whose link does not carry the row's own place id must say which
+            # place page it was read from. That is the difference between a method and a
+            # shortcut: Surat filled 58 rows from a name search and none of them said so.
+            'resolved_place_id'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -104,7 +108,7 @@ for r in rows:
     _p = _pid(r.get('link'))
     if _p:
         by_pid.setdefault(_p, r)
-applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]
+applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
@@ -147,6 +151,19 @@ for pr in d['rows']:
     # aimed at empty rows quietly rewrites every filled row it touches, and the gate is a
     # human reading it rather than a rule. Corrections declare themselves with overwrite:true
     # or mode correct/overwrite/fix. Notes and sources still land either way.
+    # A fill must be anchored. A place-encoded link carries the row's identity; anything
+    # else - district, zomato, another site, a plain Maps search query - has only a name,
+    # and a name is how a week ends up on the wrong business. Such a row may still be filled
+    # if the patch says which place page it was read from, and that id is written onto the
+    # row so the next reader can check it.
+    _l = str(pr.get('link') or '')
+    _anchored = ('/maps/place/' in _l) or bool(re.search(r'ChIJ[A-Za-z0-9_-]{10,}', _l))
+    _rid = str(pr.get('resolved_place_id') or '').strip()
+    if str(d.get('mode') or '').strip().lower() == 'fill' and not _anchored and not _rid:
+        unanchored.append((r.get('name') or pr.get('link'), _l[:60]))
+        continue
+    if _rid:
+        r['resolved_place_id'] = _rid
     _existing = bool(r.get('hours_week'))
     _overwrite = (d.get('overwrite') is True
                   or str(d.get('mode') or '').strip().lower() in ('correct', 'overwrite', 'fix'))
@@ -241,6 +258,11 @@ summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_da
            f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
 print(summary)
 _mode = str(d.get('mode') or '').strip().lower()
+if unanchored:
+    print('%s: %d fill row(s) refused - no place id in the link and no resolved_place_id:'
+          % (city, len(unanchored)))
+    for _n, _ln in unanchored[:10]:
+        print('  REFUSED (unanchored fill): %s  link %s' % (_n, _ln))
 if kept:
     print('%s: %d row(s) already carried a week and this patch does not declare overwrite - week left alone: %s'
           % (city, len(kept), ', '.join(str(x)[:40] for x in kept[:4])))
