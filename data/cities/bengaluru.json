@@ -6412,76 +6412,49 @@
   "hours_week": {
    "mon": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ],
    "tue": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ],
    "wed": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ],
    "thu": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ],
    "fri": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ],
    "sat": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ],
    "sun": [
     [
-     "05:30",
-     "07:00"
-    ],
-    [
-     "16:30",
-     "17:45"
+     "05:00",
+     "22:00"
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "hours_note": "The expanded Hours panel prints 5 AM-10 PM every day. The row previously carried 05:30-07:00 and 16:30-17:45: the page carries a second seven-day block with those times, and the parser that built this row let the last block on the page win. The Hours panel is the venue's own hours, so that is what the row now carries."
  },
  {
   "name": "Shri Panchalinga Nageshwara Temple",
@@ -205312,7 +205285,7 @@
   "hours": "",
   "link": "https://www.district.in/dining/bangalore/big-barrel-brewpub-rajarajeshwari-nagar-bangalore",
   "source": "district",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-30",
   "veg_flag": "",
   "veg_level": "",
   "description": "Restaurant in Rajarajeshwari Nagar, ₹2,700 for two.",
@@ -205381,7 +205354,9 @@
    ]
   },
   "i": 405,
-  "area_clean": "Rajarajeshwari Nagar"
+  "area_clean": "Rajarajeshwari Nagar",
+  "hours_source": "google_maps",
+  "hours_note": "Friday carries 12:00-23:59 and then 00:00-00:30. The 00:00-00:30 window is the tail of Friday's own evening, not a separate opening, so the card should read as a single late-night session rather than two. The week comes from the row's own district.in booking page, which is the row's link; the Google listing for this venue carries no hours table."
  },
  {
   "name": "Full Circle",
