@@ -1,0 +1,3064 @@
+{
+ "generated": "2026-12-30",
+ "what": "Area values inside one city that fold to the same key ignoring case, accents, punctuation and spacing. This is the frozen set behind verify_area_names(): an existing pair may stay, a new one fails the build. The check cannot tell a real duplicate from two genuinely different places, so each entry needs a reading.",
+ "how_to_judge": "A real duplicate: one place written two ways (El-Harrach / El Harrach, Kaleici / Kaleiçi). Not a duplicate: two different localities that happen to fold together, and address lines that are not areas at all - the address-line singletons belong to the address pass, not here.",
+ "count": 119,
+ "entries": [
+  {
+   "city": "abha",
+   "key": "",
+   "names": [
+    {
+     "area": "شارع ابراهيم الحديثي",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "طريق الحزام",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "عمرو بن الجموح،",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "مجمع مروج بلس |",
+     "rows": 2,
+     "kinds": {
+      "sight": 1,
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "abha",
+   "key": "king abdul aziz rd",
+   "names": [
+    {
+     "area": "King Abdul Aziz Rd",
+     "rows": 5,
+     "kinds": {
+      "eat": 5
+     }
+    },
+    {
+     "area": "حى الربوة، King Abdul Aziz Rd",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "abha",
+   "key": "almahalah",
+   "names": [
+    {
+     "area": "Almahalah",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "حي، Almahalah",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "acre",
+   "key": "",
+   "names": [
+    {
+     "area": "עכו",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "קריית ביאליק",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "algiers",
+   "key": "el harrach",
+   "names": [
+    {
+     "area": "El Harrach",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "El-Harrach",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "almaty",
+   "key": "",
+   "names": [
+    {
+     "area": "Алматы қ-ы",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "б",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "город",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "р. Малая Алматинка",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "ул Жандосова",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "ул. Кунаева",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "amman",
+   "key": "",
+   "names": [
+    {
+     "area": "شارع البوليفا",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "شارع صرح الشهيد",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "amman",
+   "key": "wasfi al tal st",
+   "names": [
+    {
+     "area": "Wasfi Al Tal St",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Wasfi al Tal St",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "antalya",
+   "key": "kaleici",
+   "names": [
+    {
+     "area": "Kaleici",
+     "rows": 3,
+     "kinds": {
+      "hotel": 3
+     }
+    },
+    {
+     "area": "Kaleiçi",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "aqaba",
+   "key": "",
+   "names": [
+    {
+     "area": "بجانب مطعم وكافيه أرجوان",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "مرسى الصيادين",
+     "rows": 2,
+     "kinds": {
+      "activity": 1,
+      "eat": 1
+     }
+    },
+    {
+     "area": "مول النافورة - الطابق الارضي",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "aqaba",
+   "key": "as saadeh",
+   "names": [
+    {
+     "area": "As Saadeh",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    },
+    {
+     "area": "بجانب مطعم فلافل وبس، As Saadeh",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "astana",
+   "key": "",
+   "names": [
+    {
+     "area": "Времена года",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "улица Вольфанга",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "athens",
+   "key": "",
+   "names": [
+    {
+     "area": "Άλιμος",
+     "rows": 2,
+     "kinds": {
+      "activity": 2
+     }
+    },
+    {
+     "area": "Πειραιάς",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Πεντέλη",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "baghdad",
+   "key": "",
+   "names": [
+    {
+     "area": "مجمع الكليات",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "محافظة",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "bangkok",
+   "key": "prawet",
+   "names": [
+    {
+     "area": "Prawet",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "เเขวงหนองบอน Prawet",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "bansko",
+   "key": "",
+   "names": [
+    {
+     "area": "Банско",
+     "rows": 2,
+     "kinds": {
+      "eat": 1,
+      "sight": 1
+     }
+    },
+    {
+     "area": "Пирин",
+     "rows": 3,
+     "kinds": {
+      "eat": 2,
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "basra",
+   "key": "al basrah",
+   "names": [
+    {
+     "area": "Al Başrah",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    },
+    {
+     "area": "الكورنيش، Al Basrah",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "batumi",
+   "key": "",
+   "names": [
+    {
+     "area": "гора над Гонио",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "აჭარის ხელოვნების მუზეუმი",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "ლესელიძის",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "beijing",
+   "key": "dongcheng",
+   "names": [
+    {
+     "area": "Dongcheng",
+     "rows": 4,
+     "kinds": {
+      "sight": 1,
+      "hotel": 3
+     }
+    },
+    {
+     "area": "前门 Dongcheng",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "beirut",
+   "key": "bayrut",
+   "names": [
+    {
+     "area": "Bayrut",
+     "rows": 3,
+     "kinds": {
+      "eat": 3
+     }
+    },
+    {
+     "area": "ساحة الشهداء، Bayrut",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "كاليري سمعان، Bayrut",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "belgrade",
+   "key": "",
+   "names": [
+    {
+     "area": "Београд",
+     "rows": 4,
+     "kinds": {
+      "activity": 2,
+      "sight": 2
+     }
+    },
+    {
+     "area": "Голубац",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "bethlehem",
+   "key": "",
+   "names": [
+    {
+     "area": "כפר עציון",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "קבר רחל",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "بيت لحم",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "bishkek",
+   "key": "",
+   "names": [
+    {
+     "area": "Бишкек",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Голубиный",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Парк им Панфилова",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "ул. Карагул Акмат б/н",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "bodrum",
+   "key": "halikarnas iskelesi",
+   "names": [
+    {
+     "area": "Halikarnas iskelesi",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Halikarnas İskelesi",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "bogota",
+   "key": "usaquen",
+   "names": [
+    {
+     "area": "Usaquen",
+     "rows": 2,
+     "kinds": {
+      "hotel": 2
+     }
+    },
+    {
+     "area": "Usaquén",
+     "rows": 6,
+     "kinds": {
+      "sight": 1,
+      "eat": 5
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "brno",
+   "key": "brno stred",
+   "names": [
+    {
+     "area": "Brno-Střed",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Brno-střed",
+     "rows": 45,
+     "kinds": {
+      "activity": 4,
+      "sight": 13,
+      "eat": 28
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "cartagena",
+   "key": "bolivar",
+   "names": [
+    {
+     "area": "Bolivar",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Bolívar",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "cartagena",
+   "key": "getsemani",
+   "names": [
+    {
+     "area": "Getsemani",
+     "rows": 6,
+     "kinds": {
+      "hotel": 6
+     }
+    },
+    {
+     "area": "Getsemaní",
+     "rows": 11,
+     "kinds": {
+      "sight": 1,
+      "eat": 10
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "cartagena",
+   "key": "centro historico",
+   "names": [
+    {
+     "area": "Centro Historico",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "centro historico",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "casablanca",
+   "key": "bouskoura",
+   "names": [
+    {
+     "area": "Bouskoura",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Bouskoura،",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "chandigarh",
+   "key": "sector 26 madhya marg",
+   "names": [
+    {
+     "area": "Sector 26 Madhya Marg",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    },
+    {
+     "area": "Sector 26, Madhya Marg",
+     "rows": 5,
+     "kinds": {
+      "eat": 5
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "chania",
+   "key": "",
+   "names": [
+    {
+     "area": "Αγιά",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Παλαιό Λιμάνι",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Χανιά",
+     "rows": 6,
+     "kinds": {
+      "activity": 1,
+      "sight": 1,
+      "eat": 4
+     }
+    },
+    {
+     "area": "Χώρα Σφακίων",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "chittagong",
+   "key": "",
+   "names": [
+    {
+     "area": "মেরিনার্স ড্রাইভ সড়ক",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "ষোলশহর দুই নম্বর গেইট",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "সীতাকুন্ড ইকো পার্ক",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "colombo",
+   "key": "lobby level",
+   "names": [
+    {
+     "area": "Lobby Level",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Lobby level",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "copenhagen",
+   "key": "k benhavn",
+   "names": [
+    {
+     "area": "København",
+     "rows": 168,
+     "kinds": {
+      "activity": 15,
+      "sight": 36,
+      "eat": 117
+     }
+    },
+    {
+     "area": "København Ø",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "cox-s-bazar",
+   "key": "marine drive",
+   "names": [
+    {
+     "area": "Marine Drive",
+     "rows": 3,
+     "kinds": {
+      "activity": 1,
+      "eat": 1,
+      "sight": 1
+     }
+    },
+    {
+     "area": "Marine drive",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "cusco",
+   "key": "plaza de armas",
+   "names": [
+    {
+     "area": "Plaza de Armas",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    },
+    {
+     "area": "plaza de armas",
+     "rows": 2,
+     "kinds": {
+      "sight": 1,
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "da-nang",
+   "key": "bach ang",
+   "names": [
+    {
+     "area": "Bạch Đằng",
+     "rows": 3,
+     "kinds": {
+      "eat": 3
+     }
+    },
+    {
+     "area": "Đ. Bạch Đằng",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "dammam",
+   "key": "king saud st",
+   "names": [
+    {
+     "area": "King Saud St",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "الشارع الثامن و العشرون، King Saud St",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "حي، King Saud St",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "dammam",
+   "key": "as salam",
+   "names": [
+    {
+     "area": "As Salam",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "الشارع الثامن عشر،، As Salam",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "delhi",
+   "key": "majnu ka tila",
+   "names": [
+    {
+     "area": "Majnu Ka Tila",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Majnu ka Tila",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "doha",
+   "key": "",
+   "names": [
+    {
+     "area": "الدوحة،",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "المدينة الرياضية",
+     "rows": 3,
+     "kinds": {
+      "sight": 2,
+      "eat": 1
+     }
+    },
+    {
+     "area": "برج الدوحة",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "doha",
+   "key": "katara cultural village",
+   "names": [
+    {
+     "area": "Katara Cultural Village",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Katara Cultural Village،",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "eilat",
+   "key": "",
+   "names": [
+    {
+     "area": "חוף אלמוג",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "חוף אלמוג אילת",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "טיילת הרודס",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "טיילת רויאל ביץ",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "מלון המלך שלמה",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "מרינה מסחרית",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "מרכז חנויות חוף אלמוג",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "מתחם חוף אלמוג",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "פארק הצפרות אילת",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "פארק תמנע",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "פארק תמנע מועצה אזורית חבל אילות",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "פארק תעשיה שחורת",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "פינת",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "שמורת טבע חוף האלמוגים",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "gaziantep",
+   "key": "millet bahcesi",
+   "names": [
+    {
+     "area": "Millet Bahçesi",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    },
+    {
+     "area": "millet bahcesi",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "goreme",
+   "key": "muze caddesi",
+   "names": [
+    {
+     "area": "Müze Caddesi",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Müze caddesi",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "goreme",
+   "key": "orta mahalle",
+   "names": [
+    {
+     "area": "Orta Mahalle",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Orta mahalle",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "orta mahalle",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "guadalajara",
+   "key": "ladron de guevara",
+   "names": [
+    {
+     "area": "Ladron De Guevara",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    },
+    {
+     "area": "Ladrón de Guevara",
+     "rows": 8,
+     "kinds": {
+      "sight": 1,
+      "eat": 7
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "haifa",
+   "key": "",
+   "names": [
+    {
+     "area": "חוף דדו",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "יש לרדת במדרגות \"מעלה הדקר\"",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "מעגן הדיג שביט",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "מעגן הדייג",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "מרכז קסטרא",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "נחל שיח",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "קיבוץ",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "קניון עזריאלי חיפה",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hail",
+   "key": "alkhuraymi",
+   "names": [
+    {
+     "area": "Alkhuraymi",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "منتزه السمراء الترفيهي، Alkhuraymi",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hakone",
+   "key": "",
+   "names": [
+    {
+     "area": "元箱根",
+     "rows": 2,
+     "kinds": {
+      "eat": 1,
+      "sight": 1
+     }
+    },
+    {
+     "area": "大涌谷（バス",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hangzhou",
+   "key": "shangcheng district",
+   "names": [
+    {
+     "area": "Shangcheng District",
+     "rows": 3,
+     "kinds": {
+      "sight": 2,
+      "hotel": 1
+     }
+    },
+    {
+     "area": "湖滨 Shangcheng District",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hanoi",
+   "key": "hoan kiem",
+   "names": [
+    {
+     "area": "Hoan Kiem",
+     "rows": 5,
+     "kinds": {
+      "hotel": 5
+     }
+    },
+    {
+     "area": "Hoàn Kiếm",
+     "rows": 14,
+     "kinds": {
+      "activity": 3,
+      "eat": 11
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "ho-chi-minh-city",
+   "key": "ben thanh",
+   "names": [
+    {
+     "area": "Ben Thanh",
+     "rows": 4,
+     "kinds": {
+      "sight": 4
+     }
+    },
+    {
+     "area": "Bến Thành",
+     "rows": 16,
+     "kinds": {
+      "activity": 1,
+      "eat": 15
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hobart",
+   "key": "morrison st",
+   "names": [
+    {
+     "area": "Morrison St",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Morrison St &",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hoi-an",
+   "key": "cam thanh village",
+   "names": [
+    {
+     "area": "Cam Thanh Village",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Cam thanh village",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hoi-an",
+   "key": "lo so",
+   "names": [
+    {
+     "area": "Lô số",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "lô số",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hoi-an",
+   "key": "cam pho",
+   "names": [
+    {
+     "area": "Cam Pho",
+     "rows": 2,
+     "kinds": {
+      "hotel": 2
+     }
+    },
+    {
+     "area": "Cẩm Phô",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hoi-an",
+   "key": "cam nam",
+   "names": [
+    {
+     "area": "Cam Nam",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    },
+    {
+     "area": "Cẩm Nam",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hong-kong",
+   "key": "",
+   "names": [
+    {
+     "area": "蘇豪",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "香港仔",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "hyderabad",
+   "key": "secunderabad",
+   "names": [
+    {
+     "area": "Secunderabad",
+     "rows": 4,
+     "kinds": {
+      "sight": 2,
+      "eat": 2
+     }
+    },
+    {
+     "area": "Secunderabad...",
+     "rows": 13,
+     "kinds": {
+      "activity": 1,
+      "eat": 12
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "irbid",
+   "key": "",
+   "names": [
+    {
+     "area": "ابو راشد مجمع السيف التجاري",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "شارع الثلاثين اربد",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "jeddah",
+   "key": "",
+   "names": [
+    {
+     "area": "المملكة العربية السعودية جدة",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "خلف مدارس الفلاح",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "صفية بنت عبدالمطلب",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "طريق المدينة ، الإتقان سكوير",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "ممشى",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "jerusalem",
+   "key": "",
+   "names": [
+    {
+     "area": "| מתחם סינימה סיטי",
+     "rows": 3,
+     "kinds": {
+      "eat": 1,
+      "sight": 2
+     }
+    },
+    {
+     "area": "בחצר קומה שנייה",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "הגן הטכנולוגי",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "השקמה פינת",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "ירושלים",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "מלאכי השלום",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "מעונות הסטודנטים",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "סולטן סולימן",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "פארק עמק הצבאים",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "קפלן/רופין",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "שכונת",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "karachi",
+   "key": "safari park",
+   "names": [
+    {
+     "area": "Safari Park",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Safari park",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "kathmandu",
+   "key": "",
+   "names": [
+    {
+     "area": "सात घुम्ती मार्ग",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "सुन्धारा रोड",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "kathmandu",
+   "key": "kwabahal",
+   "names": [
+    {
+     "area": "Kwabahal",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "kwabahal",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "khiva",
+   "key": "",
+   "names": [
+    {
+     "area": "А",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "ул.А.Болтаева",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "khobar",
+   "key": "al khobar al shamalia",
+   "names": [
+    {
+     "area": "Al Khobar Al Shamalia",
+     "rows": 8,
+     "kinds": {
+      "eat": 6,
+      "sight": 2
+     }
+    },
+    {
+     "area": "الخبر الشمالية، Al Khobar Al Shamalia",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "koprivshtitsa",
+   "key": "",
+   "names": [
+    {
+     "area": "Копривщица",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "гр. Копривщица",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "kuwait-city",
+   "key": "",
+   "names": [
+    {
+     "area": "المباركية",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "مجمع فهد البصمان التراثي",
+     "rows": 2,
+     "kinds": {
+      "eat": 1,
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "kyoto",
+   "key": "maruyamacho",
+   "names": [
+    {
+     "area": "Maruyamacho",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Maruyamachō",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "la-fortuna",
+   "key": "san carlos",
+   "names": [
+    {
+     "area": "San Carlos",
+     "rows": 4,
+     "kinds": {
+      "activity": 1,
+      "sight": 2,
+      "hotel": 1
+     }
+    },
+    {
+     "area": "San Carlos .",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "luxor",
+   "key": "west bank",
+   "names": [
+    {
+     "area": "West Bank",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    },
+    {
+     "area": "West bank",
+     "rows": 2,
+     "kinds": {
+      "hotel": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "luxor",
+   "key": "east bank",
+   "names": [
+    {
+     "area": "East Bank",
+     "rows": 2,
+     "kinds": {
+      "hotel": 2
+     }
+    },
+    {
+     "area": "East bank",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mecca",
+   "key": "",
+   "names": [
+    {
+     "area": "الدور الأول أبراج الساعة",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "المحمدية",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "شارع زيد بن حارثة",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mecca",
+   "key": "al hamra umm al jud",
+   "names": [
+    {
+     "area": "Al Hamra Umm Al Jud",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "الشارع العام، Al Hamra Umm Al Jud",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mecca",
+   "key": "al masjid al haram rd",
+   "names": [
+    {
+     "area": "Al Masjid Al Haram Rd",
+     "rows": 2,
+     "kinds": {
+      "eat": 1,
+      "sight": 1
+     }
+    },
+    {
+     "area": "حديقة الطائف، Al Masjid Al Haram Rd",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mecca",
+   "key": "ibrahim al khalil",
+   "names": [
+    {
+     "area": "Ibrahim Al Khalil",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "حي، Ibrahim Al Khalil",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mecca",
+   "key": "al haram",
+   "names": [
+    {
+     "area": "Al Haram",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "الدور الثاني، برج الساعة، Al Haram",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "الملاوي، Al Haram",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mosul",
+   "key": "nineveh governorate",
+   "names": [
+    {
+     "area": "Nineveh Governorate",
+     "rows": 4,
+     "kinds": {
+      "sight": 4
+     }
+    },
+    {
+     "area": "السرية، Nineveh Governorate",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "mumbai",
+   "key": "cbd belapur navi mumbai",
+   "names": [
+    {
+     "area": "CBD Belapur, Navi Mumbai",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "CBD-Belapur, Navi Mumbai",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "nablus",
+   "key": "",
+   "names": [
+    {
+     "area": "جبل عيبال نابلس",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "خان التجار نابلس",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "nara",
+   "key": "noboriojicho",
+   "names": [
+    {
+     "area": "Noboriojicho",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Noboriōjichō",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "nara",
+   "key": "kasuganocho",
+   "names": [
+    {
+     "area": "Kasuganocho",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Kasuganochō",
+     "rows": 2,
+     "kinds": {
+      "eat": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "nikko",
+   "key": "chugushi",
+   "names": [
+    {
+     "area": "Chugushi",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "Chūgūshi",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "nis",
+   "key": "",
+   "names": [
+    {
+     "area": "Бобиште",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Ниш",
+     "rows": 3,
+     "kinds": {
+      "eat": 3
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "novi-sad",
+   "key": "",
+   "names": [
+    {
+     "area": "Нови Сад",
+     "rows": 2,
+     "kinds": {
+      "activity": 1,
+      "eat": 1
+     }
+    },
+    {
+     "area": "Петроварадин",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Сад",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Черевић",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "perth",
+   "key": "barrack st",
+   "names": [
+    {
+     "area": "Barrack St",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Barrack St &",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "phnom-penh",
+   "key": "",
+   "names": [
+    {
+     "area": "ផ្លូវវត្តភ្នំ",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "ស្រុក​មុខកំពូល",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "phu-quoc",
+   "key": "hem chua ong",
+   "names": [
+    {
+     "area": "Hem Chua Ong",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Hẻm Chùa Ông",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "phuket",
+   "key": "",
+   "names": [
+    {
+     "area": "ตลาดปลาริมหาดราไวย์",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "ตําบล",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "แหลมพรหมเทพ",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "plitvice-lakes",
+   "key": "plitvica selo",
+   "names": [
+    {
+     "area": "Plitvica Selo",
+     "rows": 2,
+     "kinds": {
+      "activity": 1,
+      "sight": 1
+     }
+    },
+    {
+     "area": "Plitvica selo",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "plitvice-lakes",
+   "key": "seliste dreznicko",
+   "names": [
+    {
+     "area": "Seliste Dreznicko",
+     "rows": 2,
+     "kinds": {
+      "hotel": 2
+     }
+    },
+    {
+     "area": "Selište Drežničko",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "protaras",
+   "key": "",
+   "names": [
+    {
+     "area": "Αμμόχωστος",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Παραλιακός πεζόδρομος Πρωταρά - Περνέρα",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "queretaro",
+   "key": "centro",
+   "names": [
+    {
+     "area": "Centro",
+     "rows": 17,
+     "kinds": {
+      "eat": 9,
+      "sight": 8
+     }
+    },
+    {
+     "area": "Centro •",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "ramallah",
+   "key": "",
+   "names": [
+    {
+     "area": "פסגת זאב",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "شارع صدام حسين",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "طولكرم ،شارع شويكه",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "riyadh",
+   "key": "",
+   "names": [
+    {
+     "area": "أول بلازا",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "الدائري الشرقي، حي",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "الدولي",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "حي",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "حي السليمانية",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "حي حطين",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "حي نمار",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "طريق الأمير محمد بن عبدالعزيز، التحلية",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "عثمان بن عفان",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "riyadh",
+   "key": "al olaya",
+   "names": [
+    {
+     "area": "Al Olaya",
+     "rows": 9,
+     "kinds": {
+      "eat": 7,
+      "sight": 2
+     }
+    },
+    {
+     "area": "العليا،، Al Olaya",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "riyadh",
+   "key": "king abdulaziz rd",
+   "names": [
+    {
+     "area": "King Abdulaziz Rd",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "حي، King Abdulaziz Rd",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "riyadh",
+   "key": "al diriyah al jadidah",
+   "names": [
+    {
+     "area": "Al Diriyah Al Jadidah",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "الدرعية، Al Diriyah Al Jadidah",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "samarkand",
+   "key": "",
+   "names": [
+    {
+     "area": "Самарканд Давлат Университети",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "Хужа Хидр Масжиди ва Зиёратгохи",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "sana-a",
+   "key": "",
+   "names": [
+    {
+     "area": "بني مطر",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "شارع الزبيري تقاطع",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "siem-reap",
+   "key": "angkor archaeological park",
+   "names": [
+    {
+     "area": "Angkor Archaeological Park",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "Angkor Archaeological park",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "skopje",
+   "key": "",
+   "names": [
+    {
+     "area": "Горна Матка",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Скопје",
+     "rows": 5,
+     "kinds": {
+      "sight": 2,
+      "eat": 3
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "sofia",
+   "key": "",
+   "names": [
+    {
+     "area": "София",
+     "rows": 3,
+     "kinds": {
+      "sight": 1,
+      "eat": 2
+     }
+    },
+    {
+     "area": "м. Орехите",
+     "rows": 3,
+     "kinds": {
+      "sight": 1,
+      "eat": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "split",
+   "key": "stobrec",
+   "names": [
+    {
+     "area": "Stobrec",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    },
+    {
+     "area": "Stobreč",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "sydney",
+   "key": "playfair st",
+   "names": [
+    {
+     "area": "Playfair St",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "Playfair St &",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tabuk",
+   "key": "murujal amir",
+   "names": [
+    {
+     "area": "Murujal Amir",
+     "rows": 4,
+     "kinds": {
+      "activity": 1,
+      "eat": 3
+     }
+    },
+    {
+     "area": "الغروي سنتر، Murujal Amir",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tabuk",
+   "key": "alulaya",
+   "names": [
+    {
+     "area": "Alulaya",
+     "rows": 4,
+     "kinds": {
+      "eat": 4
+     }
+    },
+    {
+     "area": "دوار النخلة، Alulaya",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "taif",
+   "key": "aljal",
+   "names": [
+    {
+     "area": "Aljal",
+     "rows": 3,
+     "kinds": {
+      "activity": 1,
+      "eat": 2
+     }
+    },
+    {
+     "area": "سعدون بن سعد النفيعي، Aljal",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tashkent",
+   "key": "",
+   "names": [
+    {
+     "area": "МСГ Аль-Фергани",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Спутник",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "Узбекистан",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "г",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tbilisi",
+   "key": "",
+   "names": [
+    {
+     "area": "ზედა პლატო",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "კუს ტბის ქუჩა",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "სოლოლაკის ქედი",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tel-aviv",
+   "key": "",
+   "names": [
+    {
+     "area": "בחצר האחורית דרך השער הירוק",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "בית הפלמ\"ח",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "בניין אלקטרה",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "חוף יא",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "מרינה הרצליה",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "מתחם ההר",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    },
+    {
+     "area": "פארק דרום פארק מנחם בגין",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "פארק הירקון",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "פארק הירקון חניון גני יהושוע",
+     "rows": 1,
+     "kinds": {
+      "activity": 1
+     }
+    },
+    {
+     "area": "תל אביב-יפו",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tirana",
+   "key": "tirane",
+   "names": [
+    {
+     "area": "Tirane",
+     "rows": 1,
+     "kinds": {
+      "hotel": 1
+     }
+    },
+    {
+     "area": "Tiranë",
+     "rows": 53,
+     "kinds": {
+      "activity": 5,
+      "sight": 14,
+      "eat": 34
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "tokyo",
+   "key": "",
+   "names": [
+    {
+     "area": "パークハイアット東京",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    },
+    {
+     "area": "北田ビル",
+     "rows": 1,
+     "kinds": {
+      "eat": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "udaipur",
+   "key": "city centre",
+   "names": [
+    {
+     "area": "City Centre",
+     "rows": 3,
+     "kinds": {
+      "eat": 3
+     }
+    },
+    {
+     "area": "City centre",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "varna",
+   "key": "",
+   "names": [
+    {
+     "area": "Белослав",
+     "rows": 2,
+     "kinds": {
+      "sight": 1,
+      "eat": 1
+     }
+    },
+    {
+     "area": "Варна",
+     "rows": 4,
+     "kinds": {
+      "activity": 1,
+      "sight": 1,
+      "eat": 2
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  },
+  {
+   "city": "villa-de-leyva",
+   "key": "boyaca",
+   "names": [
+    {
+     "area": "Boyaca",
+     "rows": 2,
+     "kinds": {
+      "sight": 2
+     }
+    },
+    {
+     "area": "Boyacá",
+     "rows": 1,
+     "kinds": {
+      "sight": 1
+     }
+    }
+   ],
+   "question": "one place with two spellings, or two different places?"
+  }
+ ],
+ "not_included": "The suffix class - one name ending in another, 246 pairs, e.g. Watthana / Thawi Watthana, Batununggal / Kecamatan Batununggal. Most are genuinely different places, so it is not a gate and it is not this list."
+}

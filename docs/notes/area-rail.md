@@ -48,3 +48,24 @@ flag.
 area values from the Regensburg patch stayed. Its Altstadt chip holds 43 of 59 rows
 city-wide, and the Dining tab is where that shows: the picker hides rather than
 offering "all of it" as the only useful chip.
+
+## A number the code never computes
+
+A city-wide share of area rows is not a number this app ever calculates: the
+picker runs per tab, over that tab's rows. A patch flag built on the city-wide
+share therefore describes something that does not happen on screen, and it reads
+as a claim about the screen because that is what flags are for.
+
+This is the third check today that measured something the code does not do:
+
+- the area tile rail was audited, widened and photographed, and the rail was
+  never appended to the DOM at all (`1012b14f0`);
+- the menu fragments were maintained beside the rows, and the loader fetches them
+  by position, so 616 files disagreed with the row they were served for
+  (`fcb867a1c`);
+- a city-wide area share decided whether a rail should draw, and the rail is
+  decided per tab (`605fb1cee`).
+
+The pattern to look for: a number or a file that is checked against the *idea* of
+what the code does rather than against the code path that consumes it. The fix is
+the same each time - read the consumer, then measure what it actually consumes.
