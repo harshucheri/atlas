@@ -322,6 +322,62 @@ def report_dirty_outputs():
         print('    ... and %d more' % (len(rows) - 6))
 
 
+def sync_service_worker(root):
+    """Write the worker's shell from what the page actually references.
+
+    A hand-maintained precache list beside a generated version string is the same
+    fault as a hand-maintained stamp beside generated data: on 30 Dec the page
+    loaded styles.v177.css while the worker still precached v171, so an installed
+    copy that went offline got CSS three versions old and no error anywhere. The
+    page is the source; the worker is derived from it.
+    """
+    ip = os.path.join(root, 'index.html')
+    sp = os.path.join(root, 'sw.js')
+    try:
+        page = open(ip, encoding='utf-8').read()
+        sw = open(sp, encoding='utf-8').read()
+    except OSError:
+        return
+    m = re.search(r'id="build">v(\d+)<', page)
+    if not m:
+        return
+    stamp = m.group(1)
+    app = re.search(r'src="\./(app\.v\d+\.js)"', page)
+    css = re.search(r'href="\./(styles\.v\d+\.css)"', page)
+    hero = re.findall(r'\./(hero[a-z-]*\.webp)\?v=(\d+)', page)
+    sw = re.sub(r"const VERSION = 'gp-v\d+';", "const VERSION = 'gp-v%s';" % stamp, sw)
+    if app:
+        sw = re.sub(r"'./app\.v\d+\.js'", "'./%s'" % app.group(1), sw)
+    if css:
+        sw = re.sub(r"'./styles\.v\d+\.css'", "'./%s'" % css.group(1), sw)
+    for name, v in hero:
+        sw = re.sub(r"'\./%s\?v=\d+'" % re.escape(name), "'./%s?v=%s'" % (name, v), sw)
+    open(sp, 'w', encoding='utf-8').write(sw)
+    print('worker shell: gp-v%s %s %s' % (stamp, app.group(1) if app else '?',
+                                          css.group(1) if css else '?'))
+
+
+def verify_service_worker(root):
+    """The worker's shell must name the page's own assets. Returns a list of problems."""
+    try:
+        page = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
+        sw = open(os.path.join(root, 'sw.js'), encoding='utf-8').read()
+    except OSError:
+        return ['sw.js or index.html is missing']
+    problems = []
+    m = re.search(r'id="build">v(\d+)<', page)
+    w = re.search(r"const VERSION = 'gp-v(\d+)';", sw)
+    if m and w and m.group(1) != w.group(1):
+        problems.append('sw.js is gp-v%s, the page is v%s' % (w.group(1), m.group(1)))
+    app = re.search(r'src="\./(app\.v\d+\.js)"', page)
+    if app and ("'./%s'" % app.group(1)) not in sw:
+        problems.append('sw.js does not precache %s' % app.group(1))
+    css = re.search(r'href="\./(styles\.v\d+\.css)"', page)
+    if css and ("'./%s'" % css.group(1)) not in sw:
+        problems.append('sw.js does not precache %s' % css.group(1))
+    return problems
+
+
 def write_stamp_record(manifest_cut, inputs_digest, root):
     """Tie the stamp a build wrote to the data it was built from.
 
@@ -395,6 +451,11 @@ def verify_stamp(root):
         for d in dirty[:8]:
             print('   ', d, file=sys.stderr)
         return 3
+    sw_problems = verify_service_worker(root)
+    if sw_problems:
+        for pr in sw_problems:
+            print('STAMP VERIFY FAILED: %s' % pr, file=sys.stderr)
+        return 3
     print('stamp verify ok: page v%s names inputs %s, all committed'
           % (rec.get('page_stamp'), (rec.get('inputs') or '')[:12]))
     return 0
@@ -411,6 +472,7 @@ def main():
     _digest = _inputs_digest(root_dir)
     if _prev.get('inputs') == _digest:
         print('inputs unchanged since %s; nothing rewritten' % (_prev.get('cut') or 'the last build'))
+        sync_service_worker(root_dir)
         write_stamp_record(_prev.get('cut') or '', _digest, root_dir)
         report_dirty_outputs()
         return 0
@@ -638,6 +700,7 @@ def main():
         json.dump(index, fh, ensure_ascii=False, indent=1)
     slug_guard(entries)
     bump_page_stamp()
+    sync_service_worker(root_dir)
     write_stamp_record(stamp, _digest, root_dir)
     print('built', manifest, 'generated', index['generated'])
     report_dirty_outputs()
