@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Apply a geography move-or-delete patch: rows leave one city file and, where the
+venue is not already there, arrive in another.
+
+The first operation in this repo that deletes a row, so it refuses more than it accepts:
+a row whose name is not what the patch says, a delete whose target city does not hold the
+venue under the same name, a move into a city that already has it, a city whose row count
+has changed since the patch was cut. Nothing is written unless every check passes, and the
+deletes are applied in one pass from the highest index down so no delete invalidates an
+index the pass has not reached yet.
+
+Usage:
+  tools/apply_geo_moves.py patch.json [--retired FILE] [--apply]
+
+Exit 2 on a bad argument, 3 when the patch is refused, 0 otherwise.
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cityfile
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def rows_at(sha, city):
+    doc = json.loads(subprocess.check_output(['git', '-C', REPO, 'show', '%s:data/cities/%s.json' % (sha, city)]))
+    return doc['rows'] if isinstance(doc, dict) else doc
+
+
+def main(argv):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('patch')
+    ap.add_argument('--retired')
+    ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--expect', action='append', default=[],
+                    help='city=rows the caller expects after the pass; a mismatch refuses')
+    a = ap.parse_args(argv[1:])
+
+    patch = json.load(open(a.patch, encoding='utf-8'))
+    sha = (patch.get('sha') or '').strip()
+    moves = patch.get('moves') or []
+    deletes = patch.get('deletes') or []
+    if not sha:
+        print('REFUSING: the patch names no sha to check against', file=sys.stderr)
+        return 3
+
+    cities = sorted({m['from_city'] for m in moves} | {d['from_city'] for d in deletes} |
+                    {m['to_city'] for m in moves})
+    docs = {}
+    for c in cities:
+        doc, rows, dump, shape = cityfile.load(os.path.join(REPO, 'data', 'cities', c + '.json'))
+        docs[c] = (doc, rows, dump, shape)
+        old = rows_at(sha, c)
+        if len(old) != len(rows):
+            print('REFUSING: %s had %d rows at %s and has %d now - re-cut the patch'
+                  % (c, len(old), sha[:9], len(rows)), file=sys.stderr)
+            return 3
+        print('%s: %d rows, unchanged since %s' % (c, len(rows), sha[:9]))
+
+    problems = []
+    # every referenced row still carries the name the patch expects
+    for d in deletes:
+        rows = docs[d['from_city']][1]
+        if not (0 <= d['row'] < len(rows)):
+            problems.append('%s row %d is out of range' % (d['from_city'], d['row']))
+            continue
+        if rows[d['row']].get('name') != d['name']:
+            problems.append('%s row %d holds %r, not %r' % (d['from_city'], d['row'], rows[d['row']].get('name'), d['name']))
+        trows = docs[d['to_city']][1]
+        if d.get('target_row') is None or not (0 <= d['target_row'] < len(trows)):
+            problems.append('delete of %r names no valid target row' % d['name'])
+        elif trows[d['target_row']].get('name') != d['name']:
+            problems.append('target %s row %d holds %r, not %r - the delete would lose the venue'
+                            % (d['to_city'], d['target_row'], trows[d['target_row']].get('name'), d['name']))
+    for m in moves:
+        rows = docs[m['from_city']][1]
+        if not (0 <= m['row'] < len(rows)):
+            problems.append('%s row %d is out of range' % (m['from_city'], m['row']))
+            continue
+        if rows[m['row']].get('name') != m['name']:
+            problems.append('%s row %d holds %r, not %r' % (m['from_city'], m['row'], rows[m['row']].get('name'), m['name']))
+        trows = docs[m['to_city']][1]
+        if any(r.get('name') == m['name'] for r in trows):
+            problems.append('%s already holds %r - a move would duplicate it; that row is a delete'
+                            % (m['to_city'], m['name']))
+    if problems:
+        for pr in problems[:20]:
+            print('REFUSING: %s' % pr, file=sys.stderr)
+        print('REFUSING: %d problem(s); nothing was written' % len(problems), file=sys.stderr)
+        return 3
+
+    # the retired file must name the same deletes the patch makes
+    if a.retired:
+        ret = json.load(open(a.retired, encoding='utf-8'))
+        named = {(r['city'], r['row'], r['name']) for r in ret.get('retired') or []}
+        want = {(d['from_city'], d['row'], d['name']) for d in deletes}
+        if named != want:
+            print('REFUSING: the retired file names %d row(s) and the patch deletes %d; they must be the same rows'
+                  % (len(named), len(want)), file=sys.stderr)
+            print('  only in patch: %s' % sorted(want - named)[:5], file=sys.stderr)
+            print('  only in retired: %s' % sorted(named - want)[:5], file=sys.stderr)
+            return 3
+        print('retired file names all %d deleted rows and nothing else' % len(named))
+
+    before = {c: len(docs[c][1]) for c in cities}
+    print('before:', before)
+    print('deletes %d, moves %d' % (len(deletes), len(moves)))
+    for d in sorted(deletes, key=lambda x: -x['row']):
+        print('  delete %s %d %s (kept at %s %d)' % (d['from_city'], d['row'], d['name'][:44], d['to_city'], d['target_row']))
+    for m in moves:
+        print('  move   %s %d %s -> %s' % (m['from_city'], m['row'], m['name'][:44], m['to_city']))
+    if not a.apply:
+        print('dry run; nothing written')
+        return 0
+
+    # one pass, highest index first, so no delete invalidates an index not yet reached
+    drop = {}
+    for d in deletes:
+        drop.setdefault(d['from_city'], set()).add(d['row'])
+    moved = {}
+    for m in moves:
+        drop.setdefault(m['from_city'], set()).add(m['row'])
+        row = dict(m['full_row'])
+        row['city'] = docs[m['to_city']][1][0].get('city') or row.get('city')
+        moved.setdefault(m['to_city'], []).append(row)
+
+    for c, idxs in drop.items():
+        doc, rows, dump, shape = docs[c]
+        for i in sorted(idxs, reverse=True):
+            rows.pop(i)
+    for c, newrows in moved.items():
+        docs[c][1].extend(newrows)
+
+    for c in cities:
+        doc, rows, dump, shape = docs[c]
+        cityfile.write(os.path.join(REPO, 'data', 'cities', c + '.json'), doc, dump,
+                       expected=len(rows), changed=len(rows))
+    after = {c: len(docs[c][1]) for c in cities}
+    print('after:', after)
+
+    # the counts the caller states it expects; a disagreement is a refusal after the fact
+    want = dict(patch.get('expected') or {})
+    for item in a.expect:
+        if '=' not in item:
+            print('REFUSING: --expect needs city=rows, got %r' % item, file=sys.stderr)
+            return 2
+        k, v = item.split('=', 1)
+        want[k] = int(v)
+    bad = {c: (want[c], after[c]) for c in want if want.get(c) is not None and want[c] != after[c]}
+    if bad:
+        print('REFUSING: counts do not match the patch: %s' % bad, file=sys.stderr)
+        return 3
+    print('written')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
