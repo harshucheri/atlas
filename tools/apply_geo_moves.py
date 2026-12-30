@@ -106,6 +106,14 @@ def main(argv):
             return 3
         print('retired file names all %d deleted rows and nothing else' % len(named))
 
+    drop_preview = {}
+    for d in deletes:
+        drop_preview.setdefault(d['from_city'], set()).add(d['row'])
+    moved_preview = {}
+    for m in moves:
+        drop_preview.setdefault(m['from_city'], set()).add(m['row'])
+        moved_preview.setdefault(m['to_city'], []).append(m['name'])
+
     before = {c: len(docs[c][1]) for c in cities}
     print('before:', before)
     print('deletes %d, moves %d' % (len(deletes), len(moves)))
@@ -113,6 +121,27 @@ def main(argv):
         print('  delete %s %d %s (kept at %s %d)' % (d['from_city'], d['row'], d['name'][:44], d['to_city'], d['target_row']))
     for m in moves:
         print('  move   %s %d %s -> %s' % (m['from_city'], m['row'], m['name'][:44], m['to_city']))
+    # the counts the caller expects, computed before anything is written. Checking after the
+    # write left a mismatch with the data already on disk and a failure exit - a refusal that
+    # refuses nothing, which is the fault this pass exists to avoid.
+    want = dict(patch.get('expected') or {})
+    for item in a.expect:
+        if '=' not in item:
+            print('REFUSING: --expect needs city=rows, got %r' % item, file=sys.stderr)
+            return 2
+        k, v = item.split('=', 1)
+        want[k] = int(v)
+    projected = {c: len(docs[c][1]) for c in cities}
+    for c, idxs in drop_preview.items():
+        projected[c] -= len(idxs)
+    for c, n in moved_preview.items():
+        projected[c] += len(n)
+    bad = {c: (want[c], projected.get(c)) for c in want if want.get(c) != projected.get(c)}
+    if bad:
+        print('REFUSING: the counts this pass would produce are not the ones expected: %s' % bad, file=sys.stderr)
+        print('REFUSING: nothing was written', file=sys.stderr)
+        return 3
+    print('projected:', projected)
     if not a.apply:
         print('dry run; nothing written')
         return 0
@@ -142,18 +171,6 @@ def main(argv):
     after = {c: len(docs[c][1]) for c in cities}
     print('after:', after)
 
-    # the counts the caller states it expects; a disagreement is a refusal after the fact
-    want = dict(patch.get('expected') or {})
-    for item in a.expect:
-        if '=' not in item:
-            print('REFUSING: --expect needs city=rows, got %r' % item, file=sys.stderr)
-            return 2
-        k, v = item.split('=', 1)
-        want[k] = int(v)
-    bad = {c: (want[c], after[c]) for c in want if want.get(c) is not None and want[c] != after[c]}
-    if bad:
-        print('REFUSING: counts do not match the patch: %s' % bad, file=sys.stderr)
-        return 3
     print('written')
     return 0
 
