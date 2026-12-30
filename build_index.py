@@ -925,6 +925,27 @@ def main():
         write_stamp_record(_prev.get('cut') or '', _digest, root_dir)
         report_dirty_outputs()
         return 0
+    # Files on disk that the list leaves out, with the reason, so a later count of files
+    # against listed entries has an answer instead of a mystery.
+    _present = {os.path.basename(f) for f in glob.glob(os.path.join(CITY_DIR, '*.json'))}
+    _listed = {e['file'] for e in (json.load(open(os.path.join(CITY_DIR, 'index.json'))).get('index') or [])}
+    _excluded = []
+    for f in sorted(_present - _listed):
+        if f in ('index.json',):
+            continue
+        try:
+            _d = json.load(open(os.path.join(CITY_DIR, f)))
+            _r = _d.get('rows') if isinstance(_d, dict) else _d
+            _n = len([r for r in (_r or []) if isinstance(r, dict)])
+        except Exception:
+            _n = 0
+        _excluded.append({'file': f, 'rows': _n,
+                          'reason': 'empty file: no rows, so the list does not show it'})
+    try:
+        open(os.path.join(IDX, 'excluded.json'), 'w', encoding='utf-8').write(
+            json.dumps({'count': len(_excluded), 'files': _excluded}, ensure_ascii=False, indent=1))
+    except OSError:
+        pass
     index_path = os.path.join(CITY_DIR, 'index.json')
     index = json.load(open(index_path))
     entries = {e['file']: e for e in index['index']}
@@ -1003,7 +1024,16 @@ def main():
             if a and plausible(a):
                 areas[shard_letter(a)][(a, slug)] += 1
         places[slug] = {'c': city, 'r': packed}
-        rows_total += sum(1 for rec in packed if len(rec) < 8)
+        # `rows` is a denominator, so it counts every row in the file. It used to count
+        # only the rows that were not closed, which read as a stale file the moment a
+        # closed row appeared: Bengaluru holds 862 and the index said 861. open and closed
+        # are the split, for anything that needs them.
+        _file_rows = len([r for r in (rows or []) if isinstance(r, dict)])
+        if len(packed) != _file_rows:
+            raise SystemExit('%s: %d rows packed against %d in the file - the index would '
+                             'count a different population' % (base, len(packed), _file_rows))
+        _open = sum(1 for rec in packed if len(rec) < 8)
+        rows_total += _file_rows
         e = entries.get(base)
         if e is None and packed:
             # A city file with rows and no entry is a city the list has forgotten.
@@ -1021,7 +1051,9 @@ def main():
             entries[base] = e
             added_cities.append(e['city'])
         if e:
-            e['rows'] = sum(1 for rec in packed if len(rec) < 8)
+            e['rows'] = _file_rows
+            e['open'] = _open
+            e['closed'] = _file_rows - _open
             for kind in ('eat', 'sight', 'activity'):
                 e[kind] = counts.get(kind, 0)
             e['areas'] = len({a for a in (area_of(r) for r in rows or []) if a and plausible(a)})
