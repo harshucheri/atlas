@@ -156,7 +156,54 @@ def main(argv):
             return None
         return int(checked), int(failed)
 
+    # Main, 30 Dec, from the District lane's nine unframed rows: what came back from
+    # the venue pages was not photographs. Three were site assets under /web/assets/,
+    # two were generic o2_assets, three were user_profile_pictures, one was a menu
+    # image - and the tell was that the same hash appeared on two different venues.
+    # Two restaurants cannot share a photo, so a shared image is evidence of neither.
+    REFUSED_PATHS = ('/web/assets/', '/data/o2_assets/', '/data/user_profile_pictures/',
+                     '/data/menus/')
+
+    def image_urls(want):
+        out = []
+        for k in ('photo_file', 'photo', 'imgs', 'photos'):
+            v = want.get(k)
+            if isinstance(v, str) and v.strip():
+                out.append(v.strip())
+            elif isinstance(v, list):
+                out += [x.strip() for x in v if isinstance(x, str) and x.strip()]
+        return out
+
+    def refuse_placeholders(patches):
+        """Hard refusals: a default tile or a shared image never reaches a row."""
+        problems = []
+        seen = {}
+        for f in patches:
+            d = json.load(open(f, encoding='utf-8'))
+            rows = d.get('rows') if isinstance(d, dict) else d
+            for want in rows or []:
+                pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
+                for u in image_urls(want):
+                    for bad in REFUSED_PATHS:
+                        if bad in u:
+                            problems.append('%s: %r is a default or menu asset (%s)'
+                                            % (os.path.basename(f), u[:70], bad))
+                    if u.startswith('http'):
+                        seen.setdefault(u, set()).add(pid or (want.get('name') or ''))
+        for u, owners in seen.items():
+            if len(owners) > 1:
+                problems.append('%s is claimed by %d venues (%s) - a shared photo is evidence of neither'
+                                % (u[:80], len(owners), ', '.join(sorted(o for o in owners if o))[:60]))
+        return problems
+
     per_city, total = {}, 0
+    _placeholder_problems = refuse_placeholders(a.patch)
+    if _placeholder_problems:
+        for pr in _placeholder_problems[:20]:
+            print('REFUSING: %s' % pr, file=sys.stderr)
+        print('REFUSING: %d default-tile or shared-image problem(s); nothing was written'
+              % len(_placeholder_problems), file=sys.stderr)
+        return 3
     for f in a.patch:
         d = json.load(open(f, encoding='utf-8'))
         if isinstance(d, list):
