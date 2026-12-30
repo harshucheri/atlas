@@ -83,3 +83,22 @@ it. Read the filter function before modelling the filter.
 
 Read these off `app.js` (`KIND_FLOOR`, `eatFloorRating`, `meetsFloor`, `passes`), and
 `tools/photo_drawn.py --selftest` fails if the copy drifts from them.
+
+## The version map is built from the photo repo's HEAD, so it comes after the photo commit
+
+`data/photov/<folder>.json` maps each photo file to the first eight characters of its git blob id
+in the photo repository, and the app appends that as `?v=` to every photo URL. `build_index.py`
+reads it with `git -C /tmp/atlas-photos ls-tree -r HEAD`, which means the map describes the photo
+repository's last commit and nothing else.
+
+That is a dependency, not a workaround: a frame that is on disk but not yet committed is invisible
+to the map, so building the map before committing the frames produces a map of the previous state
+and every new URL goes out without a version. A replaced frame keeps its path, so a browser that
+already holds the old bytes keeps showing them and the fix reads as not having landed. Como shipped
+its frames and left the map for a follow-up, and the URLs were versionless until it caught up.
+
+The order is therefore fixed: commit and push the photos, then build, then commit the city file and
+`data/photov/<folder>.json` together. Portland ran it that way - photos 02303d53, then the atlas
+commit with a map of 103 entries - and the check that proves the chain is fetching one frame
+through the app's own base URL and comparing its byte size to the file on disk.
+
