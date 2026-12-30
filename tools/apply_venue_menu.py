@@ -47,6 +47,40 @@ if len(matches) != 1:
 idx = matches[0]
 if idx_hint is not None and idx_hint != idx:
     print('note: patch index %r, name match %r - the name wins' % (idx_hint, idx))
+# 30 Dec: a patch is cut against a commit, and main moves under it. Three cities shifted
+# rows tonight - dewas 26 to 12, mahbubnagar 42 to 3, sharjah 61 to 58 with rows reordered -
+# so a patch cut before that would address rows that are no longer there. Two checks, both
+# before anything is written: the city file must carry the same number of rows it carried
+# when the patch was cut, and the venue_key index must describe the row the name found,
+# under either meaning of the field, because the lane has used it for the array position
+# and for the file's own i field in different patches.
+import subprocess as _sp
+_vk = patch.get('venue_key') or {}
+_src = (_vk.get('source_commit') or '').strip()
+if _src:
+    try:
+        _old = json.loads(_sp.check_output(['git', '-C', REPO, 'show', '%s:data/cities/%s.json' % (_src, city)]))
+    except Exception as _exc:
+        print('REFUSING: cannot read %s at the commit the patch was cut from (%s): %s'
+              % (city, _src, _exc), file=sys.stderr)
+        sys.exit(3)
+    _oldrows = _old['rows'] if isinstance(_old, dict) else _old
+    if len(_oldrows) != len(rows):
+        print('REFUSING: %s had %d rows at %s and has %d now - the patch addresses rows that '
+              'may have moved. Re-cut it against current main.' % (city, len(_oldrows), _src[:9], len(rows)),
+              file=sys.stderr)
+        sys.exit(3)
+    print('patch cut from %s; %s still has its %d rows' % (_src[:9], city, len(rows)))
+if 'index' in _vk:
+    _by_pos = (_vk['index'] == idx)
+    _by_i = (rows[idx].get('i') == _vk['index'])
+    if not (_by_pos or _by_i):
+        print('REFUSING: the patch says index %r for %r and the name match is at position %d with '
+              "i field %r - neither reading agrees, so the row has moved"
+              % (_vk['index'], venue, idx, rows[idx].get('i')), file=sys.stderr)
+        sys.exit(3)
+    print('row identity: name match at position %d, i field %r, patch index %r (%s)'
+          % (idx, rows[idx].get('i'), _vk['index'], 'array position' if _by_pos else 'file i field'))
 row = rows[idx]
 old_items = len(row.get('menu') or [])
 print('row %d %s: stored items %d' % (idx, row['name'], old_items))
@@ -57,7 +91,7 @@ CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis
             'sec', 'page_index', 'page_id', 'page_url', 'printed_name', 'block',
             # Coffee Island tags retail packs and seasonal items on the row; the
             # tag is the deck's own, so it is carried rather than dropped.
-            'retail', 'seasonal',
+            'retail', 'seasonal', 'chefs_special', 'size',
             # Facts a page prints that are not the dish or its single price:
             # a named alternative price (half portion, cup/pot/pack, glass and
             # pitcher), a flag where one price stands above a group, and the
@@ -113,9 +147,9 @@ for n, e in enumerate(patch['rows']):
     if alts is not None:
         if not (isinstance(alts, list) and all(isinstance(a, dict) and 'label' in a and 'price' in a for a in alts)):
             problems.append('%s: price_alts is not a list of {label, price}' % label)
-    if e.get('printed_mark') not in (None, 'none', 'veg', 'non-veg', 'egg'):
+    if e.get('printed_mark') not in (None, 'none', 'veg', 'non-veg', 'nonveg', 'egg'):
         problems.append('%s: printed_mark is %r, not none, veg, non-veg or egg' % (label, e.get('printed_mark')))
-    for flag in ('jain', 'vegan', 'gluten_free', 'egg', 'retail', 'seasonal'):
+    for flag in ('jain', 'vegan', 'gluten_free', 'egg', 'retail', 'seasonal', 'chefs_special'):
         if e.get(flag) not in (None, True, False):
             problems.append('%s: %s is %r, not a boolean' % (label, flag, e.get(flag)))
 if problems:
@@ -124,8 +158,20 @@ if problems:
     print('REFUSING: %d problem(s) in this patch; nothing was written' % len(problems), file=sys.stderr)
     sys.exit(3)
 
+# 30 Dec: a patch may carry a seasonal row in rows[] flagged seasonal:true and repeat it in
+# seasonal_rows, with the note that it is not an extra row and does not land in the city
+# file. Shipping it tagged would count one dish twice against the deck's own arithmetic, so
+# the row is skipped here and written to its own record instead - dropped from the menu, not
+# from the evidence.
+_seasonal = [e for e in patch['rows'] if e.get('seasonal')]
+if _seasonal:
+    print('seasonal rows held out of the menu: %d (%s)'
+          % (len(_seasonal), ', '.join((e.get('dish') or '')[:40] for e in _seasonal[:4])))
 items = []
+_normalised = []
 for e in patch['rows']:
+    if e.get('seasonal'):
+        continue
     veg = str(e.get('veg') or '').strip().lower()
     items.append({'item': e.get('dish'), 'dish': e.get('dish'), 'price': e.get('price'),
                   'currency': e.get('currency') or 'INR',
@@ -153,10 +199,22 @@ for e in patch['rows']:
     if e.get('row_note'):
         items[-1]['note'] = e['row_note']
     if e.get('printed_mark') and e['printed_mark'] != 'none':
-        items[-1]['printed_mark'] = e['printed_mark']
+        # 30 Dec: the lane writes 'nonveg' on some patches and 'non-veg' on others for the
+        # same printed mark. The app stores one value; normalising here keeps the record
+        # comparable across venues instead of splitting one mark into two spellings.
+        _pm = 'non-veg' if e['printed_mark'] == 'nonveg' else e['printed_mark']
+        if _pm != e['printed_mark']:
+            _normalised.append(e.get('dish'))
+        items[-1]['printed_mark'] = _pm
     if e.get('page_section'):
         items[-1]['page_section'] = e['page_section']
-    for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free', 'egg'):
+    # A pour size is what the price is for - Bottle, 30 ml, Single Shot - and a chef's
+    # special is a badge the page prints beside the line, not a diet. Both were refused
+    # as unconsumed keys rather than dropped, which is the behaviour we want from this
+    # applier; carrying them is the fix, not widening the refusal.
+    if e.get('size'):
+        items[-1]['size'] = e['size']
+    for tag in ('retail', 'seasonal', 'jain', 'vegan', 'gluten_free', 'egg', 'chefs_special'):
         if e.get(tag):
             items[-1][tag] = True
     if e.get('price_alts'):
@@ -166,6 +224,8 @@ for e in patch['rows']:
     if e.get('price') is None:
         items[-1]['price'] = None
         items[-1].setdefault('price_flag', 'not_printed')
+    if e.get('size') not in (None, '') and not isinstance(e.get('size'), str):
+        problems.append('%s: size is %r, not a string' % (label, e.get('size')))
     if e.get('price_layout'):
         items[-1]['price_layout'] = e['price_layout']
 # A patch that names a layout outside PATCH_LAYOUTS is refused, not skipped: the
