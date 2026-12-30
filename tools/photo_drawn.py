@@ -110,43 +110,33 @@ def cities():
     return out
 
 
-TABS = {'eat': 'eat', 'sight': 'sight', 'activity': 'activity', 'hotel': 'hotel'}
-
-
 def measure():
-    tot = {'cities': 0, 'rows': 0, 'framed': 0, 'visible_frames': 0,
-           'drawn': 0, 'cities_with_rows': 0, 'cities_drawing_a_picture': 0,
-           'cities_drawing_no_cards': 0, 'cities_drawing_no_frame': 0}
+    tot = {'cities': 0, 'rows': 0, 'framed': 0, 'visible_frames': 0, 'drawn': 0,
+           'cities_with_rows': 0, 'cities_drawing_a_picture': 0,
+           'cities_with_no_visible_frame': 0}
     per = []
     for slug, rows in cities():
         rows = [r for r in rows if isinstance(r, dict)]
-        tabs = {}
+        framed = drawn = both = 0
         for r in rows:
-            k = canon_kind(r.get('kind'))
-            k = k if k in TABS else 'sight'
-            t = tabs.setdefault(k, {'rows': 0, 'framed': 0, 'clearing': 0})
-            t['rows'] += 1
-            t['framed'] += has_frame(r)
-            t['clearing'] += meets_floor(r)
-        framed = sum(t['framed'] for t in tabs.values())
-        visible = sum(t['framed'] for t in tabs.values() if t['clearing'])
-        draws = any(t['clearing'] for t in tabs.values())
+            f, d = has_frame(r), meets_floor(r)
+            framed += f
+            drawn += d
+            both += (f and d)
         tot['cities'] += 1
         tot['rows'] += len(rows)
         tot['framed'] += framed
-        tot['visible_frames'] += visible
-        tot['drawn'] += sum(t['clearing'] for t in tabs.values())
+        tot['visible_frames'] += both
+        tot['drawn'] += drawn
         if rows:
             tot['cities_with_rows'] += 1
-            if draws:
+            if both:
                 tot['cities_drawing_a_picture'] += 1
-                if not visible:
-                    tot['cities_drawing_no_frame'] += 1
-            else:
-                tot['cities_drawing_no_cards'] += 1
+            elif framed:
+                tot['cities_with_no_visible_frame'] += 1
         per.append({'city': slug, 'rows': len(rows), 'framed': framed,
-                    'visible_frames': visible, 'draws': draws,
-                    'tabs': tabs})
+                    'visible_frames': both, 'drawn': drawn,
+                    'invisible_frames': framed - both})
     return tot, per
 
 
@@ -183,6 +173,11 @@ for(const kind of ['eat','sight','activity','hotel','cafe','market','tour','reso
   }}}
 console.log(JSON.stringify(out));
 '''
+    # The second half of the bar: passes() must still return false on !meetsFloor.
+    m = re.search(r'function passes\(r\)\s*\{(.*?)\n\}', src, re.S)
+    if not m or 'meetsFloor(r)' not in m.group(1):
+        print('app.js passes() no longer tests meetsFloor - the bar may no longer be the list')
+        return 1
     js_path = os.path.join('/tmp', 'photo_drawn_selftest.js')
     open(js_path, 'w', encoding='utf-8').write(js)
     try:
@@ -216,25 +211,18 @@ def main(argv):
           % (tot['rows'], tot['cities'], tot['framed'], tot['visible_frames']))
     print('cities that draw a picture: %d of %d' % (tot['cities_drawing_a_picture'],
                                                     tot['cities_with_rows']))
-    print('cities that draw cards but no frame: %d' % tot['cities_drawing_no_frame'])
-    print('cities that draw no cards at all (every tab under the bar): %d' % tot['cities_drawing_no_cards'])
-    hidden = sorted([c for c in per if c['framed'] and not c['visible_frames']],
-                    key=lambda c: -c['framed'])
-    if hidden:
-        print('frames hidden behind an under-bar tab: %d cities, largest first'
-              % len(hidden))
-        for c in hidden[:a.top]:
-            print('  %-24s %4d rows  framed %4d  clearing 0' % (c['city'], c['rows'], c['framed']))
+    print('cities with frames and none visible: %d' % tot['cities_with_no_visible_frame'])
+    hidden = sorted([c for c in per if c['invisible_frames']],
+                    key=lambda c: (-c['invisible_frames'], c['city']))
+    print('frames on rows under the bar: %d across %d cities' % (sum(c['invisible_frames'] for c in hidden), len(hidden)))
+    for c in hidden[:a.top]:
+        print('  %-24s %4d rows  framed %4d  visible %4d' % (c['city'], c['rows'], c['framed'], c['visible_frames']))
     if a.json:
-        behind = sorted([{'city': c['city'], 'frames': c['framed'], 'rows': c['rows']}
-                         for c in per if c['framed'] and not c['visible_frames']],
-                        key=lambda c: (-c['frames'], c['city']))
-        silent = sorted([{'city': c['city'], 'rows': c['rows'], 'framed': c['framed']}
-                         for c in per if c['rows'] and not c['draws']],
-                        key=lambda c: (-c['rows'], c['city']))
         rec = {'generated': 'computed by tools/photo_drawn.py', 'totals': tot,
-               'frames_behind_an_under_bar_tab': behind,
-               'cities_that_draw_no_cards_at_all': silent,
+               'cities_with_frames_and_none_visible': [
+                   {'city': c['city'], 'frames': c['framed'], 'rows': c['rows']}
+                   for c in sorted([x for x in per if x['framed'] and not x['visible_frames']],
+                                   key=lambda x: (-x['framed'], x['city']))],
                'cities': per}
         json.dump(rec, open(OUT, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
         open(OUT, 'a', encoding='utf-8').write('\n')

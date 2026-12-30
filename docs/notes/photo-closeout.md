@@ -1,40 +1,40 @@
 # A photo close-out reports two numbers, and only one of them is visible
 
-Written 30 December, after two close-outs reported the wrong second number.
+Written 30 December, rewritten twice the same afternoon after two wrong answers. The
+history is kept at the bottom, because the way this went wrong is the useful part.
 
 ## The two numbers
 
 **Framed rows** - rows that can draw a frame by any route: `photo_file`, `photo`,
 `photos`, `imgs`, `img`, `image`. `tools/count_photos.py` owns this count.
 
-**Visible frames** - framed rows in a tab the page actually draws. This is the
-number that answers "does a reader see a picture here", and it is the finish line.
+**Visible frames** - framed rows that the list actually draws. This is the number
+that answers "does a reader see a picture here", and it is the finish line.
 
-They are equal in most cities and wildly different in some, so both are reported,
-always as a pair, with a clause saying why they differ when they do.
+They are equal in most cities and far apart in some, so both are reported, always as
+a pair, with a clause saying why they differ when they do.
 
 ## What the page actually does
 
-The city page draws every row of the selected tab. The bar does not filter:
+The bar is the list. `app.js` `passes()` returns false for any row that fails
+`meetsFloor`:
 
-- `floorTier` sorts under-bar rows below the ones that clear it.
-- His 29 December ruling keeps their cards and their numbers: "a place with its own
-  page and a real address that does not appear in its own city's list is, from his
-  side, a place the app does not have."
-- What the bar decides is whether the **tab draws at all**. When no row in a tab
-  clears it, the tab shows "No place here clears the bar yet" and none of its cards,
-  framed or not.
+    if (!meetsFloor(r)) return false;
 
-So a city can hold 81 rows and 68 frames and show neither, which is Hubballi's
-dining tab today: 0 of 81 clear, the message draws, and 68 frames sit behind it.
-Its sights tab draws 11 cards and none of them has a frame.
+and the city list is `tabRows.filter(r => passes(r))`. His ruling, 30 December: "no
+700 and 1000 is strict", "if it will cross such reviews then only tell me", "i am fine
+avoiding it". A row under the bar keeps its page, its numbers and its link, and leaves
+the list. A tab whose every row is under the bar draws "No place here clears the bar
+yet" instead of cards.
 
-Two kinds of gap follow from that, and they need different work:
+So there are two different gaps, and they need different work:
 
-- **A tab under the bar with frames in it** (22 cities, Hubballi's 68 the largest):
-  the frames exist and are unreachable. Nothing in the photo lane can fix it; it is
-  the bar, and the bar is his.
-- **A city that draws cards with no frames** (394 cities): the photo lane's work.
+- **A row under the bar with a frame on it**: the frame exists and no reader reaches
+  it. 4,050 frames across 622 cities today. Nothing in the photo lane fixes that; it
+  is the bar, and the bar is his.
+- **A city with frames and none visible** (42 cities today, Hubballi's 68 the
+  largest): every frame it has sits on a row the list does not draw.
+- **A city that draws cards with no frames**: the photo lane's work.
 
 ## The tool
 
@@ -44,14 +44,27 @@ Two kinds of gap follow from that, and they need different work:
 
 The bar is copied from `app.js` (`KIND_FLOOR`, `eatFloorRating`, `meetsFloor`,
 `canonKind`). `--selftest` reads `app.js`, runs the renderer's own functions and the
-copy over 1,352 rating/review combinations, and fails on any disagreement, so a
-change to the bar in the app cannot silently make the record wrong.
+copy over 1,352 rating and review combinations, and fails on any disagreement; it also
+fails if `passes()` stops testing `meetsFloor`. A change to the bar in the app cannot
+silently make the record wrong.
 
-## What went wrong without it
+## What went wrong, twice
 
-Caracas was reported as "the bar holds 42 of 71 rows back" and Oaxaca as "the grid
-draws 42 because the bar filters". Both were wrong. Caracas drew 41 dining cards
-because Caracas has 41 dining rows; Oaxaca drew 42 for the same reason. The count
-that looked like a filtered subset was just the tab's row count, and the thumbnail
-count was the tab's rows minus its blanks. Reading a card count as a bar count
-would have made every city look like it was hiding rows it was not hiding.
+**First answer: the bar filters, and that is why Oaxaca drew 42 cards.** Right about
+the bar, wrong about the number. Oaxaca's dining tab holds 42 rows and every one of
+them clears the bar, so 42 cards was the tab's row count, not a filtered subset.
+
+**Second answer: the bar does not filter, it only sorts.** Wrong. This was inferred
+from `floorTier` and a stale comment about under-bar rows keeping their cards, without
+reading `passes()`. It produced a per-tab model in which a city either draws all its
+cards or none.
+
+**What caught it**: Groningen's Activities tab drew 9 cards for 10 rows. The missing
+row was TeamSport E-Karting & Bowling, 4.2 with 3,149 reviews, the only row in the city
+failing its floor (activity needs >4.2), and it failed alone. One row missing is not a
+tab-level switch. The code says the same: `passes()` line 1508.
+
+**The lesson worth keeping**: a card count is evidence about the renderer only when it
+disagrees with the row count. Two cities where every row cleared the bar produced
+numbers that fitted both wrong models, and one city where a single row failed settled
+it. Read the filter function before modelling the filter.
