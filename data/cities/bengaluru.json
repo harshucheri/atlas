@@ -245,7 +245,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Loco+Lane+Ashok+Nagar+Bengaluru",
   "source": "google_maps",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Bowling lanes, darts and games at a bar in Ashok Nagar, ₹471.",
@@ -255,33 +255,21 @@
   "area_clean": "Ashok Nagar",
   "source_detail": "Bengaluru: things to do",
   "hours_week": {
-   "mon": [
-    [
-     "14:00",
-     "23:30"
-    ]
-   ],
-   "tue": [
-    [
-     "14:30",
-     "23:30"
-    ]
-   ],
    "wed": [
     [
-     "14:00",
-     "23:30"
+     "12:00",
+     "00:30"
     ]
    ],
    "thu": [
     [
-     "14:00",
-     "23:30"
+     "12:00",
+     "00:30"
     ]
    ],
    "fri": [
     [
-     "14:00",
+     "12:00",
      "00:30"
     ]
    ],
@@ -296,9 +284,22 @@
      "12:00",
      "00:30"
     ]
+   ],
+   "mon": [
+    [
+     "14:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "14:00",
+     "23:30"
+    ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "hours_note": "Replaces the shipped week, which came from a later seven-day block on the page. The page's own Hours control, expanded, prints this week, and it matches the first complete block on the page. Read on the page itself rather than inferred from the label order."
  },
  {
   "name": "Game Theory Vittal Mallya Road Joseph's",
@@ -7303,7 +7304,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/M.N.+Krishna+Rao+Park/data=!4m7!3m6!1s0x3bae1592e98e3ae3:0x96549a0727a10b4b!8m2!3d12.9418183!4d77.5752478!16s%2Fg%2F1v2dzyxz!19sChIJ4zqO6ZIVrjsRSwuhJweaVJY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "description": "Badminton, cricket, a gym & playground",
   "veg_flag": "",
   "veg_level": "",
@@ -7314,74 +7315,79 @@
   "lng": 77.5752478,
   "area_clean": "Banashankari",
   "hours_week": {
-   "mon": [
-    [
-     "05:00",
-     "09:30"
-    ],
-    [
-     "15:15",
-     "20:00"
-    ]
-   ],
-   "tue": [
-    [
-     "05:00",
-     "09:30"
-    ],
-    [
-     "15:15",
-     "20:00"
-    ]
-   ],
-   "wed": [
-    [
-     "05:00",
-     "09:30"
-    ],
-    [
-     "15:15",
-     "20:00"
-    ]
-   ],
    "thu": [
     [
      "05:00",
-     "09:30"
+     "12:00"
     ],
     [
-     "15:15",
-     "20:00"
+     "15:00",
+     "21:00"
     ]
    ],
    "fri": [
     [
      "05:00",
-     "09:30"
+     "12:00"
     ],
     [
-     "15:15",
-     "20:00"
+     "15:00",
+     "21:00"
     ]
    ],
    "sat": [
     [
      "05:00",
-     "09:30"
+     "12:00"
     ],
     [
-     "15:15",
-     "20:00"
+     "15:00",
+     "21:00"
     ]
    ],
    "sun": [
     [
      "05:00",
-     "20:00"
+     "12:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "12:00"
+    ],
+    [
+     "15:00",
+     "21:00"
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "hours_note": "Replaces the shipped week, which came from a later seven-day block on the page. The page's own Hours control, expanded, prints this week, and it matches the first complete block on the page. Read on the page itself rather than inferred from the label order."
  },
  {
   "name": "Sri Karya Siddhi Anjaneya Temple",
@@ -12043,7 +12049,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Bannerughatta+Biological+Park/data=!4m7!3m6!1s0x3bae69e00b196db1:0x4f6f2e78ffa13a5f!8m2!3d12.8007064!4d77.5765307!16zL20vMDQxeGJu!19sChIJsW0ZC-BprjsRXzqh_3gub08?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "description": "Expansive national park with animals",
   "veg_flag": "",
   "veg_level": "",
@@ -12052,45 +12058,51 @@
   "photo_source": "Google Maps place gallery",
   "area_clean": "Kaggalipura",
   "hours_week": {
-   "mon": [
-    [
-     "09:30",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "09:30",
-     "18:00"
-    ]
-   ],
    "thu": [
     [
      "09:30",
-     "18:00"
+     "17:00"
     ]
    ],
    "fri": [
     [
      "09:30",
-     "18:00"
+     "17:00"
     ]
    ],
    "sat": [
     [
      "09:30",
-     "18:00"
+     "17:00"
     ]
    ],
    "sun": [
     [
      "09:30",
-     "18:00"
+     "17:00"
     ]
    ],
-   "tue": []
+   "mon": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "17:00"
+    ]
+   ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "hours_note": "Replaces the shipped week, which came from a later seven-day block on the page. The page's own Hours control, expanded, prints this week, and it matches the first complete block on the page. Read on the page itself rather than inferred from the label order."
  },
  {
   "name": "Butterfly Park",
