@@ -1,3 +1,13 @@
+#!/usr/bin/env python3
+"""Apply one city's hours batch.
+
+This is a WRITE tool: it has no --apply flag and no dry run. Invoking it writes the city
+file. Its safety comes from its preconditions - the patch's row count, the rows' place ids,
+and the day values it is given - not from a preview, so do not invoke it looking for one.
+30 Dec: recorded after a batch was written while a dry run was being looked for.
+
+Usage: tools/apply_hours.py <city> <batch.zip>
+"""
 import json,os,sys,zipfile,re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile

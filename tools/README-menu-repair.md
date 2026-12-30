@@ -549,3 +549,25 @@ the applier matches by name and refuses when the name matches zero rows or more
 than one. `tools/apply_venue_menu.py <patch.json> [--apply]` does the whole
 thing, and the commit goes through `tools/safe_commit.sh`, whose message states
 the items written and the marks read back from the file.
+
+## The fourth case: a menu that belongs to no venue at all
+
+Three cases were already on record for a stored menu that has to go - the venue's own card
+read badly, a card that belongs to another venue in the tree (`collision`, with
+`collision_owner` naming it), and a scope retirement where the card is right but the rows
+fall outside what is stored. The fourth case has no owner to name.
+
+Pa Pa Ya, Delhi row 400, is the case. Its 59 stored rows were a multi-cuisine card - pizza,
+pasta and risotto, mezze and tandoori platters, Punjabi and Mughlai mains, a coffee-shop
+drinks list, several names carrying OCR debris - and not one of them appears on the venue's
+own current 23-page deck at any price or under any variant. The deck is a modern Asian
+bistro card: sushi maki, sashimi and nigiri, dim sum, ramen, stone bowls, a bar and three
+chef's-menu pages. Sixteen distinctive stored names were then checked across all 1,592 city
+files: they turn up at many unrelated venues, the best single match covering 6 of 56, and
+neither of the other two Pa Pa Ya rows holds the list either. So the card is nobody's.
+
+`retirement_kind` reads `foreign_menu` and `collision_owner` stays null, because naming an
+owner would be a guess. The reason on every row says what was compared and what was found,
+and the note lists the closest candidates rather than pretending there were none. The venue
+is then rebuilt from its own deck in the same patch, so the retire and the replace land
+together: a foreign menu is retired only when there is a real one to put in its place.

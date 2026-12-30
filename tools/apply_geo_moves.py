@@ -19,6 +19,7 @@ files is one operation on the data, so it is checked and written as one.
 Exit 2 on a bad argument, 3 when the patch is refused, 0 otherwise.
 """
 import argparse
+import hashlib
 import json
 import re
 import os
@@ -60,6 +61,24 @@ def norm_name(n):
 
 
 def rows_at(sha, city):
+    """The city's rows as they were at the patch's cut.
+
+    A patch may name either a commit or the blob sha of the city file itself, and the two
+    need different reads. A blob sha is compared against the file's own bytes on disk: when
+    they match, the file in front of us IS the file the patch was cut from, which is a
+    stronger statement than a commit read. Anything else falls through to the commit read.
+    """
+    path = os.path.join(REPO, 'data', 'cities', city + '.json')
+    kind = subprocess.check_output(['git', '-C', REPO, 'cat-file', '-t', sha]).decode().strip()
+    if kind == 'blob':
+        with open(path, 'rb') as fh:
+            blob = b'blob %d\0' % os.path.getsize(path) + fh.read()
+        got = hashlib.sha1(blob).hexdigest()
+        if got != sha:
+            raise RuntimeError('%s has moved since the patch was cut: sha %s, now %s'
+                               % (city, sha[:9], got[:9]))
+        doc = json.load(open(path, encoding='utf-8'))
+        return doc['rows'] if isinstance(doc, dict) else doc
     doc = json.loads(subprocess.check_output(['git', '-C', REPO, 'show', '%s:data/cities/%s.json' % (sha, city)]))
     return doc['rows'] if isinstance(doc, dict) else doc
 
@@ -89,6 +108,13 @@ def main(argv):
     sha = shas.pop()
     moves = [m for p in patches for m in (p.get('moves') or [])]
     deletes = [d for p in patches for d in (p.get('deletes') or [])]
+    # A lane may send the index as a string. Coerce it once here rather than in every
+    # comparison, so an index is an index everywhere below.
+    for _m in moves + deletes:
+        for _k in ('row', 'target_row'):
+            _v = _m.get(_k)
+            if isinstance(_v, str) and _v.strip().isdigit():
+                _m[_k] = int(_v.strip())
     print('%d patch file(s) at %s: %d move(s), %d delete(s)' % (len(patches), sha[:9], len(moves), len(deletes)))
     # the same row twice would drop one index and shift another, and the same venue twice would
     # write it into the target city two times
@@ -117,11 +143,18 @@ def main(argv):
         if missing:
             print('REFUSING: --chain needs an --expect for every city in the patch; missing %s' % missing, file=sys.stderr)
             return 2
+    # The patch-level sha is the source city's cut; a destination has its own, carried as
+    # to_sha on the move. Reading every city at the source's sha refused a correct patch on
+    # the destination, which is a guard pointing at the wrong file.
+    per_city_sha = {}
+    for m in moves:
+        if (m.get('to_sha') or '').strip():
+            per_city_sha[m['to_city']] = m['to_sha'].strip()
     docs = {}
     for c in cities:
         doc, rows, dump, shape = cityfile.load(os.path.join(REPO, 'data', 'cities', c + '.json'))
         docs[c] = (doc, rows, dump, shape)
-        old = rows_at(sha, c)
+        old = rows_at(per_city_sha.get(c, sha), c)
         if chained:
             print('%s: %d rows now, cut at %s with %d - checked by --expect instead' % (c, len(rows), sha[:9], len(old)))
         elif len(old) != len(rows):
@@ -190,6 +223,23 @@ def main(argv):
         if any(r.get('name') == m['name'] for r in trows):
             problems.append('%s already holds %r - a move would duplicate it; that row is a delete'
                             % (m['to_city'], m['name']))
+    # 30 Dec: a move has two files, and until now only the source was guarded. A destination
+    # that has moved since the patch was cut is the same hazard as a source that has, and it
+    # is worse in one way: the move lands a row in a file nobody checked. to_sha is the blob
+    # sha of the destination at the cut, so the check is on the file's bytes, not on a count.
+    import hashlib as _hash
+    for m in moves:
+        want_sha = (m.get('to_sha') or '').strip()
+        if not want_sha:
+            continue
+        to_path = os.path.join(REPO, 'data', 'cities', m['to_city'] + '.json')
+        with open(to_path, 'rb') as fh:
+            blob = b'blob %d\0' % os.path.getsize(to_path) + fh.read()
+        got = _hash.sha1(blob).hexdigest()
+        if got != want_sha:
+            problems.append('%s has moved since the patch was cut: to_sha %s, now %s'
+                            % (m['to_city'], want_sha[:9], got[:9]))
+
     if problems:
         for pr in problems[:20]:
             print('REFUSING: %s' % pr, file=sys.stderr)
@@ -261,8 +311,16 @@ def main(argv):
     moved = {}
     for m in moves:
         drop.setdefault(m['from_city'], set()).add(m['row'])
-        row = dict(m['full_row'])
-        row['city'] = docs[m['to_city']][1][0].get('city') or row.get('city')
+        # The row being moved is the row in the source file at the index the patch names, so a
+        # patch need not carry it: full_row is accepted when it is there, and the file's own row
+        # is used when it is not. The name at that index was checked above, which is what makes
+        # reading it here safe.
+        row = dict(m.get('full_row') or docs[m['from_city']][1][m['row']])
+        # The destination file's own city value is the default, but a patch may state the
+        # value outright (city_field_after): a row that arrives labelled with its source city
+        # is a wrong-geography row created by a fix for a wrong-geography row.
+        row['city'] = ((m.get('city_field_after') or '').strip()
+                       or docs[m['to_city']][1][0].get('city') or row.get('city'))
         moved.setdefault(m['to_city'], []).append(row)
 
     for c, idxs in drop.items():
