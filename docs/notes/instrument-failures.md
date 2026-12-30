@@ -17,10 +17,24 @@ read "candidates left 0 of 624" with 50 rows sitting unread. A pool that reads z
 about the filter before it is a claim about the data.
 
 ## A shape standing in for an identity
-Rows were counted as unanchored because their link was a `/maps/search/` URL, when 635 of
-those URLs carried a `query_place_id` and were anchored. The unanchored population was 88,
-not 723. The test is whether the link carries a place id, not whether it looks like a place
-URL.
+Rows were counted as unanchored because their link was not a `/maps/place/` URL, and anchored
+because it was. Neither shape is the identity. Of the 723 Google rows that carry no ChIJ id,
+635 are `/maps/place/` URLs whose identity is a feature id after `!1s` (`0x..:0x..`) and 88 are
+`/maps/search/` URLs with no id of any kind. The applier's own test - a place URL or a ChIJ -
+already accepted the 635, so the unanchored population is 88, not 723. The test is whether the
+row carries a place identity, not whether the link looks like a place page.
+
+The same mistake one level down: a count of "no ChIJ anywhere" then read 11,705 rows, of which
+10,982 are district and other-provider rows that never had a Google link and were never meant
+to. Three questions, three populations, and only the third one orders work.
+
+## A live file that reads stale for a minute after a push
+Surat and Brussels landed, the build stamp read 689, and github.io still served the previous
+city files. raw.githubusercontent.com had the new rows about 45 seconds earlier. A stale Pages
+read after a push is a deploy in flight, not a failed write, and the difference matters because
+the natural response to "the write did not land" is to apply the patch again. A double-applied
+fill is harmless; a double-applied replace is not. Prove the commit on raw first, then look at
+Pages for the render.
 
 ## A fetch that succeeded and a lookup that missed
 The photo-version map was fetched with a 200 and every photo URL still went out without a

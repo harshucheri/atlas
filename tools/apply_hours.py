@@ -73,7 +73,16 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # 31 Dec: a fill whose link does not carry the row's own place id must say which
             # place page it was read from. That is the difference between a method and a
             # shortcut: Surat filled 58 rows from a name search and none of them said so.
-            'resolved_place_id'}
+            'resolved_place_id',
+            # 31 Dec: a row the lane read and deliberately did not ship. A row with no week and
+            # no note is ambiguous between held and never read, and those are the two states
+            # that most need telling apart: one deserves a re-read first and the other does not.
+            # `hold` names the kind, `why` says what was seen. The row carries both.
+            'hold'}
+# The kinds a hold may be. A hold whose kind is not on this list is refused rather than
+# written, for the same reason an unrecognised patch key is: a hold nobody can group is a
+# silence with a label on it, and the whole point of the field is that it can be counted.
+HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -108,7 +117,7 @@ for r in rows:
     _p = _pid(r.get('link'))
     if _p:
         by_pid.setdefault(_p, r)
-applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]
+applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
@@ -156,6 +165,34 @@ for pr in d['rows']:
     # and a name is how a week ends up on the wrong business. Such a row may still be filled
     # if the patch says which place page it was read from, and that id is written onto the
     # row so the next reader can check it.
+    # A held row ships no week and says why. It is written before the anchor test, because a
+    # hold is a statement about a row rather than a fill: refusing an unanchored hold would
+    # turn the one outcome that needs no identity into the one that is silently skipped.
+    _hold = str(pr.get('hold') or '').strip()
+    if _hold:
+        if _hold not in HOLD_KINDS:
+            raise SystemExit('%s: hold %r is not a kind this applier writes: %s'
+                             % (r.get('name') or pr.get('link'), _hold, ', '.join(sorted(HOLD_KINDS))))
+        if 'hours_week' in pr:
+            raise SystemExit('%s: the row is held (%s) and the patch also carries a week - a held row '
+                             'ships no week, and a patch that says both cannot be read'
+                             % (r.get('name') or pr.get('link'), _hold))
+        _why = str(pr.get('why') or '').strip()
+        if not _why:
+            raise SystemExit('%s: the row is held (%s) with no why - a hold without the reason is a '
+                             'silence with a label on it'
+                             % (r.get('name') or pr.get('link'), _hold))
+        r['hours_hold'] = _hold
+        r['hours_note'] = 'held (%s): %s' % (_hold, _why)
+        r['last_checked'] = TODAY
+        holds.append((r.get('name') or pr.get('link'), _hold))
+        applied += 1
+        # touched is what decides whether the file is written at all: a hold changes the row, so
+        # a batch of holds with nothing else in it must still save. Without this the run printed
+        # its hold line and then refused to write, which is this lane's oldest failure wearing a
+        # new hat.
+        touched += 1
+        continue
     _l = str(pr.get('link') or '')
     _anchored = ('/maps/place/' in _l) or bool(re.search(r'ChIJ[A-Za-z0-9_-]{10,}', _l))
     _rid = str(pr.get('resolved_place_id') or '').strip()
@@ -184,6 +221,11 @@ for pr in d['rows']:
         if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
             r['google_hours_week']=old
         r['hours_week']=new
+        # A week lands, so a hold on this row is spent. Leaving hours_hold behind would mark a
+        # filled row as held, and leaving a "held (...)" note behind would contradict the week
+        # the row now carries. The patch's own note still wins where it states one.
+        if r.pop('hours_hold', None) and str(r.get('hours_note') or '').startswith('held ('):
+            r.pop('hours_note', None)
         applied+=1
     if pr.get('source'): r['hours_source']=pr['source']
     # A patch may name the source field directly. Frankfurt and Granada, 30 Dec,
@@ -258,6 +300,14 @@ summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_da
            f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
 print(summary)
 _mode = str(d.get('mode') or '').strip().lower()
+if holds:
+    _k={}
+    for _n,_h in holds:
+        _k[_h]=_k.get(_h,0)+1
+    print('%s: %d row(s) held, not filled: %s'
+          % (city, len(holds), ', '.join('%s %d' % (h,n) for h,n in sorted(_k.items()))))
+    for _n,_h in holds[:6]:
+        print('  HELD (%s): %s' % (_h, _n))
 if unanchored:
     print('%s: %d fill row(s) refused - no place id in the link and no resolved_place_id:'
           % (city, len(unanchored)))

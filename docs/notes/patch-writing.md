@@ -213,3 +213,25 @@ row is gone or its price moved, and either way the judgement call recorded in th
 note needs a person to say what happened to it. The apply log prints how many notes
 were carried and how many the patch replaced, so the count is on the record rather
 than assumed.
+
+## A row the lane read and did not ship
+
+Filled and not-filled were the only two outcomes anyone counted, and not-filled was never
+broken down. That made two very different rows identical on the file: a row read and
+deliberately held back, and a row never read at all. One deserves a re-read first; the other is
+simply next in the queue.
+
+A patch marks a hold with `hold` (the kind) and `why` (what was seen). The kinds are
+`needs_human_read`, `incomplete_label_set`, `empty_table`, `duplicate_name` and `already_done`.
+`apply_hours.py` writes `hours_hold` and a `held (<kind>): <why>` note onto the row, counts it as
+a row the run wrote, and touches the file so a batch of nothing but holds still saves.
+
+The contract is strict on purpose. A hold without a `why` is refused, a kind outside the five is
+refused, and a row that carries both a hold and a `hours_week` is refused: a held row ships no
+week, and a patch that says both cannot be read. When a later patch fills a held row, the
+applier clears `hours_hold` and the `held (...)` note, so a filled row never carries a stale
+hold.
+
+The count to report is therefore three numbers, not a rate: filled, named-empty (read, page has
+no hours table) and held (read, deliberately not shipped). A row with neither a week nor a note
+is unambiguously never read.
