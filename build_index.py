@@ -14,6 +14,11 @@ the row's own category, never a classifier index.
 """
 import json, os, re, subprocess, sys, time, glob, collections, unicodedata
 
+# One key function, shared with app.js: a menu file is named for the row's identity
+# (place id, district slug, zomato slug, folded link), not its position.
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
+from menukey import menu_key
+
 # --- hours parser gate ------------------------------------------------------
 # The opening-hours parser decides what a page says a venue's week is. A change
 # to it must not reach a build without the fixed regression set passing, so the
@@ -381,10 +386,19 @@ def sync_menu_files(root, verbose=True):
                 if name.endswith('.json'):
                     present[name] = os.path.join(d, name)
         keep = set()
+        keyless = 0
         for pos, r in enumerate(rows):
             if not isinstance(r, dict):
                 continue
-            name = str(pos) + '.json'
+            # The file is named for the row's key, not its position: a deletion must not move
+            # a menu onto another venue. A row with no link has no key and gets no file; the
+            # app cannot ask for it either, so writing one would be a file nothing reads.
+            mk = menu_key(r)
+            if not mk:
+                if isinstance(r.get('menu'), list) and r.get('menu'):
+                    keyless += 1
+                continue
+            name = mk + '.json'
             menu = r.get('menu')
             if isinstance(menu, list) and menu:
                 keep.add(name)
@@ -614,23 +628,26 @@ def verify_menu_files(root):
             menu = r.get('menu')
             if not (isinstance(menu, list) and menu):
                 continue
-            fp = os.path.join(root, 'data', 'menus', slug, str(pos) + '.json')
+            mk = menu_key(r)
+            if not mk:
+                continue
+            fp = os.path.join(root, 'data', 'menus', slug, mk + '.json')
             if not os.path.exists(fp):
-                bad.append('%s/%d.json missing for row %s' % (slug, pos, (r.get('n') or r.get('name') or '?')))
+                bad.append('%s/%s.json missing for row %s' % (slug, mk, (r.get('n') or r.get('name') or '?')))
                 continue
             try:
                 got = json.load(open(fp, encoding='utf-8'))
             except ValueError:
-                bad.append('%s/%d.json unreadable' % (slug, pos))
+                bad.append('%s/%s.json unreadable' % (slug, mk))
                 continue
             if got != menu:
-                bad.append('%s/%d.json lags its row' % (slug, pos))
+                bad.append('%s/%s.json lags its row' % (slug, mk))
     if bad:
         print('menu fragments disagree with their rows: %d' % len(bad))
         for line in bad[:20]:
             print(' ', line)
         return 1
-    print('menu fragments: every row\'s array is the file at its position')
+    print('menu fragments: every row\'s array is the file named for its key')
     return 0
 
 

@@ -11,6 +11,9 @@ the row copy wrong - which is how a withdrawn veg mark came back.
 """
 import collections, glob, json, os, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from menukey import menu_key  # a menu file is named for its row's key, not its position
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -43,7 +46,11 @@ def city(slug, verbose=False):
     for i, r in enumerate(rows):
         if not isinstance(r, dict) or not r.get('has_menu'):
             continue
-        path = os.path.join(ROOT, 'data', 'menus', slug, f'{i}.json')
+        mk = menu_key(r)
+        if not mk:
+            missing += 1
+            continue
+        path = os.path.join(ROOT, 'data', 'menus', slug, mk + '.json')
         if not os.path.exists(path):
             missing += 1
             continue

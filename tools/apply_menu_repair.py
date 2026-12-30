@@ -23,6 +23,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from menukey import menu_key  # the file is named for the row's key, not its position
+
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -91,7 +94,12 @@ def main():
         if i != idx:
             print('note: patch i %r differs from row %r; the app fetches <row>.json, '
                   'so the row index wins' % (i, idx))
-        mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
+        _mk = menu_key(row)
+        if not _mk:
+            print('REFUSING %s (row %s): no link, no menu key' % (v.get('venue'), idx), file=sys.stderr)
+            refused += 1
+            continue
+        mp = os.path.join(REPO, 'data', 'menus', city, _mk + '.json')
         # A diet-mark repair may only move diet marks. If the patch would add, drop or
         # reprice a dish against the file the app fetches, the slice is not a mark repair
         # and the venue is refused rather than written - a repair that quietly restores a

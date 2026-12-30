@@ -3,6 +3,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from menukey import menu_key  # the file is named for the row's key, not its position
+
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 patch_path = sys.argv[1]
 apply = '--apply' in sys.argv
@@ -543,7 +546,11 @@ if not apply:
     print('dry run; nothing written')
     sys.exit(0)
 cityfile.write(city_path, doc, dump, expected=len(items), changed=len(items))
-mp = os.path.join(REPO, 'data', 'menus', city, str(idx) + '.json')
+_mk = menu_key(row)
+if not _mk:
+    print('REFUSING: %s row %s has no link, so it has no menu key' % (city, idx), file=sys.stderr)
+    sys.exit(3)
+mp = os.path.join(REPO, 'data', 'menus', city, _mk + '.json')
 os.makedirs(os.path.dirname(mp), exist_ok=True)
 open(mp, 'w', encoding='utf-8').write(json.dumps(items, ensure_ascii=False, indent=0) + '\n')
 pr = os.path.join(REPO, 'tools', 'menu', 'pagereads', city,

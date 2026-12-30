@@ -20,6 +20,9 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import cityfile  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from menukey import menu_key  # a menu file is named for its row's key, not its position
+
 REPO = os.path.dirname(HERE)
 
 
@@ -42,7 +45,10 @@ def row_items(row, city, index):
     items = row.get('menu')
     if isinstance(items, list) and items:
         return items
-    path = os.path.join(REPO, 'data', 'menus', city, str(index) + '.json')
+    mk = menu_key(row)
+    if not mk:
+        return []
+    path = os.path.join(REPO, 'data', 'menus', city, mk + '.json')
     if os.path.exists(path):
         try:
             loaded = json.load(open(path, encoding='utf-8'))

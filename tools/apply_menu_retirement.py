@@ -25,6 +25,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 import patch_counts
+from menukey import menu_key  # the file is named for the row's key, not its position
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -52,7 +53,15 @@ def main():
     problems, plans = [], []
     for v in venues:
         city, row_i, venue = v['city'], v['row'], v['venue']
-        mp = os.path.join(REPO, 'data', 'menus', city, str(row_i) + '.json')
+        # The file is named for the row's key, so the row is read before the path is built.
+        _cp = os.path.join(REPO, 'data', 'cities', city + '.json')
+        _rows = cityfile.load(_cp)[1]
+        _row = _rows[row_i] if isinstance(row_i, int) and 0 <= row_i < len(_rows) else None
+        _mk = menu_key(_row) if isinstance(_row, dict) else ''
+        if not _mk:
+            problems.append('%s %s: no row or no link there, so no menu key' % (city, row_i))
+            continue
+        mp = os.path.join(REPO, 'data', 'menus', city, _mk + '.json')
         if not os.path.exists(mp):
             problems.append('%s %s: no menu file at %s' % (city, row_i, mp))
             continue

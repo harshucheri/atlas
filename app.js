@@ -788,11 +788,67 @@ async function loadPhotos(slug) {
 /* A menu is its own small file, one per place, fetched only when the place
    page opens. Menus were 85% of a city file's weight (Bengaluru 641 KB gzipped
    against 84 KB without them) and the list never needs them. */
-async function loadMenu(slug, i) {
-  const key = slug + ':' + i;
+/* The menu key, JavaScript half. Same function as tools/menukey.py, and the two
+   are checked against each other over every row by tests/menu_key_check.py.
+
+   A menu file is named for the row's identity, not its position, so deleting a
+   row cannot move a menu onto another venue. The row carries no place_id field;
+   what it carries is a link, which is what the app already uses as a row's
+   identity elsewhere (rowLinkKey, photoKeys). The key comes off the link:
+
+     p-<google place id>   query_place_id= / place_id:
+     d-<district slug>     district.in/dining/<city>/<venue>
+     z-<zomato slug>       zomato.com/<city>/<venue>
+     o-<fold>-<hash8>      anything else, hash over the whole fold
+
+   If this and the Python side drift by one character the app 404s on every
+   menu, which is why the check exists. */
+
+const MENU_PID = /(?:query_)?place_id[:=]([A-Za-z0-9_-]+)/;
+const MENU_DISTRICT = /district\.in\/dining\/[^/?#]+\/([^/?#]+)/i;
+const MENU_ZOMATO = /zomato\.com\/[^/?#]+\/([^/?#]+)/i;
+
+function menuFold(s) {
+  return String(s == null ? '' : s).trim()
+    .replace(/^https?:\/\//i, '')
+    .split('#')[0].split('?')[0]
+    .replace(/\/+$/, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function menuHash8(s) {
+  let x = 2166136261;
+  for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); }
+  return (x >>> 0).toString(16).padStart(8, '0');
+}
+
+function menuKey(row) {
+  const link = String((row && row.link) || '').trim();
+  if (!link) return '';
+  let m = MENU_PID.exec(link);
+  if (m) return 'p-' + m[1].toLowerCase();
+  m = MENU_DISTRICT.exec(link);
+  if (m) return 'd-' + menuFold(m[1]);
+  m = MENU_ZOMATO.exec(link);
+  if (m) return 'z-' + menuFold(m[1]);
+  const f = menuFold(link);
+  if (!f) return '';
+  if (f.length <= 60) return 'o-' + f;
+  return 'o-' + f.slice(0, 60) + '-' + menuHash8(f);
+}
+
+/* A menu file is named for the row's identity, not its position in the city
+   file, so deleting a row cannot move a menu onto another venue. No positional
+   fallback: a fallback would re-open exactly the bug this replaced. */
+async function loadMenu(slug, row) {
+  const mk = menuKey(row);
+  if (!mk) return null;
+  const key = slug + ':' + mk;
   if (state.menus.has(key)) return state.menus.get(key);
   if (state.menuLoading.has(key)) return state.menuLoading.get(key);
-  const p = fetch(dq('data/menus/' + slug + '/' + i + '.json'))
+  const p = fetch(dq('data/menus/' + slug + '/' + mk + '.json'))
     .then(res => (res.ok ? res.json() : null))
     .catch(() => null)
     .then(d => { state.menus.set(key, d); return d; })
@@ -5374,7 +5430,7 @@ async function renderPlace(slug, rawIdx) {
   else if (/^a\d+$/.test(String(rawIdx))) { i = String(rawIdx); row = addedFor(entry.slug)[Number(i.slice(1))] || null; }
 
   if (row && row.has_menu && !Array.isArray(row.menu)) {
-    const got = await loadMenu(entry.slug, i);
+    const got = await loadMenu(entry.slug, row);
     if (got) row.menu = got;
   }
   if (token !== routeToken) return;

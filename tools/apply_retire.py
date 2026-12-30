@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+from menukey import menu_key  # a menu file is named for its row's key, not its position
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLACE_ID = re.compile(r'place_id[=:]([A-Za-z0-9_-]{10,})')
@@ -31,49 +32,24 @@ def key(link):
 
 
 
-def renumber_menus(city, retired_idxs):
-    """Move every menu file down by the number of retired rows below it.
+def drop_retired_menus(city, keys):
+    """Delete the menu file of each retired row, and nothing else.
 
-    Menus are fetched as data/menus/<city>/<i>.json where i is the row's array position, so a
-    deletion shifts every menu under it. The move is two-phase - everything to a temp name
-    first, then into place ascending - because a one-pass rename walks into files that have not
-    moved yet and overwrites them. That is not a theory: a descending pass on this tree on 30
-    December damaged menu files, and they had to be restored from git. A menu that belongs to a
-    retired row is dropped with it.
+    A menu file is named for its row's own key, not its array position, so a deletion cannot
+    move any other file: there is nothing to renumber. That is the whole point of the rename.
+    The retired row's own file goes with it, because the venue it belonged to is not in the
+    tree any more and a file nothing can fetch is just weight.
     """
     d = os.path.join(REPO, 'data', 'menus', city)
-    if not os.path.isdir(d):
-        return (0, 0)
-    paths = {}
-    for name in os.listdir(d):
-        stem = name[:-5]
-        if name.endswith('.json') and stem.isdigit():
-            paths[int(stem)] = os.path.join(d, name)
-    if not paths:
-        return (0, 0)
-    retired = set(int(i) for i in retired_idxs)
-    plan = {}
-    for i in paths:
-        if i in retired:
-            continue
-        plan[i] = i - sum(1 for r in retired if r < i)
-    tmp = {}
-    for i, path in paths.items():
-        t = path + '.shift'
-        os.rename(path, t)
-        tmp[i] = t
-    moved = 0
-    for i in sorted(plan):
-        os.rename(tmp[i], os.path.join(d, '%d.json' % plan[i]))
-        moved += 1
     dropped = 0
-    for i, t in tmp.items():
-        if i not in plan and os.path.exists(t):
-            os.remove(t)
+    for mk in keys:
+        path = os.path.join(d, mk + '.json')
+        if os.path.exists(path):
+            os.remove(path)
             dropped += 1
-    print('  menus %-12s %d files -> %d moved, %d dropped with their rows'
-          % (city, len(paths), moved, dropped))
-    return (moved, dropped)
+    if dropped:
+        print('  menus %-12s %d file(s) dropped with their rows' % (city, dropped))
+    return dropped
 
 
 def main(argv):
@@ -136,13 +112,18 @@ def main(argv):
         print('  retire %-10s row %3d  %s' % (r['city'], r['row'], (r['name'] or '')[:50]))
     for city, (p, doc, rows, dump, shape) in plans.items():
         before = len(rows)
+        doomed = []
         for i in sorted(drop.get(city, []), reverse=True):
+            if 0 <= i < len(rows):
+                mk = menu_key(rows[i])
+                if mk:
+                    doomed.append(mk)
             rows.pop(i)
         print('%-12s %d -> %d' % (city, before, len(rows)))
         if a.apply and drop.get(city):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
-            # the rows are gone, so every menu below them has moved up
-            renumber_menus(city, sorted(drop[city]))
+            # the row's own menu file goes with it; nothing else moves
+            drop_retired_menus(city, doomed)
     json.dump(records, open('/tmp/retire-records.json', 'w'), ensure_ascii=False, indent=1)
     print('records written to /tmp/retire-records.json')
     print('written' if a.apply else 'dry run; nothing written')

@@ -20,30 +20,84 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 BASELINE = os.path.join(HERE, 'menu', 'no-source-baseline.json')
 
+sys.path.insert(0, HERE)
+from menukey import menu_key  # a fragment is named for its row's key, not its position
+
 
 _ROWS = {}
+_KEYS = {}
 
 
-def row_at(city, pos):
-    """The city-file row a fragment is served for.
-
-    A fragment is fetched by position (loadMenu asks for <slug>/<pos>.json), so the
-    row at that position is the fragment's owner. The row records where its deck
-    came from in menu_source or menu_from; that is a real attribution, and it is
-    the one that survives a regeneration because the build now derives every
-    fragment from its row.
-    """
+def rows_of(city):
     if city not in _ROWS:
         try:
             doc = json.load(open(os.path.join(REPO, 'data', 'cities', city + '.json'), encoding='utf-8'))
             _ROWS[city] = doc.get('rows') if isinstance(doc, dict) else doc
         except (OSError, ValueError):
             _ROWS[city] = None
-    rows = _ROWS[city]
-    if not isinstance(rows, list) or not 0 <= pos < len(rows):
-        return None
-    row = rows[pos]
-    return row if isinstance(row, dict) else None
+    return _ROWS[city]
+
+
+def row_for_key(city, mk):
+    """The city-file row a fragment is served for.
+
+    A fragment is named for its row's key (data/menus/<city>/<key>.json), so the row
+    carrying that key is the fragment's owner. The row records where its deck came
+    from in menu_source or menu_from; that is a real attribution, and it is the one
+    that survives a regeneration because the build derives every fragment from its row.
+    """
+    if city not in _KEYS:
+        rows = rows_of(city)
+        table = {}
+        if isinstance(rows, list):
+            for r in rows:
+                if isinstance(r, dict):
+                    k = menu_key(r)
+                    if k:
+                        table.setdefault(k, r)
+        _KEYS[city] = table
+    return _KEYS[city].get(mk)
+
+
+def remap_baseline():
+    """Rewrite the baseline's file names from positions to keys, one entry at a time.
+
+    The baseline is a record of which files had no source on the day it was frozen. A
+    rename must not turn it into a list of names that no longer exist, and regenerating
+    it from a fresh scan would make it a rubber stamp for whatever the tree holds now.
+    So each entry is translated by its own row: position i becomes the key of the row at
+    position i. An entry whose row is gone keeps its old name and is reported.
+    """
+    base = json.load(open(BASELINE, encoding='utf-8'))
+    moved, stuck = 0, []
+    for e in base.get('files', []):
+        parts = e['file'].split('/')
+        if len(parts) != 4 or not parts[3].endswith('.json'):
+            stuck.append(e['file'])
+            continue
+        city, stem = parts[2], parts[3][:-5]
+        if not stem.isdigit():
+            continue  # already a key
+        rows = rows_of(city)
+        pos = int(stem)
+        row = rows[pos] if isinstance(rows, list) and pos < len(rows) else None
+        mk = menu_key(row) if isinstance(row, dict) else ''
+        if not mk:
+            stuck.append(e['file'])
+            continue
+        e['file'] = 'data/menus/%s/%s.json' % (city, mk)
+        e['was'] = 'data/menus/%s/%s.json' % (city, stem)
+        moved += 1
+    base['files'] = sorted(base['files'], key=lambda x: x['file'])
+    base['note'] = base.get('note', '') + (
+        ' Renamed from row positions to row keys on 30 December; each entry was translated by '
+        'its own row, not rescanned.')
+    json.dump(base, open(BASELINE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    open(BASELINE, 'a', encoding='utf-8').write('\n')
+    print('baseline: %d entries translated to keys, %d left as they were' % (moved, len(stuck)))
+    for f in stuck:
+        print('  UNRESOLVED ' + f)
+    return 0
 
 
 def scan():
@@ -59,7 +113,7 @@ def scan():
             continue
         rel = os.path.relpath(f, REPO)
         parts = rel.split(os.sep)
-        row = row_at(parts[2], int(parts[3][:-5]))
+        row = row_for_key(parts[2], parts[3][:-5])
         if row and (row.get('menu_source') or row.get('menu_from')):
             continue
         out.append(rel)
@@ -67,6 +121,8 @@ def scan():
 
 
 def main():
+    if '--remap-baseline' in sys.argv:
+        return remap_baseline()
     sourceless = scan()
     base = json.load(open(BASELINE, encoding='utf-8')) if os.path.exists(BASELINE) else {'files': []}
     known = {e['file'] for e in base.get('files', [])}
