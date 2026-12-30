@@ -469,6 +469,55 @@ def area_name_dupes(root):
     return out
 
 
+def verify_district_slugs(root):
+    """A District venue slug may appear once in a city, and the row must carry it.
+
+    From 30 December the District lane writes district_slug, district_link and
+    district_name on every row it sends, and for a venue that already exists under
+    another source it sends those three as an attach patch rather than a row. The
+    lane believes the build asserts the slug is unique inside a city; this is that
+    assertion, and it was not there before.
+
+    Only the duplicate fails. A District row written before the convention carries no
+    slug - 782 of them link straight at district.in - and refusing those would fail
+    the build over a backlog rather than over a mistake.
+    """
+    dupes, slugged, unslugged = [], 0, 0
+    for path in sorted(glob.glob(os.path.join(root, 'data', 'cities', '*.json'))):
+        base = os.path.basename(path)
+        if base in ('index.json', 'search.json', 'suggest.json', 'geo.json',
+                    'url-only.json', 'url-only-sources.json'):
+            continue
+        try:
+            doc = json.load(open(path, encoding='utf-8'))
+        except (OSError, ValueError):
+            continue
+        rows = doc.get('rows') if isinstance(doc, dict) else doc
+        if not isinstance(rows, list):
+            continue
+        seen = collections.Counter()
+        for r in rows:
+            if not isinstance(r, dict):
+                continue
+            slug = (r.get('district_slug') or '').strip()
+            if slug:
+                seen[slug] += 1
+                slugged += 1
+            elif r.get('source') == 'District':
+                unslugged += 1
+        for slug, n in seen.items():
+            if n > 1:
+                dupes.append('%s: %s on %d rows' % (base[:-5], slug, n))
+    if dupes:
+        print('district slugs repeated inside one city: %d' % len(dupes))
+        for line in dupes[:20]:
+            print(' ', line)
+        return 1
+    print('district slugs: %d rows carry one, none repeated inside a city (%d older District rows carry none)'
+          % (slugged, unslugged))
+    return 0
+
+
 def verify_area_names(root):
     """Refuse a new near-duplicate area name inside one city.
 
@@ -730,6 +779,7 @@ def main():
         rc = verify_stamp(root_dir)
         rc = verify_menu_files(root_dir) or rc
         rc = verify_area_names(root_dir) or rc
+        rc = verify_district_slugs(root_dir) or rc
         return verify_page_script(root_dir) or rc
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
