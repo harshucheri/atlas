@@ -286,8 +286,9 @@ def main(argv):
                 problems.append('%s: a bulk row (%s) in a --curated slice; bulk and curated do not mix'
                                 % (city, want.get('name', '')[:40]))
                 continue
-            if not pid or not pf:
-                problems.append('%s: a patch row names no place_id or no photo_file' % city)
+            if not pid or not (pf or (want.get('frame_note') or '').strip()):
+                problems.append('%s: a patch row names no place_id and no photo_file or frame_note'
+                                % city)
                 continue
             hits = [r for r in rows if place_id(r.get('link')) == pid]
             if len(hits) != 1:
@@ -311,6 +312,8 @@ def main(argv):
                 problems.append('%s: place %s is %r in the tree and %r in the patch'
                                 % (city, pid[:30], row.get('name', '')[:40], want.get('name', '')[:40]))
                 continue
+            if not pf:
+                continue          # a named blank: place id and name are checked, no file to place
             base = os.path.basename(pf)
             want_slug = slug(row.get('name'))
             if not a.curated and not re.fullmatch(re.escape(want_slug) + r'(-\d+)?\.webp', base):
@@ -348,6 +351,23 @@ def main(argv):
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             row = [r for r in rows if place_id(r.get('link')) == pid][0]
+            if not (want.get('photo_file') or '').strip():
+                # A named blank: the lane's blanks record says why the row has no frame, and a
+                # reason that lives only in the patch is the defect the hours lane hit - the row
+                # looks unexamined to the next pass. Only the note is written; the row keeps
+                # having no photo, which is the state the patch is asserting.
+                v = want.get('frame_note')
+                v = v.strip() if isinstance(v, str) else ''
+                if v and row.get('frame_note') != v:
+                    row['frame_note'] = v
+                    log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
+                                'photo_file': '', 'source_url': '', 'width': 0, 'height': 0,
+                                'bytes': 0, 'sha256': '', 'note_only': True,
+                                'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
+                    noted += 1
+                else:
+                    framed += 1
+                continue
             if (row.get('photo_file') or '').strip():
                 # A note is not an image. An addendum sent after its patch carries frame_note
                 # on a row that is already framed, and this branch used to skip it whole: the
