@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 338,
+ "entries_today": 339,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5923,6 +5923,18 @@
     "photo_file",
     "hours_week"
    ]
+  },
+  {
+   "row": "Hot Curries",
+   "from": "ajmer.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "the District page for this venue returns not-found (checked by the lane on 30 Dec); the link came off the listing card, not from a built slug. One dead link out of 48 in this city; the other 47 returned 200.",
+   "source": "ajmer-drop.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
   }
  ]
 }
