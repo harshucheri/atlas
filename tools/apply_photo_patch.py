@@ -175,11 +175,21 @@ def main(argv):
         return out
 
     def refuse_placeholders(patches):
-        """Hard refusals: a default tile or a shared image never reaches a row."""
+        """Hard refusals: a default tile, a shared image, or no verification line."""
         problems = []
         seen = {}
         for f in patches:
             d = json.load(open(f, encoding='utf-8'))
+            # Main, 30 Dec: no patch is applied without a line saying how many rows
+            # were verified by name against the page title and how many failed. A
+            # bare list carries no such line, so it is held and asked about rather
+            # than applied on trust - a clean zero with nothing behind it is the
+            # fault that has cost this atlas the most.
+            _v = verification(d, f)
+            if _v is None:
+                problems.append('%s carries no verification line (counts.page_title_checked '
+                                'and counts.page_title_mismatch) - held, not applied'
+                                % os.path.basename(f))
             rows = d.get('rows') if isinstance(d, dict) else d
             for want in rows or []:
                 pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
@@ -201,8 +211,9 @@ def main(argv):
     if _placeholder_problems:
         for pr in _placeholder_problems[:20]:
             print('REFUSING: %s' % pr, file=sys.stderr)
-        print('REFUSING: %d default-tile or shared-image problem(s); nothing was written'
-              % len(_placeholder_problems), file=sys.stderr)
+        print('REFUSING: %d problem(s) with this patch - an unverified patch, a default '
+              'tile or a shared image; nothing was written' % len(_placeholder_problems),
+              file=sys.stderr)
         return 3
     for f in a.patch:
         d = json.load(open(f, encoding='utf-8'))
