@@ -115,13 +115,19 @@ _PID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 def _pid(s):
     m = _PID.search(s or '')
     return m.group(1) if m else None
-by={r.get('link'):r for r in rows}
+# A link or a place id that names more than one row is not a key, it is a question. Both maps hold
+# every candidate so the loop can refuse rather than pick. Before this, by_pid kept the first row
+# with an id and by kept the last with a link, so the same patch could reach either end of a
+# duplicate pair depending on which way it arrived.
+by_link={}
 by_pid={}
 for r in rows:
+    by_link.setdefault(r.get('link'), []).append(r)
     _p = _pid(r.get('link'))
     if _p:
-        by_pid.setdefault(_p, r)
+        by_pid.setdefault(_p, []).append(r)
 applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]
+targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
@@ -131,13 +137,31 @@ for pr in d['rows']:
         raise SystemExit('%s: patch carries keys this applier does not consume: %s - refusing rather than dropping them'
                          % (pr.get('name') or pr.get('link'), ', '.join(sorted(unknown))))
 
-    r=by_pid.get((pr.get('place_id') or '').strip() or _pid(pr.get('link')) or '')
-    if r is None:
-        r=by.get(pr['link'])
-    if r is None:
-        cand=[x for x in rows if x.get('name')==pr['name']]
-        if cand: r=cand[0]
-        else: missing.append(pr.get('name') or pr['link']); continue
+    _key = (pr.get('place_id') or '').strip() or _pid(pr.get('link')) or ''
+    cand = by_pid.get(_key, []) if _key else []
+    if not cand:
+        cand = by_link.get(pr.get('link'), [])
+    if not cand:
+        cand = [x for x in rows if x.get('name')==pr['name']]
+    if not cand:
+        missing.append(pr.get('name') or pr['link']); continue
+    # One patch row, more than one possible target: the applier cannot know which row the week
+    # belongs to, and picking one is a guess dressed as a write. Refuse and name them.
+    if len(cand) > 1:
+        raise SystemExit('%s: this row matches %d rows in the file%s - refusing rather than choosing '
+                         'one. The rows are %s'
+                         % (pr.get('name') or pr['link'], len(cand),
+                            ' on the same link' if by_link.get(pr.get('link')) and len(by_link.get(pr.get('link'), []))>1 else ' on the same name',
+                            '; '.join(repr(x.get('name')) for x in cand[:4])))
+    r = cand[0]
+    # Two patch rows, one target: the second write lands on a row the first already wrote, and the
+    # run still counts two changes. Mumbai's KidZania pair did exactly this and reported 51 changed
+    # over 50 rows. The count was structurally incapable of being wrong, so the refusal lives here.
+    if id(r) in targets:
+        raise SystemExit('%s and %s both resolve to the same row (%r) - refusing: one patch row per '
+                         'row, or the second write is invisible and the first row is written twice'
+                         % (targets[id(r)], pr.get('name') or pr['link'], r.get('name')))
+    targets[id(r)] = pr.get('name') or pr['link']
     # A conversion patch names the bad value it was cut against. A row whose week has
     # moved since then is refused rather than overwritten: the patch corrects one named
     # fault, it is not a general write.
