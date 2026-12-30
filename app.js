@@ -1444,6 +1444,13 @@ function passes(r) {
      not spend a reader's attention on a place that has shut. Deleting the field
      reopens the place. */
   if (r && r.closed === true) return false;
+  /* His ruling, 30 Dec: "no 700 and 1000 is strict", "if it will cross such
+     reviews then only tell me", "i am fine avoiding it". So the bar is not an
+     order any more, it is the list: a place that does not clear it is not drawn,
+     and a row with no review count goes with the rest because meetsFloor is
+     already false for it. The row keeps its page and search still finds it - this
+     decides what the list draws, nothing else. */
+  if (!meetsFloor(r)) return false;
   const f = state.filters;
   /* The rating floor is for rated places. A sight with no rating did not fail
      it: it has no number at all, because it came from an encyclopaedia rather
@@ -3847,7 +3854,10 @@ async function renderCity(slug, tab, area) {
     if (rest > 0) line += ' The rest sit below the line.';
     return line;
   };
-  const floorNote = h('p', { class: 'floornote', style: 'margin:6px 0 0;font-size:12.5px;color:rgba(0,0,0,.55)' }, floorLine());
+  /* The line explained rows drawn under the bar. Nothing is drawn under the bar
+     now, so it is gone rather than left saying "0 of 76 clear" over an empty
+     tab; the empty state below says what is being held back and why. */
+  const floorNote = null;
   view.append(h('div', { class: 'stickybar' }, viewSwitch, crumb, tabs, picker, bar, floorNote), list);
   document.body.append(toTop);
 
@@ -4027,13 +4037,22 @@ async function renderCity(slug, tab, area) {
       rail.innerHTML = ''; rail.hidden = true;
       list.append(h('div', { class: 'empty' },
         h('h2', null, `No ${label} here yet`),
-        h('p', null, KIND_FLOOR[canonKind(kind)]
-          ? `Nothing in ${entry.city} is filed under ${label} yet. A place under the bar still appears here, so this tab is empty because the city has none, not because the bar hid them.`
-          : `Nothing in ${entry.city} is filed under ${label} yet.`)));
+        h('p', null, `Nothing in ${entry.city} is filed under ${label} yet.`)));
       return;
     }
     if (!shown.length) {
       rail.innerHTML = ''; rail.hidden = true;
+      /* The bar is the list now, so a city can hold rows and draw none. That is
+         not an empty tab and must not read as one: say how many places are being
+         held back and why, in plain words, because a blank page looks like a bug
+         and this is a decision. */
+      const heldByBar = tabRows.filter(r => !meetsFloor(r)).length;
+      if (heldByBar === tabRows.length) {
+        list.append(h('div', { class: 'empty' },
+          h('h2', null, 'No place here clears the bar yet'),
+          h('p', null, `${num(heldByBar)} ${heldByBar === 1 ? 'place is' : 'places are'} held back: ${heldByBar === 1 ? 'it does' : 'they do'} not carry a rating and review count that clear the line. ${heldByBar === 1 ? 'It keeps its page' : 'They keep their pages'}, and search still finds ${heldByBar === 1 ? 'it' : 'them'}.`)));
+        return;
+      }
       /* The veg filter is driven by printed marks. Where no menu in this city
          carries one, the filter has nothing to answer from, and an empty list
          would read as a bug rather than as the data being thin. Say which it is,
