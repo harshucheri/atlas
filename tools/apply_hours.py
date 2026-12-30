@@ -49,7 +49,20 @@ assert ((d.get('applies_to') or '').strip() == city
 p=f'data/cities/{city}.json'
 doc,rows,dump,shape=cityfile.load(p)
 print('layout:',shape)
+# A row is placed by place id first and by link second. Both lanes ship a bare
+# place_id now, and a link can be written three ways (/maps/search/?...query_place_id=,
+# /maps/place/?q=place_id:, and the permalink's !19s form) - keying on the string is how
+# a 68-row merge matched nothing on 30 Dec while reporting a clean zero.
+_PID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
+def _pid(s):
+    m = _PID.search(s or '')
+    return m.group(1) if m else None
 by={r.get('link'):r for r in rows}
+by_pid={}
+for r in rows:
+    _p = _pid(r.get('link'))
+    if _p:
+        by_pid.setdefault(_p, r)
 applied=changed_days=closures=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -60,7 +73,9 @@ for pr in d['rows']:
         raise SystemExit('%s: patch carries keys this applier does not consume: %s - refusing rather than dropping them'
                          % (pr.get('name') or pr.get('link'), ', '.join(sorted(unknown))))
 
-    r=by.get(pr['link'])
+    r=by_pid.get((pr.get('place_id') or '').strip() or _pid(pr.get('link')) or '')
+    if r is None:
+        r=by.get(pr['link'])
     if r is None:
         cand=[x for x in rows if x.get('name')==pr['name']]
         if cand: r=cand[0]
