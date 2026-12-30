@@ -1,0 +1,35 @@
+{
+ "generated": "2026-12-30",
+ "what": "Rows that sit in a city file but belong to a different place, recorded in one list so whichever pass next touches either city reads them as known rather than as a new find. Nothing here is moved or retired: moving a row between city files is a structural change and needs the owner's word. Framing or filling a row that already exists in the file it is in is ordinary work and is not affected by this list.",
+ "row_numbers": "1-based positions in data/cities/<city>.json at the time of writing",
+ "entries": [
+  {
+   "city": "utrecht",
+   "row": 119,
+   "name": "Ribhouse Texas Woudenberg",
+   "place_id": "ChIJm9-PPzlFxkcR9tPkYqUmRa8",
+   "area_field": "Woudenberg",
+   "kind": "eat",
+   "framed": true,
+   "found_by": "the Utrecht photo pass, 30 Dec",
+   "note": "A Woudenberg venue in the Utrecht city file. The area field already says Woudenberg, so the area facet is honest about it and the misbucket is visible rather than hidden."
+  },
+  {
+   "city": "dammam",
+   "row": 26,
+   "name": "King Abdulaziz Center for World Culture - Ithra",
+   "place_id": "ChIJW_eTFRbkST4RftSJXB76nhw",
+   "area_field": "",
+   "kind": "sight",
+   "framed": false,
+   "found_by": "the Dammam hours lane, 30 Dec",
+   "note": "Ithra is in Dhahran, about 15 km from Dammam, and sits in Dammam's file. Its hours were filled because it is in scope for the file it is in. The area field is empty here, so unlike the Utrecht row this one is not visible on the area facet - it reads as a Dammam sight.",
+   "same_place_also_in_file": {
+    "row": 52,
+    "name": "Ithra Museum Galleries",
+    "place_id": "ChIJ9TREl_3lST4RneCQs4wQAIc",
+    "note": "not named by the lane; the same centre in Dhahran, found while recording row 26. Listed here for the same reason."
+   }
+  }
+ ]
+}
