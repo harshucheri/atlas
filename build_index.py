@@ -159,11 +159,23 @@ def shard_letter(s):
 def area_of(row):
     return str(row.get('area_clean') or row.get('area') or '').strip()
 
+# A digit in an area name is not by itself a leak. "16th arrondissement" is how a
+# person says the place, and refusing it kept every Paris chip out of the chip list.
+# What the rule is actually protecting against is an address fragment: a bare
+# postcode, a house number at the front, or a value that is mostly digits. Those
+# are refused; a digit inside a word is not.
+POSTCODE_TOKEN = re.compile(r'(?<![\w])\d{4,6}(?![\w])')
+STREET_NUMBER = re.compile(r'^\s*\d{1,5}\s*(?:[/\-]|\s)\s*\S')
+
+
 def plausible(name):
     s = str(name or '').strip()
     if not s or len(s) > 30 or ',' in s:
         return False
-    if any(ch.isdigit() for ch in s):
+    if s.isdigit() or POSTCODE_TOKEN.search(s) or STREET_NUMBER.match(s):
+        return False
+    digits = sum(1 for ch in s if ch.isdigit())
+    if digits and digits * 2 >= len(s.replace(' ', '')):
         return False
     return not AREA_WORDS.search(s)
 
