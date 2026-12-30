@@ -423,6 +423,77 @@ def sync_menu_files(root, verbose=True):
     return wrote, added, removed, kept_files
 
 
+def _area_key(name):
+    """An area name folded for comparison: case, accents, punctuation, spacing."""
+    s = unicodedata.normalize('NFKD', name)
+    s = ''.join(c for c in s if not unicodedata.combining(c)).casefold()
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+
+def area_name_dupes(root):
+    """Cities where two area values fold to the same key, as (city, key, names)."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(root, 'data', 'cities', '*.json'))):
+        base = os.path.basename(path)
+        if base in ('index.json', 'search.json', 'suggest.json', 'geo.json',
+                    'url-only.json', 'url-only-sources.json'):
+            continue
+        try:
+            doc = json.load(open(path, encoding='utf-8'))
+        except (OSError, ValueError):
+            continue
+        rows = doc.get('rows') if isinstance(doc, dict) else doc
+        if not isinstance(rows, list):
+            continue
+        groups = collections.defaultdict(set)
+        for r in rows:
+            if isinstance(r, dict) and isinstance(r.get('area'), str) and r['area'].strip():
+                groups[_area_key(r['area'])].add(r['area'])
+        for key, names in groups.items():
+            if len(names) > 1:
+                out.append((base[:-5], key, sorted(names)))
+    return out
+
+
+def verify_area_names(root):
+    """Refuse a new near-duplicate area name inside one city.
+
+    Two values in one city that differ only by case, accent, punctuation or
+    spacing are one place with two spellings, and the city page then draws two
+    chips for it. Rotterdam carried Centrum and Rotterdam Centrum; the patch wrote
+    the longer form and seven hotel rows kept the shorter one.
+
+    Today 95 cities already hold pairs of this shape - mostly address lines in
+    non-Latin scripts that fold to the same key, and clearing those belongs to the
+    area-cleaning pass rather than to this check. So the check freezes what exists
+    in tools/area/dupe-baseline.json and fails on anything new, the same way the
+    menu source gate treats its backlog.
+
+    It does not catch every duplicate: Centrum and Rotterdam Centrum differ by a
+    word, not by folding, and a rule for that (one name being a suffix of another)
+    matches 246 pairs in the tree, most of them genuinely different places such as
+    Watthana and Thawi Watthana in Bangkok. A build that refuses those would be
+    wrong far more often than right, so the suffix class stays a reading, not a
+    gate.
+    """
+    found = area_name_dupes(root)
+    path = os.path.join(root, 'tools', 'area', 'dupe-baseline.json')
+    try:
+        base = json.load(open(path, encoding='utf-8'))
+    except (OSError, ValueError):
+        base = {'keys': []}
+    known = set(base.get('keys') or [])
+    new = ['%s: %s' % (c, ' / '.join(n)) for c, k, n in found
+           if '%s\t%s' % (c, k) not in known]
+    if new:
+        print('new near-duplicate area names: %d' % len(new))
+        for line in new[:20]:
+            print(' ', line)
+        return 1
+    print('area names: %d existing folded duplicates, none new' % len(found))
+    return 0
+
+
 def verify_page_script(root):
     """The page must name an app file that exists and is in the repository.
 
@@ -644,6 +715,7 @@ def main():
     if '--verify' in sys.argv[1:]:
         rc = verify_stamp(root_dir)
         rc = verify_menu_files(root_dir) or rc
+        rc = verify_area_names(root_dir) or rc
         return verify_page_script(root_dir) or rc
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
