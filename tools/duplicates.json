@@ -40,6 +40,25 @@
    "same_place_because": "the names and the area say one temple, and both rows carry the same week. What the file does NOT show is one listing: the two links carry different fingerprints (0x3bae15cc5aead55f:0x3408320f99f27d44 against 0x3bae158c9f666051:0x203c12375cab6149) and coordinates about twenty metres apart (12.9420315,77.5681024 against 12.9418463,77.5679632). Two listings for one temple is the likely reading; it is not a proven one.",
    "found_by": "the Bengaluru hours lane, 30 Dec, which filled both rather than leave a known venue blank",
    "note": "Both rows carry the same true week, which is a smaller wrongness than one known venue sitting blank, and the duplicate predates this work. If they are one venue the owner may want one row; nothing is merged here."
+  },
+  {
+   "city": "valletta",
+   "name": "Sciacca Grill",
+   "rows": [
+    {
+     "row": 51,
+     "name": "Sciacca Grill",
+     "has_frame": true
+    },
+    {
+     "row": 96,
+     "name": "Sciacca Grill",
+     "has_frame": false
+    }
+   ],
+   "same_place_because": "the name and the city are identical and the two rows carry different place ids - ChIJ10pdDy1FDhMRcivXt_v4Jrw at row 51 and ChIJkWwjNmlFDhMRSNrhteGuY-s at row 96. Two listings for one restaurant is the likely reading; the file does not prove it, and neither link carries a fingerprint or coordinates to compare.",
+   "found_by": "the Valletta photo lane, 30 Dec, which put the interior on one row and left the other without a frame",
+   "note": "The room stays on row 51 and row 96 carries no frame. A later pass should not read row 96's blank as a frame it still has to find. The lane quoted these as rows 47 and 92; the file has them at 51 and 96."
   }
  ]
 }
