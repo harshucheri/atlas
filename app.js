@@ -26,9 +26,28 @@ function heroURL(u) {
   const s = String(u || '');
   return /[?&=]w\d+$/.test(s) ? s.replace(/=w\d+$/, '=w1200') : s;
 }
+/* A replaced frame keeps its path, so the URL carries the file's own content hash:
+   without it a browser that already holds the old bytes keeps showing them, and a
+   reader who knows the frame was fixed reads that as the fix not landing. The build
+   writes one small map per city; until it arrives a URL simply has no version. */
+const PHOTO_V = Object.create(null);
+const PHOTO_V_LOADING = new Map();
+function loadPhotoVersions(file) {
+  if (PHOTO_V_LOADING.has(file)) return PHOTO_V_LOADING.get(file);
+  const slug = String(file || '').replace(/\.json$/, '');
+  const p = fetch(dq('data/photov/' + slug + '.json'), { cache: 'default' })
+    .then(res => (res.ok ? res.json() : {}))
+    .then(d => { for (const k in d) PHOTO_V[k] = d[k]; return d; })
+    .catch(() => ({}))
+    .finally(() => PHOTO_V_LOADING.delete(file));
+  PHOTO_V_LOADING.set(file, p);
+  return p;
+}
 function photoURL(own) {
   const p = String(own || '').trim().replace(/^\/+/, '');
-  return p ? PHOTO_BASE + p : '';
+  if (!p) return '';
+  const v = PHOTO_V[p];
+  return PHOTO_BASE + p + (v ? '?v=' + v : '');
 }
 function photoLocal(own) {
   const p = String(own || '').trim().replace(/^\/+/, '');
@@ -1024,9 +1043,12 @@ async function loadCity(file) {
   if (state.loading.has(file)) return state.loading.get(file);
   const p = fetch(dq(DATA_DIR + file), { cache: 'default' })
     .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
-    .then(rows => {
+    .then(async rows => {
       const list = (Array.isArray(rows) ? rows : []).map(normalizeRow);
       state.rows.set(file, list);
+      /* The photo versions are waited for, not raced: a frame rendered before the
+         map arrives would go out without its version and be cached that way. */
+      await loadPhotoVersions(file);
       return state.rows.get(file);
     })
     .finally(() => state.loading.delete(file));

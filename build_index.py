@@ -835,6 +835,70 @@ def verify_hours(root):
     return 0
 
 
+PHOTOS_DEFAULT = '/tmp/atlas-photos'
+
+
+def write_photo_versions(root, photos_root=None):
+    """One small map per city: photo file name -> short content hash.
+
+    A replaced frame keeps its path, so a URL without a version lets a browser that
+    already holds the old bytes keep showing them - and a reader who knows the frame
+    was fixed reads that as the fix not landing. The hash is the file's git blob id in
+    the photo repository, which is a content hash and costs one ls-tree rather than a
+    read of 2.6 GB. The app appends it as ?v= to every photo URL.
+    """
+    photos_root = photos_root or os.environ.get('ATLAS_PHOTOS') or PHOTOS_DEFAULT
+    # Not under data/photos/: that tree is gitignored on purpose (photographs live in
+    # their own repo), so a map written there is never committed and never served.
+    out_dir = os.path.join(root, 'data', 'photov')
+    try:
+        listing = subprocess.run(['git', '-C', photos_root, 'ls-tree', '-r', 'HEAD'],
+                                 capture_output=True, text=True, timeout=300).stdout
+    except (OSError, subprocess.SubprocessError) as e:
+        print('photo versions: cannot read %s (%s); nothing written' % (photos_root, e))
+        return 0
+    exts = ('.webp', '.jpg', '.jpeg', '.png')
+    by_city = collections.defaultdict(dict)
+    for line in listing.splitlines():
+        parts = line.split('\t', 1)
+        if len(parts) != 2:
+            continue
+        meta, path = parts
+        if not path.startswith('photos/') or not path.lower().endswith(exts):
+            continue
+        rest = path[len('photos/'):]
+        if '/' not in rest:
+            continue
+        city, name = rest.split('/', 1)
+        if '/' in name:
+            continue
+        bits = meta.split()
+        sha = bits[2][:8] if len(bits) >= 3 else ''
+        if sha:
+            by_city[city][name] = sha
+    if not by_city:
+        print('photo versions: no photo files found in %s; nothing written' % photos_root)
+        return 0
+    os.makedirs(out_dir, exist_ok=True)
+    written = 0
+    for city, files in sorted(by_city.items()):
+        if not os.path.exists(os.path.join(root, 'data', 'cities', city + '.json')):
+            continue
+        path = os.path.join(out_dir, city + '.json')
+        body = json.dumps(dict(sorted(files.items())), ensure_ascii=False,
+                          separators=(',', ':'))
+        old = None
+        try:
+            old = open(path, encoding='utf-8').read()
+        except OSError:
+            pass
+        if old != body:
+            open(path, 'w', encoding='utf-8').write(body)
+            written += 1
+    print('photo versions: %d cities, %d rewritten' % (len(by_city), written))
+    return written
+
+
 def main():
     root_dir = os.path.dirname(os.path.abspath(__file__))
     if '--verify' in sys.argv[1:]:
@@ -844,6 +908,9 @@ def main():
         rc = verify_district_slugs(root_dir) or rc
         rc = verify_hours(root_dir) or rc
         return verify_page_script(root_dir) or rc
+    # Photo versions run before the digest check: a replaced frame changes no data
+    # input, and that is exactly the case the versions exist for.
+    write_photo_versions(root_dir)
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
     except (OSError, ValueError):
