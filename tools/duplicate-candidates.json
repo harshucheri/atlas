@@ -1,0 +1,30 @@
+{
+ "what": "Rows that look like one venue recorded twice. Both rows stand; this file records the pair so a later pass can decide, and nothing here deletes or merges.",
+ "candidates": [
+  {
+   "city": "riyadh",
+   "name": "Boulevard World",
+   "noted": "2026-12-30",
+   "source": "hours-riyadh-15, reported by main",
+   "rows": [
+    {
+     "row": 18,
+     "name": "BOULEVARD WORLD",
+     "kind": "activity",
+     "area": "حي حطين",
+     "link": "https://www.google.com/maps/search/?api=1&query=BOULEVARD+WORLD&query_place_id=ChIJ74TT-jPjLj4R4xUdpM4dmVg",
+     "closes": "00:00"
+    },
+    {
+     "row": 162,
+     "name": "Boulevard World",
+     "kind": "sight",
+     "area": "Al Aqiq",
+     "link": "https://www.google.com/maps/search/?api=1&query=Boulevard+World&query_place_id=ChIJ4TqxoXPjLj4Rj0-3CepNlxY",
+     "closes": "01:00"
+    }
+   ],
+   "why": "One venue in Riyadh with two place ids, two areas and closing times an hour apart; the Al Aqiq address is more likely a mis-geocode than a second site. Both rows stand until someone decides."
+  }
+ ]
+}
