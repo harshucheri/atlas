@@ -424,7 +424,19 @@ def sync_menu_files(root, verbose=True):
 
 
 def _area_key(name):
-    """An area name folded for comparison: case, accents, punctuation, spacing."""
+    """An area name folded for comparison: case, accents, punctuation, spacing.
+
+    Returns '' for anything this fold cannot compare, and a key of '' is never
+    matched against another. The fold keeps only a-z0-9, so an Arabic, Hebrew,
+    Cyrillic, Greek, Thai, Khmer, Bengali, Georgian or Japanese value folds to
+    nothing and so does a blank - which made every such value in a city collide
+    with every other one and with the blank. That produced 45 of the 119 pairs the
+    area lane reviewed, all of them false, and the fault was here rather than in
+    the data. A value with no Latin letters or digits at all is left out: it needs a
+    transliteration, not a fold.
+    """
+    if not isinstance(name, str) or not re.search(r'[A-Za-z0-9]', name):
+        return ''
     s = unicodedata.normalize('NFKD', name)
     s = ''.join(c for c in s if not unicodedata.combining(c)).casefold()
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
@@ -448,7 +460,9 @@ def area_name_dupes(root):
         groups = collections.defaultdict(set)
         for r in rows:
             if isinstance(r, dict) and isinstance(r.get('area'), str) and r['area'].strip():
-                groups[_area_key(r['area'])].add(r['area'])
+                key = _area_key(r['area'])
+                if key:
+                    groups[key].add(r['area'])
         for key, names in groups.items():
             if len(names) > 1:
                 out.append((base[:-5], key, sorted(names)))

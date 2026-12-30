@@ -3060,5 +3060,6 @@
    "question": "one place with two spellings, or two different places?"
   }
  ],
- "not_included": "The suffix class - one name ending in another, 246 pairs, e.g. Watthana / Thawi Watthana, Batununggal / Kecamatan Batununggal. Most are genuinely different places, so it is not a gate and it is not this list."
+ "not_included": "The suffix class - one name ending in another, 246 pairs, e.g. Watthana / Thawi Watthana, Batununggal / Kecamatan Batununggal. Most are genuinely different places, so it is not a gate and it is not this list.",
+ "status": "closed 2026-12-30: the lane reviewed all 119 - 74 real duplicates merged in 9e9fa72f9 (114 rows across 58 cities), 45 false pairs caused by this check folding non-Latin and blank values to the same empty key (fixed in build_index.py, and a key of empty is no longer matched at all), 1 genuinely different place left split (Copenhagen Kobenhavn / Kobenhavn O). The verdicts are in docs/notes/area-dupe-verdicts.md. This file stays as the record of what was asked; the baseline is now empty, so any new folded duplicate fails the build."
 }
