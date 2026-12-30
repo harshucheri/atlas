@@ -322,6 +322,149 @@ def report_dirty_outputs():
         print('    ... and %d more' % (len(rows) - 6))
 
 
+def _menu_style(old):
+    """The style a fragment already uses, so a rewrite keeps its shape.
+
+    Most of the tree is json.dumps(indent=0) and some is one long line. Neither
+    parses differently, but rewriting 600 files from one style into the other
+    buries the real change - which rows moved - in a diff of whitespace.
+    """
+    if old is None:
+        return 'multi'
+    return 'single' if '\n' not in old.strip() else 'multi'
+
+
+def _menu_body(menu, style):
+    if style == 'single':
+        return json.dumps(menu, ensure_ascii=False)
+    return json.dumps(menu, ensure_ascii=False, indent=0) + '\n'
+
+
+def sync_menu_files(root, verbose=True):
+    """Write every menu fragment from the row it belongs to, on every build.
+
+    A fragment is fetched by position: loadMenu(slug, i) asks for
+    data/menus/<slug>/<i>.json where i is the row's place in the city file. So a
+    delete anywhere above a menu row shifts every later row one place and leaves
+    the fragments naming the wrong venues. Mumbai lost one row to the geo pass
+    after its fragments were written and 341 of 344 files ended up one place
+    early, with nothing warning.
+
+    The row is the truth and the fragment is derived from it, in the same run, so
+    a file cannot lag its row. The row's own "i" field is not the key: it is a
+    source index that already disagrees with the position on thousands of rows
+    (all of bengaluru), and the loader does not read it - keying by it would 404
+    on every fallback row.
+
+    A row that carries has_menu but no array is served by whatever file sits at
+    its position; nothing in the tree can rebuild those, so they are counted and
+    left alone rather than guessed at.
+    """
+    wrote = added = removed = kept_files = 0
+    for path in sorted(glob.glob(os.path.join(root, 'data', 'cities', '*.json'))):
+        base = os.path.basename(path)
+        if base in ('index.json', 'search.json', 'suggest.json', 'geo.json',
+                    'url-only.json', 'url-only-sources.json'):
+            continue
+        slug = base[:-5]
+        try:
+            data = json.load(open(path))
+        except (OSError, ValueError):
+            continue
+        rows = data.get('rows') if isinstance(data, dict) else data
+        if not isinstance(rows, list):
+            continue
+        d = os.path.join(root, 'data', 'menus', slug)
+        present = {}
+        if os.path.isdir(d):
+            for name in os.listdir(d):
+                if name.endswith('.json'):
+                    present[name] = os.path.join(d, name)
+        keep = set()
+        for pos, r in enumerate(rows):
+            if not isinstance(r, dict):
+                continue
+            name = str(pos) + '.json'
+            menu = r.get('menu')
+            if isinstance(menu, list) and menu:
+                keep.add(name)
+                fp = present.get(name)
+                old = None
+                if fp:
+                    with open(fp, encoding='utf-8') as fh:
+                        old = fh.read()
+                    try:
+                        if json.loads(old) == menu:
+                            continue
+                    except ValueError:
+                        pass
+                body = _menu_body(menu, _menu_style(old))
+                if fp:
+                    with open(fp, 'w', encoding='utf-8') as fh:
+                        fh.write(body)
+                    wrote += 1
+                else:
+                    os.makedirs(d, exist_ok=True)
+                    with open(os.path.join(d, name), 'w', encoding='utf-8') as fh:
+                        fh.write(body)
+                    added += 1
+            elif r.get('has_menu'):
+                # file-only: the row's only menu source, not rebuildable here
+                if name in present:
+                    keep.add(name)
+                    kept_files += 1
+        for name, fp in present.items():
+            if name not in keep:
+                os.remove(fp)
+                removed += 1
+    if verbose and (wrote or added or removed):
+        print('menu fragments: %d rewritten from their rows, %d added, %d removed as stale, %d file-only left alone'
+              % (wrote, added, removed, kept_files))
+    return wrote, added, removed, kept_files
+
+
+def verify_menu_files(root):
+    """Fail when a fragment disagrees with the row it is served for."""
+    bad = []
+    for path in sorted(glob.glob(os.path.join(root, 'data', 'cities', '*.json'))):
+        base = os.path.basename(path)
+        if base in ('index.json', 'search.json', 'suggest.json', 'geo.json',
+                    'url-only.json', 'url-only-sources.json'):
+            continue
+        slug = base[:-5]
+        try:
+            data = json.load(open(path))
+        except (OSError, ValueError):
+            continue
+        rows = data.get('rows') if isinstance(data, dict) else data
+        if not isinstance(rows, list):
+            continue
+        for pos, r in enumerate(rows):
+            if not isinstance(r, dict):
+                continue
+            menu = r.get('menu')
+            if not (isinstance(menu, list) and menu):
+                continue
+            fp = os.path.join(root, 'data', 'menus', slug, str(pos) + '.json')
+            if not os.path.exists(fp):
+                bad.append('%s/%d.json missing for row %s' % (slug, pos, (r.get('n') or r.get('name') or '?')))
+                continue
+            try:
+                got = json.load(open(fp, encoding='utf-8'))
+            except ValueError:
+                bad.append('%s/%d.json unreadable' % (slug, pos))
+                continue
+            if got != menu:
+                bad.append('%s/%d.json lags its row' % (slug, pos))
+    if bad:
+        print('menu fragments disagree with their rows: %d' % len(bad))
+        for line in bad[:20]:
+            print(' ', line)
+        return 1
+    print('menu fragments: every row\'s array is the file at its position')
+    return 0
+
+
 def sync_service_worker(root):
     """Write the worker's shell from what the page actually references.
 
@@ -464,7 +607,8 @@ def verify_stamp(root):
 def main():
     root_dir = os.path.dirname(os.path.abspath(__file__))
     if '--verify' in sys.argv[1:]:
-        return verify_stamp(root_dir)
+        rc = verify_stamp(root_dir)
+        return verify_menu_files(root_dir) or rc
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
     except (OSError, ValueError):
@@ -472,6 +616,7 @@ def main():
     _digest = _inputs_digest(root_dir)
     if _prev.get('inputs') == _digest:
         print('inputs unchanged since %s; nothing rewritten' % (_prev.get('cut') or 'the last build'))
+        sync_menu_files(root_dir)
         sync_service_worker(root_dir)
         write_stamp_record(_prev.get('cut') or '', _digest, root_dir)
         report_dirty_outputs()
@@ -699,6 +844,7 @@ def main():
     with open(index_path, 'w') as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     slug_guard(entries)
+    sync_menu_files(root_dir)
     bump_page_stamp()
     sync_service_worker(root_dir)
     write_stamp_record(stamp, _digest, root_dir)

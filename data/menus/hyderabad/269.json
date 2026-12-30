@@ -1,583 +1,430 @@
 [
 {
-"item": "Chicken Hot/Sour Soup",
-"dish": "Chicken Hot/Sour Soup",
-"price": 60,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Corn Soup",
-"dish": "Chicken Corn Soup",
-"price": 60,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Clear Soup",
-"dish": "Chicken Clear Soup",
-"price": 60,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
 "item": "Tomato Soup",
 "dish": "Tomato Soup",
-"price": 60,
+"price": 239,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Bahar Spl. Biryani Family Pack",
-"dish": "Bahar Spl. Biryani Family Pack",
-"price": 380,
-"currency": "INR",
-"veg": "unknown",
-"sec": "Food",
-"veg_source": ""
-},
-{
-"item": "Chicken Jumbo Pack(Full Bird)",
-"dish": "Chicken Jumbo Pack(Full Bird)",
-"price": 550,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Family Pack",
-"dish": "Chicken Family Pack",
-"price": 340,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Biryani(2 Pes)",
-"dish": "Chicken Biryani(2 Pes)",
-"price": 300,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Biryani",
-"dish": "Chicken Biryani",
-"price": 170,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "xtra Chicken Piece",
-"dish": "xtra Chicken Piece",
-"price": 100,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mutton Jumbo Pack ('% Kg. Mutton)",
-"dish": "Mutton Jumbo Pack ('% Kg. Mutton)",
-"price": 580,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mutton Family pack",
-"dish": "Mutton Family pack",
-"price": 380,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Double Mutton Single Biryani",
-"dish": "Double Mutton Single Biryani",
-"price": 360,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mutton Biryani",
-"dish": "Mutton Biryani",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mutton Kheema Biryani",
-"dish": "Mutton Kheema Biryani",
-"price": 190,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Fish Bonelosé Bifyanl ~",
-"dish": "Fish Bonelosé Bifyanl ~",
-"price": 490,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Grilled Chicken",
-"dish": "Grilled Chicken",
-"price": 230,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Tandoori Chicken Full",
-"dish": "Tandoori Chicken Full",
-"price": 220,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Tandoori Chicken Half",
-"dish": "Tandoori Chicken Half",
-"price": 150,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Kalmi Kebab (aecs)",
-"dish": "Chicken Kalmi Kebab (aecs)",
-"price": 150,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Tangdi Kebab (arcs)",
-"dish": "Chicken Tangdi Kebab (arcs)",
-"price": 150,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Garlic Kebab (arcs)",
-"dish": "Chicken Garlic Kebab (arcs)",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Tikka Kebab (sPcs)",
-"dish": "Chicken Tikka Kebab (sPcs)",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Fish Tikka Kebab",
-"dish": "Fish Tikka Kebab",
-"price": 190,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mutton Boti Kebab (arcs)",
-"dish": "Mutton Boti Kebab (arcs)",
-"price": 320,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Paneer Tikka (sPcs)",
-"dish": "Paneer Tikka (sPcs)",
-"price": 170,
+"item": "Creamy Palak And Corn Soup",
+"dish": "Creamy Palak And Corn Soup",
+"price": 239,
 "currency": "INR",
 "veg": "veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Subz Shaami Kebab (ePcs)",
-"dish": "Subz Shaami Kebab (ePcs)",
-"price": 170,
+"item": "Murgh Makhana Shorba",
+"dish": "Murgh Makhana Shorba",
+"price": 259,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Marag",
+"dish": "Marag",
+"price": 279,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Kadai Mutton",
-"dish": "Kadai Mutton",
-"price": 240,
+"item": "Paneer Tikka (ai mirch /Pudina)",
+"dish": "Paneer Tikka (ai mirch /Pudina)",
+"price": 449,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Malai Panner Tikka",
+"dish": "Malai Panner Tikka",
+"price": 449,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Baby Corn Chatpata",
+"dish": "Baby Corn Chatpata",
+"price": 449,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Contains Dairy Products -288 Keals Stuffed Mushroom",
+"dish": "Contains Dairy Products -288 Keals Stuffed Mushroom",
+"price": 459,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "See cnee. Karari Mushroom Chatakdaar",
+"dish": "See cnee. Karari Mushroom Chatakdaar",
+"price": 459,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Char Grilled To Retain All The Green",
+"dish": "Char Grilled To Retain All The Green",
+"price": 419,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Ohri’s Lahori Murgh Tikka",
+"dish": "Ohri’s Lahori Murgh Tikka",
+"price": 579,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Hyderabadi",
-"dish": "Mutton Hyderabadi",
-"price": 240,
+"item": "Roasted Chunks Of Boneless Chicken Masaledar Murgh",
+"dish": "Roasted Chunks Of Boneless Chicken Masaledar Murgh",
+"price": 629,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Bahar Spl.Mutton",
-"dish": "Bahar Spl.Mutton",
-"price": 250,
+"item": "A Mutton Seekh Kebab",
+"dish": "A Mutton Seekh Kebab",
+"price": 629,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Ginger Mutton",
-"dish": "Ginger Mutton",
-"price": 240,
+"item": "Pathar Ka Gosht",
+"dish": "Pathar Ka Gosht",
+"price": 649,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Shahi Kurma",
-"dish": "Mutton Shahi Kurma",
-"price": 310,
+"item": "Machhi Tikka",
+"dish": "Machhi Tikka",
+"price": 629,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Machhi Tawa Hara Masala",
+"dish": "Machhi Tawa Hara Masala",
+"price": 679,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Apollo Fish",
+"dish": "Apollo Fish",
+"price": 629,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Mughlai",
-"dish": "Mutton Mughlai",
-"price": 240,
+"item": "Lehsuni Makhan Jhinga",
+"dish": "Lehsuni Makhan Jhinga",
+"price": 729,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton-Do-Pyaza",
-"dish": "Mutton-Do-Pyaza",
-"price": 240,
+"item": "Jhinga Kali Mirch",
+"dish": "Jhinga Kali Mirch",
+"price": 729,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Roast",
-"dish": "Mutton Roast",
-"price": 240,
+"item": "Paneer Lababdar",
+"dish": "Paneer Lababdar",
+"price": 449,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "An Ohri's Classic Malai Paneer Cooked In",
+"dish": "An Ohri's Classic Malai Paneer Cooked In",
+"price": 429,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Patiala Shahi Panner",
+"dish": "Patiala Shahi Panner",
+"price": 449,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "A Paneer Delicacy In Mild & Tasty",
+"dish": "A Paneer Delicacy In Mild & Tasty",
+"price": 429,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "i Subz Kandhari",
+"dish": "i Subz Kandhari",
+"price": 429,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Dum Aloo Benarasi",
+"dish": "Dum Aloo Benarasi",
+"price": 409,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Contains Dairy Products -300 Kcals Mirchi Makai",
+"dish": "Contains Dairy Products -300 Kcals Mirchi Makai",
+"price": 429,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Ohri’s Butter Chicken",
+"dish": "Ohri’s Butter Chicken",
+"price": 529,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Kheema Masala",
-"dish": "Mutton Kheema Masala",
-"price": 160,
+"item": "simmered In Satin Smooth Tomato Gravy, Bagmati",
+"dish": "simmered In Satin Smooth Tomato Gravy, Bagmati",
+"price": 529,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Turkmenistan Murgh",
+"dish": "Turkmenistan Murgh",
+"price": 529,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Chilly Fry",
-"dish": "Mutton Chilly Fry",
-"price": 240,
+"item": "Slow Cooked Chicken In A Gravy Stewed",
+"dish": "Slow Cooked Chicken In A Gravy Stewed",
+"price": 529,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Kheema Peas Masala",
-"dish": "Kheema Peas Masala",
-"price": 160,
+"item": "Perfection In Tomato Gravy And Finished Tandoori",
+"dish": "Perfection In Tomato Gravy And Finished Tandoori",
+"price": 629,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Ohri’s Rogan Josh",
+"dish": "Ohri’s Rogan Josh",
+"price": 629,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Peshawari Kadahi Ghost",
+"dish": "Peshawari Kadahi Ghost",
+"price": 599,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Delicacy Of Tender Lamb Cooked With Onion",
+"dish": "Delicacy Of Tender Lamb Cooked With Onion",
+"price": 629,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Mutton Tikka Masala",
-"dish": "Mutton Tikka Masala",
-"price": 310,
+"item": "Minced Mutton Traditionally Cooked In Jhinga Lababdar",
+"dish": "Minced Mutton Traditionally Cooked In Jhinga Lababdar",
+"price": 699,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Chicken Hyderabadi",
-"dish": "Chicken Hyderabadi",
-"price": 200,
+"item": "Bhuna Mirchi Gosht s99 Tawa Jhinga",
+"dish": "Bhuna Mirchi Gosht s99 Tawa Jhinga",
+"price": 729,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Chicken Tikka Masala",
-"dish": "Chicken Tikka Masala",
-"price": 230,
+"item": "a Jhinga Malai Curry",
+"dish": "a Jhinga Malai Curry",
+"price": 699,
 "currency": "INR",
 "veg": "non-veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Chicken Kashmiri",
-"dish": "Chicken Kashmiri",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Mughlai",
-"dish": "Chicken Mughlai",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Chilly Masala",
-"dish": "Chicken Chilly Masala",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Afghani",
-"dish": "Chicken Afghani",
-"price": 210,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Kadai Chicken",
-"dish": "Kadai Chicken",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Roast",
-"dish": "Chicken Roast",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Dum Ka Chicken Full",
-"dish": "Dum Ka Chicken Full",
-"price": 300,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Dum Ka Chicken Half",
-"dish": "Dum Ka Chicken Half",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Chilly Fry",
-"dish": "Chicken Chilly Fry",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Butter Chicken",
-"dish": "Butter Chicken",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Shahi Kurma",
-"dish": "Chicken Shahi Kurma",
-"price": 230,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Tandoori Chicken Masala",
-"dish": "Tandoori Chicken Masala",
-"price": 230,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Drum Sticks",
-"dish": "Chicken Drum Sticks",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chilly Chicken Manchuria DAW",
-"dish": "Chilly Chicken Manchuria DAW",
-"price": 170,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Cashew Nut Chicken Dry",
-"dish": "Cashew Nut Chicken Dry",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Pepper Chicken Dry",
-"dish": "Pepper Chicken Dry",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Ginger Chicken (Boneless)D/W",
-"dish": "Ginger Chicken (Boneless)D/W",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Manchuria(Boneless)",
-"dish": "Chicken Manchuria(Boneless)",
-"price": 150,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chicken Fried Rice",
-"dish": "Chicken Fried Rice",
-"price": 100,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Egg Fried Rice",
-"dish": "Egg Fried Rice",
-"price": 90,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Zeera Fried Rice",
-"dish": "Zeera Fried Rice",
+"item": "Ohri's Dal Makhani",
+"dish": "Ohri's Dal Makhani",
 "price": 80,
 "currency": "INR",
-"veg": "unknown",
+"veg": "veg",
 "sec": "Food",
-"veg_source": ""
+"veg_source": "guessed"
 },
 {
-"item": "Plain Fried Rice",
-"dish": "Plain Fried Rice",
-"price": 80,
+"item": "Double Temperingwith Red Chilly And Paratha",
+"dish": "Double Temperingwith Red Chilly And Paratha",
+"price": 105,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Tarkari Kesari Biryani",
+"dish": "Tarkari Kesari Biryani",
+"price": 299,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Ginger Fried Rice",
-"dish": "Ginger Fried Rice",
-"price": 80,
+"item": "Cooked In Dum. Subz Pulao",
+"dish": "Cooked In Dum. Subz Pulao",
+"price": 369,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Mixed Soft Noodles",
-"dish": "Mixed Soft Noodles",
+"item": "Murgh Dum Biryani",
+"dish": "Murgh Dum Biryani",
+"price": 369,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Se ee With Saffron And Steamed Rice",
+"dish": "Se ee With Saffron And Steamed Rice",
+"price": 229,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Murg Tikka Biryani",
+"dish": "Murg Tikka Biryani",
+"price": 529,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Zafrani Gosht Dum Biryani",
+"dish": "Zafrani Gosht Dum Biryani",
+"price": 559,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Keema Biryani",
+"dish": "Keema Biryani",
+"price": 559,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Jhinga Tawa Biryani",
+"dish": "Jhinga Tawa Biryani",
+"price": 699,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Lime water",
+"dish": "Lime water",
 "price": 120,
 "currency": "INR",
 "veg": "unknown",
@@ -585,354 +432,246 @@
 "veg_source": ""
 },
 {
-"item": "Chicken Soft Nocdies",
-"dish": "Chicken Soft Nocdies",
+"item": "Lime Soda",
+"dish": "Lime Soda",
+"price": 120,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Aerated Beverages (300 ml by glass)",
+"dish": "Aerated Beverages (300 ml by glass)",
 "price": 100,
 "currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "E4g Soft Noodles",
-"dish": "E4g Soft Noodles",
-"price": 90,
-"currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Ginger Fish",
-"dish": "Ginger Fish",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Apollo Fish",
-"dish": "Apollo Fish",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Fried Fish",
-"dish": "Fried Fish",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Chilly Fish DryWet",
-"dish": "Chilly Fish DryWet",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Fish Manchuria Dry/ Wet",
-"dish": "Fish Manchuria Dry/ Wet",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Fish Masala",
-"dish": "Fish Masala",
-"price": 190,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Loose Prawns",
-"dish": "Loose Prawns",
-"price": 190,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Fried Prawns",
-"dish": "Fried Prawns",
-"price": 190,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Prawns Manchuria Dry/ Wet",
-"dish": "Prawns Manchuria Dry/ Wet",
-"price": 190,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Prawns Masala",
-"dish": "Prawns Masala",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Brain Masala",
-"dish": "Brain Masala",
-"price": 180,
+"item": "Martini @",
+"dish": "Martini @",
+"price": 449,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Brain Fry",
-"dish": "Brain Fry",
-"price": 180,
+"item": "Classic Martini Ohri's",
+"dish": "Classic Martini Ohri's",
+"price": 75,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Kidney Masala",
-"dish": "Kidney Masala",
-"price": 110,
+"item": "Talsiker 10yrs",
+"dish": "Talsiker 10yrs",
+"price": 699,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Kidney Fry",
-"dish": "Kidney Fry",
-"price": 110,
+"item": "The Glenlivet",
+"dish": "The Glenlivet",
+"price": 699,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Bhaji Gurda 3",
-"dish": "Bhaji Gurda 3",
-"price": 110,
+"item": "J W Black Label",
+"dish": "J W Black Label",
+"price": 559,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Egg Masala ‘",
-"dish": "Egg Masala ‘",
-"price": 80,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Omlet",
-"dish": "Omlet",
-"price": 50,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Paneer Butter Masala",
-"dish": "Paneer Butter Masala",
-"price": 150,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Palak Paneer",
-"dish": "Palak Paneer",
-"price": 150,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Gobi Masala",
-"dish": "Gobi Masala",
-"price": 130,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Alu Gobi",
-"dish": "Alu Gobi",
-"price": 130,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Simla Mirch Masala",
-"dish": "Simla Mirch Masala",
-"price": 130,
+"item": "Chivas Regal",
+"dish": "Chivas Regal",
+"price": 559,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Green Peas Masala",
-"dish": "Green Peas Masala",
-"price": 130,
+"item": "Jamesson Irish",
+"dish": "Jamesson Irish",
+"price": 439,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Dal Fry",
-"dish": "Dal Fry",
-"price": 130,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mixed Veg. Curry",
-"dish": "Mixed Veg. Curry",
-"price": 430,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Paneer Tikka Masala",
-"dish": "Paneer Tikka Masala",
-"price": 290,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Kadai Paneer",
-"dish": "Kadai Paneer",
-"price": 180,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Shah! Paneer AS",
-"dish": "Shah! Paneer AS",
-"price": 180,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Soft Drinks(2.25 Ltr)",
-"dish": "Soft Drinks(2.25 Ltr)",
-"price": 95,
+"item": "Ballantine's",
+"dish": "Ballantine's",
+"price": 369,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Soft Drinks(750 ML)",
-"dish": "Soft Drinks(750 ML)",
-"price": 45,
+"item": "Black Dog Tripple Gold Reserve",
+"dish": "Black Dog Tripple Gold Reserve",
+"price": 399,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Soft Drinks(300 ML Gan)",
-"dish": "Soft Drinks(300 ML Gan)",
-"price": 35,
+"item": "Black Dog Black Reserve",
+"dish": "Black Dog Black Reserve",
+"price": 349,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Special Lassi",
-"dish": "Special Lassi",
-"price": 50,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Qubani Ka Meetha a",
-"dish": "Qubani Ka Meetha a",
-"price": 50,
+"item": "Black & White",
+"dish": "Black & White",
+"price": 329,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Qubani With Ice Cream’",
-"dish": "Qubani With Ice Cream’",
-"price": 60,
+"item": "Blenders Pride",
+"dish": "Blenders Pride",
+"price": 279,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Double Ka Meetha",
-"dish": "Double Ka Meetha",
-"price": 60,
+"item": "Sula White",
+"dish": "Sula White",
+"price": 3799,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Butter Scotch Cone",
-"dish": "Butter Scotch Cone",
-"price": 30,
+"item": "Sula Red",
+"dish": "Sula Red",
+"price": 3799,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
 "veg_source": ""
 },
 {
-"item": "Matka Kulfi",
-"dish": "Matka Kulfi",
-"price": 30,
+"item": "Jacob's Creek Red",
+"dish": "Jacob's Creek Red",
+"price": 4999,
 "currency": "INR",
 "veg": "unknown",
-"sec": "Food",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Sula By Glass",
+"dish": "Sula By Glass",
+"price": 679,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Absolut",
+"dish": "Absolut",
+"price": 379,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Smirnoff",
+"dish": "Smirnoff",
+"price": 249,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Bacardi Carta Blanca",
+"dish": "Bacardi Carta Blanca",
+"price": 249,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Mansion House",
+"dish": "Mansion House",
+"price": 199,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Bombay Sapphire",
+"dish": "Bombay Sapphire",
+"price": 439,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Hoegaarden",
+"dish": "Hoegaarden",
+"price": 1799,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Corona Beer",
+"dish": "Corona Beer",
+"price": 1799,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Kingfisher Premium 299",
+"dish": "Kingfisher Premium 299",
+"price": 549,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
+"veg_source": ""
+},
+{
+"item": "Kingfisher Ultra 329",
+"dish": "Kingfisher Ultra 329",
+"price": 599,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Bar",
 "veg_source": ""
 }
 ]

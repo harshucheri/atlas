@@ -1,152 +1,314 @@
 [
 {
-"item": "Coffee 30/- Egg",
-"dish": "Coffee 30/- Egg",
-"price": 80,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Black Coffee 20/- Chicken",
-"dish": "Black Coffee 20/- Chicken",
-"price": 100,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Lemon Tea 40/- Bread Omelette",
-"dish": "Lemon Tea 40/- Bread Omelette",
-"price": 100,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Nimbu Paani 50/- Omelette",
-"dish": "Nimbu Paani 50/- Omelette",
-"price": 80,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Milk 20/- Plain Rice",
-"dish": "Milk 20/- Plain Rice",
-"price": 50,
+"item": "Tom Yum Soup",
+"dish": "Tom Yum Soup",
+"price": 270,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Khichdi",
-"dish": "Khichdi",
-"price": 80,
+"item": "Tom Kha Soup",
+"dish": "Tom Kha Soup",
+"price": 270,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "CE Egg Bhuri",
-"dish": "CE Egg Bhuri",
-"price": 120,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Egg Bonda 40/- Khatti Dal",
-"dish": "Egg Bonda 40/- Khatti Dal",
-"price": 70,
-"currency": "INR",
-"veg": "egg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Dahi Wada 50/- Chicken KaSalan =",
-"dish": "Dahi Wada 50/- Chicken KaSalan =",
-"price": 150,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Sprouts 70/- Mutton Qeema",
-"dish": "Sprouts 70/- Mutton Qeema",
-"price": 200,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Boiled Chana 70/- Veg Pulav",
-"dish": "Boiled Chana 70/- Veg Pulav",
-"price": 120,
-"currency": "INR",
-"veg": "veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Boiled Anda 20/- Chicken Pulav",
-"dish": "Boiled Anda 20/- Chicken Pulav",
-"price": 180,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mutton Qeema Pulav",
-"dish": "Mutton Qeema Pulav",
-"price": 250,
-"currency": "INR",
-"veg": "non-veg",
-"sec": "Food",
-"veg_source": "guessed"
-},
-{
-"item": "Mirchi Bhajji (1PC) 20/- Fruit Custard",
-"dish": "Mirchi Bhajji (1PC) 20/- Fruit Custard",
-"price": 120,
+"item": "Sea Food Hot & Sour Soup",
+"dish": "Sea Food Hot & Sour Soup",
+"price": 270,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",
 "veg_source": ""
 },
 {
-"item": "Combo (1PC each, Samosa",
-"dish": "Combo (1PC each, Samosa",
-"price": 60,
+"item": "Sea Food Lemon Coriander Soup",
+"dish": "Sea Food Lemon Coriander Soup",
+"price": 270,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Sea Food Manchow Soup",
+"dish": "Sea Food Manchow Soup",
+"price": 270,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Ocean's Basket Special Sea Food Soup",
+"dish": "Ocean's Basket Special Sea Food Soup",
+"price": 320,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Pan Fried Prawns and Fresh Green Apple",
+"dish": "Pan Fried Prawns and Fresh Green Apple",
+"price": 360,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Grab Cake Salad",
+"dish": "Grab Cake Salad",
+"price": 360,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Caesar Salad (Sea Food)",
+"dish": "Caesar Salad (Sea Food)",
+"price": 360,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Bharwan Khumb ‘",
+"dish": "Bharwan Khumb ‘",
+"price": 370,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Achari Panner Tikka",
+"dish": "Achari Panner Tikka",
+"price": 390,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Ajwaini Fish Tikka",
+"dish": "Ajwaini Fish Tikka",
+"price": 415,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "BBO Cottage Choose Skewe",
+"dish": "BBO Cottage Choose Skewe",
+"price": 390,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "spy FiedCalamar",
+"dish": "spy FiedCalamar",
+"price": 460,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Shrimps Linguine Alfredo",
+"dish": "Shrimps Linguine Alfredo",
+"price": 680,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Roasted Salmon Dill & Mustard",
+"dish": "Roasted Salmon Dill & Mustard",
+"price": 620,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Chilli Basit Fish",
+"dish": "Chilli Basit Fish",
+"price": 520,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Eten eae Chane hia pies Genscan",
+"dish": "Eten eae Chane hia pies Genscan",
+"price": 580,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Singaporean Chilli Prawns",
+"dish": "Singaporean Chilli Prawns",
+"price": 580,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Po ‘Szechwan",
+"dish": "Po ‘Szechwan",
+"price": 520,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Chilli Basil Prawns",
+"dish": "Chilli Basil Prawns",
+"price": 580,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Terpura Fried Prawns",
+"dish": "Terpura Fried Prawns",
+"price": 580,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Crab Butter Pepper Gartic",
+"dish": "Crab Butter Pepper Gartic",
+"price": 820,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Snapper Chilli Oyster",
+"dish": "Snapper Chilli Oyster",
+"price": 820,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "tir Fried Crab in Chilli Bean Sauce",
+"dish": "tir Fried Crab in Chilli Bean Sauce",
+"price": 820,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Chili! Gartic Lobste a ‘",
+"dish": "Chili! Gartic Lobste a ‘",
+"price": 980,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Se toet",
+"dish": "Se toet",
+"price": 560,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Crispy fried vegetable tossed in oyster",
+"dish": "Crispy fried vegetable tossed in oyster",
+"price": 370,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Chilli Panner 7",
+"dish": "Chilli Panner 7",
+"price": 390,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Tofu, Broccoli & Mushroom",
+"dish": "Tofu, Broccoli & Mushroom",
+"price": 390,
 "currency": "INR",
 "veg": "veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Palak Pakoda 70/- Aloo Paratha Raita",
-"dish": "Palak Pakoda 70/- Aloo Paratha Raita",
-"price": 70,
+"item": "Kung Pao Fish",
+"dish": "Kung Pao Fish",
+"price": 45,
+"currency": "INR",
+"veg": "non-veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Baby Corn, Mushroom Mahlak Sauce ”",
+"dish": "Baby Corn, Mushroom Mahlak Sauce ”",
+"price": 370,
 "currency": "INR",
 "veg": "veg",
 "sec": "Food",
 "veg_source": "guessed"
 },
 {
-"item": "Onion Pakoda",
-"dish": "Onion Pakoda",
-"price": 80,
+"item": "Schezwan Vegetable “",
+"dish": "Schezwan Vegetable “",
+"price": 370,
+"currency": "INR",
+"veg": "unknown",
+"sec": "Food",
+"veg_source": ""
+},
+{
+"item": "Seasonal Veg In Chilli Bean Sauce %",
+"dish": "Seasonal Veg In Chilli Bean Sauce %",
+"price": 370,
+"currency": "INR",
+"veg": "veg",
+"sec": "Food",
+"veg_source": "guessed"
+},
+{
+"item": "Subz Chatpata %",
+"dish": "Subz Chatpata %",
+"price": 370,
 "currency": "INR",
 "veg": "unknown",
 "sec": "Food",

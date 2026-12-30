@@ -21,6 +21,31 @@ REPO = os.path.dirname(HERE)
 BASELINE = os.path.join(HERE, 'menu', 'no-source-baseline.json')
 
 
+_ROWS = {}
+
+
+def row_at(city, pos):
+    """The city-file row a fragment is served for.
+
+    A fragment is fetched by position (loadMenu asks for <slug>/<pos>.json), so the
+    row at that position is the fragment's owner. The row records where its deck
+    came from in menu_source or menu_from; that is a real attribution, and it is
+    the one that survives a regeneration because the build now derives every
+    fragment from its row.
+    """
+    if city not in _ROWS:
+        try:
+            doc = json.load(open(os.path.join(REPO, 'data', 'cities', city + '.json'), encoding='utf-8'))
+            _ROWS[city] = doc.get('rows') if isinstance(doc, dict) else doc
+        except (OSError, ValueError):
+            _ROWS[city] = None
+    rows = _ROWS[city]
+    if not isinstance(rows, list) or not 0 <= pos < len(rows):
+        return None
+    row = rows[pos]
+    return row if isinstance(row, dict) else None
+
+
 def scan():
     out = []
     for f in sorted(glob.glob(os.path.join(REPO, 'data', 'menus', '*', '*.json'))):
@@ -30,8 +55,14 @@ def scan():
             items = []
         if not isinstance(items, list):
             items = []
-        if not any(isinstance(i, dict) and (i.get('page_url') or i.get('page_id')) for i in items):
-            out.append(os.path.relpath(f, REPO))
+        if any(isinstance(i, dict) and (i.get('page_url') or i.get('page_id')) for i in items):
+            continue
+        rel = os.path.relpath(f, REPO)
+        parts = rel.split(os.sep)
+        row = row_at(parts[2], int(parts[3][:-5]))
+        if row and (row.get('menu_source') or row.get('menu_from')):
+            continue
+        out.append(rel)
     return out
 
 
