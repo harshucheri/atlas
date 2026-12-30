@@ -222,11 +222,19 @@ deliberately held back, and a row never read at all. One deserves a re-read firs
 simply next in the queue.
 
 A patch marks a hold with `hold` (the kind) and `why` (what was seen). The kinds are
-`needs_human_read`, `incomplete_label_set`, `empty_table`, `duplicate_name` and `already_done`.
+`needs_human_read`, `incomplete_label_set`, `empty_table`, `duplicate_name`, `already_done` and
+`reverify`.
+
+`reverify` is the one kind that may sit beside a week, and the only one. It says the week the row
+already ships could not be confirmed on a re-read and asserts nothing about the value: the note
+reads `reverify: <why>` rather than `held (<kind>): <why>`. Every other kind is refused on a row
+that carries a week, whether the week comes from the patch or is already on the row, because a
+week beside a hold is worse than either alone - the row looks verified and is not. `reverify` on a
+row with no week is refused too: there is nothing to doubt.
 `apply_hours.py` writes `hours_hold` and a `held (<kind>): <why>` note onto the row, counts it as
 a row the run wrote, and touches the file so a batch of nothing but holds still saves.
 
-The contract is strict on purpose. A hold without a `why` is refused, a kind outside the five is
+The contract is strict on purpose. A hold without a `why` is refused, a kind outside the six is
 refused, and a row that carries both a hold and a `hours_week` is refused: a held row ships no
 week, and a patch that says both cannot be read. When a later patch fills a held row, the
 applier clears `hours_hold` and the `held (...)` note, so a filled row never carries a stale

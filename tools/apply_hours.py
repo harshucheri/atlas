@@ -82,7 +82,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
 # The kinds a hold may be. A hold whose kind is not on this list is refused rather than
 # written, for the same reason an unrecognised patch key is: a hold nobody can group is a
 # silence with a label on it, and the whole point of the field is that it can be counted.
-HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done'}
+HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done',
+            # 31 Dec: reverify is the one kind that may sit beside a week. It says the week the
+            # row ships could not be confirmed on a re-read and asserts nothing about the value.
+            # Without it that state is lost: the row looks verified and is not.
+            'reverify'}
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
@@ -173,17 +177,24 @@ for pr in d['rows']:
         if _hold not in HOLD_KINDS:
             raise SystemExit('%s: hold %r is not a kind this applier writes: %s'
                              % (r.get('name') or pr.get('link'), _hold, ', '.join(sorted(HOLD_KINDS))))
-        if 'hours_week' in pr:
-            raise SystemExit('%s: the row is held (%s) and the patch also carries a week - a held row '
-                             'ships no week, and a patch that says both cannot be read'
-                             % (r.get('name') or pr.get('link'), _hold))
+        # Every kind but reverify refuses to sit beside a week: a held row ships no week. reverify
+        # is the exception because its whole point is a week that already shipped and could not be
+        # confirmed, so it is allowed there and refused where there is no week to doubt.
+        if ('hours_week' in pr or r.get('hours_week')) and _hold != 'reverify':
+            raise SystemExit('%s: the row is held (%s) and it carries a week - a held row ships no '
+                             'week, and a week beside a hold is worse than either alone. A week that '
+                             'could not be confirmed is reverify, not %s'
+                             % (r.get('name') or pr.get('link'), _hold, _hold))
+        if _hold == 'reverify' and not r.get('hours_week'):
+            raise SystemExit('%s: reverify says a shipped week could not be confirmed, and this row '
+                             'carries no week to doubt' % (r.get('name') or pr.get('link')))
         _why = str(pr.get('why') or '').strip()
         if not _why:
             raise SystemExit('%s: the row is held (%s) with no why - a hold without the reason is a '
                              'silence with a label on it'
                              % (r.get('name') or pr.get('link'), _hold))
         r['hours_hold'] = _hold
-        r['hours_note'] = 'held (%s): %s' % (_hold, _why)
+        r['hours_note'] = ('reverify: %s' % _why) if _hold == 'reverify' else ('held (%s): %s' % (_hold, _why))
         r['last_checked'] = TODAY
         holds.append((r.get('name') or pr.get('link'), _hold))
         applied += 1
@@ -224,8 +235,10 @@ for pr in d['rows']:
         # A week lands, so a hold on this row is spent. Leaving hours_hold behind would mark a
         # filled row as held, and leaving a "held (...)" note behind would contradict the week
         # the row now carries. The patch's own note still wins where it states one.
-        if r.pop('hours_hold', None) and str(r.get('hours_note') or '').startswith('held ('):
-            r.pop('hours_note', None)
+        if r.pop('hours_hold', None):
+            _n = str(r.get('hours_note') or '')
+            if _n.startswith('held (') or _n.startswith('reverify:'):
+                r.pop('hours_note', None)
         applied+=1
     if pr.get('source'): r['hours_source']=pr['source']
     # A patch may name the source field directly. Frankfurt and Granada, 30 Dec,
