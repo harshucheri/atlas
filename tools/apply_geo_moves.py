@@ -10,7 +10,11 @@ deletes are applied in one pass from the highest index down so no delete invalid
 index the pass has not reached yet.
 
 Usage:
-  tools/apply_geo_moves.py patch.json [--retired FILE] [--apply]
+  tools/apply_geo_moves.py patch.json [patch.json ...] [--retired FILE] [--apply]
+
+More than one patch is one pass: the moves and deletes are merged, every patch must name the same
+sha, and the retired file must name every deleted row across all of them. A cluster cut as fourteen
+files is one operation on the data, so it is checked and written as one.
 
 Exit 2 on a bad argument, 3 when the patch is refused, 0 otherwise.
 """
@@ -33,19 +37,37 @@ def rows_at(sha, city):
 
 def main(argv):
     ap = argparse.ArgumentParser()
-    ap.add_argument('patch')
+    ap.add_argument('patch', nargs='+')
     ap.add_argument('--retired')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--expect', action='append', default=[],
                     help='city=rows the caller expects after the pass; a mismatch refuses')
     a = ap.parse_args(argv[1:])
 
-    patch = json.load(open(a.patch, encoding='utf-8'))
-    sha = (patch.get('sha') or '').strip()
-    moves = patch.get('moves') or []
-    deletes = patch.get('deletes') or []
-    if not sha:
-        print('REFUSING: the patch names no sha to check against', file=sys.stderr)
+    patches = [json.load(open(f, encoding='utf-8')) for f in a.patch]
+    shas = {(p.get('sha') or '').strip() for p in patches}
+    if '' in shas:
+        print('REFUSING: a patch names no sha to check against', file=sys.stderr)
+        return 3
+    if len(shas) != 1:
+        print('REFUSING: the patches were cut at different shas: %s' % sorted(shas), file=sys.stderr)
+        return 3
+    sha = shas.pop()
+    moves = [m for p in patches for m in (p.get('moves') or [])]
+    deletes = [d for p in patches for d in (p.get('deletes') or [])]
+    print('%d patch file(s) at %s: %d move(s), %d delete(s)' % (len(patches), sha[:9], len(moves), len(deletes)))
+    # the same row twice would drop one index and shift another, and the same venue twice would
+    # write it into the target city two times
+    seen_rows = {}
+    for d in deletes + moves:
+        k = (d['from_city'], d['row'])
+        if k in seen_rows:
+            print('REFUSING: %s row %d is named twice (%r and %r)' % (k[0], k[1], seen_rows[k], d['name']), file=sys.stderr)
+            return 3
+        seen_rows[k] = d['name']
+    seen_moves = [m['name'] for m in moves]
+    if len(set(seen_moves)) != len(seen_moves):
+        print('REFUSING: a venue is moved twice: %s' % sorted({n for n in seen_moves if seen_moves.count(n) > 1}), file=sys.stderr)
         return 3
 
     cities = sorted({m['from_city'] for m in moves} | {d['from_city'] for d in deletes} |
@@ -124,7 +146,9 @@ def main(argv):
     # the counts the caller expects, computed before anything is written. Checking after the
     # write left a mismatch with the data already on disk and a failure exit - a refusal that
     # refuses nothing, which is the fault this pass exists to avoid.
-    want = dict(patch.get('expected') or {})
+    want = {}
+    for p in patches:
+        want.update(p.get('expected') or {})
     for item in a.expect:
         if '=' not in item:
             print('REFUSING: --expect needs city=rows, got %r' % item, file=sys.stderr)

@@ -1,0 +1,21 @@
+{
+ "sha": "401932f",
+ "generated": "2026-12-30",
+ "what": "The two moves held out of the ahmedabad/ludhiana/pune/kolkata/surat/faridabad batch: one venue recorded in two source files, so a move of both would duplicate it in the target. Held for a decision, not deleted.",
+ "held": [
+  {
+   "from_city": "jalandhar",
+   "row": 1,
+   "name": "Masti Zone - Wave Mall | Ludhiana",
+   "to_city": "ludhiana",
+   "why": "the same venue, name, address and link, sits in both jalandhar row 1 and moga row 1; moving both would write it into ludhiana twice"
+  },
+  {
+   "from_city": "moga",
+   "row": 1,
+   "name": "Masti Zone - Wave Mall | Ludhiana",
+   "to_city": "ludhiana",
+   "why": "same pair as jalandhar row 1"
+  }
+ ]
+}
