@@ -13107,5 +13107,238 @@
     "bare"
    ]
   }
+ ],
+ "_label_cases": [
+  {
+   "id": "two-block-hours-vs-aarti",
+   "source": "google maps place page, Ragigudda Sri Prasanna Anjaneya Swamy Temple, 30 Dec 2026",
+   "labels": [
+    "Wednesday, 8 AM to 12:30 PM, 5 to 8:30 PM, Copy open hours",
+    "Thursday, 8 AM to 12:30 PM, 5 to 8:30 PM, Copy open hours",
+    "Friday (New Year's Day), 8 AM to 12:30 PM, 5 to 8:30 PM, Hours might differ, Copy open hours",
+    "Saturday, 8 AM to 1:30 PM, 5 to 8:30 PM, Copy open hours",
+    "Sunday, 8 AM to 1 PM, 5 to 8:30 PM, Copy open hours",
+    "Monday, 8 AM to 12:30 PM, 5 to 8:30 PM, Copy open hours",
+    "Tuesday, 8 AM to 12:30 PM, 5 to 8:30 PM, Copy open hours",
+    "Wednesday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours",
+    "Thursday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours",
+    "Friday (New Year's Day), 11 to 11:30 AM, 8 to 8:30 PM, Hours might differ, Copy open hours",
+    "Saturday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours",
+    "Sunday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours",
+    "Monday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours",
+    "Tuesday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours"
+   ],
+   "expected": {
+    "wed": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "thu": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "fri": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "sat": [
+     [
+      "08:00",
+      "13:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "sun": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "mon": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "tue": [
+     [
+      "08:00",
+      "12:30"
+     ],
+     [
+      "17:00",
+      "20:30"
+     ]
+    ]
+   },
+   "note": "two weekday blocks: opening hours, then aarti timings. Merging by day lets the second overwrite the first."
+  },
+  {
+   "id": "three-block-24h",
+   "source": "google maps place page, Shivoham Shiva Temple, 30 Dec 2026",
+   "labels": [
+    "Wednesday, Open 24 hours, Copy open hours",
+    "Thursday, Open 24 hours, Copy open hours",
+    "Friday (New Year's Day), Open 24 hours, Hours might differ, Copy open hours",
+    "Saturday, Open 24 hours, Copy open hours",
+    "Sunday, Open 24 hours, Copy open hours",
+    "Monday, Open 24 hours, Copy open hours",
+    "Tuesday, Open 24 hours, Copy open hours",
+    "Wednesday, Open 24 hours, Copy open hours",
+    "Thursday, Open 24 hours, Copy open hours",
+    "Friday (New Year's Day), Open 24 hours, Hours might differ, Copy open hours",
+    "Saturday, Open 24 hours, Copy open hours",
+    "Sunday, Open 24 hours, Copy open hours",
+    "Monday, Open 24 hours, Copy open hours",
+    "Tuesday, Open 24 hours, Copy open hours",
+    "Wednesday, Open 24 hours, Copy open hours",
+    "Thursday, Open 24 hours, Copy open hours",
+    "Friday (New Year's Day), Open 24 hours, Hours might differ, Copy open hours",
+    "Saturday, Open 24 hours, Copy open hours",
+    "Sunday, Open 24 hours, Copy open hours",
+    "Monday, Open 24 hours, Copy open hours",
+    "Tuesday, Open 24 hours, Copy open hours",
+    "Wednesday, 9:45 to 10 AM, 7 to 7:30 PM, Copy open hours",
+    "Thursday, 9:45 to 10 AM, 7 to 7:30 PM, Copy open hours",
+    "Friday (New Year's Day), 7 to 7:30 PM, Hours might differ, Copy open hours",
+    "Saturday, 9:45 to 10 AM, 7 to 7:30 PM, Copy open hours",
+    "Sunday, 9:45 to 10 AM, 7 to 7:30 PM, Copy open hours",
+    "Monday, 8:45 to 9 AM, 7 to 7:30 PM, 11:45 PM to 12 AM, Copy open hours",
+    "Tuesday, 9:45 to 10 AM, 7 to 7:30 PM, Copy open hours"
+   ],
+   "expected": {
+    "wed": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "thu": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "fri": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sat": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "sun": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "mon": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ],
+    "tue": [
+     [
+      "00:00",
+      "24:00"
+     ]
+    ]
+   },
+   "note": "three blocks: 24 hours, 24 hours, then aarti timings. The last block must not win."
+  },
+  {
+   "id": "no-complete-seven-day-set",
+   "source": "synthetic shape: a single 'Daily 9 AM to 5 PM' line, and a page split into two blocks that never covers all seven days",
+   "labels": [
+    "Daily, 9 AM to 5 PM"
+   ],
+   "expected_complete": false,
+   "expected_behaviour": "first_set returns complete=False and the row is treated as a read failure to re-read, never as a venue with no hours",
+   "note": "the quiet failure: a parser that returns empty here turns a page it could not read into a venue with no opening hours"
+  },
+  {
+   "id": "split-two-blocks-complete",
+   "source": "synthetic shape: Mon-Fri in one block, Sat-Sun Closed in the next",
+   "labels": [
+    "Monday, 9 AM to 5 PM",
+    "Tuesday, 9 AM to 5 PM",
+    "Wednesday, 9 AM to 5 PM",
+    "Thursday, 9 AM to 5 PM",
+    "Friday, 9 AM to 5 PM",
+    "Saturday, Closed",
+    "Sunday, Closed"
+   ],
+   "expected": {
+    "mon": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "tue": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "wed": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "thu": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "fri": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "sat": [],
+    "sun": []
+   },
+   "expected_complete": true,
+   "note": "closed days still count as days, so a week with two printed blocks is complete when the seven days are all present"
+  }
  ]
 }

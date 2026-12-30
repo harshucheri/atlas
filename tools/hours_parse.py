@@ -70,3 +70,34 @@ def parse_rows(rows):
         if not rest: continue
         raw[d]=rest; week[d]=parse_day(rest.replace('–',' to ').replace('-',' to '))
     return week,raw
+
+
+DAYW=('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
+def first_set(labels):
+    """Return (labels_for_the_week, complete).
+
+    Google place pages can carry more than one weekday block (opening hours plus, say,
+    aarti or darshan timings). Take the FIRST complete set of seven distinct days and
+    ignore later sets: merging them by day lets the second block overwrite the first.
+
+    If no complete seven-day run exists, return the longest run found and complete=False.
+    Callers must treat complete=False as a read failure to re-read, never as "no hours":
+    a page that prints Mon-Thu in one block and Fri-Sun in another, or a single
+    "Daily 9-5" line, must not silently become an empty row."""
+    DAYW=('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
+    runs=[]; cur=[]; seen=set()
+    for l in labels or []:
+        d=next((w for w in DAYW if l.startswith(w)), None)
+        if not d: continue
+        if d in seen:
+            if len(seen)==7:
+                runs.append(cur); break
+            runs.append(cur); cur=[]; seen=set()
+            continue
+        seen.add(d); cur.append(l)
+        if len(seen)==7:
+            return cur, True
+    if cur: runs.append(cur)
+    if not runs: return [], False
+    best=max(runs, key=len)
+    return best, False

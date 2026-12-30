@@ -24,23 +24,52 @@ def load_parser(path):
     spec = importlib.util.spec_from_file_location('hours_parse', path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.parse_day
+    return mod.parse_day, getattr(mod, 'parse_labels', None), getattr(mod, 'first_set', None)
+
+
+DAYS = ('mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun')
 
 
 def main():
-    parse_day = load_parser(PARSER)
+    parse_day, parse_labels, first_set = load_parser(PARSER)
     data = json.load(open(SAMPLE))
     fails = []
     total = 0
     for city, rows in data.items():
+        if city.startswith('_'):
+            continue
         for r in rows:
             total += 1
             got = {d: parse_day(t) for d, t in r['raw'].items()}
             if json.dumps(got, sort_keys=True) != json.dumps(r['expected'], sort_keys=True):
                 fails.append((city, r['name'], r['raw'], r['expected'], got))
+    # Label-list cases: a page that carries more than one weekday block. parse_labels is
+    # handed the labels as the page printed them, and a case may state the week it must
+    # produce, whether the page covers all seven days, or both.
+    for c in data.get('_label_cases') or []:
+        total += 1
+        if parse_labels is None:
+            fails.append(('label', c.get('id'), c.get('labels'), c.get('expected'), 'parser has no parse_labels'))
+            continue
+        labels = c.get('labels') or []
+        # A page can carry more than one weekday block. first_set takes the first complete
+        # seven-day run, which is the whole point of these cases; without it the day-keyed
+        # parse lets a later block overwrite the earlier one.
+        if first_set is not None:
+            labels, _set_complete = first_set(labels)
+        week, _raw = parse_labels(labels)
+        complete = set(week) == set(DAYS)
+        if 'expected' in c:
+            got = {d: week.get(d, []) for d in DAYS}
+            if json.dumps(got, sort_keys=True) != json.dumps(c['expected'], sort_keys=True):
+                fails.append(('label', c.get('id'), c.get('labels'), c['expected'], got))
+                continue
+        if 'expected_complete' in c and complete != c['expected_complete']:
+            fails.append(('label', c.get('id'), c.get('labels'),
+                          'complete=%s' % c['expected_complete'], 'complete=%s' % complete))
     for f in fails:
         print('FAIL', f[0], '|', f[1], '\n  raw', f[2], '\n  want', f[3], '\n  got ', f[4])
-    print('%d sample rows, %d failures' % (total, len(fails)))
+    print('%d cases, %d failures' % (total, len(fails)))
     return 1 if fails else 0
 
 
