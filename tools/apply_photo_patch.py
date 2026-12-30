@@ -140,6 +140,22 @@ def main(argv):
     ap.add_argument('--curated', action='store_true')
     a = ap.parse_args(argv[1:])
 
+    # Main, 30 Dec: no patch is applied without a line saying how many rows were
+    # verified by name against the page title and how many failed. The photo lane's
+    # Utrecht delivery is the shape - verified, failed, and blanks present as an empty
+    # array rather than an omitted file. A patch that cannot say what it checked is
+    # held and asked about, because a clean zero with nothing behind it is the fault
+    # that has cost this atlas the most.
+    def verification(d, f):
+        counts = d.get('counts') if isinstance(d, dict) else None
+        if not isinstance(counts, dict):
+            return None
+        checked = counts.get('page_title_checked', counts.get('verified'))
+        failed = counts.get('page_title_mismatch', counts.get('failed'))
+        if checked is None or failed is None:
+            return None
+        return int(checked), int(failed)
+
     per_city, total = {}, 0
     for f in a.patch:
         d = json.load(open(f, encoding='utf-8'))

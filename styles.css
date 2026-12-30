@@ -1986,6 +1986,23 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
   background: color-mix(in srgb, var(--tint, var(--ink3)) 14%, var(--card));
   border: 1px solid color-mix(in srgb, var(--tint, var(--ink3)) 22%, var(--line));
 }
+.place-art > .tn .tn-top {
+  /* The kind mark and the category label belong above the name on a tile that has
+     no photograph. A later rule hides them for the covered case, where the picture
+     already says what the place is; here the tile is the whole card face, so they
+     are put back and the tile reads as a deliberate thing rather than a caption
+     waiting for a picture. */
+  display: flex;
+  padding-right: 26px;
+}
+.place-art > .tn .tn-mark { display: flex; }
+.place-art > .tn .tn-cat {
+  display: block;
+  color: color-mix(in srgb, var(--tint, var(--ink3)) 62%, var(--ink));
+  opacity: 1;
+  font-size: 8.5px;
+  letter-spacing: .14em;
+}
 .place-art > .tn .tn-name {
   margin-top: auto;
   font-family: var(--serif, Georgia, serif);

@@ -1967,7 +1967,14 @@ function ratingFacts(row) {
   const cnt = parseInt(String(row.review_count == null ? '' : row.review_count).replace(/[^0-9]/g, ''), 10);
   /* A rating without a count says only the rating: a zero would read as nobody
      having rated it, which is not what a missing count means. */
-  if (!isFinite(cnt) || cnt <= 0) return head;
+  /* A score with no volume behind it looks earned when it is not. On a card it is
+     the one presentation that cannot stand alone: it says where the number came
+     from and that the count is not published, in the same breath. A rating with no
+     count is the District case - a listing score, not a crowd. */
+  if (!isFinite(cnt) || cnt <= 0) {
+    const src = listingSource(row);
+    return head + (src ? ' on ' + src : '') + ', no review count published';
+  }
   return head + ' \u00b7 ' + num(cnt) + (cnt === 1 ? ' rating' : ' ratings');
 }
 
