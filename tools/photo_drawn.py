@@ -226,7 +226,16 @@ def main(argv):
         for c in hidden[:a.top]:
             print('  %-24s %4d rows  framed %4d  clearing 0' % (c['city'], c['rows'], c['framed']))
     if a.json:
-        rec = {'generated': 'computed by tools/photo_drawn.py', 'totals': tot, 'cities': per}
+        behind = sorted([{'city': c['city'], 'frames': c['framed'], 'rows': c['rows']}
+                         for c in per if c['framed'] and not c['visible_frames']],
+                        key=lambda c: (-c['frames'], c['city']))
+        silent = sorted([{'city': c['city'], 'rows': c['rows'], 'framed': c['framed']}
+                         for c in per if c['rows'] and not c['draws']],
+                        key=lambda c: (-c['rows'], c['city']))
+        rec = {'generated': 'computed by tools/photo_drawn.py', 'totals': tot,
+               'frames_behind_an_under_bar_tab': behind,
+               'cities_that_draw_no_cards_at_all': silent,
+               'cities': per}
         json.dump(rec, open(OUT, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
         open(OUT, 'a', encoding='utf-8').write('\n')
         print('wrote %s' % os.path.relpath(OUT, REPO))
