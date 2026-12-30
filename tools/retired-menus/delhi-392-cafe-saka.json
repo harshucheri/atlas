@@ -1,0 +1,1659 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Cafe Saka",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/cafe-saka.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 182,
+  "matched": 0,
+  "corrected": 0,
+  "retired": 182
+ },
+ "retired_rows": [
+  {
+   "name": "Stuffed tandoori mushroom (ocH) «0... fee",
+   "price": 8625,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Pesto Mushroom Toast",
+   "nearest_score": 0.509,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Pesto Mushroom Toast\" (page 3, printed price 319) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 8625. The stored price 8625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Paneer",
+   "price": 675,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Paneer Shawarma",
+   "nearest_score": 0.571,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Paneer Shawarma\" (page 4, printed price 399) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Roasted red chilli tandoori paneer (ocs)",
+   "price": 695,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Three Bell Pepper & Paneer",
+   "nearest_score": 0.484,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Three Bell Pepper & Paneer\" (page 5, printed price 579) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "am galouti kebab (ouch club) . %",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bajra Wrap With Baby Spinach & Mushroom",
+   "nearest_score": 0.413,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bajra Wrap With Baby Spinach & Mushroom\" (page 2, printed price 439) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tandoori chicken chops (Jullundur club) NEW oF",
+   "price": 695,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Chicken Slider",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Crispy Chicken Slider\" (page 1, printed price 419) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken seekh kebab (sutiej club) con",
+   "price": 8695,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Pepperoni",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Pepperoni\" (page 5, printed price 629) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 8695. The stored price 8695 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Red chilli chicken tikka (chandigarh club)",
+   "price": 745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Peri-Peri Chicken Sandwich",
+   "nearest_score": 0.515,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peri-Peri Chicken Sandwich\" (page 3, printed price 409) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken",
+   "price": 2745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Fries",
+   "nearest_score": 0.7,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Fries\" (page 1, printed price 359) at a name similarity of 0.70, a different dish and not a rename we may make. Stored price was 2745. The stored price 2745 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tandoori fish tikka (Roshanara Club) %",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Paneer Shawarma",
+   "nearest_score": 0.408,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Paneer Shawarma\" (page 4, printed price 399) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Amritsari fish (anricsar Lumsden club)",
+   "price": 7875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.418,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 7875. The stored price 7875 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Shammi kebab (Secunderabad club)",
+   "price": 875,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ham & Cheese Sandwich",
+   "nearest_score": 0.408,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Ham & Cheese Sandwich\" (page 3, printed price 389) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 875. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Dum ka keema (ouch clup)",
+   "price": 2875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Chicken Soup",
+   "nearest_score": 0.39,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Smoked Chicken Soup\" (page 1, printed price 399) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 2875. The stored price 2875 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Coorg prawn masala (North coors club)",
+   "price": 945,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Jowar Wrap With Cottage Cheese",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Jowar Wrap With Cottage Cheese\" (page 2, printed price 439) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Cracker roll ; vegetarian tempura s spicy",
+   "price": 825,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Lebanese Non-Veg Platter",
+   "nearest_score": 0.381,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Lebanese Non-Veg Platter\" (page 6, printed price 709) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "House special roll ; salmon, crab, avocado",
+   "price": 875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Tropical Espresso Tonic",
+   "nearest_score": 0.393,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Tropical Espresso Tonic\" (page 8, printed price 289) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 875. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "California roll; salmon, crab s prawn",
+   "price": 375,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.424,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 375. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Vegetarian gourmet pizza",
+   "price": 925,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Farm Fresh Pizza",
+   "nearest_score": 0.55,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Farm Fresh Pizza\" (page 5, printed price 549) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 925. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken & peri peri chilli pizza %",
+   "price": 925,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Pepperoni",
+   "nearest_score": 0.596,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Pepperoni\" (page 5, printed price 629) at a name similarity of 0.60, a different dish and not a rename we may make. Stored price was 925. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Hot chicken, chilli, sundried tomato & roast",
+   "price": 2875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.508,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 2875. The stored price 2875 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Pepperoni & jalapefio pizza",
+   "price": 375,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Ragi Pizza",
+   "nearest_score": 0.457,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Ragi Pizza\" (page 5, printed price 799) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 375. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "sear peanuts (Trivandrum CL)... eee eee",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bengaluru Cold Coffee",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bengaluru Cold Coffee\" (page 8, printed price 289) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 375. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "chips & dip (Planters CLUD) ...scccecsssseesseeessseenseteeneneeeens %",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Peanut Butter Cappuccino",
+   "nearest_score": 0.282,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peanut Butter Cappuccino\" (page 7, printed price 289) at a name similarity of 0.28, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Loaded nachos (DCH) essen",
+   "price": 7595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Veg Nachos",
+   "nearest_score": 0.485,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Veg Nachos\" (page 1, printed price 349) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 7595. The stored price 7595 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "ices SOS PRR LG SM DCH) erent",
+   "price": 2625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mixed Berry Blast",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Mixed Berry Blast\" (page 9, printed price 379) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 2625. The stored price 2625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "pParmesan trufle fries (Delhi Club Hovse) wn",
+   "price": 8625,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Double Decker",
+   "nearest_score": 0.349,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Double Decker\" (page 4, printed price 379) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 8625. The stored price 8625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Posse balls (Gaiety club)... PE a en",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Rose Cloud Iced Cappuccino",
+   "nearest_score": 0.421,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Rose Cloud Iced Cappuccino\" (page 8, printed price 349) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 625. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Masala cheddar toast (11¢) Sect el savers",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel Crunch",
+   "nearest_score": 0.407,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Salted Caramel Crunch\" (page 9, printed price 289) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 625. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Masala sausages ; pork or chicken (conoor",
+   "price": 745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Peri-Peri Chicken Sandwich",
+   "nearest_score": 0.438,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peri-Peri Chicken Sandwich\" (page 3, printed price 409) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Cajun style grilled fish (vethi club House)",
+   "price": 775,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Thai corn fritters (pelhi Club House) a",
+   "price": 2625,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Farm Fresh Pizza",
+   "nearest_score": 0.415,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Farm Fresh Pizza\" (page 5, printed price 549) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 2625. The stored price 2625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Classic vegetable spring rolls) NEW",
+   "price": 2725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Margherita",
+   "nearest_score": 0.423,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Classic Margherita\" (page 5, printed price 449) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 2725. The stored price 2725 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "s chilli paneer (velni Gymknanay oo cssssssnnn",
+   "price": 8775,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Paneer Steak Mushroom Sandwich",
+   "nearest_score": 0.41,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Paneer Steak Mushroom Sandwich\" (page 3, printed price 389) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 8775. The stored price 8775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken momos (Gorkha Rifles Hess) ....... os",
+   "price": 675,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Fries",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Fries\" (page 1, printed price 359) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Classic chicken spring rolls",
+   "price": 745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spicy Chicken&Mushroom",
+   "nearest_score": 0.6,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spicy Chicken&Mushroom\" (page 5, printed price 599) at a name similarity of 0.60, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chilli chicken (peihi Gymkhana) sss @",
+   "price": 775,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Spicy asian fragrant chicken (pelhi Club House)",
+   "price": 775,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spicy Chicken&Mushroom",
+   "nearest_score": 0.478,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spicy Chicken&Mushroom\" (page 5, printed price 599) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Thai baked fish in banana leaf (vcu)",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.431,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Spicy Singapore style celery fish (Tanglin Club)",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spicy Ginger Fizz",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spicy Ginger Fizz\" (page 9, printed price 349) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Katsu pork belly, sweet lemongrass sauce (vci)",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.486,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Crispy spicy sichuan prawns (vehi club House)",
+   "price": 925,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Chicken Slider",
+   "nearest_score": 0.406,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Crispy Chicken Slider\" (page 1, printed price 419) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 925. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Prawn tempura, wasabi chilli mayo (vehi club",
+   "price": 925,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Bajra Wrap With Baby Spinach & Mushroom",
+   "nearest_score": 0.354,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bajra Wrap With Baby Spinach & Mushroom\" (page 2, printed price 439) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 925. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Kebab platter; paneer, mushroom & yam galouti",
+   "price": 775,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Paneer Steak Mushroom Sandwich",
+   "nearest_score": 0.506,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Paneer Steak Mushroom Sandwich\" (page 3, printed price 389) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Khorma biryani, mirchi saalan (tizam club) @",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Peri-Peri Chicken Sandwich",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peri-Peri Chicken Sandwich\" (page 3, printed price 409) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Railway soy & potato curry, safron-onion rice",
+   "price": 7775,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.411,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 7775. The stored price 7775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Paneer tikka masala, black daal & naan",
+   "price": 995,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Caesar Salad - N-Veg",
+   "nearest_score": 0.415,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Caesar Salad - N-Veg\" (page 1, printed price 369) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "amritsari kulcha, channa (Amritsar Club)",
+   "price": 2995,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Vanilla Cardamom Cloud Latte",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Vanilla Cardamom Cloud Latte\" (page 8, printed price 369) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 2995. The stored price 2995 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Keema pao ‘sliders’ (indore Residency)",
+   "price": 2775,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Potato Slider",
+   "nearest_score": 0.383,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Potato Slider\" (page 1, printed price 369) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Kebab platter; fish & chicken tikka &",
+   "price": 7375,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Peri-Peri Chicken Sandwich",
+   "nearest_score": 0.552,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peri-Peri Chicken Sandwich\" (page 3, printed price 409) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 7375. The stored price 7375 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Mutton pepper fry, parotta (Trivandrum clud) %a",
+   "price": 75,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Blue Pea Iced Tea",
+   "nearest_score": 0.367,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Blue Pea Iced Tea\" (page 9, printed price 279) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 75. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Railway mutton curry, safron-onion rice (Railway clue)",
+   "price": 375,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Vanilla Cardamom Cloud Latte",
+   "nearest_score": 0.354,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Vanilla Cardamom Cloud Latte\" (page 8, printed price 369) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 375. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Goan fish curry, rava Potato & steamed",
+   "price": 75,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spanish Latte - Iced",
+   "nearest_score": 0.453,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spanish Latte - Iced\" (page 7, printed price 391) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 75. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken biryani, mirchi saalan (visan cio) %",
+   "price": 375,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.414,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 375. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Keema Amritsari kulcha, channa (anritsa: clue) NEW",
+   "price": 995,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Matcha Latte - Iced",
+   "nearest_score": 0.381,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Matcha Latte - Iced\" (page 7, printed price 399) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken tikka masala, black daal 6 naan",
+   "price": 995,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Shawarma",
+   "nearest_score": 0.407,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Shawarma\" (page 4, printed price 429) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Butter Chicken, black daal s naan combo",
+   "price": 995,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.491,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Italian minestrone style tomato soup (ocH) £",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Minestrone Soup - Veg",
+   "nearest_score": 0.542,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Minestrone Soup - Veg\" (page 1, printed price 349) at a name similarity of 0.54, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Quinoa superfood salad (ock) NEW e",
+   "price": 745,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Caesar Salad - N-Veg",
+   "nearest_score": 0.48,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Caesar Salad - N-Veg\" (page 1, printed price 369) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "skinny’ chicken Caesar salad (ocH) NEW z",
+   "price": 745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Caesar Salad - N-Veg",
+   "nearest_score": 0.545,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Caesar Salad - N-Veg\" (page 1, printed price 369) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken noodle soup with soy $ ginger",
+   "price": 745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Double Decker",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Double Decker\" (page 4, printed price 379) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled vegetable chilli enchilada, salsa verde (ocw)",
+   "price": 695,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Chicken Burger",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Chicken Burger\" (page 4, printed price 369) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Roast vegetable & parmesan cream lasagna (vc)",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel Crunch",
+   "nearest_score": 0.387,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Salted Caramel Crunch\" (page 9, printed price 289) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Gnocchi a‘la vodka (pcu)! NEW",
+   "price": 745,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocochip Mocha Frappe",
+   "nearest_score": 0.458,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chocochip Mocha Frappe\" (page 8, printed price 289) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "nebanese kebab Platter (V) (Delhi Club House)",
+   "price": 825,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lebanese Veg Platter",
+   "nearest_score": 0.557,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Lebanese Veg Platter\" (page 6, printed price 649) at a name similarity of 0.56, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled chicken chilli enchilada, salsa rosa (oci)",
+   "price": 925,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Chicken Burger",
+   "nearest_score": 0.522,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Chicken Burger\" (page 4, printed price 369) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 925. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Dak bunglow chicken roast, mushroom pepper sauce",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spicy Chicken&Mushroom",
+   "nearest_score": 0.493,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spicy Chicken&Mushroom\" (page 5, printed price 599) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Crumb crusted roast chicken, mustard cream sauce",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.455,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Slow braised lamb shanks, truffle risotto (oc)",
+   "price": 875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spanish Latte - Hot",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spanish Latte - Hot\" (page 7, printed price 299) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 875. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled fish meuniére, dill caper sauce (accc)",
+   "price": 8998,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.622,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 8998. The stored price 8998 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Thai vegetable red curry combo (oc) @",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chamomile Refresher",
+   "nearest_score": 0.385,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chamomile Refresher\" (page 9, printed price 279) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Claypot rice with tofu, mushroom & chinese",
+   "price": 775,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Pesto Mushroom Toast",
+   "nearest_score": 0.508,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Pesto Mushroom Toast\" (page 3, printed price 319) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Khao swey (Yangon C10) .ccssssessssessssseeseenes a %",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry Cheese Latte",
+   "nearest_score": 0.31,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Strawberry Cheese Latte\" (page 7, printed price 319) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Spicy Dan Dan vegetgable noodles (Lotus club)",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Double Decker",
+   "nearest_score": 0.375,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Double Decker\" (page 4, printed price 379) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Thai chicken red curry combo (och) z",
+   "price": 745,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Chicken Burger",
+   "nearest_score": 0.464,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Chicken Burger\" (page 4, printed price 369) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken khao swey (yangon c1ub)",
+   "price": 2775,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Shawarma",
+   "nearest_score": 0.533,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Shawarma\" (page 4, printed price 429) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chilli & basil chicken fried rice ocn)",
+   "price": 73,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Chicken Burger",
+   "nearest_score": 0.526,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Chicken Burger\" (page 4, printed price 369) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 73. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chicken hot bean, shanghai noodles (parjeeling club)",
+   "price": 2825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Sizzler",
+   "nearest_score": 0.406,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chicken Sizzler\" (page 6, printed price 699) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 2825. The stored price 2825 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Spicy Dan Dan chicken noodles (Lotus c1ub)",
+   "price": 2825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spicy Chicken&Mushroom",
+   "nearest_score": 0.516,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spicy Chicken&Mushroom\" (page 5, printed price 599) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 2825. The stored price 2825 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Thai coriander fish, steamed rice (cu) NEW",
+   "price": 75,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spanish Latte - Iced",
+   "nearest_score": 0.421,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spanish Latte - Iced\" (page 7, printed price 391) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 75. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Hunan style fish, crispy panfried noodles (ocu)",
+   "price": 2875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Peach Espresso Tonic",
+   "nearest_score": 0.344,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peach Espresso Tonic\" (page 8, printed price 289) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 2875. The stored price 2875 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Assorted wok tossed greens (oriental style) sng",
+   "price": 2445,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "English Toffee Popcorn Latte - Hot",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"English Toffee Popcorn Latte - Hot\" (page 7, printed price 299) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 2445. The stored price 2445 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Assorted sauteed greens (Continental style) 0.0.0",
+   "price": 445,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Paneer Steak Mushroom Sandwich",
+   "nearest_score": 0.329,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Paneer Steak Mushroom Sandwich\" (page 3, printed price 389) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 445. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Classic trifle pudding * pas an",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Margherita",
+   "nearest_score": 0.468,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Classic Margherita\" (page 5, printed price 449) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 425. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Stdoky toffee Puig ....:isceceieascsivsenssnsnennsenrenieoresees",
+   "price": 4755,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "English Toffee Popcorn Latte - Hot",
+   "nearest_score": 0.308,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"English Toffee Popcorn Latte - Hot\" (page 7, printed price 299) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 4755. The stored price 4755 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Warm apple strudel, vanilla créme anglaise ..ccccc",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Vanilla Cardamom Cloud Latte",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Vanilla Cardamom Cloud Latte\" (page 8, printed price 369) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Warm Gulaab jaamun, saffron mascarpone ...... cocsteeneee",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Vanilla Cardamom Cloud Latte",
+   "nearest_score": 0.338,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Vanilla Cardamom Cloud Latte\" (page 8, printed price 369) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 525. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Coriander £995 4S Corsander",
+   "price": 1995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Paneer Steak Mushroom Sandwich",
+   "nearest_score": 0.438,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Paneer Steak Mushroom Sandwich\" (page 3, printed price 389) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 1995. The stored price 1995 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Blood Orange |e Corsandes",
+   "price": 2595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel Crunch",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Salted Caramel Crunch\" (page 9, printed price 289) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 2595. The stored price 2595 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Las Maracas Reposado y Wee sor",
+   "price": 1,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Rose Lychee Cooler",
+   "nearest_score": 0.417,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Rose Lychee Cooler\" (page 9, printed price 299) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 1. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Corsander #",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cortado",
+   "nearest_score": 0.625,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cortado\" (page 7, printed price 219) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "TIMELESS CRAFT: MODERN SPIRIT for £1",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Watermelon Mojito",
+   "nearest_score": 0.392,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Watermelon Mojito\" (page 9, printed price 269) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 195. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Vimy a oeasesonsnninniececnaseinstesnrsnsrnstnceneemeponenectee",
+   "price": 2775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chia Seeds & Strawberry",
+   "nearest_score": 0.262,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chia Seeds & Strawberry\" (page 9, printed price 379) at a name similarity of 0.26, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "GAM & LAME occ stesennneentnntnetnennennnen é",
+   "price": 925,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Malai Coconut Shake",
+   "nearest_score": 0.3,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Malai Coconut Shake\" (page 8, printed price 349) at a name similarity of 0.30, a different dish and not a rename we may make. Stored price was 925. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Spicy ROSAlita ccna &",
+   "price": 875,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Spicy Ginger Fizz",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spicy Ginger Fizz\" (page 9, printed price 349) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 875. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Yuzu Chilli Margarita occcccccsscccsennmeneesnen",
+   "price": 8875,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Margherita",
+   "nearest_score": 0.333,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Classic Margherita\" (page 5, printed price 449) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 8875. The stored price 8875 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Club Samurai SOUR neces etescenicneeneeneeen acvcste",
+   "price": 87,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mexican Green Wave",
+   "nearest_score": 0.343,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Mexican Green Wave\" (page 5, printed price 509) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 87. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Grover Soiree Brut %778-% 3",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.419,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 525. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Cinzano Prosecco Brut 995% 4",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chia Seeds & Strawberry",
+   "nearest_score": 0.375,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chia Seeds & Strawberry\" (page 9, printed price 379) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 425. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "San Simone Prosecco Brut %1,095 %4",
+   "price": 945,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "English Toffee Popcorn Latte - Hot",
+   "nearest_score": 0.375,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"English Toffee Popcorn Latte - Hot\" (page 7, printed price 299) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Fishing Cat Spumante Trebbiano Brut F1,125 %4",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Pistachio Latte - Hot",
+   "nearest_score": 0.349,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Pistachio Latte - Hot\" (page 7, printed price 369) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Bottega Gold Brut / % 10",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bengaluru Cold Coffee",
+   "nearest_score": 0.439,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bengaluru Cold Coffee\" (page 8, printed price 289) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Bottega Gold Rose / 10",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bengaluru Cold Coffee",
+   "nearest_score": 0.537,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bengaluru Cold Coffee\" (page 8, printed price 289) at a name similarity of 0.54, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Masumi Junmai Kaya Sake (300ml) / 23",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Malai Coconut Shake",
+   "nearest_score": 0.392,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Malai Coconut Shake\" (page 8, printed price 349) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Masumi Junmai Ginjo Kuro Sake (300ml) I",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Malai Coconut Shake",
+   "nearest_score": 0.429,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Malai Coconut Shake\" (page 8, printed price 349) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Hakutsuru Excellent Sake (720ml) I 26",
+   "price": 825,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Pancake",
+   "nearest_score": 0.36,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Nutella Pancake\" (page 6, printed price 369) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Hakushika Honjozo Yamadanishiki (720ml) / 27",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Alphonso Mango Smoothie",
+   "nearest_score": 0.381,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Alphonso Mango Smoothie\" (page 9, printed price 399) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Masumi Junmai Daiginjo Sanka Sake (300ml)... /",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mango Shake",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Mango Shake\" (page 9, printed price 279) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Cosmopolitan ne",
+   "price": 2675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Maple Pancake",
+   "nearest_score": 0.429,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Maple Pancake\" (page 6, printed price 299) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 2675. The stored price 2675 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Bloody Mary PT as",
+   "price": 2675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blue Pea Coconut Malta",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Blue Pea Coconut Malta\" (page 9, printed price 289) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 2675. The stored price 2675 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Martini ; Classic, Dirty, Green Apple woo",
+   "price": 2675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Apple Mojito",
+   "nearest_score": 0.509,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Green Apple Mojito\" (page 9, printed price 269) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 2675. The stored price 2675 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Mojito ; Classic, Strawberry, Passion Fruit %",
+   "price": 675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chia Seeds & Strawberry",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chia Seeds & Strawberry\" (page 9, printed price 379) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Daiquiri ; Strawberry, Peach, Mango... . %",
+   "price": 675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry Cheese Latte",
+   "nearest_score": 0.556,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Strawberry Cheese Latte\" (page 7, printed price 319) at a name similarity of 0.56, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Caipiroska eS, sayyse",
+   "price": 2675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chia Seeds & Strawberry",
+   "nearest_score": 0.488,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chia Seeds & Strawberry\" (page 9, printed price 379) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 2675. The stored price 2675 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Margarita ; Classic, Strawberry, Watermelon 2 %",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chia Seeds & Strawberry",
+   "nearest_score": 0.516,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chia Seeds & Strawberry\" (page 9, printed price 379) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Sangria (Red, White, Rose) .... ae soos",
+   "price": 825,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Chicken Wrap",
+   "nearest_score": 0.48,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Chicken Wrap\" (page 4, printed price 409) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Mango Tango (Mango infused vodka, lime, ginger)",
+   "price": 2675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Alphonso Mango Smoothie",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Alphonso Mango Smoothie\" (page 9, printed price 399) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 2675. The stored price 2675 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "JagerBomb (Jagermeister & red bull)",
+   "price": 2725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cottage Cheese Steak",
+   "nearest_score": 0.353,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cottage Cheese Steak\" (page 4, printed price 589) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 2725. The stored price 2725 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Portillo Malbec ; Argentina (375 ml Bottle)",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Vanilla Cardamom Cloud Latte",
+   "nearest_score": 0.418,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Vanilla Cardamom Cloud Latte\" (page 8, printed price 369) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "vina Temprana Tempranillo ; Spain",
+   "price": 945,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Watermelon Juice",
+   "nearest_score": 0.383,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Watermelon Juice\" (page 9, printed price 289) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Grover Merlot Reserve ; India",
+   "price": 945,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Peri-Peri Fries",
+   "nearest_score": 0.429,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peri-Peri Fries\" (page 1, printed price 289) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Luz Maria Merlot ; Chile",
+   "price": 945,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel Crunch",
+   "nearest_score": 0.512,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Salted Caramel Crunch\" (page 9, printed price 289) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Fishing Cat Merlot ; Italy",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Pistachio Latte - Hot",
+   "nearest_score": 0.465,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Pistachio Latte - Hot\" (page 7, printed price 369) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Fishing Cat Cabernet Sauvignon ; Italy T7795",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Minestrone Soup - Non-Veg",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Minestrone Soup - Non-Veg\" (page 1, printed price 369) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Altozano Tempranillo Cabernet Sauvignon ; Spain. ..%775",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Peanut Butter Cappuccino",
+   "nearest_score": 0.356,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peanut Butter Cappuccino\" (page 7, printed price 289) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Just Roberto Chianti ; Italy 7",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry Cheese Latte",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Strawberry Cheese Latte\" (page 7, printed price 319) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "AG Forty Seven Malbec Shiraz ; Argentina",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chia Seeds & Strawberry",
+   "nearest_score": 0.373,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chia Seeds & Strawberry\" (page 9, printed price 379) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Etrusca Chianti Denominazione Origine ; Italy",
+   "price": 825,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Spaghetti Aglio E Olio",
+   "nearest_score": 0.369,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Spaghetti Aglio E Olio\" (page 5, printed price 499) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Two Oceans Pinotage ; South Africa",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Orange Juice",
+   "nearest_score": 0.409,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Orange Juice\" (page 9, printed price 289) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Black Tower Pinot Noir ; Germany",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blue Pea Coconut Malta",
+   "nearest_score": 0.385,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Blue Pea Coconut Malta\" (page 9, printed price 289) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Portillo Malbec ; Argentina",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Potato Slider",
+   "nearest_score": 0.421,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Potato Slider\" (page 1, printed price 369) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "alamonti Moda Montepulciano ; Italy %1,195 5",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Peanut Butter Cappuccino",
+   "nearest_score": 0.369,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peanut Butter Cappuccino\" (page 7, printed price 289) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 375. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tempo House Reserva Cabernet Sauvignon ; Chile",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Summer Berry Yogurt Smoothie",
+   "nearest_score": 0.389,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Summer Berry Yogurt Smoothie\" (page 9, printed price 399) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tempo Carmenere Reserva ; Chile om /",
+   "price": 145,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel Crunch",
+   "nearest_score": 0.415,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Salted Caramel Crunch\" (page 9, printed price 289) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 145. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Black Tower Pinot Noir Rose ; Germany",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Three Bell Pepper & Paneer",
+   "nearest_score": 0.373,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Three Bell Pepper & Paneer\" (page 5, printed price 579) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Love by Loube ; France / 7",
+   "price": 145,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Honey Pancake",
+   "nearest_score": 0.457,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Honey Pancake\" (page 6, printed price 269) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 145. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Vina Temprana Macabeo ; Spain . %625",
+   "price": 845,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Pancake",
+   "nearest_score": 0.391,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Nutella Pancake\" (page 6, printed price 369) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 845. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Luz Maria Chardonnay ; Chile .... everen",
+   "price": 945,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chamomile Refresher",
+   "nearest_score": 0.423,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chamomile Refresher\" (page 9, printed price 279) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Grover Sauvignon Blanc Reserve ; India",
+   "price": 945,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Minestrone Soup - Non-Veg",
+   "nearest_score": 0.407,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Minestrone Soup - Non-Veg\" (page 1, printed price 369) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 945. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Fishing Cat Pinot Grigio ; Italy 77S",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fish & Chips",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Fish & Chips\" (page 4, printed price 569) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Altozano Verdejo Sauvignon Blanc ;..Spain",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Minestrone Soup - Non-Veg",
+   "nearest_score": 0.361,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Minestrone Soup - Non-Veg\" (page 1, printed price 369) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "AG Forty Seven Chardonnay ; Argentina",
+   "price": 775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "French Vanilla",
+   "nearest_score": 0.367,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"French Vanilla\" (page 7, printed price 239) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 775. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Black Tower Riesling ; Germany ........ prmcrecage",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Berry Cran & Coffee",
+   "nearest_score": 0.393,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Berry Cran & Coffee\" (page 8, printed price 309) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Two Oceans Sauvignon Blanc ; South Africa..........%875",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lebanese Non-Veg Platter",
+   "nearest_score": 0.388,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Lebanese Non-Veg Platter\" (page 6, printed price 709) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Ilauri Tavo Pinot Grigio ; Italy... %87s",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bajra Pizza With Tofu",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bajra Pizza With Tofu\" (page 2, printed price 849) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Portillo Sauvignon Blanc ; Argentina... %",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Chicken Burger",
+   "nearest_score": 0.429,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Chicken Burger\" (page 4, printed price 369) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Valdivieso Chardonnay ; Chile occ % 925%",
+   "price": 75,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Vanilla Cardamom Cloud Latte",
+   "nearest_score": 0.413,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Vanilla Cardamom Cloud Latte\" (page 8, printed price 369) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 75. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Piccini Pinot Grigio Delle venezie ; Italy",
+   "price": 395,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Paneer Wrap",
+   "nearest_score": 0.407,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Paneer Wrap\" (page 4, printed price 359) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 395. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Punter Soju Peach ..... en @1",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blue Pea Iced Tea",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Blue Pea Iced Tea\" (page 9, printed price 279) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 325. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Punter Soju Green Grape ......... rHarietenmandeeraatbeoecrieeass ©",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Apple Mojito",
+   "nearest_score": 0.356,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Green Apple Mojito\" (page 9, printed price 269) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 325. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Balvenie 14YO 71",
+   "price": 95,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Veggie Open Taost",
+   "nearest_score": 0.424,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Veggie Open Taost\" (page 3, printed price 299) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 95. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Bruichladdich .. eee 71",
+   "price": 95,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bengaluru Cold Coffee",
+   "nearest_score": 0.439,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bengaluru Cold Coffee\" (page 8, printed price 289) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 95. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Macallan 15YO ee 71",
+   "price": 975,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Matcha Latte - Hot",
+   "nearest_score": 0.457,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Matcha Latte - Hot\" (page 7, printed price 369) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 975. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Glenfiddich 23YO Grand Cru 23",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 495. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tamerlane / Grant’s",
+   "price": 2475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Americano",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Americano\" (page 7, printed price 199) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 2475. The stored price 2475 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Johnnie Walker Red Label / Johnnie Walker",
+   "price": 2545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mixed Berry Shake",
+   "nearest_score": 0.393,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Mixed Berry Shake\" (page 9, printed price 369) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 2545. The stored price 2545 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Dewar’s 8YO Japanese Smooth",
+   "price": 2545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Alphonso Mango Smoothie",
+   "nearest_score": 0.52,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Alphonso Mango Smoothie\" (page 9, printed price 399) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 2545. The stored price 2545 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Johnnie Walker Black Label 12¥YO",
+   "price": 2625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mixed Berry Blast",
+   "nearest_score": 0.367,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Mixed Berry Blast\" (page 9, printed price 379) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 2625. The stored price 2625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Dewar’s 12YO",
+   "price": 7625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Caesar Salad - Veg",
+   "nearest_score": 0.429,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Caesar Salad - Veg\" (page 1, printed price 349) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 7625. The stored price 7625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Monkey Shoulder / Monkey Shoulder Smokey",
+   "price": 2675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Summer Berry Yogurt Smoothie",
+   "nearest_score": 0.455,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Summer Berry Yogurt Smoothie\" (page 9, printed price 399) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 2675. The stored price 2675 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Johnnie Walker Gold Label",
+   "price": 2775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bengaluru Cold Coffee",
+   "nearest_score": 0.435,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bengaluru Cold Coffee\" (page 8, printed price 289) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Johnnie Walker Blue Label 72",
+   "price": 745,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mixed Berry Blast",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Mixed Berry Blast\" (page 9, printed price 379) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "The Ardmore Highland oo... ta abeweetvonn we",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Caesar Salad - N-Veg",
+   "nearest_score": 0.373,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Caesar Salad - N-Veg\" (page 1, printed price 369) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 625. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "PAUIEMOR GLLLO) rcecncerrecsereeceucsesnyeernstten ane %",
+   "price": 675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cottage Cheese Steak",
+   "nearest_score": 0.329,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cottage Cheese Steak\" (page 4, printed price 589) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Glenfiddich 12¥0 / Glenmorangie LOYO 0",
+   "price": 7695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.418,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 7695. The stored price 7695 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Singleton 12YO 2... ecseseesesessees eee eeeeneen oe",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cottage Cheese Steak",
+   "nearest_score": 0.29,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cottage Cheese Steak\" (page 4, printed price 589) at a name similarity of 0.29, a different dish and not a rename we may make. Stored price was 725. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Od PULENEY 120... seeecccccccssecesnennnnnnnnesestesee a @",
+   "price": 745,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cottage Cheese Steak",
+   "nearest_score": 0.274,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cottage Cheese Steak\" (page 4, printed price 589) at a name similarity of 0.27, a different dish and not a rename we may make. Stored price was 745. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Hyde No.7 Irish Single Malt... oazasongsd sre",
+   "price": 275,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Made With Malta",
+   "nearest_score": 0.386,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Made With Malta\" (page 8, printed price 309) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 275. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "MCR TERUL 2y eee ceraesccascececcececeeeteeeresteessoren a soe",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cottage Cheese Steak",
+   "nearest_score": 0.317,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cottage Cheese Steak\" (page 4, printed price 589) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Chamba cccccvevseeeseeeesceeseeeeeeeenseee",
+   "price": 2525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ham & Cheese Sandwich",
+   "nearest_score": 0.361,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Ham & Cheese Sandwich\" (page 3, printed price 389) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 2525. The stored price 2525 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Panqueray cee ee pera pebasstonn raves",
+   "price": 545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Peri-Peri Fries",
+   "nearest_score": 0.415,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Peri-Peri Fries\" (page 1, printed price 289) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 545. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Bombay Sapphire........ Beacon ret Pee densere nana",
+   "price": 2625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Three Bell Pepper & Paneer",
+   "nearest_score": 0.418,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Three Bell Pepper & Paneer\" (page 5, printed price 579) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 2625. The stored price 2625 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "TROT or ccen co ce",
+   "price": 675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Berry Cran & Coffee",
+   "nearest_score": 0.514,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Berry Cran & Coffee\" (page 8, printed price 309) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Bombay Sapphire Sunset 2... %",
+   "price": 675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Tropical Espresso Tonic",
+   "nearest_score": 0.383,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Tropical Espresso Tonic\" (page 8, printed price 289) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 675. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "RTL SALMO MRE een recess scarce cerccs",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chamomile Refresher",
+   "nearest_score": 0.421,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Chamomile Refresher\" (page 9, printed price 279) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Cao UM ig nce stan rncccceeerce",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ham & Cheese Sandwich",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Ham & Cheese Sandwich\" (page 3, printed price 389) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Barriester ; Dry, Pink, Blue, Orange, Old",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bajra Wrap With Baby Spinach & Mushroom",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bajra Wrap With Baby Spinach & Mushroom\" (page 2, printed price 439) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 695. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "0 ku sh nnannccaas een recast",
+   "price": 2775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Herb Chicken Breast",
+   "nearest_score": 0.417,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Herb Chicken Breast\" (page 4, printed price 589) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tommy Bahama .........ccccceessessesssciessseeeeeees as",
+   "price": 2775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ham & Cheese Sandwich",
+   "nearest_score": 0.308,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Ham & Cheese Sandwich\" (page 3, printed price 389) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "CCR eN Co MIE etre Ses xaos",
+   "price": 2775,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cottage Cheese Steak",
+   "nearest_score": 0.468,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Cottage Cheese Steak\" (page 4, printed price 589) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 2775. The stored price 2775 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Jaisalmer Gold... ee we",
+   "price": 8795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bengaluru Cold Coffee",
+   "nearest_score": 0.488,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Bengaluru Cold Coffee\" (page 8, printed price 289) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 8795. The stored price 8795 is also four digits starting with 8, which is the rupee glyph read as an 8 in front of a three-digit price. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "she BOtand Stic ce cesscrceecceceeeneseesn a ee",
+   "price": 825,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lebanese Veg Platter",
+   "nearest_score": 0.328,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Lebanese Veg Platter\" (page 6, printed price 649) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Gara Niles ene eat recs cepeeeecncneen ees",
+   "price": 825,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Fish (Lemon Butter Sauce)",
+   "nearest_score": 0.384,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Grilled Fish (Lemon Butter Sauce)\" (page 4, printed price 629) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 825. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  },
+  {
+   "name": "Tarquins Strawberry & Lime............ a",
+   "price": 995,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry Cheese Latte",
+   "nearest_score": 0.571,
+   "reason": "no dish of this name is printed on any of the 9 pages of the venue deck. The nearest printed name is \"Strawberry Cheese Latte\" (page 7, printed price 319) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 995. The stored row is text from a different menu entirely - the stored list is tandoori and kebab dishes while the printed deck is the cafe's continental, pizza, pasta and drinks list - so it is retired rather than matched."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

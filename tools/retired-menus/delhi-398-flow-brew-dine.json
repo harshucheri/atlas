@@ -1,0 +1,1164 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Flow Brew & Dine",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/flow-brew-and-dine.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 127,
+  "matched": 1,
+  "corrected": 4,
+  "retired": 122
+ },
+ "retired_rows": [
+  {
+   "name": "Aperol",
+   "price": 260,
+   "veg": "unknown",
+   "disposition": "corrected",
+   "nearest_printed": "Aperol",
+   "nearest_score": 1.0,
+   "reason": "the printed dish of this name is on page 9 at the printed price 385, so the stored price 260 is corrected to 385"
+  },
+  {
+   "name": "Campari",
+   "price": 350,
+   "veg": "unknown",
+   "disposition": "corrected",
+   "nearest_printed": "Campari",
+   "nearest_score": 1.0,
+   "reason": "the printed dish of this name is on page 9 at the printed price 385, so the stored price 350 is corrected to 385"
+  },
+  {
+   "name": "Cinzano Vermouth Rosso",
+   "price": 250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cinzano Prosecco",
+   "nearest_score": 0.632,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Cinzano Prosecco\" (page 10, printed price 3500) at a name similarity of 0.63, a different dish and not a rename we may make. Stored price was 250. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Lillet Blanc",
+   "price": 250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jim Beam Black",
+   "nearest_score": 0.538,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Jim Beam Black\" (page 8, printed price 485) at a name similarity of 0.54, a different dish and not a rename we may make. Stored price was 250. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Martini Extra Dry",
+   "price": 250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mai Tai",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mai Tai\" (page 7, printed price 745) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 250. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Quaffine",
+   "price": 250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Asian Veg",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Asian Veg\" (page 12, printed price 1245) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 250. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Rémy Martin VSOP",
+   "price": 1400,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "St. Remy V.s.o.p.",
+   "nearest_score": 0.516,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"St. Remy V.s.o.p.\" (page 9, printed price 485) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 1400. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Hennessy VS",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "corrected",
+   "nearest_printed": "Hennessy V.s",
+   "nearest_score": 0.957,
+   "reason": "the printed dish of this name is on page 9 at the printed price 785, so the stored price 495 is corrected to 785"
+  },
+  {
+   "name": "Kahlia / Amarula",
+   "price": 300,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Luz Maria",
+   "nearest_score": 0.522,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Luz Maria\" (page 10, printed price 2850) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 300. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Jagermeister",
+   "price": 550,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jägermeister Ice Cold",
+   "nearest_score": 0.667,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Jägermeister Ice Cold\" (page 9, printed price 585) at a name similarity of 0.67, a different dish and not a rename we may make. Stored price was 550. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Sambuca",
+   "price": 300,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sakebomb",
+   "nearest_score": 0.533,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Sakebomb\" (page 8, printed price 685) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 300. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PORK BANH MI o Tender pork in",
+   "price": 770,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Black Pepper Tenderloin",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Black Pepper Tenderloin\" (page 13, printed price 685) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 770. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "TOFU BANH MI e Crispy tofu in",
+   "price": 620,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mori-Nu Crispy Tofu",
+   "nearest_score": 0.625,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mori-Nu Crispy Tofu\" (page 13, printed price 585) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 620. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "LEMONGRASS e Chorstu pork belly, lormangrans dust",
+   "price": 750,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Slow Braised BBQ Pork Belly",
+   "nearest_score": 0.453,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Slow Braised BBQ Pork Belly\" (page 12, printed price 1045) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 750. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "MUSHROOM & ® Ho of mushrooms, craam",
+   "price": 590,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mushroom & Onion Rings",
+   "nearest_score": 0.48,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mushroom & Onion Rings\" (page 13, printed price 545) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CHICKEN BAO ° Pan sacred open bao",
+   "price": 590,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Wings - Tandoori (Dozen)",
+   "nearest_score": 0.542,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Chicken Wings - Tandoori (Dozen)\" (page 13, printed price 1045) at a name similarity of 0.54, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "TOFU BAO ° Pan sected open bao",
+   "price": 590,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mutton Seekh Kebab",
+   "nearest_score": 0.478,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mutton Seekh Kebab\" (page 12, printed price 785) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "POMELO MANGO ' Fresh ponielo, mango pulg",
+   "price": 520,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mango Mint Mule",
+   "nearest_score": 0.423,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mango Mint Mule\" (page 11, printed price 385) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 520. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "MANGO & STICKY 1 Mango pulp, sticky",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mango Mint Mule",
+   "nearest_score": 0.468,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mango Mint Mule\" (page 11, printed price 385) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "COCONUT LAVENDER Coconut cream. Lavender. blue berry",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Thyme & Cranberry",
+   "nearest_score": 0.369,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Thyme & Cranberry\" (page 11, printed price 345) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "BASQUE CHEESECAKE ® Bum! vane cheesecake with",
+   "price": 580,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Basil Chicken Sui Mai",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Basil Chicken Sui Mai\" (page 12, printed price 545) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 580. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "VIETNAMESE COFFEE ®",
+   "price": 560,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Diet Coke",
+   "nearest_score": 0.538,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Diet Coke\" (page 11, printed price 245) at a name similarity of 0.54, a different dish and not a rename we may make. Stored price was 560. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "DIMSUM PLATTER es Pork sui mai, prawn",
+   "price": 1300,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Butter Garlic Prawns",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Butter Garlic Prawns\" (page 12, printed price 585) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 1300. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PORK & BLACK ° Fork bely, black",
+   "price": 590,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Slow Braised BBQ Pork Belly",
+   "nearest_score": 0.491,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Slow Braised BBQ Pork Belly\" (page 12, printed price 1045) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PRAWN & BAMBOO © @",
+   "price": 590,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Korean Chilli Baby Potato",
+   "nearest_score": 0.486,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Korean Chilli Baby Potato\" (page 13, printed price 545) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PRAWN & KAFFIR ee Prawn har goo",
+   "price": 590,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Vina Temprana Garnacha Rosado",
+   "nearest_score": 0.448,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Vina Temprana Garnacha Rosado\" (page 10, printed price 2850) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CHICKEN YOUNG ° Chicken, young ginger, scation",
+   "price": 570,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Classic Chicken Tikka",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Classic Chicken Tikka\" (page 12, printed price 685) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 570. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SPICY VIETNAMESE e Spicy chicken, ginger, scallion",
+   "price": 550,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Veggies & Smoked Chilli",
+   "nearest_score": 0.447,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Crispy Veggies & Smoked Chilli\" (page 13, printed price 545) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 550. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SALMON @S —_Atiantic salmon lemongrass. kallir ime",
+   "price": 190,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Classic Sangria",
+   "nearest_score": 0.361,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Classic Sangria\" (page 7, printed price 785) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 190. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SALMON MANGO es Allantic salmon, avocado. fresh",
+   "price": 990,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Wings - Chilli Garlic (Half Dozen)",
+   "nearest_score": 0.434,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Chicken Wings - Chilli Garlic (Half Dozen)\" (page 13, printed price 645) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 990. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SALMON OPEN es Pickled salmon, red onions",
+   "price": 890,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Dan Dan Noodles - Chicken",
+   "nearest_score": 0.413,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Dan Dan Noodles - Chicken\" (page 13, printed price 845) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 890. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "TOFU BLACK * Siken tofu. black fungus",
+   "price": 690,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Holy Basil Thai Chilli - Fish",
+   "nearest_score": 0.426,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Holy Basil Thai Chilli - Fish\" (page 13, printed price 745) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 690. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "MUSHROOM LEEKS & e Button reat red",
+   "price": 670,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mushroom & Onion Rings",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mushroom & Onion Rings\" (page 13, printed price 545) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 670. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "OYSTER MUSHROOM % Oyster mushroom, thin crepes",
+   "price": 780,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Truffled Mushroom Fettuccine",
+   "nearest_score": 0.479,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Truffled Mushroom Fettuccine\" (page 12, printed price 785) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 780. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "VIETNOM LOTUS Be Crispy lotus steam, Vielnamese",
+   "price": 720,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mori-Nu Crispy Tofu",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mori-Nu Crispy Tofu\" (page 13, printed price 585) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 720. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "STEAMED EDAMAME ea Steamed edamame platter",
+   "price": 620,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Tikka Masala - Paneer",
+   "nearest_score": 0.382,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Smoked Tikka Masala - Paneer\" (page 13, printed price 785) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 620. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "GRILLED KING % Kaffir ime & sea",
+   "price": 570,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Caper Butter Grilled Fish",
+   "nearest_score": 0.423,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Caper Butter Grilled Fish\" (page 12, printed price 1045) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 570. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CRISPY VEG DRY %® Crunchy vegetables, dry",
+   "price": 520,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Thai Vegetable Medley",
+   "nearest_score": 0.483,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Thai Vegetable Medley\" (page 12, printed price 485) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 520. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SPICY PORK & ° Sey perk slices",
+   "price": 730,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Spice & Slice",
+   "nearest_score": 0.595,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Spice & Slice\" (page 5, printed price 885) at a name similarity of 0.59, a different dish and not a rename we may make. Stored price was 730. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PRAWNS & RAW",
+   "price": 690,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Grant's Triple Wood",
+   "nearest_score": 0.483,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Grant's Triple Wood\" (page 8, printed price 445) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 690. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "POMELO & PAPAYA HPS Greeniettuce, exw, popaya",
+   "price": 590,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "The Trinity - Pork",
+   "nearest_score": 0.316,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"The Trinity - Pork\" (page 12, printed price 1085) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CRISPY LOTUS ss Sey lotus steam, green",
+   "price": 580,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Butter Chicken",
+   "nearest_score": 0.373,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Classic Butter Chicken\" (page 13, printed price 785) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 580. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CUCUMBER PEANUT “as English cucumbers, scallions, crushed",
+   "price": 560,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Pull Apart Garlic Brioche",
+   "nearest_score": 0.38,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Pull Apart Garlic Brioche\" (page 13, printed price 545) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 560. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PORK RIBS e Brassed German pork nibs",
+   "price": 1120,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Slow Braised BBQ Pork Belly",
+   "nearest_score": 0.508,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Slow Braised BBQ Pork Belly\" (page 12, printed price 1045) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 1120. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "DUCK PANCAKEROLL ®* Duck meat, thin crepes",
+   "price": 990,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Teacher's Golden Thistle",
+   "nearest_score": 0.387,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Teacher's Golden Thistle\" (page 8, printed price 445) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 990. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SOFT SHELL CRAB @ Crunchy solt-shell crabs",
+   "price": 970,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Korean Chilli Baby Potato",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Korean Chilli Baby Potato\" (page 13, printed price 545) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 970. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SHAKING PORK ® Succulent pork belly cubes",
+   "price": 880,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Slow Braised BBQ Pork Belly",
+   "nearest_score": 0.455,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Slow Braised BBQ Pork Belly\" (page 12, printed price 1045) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 880. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CALAMARI SALT se Colomari mngs. Thsi ted",
+   "price": 790,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Teacher's Golden Thistle",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Teacher's Golden Thistle\" (page 8, printed price 445) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 790. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "ROLL IT SHRIMP 8% Tradiionel southem dish",
+   "price": 760,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Barolo Grimaldi",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Barolo Grimaldi\" (page 10, printed price 10500) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 760. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CRISPY FRAGRANT e Water buffalo strips, five",
+   "price": 590,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fries - Parmesan Truffle",
+   "nearest_score": 0.431,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Fries - Parmesan Truffle\" (page 13, printed price 545) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CHARGRILLED e Chicken supreme, kalfir lime, siraches",
+   "price": 580,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Basil Chicken Sui Mai",
+   "nearest_score": 0.479,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Basil Chicken Sui Mai\" (page 12, printed price 545) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 580. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "VIETNOM CHICKEN eo Crispy wings, Vienamese nuoc",
+   "price": 480,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Wings - Tandoori (Dozen)",
+   "nearest_score": 0.459,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Chicken Wings - Tandoori (Dozen)\" (page 13, printed price 1045) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "BBQ PORK e Pork belly, water chestnut",
+   "price": 720,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Broccoli Water Chestnut",
+   "nearest_score": 0.644,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Broccoli Water Chestnut\" (page 12, printed price 545) at a name similarity of 0.64, a different dish and not a rename we may make. Stored price was 720. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CHICKEN e Chicken, ginger, scallion",
+   "price": 590,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Butter Chicken Spring Rolls",
+   "nearest_score": 0.533,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Butter Chicken Spring Rolls\" (page 13, printed price 645) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 590. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "MUSHROOM MILK e Button mushrooms, red onion",
+   "price": 540,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mushroom & Onion Rings",
+   "nearest_score": 0.452,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mushroom & Onion Rings\" (page 13, printed price 545) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 540. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "TOFU & BLACK & Crispy tofu, black",
+   "price": 790,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mori-Nu Crispy Tofu",
+   "nearest_score": 0.596,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mori-Nu Crispy Tofu\" (page 13, printed price 585) at a name similarity of 0.60, a different dish and not a rename we may make. Stored price was 790. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "STIR FRIED e King oyster mushroom, black",
+   "price": 790,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Truffled Mushroom Fettuccine",
+   "nearest_score": 0.478,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Truffled Mushroom Fettuccine\" (page 12, printed price 785) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 790. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "VEGETABLE ee Mango pulp, coconut milk, lemongrass",
+   "price": 680,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mango Mint Mule",
+   "nearest_score": 0.387,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mango Mint Mule\" (page 11, printed price 385) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 680. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "STIR FRIED GREENS ee Asian Greens, galangal",
+   "price": 620,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Asian Greens",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Asian Greens\" (page 12, printed price 485) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 620. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "WOK TOSSED GREEN ae Harico! beans, water",
+   "price": 620,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Tonic Water",
+   "nearest_score": 0.449,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Tonic Water\" (page 11, printed price 245) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 620. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "STIR FRIED ae Water spinach, garlic, red",
+   "price": 520,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Butter Garlic Prawns",
+   "nearest_score": 0.448,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Butter Garlic Prawns\" (page 12, printed price 585) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 520. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "VIETNAMESE BUTTER ce Lobater, garlic buttor, scalion",
+   "price": 2650,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Vina Temprana Garnacha Rosado",
+   "nearest_score": 0.481,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Vina Temprana Garnacha Rosado\" (page 10, printed price 2850) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 2650. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "LAMB CHOP, e Griloct Austrakan lamb chops",
+   "price": 2470,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Butter Garlic Prawns",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Butter Garlic Prawns\" (page 12, printed price 585) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 2470. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "BUN CHA e Home-style char-grited pork pation",
+   "price": 990,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Naples Style Garlic Bread",
+   "nearest_score": 0.464,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Naples Style Garlic Bread\" (page 13, printed price 445) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 990. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "GRILLED SEABASS & oe Glozed soy sesame",
+   "price": 990,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jack Daniel's Old No 7",
+   "nearest_score": 0.379,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Jack Daniel's Old No 7\" (page 8, printed price 545) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 990. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "TURMERIC FISH oe A piquant rivor sole",
+   "price": 850,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Queso & Avo Mole",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Queso & Avo Mole\" (page 13, printed price 585) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 850. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CHICKEN MANGO er Mango pulp, caconul milk",
+   "price": 740,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Wings - Tandoori (Dozen)",
+   "nearest_score": 0.412,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Chicken Wings - Tandoori (Dozen)\" (page 13, printed price 1045) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 740. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "CHICKEN SUPREME ° Chicken in lamon grass",
+   "price": 660,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken Seekh Kebab",
+   "nearest_score": 0.526,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Chicken Seekh Kebab\" (page 12, printed price 685) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 660. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "KING OYSTER & King oyster mushrooms, button",
+   "price": 520,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Truffled Mushroom Fettuccine",
+   "nearest_score": 0.441,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Truffled Mushroom Fettuccine\" (page 12, printed price 785) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 520. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "ZUCCHINI & ae Green & yellow zucchini",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Three Eyed Monk",
+   "nearest_score": 0.375,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Three Eyed Monk\" (page 2, printed price 445) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "VEGETABLE Be Carrot, celery, asparagus, broccol, water",
+   "price": 460,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Thai Vegetable Medley",
+   "nearest_score": 0.394,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Thai Vegetable Medley\" (page 12, printed price 485) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 460. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "HOI AN CHICKEN / @@8 Sauteed raw",
+   "price": 490,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Roasted Chicken Salad",
+   "nearest_score": 0.571,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Roasted Chicken Salad\" (page 13, printed price 785) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 490. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "BLUE PEA ow Steam jasmine rice with",
+   "price": 330,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Caper Butter Grilled Fish",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Caper Butter Grilled Fish\" (page 12, printed price 1045) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 330. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "STEAMED RICE “ Stoam rice noodles",
+   "price": 330,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Roasted Chicken Salad",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Roasted Chicken Salad\" (page 13, printed price 785) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 330. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SPICY SAIGON @@ —_ Smokey whea! noodles",
+   "price": 490,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Veggies & Smoked Chilli",
+   "nearest_score": 0.467,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Crispy Veggies & Smoked Chilli\" (page 13, printed price 545) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 490. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "AVOCADO ROLL rice paper, tab\\ko",
+   "price": 920,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Rose Harissa Paneer Tikka",
+   "nearest_score": 0.473,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Rose Harissa Paneer Tikka\" (page 12, printed price 645) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 920. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "SUMMER ROLL shvol, glass rosea ; Ce",
+   "price": 650,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Naples Style Garlic Bread",
+   "nearest_score": 0.386,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Naples Style Garlic Bread\" (page 13, printed price 445) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 650. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "RCRD aha o¥9 saoeleN greens, avocado mash",
+   "price": 560,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Serrano Serenade",
+   "nearest_score": 0.393,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Serrano Serenade\" (page 5, printed price 885) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 560. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "a es Ce, Seasonal mango, takuan, pickled",
+   "price": 460,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Espresso Martini",
+   "nearest_score": 0.415,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Espresso Martini\" (page 7, printed price 785) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 460. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PHO WITH au Frash shrimps, fish &",
+   "price": 860,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Holy Basil Thai Chilli - Fish",
+   "nearest_score": 0.491,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Holy Basil Thai Chilli - Fish\" (page 13, printed price 745) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 860. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PHO WITH @®",
+   "price": 840,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Pie High",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Pie High\" (page 6, printed price 885) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 840. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PHO WITH ex Tender chicken & «",
+   "price": 790,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Black & White Charred Chicken",
+   "nearest_score": 0.566,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Black & White Charred Chicken\" (page 12, printed price 685) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 790. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PHO WITH e A fragrant bowl of",
+   "price": 680,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Stone Bowl - Tofu",
+   "nearest_score": 0.455,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Stone Bowl - Tofu\" (page 13, printed price 845) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 680. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "PHO WITH ue Vigorous noodle soup with",
+   "price": 680,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "The Munich Negroni",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"The Munich Negroni\" (page 6, printed price 845) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 680. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Jdgermelater with Red Bull",
+   "price": 526,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jägermeister Ice Cold",
+   "nearest_score": 0.553,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Jägermeister Ice Cold\" (page 9, printed price 585) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 526. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Sake Bomb",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sakebomb",
+   "nearest_score": 0.941,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Sakebomb\" (page 8, printed price 685) at a name similarity of 0.94, a different dish and not a rename we may make. Stored price was 625. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Soju Bomb",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sakebomb",
+   "nearest_score": 0.588,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Sakebomb\" (page 8, printed price 685) at a name similarity of 0.59, a different dish and not a rename we may make. Stored price was 475. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Mango Chili Margarita Shot",
+   "price": 350,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Margarita",
+   "nearest_score": 0.514,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Margarita\" (page 7, printed price 885) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 350. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Mot, hai, ba, yo!",
+   "price": 350,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Moet & Chandon",
+   "nearest_score": 0.56,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Moet & Chandon\" (page 10, printed price 14000) at a name similarity of 0.56, a different dish and not a rename we may make. Stored price was 350. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Hakutsuru Awayuki Sparkling Sake",
+   "price": 360,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Butter Chicken Spring Rolls",
+   "nearest_score": 0.475,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Butter Chicken Spring Rolls\" (page 13, printed price 645) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 360. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Hakutsuru Draft Junmaishu Namachozo Sake",
+   "price": 360,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Beer Battered Fish & Chips",
+   "nearest_score": 0.375,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Beer Battered Fish & Chips\" (page 12, printed price 1045) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 360. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Punter Soju Original",
+   "price": 1800,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Roku Craft Gin",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Roku Craft Gin\" (page 9, printed price 685) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 1800. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Punter Soju Peach",
+   "price": 1800,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Monte Pacifico",
+   "nearest_score": 0.452,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Monte Pacifico\" (page 10, printed price 3850) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 1800. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Saigon Sunrise",
+   "price": 376,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Toki Suntory Whiskey",
+   "nearest_score": 0.529,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Toki Suntory Whiskey\" (page 8, printed price 645) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 376. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Hanoi Cooler",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mango Mint Mule",
+   "nearest_score": 0.519,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mango Mint Mule\" (page 11, printed price 385) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 375. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Floral Fields",
+   "price": 376,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Korean Fried Chicken",
+   "nearest_score": 0.485,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Korean Fried Chicken\" (page 13, printed price 585) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 376. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Green Island",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Roasted Chicken Salad",
+   "nearest_score": 0.545,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Roasted Chicken Salad\" (page 13, printed price 785) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 375. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Mineral Water",
+   "price": 225,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Perrier Water",
+   "nearest_score": 0.615,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Perrier Water\" (page 11, printed price 345) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 225. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Tonic / Ginger Ale",
+   "price": 225,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ginger Ale",
+   "nearest_score": 0.769,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Ginger Ale\" (page 11, printed price 245) at a name similarity of 0.77, a different dish and not a rename we may make. Stored price was 225. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Aerated Beverages",
+   "price": 226,
+   "veg": "unknown",
+   "disposition": "corrected",
+   "nearest_printed": "Aerated Beverages",
+   "nearest_score": 1.0,
+   "reason": "the printed dish of this name is on page 11 at the printed price 225, so the stored price 226 is corrected to 225"
+  },
+  {
+   "name": "Red Bull Energy Drink",
+   "price": 290,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Red Bull Energy Zone",
+   "nearest_score": 0.829,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Red Bull Energy Zone\" (page 11, printed price 345) at a name similarity of 0.83, a different dish and not a rename we may make. Stored price was 290. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Perrier",
+   "price": 200,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Perrier Water",
+   "nearest_score": 0.7,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Perrier Water\" (page 11, printed price 345) at a name similarity of 0.70, a different dish and not a rename we may make. Stored price was 200. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Fresh Lime Soda / Water",
+   "price": 225,
+   "veg": "unknown",
+   "disposition": "matched",
+   "nearest_printed": "Fresh Lime Soda/Water",
+   "nearest_score": 1.0,
+   "reason": "printed on page 11 with the same name and the same printed price 225"
+  },
+  {
+   "name": "Real Juices",
+   "price": 225,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jeera Rice",
+   "nearest_score": 0.571,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Jeera Rice\" (page 13, printed price 285) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 225. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Bubble Trouble",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bull Frog",
+   "nearest_score": 0.522,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Bull Frog\" (page 7, printed price 985) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 795. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Pandan Paradise",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Tandoori Prawns",
+   "nearest_score": 0.533,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Tandoori Prawns\" (page 12, printed price 845) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 795. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Chamomile Clouds",
+   "price": 745,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Champagne Like Cider",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Champagne Like Cider\" (page 2, printed price 445) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 745. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Mango Mayhem",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mango Mint Mule",
+   "nearest_score": 0.593,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mango Mint Mule\" (page 11, printed price 385) at a name similarity of 0.59, a different dish and not a rename we may make. Stored price was 795. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Street Market Gossip",
+   "price": 745,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Espresso Martini",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Espresso Martini\" (page 7, printed price 785) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 745. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Corona",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Caorunn",
+   "nearest_score": 0.615,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Caorunn\" (page 9, printed price 545) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 625. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Hoegaarden",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Charred Chicken",
+   "nearest_score": 0.48,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Charred Chicken\" (page 12, printed price 845) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 625. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Budweiser",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Whiskey Sour",
+   "nearest_score": 0.476,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Whiskey Sour\" (page 7, printed price 785) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 425. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Kingfisher Ultra",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ginger Ale",
+   "nearest_score": 0.538,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Ginger Ale\" (page 11, printed price 245) at a name similarity of 0.54, a different dish and not a rename we may make. Stored price was 425. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Kingfisher Premium",
+   "price": 395,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ginger & Mint",
+   "nearest_score": 0.552,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Ginger & Mint\" (page 11, printed price 345) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 395. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Kingfisher Premier",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ginger & Mint",
+   "nearest_score": 0.552,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Ginger & Mint\" (page 11, printed price 345) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 345. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Just Roberto, Prosecco, Italy 4",
+   "price": 700,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Just Roberto Chianti",
+   "nearest_score": 0.653,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Just Roberto Chianti\" (page 10, printed price 3850) at a name similarity of 0.65, a different dish and not a rename we may make. Stored price was 700. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Chandon Brut, India",
+   "price": 800,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Tandoori Roti",
+   "nearest_score": 0.516,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Tandoori Roti\" (page 13, printed price 85) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 800. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Camas, Sauvignon Blanc, Languedoc",
+   "price": 400,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Las Maracas Blanco",
+   "nearest_score": 0.449,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Las Maracas Blanco\" (page 9, printed price 645) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 400. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Marchesi di Barolo Gavi, DOCG, Cortese, Italy",
+   "price": 700,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Barolo Grimaldi",
+   "nearest_score": 0.386,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Barolo Grimaldi\" (page 10, printed price 10500) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 700. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Bottega, Pinot Grigio, Italy 5",
+   "price": 400,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bottega Gold Prosecco",
+   "nearest_score": 0.449,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Bottega Gold Prosecco\" (page 10, printed price 10500) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 400. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Just Roberto, Pinot Grigio, Trebbiano",
+   "price": 600,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Just Roberto Chianti",
+   "nearest_score": 0.582,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Just Roberto Chianti\" (page 10, printed price 3850) at a name similarity of 0.58, a different dish and not a rename we may make. Stored price was 600. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Brancott Estate, Sauvignon Blanc",
+   "price": 5600,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Las Maracas Blanco",
+   "nearest_score": 0.408,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Las Maracas Blanco\" (page 9, printed price 645) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 5600. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Jacob's Creek Chardonnay",
+   "price": 500,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Moet & Chandon",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Moet & Chandon\" (page 10, printed price 14000) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 500. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Sula Vineyards, Sauvignon Blanc, Nashik, India",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bang Bang Chicken",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Bang Bang Chicken\" (page 13, printed price 645) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Sula Vineyards, Chenin Blanc, Nashik, India",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Las Maracas Blanco",
+   "nearest_score": 0.414,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Las Maracas Blanco\" (page 9, printed price 645) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Mateus Rosé, Portugal",
+   "price": 5800,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mateus Rose",
+   "nearest_score": 0.667,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Mateus Rose\" (page 10, printed price 3850) at a name similarity of 0.67, a different dish and not a rename we may make. Stored price was 5800. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  },
+  {
+   "name": "Sula Zinfandel Rosé, Nashik, India",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jack Daniel's Old No 7",
+   "nearest_score": 0.415,
+   "reason": "no dish of this name is printed on any of the 13 pages of the venue deck. The nearest printed name is \"Jack Daniel's Old No 7\" (page 8, printed price 545) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 480. The stored row is a fragment of the deck's own text - the deck prints the dish name in capitals with its description beneath, and the stored row fuses the two - so it is retired as a name that cannot be read as a dish."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

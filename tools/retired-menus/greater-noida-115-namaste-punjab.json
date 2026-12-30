@@ -1,0 +1,1992 @@
+{
+ "city": "greater-noida",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in greater-noida.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Namaste Punjab",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/greater-noida/namaste-punjab.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 219,
+  "matched": 215,
+  "corrected": 215,
+  "retired": 4
+ },
+ "retired_rows": [
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Virgin Mojito' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ice Tea' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Blue Lagoon' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Masala Lemonade' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kala Khatta' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fruit Punch' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Virgin Sangria' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kiwi Cooler' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cucumber Cooler' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Virgin Pina Colada' on page 1 in the section 'Beverages' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aerated Drinks' on page 2 in the section 'Beverages' at the same figure, 125. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tea' on page 2 in the section 'Beverages' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coffee' on page 2 in the section 'Beverages' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Juice' on page 2 in the section 'Beverages' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Bull' on page 2 in the section 'Beverages' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coolberg Non Alcoholic Beer' on page 2 in the section 'Beverages' at the same figure, 175. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Spicy Melon' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Sunrise' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Gold Medalist' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fantastic Four' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tropical Punch' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Trans Fusion' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sunset Lemonade' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Citrus Jar' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Himalayan Heart Beat' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Royal of Namaste Punjab' on page 3 in the section 'Beverages' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cold Coffee' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Blueberry' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Oreo' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kitkat' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ferrero Rocher' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Nutella' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Peanut Butter' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Thandai' on page 4 in the section 'Beverages' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Gulab Jamun' on page 4 in the section 'Beverages' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Gulab Jamun with Ice Cream' on page 4 in the section 'Beverages' at the same figure, 255. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kheer' on page 4 in the section 'Beverages' at the same figure, 245. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Brownie with Ice Cream' on page 4 in the section 'Beverages' at the same figure, 295. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Nine Treasure Soup' on page 5 in the section 'Food' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cream of Tomato Soup' on page 5 in the section 'Food' at the same figure, 255. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hot & Sour Soup' on page 5 in the section 'Food' at the same figure, 255. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Talumein Soup' on page 5 in the section 'Food' at the same figure, 255. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Lemon Coriander Soup' on page 5, at 275 and not at the stored 255. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tom Yum Soup' on page 5 in the section 'Food' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cream of Chicken Soup' on page 5 in the section 'Food' at the same figure, 295. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hot & Sour Chicken Soup' on page 5 in the section 'Food' at the same figure, 295. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Manchow Soup' on page 5 in the section 'Food' at the same figure, 295. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lemon Coriander Chicken Soup' on page 5 in the section 'Food' at the same figure, 295. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lung Fung Soup' on page 5 in the section 'Food' at the same figure, 325. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Irani Tikka' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Zafrani Paneer Tikka' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Makhmali Paneer Tikka' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dahi Ke Sholay' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malai Chaap Tikka' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Punjabi Chaap Tikka' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hara Bhara Kebab' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhutta Kebab' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Velvet Kebab' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Makhmali Seekh Kebab' on page 6 in the section 'Food' at the same figure, 495. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Namaste Punjab Spl. Tandoori Mutton' on page 7 in the section 'Food' at the same figure, 875. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chilli Potato' on page 8 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Honey Chilli Potato' on page 8 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spring Roll' on page 8 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chilli Crispy Corn' on page 8 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Corn Salt 'N' Pepper\" on page 8 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Crispy Salt 'N' Pepper\" on page 8 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chilli Paneer' on page 8 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chilli Mushroom' on page 8 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Stir Pokchoy With Mushroom' on page 8 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crispy Honey Vegetables' on page 8 in the section 'Food' at the same figure, 465. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chilli Chicken' on page 9 in the section 'Food' at the same figure, 565. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hunan Fusion Chicken' on page 9 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Drums Of Heaven' on page 9 in the section 'Food' at the same figure, 575. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Lollipop' on page 9 in the section 'Food' at the same figure, 565. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Manchurian' on page 9 in the section 'Food' at the same figure, 565. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Chicken Salt 'N' Pepper\" on page 9 in the section 'Food' at the same figure, 565. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Black Bean' on page 9 in the section 'Food' at the same figure, 565. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Stir Fried Chicken Breast With Mushroom' on page 9 in the section 'Food' at the same figure, 595. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Butter Garlic Chicken' on page 9 in the section 'Food' at the same figure, 595. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mongolian Chicken' on page 9 in the section 'Food' at the same figure, 575. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hakka Noodles' on page 10 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Chilli Garlic Noodles' on page 10, at 445 and not at the stored 131. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Noodles' on page 10 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pan Fried Noodles' on page 10 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Golden Corn Fried Rice' on page 10 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Egg Fried Rice' on page 10 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Fried Rice' on page 10 in the section 'Food' at the same figure, 485. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Schezwan Fried Rice' on page 10 in the section 'Food' at the same figure, 485. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Arrabiata Pasta (Veg / Chicken)' on page 11 in the section 'Food' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Alfredo Pasta (Veg / Chicken)' on page 11 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Rosetalla Pasta (Veg / Chicken)' on page 11 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Murg Tikka Arrabiata Pasta' on page 11 in the section 'Food' at the same figure, 535. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Murg Malai Tikka Alfredo Pasta' on page 11 in the section 'Food' at the same figure, 465. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Classic Fries' on page 11 in the section 'Food' at the same figure, 365. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Peri Peri Fries' on page 11 in the section 'Food' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cheesy Fries' on page 11 in the section 'Food' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Loaded Nacho Fries' on page 11 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Fries' on page 11 in the section 'Food' at the same figure, 395. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Popcorn' on page 11 in the section 'Food' at the same figure, 445. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dal Tadka' on page 12 in the section 'Food' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dal Makhni' on page 12 in the section 'Food' at the same figure, 575. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dal Handi' on page 12 in the section 'Food' at the same figure, 575. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mix Veg' on page 12 in the section 'Food' at the same figure, 535. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Deewani Handi' on page 12 in the section 'Food' at the same figure, 575. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Corn Capsicum Tawa' on page 12 in the section 'Food' at the same figure, 535. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aloo Gobhi Adraki' on page 12 in the section 'Food' at the same figure, 535. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Shahi Paneer' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kadhai Paneer' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Palak Paneer' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Butter Masala' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Lababdar' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Lehsuni' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Dhaniya Adraki' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Kaleji' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Tikka Masala' on page 13 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Khurchan' on page 13 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Matar Mushroom' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mushroom Do Pyaza' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mushroom Masala' on page 13 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chaap Butter Masala' on page 14 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is OCR noise, not a dish: it sits between Chaap Butter Masala and Rara Chaap, where the deck prints Handi Chaap at 625, and the fragment shares no word with that name. The deck line is carried in the re-cut as Handi Chaap at 625."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rara Chaap' on page 14 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malai Chaap Gravy' on page 14 in the section 'Food' at the same figure, 625. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malai Kofta' on page 14 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Methi Malai Kofta' on page 14 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kashmiri Dum Aloo' on page 14 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Khoya Paneer' on page 14 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Navratan Korma' on page 14 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paneer Methi Malai' on page 14 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Butter Chicken' on page 15 in the section 'Food' at the same figure, 725. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Butter Chicken Boneless' on page 15 in the section 'Food' at the same figure, 745. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Curry' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kadhai Chicken' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tawa Chicken' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rara Chicken' on page 15 in the section 'Food' at the same figure, 725. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Lababdar' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Tikka Masala' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Saagwala' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Patiala' on page 15 in the section 'Food' at the same figure, 725. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Kali Mirch' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Korma' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rogan Shahi Murg' on page 15 in the section 'Food' at the same figure, 695. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Murg Matka' on page 15 in the section 'Food' at the same figure, 725. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Rogan Josh' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Bhuna' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Keema' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Korma' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Keema Kaleji' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Meat Saagwala' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Matka' on page 16 in the section 'Food' at the same figure, 795. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Plain Tandoori Roti' on page 17 in the section 'Food' at the same figure, 85. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Butter Tandoori Roti' on page 17 in the section 'Food' at the same figure, 95. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rumali Roti' on page 17 in the section 'Food' at the same figure, 65. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Plain Naan' on page 17 in the section 'Food' at the same figure, 135. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Butter Naan' on page 17 in the section 'Food' at the same figure, 145. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Garlic Naan' on page 17 in the section 'Food' at the same figure, 155. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Choodi Naan' on page 17 in the section 'Food' at the same figure, 155. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kandhari Naan' on page 17 in the section 'Food' at the same figure, 175. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Stuffed Naan (Veg / Paneer)' on page 17 in the section 'Food' at the same figure, 175. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lachha Paratha' on page 17 in the section 'Food' at the same figure, 125. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pudina Paratha' on page 17 in the section 'Food' at the same figure, 130. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mirchi Paratha (Red / Green)' on page 17 in the section 'Food' at the same figure, 130. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Missi Roti' on page 17 in the section 'Food' at the same figure, 125. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Plain Rice' on page 18 in the section 'Food' at the same figure, 325. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jeera Rice' on page 18 in the section 'Food' at the same figure, 345. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Peas Pulao' on page 18 in the section 'Food' at the same figure, 365. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Hyderabadi Biryani' on page 18 in the section 'Food' at the same figure, 665. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Mutton Biryani' on page 18, at 775 and not at the stored 778. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fried Papad' on page 18 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Roasted Papad' on page 18 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Masala Papad' on page 18 in the section 'Food' at the same figure, 245. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Garden Green Salad' on page 18 in the section 'Food' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kachumbar Salad' on page 18 in the section 'Food' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fruit Salad' on page 18 in the section 'Food' at the same figure, 325. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Russian Salad' on page 18 in the section 'Food' at the same figure, 365. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Caesar Salad' on page 18 in the section 'Food' at the same figure, 375. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Boondi Raita' on page 18 in the section 'Food' at the same figure, 325. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mix Raita' on page 18 in the section 'Food' at the same figure, 365. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pineapple Raita' on page 18 in the section 'Food' at the same figure, 365. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Nine Treasure Soup' on page 5 in the section 'Food' at the same figure, 275. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhutta Kebab' on page 19 in the section 'Food' at the same figure, 550. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Velvet Kebab' on page 19 in the section 'Food' at the same figure, 550. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Golden Murg Cheese Tikka' on page 7 in the section 'Food' at the same figure, 675. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chef Spl. Dohara Kebab' on page 19 in the section 'Food' at the same figure, 699. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Ghee Roast' on page 19 in the section 'Food' at the same figure, 645. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hunan Fusion Paneer Dry' on page 19 in the section 'Food' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hunan Fusion Chicken Dry' on page 19 in the section 'Food' at the same figure, 585. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Murg Matka' on page 19 in the section 'Food' at the same figure, 655. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mutton Matka' on page 19 in the section 'Food' at the same figure, 845. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Butterscotch' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Nutty Belgian Dark Chocolate' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mango' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Raj Bhog' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Paan' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cookie Cream' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Swiss Cake' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Velvet' on page 20 in the section 'Food' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Breezer' on page 21 in the section 'Bar' at the same figure, 280. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kingfisher Ultra' on page 21 in the section 'Bar' at the same figure, 299. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Budweiser Premium' on page 21 in the section 'Bar' at the same figure, 325. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bira White' on page 21 in the section 'Bar' at the same figure, 350. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Budweiser Magnum' on page 21 in the section 'Bar' at the same figure, 475. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Heineken' on page 21 in the section 'Bar' at the same figure, 350. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Corona' on page 21 in the section 'Bar' at the same figure, 479. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hoegaarden' on page 21 in the section 'Bar' at the same figure, 479. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black Dog Centenary' on page 21 in the section 'Bar' at the same figure, 5195. The stored figure 5195 is the Bottle figure on that line. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Teacher's Highland Cream\" on page 21 in the section 'Bar' at the same figure, 1515. The stored figure 1515 is the 180 ml figure on that line. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Shiraz' on page 23 in the section 'Bar' at the same figure, 2100. The stored figure 2100 is the Bottle figure on that line. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Jacob's Creek Shiraz\" on page 23 in the section 'Bar' at the same figure, 590. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Carlo Rossi' on page 23 in the section 'Bar' at the same figure, 2650. The stored figure 2650 is the Bottle figure on that line. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Chenin Blanc' on page 23 in the section 'Bar' at the same figure, 450. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'MARGARITA' on page 24 in the section 'Bar' at the same figure, 450. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'SANGRIA (RED/WHITE)' on page 24 in the section 'Bar' at the same figure, 499. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'PINA COLADA' on page 24 in the section 'Bar' at the same figure, 450. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'COSMOPOLITAN' on page 24 in the section 'Bar' at the same figure, 425. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Salted Peanuts' on page 24 in the section 'Bar' at the same figure, 149. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Masala Peanuts' on page 24 in the section 'Bar' at the same figure, 199. The stored row was read by the old OCR pass, which carried a diet mark produced by the pixel-colour test and no page basis."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

@@ -1,0 +1,3468 @@
+{
+ "city": "noida",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in noida.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "The Big Chill",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/noida/the-big-chill.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 383,
+  "matched": 360,
+  "corrected": 360,
+  "retired": 23
+ },
+ "retired_rows": [
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Veggie Burger' in section 'Burgers' on page 3. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 510 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Marvellous Mushroom Burger' in section 'Burgers' on page 3. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 510 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Scrumptious Chicken Burger' in section 'Burgers' on page 3. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 525 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Luscious Lamb Burger' in section 'Burgers' on page 3. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 560 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baby Bellini' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Watermelon Cooler' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Virgin Mango Mojito' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cranberry Sparkler' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Italian Smooch' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry Surprise' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Minty Cool' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Guava Buzz' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Delight' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Shirley Temple' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Buck Berry' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Virgin Mango Mojito' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Three Berry Banana' in section 'Mocktails' on page 5. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tomato and Basil Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 420 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Minestrone Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 420 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Wild Mushroom Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 420 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Broccoli Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 420 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Leek & Garlic Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 420 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Minestrone with Chicken' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken & Mushroom Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Pot Pie Soup' in section 'Soups' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 450 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lebanese Mezze Platter' in section 'Starters' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 690 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Antipasti Platter' in section 'Starters' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 690 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Brocthen Pizza Rolls' in section 'Starters' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 615 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cold Cut Platter' in section 'Starters' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 670 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Antipasti Platter-Non Veg' in section 'Starters' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 730 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Brocthen Pizza Rolls' in section 'Starters' on page 6. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 650 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Greek Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 435 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rocket & Parmesan Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 450 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pear and Blue Cheese Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Caesar Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fattoush Beiruty' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chickpea & Mediterranean Vegetable Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mediterranean Roast Baby Potato Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 455 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pasta Pesto Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 420 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Sweet Potato, Apple, & Goat's Cheese Salad\" in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 470 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Beetroot & Orange Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 470 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Festive Fruity Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 465 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Strawberry & Goat's Cheese Salad\" in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 470 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Chicken Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 535 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Salad Nicoise' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 485 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken/Bacon Caesar Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 495 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Smoked Chicken Salad with Sundried Tomatoes and Parmesan' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 500 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn, Zucchini & Mushroom salad with Pesto' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 525 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Egg & Tuna Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 475 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Festive Chicken Cranberry Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 525 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Italian Chicken Pasta Salad' in section 'Salads' on page 7. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 515 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bruschetta with Tomato' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 375 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Mediterranean Vegetable Panini' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cheese and Tomato Panini' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 375 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Garlic Bread' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 270 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Garlic Bread with Cheese' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cheese and Mushroom Panini' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 410 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hot Dog' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 360 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Chicken Salami & Cheddar Panini' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuna Melt' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Melt' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 460 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Chicken Panini' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 475 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pepperoni/Bacon and Cheese Panini' in section 'Bruschetta, Panini and Grilled Open Sandwiches' on page 8. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 475 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Risotto with Sundried Tomatoes' in section 'Risotto' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Porcini Mushroom Risotto' in section 'Risotto' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Risotto' in section 'Risotto' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 765 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken & Porcini Mushroom Risotto' in section 'Risotto' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 765 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Saffron Risotto with Prawns' in section 'Risotto' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 765 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sautéed garlic mushrooms topped with melted cheddar cheese' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuna fish and Mayonnaise topped with melted cheddar cheese' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 450 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken and Mayonnaise topped with melted cheddar cheese' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 450 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sour cream and chives' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 380 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuna fish and Mayonnaise topped with melted cheddar cheese' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 380 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuna fish and Mayonnaise topped with melted cheddar cheese' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 450 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bacon and Blue Cheese' in section 'Baked Potatoes' on page 9. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 480 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spaghetti Napoletana' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 580 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli with Mushrooms & White Sauce' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 615 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Mushrooms in Tomato-Cream Sauce' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 615 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fettuccini/Penne Primavera' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fettuccini/Penne Quattro formmagi' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne with Mushrooms and Blue Cheese' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 670 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne with vodka' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spaghetti Puttanesca' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli with Sundried Tomatoes and Basil' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Pomodoro' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aglio Olio e Peperoncino' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 615 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli Genovese' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 625 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne with Mushrooms and Sundried' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 635 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Siciliana' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 670 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne with Porcini Mushrooms' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 670 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli con Verdura Mista' in section 'Pasta' on page 10. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 670 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli with Chicken Meatballs' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spaghetti Bolognese' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Chorizo / Chicken with Mustard-Cream sauce' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Chorizo / Chicken with Mustard-Cream sauce' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn Puttanesca' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne with Chicken and Blue Cheese' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 755 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli Chicken Piri Piri' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 715 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli with Chicken, Mushrooms and White Sauce' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne with Bacon' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spaghetti Carbonara' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli with Pepperoni and Ricotta' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawns with vodka in tomato cream sauce' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fusilli with chicken, mushrooms and sundried tomatoes' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Angry Chicken Pasta' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spaghetti with Chicken in a wine and cream reduction' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 730 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuscan Chicken Pasta' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 755 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aglio Olio with Prawns' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Chicken with Mushrooms and Sundried' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 730 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne con Pollo Affumicato' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Penne Con Salsiccia' in section 'Pasta' on page 11. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 755 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli Napoletana' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 680 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli with Cream and Parmesan' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 680 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli with Butter and Sage' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 680 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli Genovese' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 695 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli Al Fungi' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 685 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli stuffed with chicken and cheese' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ravioli Genovese (Chicken)' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Ravioli in a Porcini Mushroom and Parmesan Cream sauce' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Smoked Chicken Ravioli' in section 'Ravioli' on page 12. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne Primavera' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 765 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Canelloni with Red Pesto & Ricotta' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne with Mozzarella' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne with Broccoli and Mozzarella' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 790 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne with Mushroom and Gouda' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spinach and Mushroom Lasagne' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Gnocchi with Tomato and Basil' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Gnocchi with Alfredo Sauce' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Crepes Stuffed' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 755 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spinach & Ricotta Cannelloni' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 800 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spinach & Ricotta Lasagne' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 800 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cannelloni with Broccoli' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 790 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Lasagne' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 805 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne with Chicken and Mozzarella' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 805 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lasagne Bolognese' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 805 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne with Pepperoni & Gouda' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 805 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Penne with Chicken & Broccoli' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 815 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken and Mushroom Lasagne' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 805 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Crepes Stuffed' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Smoked Chicken Lasagne' in section 'Bakes' on page 13. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 805 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'All Cheese' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 560 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Quattro Formmagi' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 690 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Veggie Pizza' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 640 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pizza Blue' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 715 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Four Seasons Pizza' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Roasted Corn & Paprika Pizza' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pizza al Greka' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mushrooms & Smoked Cheese Pizza' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Four Pepper Piccante Pizza' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Calabrese Pizza' in section 'Pizzas, Brotchen & Calzone' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 725 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pizza Siciliana' in section 'Special Thin Crust Pizza' on page 14. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 705 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pepperoni and Garlic Salami' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spicy Pepperoni Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 785 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Four Fourths Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 785 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ham and Black Olive Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn & Mushroom Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 785 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crispy Smoked Sausage Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 770 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Meat Lovers' Pizza\" in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 790 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pizza Milano' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bar-be-que Chicken Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Smoked Chicken Pizza' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 795 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pepperoni with Hot Honey' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 780 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Calzone' in section 'Pizzas, Brotchen & Calzone' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Roast Chicken Pizza' in section 'Special Thin Crust Pizza' on page 15. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Breast of Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 745 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Florentine' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 840 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sicilian Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 840 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in a Red Wine Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 855 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in a White Wine Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 855 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Portuguese Piri Piri Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 855 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mustard & Herb Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 855 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Pepper Steak' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 860 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Stuffed with Mushrooms in a Sage and Mascarpone sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 860 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Chicken Parmagiana' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 860 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Voronoff' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 860 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in a Creamy Mushroom & Sage Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 860 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in Green Peppercorn Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 860 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in Porcini Mushroom Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Roasted Garlic & Brandy Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuscan Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in a Sundried Tomato Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken in a Mustard Cream Sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 16. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken with roasted Garlic in a Parsley white wine sauce' in section 'Grills & Main Dishes - Chicken & Poultry' on page 17. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Roasted Citrus and Herb Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 17. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Parmesan Chicken' in section 'Grills & Main Dishes - Chicken & Poultry' on page 17. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 875 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Crepes in a Porcini Mushroom Sauce' in section 'Grills & Main Dishes - Vegetarian' on page 17. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 925 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Aubergine Parmagiana' in section 'Grills & Main Dishes - Vegetarian' on page 17. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 760 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Spinach and Mushroom Crepes' in section 'Grills & Main Dishes - Vegetarian' on page 17. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 820 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Baby Lamb chops with Rosemary' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lamb Chops Chimichurri' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 970 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tenderloin Steak' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 970 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tenderloin Steak with Burgundy Sauce' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 970 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Lemon & Garlic Prawns' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 965 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Portuguese Piri Piri Prawns' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 965 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawns in a Brandy & Cream Sauce' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 965 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Fillet of Sole' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fish with Mustard & Herb sauce' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fish in Red Wine Sauce' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Fish with Hollandaise Sauce' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chermoula Fish' in section 'Grills & Main Dishes - Meat' on page 18. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Food'; the price 935 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banoffee Pie' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 380 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Mousse' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 305 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Blueberry Cheesecake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 395 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Truffle Cake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 395 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple Crumble' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 380 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple Crumble Pie' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Superfudge Brownies' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 220 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Squidgy Chocolate Mousse Cake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 395 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Mud Cake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked Chocolate Oreo Cheesecake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Walnut Brownie' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 255 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Caramel Cake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 425 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Devil's Food Cake\" in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Velvet Cheesecakse' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 400 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Caramel Cheesecake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 365 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Molten Chocolate Baby Cake' in section 'Desserts' on page 19. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 490 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Classic Waffle' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Waffle and Ice-cream' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 600 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Waffle with bananas/strawberries & Ice-cream' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 620 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mississippi Mud Pie' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 545 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Oreo Mousse Cheesecake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Double Chocolate Decadence' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 425 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Tiramisu Cake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Baked New York Cheesecake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Irish Cream Tiramisu' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Hazelnut Cheesecake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mixed Berry Trifle' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dark Chocolate Obsession' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 370 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as '20th Anniversary Celebration Cake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 395 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Raspberry & Vanilla Mousse Cake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 370 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Silken Chocolate Cake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 370 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Biscoff Cheesecake' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'French Vanilla' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vanilla Oreo' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Choco Vanilla Cookie Fudge' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Chip Cookie Dough' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Belgian Chocolate' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Oreo' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Toblerone' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Superfudge' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malted Chocolate' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Colombian Mocha' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Hazelnut' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Walnut Choc Chip' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Passion Fruit' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fresh Strawberry (Seasonal)' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fresh Mango (Seasonal)' in section 'Ice-Cream' on page 21. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coffee Oreo' in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Peanut Crunch' in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Swiss Chocolate' in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coffee Toffee' in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Peanut Butter' in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Choc & Bailey's Irish Cream\" in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Wildberry Cheesecake' in section 'Ice-Cream' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Noir' in section 'Ice-Cream - Eggless' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lemon & Blueberry Swirl' in section 'Ice-Cream - Eggless' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry Frozen Yogurt' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lemon Frozen Yogurt' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mango Frozen Yogurt (seasonal)' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana-Raspberry Frozen Yogurt' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Blueberry Frozen Yogurt' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mixed Berry Frozen Yogurt' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Reeses Peanut Butter Cup' in section 'Frozen Yogurts' on page 22. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black Forest' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry Cheesecake' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ferrero Rocher' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Butter Scotch Ice Cream' in section 'Ice-Cream' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vanilla Blueberry Swirl' in section 'Ice-Cream - Sugar Free' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 270 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Waffle and Ice-cream' in section 'Desserts - Waffles' on page 20. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 235 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Belgian Chocolate' in section 'Ice-Cream - Sugar Free' on page 23. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 235 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Reeses Peanut Butter Cup Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mudslide Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black Forest Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Salted Caramel Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry Cheesecake Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ferrero Rocher Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Choc Chip Shake' in section 'Super-Thick Shakes' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 445 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vanilla Blueberry Swirl Shake' in section 'Shakes - Sugar Free' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 470 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coffee Shake' in section 'Shakes - Sugar Free' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Belgian Chocolate Shake' in section 'Shakes - Sugar Free' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 415 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry Smoothie' in section 'Fresh Fruit Smoothies' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lemon Smoothie' in section 'Fresh Fruit Smoothies' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mango Smoothie' in section 'Fresh Fruit Smoothies' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Raspberry Smoothie' in section 'Fresh Fruit Smoothies' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana-Strawberry Smoothie' in section 'Fresh Fruit Smoothies' on page 24. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banango Smoothie' in section 'Fresh Fruit Smoothies' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Blueberry Smoothie' in section 'Fresh Fruit Smoothies' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mixed Berry Smoothie' in section 'Fresh Fruit Smoothies' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coffee shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Colombian Mocha Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Belgian Chocolate Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Killer Chiller' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Walnut Choc Chip' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fresh Strawberry Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fresh Mango Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vanilla Oreo Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Midnite Mint Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mint Oreo Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Banana Oreo Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Coffee Oreo Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Choc Superfudge Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Banana Oreo Shake' in section 'Super-Thick Shakes' on page 25. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Peanut butter Shake' in section 'Super-Thick Shakes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Passion fruit Shake' in section 'Super-Thick Shakes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chocolate Noir Shake' in section 'Super-Thick Shakes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malted Chocolate Shake' in section 'Malts' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malted Vanilla Shake' in section 'Malts' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malted Banana Oreo Shake' in section 'Malts' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malted Choc Oreo Shake' in section 'Malts' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 405 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hot Fudge Sundae' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana Split' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 480 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Brownie & Ice-cream Sundae' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 435 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry/Mango Pavlova (Seasonal)' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Minty Monsta Sundae' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Choco Banana Blast' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Double Oreo Delight' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mocha Madness' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Nutty Chocolate Delight' in section 'Sundaes' on page 26. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mango Mania (Seasonal)' in section 'Sundaes' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Peachy Dream (Seasonal)' in section 'Sundaes' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mega Monsta Sundae' in section 'Sundaes' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Dieter's Dream Sundae\" in section 'Sundaes' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Orange and Sweet Lime' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple and Orange' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple and Pear' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pineapple and Orange' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pineapple and Pomegranate' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple, Orange and Pear' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pineapple, Apple and Orange' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pomegranate, Orange and Apple' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Banana, Mango and Orange' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pineapple, Mango and Orange' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mango, Banana and pineapple' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple, Orange and Mango' in section 'From the Juice Bar' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 345 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Strawberry Surprise (Seasonal)' in section 'Sundaes' on page 27. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Desserts'; the price 440 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple Lemonade' in section 'Sparklers and Fizzy Fresh Juices' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Orange Sparkler' in section 'Sparklers and Fizzy Fresh Juices' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple Orange Sparkler' in section 'Sparklers and Fizzy Fresh Juices' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Apple, Orange & Pineapple Sparkler' in section 'Sparklers and Fizzy Fresh Juices' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pineapple Fizz' in section 'Sparklers and Fizzy Fresh Juices' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 315 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Iced Tea' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Iced Tea Pitcher' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 470 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ginger Fizz' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ginger Pitcher' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 470 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Diet Pepsi' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 140 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Iced Coffee' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 215 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hot Chocolate' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malted Chocolate' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 385 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vanilla Coffee' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 285 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hazelnut Coffee' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 285 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Caramel Coffee' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 285 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Amaretto Coffee' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 285 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Irish Cream Coffee' in section 'Hot Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 285 is unchanged."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 31 page images of this venue's own deck matches this name and price, so it is retired; the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Fresh Lime Soda/Water' in section 'Cold Beverages' on page 28. The stored name was an uppercase OCR rendering and the stored section was the coarse 'Beverages'; the price 215 is unchanged."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

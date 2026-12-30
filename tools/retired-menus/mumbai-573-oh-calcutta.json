@@ -1,0 +1,1551 @@
+{
+ "city": "mumbai",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in mumbai.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Oh! Calcutta",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/mumbai/oh-calcutta.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 170,
+  "matched": 154,
+  "corrected": 154,
+  "retired": 16
+ },
+ "retired_rows": [
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Picante' on page 3 in the section 'Signature Cocktails' at the same figure, 775. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'East India Highball' on page 3 in the section 'Signature Cocktails' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kal Boishakhi' on page 3 in the section 'Signature Cocktails' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Gondhoraj Johnnie' on page 3 in the section 'Signature Cocktails' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as '#Hokkolorob' on page 3 in the section 'Signature Cocktails' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Oh! Calcutta Mojito' on page 3 in the section 'Signature Cocktails' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Caipiroska' on page 4 in the section 'Classic Cocktails' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cosmopolitan' on page 4 in the section 'Classic Cocktails' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mango Jalapeno Martini' on page 4 in the section 'Classic Cocktails' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Margarita' on page 4 in the section 'Classic Cocktails' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Negroni' on page 4 in the section 'Classic Cocktails' at the same figure, 775. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Long Island Iced Tea' on page 4 in the section 'Classic Cocktails' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Campari' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cinzano Rosso' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dry Vermouth' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 425. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Talisker 10. Y.O.' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 845. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Singleton of Dufftown 12 Y.O' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 875. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'The Glenlivet 12 Y.O.' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 875. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'The Glenlivet 18 Y.O.' on page 5 in the section 'Aperitif / Single Malt' at the same figure, 1925. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Indri' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 725. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Longitude 77' on page 6, at 725 and not at the stored 77. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Godawan - Fruit & Spice' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 725. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Godawan - Rich & Round' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 725. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'The Glenwalk' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Ballantine's Single Distillery\" on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black Dog Black Reserve' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black & White' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ballantines Finest' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Ballantine's 7 Y.O.\" on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 525. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Johnnie Walker Red Label' on page 6 in the section 'Indian Single Malt / Scotch' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Johnnie Walker Black Label' on page 7 in the section 'Scotch / American Whisky' at the same figure, 675. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chivas Regal 12 Y.O.' on page 7 in the section 'Scotch / American Whisky' at the same figure, 675. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Jack Daniel's Black Label, Tennessee\" on page 7 in the section 'Scotch / American Whisky' at the same figure, 625. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Evan Williams Kentucky Straight' on page 7 in the section 'Scotch / American Whisky' at the same figure, 625. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jim Beam White' on page 7 in the section 'Scotch / American Whisky' at the same figure, 525. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jameson' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jameson Black Barrel Triple Distilled' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Xclamation' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Smirnoff' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Absolut' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ketel One' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Tito's Handmade Gluten Free\" on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 525. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is the OCR of Ciroc, which the deck prints at 675 on the bar card's vodka page (page 8). The fragment shares no token with the printed name, so it is retired here and the deck line is carried in the re-cut as Ciroc at 675."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grey Goose' on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 675. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"U'luvka\" on page 8 in the section 'Irish Whisky / Vodka' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sector' on page 9 in the section 'Gin / Rum' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Greater Than' on page 9 in the section 'Gin / Rum' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Beefeater' on page 9 in the section 'Gin / Rum' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Beefeater Pink' on page 9 in the section 'Gin / Rum' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tanqueray London Dry' on page 9 in the section 'Gin / Rum' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hibiscus Peach' on page 9 in the section 'Gin / Rum' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hapusa' on page 9 in the section 'Gin / Rum' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Tanqueray 10' on page 9, at 575 and not at the stored 10. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Burnett's\" on page 9 in the section 'Gin / Rum' at the same figure, 525. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Monkey 47' on page 9, at 795 and not at the stored 47. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Old Monk' on page 9 in the section 'Gin / Rum' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bacardi Carta Blanca' on page 9 in the section 'Gin / Rum' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rock Paper Spiced Rum' on page 9 in the section 'Gin / Rum' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rock Paper Coastal Rum' on page 9 in the section 'Gin / Rum' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Malibu' on page 9 in the section 'Gin / Rum' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Havana 3 Y.O' on page 9 in the section 'Gin / Rum' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Don Angel Blanco' on page 10 in the section 'Tequila / Cognac & Brandy / Liqueurs' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dos Flamos Blanco' on page 10 in the section 'Tequila / Cognac & Brandy / Liqueurs' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Don Julio Blanco' on page 10 in the section 'Tequila / Cognac & Brandy / Liqueurs' at the same figure, 925. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Don Julio Reposado' on page 10 in the section 'Tequila / Cognac & Brandy / Liqueurs' at the same figure, 975. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Martell V.S.' on page 10 in the section 'Tequila / Cognac & Brandy / Liqueurs' at the same figure, 575. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Bailey's Irish Cream\" on page 10 in the section 'Tequila / Cognac & Brandy / Liqueurs' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kingfisher Ultra Witbier' on page 11 in the section 'Beers' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hoegaarden' on page 11 in the section 'Beers' at the same figure, 645. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kingfisher Premium' on page 11 in the section 'Beers' at the same figure, 425. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tuborg Ice Draft' on page 11 in the section 'Beers' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kingfisher Ultra' on page 11 in the section 'Beers' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Amstel Grande' on page 11 in the section 'Beers' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Carlsberg Smooth' on page 11 in the section 'Beers' at the same figure, 475. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Heineken Silver' on page 11 in the section 'Beers' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Corona' on page 11 in the section 'Beers' at the same figure, 645. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Moet & Chandon' on page 12 in the section 'Imported Wines - champagne & white' at the same figure, 14995. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jacob Creek Chardonnay (187ml) (Australia)' on page 12 in the section 'Imported Wines - champagne & white' at the same figure, 995. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black Tower Riesling (Germany)' on page 12 in the section 'Imported Wines - champagne & white' at the same figure, 4795. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "This is not a dish: it is the words BY THE GLASS, which the deck prints under Black Tower Riesling and Black Tower Pinot Noir with the figure 945. Both wines are carried in the re-cut with the glass as its own row named 'By The Glass'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Two Oceans Pinotage (South Africa)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 4795. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Torres Vina Sol (Spain)' on page 12 in the section 'Imported Wines - champagne & white' at the same figure, 4495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is the OCR of the tail of Campo Viejo Tempranillo Blanco (Spain), which the deck prints at 4695 on the imported white wine page (page 12). The deck line is carried in the re-cut at 4695."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Black Tower Pinot Noir (Germany)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 4795. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Two Oceans Pinotage (South Africa)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 4795. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Zonin Ventiterre Chianti (Italy)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 5995. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Campo Viejo Tempranillo (Spain)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 4695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Zonin Ventiterre Merlot (Italy)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 5495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Torres Sangre De Toro (Spain)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 5495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mateus Rose (Portugal)' on page 13 in the section 'Imported Wines - red & rose' at the same figure, 4795. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Brut' on page 14 in the section 'Indian Wines - sparkling & white' at the same figure, 895. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Chenin Blanc' on page 14 in the section 'Indian Wines - sparkling & white' at the same figure, 1395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Dindori Reserve Chardonnay' on page 14 in the section 'Indian Wines - sparkling & white' at the same figure, 1695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Shiraz Cabernet' on page 15 in the section 'Indian Wines - red & rose' at the same figure, 1395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Merlot' on page 15 in the section 'Indian Wines - red & rose' at the same figure, 1395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rasa Syrah' on page 15 in the section 'Indian Wines - red & rose' at the same figure, 3495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'The Source Grenache' on page 15 in the section 'Indian Wines - red & rose' at the same figure, 1695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sweet Potato Ghugni Chaat' on page 16 in the section 'Small Plates' at the same figure, 295. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Posto On Toast' on page 16 in the section 'Small Plates' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhuna Chicken Luchi Tacos' on page 16 in the section 'Small Plates' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ghondhoraj Chicken Fingers' on page 16 in the section 'Small Plates' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kashundi Paneer Skewers' on page 16 in the section 'Starters' at the same figure, 395. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Enoki Mushroom Bhaja' on page 16 in the section 'Starters' at the same figure, 375. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mochar Croquette With Feta' on page 16 in the section 'Starters' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chhana Koraishutir Chop' on page 16 in the section 'Starters' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Hilsa Fish Fingers' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Calcutta Fish Fry (Bhetki)' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Bhetki Gondhoraj' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Aam Ada Grilled Bhetki' on page 17, at 745 and not at the stored 75. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Narkol Jhal Shrimps' on page 18 in the section 'Starters - prawn & crab' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn Cutlet' on page 18 in the section 'Starters - prawn & crab' at the same figure, 645. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Imperial Baked Crab' on page 18 in the section 'Starters - prawn & crab' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crispy Fried Soft Shell Crab (2 Pcs)' on page 18 in the section 'Starters - prawn & crab' at the same figure, 725. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grilled Panchphoron Chicken Chops' on page 19 in the section 'Starters - chicken' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Anglo Indian Chicken Cutlet' on page 19 in the section 'Starters - chicken' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Murshidabadi Murgi' on page 19 in the section 'Starters - chicken' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tangra Chilli Chicken' on page 19 in the section 'Starters - chicken' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mochar Ghonto (Banana Floret Subzi)' on page 20 in the section 'Mains - vegetarian' at the same figure, 515. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Koraishutir Dhokar Dalna (Green Peas And Gram Flour Cakes)' on page 20 in the section 'Mains - vegetarian' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rajbarir Channar Kofta (Cottage Cheese Dumpling)' on page 20 in the section 'Mains - vegetarian' at the same figure, 515. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Calcutta Dhaba Paneer' on page 20 in the section 'Mains - vegetarian' at the same figure, 515. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Ajwaini Dum Tarkari' on page 21 in the section 'Mains - vegetarian' at the same figure, 525. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aloo Phoolkopir Dalna (Potato, Cauliflower Subzi)' on page 21 in the section 'Mains - vegetarian' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hing Aloo Dum' on page 21 in the section 'Mains - vegetarian' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jhinge Aloo Posto (Poppy Seed And Potato Subzi)' on page 21 in the section 'Mains - vegetarian' at the same figure, 515. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Yellow Taxi Dhaba Tadka' on page 22 in the section 'Sides - vegetarian' at the same figure, 325. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aam Diye Bhindi (Mango Mustard Okra)' on page 22 in the section 'Sides - vegetarian' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aloo Bhorta' on page 22 in the section 'Sides - vegetarian' at the same figure, 175. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cholar Dal (Bengal Gram Dal)' on page 22 in the section 'Sides - vegetarian' at the same figure, 295. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhaja Moonger Dal (Roasted Moong Daal)' on page 22 in the section 'Sides - vegetarian' at the same figure, 295. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aloo Bhaja (Potato Crisps)' on page 23 in the section 'Sides - vegetarian' at the same figure, 195. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Begun Bhaja (Eggplant Fry)' on page 23 in the section 'Sides - vegetarian' at the same figure, 185. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Gondhoraj Salad' on page 23 in the section 'Sides - vegetarian' at the same figure, 165. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Green Salad' on page 23 in the section 'Sides - vegetarian' at the same figure, 165. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tomato Khejurer Chutney (Tomatoes & Date)' on page 23 in the section 'Sides - vegetarian' at the same figure, 185. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vegetable Raita' on page 23 in the section 'Sides - vegetarian' at the same figure, 155. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhetki Machher Paturi (Steamed Coconut Mustard Fish)' on page 24 in the section 'Mains - fish' at the same figure, 775. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is the OCR of Iilisher Jhol, which the deck prints as Iilisher Jhol (Hilsa Curry On Bone) at 875 on page 24. The deck line is carried in the re-cut at 875."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Katta Maacher Dom Jhol (Home Style River Fish Curry)' on page 25 in the section 'Mains - fish' at the same figure, 515. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Katta In A Choice Of Gravy (Kalia / Shorshay Bata)' on page 25 in the section 'Mains - fish' at the same figure, 515. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pabda Tel Borir Jhol (Per Pc)' on page 25 in the section 'Mains - fish' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pabda Tomatoer Jhal (Per Pc)' on page 25 in the section 'Mains - fish' at the same figure, 495. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Daab Chingri (Tender Coconut Prawns)' on page 26 in the section 'Mains - prawn & crab' at the same figure, 795. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn Malai Curry (Regular / Golda Chingri) - Regular Prawns (8Pcs)' on page 26 in the section 'Mains - prawn & crab' at the same figure, 845. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn Malai Curry (Regular / Golda Chingri) - Golda Chingri (Jumbo Prawn Per Pc)' on page 26 in the section 'Mains - prawn & crab' at the same figure, 595. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jumbo Prawn In A Choice Of Gravy (Per Pc) (Daab Chingri / Tomatoer Jhal)' on page 26 in the section 'Mains - prawn & crab' at the same figure, 595. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Chaap' on page 27 in the section 'Mains - chicken' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Rezala' on page 27 in the section 'Mains - chicken' at the same figure, 545. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grand Trunk Chicken' on page 27 in the section 'Mains - chicken' at the same figure, 725. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kancha Lonka Chicken' on page 27 in the section 'Mains - chicken' at the same figure, 725. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Lebu Pata Diye Murgir Jhol (Gondhoraj Leaf Flavoured Chicken Curry)' on page 27 in the section 'Mains - chicken' at the same figure, 695. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kosha Mangsho' on page 28 in the section 'Mains - mutton' at the same figure, 845. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Railway Mutton Curry' on page 28 in the section 'Mains - mutton' at the same figure, 825. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pressure Cooker Mangshor Jhol (Home Style Mutton Curry)' on page 28 in the section 'Mains - mutton' at the same figure, 825. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vegetable Biryani' on page 29 in the section 'Rice and more' at the same figure, 595. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kaju Kismis Pulao' on page 29 in the section 'Rice and more' at the same figure, 445. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Prawn Pulao' on page 29, at 595 and not at the stored 505. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Gobindobhogger Bhaat' on page 29 in the section 'Rice and more' at the same figure, 345. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Luchi (4 Pcs)' on page 30 in the section 'Breads and more' at the same figure, 185. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Petai Paratha' on page 30 in the section 'Breads and more' at the same figure, 155. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tawa Lachha Paratha' on page 30 in the section 'Breads and more' at the same figure, 85. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "This is the deck's footer line Government taxes as applicable, read as a row by the old OCR pass. It is not a dish and the re-cut does not carry it."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Mishti Doi' on page 31 in the section 'Mishti' at the same figure, 165. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rosogolla' on page 31 in the section 'Mishti' at the same figure, 155. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhapa Sondesh' on page 31 in the section 'Mishti' at the same figure, 235. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "This is the Mishti page's own prose ('sweet sweet Bengal') fused with the line Rosogollar Payesh, which the deck prints at 235 on page 31. The deck line is carried in the re-cut at 235."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kheer Kodom' on page 31 in the section 'Mishti' at the same figure, 185. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "This is the Mishti page's own words ('Sweet Ending') fused with the line Nolen Gurer (Frozen Dessert), which the deck prints at 295 on page 31. The deck line is carried in the re-cut at 295."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bhapa Sondesh Platter' on page 31 in the section 'Mishti' at the same figure, 235. The stored row was read by the old OCR pass, which carried no diet evidence and filed every line under the coarse section 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Oh! Calcutta Dessert Platter' on page 31, at 375 and not at the stored 35. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

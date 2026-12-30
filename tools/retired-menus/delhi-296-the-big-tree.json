@@ -1,0 +1,471 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "The Big Tree",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/the-big-tree.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 50,
+  "matched": 0,
+  "corrected": null,
+  "retired": 49
+ },
+ "retired_rows": [
+  {
+   "name": "ESPRESSO ©",
+   "price": 95,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "MACCHIATO",
+   "price": 175,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "AMERICANO",
+   "price": 205,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CAPPUCCINO",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "SPANISH LATTE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "FLAT WHITE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CAFE LATTE",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "SALTED MOCHA LATTE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "HAZELNUT LATTE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "VANILLA LATTE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CARAMEL LATTE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "TIRAMISU LATTE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "PISTA LATTE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "MATCHA LATTE",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ROSE LATTE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "AFFAGATO",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "HOT CHOCOLATE",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "COLD BREW WITH CINNAMON TONIC",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CLASSIC COLD COFFEE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "MOCHA COLD COFFEE",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "NUTELLA COLD COFFEE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "MOCHA JAVA CHIP COFFEE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ICE’D LATTE",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ICE’D AMERICANO",
+   "price": 225,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ICE’D MATCHA LATTE",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ICE’D CARAMEL LATTE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ICE’D SPANISH LATTE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "VIETNAMESE ICE’D COFFEE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "COCONUT MATCHA",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "APPLE, BEETROOT, KAFFIR LIME",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "BASIL, GREEN APPLE, CUCUMBER",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ORANGE & KAFFIR LIME",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "WATERMELON & MINT",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CHOCO CHIP STORM",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ie LOTUS BISCOFF SHAKE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "BANANA & DATE SHAKE",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CHOCOLATE AND KITKAT",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "i NUTELLA",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "OREO AND CHOCOLATE",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "BROWNIE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "as BLUEBRRIY VELVET SHAKE",
+   "price": 365,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CLASSIC SHAKE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "MANGO",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "BANANA",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "STRAWBERRY",
+   "price": 305,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "MEXICAN TANGO",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "CAFE BERRY",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "GOLDEN EMBRACE",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "SOUL BREW",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on The Big Tree's own 36-page deck at any price. The deck's four beverage pages carry 25 drink rows (mocktails, shakes, soft beverages, coffee and tea) and none of them is this one. Unlike the lists that turned out to belong to another venue, this one is not foreign: its four signature cold brews - Golden Embrace, Soul Brew, Cafe Berry, Mexican Tango - appear on no other venue in the corpus, and its prices sit in the same band as the deck's own coffee page (Ice Tea 205 against the deck's 245, Classic Cold Coffee 295 against Cold Coffee 299), so it reads as this outlet's own separate or older coffee card rather than somebody else's list. It retires because the venue's own deck is the read and it does not print this drink; the retirement is a scope call, not a finding that the row is wrong."
+  },
+  {
+   "name": "ICE TEA",
+   "price": 205,
+   "veg": "unknown",
+   "disposition": "matched_as_printed",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "the deck prints this name at 245, not at the stored 205, so the printed price replaces the stored one."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

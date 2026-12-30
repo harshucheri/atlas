@@ -1,0 +1,750 @@
+{
+ "city": "bengaluru",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in bengaluru.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "MISU",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/bengaluru/misu.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 81,
+  "matched": 78,
+  "corrected": 78,
+  "retired": 3
+ },
+ "retired_rows": [
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Shanghai Hot & Sour' in section 'Soups' on page 1 at the same figure, 350. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Vietnamese Pho' in section 'Soups' on page 1 at the same figure, 350. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Somtam' in section 'Salads' on page 2 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cucumber Salad' in section 'Salads' on page 2 at the same figure, 325. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Truffle Edamame Dumpling' in section 'Dimsum & Bao' on page 2 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Asparagus, Waterchestnut & Corn Dumpling' in section 'Dimsum & Bao' on page 2 at the same figure, 450. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cream Cheese Dumpling with Chilli Oil' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Steamed Chili Wonton' in section 'Dimsum & Bao' on page 3 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dragon Pepper Chicken' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sui Mai Chicken' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken & Prawn Peiking Poached Dumpling' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Prawn Hargow Chilli Oil' in section 'Dimsum & Bao' on page 3 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Truffle Spring Roll' in section 'Dimsum & Bao' on page 3 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crispy Fried Wonton' in section 'Dimsum & Bao' on page 4 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chicken Charcoal Bao' in section 'Dimsum & Bao' on page 4 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spicy Tofu & Avocado' in section 'Signature Rolls' on page 4 at the same figure, 395. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crunchy Cream Cheese' in section 'Signature Rolls' on page 4 at the same figure, 395. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tunato' in section 'Signature Rolls' on page 4 at the same figure, 395. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'California Maki' in section 'Signature Rolls' on page 4 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dynamite Prawn Tempura' in section 'Signature Rolls' on page 5 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cream Cheese Smoked Salmon' in section 'Signature Rolls' on page 5 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crunchy Jalapeño Smoked Salmon' in section 'Signature Rolls' on page 5 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Turnip Cake Fried' in section 'Appetizers' on page 5 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Edamame Salted/Chili garlic' in section 'Appetizers' on page 5 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sichuan Beans' in section 'Appetizers' on page 5 at the same figure, 425. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Cabbage with Golden Garlic' in section 'Appetizers' on page 5 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crispy Tofu and Mushroom In Salt & Pepper' in section 'Appetizers' on page 6 at the same figure, 425. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sichuan Tossed Crispy Potatoes' in section 'Appetizers' on page 6 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Philadelphia Cream Cheese Roll' in section 'Appetizers' on page 6 at the same figure, 650. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Honey Chilli Mustard (Tofu / Chicken / Fish)' in section 'Appetizers' on page 6 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Tori Karaage' in section 'Appetizers' on page 6 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as \"Devil's Chicken Lollipops\" in section 'Appetizers' on page 6 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Stir Fried Chilli & Basil (Fish / Prawn)' in section 'Appetizers' on page 7 at the same figure, 625. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Dynamite Shrimp' in section 'Appetizers' on page 7 at the same figure, 675. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Crispy Wasabi Prawn & Mango Salsa' in section 'Appetizers' on page 7 at the same figure, 675. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Angel Hair Prawn' in section 'Appetizers' on page 7 at the same figure, 725. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Four Style Vegetable in Preserved Mountain Chili Sauce' in section 'Stir Fries & Mains / Curries' on page 7 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Shiitake Mushroom, Pokchoy and Water Chestnut' in section 'Stir Fries & Mains / Curries' on page 7 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Stir Fried Chinese Greens' in section 'Stir Fries & Mains / Curries' on page 8 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pokchoy with Scallion Infused Oil' in section 'Stir Fries & Mains / Curries' on page 8 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Shredded Paneer/Chicken/Prawn with Black Pepper Sauce' in section 'Stir Fries & Mains / Curries' on page 8 at the same figure, 625. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rendang Curry Chicken' in section 'Stir Fries & Mains / Curries' on page 9 at the same figure, 650. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Wok Tossed Fish in Dark Sichuan Sauce' in section 'Stir Fries & Mains / Curries' on page 9 at the same figure, 675. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Spicy Korean Ramen (Chicken / Prawn)' in section 'Ramen' on page 9 at the same figure, 750. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Egg Fried Rice' in section 'Rice & Noodles' on page 10 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Signature Edamame Fried Rice (Veg / Chicken & Egg)' in section 'Rice & Noodles' on page 10 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kimchi Fried Rice (Veg / Chicken)' in section 'Rice & Noodles' on page 10 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Udon Noodles with Truffle Oil (Straw Mushroom / Chicken)' in section 'Rice & Noodles' on page 11 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Steamed Basmati Rice (Veg)' in section 'Add-Ons' on page 12 at the same figure, 195. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Steamed Jasmine Rice (Veg)' in section 'Add-Ons' on page 12 at the same figure, 295. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is two happy-hour card lines fused into one by the old OCR (Matcha Honey Sour 595 and Smoked Caramel Wine 595). Both cocktails are on the deck, printed on the bar card at 849 and 749 and on the MONDAY - FRIDAY 12 PM - 6 PM special card at 595 each, and both are carried as rows at the regular figure with the happy-hour figure in the note. The fusion is not a dish, so it is retired."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Soju Picante' in section 'Signature Cocktails (Happy Hours)' on page 14 at the same figure, 595. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Special'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Peach Lemongrass Soju' in section 'Signature Cocktails (Happy Hours)' on page 14 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Special'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Iced Jasmine Peach Tea' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Thai Tea Giner Ale' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Green Apple Lemonade' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Pink Lime Soda/Water' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Jasmine/Green/Blue Pea Tea' in section 'Hot Tea' on page 15 at the same figure, 225. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Packaged Drinking Water' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 150. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Aerated Beverages' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 175. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Canned Juices' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 175. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Red Bull' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 325. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Kombucha' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 325. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sparkling Water' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is two bar-card lines fused by the old OCR (Matcha Honey Sour 849 and Smoked Caramel Wine 749), with the price column read into the name. Both cocktails are carried as rows at 849 and 749, and the fusion is retired."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Yuzu Ginger Soju' in section 'Signature Cocktails' on page 16 at the same figure, 749. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The stored name is the description text of Yuzu Ginger Soju read as a dish name, with 749 taken from the price column. Yuzu Ginger Soju is carried as a row at 749, and the description line is retired as a name."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sawanotsuru Deluxe / Hakushika Excellent Junmai' in section 'Sake' on page 16 at the same figure, 725. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Chum Churum/Good Day' in section 'Soju' on page 16 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grover Zampa Soiree Brut Rose' in section 'Sparkling Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grover Zampa Soiree Brut' in section 'Sparkling Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Source Moscato Sparkling' in section 'Sparkling Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hardys Chardonnay (Australia)' in section 'White Wine' on page 17 at the same figure, 945. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Krsma Sauvignon Blanc' in section 'White Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grover La Reserve Fume Blanc' in section 'White Wine' on page 17 at the same figure, 745. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Sula Riesling' in section 'White Wine' on page 17 at the same figure, 745. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'The Source Rose' in section 'Rose Wine' on page 17 at the same figure, 745. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Krsma Cabernet Sauvignon' in section 'Red Wine' on page 17 at the same figure, 1245. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Hardys Shiraz Cabernet (Australia)' in section 'Red Wine' on page 17 at the same figure, 945. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Rasa Zinfandel' in section 'Red Wine' on page 17 at the same figure, 945. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Grover La Reserve Syrah' in section 'Red Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

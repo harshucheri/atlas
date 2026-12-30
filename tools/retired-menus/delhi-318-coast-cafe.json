@@ -1,0 +1,1641 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Coast Cafe",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/coast-cafe.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 180,
+  "matched": 0,
+  "corrected": null,
+  "retired": 176
+ },
+ "retired_rows": [
+  {
+   "name": "pk Sa lala San",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Jamun Ginger Fizz",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Tropical Vibe",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Sky High",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Blueberry Halfmoon",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Painkiller",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Masala Aam Panna",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Watermelon Spritzir",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Cucumber Basil Spritzir",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Pomegranate Pom Pom",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Virgin Mojito / Masala Mojito",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Strawberry / Chocolate & Brownie / Oreo)",
+   "price": 395,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Tea",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Hot Coffee",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Iced Tea",
+   "price": 395,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Red Bull Rs",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Sepoy Tonic",
+   "price": 275,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Mineral Water",
+   "price": 275,
+   "veg": "unknown",
+   "disposition": "matched_as_printed",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "the deck prints this name at 100, not at the stored 275, so the printed price replaces the stored one."
+  },
+  {
+   "name": "Ginger Ale",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Tonic Water",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Fresh Lime Soda / Water",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "matched_as_printed",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "the deck prints this name at 200, not at the stored 195, so the printed price replaces the stored one."
+  },
+  {
+   "name": "Diet Coke Can",
+   "price": 145,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Sprite / Coke",
+   "price": 125,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "HoT CO ed ck coffee. Simple, bold",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "LATTE (Hot",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MOCHA",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "matched_as_printed",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "the deck prints this name at 300, not at the stored 199, so the printed price replaces the stored one."
+  },
+  {
+   "name": "GREEN TEA",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MASALA CHAI",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Peach Iced Tea",
+   "price": 249,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Lemon Iced Tea",
+   "price": 249,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "OCEAN BREEZE",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PURPLE CLUB",
+   "price": 7199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JAANE-JAMUN",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "G & T LOVE",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "THE BASIL SMASH",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SUNSHINE SPARKLE",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JUST PEACHING",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ELDER FLOWER GIN FIZZ",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SOUTH SIDE",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GREY GOOSE",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BELVEDERE",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ciROc",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "HAKU",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KETEL ONE",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SMIRNOFF",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "OLD MONK",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "OLD MONK WHITE",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BACARD! WHITE",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "HENDRICKS",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ROKU",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JAISALMER",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BOMBAY SAPPHIRE",
+   "price": 449,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "TANQUERAY 7",
+   "price": 449,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BULLDOG",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GREATER THAN",
+   "price": 299,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JAGERMEISTER",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ABSINTHE",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SAMBUCA",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CAMPARI",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "DON JULIO",
+   "price": 899,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PATRON REPOSADO",
+   "price": 849,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PATRON SILVER",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "818 REPOSADO",
+   "price": 899,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "818 SILVER",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "DON ANGEL aq",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PISTOLA REPOSADO",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MARTINI DRY",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MARTINI ROSSO",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "UJVA' MERLOT (SOUTH AFRICA)",
+   "price": 5999,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELLI CLASSIC MERLOT",
+   "price": 3799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELLI SHIRAZ",
+   "price": 3799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BORSAO GARNACHA (SPAIN)",
+   "price": 3799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "UJVA' SAUVIGNON (SOUTH AFRICA)",
+   "price": 5999,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELLI CLASSIC CHENIN",
+   "price": 3799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELL! CHARDONNAY",
+   "price": 3799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BORSAO MACABEO-MUSCAT (SPAIN)",
+   "price": 3799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MOET & CHANDON",
+   "price": 20000,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CHANDON",
+   "price": 5999,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CINZANO PROSECCO",
+   "price": 6499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Nol",
+   "price": 3999,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELLI CHENIN BLANC",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELLI CHARDONNAY",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SAMARA",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FRATELLI MERLOT",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MADERA",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CLASSIC",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SPICY MANGO",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KOKUM & SEA SALT",
+   "price": 49,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Kiwi CUCUMBER",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GRAPEFRUIT",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PAAN GULKAND",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PINEAPPLE JALAPENO",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MINT MOJITO",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GREEN APPLE",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "WATERMELON & MINT",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BLUEBERRY & BASIL",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ELDER FLOWER",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ORANGE KAFFIR LIME",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KALA KHATTA",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "WATERMELON & BASIL",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "FLAMING LAMBORGHINI",
+   "price": 99,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JAEGER BOMB",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SURFERS ON ACID",
+   "price": 549,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "LIQUID COCAINE",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KAMIKAZE",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "WAR AND PEACE",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "WATERMELON BALLS",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PINEAPPLE UPSIDE DOWN",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BLUEBERRY BUZZ",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MIELER Q i",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GLENFIDDICH 15Y",
+   "price": 899,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GLENFIDDICH 12Y",
+   "price": 109,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ARDMORE",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GLENMORANGIE",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "LAPHROAIG",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JW, BLUE LABEL",
+   "price": 1999,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "HIBIKI",
+   "price": 1299,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JW. GOLD LABEL",
+   "price": 899,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "J.W, DOUBLE BLACK",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MONKEY SHOULDER",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "TOK!",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JW. BLACK LABEL",
+   "price": 549,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JW. BLONDE",
+   "price": 449,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MAKER'S MARK BOURBON",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BUSHMILLS",
+   "price": 499,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JW. RED LABEL",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JIM BEAM WHITE",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "TEACHER'S HIGHLAND CREAM",
+   "price": 399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "7 WONDER RUDE",
+   "price": 149,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ZOMBIE",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ESPRESSO MARTINI",
+   "price": 149,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GRAPE PINK",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PINK PARADISE",
+   "price": 749,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KISS FROM THE ROSE",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SMOKED COSMOPOLITAN",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SPIKED SHIKANJEE",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "TEQUILA SUNRISE",
+   "price": 749,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KAFIR BHUJ",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "TROPICAL PICANTE",
+   "price": 749,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "GASTRONOMICA PICANTE",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "AAM SO DRUNK",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MANGO SAGE",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Kiwi CUCUMBER AVALANCHE",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ORANGE KAFFIR LIME SPRITZER",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "WATERMELON COOLER",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "matched_as_printed",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "the deck prints this name at 280, not at the stored 349, so the printed price replaces the stored one."
+  },
+  {
+   "name": "VIRGIN PAAN AND GULKAND MOJITO",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MANGO TANGO",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "STRAWBERRY BASIL FREEZE",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "VIRGIN GUAVA MARY",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BUBBLEGUM BAZOOKA",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "VIRGIN PINA COLADAO",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PINEAPPLE & POMEGRANATE",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MA! TA) FRUIT PUNCH",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BLUE LAGOON",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SPICY GRAPEFRUIT GINGER FIZZ",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CHOCOLATE",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "STRAWBERRY",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "MANGO",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BROWNIE",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "SNICKE",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "oReo",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "KITKAT",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Kiwi",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "STRAWBERRY & BANANA",
+   "price": 349,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Vodka, gin, tequila, rum, triple sec, red",
+   "price": 99,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "NEGRONI",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "PINA COLADA",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "WHISKY SOUR",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "OLD FASHIONED",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BLUEBERRY AND BASIL OLD FASHIONED",
+   "price": 649,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "RUM PUNCH",
+   "price": 599,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CLASSIC SANGRIA",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CRYSTAL SANGRIA",
+   "price": 199,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "ESPRESSO SANGRIA",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "BELLINI",
+   "price": 799,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "IMPORTED WINE SANGRIA (RED/WHITE)",
+   "price": 4999,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "CLASSIC LEMON",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "JALAPENOS PINEAPPLE",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "APPLE, CINNAMON & POMEGRANATE",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  },
+  {
+   "name": "Boe BASIL Sear",
+   "price": 699,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "not printed on Coast Cafe's own current deck at any price. The deck is five pages - finger food, tacos, salads, burgers and grills, pasta, moilees, Kerala sides and extras on pages 0-1; coffee, tea and cake on pages 2-3; coolers and soft beverages on page 4 - and it carries no bar or cocktail section at all. This is a scope retirement, not a collision: eight signature drinks from this list were checked by exact name across every city file in the corpus and across every venue in delhi.json, and seven of them (Jamun Ginger Fizz, Blueberry Halfmoon, Tropical Vibe, Masala Aam Panna, Watermelon Spritzir, Cucumber Basil Spritzir, Pomegranate Pom Pom, Sepoy Tonic) appear nowhere else at all; the only one that does, Painkiller, is a stock Tiki classic rather than a house signature. So the list is this venue's own separate or older bar card, and it retires only because the venue's current deck does not print it."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

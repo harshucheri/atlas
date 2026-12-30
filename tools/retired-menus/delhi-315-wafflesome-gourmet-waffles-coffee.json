@@ -1,0 +1,1263 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Wafflesome - Gourmet Waffles & Coffee",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/wafflesome---gourmet-waffles-and-coffee.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 138,
+  "matched": 0,
+  "corrected": 0,
+  "retired": 138
+ },
+ "retired_rows": [
+  {
+   "name": "Smokey Mountain Assam tea",
+   "price": 240,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Mint Iced Tea",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Mint Iced Tea\" (page 3, printed price 259) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 240. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Tiffin Top lemon ginger tea and honey",
+   "price": 230,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Iced Tea",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Iced Tea\" (page 3, printed price 239) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 230. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Waverly Convent green tea",
+   "price": 240,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Tea",
+   "nearest_score": 0.529,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Green Tea\" (page 3, printed price 219) at a name similarity of 0.53, a different dish and not a rename we may make. Stored price was 240. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Chestnut Tree First Flush Darjeeling tea",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Espresso Orange",
+   "nearest_score": 0.364,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Espresso Orange\" (page 3, printed price 339) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 265. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Vintage Earl Grey tea",
+   "price": 240,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Tea",
+   "nearest_score": 0.467,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Green Tea\" (page 3, printed price 219) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 240. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Darjeeling tea with a blend of Assam tea",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.395,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 245. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Ivy & Oak Vanilla Black Tea",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.426,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 255. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Forest Lodge Rose & Chamomile Tisane",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.464,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 255. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Mountain Spice Infused Black Tea",
+   "price": 260,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Iced Tea",
+   "nearest_score": 0.522,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Iced Tea\" (page 3, printed price 239) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 260. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hillside Hibiscus Infused Green Tea",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Rasberry Hibiscus",
+   "nearest_score": 0.423,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Rasberry Hibiscus\" (page 3, printed price 249) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 255. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Single Origin Americano",
+   "price": 225,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Americano",
+   "nearest_score": 0.649,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Iced Americano\" (page 3, printed price 229) at a name similarity of 0.65, a different dish and not a rename we may make. Stored price was 225. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "The Poplars Cappuccino",
+   "price": 240,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Cappuccino",
+   "nearest_score": 0.649,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Iced Cappuccino\" (page 3, printed price 289) at a name similarity of 0.65, a different dish and not a rename we may make. Stored price was 240. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Rose Cottage Caramel Café latte",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel",
+   "nearest_score": 0.455,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Salted Caramel\" (page 1, printed price 219) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 255. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Café Mocha with homemade chocolate sauce",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "White Chocolate",
+   "nearest_score": 0.519,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"White Chocolate\" (page 1, printed price 219) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 265. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Dark Hot Chocolate with cinnamon",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Dark Chocolate",
+   "nearest_score": 0.609,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Dark Chocolate\" (page 1, printed price 219) at a name similarity of 0.61, a different dish and not a rename we may make. Stored price was 285. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Single Origin Espresso Shot",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Espresso",
+   "nearest_score": 0.55,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Iced Espresso\" (page 3, printed price 219) at a name similarity of 0.55, a different dish and not a rename we may make. Stored price was 195. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Shot and vanilla ice cream",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.492,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 245. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Magic Mountain Macchiato",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Mocha",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Iced Mocha\" (page 3, printed price 299) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 245. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hillside Cafe Single Origin French Press Coffee",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Signature Cold Coffee",
+   "nearest_score": 0.382,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Signature Cold Coffee\" (page 3, printed price 299) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 325. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Cherry Ripe Elderflower Cordial with fresh grape juice",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blueberry Cheese Cake Slice",
+   "nearest_score": 0.346,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Blueberry Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 295. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Homemade Gingerale",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cafe Viennese",
+   "nearest_score": 0.452,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Cafe Viennese\" (page 2, printed price 279) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 285. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Mussoorie Moss Lemon Ice Tea",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Iced Tea",
+   "nearest_score": 0.619,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Iced Tea\" (page 3, printed price 239) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 285. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Forest Wine fresh lime soda",
+   "price": 275,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fresh Berry",
+   "nearest_score": 0.368,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Fresh Berry\" (page 1, printed price 219) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 275. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hazelwood Mint Mojito",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Mint Iced Tea",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Mint Iced Tea\" (page 3, printed price 259) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 285. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Langdale’s Iced Tea muddled with fresh basil",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Mint Iced Tea",
+   "nearest_score": 0.381,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Mint Iced Tea\" (page 3, printed price 259) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 295. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Homemade Lemonade flavoured with elderflower syrup & a hint of pomegranate juice",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Mint Iced Tea",
+   "nearest_score": 0.268,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Mint Iced Tea\" (page 3, printed price 259) at a name similarity of 0.27, a different dish and not a rename we may make. Stored price was 295. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Three Chimneys Iced Tea muddled with peaches",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.481,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 295. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hillside Cafe Vanilla Ice Cream Soda topped with vanilla ice cream",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.455,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 245. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Whole Lotta Love ginger and apple tea toddy",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.436,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 265. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Himalayan quail fresh banana and strawberry smoothie",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blueberry Smoothie",
+   "nearest_score": 0.486,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Blueberry Smoothie\" (page 3, printed price 289) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 285. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Pink Cadillac Banana Split milkshake with fresh banana",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Banana Waffle Sandwich",
+   "nearest_score": 0.429,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Banana Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hey Jude fresh strawberry and vanilla Milkshake",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.422,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 295. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Kimberley cold coffee and ice cream",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.571,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 265. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Music & Mountains signature old style cold coffee",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Signature Cold Coffee",
+   "nearest_score": 0.618,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Signature Cold Coffee\" (page 3, printed price 299) at a name similarity of 0.62, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Music & Mountains signature chocolate caramel shake",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Belgium Chocolate Shake",
+   "nearest_score": 0.472,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Belgium Chocolate Shake\" (page 3, printed price 289) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 295. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Blue Ridge Mountain banana peanut butter shake",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Banana Date Shake",
+   "nearest_score": 0.508,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Banana Date Shake\" (page 3, printed price 289) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Achy Breaky Heart signature Oreocookie ice cream shake",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.517,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Winter Hill Mars supreme chocolate shake",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Belgium Chocolate Shake",
+   "nearest_score": 0.571,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Belgium Chocolate Shake\" (page 3, printed price 289) at a name similarity of 0.57, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Scandal Point Snickers chocolate ice cream shake",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Belgium Chocolate Shake",
+   "nearest_score": 0.507,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Belgium Chocolate Shake\" (page 3, printed price 289) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Music & Mountains Homemade Cold Brew with Condensed Milk",
+   "price": 330,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Signature Cold Coffee",
+   "nearest_score": 0.373,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Signature Cold Coffee\" (page 3, printed price 299) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 330. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Ivy Bank Roast Pepper and garden tomato soup",
+   "price": 455,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.345,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 455. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Woodstock Roast Pumpkin and bumt garlic soup v: 45S/nv",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.318,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 480. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Cedar Hill broccoli and celery soup v: 455/nv",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.405,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 480. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Savoy’s French onion soup with Mozzarella toasted country bread",
+   "price": 465,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutty Nutella Brownie",
+   "nearest_score": 0.31,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutty Nutella Brownie\" (page 1, printed price 269) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 465. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Raindrops on Roses Minestrone Soup with homemade Pesto v: 455/ny",
+   "price": 480,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.277,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.28, a different dish and not a rename we may make. Stored price was 480. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "English Country Com Soup with Avocado and Spicy Shrimp",
+   "price": 495,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.36,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 495. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Pine Villa fresh buffalo mozzarella, summer tomato slices dressed with homemade balsamic",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.295,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.30, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Vinaigrette",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Tea",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Green Tea\" (page 3, printed price 219) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 575. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Wild beetroot and orange salad with feta, caramelized walnuts and roquette",
+   "price": 545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.328,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 545. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Vinaigrette dressing",
+   "price": 545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Butter Croissant",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Butter Croissant\" (page 2, printed price 229) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 545. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Coriander dressing",
+   "price": 580,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.453,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 580. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Orange and Maple Bacon Salad with Dijon spiced dressing",
+   "price": 590,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.4,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 590. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Wynberg grilled chicken goat cheese salad with tangy citrus dressing",
+   "price": 575,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.432,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 575. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Cherry Blossom crepes with cinnamon cream, wild cherry, honey and walnuts",
+   "price": 515,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.404,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 515. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Black Forest pancakes with dark chocolate, cherry preserve and whipped cream",
+   "price": 545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.396,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 545. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Ally’s homemade pancakes with maple syrup and melted butter",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.442,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 495. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Butter Pancakes loaded with cheesecake, homemade preserves and whipped cream",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.407,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 525. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Butter Pancakes with Bacon Rashers and Bourbon Caramel Sauce",
+   "price": 565,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.421,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 565. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Windermare waffles with handcrafted preserves and whipped cream",
+   "price": 545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.388,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 545. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Beans",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Banoffee",
+   "nearest_score": 0.462,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Banoffee\" (page 1, printed price 259) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 525. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "White Tulip cheddar cheese omelette served with crispy bacon and pork franks",
+   "price": 545,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.372,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 545. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Alpine Lane omelette with smoked salmon, goat cheese, chives and baby Roquette",
+   "price": 575,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.407,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 575. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Cedar & Oak mushrooms on toast with multigrain bread and parmesan",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.321,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Steamed spinach, wild mushrooms and lemon thyme on toast",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.396,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hundred Oaks classic old-fashioned baked beans on toast",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Lemonade",
+   "nearest_score": 0.338,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Classic Lemonade\" (page 3, printed price 229) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Jacket potato",
+   "price": 445,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Cortado",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Cortado\" (page 2, printed price 239) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 445. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "BBQ mushroom sliders with avocado, cilantro and red onion relish",
+   "price": 475,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.327,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Emily’s baked nachos with melted Cheese, sour cream and country style refried beans",
+   "price": 475,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.354,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Rain Mountain Hand-cut nachos with cubes of grilled chicken",
+   "price": 495,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.358,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 495. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Bourbon Bacon Jam Bruschetta with Sliced Parmesan and a Drizzle of Chili Oil",
+   "price": 535,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.36,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 535. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "April Cottage hot chicken wings in homemade BBQ or hot sauce",
+   "price": 495,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.311,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 495. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled Lamb Skewers with house spices and pomegranate confit",
+   "price": 495,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.367,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 495. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Country Style Cajun Chicken sliders with mountain spice relish",
+   "price": 545,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Blueberry Cheese Cake Slice",
+   "nearest_score": 0.382,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Blueberry Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 545. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Bear Hill handcrafted Chorizo sliders with homemade salsa",
+   "price": 535,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.44,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 535. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Clandestine Affair goat cheese pizza with basil pesto and sundried tomatoes",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blueberry Cheese Cake Slice",
+   "nearest_score": 0.353,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Blueberry Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 695. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Norther Lights bocconcini pizza with roquette, cherry tomato and pesto",
+   "price": 665,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Banana Waffle Sandwich",
+   "nearest_score": 0.323,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Banana Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 665. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "December Sunset ricotta pizza with mushroom, thyme and parmesan cheese",
+   "price": 675,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.358,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 675. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Smoked cheddar",
+   "price": 680,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Salted Caramel\" (page 1, printed price 219) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 680. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Mayflower pizza with aubergine, zucchini, sundried tomatoes topped with fresh buffalo",
+   "price": 680,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Espresso",
+   "nearest_score": 0.25,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Iced Espresso\" (page 3, printed price 219) at a name similarity of 0.25, a different dish and not a rename we may make. Stored price was 680. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Italian Pepperoni pizza with buffalo mozzarella cheese",
+   "price": 675,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.33,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 675. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Wild Rocket Pizza with Italian Prosciutto, Mozzarella and Parmesan",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.32,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 695. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Spicy Chorizo Pizza with sundried tomatoes, chilli flakes and aged mozzarella",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.299,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.30, a different dish and not a rename we may make. Stored price was 695. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Pork Belly baguette sandwich with fresh apple, roquette, homemade wholegrain mustard and",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Dark Nutella Waffle Sandwich",
+   "nearest_score": 0.316,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Dark Nutella Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Pulled chicken and chicken ham sandwich with country Ranch dressing and fresh Roquette",
+   "price": 575,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.413,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.41, a different dish and not a rename we may make. Stored price was 575. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Fries",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Fresh Berry",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Fresh Berry\" (page 1, printed price 219) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Wholegrain Mustard",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Tea",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Green Tea\" (page 3, printed price 219) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 575. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Conifer Villa cheddar cheese veg burger",
+   "price": 475,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.447,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 475. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Herb Crusted Cottage Cheese Burger with Pesto vegetables and Cheddar Cheese Sauce",
+   "price": 525,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.371,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 525. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Elm Lodge tender chicken burger with jalapenos, gherkins and farm fresh lettuce",
+   "price": 575,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.319,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 575. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "St. Bernard grilled chicken bacon burger in hillside secret sauce",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.376,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Antler’s Nest lamb burger minced in Worcestershire sauce",
+   "price": 625,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Mint Iced Tea",
+   "nearest_score": 0.373,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lemon Mint Iced Tea\" (page 3, printed price 259) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 625. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "French onion soup lamb burger with English cheddar cheese",
+   "price": 650,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Fudge Cookie",
+   "nearest_score": 0.329,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Chocolate Fudge Cookie\" (page 2, printed price 189) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 650. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Country Crumb Fried Fish Burger with homemade tartare sauce and hand-cut fries",
+   "price": 625,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Peanut Butter Waffle Sandwich",
+   "nearest_score": 0.313,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Peanut Butter Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 625. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Half Pounder lamb burger topped with gherkins and iceberg lettuce",
+   "price": 725,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.34,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 725. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Garlic Toast and Salad",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Lemonade",
+   "nearest_score": 0.421,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Classic Lemonade\" (page 3, printed price 229) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 625. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Wildflower Hill exotic vegetables tossed in homemade Pega and served with garlic toast",
+   "price": 675,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Blueberry Cheese Cake Slice",
+   "nearest_score": 0.283,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Blueberry Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.28, a different dish and not a rename we may make. Stored price was 675. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Baked spinach and corn in white sauce and fresh cream",
+   "price": 675,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.396,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.40, a different dish and not a rename we may make. Stored price was 675. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hillcrest cabbage rolls stuffed with cured tomatoes, herbed rice, spinach and cheese in",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.344,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 695. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Buttery Spinach and Goat Cheese Gnocchi in parmesan sauce",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.489,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.49, a different dish and not a rename we may make. Stored price was 625. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Country Ranch chicken stroganoff with celery, white wine and cream",
+   "price": 675,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.353,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 675. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Swiss Chalet roast chicken with rosemary baby potatoes and asparagus",
+   "price": 725,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Rasberry Hibiscus",
+   "nearest_score": 0.282,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Rasberry Hibiscus\" (page 3, printed price 249) at a name similarity of 0.28, a different dish and not a rename we may make. Stored price was 725. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Seven Chimncy’s tender chicken breast stuffed with spinach in white wine sauce",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.319,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 685. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Tender Chicken breast wrapped in bacon stuffed with English cheddar served with mashed",
+   "price": 725,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.31,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 725. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "BBQ Sticky Ribs served with Truffle Mash, mushy peas and garden salad",
+   "price": 725,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.342,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 725. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Mt. Everest honey glazed pork chopsserved with jacket potatoes and garden fresh salad",
+   "price": 750,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.37,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 750. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Slow roasted Pork Belly with honey mustard served with homemade potato mash",
+   "price": 775,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Dark Nutella Waffle Sandwich",
+   "nearest_score": 0.311,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Dark Nutella Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.31, a different dish and not a rename we may make. Stored price was 775. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Summer Woods grilled lamb chops with sautéed spinach and roasted cherry tomatoes",
+   "price": 845,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.328,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 845. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Crispy roast duck served with grilled asparagus and baby potato topped with duck jus",
+   "price": 850,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Dark Nutella Waffle Sandwich",
+   "nearest_score": 0.286,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Dark Nutella Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.29, a different dish and not a rename we may make. Stored price was 850. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Berkshire roast duck served with black olive infused mash, green olives in duck jus",
+   "price": 850,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Signature Cold Coffee",
+   "nearest_score": 0.252,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Signature Cold Coffee\" (page 3, printed price 299) at a name similarity of 0.25, a different dish and not a rename we may make. Stored price was 850. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled tender basa fish with lemon butter sauce",
+   "price": 645,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Peanut Butter Waffle Sandwich",
+   "nearest_score": 0.376,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Peanut Butter Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 645. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled Red Snapper with homemade Romesco sauce",
+   "price": 815,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.357,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 815. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Hackman’s Red Snapper cooked with lamb chili and chorizo",
+   "price": 825,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.33,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 825. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Rose Bank fettuccine cooked in white sauce with bacon and mascarpone cheese",
+   "price": 695,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.345,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.35, a different dish and not a rename we may make. Stored price was 695. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Moon River penne with aubergine, bocconcini and homemade tomato sauce v: S75/nv",
+   "price": 645,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Waffle Sandwich",
+   "nearest_score": 0.317,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Waffle Sandwich\" (page 1, printed price 219) at a name similarity of 0.32, a different dish and not a rename we may make. Stored price was 645. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Zucchini crisps",
+   "price": 665,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Croissant",
+   "nearest_score": 0.471,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Chocolate Croissant\" (page 2, printed price 249) at a name similarity of 0.47, a different dish and not a rename we may make. Stored price was 665. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Lonely Cypress mac and cheese with natural cheddar vy: S60/nv",
+   "price": 645,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.374,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 645. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Grilled prawns",
+   "price": 750,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Iced Espresso",
+   "nearest_score": 0.519,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Iced Espresso\" (page 3, printed price 219) at a name similarity of 0.52, a different dish and not a rename we may make. Stored price was 750. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Moss Cottage Cajun style pasta with homemade spicy chorizo, tender cubes of chicken breast",
+   "price": 750,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.304,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.30, a different dish and not a rename we may make. Stored price was 750. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "VY Welham’s spinach and ricotta ravioli with cheesy tomato sauce",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.379,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.38, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Creamy mushroom filled ravioli with cheesy tomato sauce",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.372,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.37, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Lamb Ragu filled ravioli with a white cheese sauce",
+   "price": 615,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Blueberry Cheese Cake Slice",
+   "nearest_score": 0.39,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Blueberry Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.39, a different dish and not a rename we may make. Stored price was 615. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Parsley",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Spanish Latte",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Spanish Latte\" (page 2, printed price 289) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Aubergine, Lemon Rind and Sauvignon Blanc Risotto with Crispy Basil",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Strawberry And Cream Cheese Croissant",
+   "nearest_score": 0.33,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Strawberry And Cream Cheese Croissant\" (page 2, printed price 269) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 595. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Smoked Salmon risotto topped with parmesan cheese and fresh cream",
+   "price": 725,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.34,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 725. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Autumn Leaves grilled cottage cheese strips with tomato, garlic and oregano sauce",
+   "price": 675,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lotus Biscoff Cheese Cake Slice",
+   "nearest_score": 0.36,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Lotus Biscoff Cheese Cake Slice\" (page 2, printed price 289) at a name similarity of 0.36, a different dish and not a rename we may make. Stored price was 675. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Wolf Range juicy chicken steak in pepper mushroom sauce",
+   "price": 710,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Peanut Butter Waffle Sandwich",
+   "nearest_score": 0.326,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Peanut Butter Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.33, a different dish and not a rename we may make. Stored price was 710. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Deer Crest lamb steak with black peppercorn jus",
+   "price": 845,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.341,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 845. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Lucy's prawn steak tossed in butter, garlic and chili red sauce",
+   "price": 875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Peanut Butter Waffle Sandwich",
+   "nearest_score": 0.444,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Peanut Butter Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.44, a different dish and not a rename we may make. Stored price was 875. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Alyndale’s Pork Chop steak with Pepper Mushroom sauce",
+   "price": 875,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Waffle/Pancake Of The Season",
+   "nearest_score": 0.337,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Waffle/Pancake Of The Season\" (page 1, printed price 259) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 875. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Woodburgh chocolate truffle pastry",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Dark Chocolate",
+   "nearest_score": 0.5,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Dark Chocolate\" (page 1, printed price 219) at a name similarity of 0.50, a different dish and not a rename we may make. Stored price was 375. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "West View Old Fashioned Chocolate Eclair",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "White Chocolate",
+   "nearest_score": 0.509,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"White Chocolate\" (page 1, printed price 219) at a name similarity of 0.51, a different dish and not a rename we may make. Stored price was 375. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Sponge cake with fresh mango, mascarpone cheese and whipped cream",
+   "price": 365,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Oreo Cookies And Ice Cream Sandwich",
+   "nearest_score": 0.424,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Oreo Cookies And Ice Cream Sandwich\" (page 1, printed price 239) at a name similarity of 0.42, a different dish and not a rename we may make. Stored price was 365. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Magic Mountain carrot cake",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Belgium Chocolate Shake",
+   "nearest_score": 0.449,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Belgium Chocolate Shake\" (page 3, printed price 289) at a name similarity of 0.45, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Windsor Lodge chocolate brownie with ice cream",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Croissant",
+   "nearest_score": 0.431,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Chocolate Croissant\" (page 2, printed price 249) at a name similarity of 0.43, a different dish and not a rename we may make. Stored price was 345. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Maybank banana toffee pie with honeycomb",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nutella Banana Waffle Sandwich",
+   "nearest_score": 0.457,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Nutella Banana Waffle Sandwich\" (page 1, printed price 249) at a name similarity of 0.46, a different dish and not a rename we may make. Stored price was 355. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "St. Clare’s Tiramisu",
+   "price": 435,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Salted Caramel",
+   "nearest_score": 0.485,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Salted Caramel\" (page 1, printed price 219) at a name similarity of 0.48, a different dish and not a rename we may make. Stored price was 435. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Manhattan Benchmark Bourbon Jura",
+   "price": 10,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "English Breakfast Tea",
+   "nearest_score": 0.34,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"English Breakfast Tea\" (page 3, printed price 219) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 10. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  },
+  {
+   "name": "Old Fashioned Benchmark Bourbon Jura",
+   "price": 10,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fresh Berry",
+   "nearest_score": 0.34,
+   "reason": "no dish of this name is printed on any of the 3 pages of the venue deck. The nearest printed name is \"Fresh Berry\" (page 1, printed price 219) at a name similarity of 0.34, a different dish and not a rename we may make. Stored price was 10. The stored row belongs to a different venue's menu - it names teas and dishes from a tea-house list (Music & Mountains, Hillside Cafe, Waverly Convent, Pink Cadillac Banana Split) and the printed deck is this waffle cafe's own waffles, pancakes, coffee, croissants, desserts and cold drinks - so it is retired rather than matched."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

@@ -1,0 +1,93 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Ping's Cafe Orient",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/ping-s-cafe-orient.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 8,
+  "matched": 0,
+  "corrected": 0,
+  "retired": 8
+ },
+ "retired_rows": [
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('iN BUBBA GIMP' at 1245 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('GAMBAS AL AJILLO' at 895 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('Exot ta aaa Naa' at 95 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('a et CHICKEN MILANESE' at 1095 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('RISO i] TO OLE E WE' at 1095 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('Deere. - PAN SEARED SOLE' at 1295 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('MATCHA MARTINI &' at 45 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 26 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on Ping's Cafe Orient's own deck: it is one of the 8 rows of Zaffran By Kasbah's card ('WATERMELON & ei SPICY AVOCADO' at 775 on that list). The two venue records carry the same stored menu. The row is retired here because this venue does not print it; Zaffran By Kasbah's own record is not touched by this patch."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

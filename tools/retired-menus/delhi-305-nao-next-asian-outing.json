@@ -1,0 +1,1677 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "NAO - Next Asian Outing",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/nao-next-asian-outing.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 184,
+  "matched": 1,
+  "corrected": 1,
+  "retired": 183
+ },
+ "retired_rows": [
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MANCHOW SOUP (VEGETARIAN / CHICKEN)' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HOT & SOUR SOUP (VEGETARIAN / CHICKEN)' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CREAMED SWEET CORN (VEGETARIAN / CHICKEN)' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MINESTRONE SOUP' at 315 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TOMATO BASIL SOUP' at 315 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUSHROOM CAPPUCCINO' at 345 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GARDEN GREEN SALAD' at 275 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GREEK SALAD' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CAESARS AMORE (VEGETARIAN / CHICKEN)' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('NACHOS WITH SALSA' at 245 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PEANUT MASALA' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('FRENCH FRIES' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHEESE FRIES' at 335 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BIG BOY NACHOS (VEGETARIAN/CHICKEN)' at 395 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HONEY CHILLI POTATOES' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHILLI PANEER' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHILLI CHICKEN' at 565 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('FISH FINGER' at 645 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GRILLED VEGETABLE PANINI' at 345 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUSHROOM PANINI' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MARGHERITA SANDWICH' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CLASSIC CHICKEN CLUB' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN TIKKA SANDWICH' at 495 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TANDOORI VEGGIE CRUNCHY BURGER' at 365 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('COTTAGE CHEESE BURGER' at 445 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HERB & CHEESE CHICKEN BURGER' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GRILLED CHICKEN CHEESE BURGER' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PERI PERI CHICKEN BURGER' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Crispy Corn & Waterchestnut' on page 2, at 495 and not at the stored 395. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('VEGETABLE SALT & PEPPER' at 465 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SOYA MALAI CHAAP' at 495 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHEESE BON-BON' at 495 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('DAHI KE KEBAB' at 495 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BABY CORN PEPPER FRY' at 495 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PANEER PAPDI KABAB' at 505 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PERI PERI TANDOORI SOYA CHAP' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PANEER TIKKA' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CRISPY CHILLI MUSHROOM' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SPINACH FETA CIGARS' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TANDOORI SARSON BROCCOLI' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HONEY CHILLI LOTUS STEM' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BEETROOT CROQUETTE' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BHATTI DA MUSHROOM' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MALAI PANEER TIKKA' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN 65' at 565 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN PEPPER FRY' at 565 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN LOLLIPOP' at 565 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CILANTRO BASIL CHILI CHICKEN' at 565 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TANDOORI MURGH 4PCS / 8PCS' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TANDOORI CHICKEN WINGS' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN TIKKA' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KUNG PAO CHICKEN' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LEMON CHICKEN DRY' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN SEEKH KABAB' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('AFGHANI CHICKEN (HALF / FULL)' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LEHSOONI CHICKEN TIKKA' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MURG MALAI TIKKA' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('DRUMS OF HEAVEN' at 615 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHILLI BASIL FISH' at 665 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GOAN FISH TIKKA' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUTTON SEEKH KABAB' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MEZZE PLATTER' at 895 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('INDIAN TANDOOR DELIGHT PLATTER - VEG (12 Pieces)' at 895 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HIMALAYAN VEG MOMOS' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN MOMOS' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TRUST WORTHY MARGHERITA' at 565 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('THE GREEN RANGER' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('JERKY FUNGI' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('DELIGHTFUL VEGETABLES' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KANDY PANEER TIKKA' at 595 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SMOKED CHICKEN AND MUSHROOMS' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TIKKA ON THE HIGHWAY' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HOUSE BBQ CHICKEN PIZZA' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LOVE FOR SPICE' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('AGLIO OLIO PEPERONCINO (VEG / CHICKEN)' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('ARRABIATA (VEG / CHICKEN)' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PESTO (VEG / CHICKEN)' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('ALFREDO (VEG / CHICKEN)' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GRILLED COTTAGE CHEESE STEAK' at 645 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GRILLED CHICKEN STEAK' at 745 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GRILL FISH' at 775 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HAKKA NOODLES (VEG / CHICEKN)' at 395 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BURNT CHILLI AND GARLIC NOODLES' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SCHEZWAN NOODLES (VEG / CHICEKN)' at 415 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BURNT GARLIC CORIANDER RICE (VEG / CHICEKN)' at 445 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BUTTER CHILLI GARLIC RICE (VEG / CHICEKN)' at 445 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SCHEZWAN FRIED RICE (VEG / CHICEKN)' at 445 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints this line as 'Bangkok Style Fried Rice' on page 15 in the section 'Food' at the same figure, 495. The stored figure 495 is the Prawns & Egg figure on that line. The stored row was read by the old OCR pass, which carried a diet mark produced by a pixel-colour test and no page basis."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('VEG MANCHURIAN (GRAVY)' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHILLI PANEER (GRAVY)' at 535 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KANDY STIR FRY VEGETABLES' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHILLI CHICKEN (GRAVY)' at 575 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHILLI FISH (GRAVY)' at 665 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('DAL TADKA' at 525 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('DAL MAKHANI' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('ALOO JEERA' at 445 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MIX VEGETABLES' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PALAK CORN' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SOYA CHAP MASALA' at 545 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SAHI PANEER' at 605 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PANEER BUTTER MASALA' at 605 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PANEER LABAABDAAR' at 605 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KADHAI PANEER' at 605 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PALAK PANEER' at 605 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PANEER KHATTA PYAZ' at 605 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PANEER BHURJI' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MALAI KOFTa' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN KORMA' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HANDI CHICKEN' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN DO PAYZA.' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BUTTER CHICKEN' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('DHANIA MURGH' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN TIKKA MASALA' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KADHAI CHICKEN' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHICKEN LABABDAR (BONELESS)' at 625 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUTTON ROGANJOSH' at 725 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUTTON BHUNA GHOST' at 775 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUTTON HANDI' at 795 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUTTON KORMA' at 795 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MUTTON LAAL MAAS' at 825 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('STEAMED BASMATI RICE' at 265 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('ZEERA RICE' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SUBZ DUM BIRYANI' at 515 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HYDERABADI CHICKEN BIRYANI' at 615 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('HYDERABADI MUTTON BIRYANI' at 695 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MIX VEG RAITA' at 275 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BURANI RAITA' at 275 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PINEAPPLE RAITA' at 275 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('TANDOORI ROTI' at 65 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BUTTER ROTI' at 75 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MISSI ROTI' at 85 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PLAIN NAAN' at 85 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BUTTER NAAN' at 95 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GARLIC NAAN' at 105 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LACCHA PARATHA' at 105 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KULCHA (AS PER CHOICE)' at 155 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('GULAB JAMUN (2 PIECES)' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHOCOLATE BROWNIE WITH ICE CREAM' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('ESPRESSO' at 215 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LATTE' at 245 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CAPPUCCINO' at 245 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CORTADO' at 245 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('AMERICANO' at 245 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MACCHIATO' at 245 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('VIRGIN MOJITO' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KALA KHATTA MARGARITA' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LITCHI PANNA DESIRE' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHAMP MEN' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CUCUMBER COOLER' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('ANANAS COLADA' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('MELON SOUR' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SUNDOWNER' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('STRAWBERRY SOUR' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KIWI BLAST' at 325 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LEMON ICED TEA' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Peach Ice Tea' on page 18, at 275 and not at the stored 295. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('AERATED DRINK' at 125 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Tonic Water' on page 18, at 295 and not at the stored 129. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('JUICE' at 149 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Coke/Diet Coke/Sprite' on page 27, at 195 and not at the stored 149. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('COKE CAN' at 149 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Fresh Lime Soda / Water' on page 27, at 225 and not at the stored 175. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Ginger Ale' on page 18, at 245 and not at the stored 199. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SPARKLING WATER' at 249 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('RED BULL' at 295 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CHOCOLATE SHAKE' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('KITKAT SHAKE' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('OREO SHAKE' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('STRAWBERRY SHAKE' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Peanut Butter Fudge Brownie' on page 17, at 375 and not at the stored 2375. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('SALTED CARAMEL SHAKE' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('BISCOFF SHAKE' at 375 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('PEARS PERADISE' at 329 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('JACK FROST' at 329 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('LEMON GRASS FIZZ' at 229 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck. This stored name is not a dish on NAO's own deck: it is one of the 185 rows of KANDY Rooftop Cafe's card ('CREAMY DRAGON HUNT' at 329 on KANDY's list), and the NAO venue record carries KANDY's menu rather than its own. The stored row is retired here because this venue does not print it; KANDY's own card is its own record and is not touched by this patch."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Peach Ice Tea' on page 18, at 275 and not at the stored 3229. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Ginger Ale' on page 18, at 245 and not at the stored 2199. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Tonic Water' on page 18, at 295 and not at the stored 2129. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "No line on any of the 27 page images of this venue's own deck matches this name and price, so the row is retired and the menu is re-cut from the deck."
+  },
+  {
+   "name": null,
+   "price": null,
+   "veg": null,
+   "disposition": null,
+   "nearest_printed": null,
+   "nearest_score": null,
+   "reason": "The deck prints a line with this name, 'Fresh Lime Soda / Water' on page 27, at 225 and not at the stored 2129. A name match needs the price beside it, so the stored row is retired and the deck line is carried at its printed figure."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}

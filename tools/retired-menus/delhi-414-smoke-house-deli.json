@@ -1,0 +1,2487 @@
+{
+ "city": "delhi",
+ "row": null,
+ "row_note": "the stored menu's row index is not carried by the pageread, so it is not recorded here; the number in this filename is the venue's position in delhi.json when this record was generated on 30 December 2026, not at the replace",
+ "venue": "Smoke House Deli",
+ "retired_on": "unknown - before 30 December 2026",
+ "kind": "duplicate row",
+ "generated_from": "tools/menu/pagereads/delhi/smoke-house-deli.json",
+ "generated_on": "2026-12-30",
+ "generated_why": "This record was rebuilt on 30 December 2026 from the venue's own pageread. It is not a contemporaneous record: the replace path only learned to write one at e5c570d23, so every replacement before that deleted its rows and left nothing beside them. The rows themselves survived in the pageread's stored_menu_reconciliation entries.",
+ "known_limit": "The stored row's index and section are absent because the pageread does not carry them. That is a limit of the source, not a fault in the record, and nothing here is filled in to make the record look complete.",
+ "counts": {
+  "stored_rows": 274,
+  "matched": 0,
+  "corrected": 0,
+  "retired": 274
+ },
+ "retired_rows": [
+  {
+   "name": "MINESTRONE",
+   "price": 345,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Lillet Rouge",
+   "nearest_score": 0.545,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Lillet Rouge\" (page 19, printed price 385) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 345."
+  },
+  {
+   "name": "SMOKED MUSHROOM SOUP",
+   "price": 345,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "All-Star Mushroom Soup",
+   "nearest_score": 0.714,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"All-Star Mushroom Soup\" (page 34, printed price 415) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 345."
+  },
+  {
+   "name": "SMOKED CHICKEN SOUP",
+   "price": 355,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Chicken & Pesto",
+   "nearest_score": 0.872,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Chicken & Pesto\" (page 37, printed price 840) at a name similarity of 0.87, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "PRAWN SOUP",
+   "price": 385,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Remy Martin VSOP",
+   "nearest_score": 0.538,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Remy Martin VSOP\" (page 19, printed price 910) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 385."
+  },
+  {
+   "name": "CAESAR SALAD",
+   "price": 395,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "SHD Caesar Salad",
+   "nearest_score": 0.857,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Caesar Salad\" (page 34, printed price 590) at a name similarity of 0.86, which is not the same dish and is not a rename we may make. The stored row was 395."
+  },
+  {
+   "name": "DIGGIN SPECIAL SALAD",
+   "price": 435,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "SHD Caesar Salad",
+   "nearest_score": 0.556,
+   "reason": "the stored name itself prints another venue's brand - DIGGIN - and the deck this venue serves is Smoke House Deli's, whose 42 pages never print that word. The nearest Smoke House Deli dish is \"SHD Caesar Salad\" (page 34, printed price 590) at a name similarity of 0.56. The row belongs to a different restaurant and retires from this venue."
+  },
+  {
+   "name": "ARTICHOKE, CORN & BROCCOLI SALAD",
+   "price": 465,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Corn & Avocado Spinach Salad",
+   "nearest_score": 0.509,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Corn & Avocado Spinach Salad\" (page 34, printed price 635) at a name similarity of 0.51, which is not the same dish and is not a rename we may make. The stored row was 465."
+  },
+  {
+   "name": "CAPRESE",
+   "price": 465,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Campari",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Campari\" (page 19, printed price 345) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 465."
+  },
+  {
+   "name": "CITRUS CHICKEN SALAD",
+   "price": 465,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "SHD Caesar Salad",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Caesar Salad\" (page 34, printed price 590) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 465."
+  },
+  {
+   "name": "SMOKED CHICKEN & SUN DRIED TOMATO SALAD",
+   "price": 465,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Chicken & Pesto",
+   "nearest_score": 0.632,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Chicken & Pesto\" (page 37, printed price 840) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 465."
+  },
+  {
+   "name": "TOMATO BRUSCHETTA",
+   "price": 315,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Tomato Cream",
+   "nearest_score": 0.69,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Tomato Cream\" (page 39, printed price 745) at a name similarity of 0.69, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "CRISPY ZUCCHINI FRIES",
+   "price": 295,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Bacon",
+   "nearest_score": 0.545,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Crispy Bacon\" (page 39, printed price 165) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "BAKED GOAT CHEESE",
+   "price": 465,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Baked Philly Cheesecake",
+   "nearest_score": 0.65,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Baked Philly Cheesecake\" (page 42, printed price 415) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 465."
+  },
+  {
+   "name": "CHEESY JALAPENO POPPERS",
+   "price": 295,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Cheesy Alfredo",
+   "nearest_score": 0.595,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cheesy Alfredo\" (page 39, printed price 745) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "FRIED PRAWN & CALAMARI",
+   "price": 575,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Seared Prawns",
+   "nearest_score": 0.545,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Seared Prawns\" (page 39, printed price 195) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "GRILLED VEGGIES",
+   "price": 395,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Veggies",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Grilled Veggies\" (page 39, printed price 115, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 395 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "CHICKEN FRITOS",
+   "price": 355,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Chicken & Pesto",
+   "nearest_score": 0.588,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Chicken & Pesto\" (page 37, printed price 840) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "CLASSIC BAKED POTATO",
+   "price": 375,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Classic Coke Float",
+   "nearest_score": 0.737,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Classic Coke Float\" (page 27, printed price 295) at a name similarity of 0.74, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "FISH CROQUETTE",
+   "price": 415,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "SHD Room Service",
+   "nearest_score": 0.467,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Room Service\" (page 29, printed price 655) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 415."
+  },
+  {
+   "name": "TOMATOES, ROASTED PEPPERS & PESTO SAUCE",
+   "price": 515,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Aerated Beverage - 330 ml can",
+   "nearest_score": 0.444,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Aerated Beverage - 330 ml can\" (page 28, printed price 165) at a name similarity of 0.44, which is not the same dish and is not a rename we may make. The stored row was 515."
+  },
+  {
+   "name": "HAM & CHEESE (PORK)",
+   "price": 525,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Ham & Cheese",
+   "nearest_score": 0.8,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ham & Cheese\" (page 30, printed price 495) at a name similarity of 0.80, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "MUSHROOM-PEPPER & CHEESE SANDWICH",
+   "price": 525,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Pork & Cheese Sausage",
+   "nearest_score": 0.526,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Pork & Cheese Sausage\" (page 32, printed price 435) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "ALL PORK SANDWICH",
+   "price": 545,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Homemade Pork Sausage & Cheese",
+   "nearest_score": 0.489,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Homemade Pork Sausage & Cheese\" (page 30, printed price 495) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 545."
+  },
+  {
+   "name": "COTTAGE CHEESE SANDWICH",
+   "price": 495,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Cottage Cheese & Spicy Peppers",
+   "nearest_score": 0.621,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Cottage Cheese & Spicy Peppers\" (page 37, printed price 800) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 495."
+  },
+  {
+   "name": "CRISPY CHICKEN SANDWICH",
+   "price": 555,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Bacon & Sausage",
+   "nearest_score": 0.558,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Crispy Bacon & Sausage\" (page 30, printed price 495) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 555."
+  },
+  {
+   "name": "THE GARDEN BURGER",
+   "price": 515,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "SHD Fried Chicken Burger",
+   "nearest_score": 0.585,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Fried Chicken Burger\" (page 36, printed price 690) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 515."
+  },
+  {
+   "name": "CHICKEN BURGER",
+   "price": 545,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "SHD Fried Chicken Burger",
+   "nearest_score": 0.737,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Fried Chicken Burger\" (page 36, printed price 690) at a name similarity of 0.74, which is not the same dish and is not a rename we may make. The stored row was 545."
+  },
+  {
+   "name": "BACON (PORK), CHICKEN, BLUE CHEESE",
+   "price": 525,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Homemade Chicken Sausage & Cheese",
+   "nearest_score": 0.623,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Homemade Chicken Sausage & Cheese\" (page 30, printed price 495) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "CLASSIC LAMB BURGER",
+   "price": 625,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Classic Cold Brew",
+   "nearest_score": 0.722,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Classic Cold Brew\" (page 25, printed price 215) at a name similarity of 0.72, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "CLASSIC MARGHERITA",
+   "price": 565,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Margherita",
+   "nearest_score": 0.714,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Margherita\" (page 37, printed price 715) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 565."
+  },
+  {
+   "name": "CLASSIC CHICKEN PEPPERONI",
+   "price": 615,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Classic Grilled Chicken Burger",
+   "nearest_score": 0.655,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Classic Grilled Chicken Burger\" (page 36, printed price 690) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "QUATRO FORMAGGI",
+   "price": 625,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Teachers Origin",
+   "nearest_score": 0.467,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Teachers Origin\" (page 18, printed price 380) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "LAMB PEPPERONI",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Aglio Olio Peperoncino",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Aglio Olio Peperoncino\" (page 39, printed price 745) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "FARMERS FRESH VEGGIE PIZZA",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grover La Reserve, India",
+   "nearest_score": 0.49,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grover La Reserve, India\" (page 20, printed price 550) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "ITALIAN PEPPERONI",
+   "price": 655,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Aglio Olio Peperoncino",
+   "nearest_score": 0.615,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Aglio Olio Peperoncino\" (page 39, printed price 745) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 655."
+  },
+  {
+   "name": "MUSHROOM & FETA PIZZA",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Multi Mushroom Pizza",
+   "nearest_score": 0.718,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Multi Mushroom Pizza\" (page 37, printed price 800) at a name similarity of 0.72, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "PARMA HAM PIZZA",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Multi Mushroom Pizza",
+   "nearest_score": 0.457,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Multi Mushroom Pizza\" (page 37, printed price 800) at a name similarity of 0.46, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "DIGGIN SPECIAL ARTICHOKE & MUSHROOM",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Bolognese Mushroom",
+   "nearest_score": 0.51,
+   "reason": "the stored name itself prints another venue's brand - DIGGIN - and the deck this venue serves is Smoke House Deli's, whose 42 pages never print that word. The nearest Smoke House Deli dish is \"Bolognese Mushroom\" (page 39, printed price 745) at a name similarity of 0.51. The row belongs to a different restaurant and retires from this venue."
+  },
+  {
+   "name": "PESTO PEPPER",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Pisco & Lavender",
+   "nearest_score": 0.538,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Pisco & Lavender\" (page 12, printed price 875) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "GRILLED VEGGIES & GOAT CHEESE",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Veggies",
+   "nearest_score": 0.714,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grilled Veggies\" (page 39, printed price 115) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "COTTAGE CHEESE PIZZA",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Double Cottage Cheese Burger",
+   "nearest_score": 0.625,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Double Cottage Cheese Burger\" (page 36, printed price 655) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "CHICKEN JALAPENO",
+   "price": 615,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken, Jalapeno & Cheese Frank",
+   "nearest_score": 0.711,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chicken, Jalapeno & Cheese Frank\" (page 32, printed price 415) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "CHICKEN LOADED",
+   "price": 615,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Iced Latte",
+   "nearest_score": 0.583,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Iced Latte\" (page 25, printed price 250) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "MUSHROOM SPINACH & RICOTTA CHEESE CALZONE",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoke House Spinach & Ricotta Ravioli",
+   "nearest_score": 0.595,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoke House Spinach & Ricotta Ravioli\" (page 38, printed price 745) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "BROCCOLI, SPINACH & RICOTTA CHEESE",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoke House Spinach & Ricotta Ravioli",
+   "nearest_score": 0.576,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoke House Spinach & Ricotta Ravioli\" (page 38, printed price 745) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "CHICKEN CALZONE",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Add Chicken Meatballs",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Add Chicken Meatballs\" (page 38, printed price 165) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "SPAGHETTI ALLA POMODORO BASILLICO",
+   "price": 565,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "House Spaghetti Carbonara",
+   "nearest_score": 0.483,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"House Spaghetti Carbonara\" (page 38, printed price 800) at a name similarity of 0.48, which is not the same dish and is not a rename we may make. The stored row was 565."
+  },
+  {
+   "name": "PENNE PICANTE",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Picante",
+   "nearest_score": 0.7,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Picante\" (page 15, printed price 695) at a name similarity of 0.70, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "ROSEMARY FETTUCCINE",
+   "price": 565,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Martinez",
+   "nearest_score": 0.519,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Martinez\" (page 15, printed price 765) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 565."
+  },
+  {
+   "name": "DIGGIN SIGNATURE RAVIOLI PASTA",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Signature Spaghetti Cacio e Pepe",
+   "nearest_score": 0.484,
+   "reason": "the stored name itself prints another venue's brand - DIGGIN - and the deck this venue serves is Smoke House Deli's, whose 42 pages never print that word. The nearest Smoke House Deli dish is \"Signature Spaghetti Cacio e Pepe\" (page 38, printed price 745) at a name similarity of 0.48. The row belongs to a different restaurant and retires from this venue."
+  },
+  {
+   "name": "RAVIOLI WITH CHICKEN BOLOGNESE",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Buttermilk Fried Crispy Chicken Tenders",
+   "nearest_score": 0.522,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Buttermilk Fried Crispy Chicken Tenders\" (page 33, printed price 635) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "BAKED PENNE",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Baked Philly Cheesecake",
+   "nearest_score": 0.529,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Baked Philly Cheesecake\" (page 42, printed price 415) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "PENNE WITH SMOKED CHICKEN CHEESE SAUCE",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Pork & Cheese Sausage",
+   "nearest_score": 0.625,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Pork & Cheese Sausage\" (page 32, printed price 435) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "SPAGHETTI AGLIO OLIO",
+   "price": 565,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Signature Spaghetti Cacio e Pepe",
+   "nearest_score": 0.538,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Signature Spaghetti Cacio e Pepe\" (page 38, printed price 745) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 565."
+  },
+  {
+   "name": "SPAGHETTI BOLOGNESE",
+   "price": 655,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "House Spaghetti Carbonara",
+   "nearest_score": 0.591,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"House Spaghetti Carbonara\" (page 38, printed price 800) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 655."
+  },
+  {
+   "name": "FETTUCCINE AL FUNGHI",
+   "price": 565,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Mezcal Negroni",
+   "nearest_score": 0.471,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mezcal Negroni\" (page 15, printed price 1155) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 565."
+  },
+  {
+   "name": "CHICKEN LASAGNA",
+   "price": 655,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken, Jalapeno & Cheese Frank",
+   "nearest_score": 0.591,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chicken, Jalapeno & Cheese Frank\" (page 32, printed price 415) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 655."
+  },
+  {
+   "name": "SEASHELLS PESTO PASTA",
+   "price": 575,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Basil Pesto",
+   "nearest_score": 0.562,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Basil Pesto\" (page 39, printed price 745) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "LASAGNA-LAMB",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Canadian Club",
+   "nearest_score": 0.48,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Canadian Club\" (page 18, printed price 415) at a name similarity of 0.48, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "SPAGHETTI WITH SEAFOOD",
+   "price": 675,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Royale - with smoked salmon",
+   "nearest_score": 0.511,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Royale - with smoked salmon\" (page 30, printed price 765) at a name similarity of 0.51, which is not the same dish and is not a rename we may make. The stored row was 675."
+  },
+  {
+   "name": "SPAGHETTI WITH PRAWNS",
+   "price": 675,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Seared Prawns",
+   "nearest_score": 0.588,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Seared Prawns\" (page 39, printed price 195) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 675."
+  },
+  {
+   "name": "FUSILLI PRIMAVERA",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Swinging Mary",
+   "nearest_score": 0.467,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Swinging Mary\" (page 13, printed price 580) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "FUSILLI WITH SPICE CHICKEN PEPPERONI & RICOTTA CHEESE",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Homemade Chicken Jalapeno & Cheese Franks",
+   "nearest_score": 0.467,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Homemade Chicken Jalapeno & Cheese Franks\" (page 31, printed price 315) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "PENNE QUATTRO FORMAGGI",
+   "price": 615,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Peanut Butter Pretzel",
+   "nearest_score": 0.465,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Peanut Butter Pretzel\" (page 25, printed price 295) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "SPAGHETTI CARBONARA",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "House Spaghetti Carbonara",
+   "nearest_score": 0.864,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"House Spaghetti Carbonara\" (page 38, printed price 800) at a name similarity of 0.86, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "LASAGNA",
+   "price": 575,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Melon Sangria",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Melon Sangria\" (page 22, printed price 1350) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "MUSHROOM RISOTTO",
+   "price": 575,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Wild Mushroom & Aged Parmesan Risotto",
+   "nearest_score": 0.627,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Wild Mushroom & Aged Parmesan Risotto\" (page 38, printed price 715) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "RISOTTO WITH BROCCOLI & SPINACH",
+   "price": 575,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Salmon With Broccoli & Creamed Spinach Mash",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grilled Salmon With Broccoli & Creamed Spinach Mash\" (page 40, printed price 1980) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "SMOKED CHICKEN RISOTTO",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Chicken & Pesto",
+   "nearest_score": 0.857,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Chicken & Pesto\" (page 37, printed price 840) at a name similarity of 0.86, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "SEAFOOD RISOTTO",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Turmeric Risotto",
+   "nearest_score": 0.581,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Turmeric Risotto\" (page 41, printed price 285) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "PERI PERI GRILLED PRAWNS",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chargrilled Prawns",
+   "nearest_score": 0.714,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chargrilled Prawns\" (page 34, printed price 195) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "ITALIAN HERB MARINATED GRILLED CHICKEN",
+   "price": 615,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Ras El Hanout Grilled Chicken",
+   "nearest_score": 0.627,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ras El Hanout Grilled Chicken\" (page 40, printed price 895) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "MUSTARD MARINATED GRILLED FISH",
+   "price": 615,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Wild-Caught Grilled Tiger Prawns",
+   "nearest_score": 0.484,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Wild-Caught Grilled Tiger Prawns\" (page 40, printed price 1095) at a name similarity of 0.48, which is not the same dish and is not a rename we may make. The stored row was 615."
+  },
+  {
+   "name": "BALSAMIC AND GARLIC MARINATED GRILLED MUSHROOM SKEWERS",
+   "price": 575,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "SHD Veg Club In Grilled Whole Wheat",
+   "nearest_score": 0.472,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Veg Club In Grilled Whole Wheat\" (page 35, printed price 655) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "GARLIC BREAD",
+   "price": 235,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cheese Garlic Bread",
+   "nearest_score": 0.774,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cheese Garlic Bread\" (page 41, printed price 320) at a name similarity of 0.77, which is not the same dish and is not a rename we may make. The stored row was 235."
+  },
+  {
+   "name": "CHEESY GARLIC BREAD",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cheese Garlic Bread",
+   "nearest_score": 0.947,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cheese Garlic Bread\" (page 41, printed price 320) at a name similarity of 0.95, which is not the same dish and is not a rename we may make. The stored row was 285."
+  },
+  {
+   "name": "POTATO MASH",
+   "price": 285,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Potato Wedges",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Potato Wedges\" (page 31, printed price 270) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 285."
+  },
+  {
+   "name": "SAUTE VEG",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Martell VS",
+   "nearest_score": 0.526,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Martell VS\" (page 19, printed price 545) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "FRENCH FRIES",
+   "price": 215,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sweet Paprika French Fries",
+   "nearest_score": 0.632,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Sweet Paprika French Fries\" (page 41, printed price 270) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 215."
+  },
+  {
+   "name": "POTATO WEDGES",
+   "price": 235,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Potato Wedges",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Potato Wedges\" (page 31, printed price 270, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 235 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "AUBERGINE PARMIGIANA",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Colonsay Gin Original",
+   "nearest_score": 0.537,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Colonsay Gin Original\" (page 10, printed price 550) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "CANNELLONI",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bellini",
+   "nearest_score": 0.588,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Bellini\" (page 22, printed price 1350) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "FISH & CHIPS",
+   "price": 595,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Ol' School Fish N Chips",
+   "nearest_score": 0.625,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ol' School Fish N Chips\" (page 40, printed price 985) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "BAKED SEASHELLS WITH SPINACH BROCCOLI & RICOTTA CHEESE",
+   "price": 595,
+   "veg": "veg",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Salmon With Broccoli & Creamed Spinach Mash",
+   "nearest_score": 0.535,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grilled Salmon With Broccoli & Creamed Spinach Mash\" (page 40, printed price 1980) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "PAN SEARED FRESH FISH",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Seared Prawns",
+   "nearest_score": 0.529,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Seared Prawns\" (page 39, printed price 195) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "RAVIOLI IN CREAMY PORCINI SAUCE",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Ice Cream Soda",
+   "nearest_score": 0.473,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chocolate Ice Cream Soda\" (page 27, printed price 295) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "PESTO PRAWNS",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Seared Prawns",
+   "nearest_score": 0.64,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Seared Prawns\" (page 39, printed price 195) at a name similarity of 0.64, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "CHICKEN MILANESE",
+   "price": 655,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chicken, Jalapeno & Cheese Frank",
+   "nearest_score": 0.622,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chicken, Jalapeno & Cheese Frank\" (page 32, printed price 415) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 655."
+  },
+  {
+   "name": "LAMB SHANK",
+   "price": 685,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Lamb Shanks",
+   "nearest_score": 0.714,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Lamb Shanks\" (page 41, printed price 1095) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 685."
+  },
+  {
+   "name": "ROSEMARY GRILLED CHICKEN",
+   "price": 645,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Peri Peri Grilled Chicken Satay",
+   "nearest_score": 0.691,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Peri Peri Grilled Chicken Satay\" (page 33, printed price 635) at a name similarity of 0.69, which is not the same dish and is not a rename we may make. The stored row was 645."
+  },
+  {
+   "name": "CHICKEN CORDON BLEU (BAKED)",
+   "price": 655,
+   "veg": "non-veg",
+   "disposition": "retired",
+   "nearest_printed": "Chandon Brut, Nashik, India",
+   "nearest_score": 0.52,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chandon Brut, Nashik, India\" (page 20, printed price 4730) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 655."
+  },
+  {
+   "name": "TIRAMISU",
+   "price": 345,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Tamras",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Tamras\" (page 10, printed price 435) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 345."
+  },
+  {
+   "name": "CHOCOLATE FONDANT",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Ice Cream Soda",
+   "nearest_score": 0.634,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chocolate Ice Cream Soda\" (page 27, printed price 295) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "CHOCOLATE FUDGE CAKE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Flourless Chocolate Fudge",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Flourless Chocolate Fudge\" (page 42, printed price 415) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "COFFEE CREME BRULEE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cheese Garlic Bread",
+   "nearest_score": 0.474,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cheese Garlic Bread\" (page 41, printed price 320) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "CHOCOLATE WALNUT BROWNIE",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Ice Cream Soda",
+   "nearest_score": 0.542,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chocolate Ice Cream Soda\" (page 27, printed price 295) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "CARROT CAKE WITH FROSTED CREAM CHEESE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Salmon & Cream Cheese",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Salmon & Cream Cheese\" (page 30, printed price 595) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "CHOCOLATE MUD PASTRY (EGGLESS)",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Ice Cream Soda",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chocolate Ice Cream Soda\" (page 27, printed price 295) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "OREO BROWNIE CHEESECAKE",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Baked Philly Cheesecake",
+   "nearest_score": 0.609,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Baked Philly Cheesecake\" (page 42, printed price 415) at a name similarity of 0.61, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "CHOCOLATE MOUSSE CAKE",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Ice Cream Soda",
+   "nearest_score": 0.622,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chocolate Ice Cream Soda\" (page 27, printed price 295) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "HAZELNUT & ALMOND TORTE (EGGLESS)",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Salmon & Cream Cheese",
+   "nearest_score": 0.509,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Salmon & Cream Cheese\" (page 30, printed price 595) at a name similarity of 0.51, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "PINEAPPLE UPSIDE DOWN (EGGLESS)",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Pineapple",
+   "nearest_score": 0.474,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Pineapple\" (page 27, printed price 325) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "NEW YORK CHEESECAKE",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Baked Philly Cheesecake",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Baked Philly Cheesecake\" (page 42, printed price 415) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "MOCHA DECADENCE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mocha Mint",
+   "nearest_score": 0.56,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mocha Mint\" (page 25, printed price 295) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "PANNA COTTA (EGGLESS)",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Potato Wedges",
+   "nearest_score": 0.562,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Potato Wedges\" (page 31, printed price 270) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "DIGGIN SPECIAL BISCOFF CHEESECAKE (EGGLESS)",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Baked Philly Cheesecake",
+   "nearest_score": 0.438,
+   "reason": "the stored name itself prints another venue's brand - DIGGIN - and the deck this venue serves is Smoke House Deli's, whose 42 pages never print that word. The nearest Smoke House Deli dish is \"Baked Philly Cheesecake\" (page 42, printed price 415) at a name similarity of 0.44. The row belongs to a different restaurant and retires from this venue."
+  },
+  {
+   "name": "BLUEBERRY CRUMBLE PIE",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Blue Berry Smoothie",
+   "nearest_score": 0.65,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Blue Berry Smoothie\" (page 26, printed price 295) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "APPLE CRUMBLE PIE",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Apple, Carrot & Celery",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Apple, Carrot & Celery\" (page 27, printed price 350) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "DATE AND WALNUT PIE",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sugar-Free Date & Walnut",
+   "nearest_score": 0.537,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Sugar-Free Date & Walnut\" (page 42, printed price 195) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "BANOFFEE PIE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Beefeater Pink Gin",
+   "nearest_score": 0.467,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Beefeater Pink Gin\" (page 10, printed price 415) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "CHOCOLATE CARAMEL PIE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chocolate Ice Cream Soda",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chocolate Ice Cream Soda\" (page 27, printed price 295) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "ROSSINI",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Indri",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Indri\" (page 17, printed price 545) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "BELLINI",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bellini",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Bellini\" (page 22, printed price 1350, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 625 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "MIMOSA",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mimosa",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Mimosa\" (page 22, printed price 1350, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 625 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "MOSCOW MULE",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Monsooned Malabar",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Monsooned Malabar\" (page 24, printed price 250) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "BLOODY MARY",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "San Marzano Bloody Mary",
+   "nearest_score": 0.647,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"San Marzano Bloody Mary\" (page 15, printed price 580) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "COSMOPOLITAN",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Soul Smoothie",
+   "nearest_score": 0.48,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Soul Smoothie\" (page 26, printed price 360) at a name similarity of 0.48, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "CAIPIROSKA",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ciroc",
+   "nearest_score": 0.533,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ciroc\" (page 16, printed price 595) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "KIWI MARTINI",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Dope Martini",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Dope Martini\" (page 14, printed price 695) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "CLASSIC MARGARITA",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Margherita",
+   "nearest_score": 0.593,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Margherita\" (page 37, printed price 715) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "WHISKEY SOUR",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Heineken Silver",
+   "nearest_score": 0.519,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Heineken Silver\" (page 16, printed price 380) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "OLD FASHIONED",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Old Fashioned Single Malt",
+   "nearest_score": 0.684,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Old Fashioned Single Malt\" (page 15, printed price 875) at a name similarity of 0.68, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "LAVENDER GIMLET",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Pisco & Lavender",
+   "nearest_score": 0.552,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Pisco & Lavender\" (page 12, printed price 875) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "NEGRONI",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ginza Negroni",
+   "nearest_score": 0.7,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ginza Negroni\" (page 14, printed price 765) at a name similarity of 0.70, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "MOJITO",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Perfect Mojito",
+   "nearest_score": 0.6,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Perfect Mojito\" (page 15, printed price 580) at a name similarity of 0.60, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "DAIQUIRI",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Nilgiri",
+   "nearest_score": 0.533,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Nilgiri\" (page 24, printed price 250) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "LONG ISLAND ICED TEA (LIIT)",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lemon Iced Tea",
+   "nearest_score": 0.615,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Lemon Iced Tea\" (page 27, printed price 250) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "GIN & TONIC",
+   "price": 595,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Gin N' Tonic",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Gin N' Tonic\" (page 22, printed price 1350) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 595."
+  },
+  {
+   "name": "SANGRIA",
+   "price": 2950,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sangria Rosso",
+   "nearest_score": 0.7,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Sangria Rosso\" (page 22, printed price 1350) at a name similarity of 0.70, which is not the same dish and is not a rename we may make. The stored row was 2950."
+  },
+  {
+   "name": "DEWAR'S (12 YEARS)",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cardhu 12 Years",
+   "nearest_score": 0.71,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cardhu 12 Years\" (page 17, printed price 985) at a name similarity of 0.71, which is not the same dish and is not a rename we may make. The stored row was 425."
+  },
+  {
+   "name": "DEWAR'S (15 YEARS)",
+   "price": 455,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cardhu 12 Years",
+   "nearest_score": 0.645,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cardhu 12 Years\" (page 17, printed price 985) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 455."
+  },
+  {
+   "name": "DEWAR'S WHITE LABEL",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Red Label",
+   "nearest_score": 0.558,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Red Label\" (page 18, printed price 380) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "MONKEY SHOULDER",
+   "price": 455,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Monkey 47",
+   "nearest_score": 0.583,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Monkey 47\" (page 10, printed price 715) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 455."
+  },
+  {
+   "name": "JIM BEAM WHITE",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jim Beam White",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Jim Beam White\" (page 19, printed price 360, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 355 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "JW GOLD LABEL",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Gold Label",
+   "nearest_score": 0.684,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Gold Label\" (page 18, printed price 880) at a name similarity of 0.68, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "JW BLACK LABEL",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Black Label",
+   "nearest_score": 0.7,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Black Label\" (page 18, printed price 545) at a name similarity of 0.70, which is not the same dish and is not a rename we may make. The stored row was 425."
+  },
+  {
+   "name": "JW RED LABEL",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Red Label",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Red Label\" (page 18, printed price 380) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "TEACHER'S HIGHLAND",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Teacher's Highland Cream",
+   "nearest_score": 0.857,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Teacher's Highland Cream\" (page 18, printed price 330) at a name similarity of 0.86, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "BUSHMILLS (IRISH)",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bushmills",
+   "nearest_score": 0.75,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Bushmills\" (page 19, printed price 375) at a name similarity of 0.75, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "ABERFELDY (12 YEARS)",
+   "price": 455,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Aberlour 12 Years",
+   "nearest_score": 0.8,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Aberlour 12 Years\" (page 17, printed price 765) at a name similarity of 0.80, which is not the same dish and is not a rename we may make. The stored row was 455."
+  },
+  {
+   "name": "TALISKER STORM",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Talisker 10 Years",
+   "nearest_score": 0.645,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Talisker 10 Years\" (page 17, printed price 655) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 625."
+  },
+  {
+   "name": "GLENFIDDICH (15 YEARS)",
+   "price": 625,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Glenfiddich 12 Years",
+   "nearest_score": 0.95,
+   "reason": "the stored name collides with the printed dish \"Glenfiddich 12 Years\" (page 17, printed price 745, name similarity 0.95), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 625 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "GLENFIDDICH (12 YEARS)",
+   "price": 545,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Glenfiddich 12 Years",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Glenfiddich 12 Years\" (page 17, printed price 745, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 545 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "LAPHROAIG (10 YEARS)",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Laphroaig 10 Years",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Laphroaig 10 Years\" (page 17, printed price 870, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 475 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "SHIRAZ ROSE, FRATELLI (INDIA)",
+   "price": 2750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grover La Reserve, India",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grover La Reserve, India\" (page 20, printed price 550) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 2750."
+  },
+  {
+   "name": "ROSATO, FISHING CAT (ITALY)",
+   "price": 3250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ol' School Fish N Chips",
+   "nearest_score": 0.522,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ol' School Fish N Chips\" (page 40, printed price 985) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 3250."
+  },
+  {
+   "name": "PROSECCO, SAN SIMONE (ITALY)",
+   "price": 3750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Scapa Glansa Single Malt",
+   "nearest_score": 0.49,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Scapa Glansa Single Malt\" (page 17, printed price 1090) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 3750."
+  },
+  {
+   "name": "NOI, FRATELLI INDIA",
+   "price": 2850,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.651,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 2850."
+  },
+  {
+   "name": "NOI ROSE, FRATELLI (INDIA)",
+   "price": 2750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.583,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 2750."
+  },
+  {
+   "name": "GREY GOOSE",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grey Goose",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Grey Goose\" (page 16, printed price 595, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 425 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "BELVEDERE",
+   "price": 455,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Beefeater",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Beefeater\" (page 10, printed price 415) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 455."
+  },
+  {
+   "name": "STOLI",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "SHD 'Oink'",
+   "nearest_score": 0.462,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD 'Oink'\" (page 37, printed price 875) at a name similarity of 0.46, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "SMIRNOFF",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smirnoff",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Smirnoff\" (page 16, printed price 250, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 295 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "BACARDI RESERVE GOLD (PUERTO RICO)",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bacardi Gold Rum",
+   "nearest_score": 0.583,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Bacardi Gold Rum\" (page 19, printed price 295) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "BACARDI WHITE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Black & White",
+   "nearest_score": 0.75,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Black & White\" (page 18, printed price 345) at a name similarity of 0.75, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "OLD MONK",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "SHD 'Oink'",
+   "nearest_score": 0.625,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD 'Oink'\" (page 37, printed price 875) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "BOMBAY SAPPHIRE",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bombay Sapphire",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Bombay Sapphire\" (page 10, printed price 360, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 325 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "TANQUERAY",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Tanqueray",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Tanqueray\" (page 10, printed price 415, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 325 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "HENDRICK",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Indri",
+   "nearest_score": 0.615,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Indri\" (page 17, printed price 545) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 425."
+  },
+  {
+   "name": "CABERNET SAUVIGNON, CAMAS (FRANCE)",
+   "price": 2950,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Carta Vieja Cabernet Sauvignon, Chile",
+   "nearest_score": 0.627,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Carta Vieja Cabernet Sauvignon, Chile\" (page 20, printed price 880) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 2950."
+  },
+  {
+   "name": "MERLOT, FISHING CAT (ITALY)",
+   "price": 3250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mannara Grillo Pinot Grigio, Italy",
+   "nearest_score": 0.491,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mannara Grillo Pinot Grigio, Italy\" (page 20, printed price 4400) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 3250."
+  },
+  {
+   "name": "BAROLO, BOSIO (ITALY)",
+   "price": 5750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mannara Grillo Pinot Grigio, Italy",
+   "nearest_score": 0.549,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mannara Grillo Pinot Grigio, Italy\" (page 20, printed price 4400) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 5750."
+  },
+  {
+   "name": "CHIANTI, PRESTIGE (ITALY)",
+   "price": 3850,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Schweppes Ginger Ale",
+   "nearest_score": 0.524,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Schweppes Ginger Ale\" (page 28, printed price 165) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 3850."
+  },
+  {
+   "name": "MERLOT, FRATELLI (INDIA)",
+   "price": 2750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.609,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.61, which is not the same dish and is not a rename we may make. The stored row was 2750."
+  },
+  {
+   "name": "SANGIOVESE, FRATELLI (INDIA)",
+   "price": 2750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grover La Reserve, India",
+   "nearest_score": 0.583,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grover La Reserve, India\" (page 20, printed price 550) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 2750."
+  },
+  {
+   "name": "CASCO VIEJO",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Cold Brew",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Classic Cold Brew\" (page 25, printed price 215) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "JOSE CUERVO (SILVER/GOLD)",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jose Cuervo",
+   "nearest_score": 0.647,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jose Cuervo\" (page 16, printed price 385) at a name similarity of 0.65, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "MORPHEUS",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mysore Nuggets",
+   "nearest_score": 0.545,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mysore Nuggets\" (page 24, printed price 250) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 255."
+  },
+  {
+   "name": "REMY MARTIN (VSOP)",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Remy Martin VSOP",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Remy Martin VSOP\" (page 19, printed price 910, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 695 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "SABUCA",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sambuca",
+   "nearest_score": 0.923,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Sambuca\" (page 19, printed price 490) at a name similarity of 0.92, which is not the same dish and is not a rename we may make. The stored row was 255."
+  },
+  {
+   "name": "JAGERMEISTER",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jagermeister",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Jagermeister\" (page 19, printed price 495, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 375 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "LIMONCELLO",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Melon Ball",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Melon Ball\" (page 19, printed price 270) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "JAGERBOMB",
+   "price": 425,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jager Bomb",
+   "nearest_score": 0.947,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jager Bomb\" (page 19, printed price 595) at a name similarity of 0.95, which is not the same dish and is not a rename we may make. The stored row was 425."
+  },
+  {
+   "name": "KAMIKAZE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Americano",
+   "nearest_score": 0.471,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Americano\" (page 25, printed price 215) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 295."
+  },
+  {
+   "name": "JOSECUERVO (SILVER/GOLD)",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jose Cuervo",
+   "nearest_score": 0.606,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jose Cuervo\" (page 16, printed price 385) at a name similarity of 0.61, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "PINOT GRIGIO, FISHING CAT (ITALY)",
+   "price": 3250,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mannara Grillo Pinot Grigio, Italy",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mannara Grillo Pinot Grigio, Italy\" (page 20, printed price 4400) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 3250."
+  },
+  {
+   "name": "VINA ESMERLDA (SPAIN)",
+   "price": 3350,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Campo Viejo Rioja Tempranillo, Spain",
+   "nearest_score": 0.519,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Campo Viejo Rioja Tempranillo, Spain\" (page 20, printed price 4620) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 3350."
+  },
+  {
+   "name": "SAUVIGNON BLANC, CAMAS (FRANCE)",
+   "price": 2950,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "York Sauvignon Blanc, Nashik Valley, India",
+   "nearest_score": 0.618,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"York Sauvignon Blanc, Nashik Valley, India\" (page 20, printed price 2420) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 2950."
+  },
+  {
+   "name": "PINOT GRIGIO, ROCCA (ITALY)",
+   "price": 3550,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mannara Grillo Pinot Grigio, Italy",
+   "nearest_score": 0.632,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mannara Grillo Pinot Grigio, Italy\" (page 20, printed price 4400) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 3550."
+  },
+  {
+   "name": "CHENIN BLANC, FRATELLI (INDIA)",
+   "price": 2750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Chenin Blanc, Akhluj, India",
+   "nearest_score": 0.689,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Chenin Blanc, Akhluj, India\" (page 20, printed price 2090) at a name similarity of 0.69, which is not the same dish and is not a rename we may make. The stored row was 2750."
+  },
+  {
+   "name": "CHARDONNAY, FRATELLI (INDIA)",
+   "price": 2750,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Chandon Brut, Nashik, India",
+   "nearest_score": 0.6,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Chandon Brut, Nashik, India\" (page 20, printed price 4730) at a name similarity of 0.60, which is not the same dish and is not a rename we may make. The stored row was 2750."
+  },
+  {
+   "name": "PROSECCO (ITALY) - BY GLASS",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Parmesan & Rosemary Creamy Mash",
+   "nearest_score": 0.462,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Parmesan & Rosemary Creamy Mash\" (page 41, printed price 270) at a name similarity of 0.46, which is not the same dish and is not a rename we may make. The stored row was 795."
+  },
+  {
+   "name": "NOI, FRATELLI (INDIA) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.538,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.54, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "NOI ROSE, FRATELLI (INDIA) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.491,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "MERLOT (ITALY) - BY GLASS",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Melon Ball",
+   "nearest_score": 0.516,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Melon Ball\" (page 19, printed price 270) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 695."
+  },
+  {
+   "name": "SANGIOVE, FRATELLI (INDIA) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.491,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "CABERNET SAUVIGNON (FRANCE) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Reveilo Cabernet Sauvignon Reserve, India",
+   "nearest_score": 0.622,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Reveilo Cabernet Sauvignon Reserve, India\" (page 20, printed price 3025) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "PINOT GRIGIO (ITALY) - BY GLASS",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mannara Grillo Pinot Grigio, Italy",
+   "nearest_score": 0.6,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mannara Grillo Pinot Grigio, Italy\" (page 20, printed price 4400) at a name similarity of 0.60, which is not the same dish and is not a rename we may make. The stored row was 695."
+  },
+  {
+   "name": "SAUVIGNON BLANC (FRANCE) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "York Sauvignon Blanc, Nashik Valley, India",
+   "nearest_score": 0.592,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"York Sauvignon Blanc, Nashik Valley, India\" (page 20, printed price 2420) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "CHENIN BLANC, FRATELLI (INDIA) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Chenin Blanc, Akhluj, India",
+   "nearest_score": 0.6,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Chenin Blanc, Akhluj, India\" (page 20, printed price 2090) at a name similarity of 0.60, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "ROSATO (ITALY) - BY GLASS",
+   "price": 695,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Crispy Bacon Rashers",
+   "nearest_score": 0.439,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Crispy Bacon Rashers\" (page 31, printed price 315) at a name similarity of 0.44, which is not the same dish and is not a rename we may make. The stored row was 695."
+  },
+  {
+   "name": "SHIRAZ, FRATELLI (INDIA) - BY GLASS",
+   "price": 575,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fratelli Noi, Akhluj, India",
+   "nearest_score": 0.509,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Fratelli Noi, Akhluj, India\" (page 20, printed price 440) at a name similarity of 0.51, which is not the same dish and is not a rename we may make. The stored row was 575."
+  },
+  {
+   "name": "BIRRA MORETTI (ITALY)",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mannara Grillo Pinot Grigio, Italy",
+   "nearest_score": 0.462,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mannara Grillo Pinot Grigio, Italy\" (page 20, printed price 4400) at a name similarity of 0.46, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "AMSTEL LIGHT (AMSTERDAM)",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Amstel Grande Strong",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Amstel Grande Strong\" (page 16, printed price 350) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "ERDINGER WEISSBIER (GERMANY)",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Kingfisher Ultra Max",
+   "nearest_score": 0.435,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Kingfisher Ultra Max\" (page 16, printed price 350) at a name similarity of 0.43, which is not the same dish and is not a rename we may make. The stored row was 495."
+  },
+  {
+   "name": "ERDINGER DUNKEL (GERMANY)",
+   "price": 475,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Kingfisher Ultra",
+   "nearest_score": 0.513,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Kingfisher Ultra\" (page 16, printed price 325) at a name similarity of 0.51, which is not the same dish and is not a rename we may make. The stored row was 475."
+  },
+  {
+   "name": "ESTRELLA DAMM (SPAIN)",
+   "price": 525,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Espresso Doppio",
+   "nearest_score": 0.471,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Espresso Doppio\" (page 25, printed price 215) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 525."
+  },
+  {
+   "name": "KINGFISHER ULTRA FINE LAGER",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Kingfisher Ultra Max",
+   "nearest_score": 0.766,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Kingfisher Ultra Max\" (page 16, printed price 350) at a name similarity of 0.77, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "KINGFISHER FINE LAGER",
+   "price": 355,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Kingfisher Ultra",
+   "nearest_score": 0.703,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Kingfisher Ultra\" (page 16, printed price 325) at a name similarity of 0.70, which is not the same dish and is not a rename we may make. The stored row was 355."
+  },
+  {
+   "name": "HOEGAARDEN",
+   "price": 495,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Onegin",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Onegin\" (page 16, printed price 770) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 495."
+  },
+  {
+   "name": "CORONA EXTRA",
+   "price": 455,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Carbonator",
+   "nearest_score": 0.636,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Carbonator\" (page 26, printed price 295) at a name similarity of 0.64, which is not the same dish and is not a rename we may make. The stored row was 455."
+  },
+  {
+   "name": "BUDWEISER",
+   "price": 375,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jagermeister",
+   "nearest_score": 0.476,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jagermeister\" (page 19, printed price 495) at a name similarity of 0.48, which is not the same dish and is not a rename we may make. The stored row was 375."
+  },
+  {
+   "name": "BACARDI BREEZER - JAMAICAN PASSION",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bacardi Carta Blanca",
+   "nearest_score": 0.462,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Bacardi Carta Blanca\" (page 19, printed price 250) at a name similarity of 0.46, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "BACARDI BREEZER - BLUEBERRY",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bacardi Carta Blanca",
+   "nearest_score": 0.533,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Bacardi Carta Blanca\" (page 19, printed price 250) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "BACARDI BREEZER - CRANBERRY",
+   "price": 325,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Bacardi Carta Blanca",
+   "nearest_score": 0.489,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Bacardi Carta Blanca\" (page 19, printed price 250) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 325."
+  },
+  {
+   "name": "BUDWEISER DRAUGHT GLASS",
+   "price": 365,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Wild-Caught Grilled Tiger Prawns",
+   "nearest_score": 0.436,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Wild-Caught Grilled Tiger Prawns\" (page 40, printed price 1095) at a name similarity of 0.44, which is not the same dish and is not a rename we may make. The stored row was 365."
+  },
+  {
+   "name": "BUDWEISER DRAUGHT PITCHER",
+   "price": 1399,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Wild-Caught Grilled Tiger Prawns",
+   "nearest_score": 0.421,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Wild-Caught Grilled Tiger Prawns\" (page 40, printed price 1095) at a name similarity of 0.42, which is not the same dish and is not a rename we may make. The stored row was 1399."
+  },
+  {
+   "name": "VIRGIN MOJITO FLAVORED (MINT/APPLE/STRAWBERRY/GINGER & BASIL)",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Apple, Celery, Ginger, Kale & Lemon",
+   "nearest_score": 0.516,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Green Apple, Celery, Ginger, Kale & Lemon\" (page 27, printed price 350) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "VIRGIN MOJITO BY THE PITCHER",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jim Beam White",
+   "nearest_score": 0.429,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jim Beam White\" (page 19, printed price 360) at a name similarity of 0.43, which is not the same dish and is not a rename we may make. The stored row was 795."
+  },
+  {
+   "name": "GUAVA PUNCH",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Corn & Avocado Spinach Salad",
+   "nearest_score": 0.432,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Corn & Avocado Spinach Salad\" (page 34, printed price 635) at a name similarity of 0.43, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "PASSION FRUIT CAIPIROSKA",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Plantation Original Dark",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Plantation Original Dark\" (page 19, printed price 495) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "VIRGIN SANGRIA",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Melon Sangria",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Melon Sangria\" (page 22, printed price 1350) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "VIRGIN SANGRIA BY PITCHER",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Trippin' Apple Sangria",
+   "nearest_score": 0.478,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Trippin' Apple Sangria\" (page 11, printed price 495) at a name similarity of 0.48, which is not the same dish and is not a rename we may make. The stored row was 795."
+  },
+  {
+   "name": "GINGER & LIME",
+   "price": 315,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Schweppes Ginger Ale",
+   "nearest_score": 0.581,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Schweppes Ginger Ale\" (page 28, printed price 165) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 315."
+  },
+  {
+   "name": "GINGER & LIME BY PITCHER",
+   "price": 795,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jagermeister",
+   "nearest_score": 0.529,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jagermeister\" (page 19, printed price 495) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 795."
+  },
+  {
+   "name": "DIET COKE",
+   "price": 215,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Lillet Rouge",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Lillet Rouge\" (page 19, printed price 385) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 215."
+  },
+  {
+   "name": "TONIC WATER",
+   "price": 215,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Schweppes Tonic Water",
+   "nearest_score": 0.688,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Schweppes Tonic Water\" (page 28, printed price 165) at a name similarity of 0.69, which is not the same dish and is not a rename we may make. The stored row was 215."
+  },
+  {
+   "name": "RED BULL",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Melon Ball",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Melon Ball\" (page 19, printed price 270) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 265."
+  },
+  {
+   "name": "PERRIER",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jagermeister",
+   "nearest_score": 0.526,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jagermeister\" (page 19, printed price 495) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 255."
+  },
+  {
+   "name": "COKE ZERO",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jose Cuervo",
+   "nearest_score": 0.6,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jose Cuervo\" (page 16, printed price 385) at a name similarity of 0.60, which is not the same dish and is not a rename we may make. The stored row was 195."
+  },
+  {
+   "name": "COKE CAN",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cafe Mocha",
+   "nearest_score": 0.556,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cafe Mocha\" (page 25, printed price 250) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 195."
+  },
+  {
+   "name": "SPRITE CAN",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Picante",
+   "nearest_score": 0.588,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Picante\" (page 15, printed price 695) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 195."
+  },
+  {
+   "name": "SAN PELLEGRINO",
+   "price": 275,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sangria Rosso",
+   "nearest_score": 0.519,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Sangria Rosso\" (page 22, printed price 1350) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 275."
+  },
+  {
+   "name": "FRESH LIME SODA",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Fresh Lime Soda",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Fresh Lime Soda\" (page 28, printed price 250, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 195 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "ICED TEA",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Latte",
+   "nearest_score": 0.778,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Iced Latte\" (page 25, printed price 250) at a name similarity of 0.78, which is not the same dish and is not a rename we may make. The stored row was 195."
+  },
+  {
+   "name": "GREEN ICED TEA",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Green Apple Iced Tea",
+   "nearest_score": 0.824,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Green Apple Iced Tea\" (page 27, printed price 325) at a name similarity of 0.82, which is not the same dish and is not a rename we may make. The stored row was 195."
+  },
+  {
+   "name": "CANNED JUICE",
+   "price": 195,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Packaged Juices",
+   "nearest_score": 0.741,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Packaged Juices\" (page 28, printed price 165) at a name similarity of 0.74, which is not the same dish and is not a rename we may make. The stored row was 195."
+  },
+  {
+   "name": "ICED TEA BY PITCHER",
+   "price": 765,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Grilled Peri Peri Chicken",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Grilled Peri Peri Chicken\" (page 40, printed price 895) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 765."
+  },
+  {
+   "name": "NATURAL MINERAL WATER",
+   "price": null,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Aava Bottled Water",
+   "nearest_score": 0.513,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Aava Bottled Water\" (page 28, printed price 165) at a name similarity of 0.51, which is not the same dish and is not a rename we may make. The stored row was None."
+  },
+  {
+   "name": "ALKALINE WATER",
+   "price": 150,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Aava Bottled Water",
+   "nearest_score": 0.562,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Aava Bottled Water\" (page 28, printed price 165) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 150."
+  },
+  {
+   "name": "SMOOTHIE - VANILLA",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Organic Pollachi Vanilla",
+   "nearest_score": 0.6,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Organic Pollachi Vanilla\" (page 42, printed price 165) at a name similarity of 0.60, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - STRAWBERRY",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Miso Thirsty",
+   "nearest_score": 0.516,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Miso Thirsty\" (page 13, printed price 875) at a name similarity of 0.52, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - PEACH",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Soul Smoothie",
+   "nearest_score": 0.593,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Soul Smoothie\" (page 26, printed price 360) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - BERRY-BERRY",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Blonde",
+   "nearest_score": 0.488,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Blonde\" (page 18, printed price 415) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - WATERMELON",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Watermelon",
+   "nearest_score": 0.69,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Watermelon\" (page 27, printed price 325) at a name similarity of 0.69, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - BANANA",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Soul Smoothie",
+   "nearest_score": 0.571,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Soul Smoothie\" (page 26, printed price 360) at a name similarity of 0.57, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - BLUEBERRY",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Absolut Blue",
+   "nearest_score": 0.533,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Absolut Blue\" (page 16, printed price 325) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - APPLE GINGER MINT",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Schweppes Ginger Ale",
+   "nearest_score": 0.609,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Schweppes Ginger Ale\" (page 28, printed price 165) at a name similarity of 0.61, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - MANGO MINT",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mocha Mint",
+   "nearest_score": 0.621,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mocha Mint\" (page 25, printed price 295) at a name similarity of 0.62, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - BANANA STRAWBERRY",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Amstel Grande Strong",
+   "nearest_score": 0.435,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Amstel Grande Strong\" (page 16, printed price 350) at a name similarity of 0.43, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - CUCUMBER & CORIANDER",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Watermelon Cucumber Lemonade",
+   "nearest_score": 0.582,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Watermelon Cucumber Lemonade\" (page 9, printed price 380) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - MANGO STRAWBERRY",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Moonshine Long Leaf Tea",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Moonshine Long Leaf Tea\" (page 23, printed price 250) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - PEACH & PASSION FRUIT",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Platinum",
+   "nearest_score": 0.471,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Platinum\" (page 18, printed price 1035) at a name similarity of 0.47, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SMOOTHIE - ROASTED BEET & ORANGE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Honey Roasted Ham",
+   "nearest_score": 0.577,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Honey Roasted Ham\" (page 39, printed price 165) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - OREO",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Ketel One",
+   "nearest_score": 0.526,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Ketel One\" (page 16, printed price 435) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - FERRERO ROCHER",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Market Vegetables & Red Cheddar",
+   "nearest_score": 0.49,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Market Vegetables & Red Cheddar\" (page 37, printed price 800) at a name similarity of 0.49, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - STRAWBERRY CHEESECAKE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Baked Philly Cheesecake",
+   "nearest_score": 0.64,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Baked Philly Cheesecake\" (page 42, printed price 415) at a name similarity of 0.64, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - BELGIAN CHOCOLATE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoked Madikeri Dark Chocolate",
+   "nearest_score": 0.642,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoked Madikeri Dark Chocolate\" (page 42, printed price 195) at a name similarity of 0.64, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - BANANA",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Akuri Bun Masaka",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Akuri Bun Masaka\" (page 30, printed price 510) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - OREO MINT",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mocha Mint",
+   "nearest_score": 0.56,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mocha Mint\" (page 25, printed price 295) at a name similarity of 0.56, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - CHOCOLATE MOCHA",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Dark Matter Mocha",
+   "nearest_score": 0.632,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Dark Matter Mocha\" (page 26, printed price 360) at a name similarity of 0.63, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - BLUEBERRY",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Johnnie Walker Blue Label",
+   "nearest_score": 0.55,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Johnnie Walker Blue Label\" (page 18, printed price 1760) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - CHOCOLATE BROWNIE",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smoke House Molten Burger",
+   "nearest_score": 0.583,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smoke House Molten Burger\" (page 36, printed price 715) at a name similarity of 0.58, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "SHAKE - VANILLA",
+   "price": 335,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "SHD Caesar Salad",
+   "nearest_score": 0.552,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"SHD Caesar Salad\" (page 34, printed price 590) at a name similarity of 0.55, which is not the same dish and is not a rename we may make. The stored row was 335."
+  },
+  {
+   "name": "DARJEELING",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Darjeeling Green Tea",
+   "nearest_score": 0.667,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Darjeeling Green Tea\" (page 23, printed price 250) at a name similarity of 0.67, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "EARL GREY",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Earl Grey Tea",
+   "nearest_score": 0.818,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Earl Grey Tea\" (page 23, printed price 250) at a name similarity of 0.82, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "ENGLISH BREAKFAST",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Keto Power Breakfast",
+   "nearest_score": 0.595,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Keto Power Breakfast\" (page 29, printed price 655) at a name similarity of 0.59, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "ASSAM TEA",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Sambuca",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Sambuca\" (page 19, printed price 490) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "JASMINE",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Martinez",
+   "nearest_score": 0.533,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Martinez\" (page 15, printed price 765) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "GREEN TEA",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Earl Grey Tea",
+   "nearest_score": 0.636,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Earl Grey Tea\" (page 23, printed price 250) at a name similarity of 0.64, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "KASHMIRI KAHWA",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Jameson Irish",
+   "nearest_score": 0.444,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Jameson Irish\" (page 19, printed price 435) at a name similarity of 0.44, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "MASALA TEA",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Latte",
+   "nearest_score": 0.533,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Latte\" (page 25, printed price 250) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "CHAMOMILE",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Mocha Mint",
+   "nearest_score": 0.526,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Mocha Mint\" (page 25, printed price 295) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "ESPRESSO",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Espresso",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Espresso\" (page 25, printed price 195, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 245 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "MACCHIATO",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cappuccino",
+   "nearest_score": 0.526,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Cappuccino\" (page 25, printed price 250) at a name similarity of 0.53, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "AMERICANO",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Americano",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Americano\" (page 25, printed price 215, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 245 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "CAFE LATTE",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Latte",
+   "nearest_score": 0.8,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Iced Latte\" (page 25, printed price 250) at a name similarity of 0.80, which is not the same dish and is not a rename we may make. The stored row was 245."
+  },
+  {
+   "name": "CAPPUCCINO",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cappuccino",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Cappuccino\" (page 25, printed price 250, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 245 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "CAFE MOCHA",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Cafe Mocha",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Cafe Mocha\" (page 25, printed price 250, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 245 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "IRISH COFFEE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smirnoff",
+   "nearest_score": 0.5,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Smirnoff\" (page 16, printed price 250) at a name similarity of 0.50, which is not the same dish and is not a rename we may make. The stored row was 265."
+  },
+  {
+   "name": "DIGGIN COFFEE",
+   "price": 265,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Smirnoff",
+   "nearest_score": 0.476,
+   "reason": "the stored name itself prints another venue's brand - DIGGIN - and the deck this venue serves is Smoke House Deli's, whose 42 pages never print that word. The nearest Smoke House Deli dish is \"Smirnoff\" (page 16, printed price 250) at a name similarity of 0.48. The row belongs to a different restaurant and retires from this venue."
+  },
+  {
+   "name": "ICED AMERICANO",
+   "price": 255,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Americano",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Iced Americano\" (page 25, printed price 250, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 255 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "ICED LATTE",
+   "price": 245,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Iced Latte",
+   "nearest_score": 1.0,
+   "reason": "the stored name collides with the printed dish \"Iced Latte\" (page 25, printed price 250, name similarity 1.00), but this stored row comes from another venue's list and not from this deck, so the collision is a coincidence of two restaurants using the same dish word and not a price correction. The stored row was 245 and it retires with the rest of the foreign list."
+  },
+  {
+   "name": "CLASSIC COLD COFFEE",
+   "price": 295,
+   "veg": "unknown",
+   "disposition": "retired",
+   "nearest_printed": "Classic Cold Brew",
+   "nearest_score": 0.778,
+   "reason": "the 42-page Smoke House Deli deck prints no dish of this name. The nearest printed name is \"Classic Cold Brew\" (page 25, printed price 215) at a name similarity of 0.78, which is not the same dish and is not a rename we may make. The stored row was 295."
+  }
+ ],
+ "release": "A later reader may re-add a line here only with a deck that prints it under this venue, and only by a replace that writes its own record at the same time."
+}
