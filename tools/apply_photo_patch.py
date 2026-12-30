@@ -298,6 +298,8 @@ def main(argv):
                 continue
             row = hits[0]
             if (row.get('photo_file') or '').strip():
+                if want.get('blank_photo'):
+                    continue                      # nothing to place; the write removes the frame
                 if not want.get('replace'):
                     continue                  # already framed: counted, never overwritten
                 # A replace swaps the bytes at a path the row already points at. Anything else
@@ -354,13 +356,31 @@ def main(argv):
         return 3
 
     log = []
-    filled_total = framed_total = noted_total = replaced_total = 0
+    filled_total = framed_total = noted_total = replaced_total = blanked_total = 0
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         stem = cityfile.resolve_city(city) or city
-        filled = framed = noted = replaced = 0
+        filled = framed = noted = replaced = blanked = 0
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             row = [r for r in rows if place_id(r.get('link')) == pid][0]
+            if (row.get('photo_file') or '').strip() and want.get('blank_photo'):
+                # A frame that has to come off - wrong venue, or a subject that cannot survive
+                # the wide crop. The photo fields go together: leaving credit or image_source
+                # behind would describe a picture the row no longer has. The reason lands as
+                # frame_note, so the row reads as pulled rather than as never framed.
+                for k in ('photo_file', 'photo_source', 'photo_bulk', 'credit',
+                          'image_source', 'image_license'):
+                    row.pop(k, None)
+                v = want.get('frame_note')
+                v = v.strip() if isinstance(v, str) else ''
+                if v:
+                    row['frame_note'] = v
+                log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
+                            'photo_file': '', 'source_url': '', 'width': 0, 'height': 0,
+                            'bytes': 0, 'sha256': '', 'note_only': True, 'blanked_photo': True,
+                            'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
+                blanked += 1
+                continue
             if not (want.get('photo_file') or '').strip():
                 # A named blank: the lane's blanks record says why the row has no frame, and a
                 # reason that lives only in the patch is the defect the hours lane hit - the row
@@ -460,11 +480,15 @@ def main(argv):
         framed_total += framed
         noted_total += noted
         replaced_total += replaced
+        blanked_total += blanked
         print('%-16s patch %3d  filled %3d  already framed %3d  note only %3d  replaced %3d  rows %d'
               % (city, len(items), filled, framed, noted, replaced, len(rows)))
-        if a.apply and (filled or noted or replaced):
+        if blanked:
+            print('%-16s blanked %d row(s): the frame came off and the reason is on the row'
+                  % ('', blanked))
+        if a.apply and (filled or noted or replaced or blanked):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
-    rc = patch_counts.reconcile('photo', total, filled_total + noted_total + replaced_total,
+    rc = patch_counts.reconcile('photo', total, filled_total + noted_total + replaced_total + blanked_total,
                                 framed_total, 0, applying=a.apply)
     if a.apply and log:
         with open(LOG, 'a', encoding='utf-8') as f:
