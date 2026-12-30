@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2026-12-30",
  "entries_before_today": 161,
- "entries_today": 333,
+ "entries_today": 336,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5857,6 +5857,42 @@
    "kept_at": null,
    "why": "fails the eat standard: a dhaba, not a cafe or dining room (his words, 27 Dec: dhabas come out)",
    "source": "eat-standard-drops1-3fcd088c.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Rajput Travel and Tourism Pvt. Ltd",
+   "from": "lahore.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit - the object on the row is an office, so a week does not make it a place",
+   "source": "retire-lahore-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Apna Trip",
+   "from": "lahore.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit - the object on the row is an office, so a week does not make it a place",
+   "source": "retire-lahore-01.json",
+   "sha": "HEAD",
+   "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Paradise Tours",
+   "from": "lahore.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "travel agency office, not a place to visit - the object on the row is an office, so a week does not make it a place",
+   "source": "retire-lahore-01.json",
    "sha": "HEAD",
    "date": "2026-12-30",
    "lost": []
