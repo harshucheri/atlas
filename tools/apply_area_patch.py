@@ -29,6 +29,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import patch_counts
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The patch and the row spell the same place two ways: the patch carries
@@ -60,6 +61,7 @@ def main(argv):
         per_city.setdefault(city, []).extend((r, f) for r in rows)
 
     problems, plans, skipped = [], {}, 0
+    filled_total = same_total = 0
     for city, items in sorted(per_city.items()):
         p = os.path.join(REPO, 'data', 'cities', city + '.json')
         if not os.path.exists(p):
@@ -147,13 +149,19 @@ def main(argv):
             filled += 1
         print('%-14s patch %2d  filled %2d  already set %2d  noted %2d  skipped %2d  rows %d'
               % (city, len(items), filled, same, noted, skipped, len(rows)))
+        filled_total += filled
+        same_total += same + noted
         if a.apply and (filled or noted):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
+    rc = patch_counts.reconcile('area', sum(len(v) for v in per_city.values()),
+                                filled_total, same_total, skipped, applying=a.apply)
     if not a.apply:
         print('dry run; nothing written')
+    elif rc:
+        print('nothing written')
     else:
         print('written')
-    return 0
+    return rc
 
 
 if __name__ == '__main__':

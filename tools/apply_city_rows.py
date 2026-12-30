@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import patch_counts
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -78,7 +79,11 @@ def main(argv):
         print('REFUSING: %d problem(s); nothing was written' % len(problems), file=sys.stderr)
         return 3
 
+    total = len(incoming) + len(problems)
+    rc = patch_counts.reconcile(a.city, total, len(incoming), 0, len(problems), applying=a.apply)
     print('%-22s %d rows -> %d rows (%d new)' % (a.city, len(rows), len(rows) + len(incoming), len(incoming)))
+    if rc:
+        return rc
     if not a.apply:
         print('dry run; nothing written')
         return 0

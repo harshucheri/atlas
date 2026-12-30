@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import re
 
 import cityfile
+import patch_counts
 
 PID = (re.compile(r'place_id:([A-Za-z0-9_-]+)'),
        re.compile(r'[?&]query_place_id=([A-Za-z0-9_-]+)'),
@@ -67,7 +68,7 @@ def main(argv):
     for r in patch.get('rows_without_place_id') or []:
         by_city[r['city']].append(('name', r))
 
-    changed = missing = skipped = 0
+    changed = missing = skipped = already = 0
     problems = []
     for slug, jobs in sorted(by_city.items()):
         path = city_path(slug)
@@ -94,6 +95,9 @@ def main(argv):
                 missing += 1
                 continue
             row = hits[0]
+            if row.get('area') == target:
+                already += 1
+                continue
             if row.get('area') != job['from']:
                 problems.append('%s: %s carries %r not %r - left alone'
                                 % (slug, row.get('name'), row.get('area'), job['from']))
@@ -107,23 +111,18 @@ def main(argv):
                 cityfile.write(path, doc, dump, expected=n, changed=n)
         print('%-14s %d of %d' % (slug, n, len(jobs)))
     total = sum(len(v) for v in by_city.values())
-    print('changed %d, left alone %d, unmatched %d, patch rows %d'
-          % (changed, skipped, missing, total))
     for p in problems[:15]:
         print('  ' + p)
+    rc = patch_counts.reconcile('spelling', total, changed, already, skipped + missing, applying=a.apply)
     if not a.apply:
         print('dry run; nothing written')
-        return 3 if missing else 0
+        return rc
     # Every patch row is meant to land. A count that reconciles to less than the
     # patch asked for is a failure, not a quiet partial: on 30 Dec a merge matched
     # 0 of 68 rows because the patch keyed on one URL shape and the tree stored
     # another, and the applier reported a clean zero. A silent success is worse than
     # an error, because nothing downstream can tell it from having worked.
-    if changed != total:
-        print('REFUSING: patch carries %d rows and %d landed, %d left alone, %d unmatched'
-              % (total, changed, skipped, missing))
-        return 3
-    return 0
+    return rc
 
 
 if __name__ == '__main__':

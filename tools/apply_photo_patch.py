@@ -44,6 +44,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
+import patch_counts
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = '/tmp/atlas-photos'
@@ -247,6 +248,7 @@ def main(argv):
         return 3
 
     log = []
+    filled_total = framed_total = 0
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         filled = framed = 0
         for want, f in items:
@@ -279,17 +281,20 @@ def main(argv):
                         'sha256': hashlib.sha256(blob).hexdigest()[:16],
                         'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
             filled += 1
+        filled_total += filled
+        framed_total += framed
         print('%-16s patch %3d  filled %3d  already framed %3d  rows %d'
               % (city, len(items), filled, framed, len(rows)))
         if a.apply and filled:
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
+    rc = patch_counts.reconcile('photo', total, filled_total, framed_total, 0, applying=a.apply)
     if a.apply and log:
         with open(LOG, 'a', encoding='utf-8') as f:
             for rec in log:
                 f.write(json.dumps(rec, ensure_ascii=False) + '\n')
         print('logged %d row(s) to %s' % (len(log), os.path.relpath(LOG, REPO)))
     print('dry run; nothing written' if not a.apply else 'written')
-    return 0
+    return rc
 
 
 if __name__ == '__main__':
