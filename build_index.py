@@ -424,6 +424,11 @@ def main():
     cats = set()
     rows_total = 0
     added_cities = []
+    # A kind the app does not know used to fall through kindTab's default and join
+    # the eat tab, which is a silent wrong tab rather than a visible failure. The
+    # build stops instead: a new kind is a decision, not an accident.
+    KNOWN_KINDS = {'eat', 'sight', 'activity', 'hotel'}
+    unknown_kinds = []
     # Not city files, though they live beside them: geo is a lookup table and the
     # url-only pair are harvest ledgers. Counting them as cities put 1,589 on the
     # front of the app when there are 1,586.
@@ -455,6 +460,8 @@ def main():
         for i, r in enumerate(rows or []):
             name = str(r.get('name') or '').strip()
             kind = str(r.get('kind') or '').strip()
+            if kind and kind not in KNOWN_KINDS:
+                unknown_kinds.append((base, i, kind, name[:40]))
             cat = str(r.get('category') or '').strip()
             if cat:
                 cats.add(cat)
@@ -532,10 +539,11 @@ def main():
     # if the app cannot show a thin city honestly, it comes out of the city list
     # and stays reachable by search only. The file stays and its rows stay in the
     # shards; only the list entry goes, and the build says which.
-    THIN = {
-        'mahbubnagar.json': 'three real rows after the move pass - Pillalamarri, '
-                            'KCR ECO Urban Park and Srinivasa Colony; the other 39 were Hyderabad',
-    }
+    # 30 Dec: main ruled mahbubnagar back in. Three rows with ratings and Maps links
+    # (Pillalamarri, KCR ECO Urban Park, Srinivasa Colony) that nobody could reach is
+    # worse than a thin city on the front page, so the entry stays and the rule keeps
+    # only the cities it is told to hold.
+    THIN = {}
     thin = [e for e in index['index'] if e.get('file') in THIN]
     if thin:
         print('dropping %d thin cities from the list, keeping the file and its rows: %s' % (
@@ -575,6 +583,28 @@ def main():
     for stale in sorted(old_q):
         if len(stale) == 6 and stale.endswith('.json'):
             os.remove(os.path.join(IDX, 'q', stale))
+    if unknown_kinds:
+        for base, i, kind, name in unknown_kinds[:10]:
+            print('UNKNOWN KIND: %s row %d %r is kind %r; the app would file it under eat'
+                  % (base, i, name, kind), file=sys.stderr)
+        print('BUILD FAILED: %d row(s) carry a kind the app does not know (%s); '
+              'add the kind to the app before building' % (len(unknown_kinds), sorted({k for _, _, k, _ in unknown_kinds})),
+              file=sys.stderr)
+        return 3
+    # A city file with rows that the list has forgotten is invisible to every
+    # surface: no tab, no search, no count. The loop above rebuilds an entry for
+    # such a file, so anything still missing here is a fault in that path, and the
+    # build stops rather than shipping a city nobody can reach.
+    listed = {e.get('file') for e in index['index']}
+    forgotten = sorted(b for b in (os.path.basename(f) for f in files)
+                       if b not in listed and places.get(b[:-5], {}).get('r'))
+    if forgotten:
+        for b in forgotten[:10]:
+            print('CITY NOT IN THE LIST: %s holds %d row(s) and index.json does not name it'
+                  % (b, len(places[b[:-5]]['r'])), file=sys.stderr)
+        print('BUILD FAILED: %d non-empty city file(s) missing from index.json' % len(forgotten),
+              file=sys.stderr)
+        return 3
     for slug, payload in places.items():
         with open(os.path.join(IDX, 'places', slug + '.json'), 'w') as fh:
             json.dump(payload, fh, ensure_ascii=False, separators=(',', ':'))

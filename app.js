@@ -3806,7 +3806,14 @@ async function renderCity(slug, tab, area) {
         const own = String(r.photo_file || '').trim().replace(/^\/+/, '');
         return own ? photoURL(own) : '';
       };
-      const remoteOf = r => (String(r.img || '').trim() || String(r.photo || '').trim());
+      /* Every place a row's picture can live. This read img and photo and stopped,
+         so a row framed only by the base ingest's imgs array - 4,925 of them on
+         30 Dec - showed its photograph on its own card and left the tile above it
+         drawing an empty cover. The same class as the hotel dead click: a surface
+         that drew from two places and looked in one. */
+      const remoteOf = r => (String(r.img || '').trim() || String(r.photo || '').trim()
+        || (Array.isArray(r.imgs) ? (r.imgs.find(u => String(u || '').trim()) || '') : '')
+        || (Array.isArray(r.photos) ? (r.photos.find(u => String(u || '').trim()) || '') : ''));
       const bestOf = (list, get) => {
         let found = null;
         let score = -1;
@@ -5199,6 +5206,13 @@ async function renderHotel(slug, idx) {
 
   /* photo strip: the property photo, then any extra rooms we hold */
   const shots = [];
+  /* The curated frame belongs at the head of the strip, exactly as it does on a
+     place card: a photo_file is a picture someone chose, and a hotel framed only
+     that way would otherwise open with an empty gallery. */
+  if ((row.photo_file || '').trim()) {
+    const own = String(row.photo_file).trim().replace(/^\/+/, '');
+    if (own) shots.push(photoURL(own));
+  }
   if ((row.photo || '').trim()) shots.push(row.photo.trim());
   for (const p of (row.photos || [])) if (p && shots.indexOf(p) < 0) shots.push(p);
   const strip = h('div', { class: shots.length > 1 ? 'detail-strip multi' : 'detail-strip' });
