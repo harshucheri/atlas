@@ -1,0 +1,93 @@
+{
+ "city": "faridabad",
+ "row": 23,
+ "venue": "Galaxy Laser Tag",
+ "retired_on": "2026-12-30",
+ "kind": "duplicate row",
+ "reason": "One venue counted twice: place id ChIJjfLTqFfdDDkRaxgBe1ujNjs sits on row 1 and row 23. Row 1 carries the /maps/place/ !19s link and a real week (09:00-20:00); this row carried the query_place_id link and a seven-day table whose every day was null, which the app reads as closed all week. Main, 30 Dec 13:26: keep row 1, retire this one. Converting it to an empty table would have left a duplicate reading no hours at all.",
+ "what_it_is": "the duplicate half of a two-row venue",
+ "check": "both rows resolve to place id ChIJjfLTqFfdDDkRaxgBe1ujNjs; row 1 held a 7-day week, row 23 held null on all seven days",
+ "source": "main, 30 Dec 13:26; hours-fix-2026-12-30 archive, faridabad patch row dropped",
+ "kept": {
+  "row": 1,
+  "name": "Galaxy Laser Tag",
+  "link": "https://www.google.com/maps/place/Galaxy+Laser+Tag/data=!4m7!3m6!1s0x390cdd57a8d3f28d:0x3b36a35b7b01186b!8m2!3d28.3873027!4d77.3544371!16s%2Fg%2F11y73t6dbr!19sChIJjfLTqFfdDDkRaxgBe1ujNjs?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "hours_week": {
+   "mon": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "thu": [
+    [
+     "09:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  }
+ },
+ "retired_row": {
+  "name": "Galaxy Laser Tag",
+  "city": "Faridabad",
+  "country": "India",
+  "area": "New Industrial Township",
+  "kind": "activity",
+  "category": "Adventure",
+  "rating": 5.0,
+  "review_count": 170,
+  "veg": "",
+  "veg_level": "",
+  "veg_flag": "",
+  "veg_source": "",
+  "price_note": "",
+  "hours": "",
+  "link": "https://www.google.com/maps/search/?api=1&query=Galaxy+Laser+Tag&query_place_id=ChIJjfLTqFfdDDkRaxgBe1ujNjs",
+  "source": "google_maps",
+  "last_checked": "2026-12-26",
+  "description": "Laser tag arena in New Industrial Township.",
+  "state": "Haryana",
+  "hours_week": {
+   "sun": null,
+   "mon": null,
+   "tue": null,
+   "wed": null,
+   "thu": null,
+   "fri": null,
+   "sat": null
+  },
+  "area_clean": "New Industrial Township",
+  "note": "The source printed no opening time for Mon, Tue, Wed, Thu, Fri, Sat, Sun; left blank rather than shown as open from midnight."
+ },
+ "release": "This row may return only as part of a dedupe pass that retires nothing else, and only if row 1 is gone."
+}

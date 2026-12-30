@@ -18,6 +18,7 @@ import json, os, re, subprocess, sys, time, glob, collections, unicodedata
 # (place id, district slug, zomato slug, folded link), not its position.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
 from menukey import menu_key
+import hours_gate  # the same gate the applier runs, so a bad table cannot reach a build
 
 # --- hours parser gate ------------------------------------------------------
 # The opening-hours parser decides what a page says a venue's week is. A change
@@ -790,6 +791,50 @@ def verify_stamp(root):
     return 0
 
 
+def verify_hours(root):
+    """Fail when any city file holds a week table the hours gate refuses.
+
+    The gate arrived with the 30 December repair, where it is run by the applier on
+    the value it is about to write. That is the right place to stop a bad patch, but
+    it cannot see a table that was already in the tree or one written by another
+    path. So the build runs it over every row in every city file: an empty-every-day
+    table reads as Closed all week, a window that closes when it opens is a page with
+    no length, and a 24:xx end is an overnight close written wrong.
+
+    It deliberately says nothing about long days. A bar open 06:00 to 03:00 is a real
+    week and a cap that throws it away is worse than no cap.
+    """
+    bad = []
+    files = 0
+    rows_seen = 0
+    for path in sorted(glob.glob(os.path.join(root, 'data', 'cities', '*.json'))):
+        base = os.path.basename(path)
+        if base in ('index.json', 'search.json', 'suggest.json', 'geo.json',
+                    'url-only.json', 'url-only-sources.json'):
+            continue
+        try:
+            doc = json.load(open(path, encoding='utf-8'))
+        except (OSError, ValueError):
+            continue
+        rows = doc.get('rows') if isinstance(doc, dict) else doc
+        if not isinstance(rows, list):
+            continue
+        files += 1
+        for r in rows:
+            if not isinstance(r, dict):
+                continue
+            rows_seen += 1
+            for msg in hours_gate.check_week(r.get('hours_week')):
+                bad.append('%s: %s: %s' % (base[:-5], (r.get('name') or '?')[:40], msg))
+    if bad:
+        print('hours tables the gate refuses: %d' % len(bad))
+        for line in bad[:20]:
+            print(' ', line)
+        return 1
+    print('hours: %d week tables across %d city files pass the gate' % (rows_seen, files))
+    return 0
+
+
 def main():
     root_dir = os.path.dirname(os.path.abspath(__file__))
     if '--verify' in sys.argv[1:]:
@@ -797,6 +842,7 @@ def main():
         rc = verify_menu_files(root_dir) or rc
         rc = verify_area_names(root_dir) or rc
         rc = verify_district_slugs(root_dir) or rc
+        rc = verify_hours(root_dir) or rc
         return verify_page_script(root_dir) or rc
     try:
         _prev = json.load(open(os.path.join(IDX, 'manifest.json')))
