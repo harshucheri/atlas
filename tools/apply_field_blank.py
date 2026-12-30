@@ -32,6 +32,71 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BLANKABLE = ('hours_week', 'hours', 'area', 'price_note', 'description')
 NOTE_FIELD = {'hours_week': 'hours_note', 'hours': 'hours_note', 'area': 'area_note',
               'price_note': 'price_note_note', 'description': 'description_note'}
+# 30 Dec: a blank leaves a reason behind, and a reason can later go stale - BoxPark's said
+# the week was shipped as printed after the week was taken off. The lane cuts those as
+# kind_of_patch "note"; before this branch no applier knew the shape, and a patch nothing
+# knows is a refusal, so the stale reason would have sat there for the next pass to read.
+NOTE_ONLY = {'hours_note': ('hours_week', 'hours'), 'area_note': ('area',),
+             'price_note_note': ('price_note',), 'description_note': ('description',)}
+
+
+def apply_note(patch, a):
+    field = patch.get('field')
+    if field not in NOTE_ONLY:
+        print('REFUSING: %r is not a note field (%s)' % (field, ', '.join(NOTE_ONLY)))
+        return 2
+    stem = cityfile.resolve_city(a.city)
+    if not stem:
+        print('REFUSING: no city file for %r' % a.city)
+        return 2
+    path = os.path.join(REPO, 'data', 'cities', '%s.json' % stem)
+    doc, rows, dump, shape = cityfile.load(path)
+
+    problems, jobs = [], []
+    for job in patch.get('rows') or []:
+        new = (job.get(field) or job.get('note') or '').strip()
+        if not new:
+            problems.append('%r: no new text' % (job.get('name') or '?'))
+            continue
+        link = (job.get('link') or '').strip()
+        want = place_id(link) if link else None
+        if link:
+            hits = [r for r in rows if isinstance(r, dict)
+                    and ((r.get('link') or '') == link or (want and place_id(r.get('link')) == want))]
+        else:
+            name = (job.get('name') or '').strip()
+            hits = [r for r in rows if isinstance(r, dict) and (r.get('name') or '').strip() == name]
+        if len(hits) != 1:
+            problems.append('%r matched %d rows' % (job.get('name') or (link or '?')[:40], len(hits)))
+            continue
+        row = hits[0]
+        for value_field in NOTE_ONLY[field]:
+            if (row.get(value_field) or '') not in ('', [], {}, None):
+                problems.append('%r still carries %s - a note-only correction is for a blanked row'
+                                % (row.get('name'), value_field))
+                break
+        else:
+            if (row.get(field) or '').strip() == new:
+                problems.append('%r already carries that text - the patch is stale' % row.get('name'))
+                continue
+            jobs.append((row, new))
+
+    if problems:
+        for p in problems:
+            print('REFUSING: ' + p)
+        print('REFUSING: %d problem(s); nothing was written' % len(problems))
+        return 3
+
+    for row, new in jobs:
+        row[field] = new
+    print('%-14s %d note(s) rewritten on %s' % (stem, len(jobs), field))
+    patch_counts.reconcile('note:%s' % stem, len(patch.get('rows') or []), len(jobs), 0, 0, applying=a.apply)
+    if not a.apply:
+        print('dry run; nothing written')
+        return 0
+    cityfile.write(path, doc, dump, expected=len(patch.get('rows') or []), changed=len(jobs))
+    print('written %s' % os.path.relpath(path, REPO))
+    return 0
 
 
 def place_id(link):
@@ -52,6 +117,8 @@ def main(argv):
 
     patch = json.load(open(a.patch, encoding='utf-8'))
     field = patch.get('field')
+    if patch.get('kind_of_patch') == 'note' or patch.get('mode') == 'note':
+        return apply_note(patch, a)
     if patch.get('kind_of_patch') != 'blank' and patch.get('mode') != 'blank':
         print('REFUSING: not a blank patch (kind_of_patch %r)' % patch.get('kind_of_patch'))
         return 2
