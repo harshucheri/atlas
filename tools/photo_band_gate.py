@@ -44,6 +44,7 @@ UNIFORM_TOLERANCE = 3
 UNIFORM_FRACTION = 0.995
 BAND_CONTRAST = 12.0
 BAND_MAX_WIDTH_FRACTION = 0.06
+BAND_REPORT_WIDTH_FRACTION = 0.15
 BAND_BACKGROUND_FRACTION = 0.70
 
 
@@ -55,6 +56,7 @@ def analyse(path):
     row_mean = a.mean(axis=1)
     limit = min(MAX_BAND_PX, max(MIN_BAND_PX + 1, h // 4))
     hit = None
+    suspect = None
     for k in range(MIN_BAND_PX, limit):
         last = a[k - 1]
         med_last = np.median(last)
@@ -63,10 +65,23 @@ def analyse(path):
         # A label band is a thin strip. Measured on the positives and on the first false
         # positive: the three label bands are 17, 18 and 18 px on 750-1000px frames, which is
         # 1.7-2.4% of the width; the frame that tripped it wrongly (a venue's own white awning)
-        # is 125px, 12.5% of its width. Height alone therefore separates them, and the cap is
-        # set from that evidence rather than from a rule about flatness - a gate that fires on
-        # awnings, skies and white walls gets overridden until the override means nothing.
-        if k > max(8, BAND_MAX_WIDTH_FRACTION * w):
+        # is 125px, 12.5% of its width. Height separates them, and the numbers are measured
+        # rather than assumed - a gate that fires on awnings, skies and white walls gets
+        # overridden until the override means nothing.
+        #
+        # The band between the two is a report, not a failure. Four images is thin evidence, so
+        # a strip that falls in the gap - tall for a label, short for an awning - is printed with
+        # its measurements and allowed to ship. A real band there shows up in the log of every
+        # delivery it passes through, which is where widening the rule would get its evidence.
+        _frac = k / float(w)
+        if _frac > BAND_REPORT_WIDTH_FRACTION:
+            continue
+        if _frac > BAND_MAX_WIDTH_FRACTION:
+            _suspect = {'band_px': k, 'width_fraction': round(_frac, 4),
+                        'band_colour': int(np.median(a[:k])),
+                        'band_pixel_std': round(float(a[:k].std()), 1)}
+            if suspect is None:
+                suspect = _suspect
             continue
         below = a[k:k + 40]
         if abs(float(np.median(below)) - float(np.median(a[:k]))) < BAND_CONTRAST:
@@ -94,7 +109,7 @@ def analyse(path):
             if float(np.mean(np.abs(top - med) <= UNIFORM_TOLERANCE)) >= 0.97:
                 extra = {'expected_h': exact, 'actual_h': h, 'extra_px': over}
             break
-    return {'file': path, 'w': w, 'h': h, 'band': hit, 'height_suspect': extra}
+    return {'file': path, 'w': w, 'h': h, 'band': hit, 'suspect': suspect, 'height_suspect': extra}
 
 
 def main(argv):
@@ -113,7 +128,7 @@ def main(argv):
     if not files:
         print('REFUSING: no files to check', file=sys.stderr)
         return 2
-    bands, heights = [], []
+    bands, heights, suspects = [], [], []
     for f in files:
         try:
             r = analyse(f)
@@ -122,18 +137,25 @@ def main(argv):
             return 2
         if r['band']:
             bands.append(r)
-        elif r['height_suspect']:
-            heights.append(r)
+        else:
+            if r.get('suspect'):
+                suspects.append(r)
+            if r['height_suspect']:
+                heights.append(r)
     if not a.quiet:
-        print('%d file(s) checked, %d carry an annotation band, %d carry a height a strip would explain'
-              % (len(files), len(bands), len(heights)))
+        print('%d file(s) checked, %d carry an annotation band, %d in the report zone, '
+              '%d carry a height a strip would explain'
+              % (len(files), len(bands), len(suspects), len(heights)))
         for r in bands:
             print('  BAND %s (%dx%d) %s' % (r['file'], r['w'], r['h'], json.dumps(r['band'])))
+        for r in suspects:
+            print('  SUSPECT %s (%dx%d) %s' % (r['file'], r['w'], r['h'], json.dumps(r['suspect'])))
         for r in heights:
             print('  HEIGHT %s (%dx%d) %s' % (r['file'], r['w'], r['h'], json.dumps(r['height_suspect'])))
     if a.json:
         open(a.json, 'w', encoding='utf-8').write(
-            json.dumps({'checked': len(files), 'bands': bands, 'heights': heights}, indent=1) + '\n')
+            json.dumps({'checked': len(files), 'bands': bands, 'suspects': suspects, 'heights': heights},
+                       indent=1) + '\n')
     return 1 if bands else 0
 
 
