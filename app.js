@@ -1744,7 +1744,7 @@ function guardUpscale(img) {
 }
 function guardRow(root) {
   if (!root || !root.querySelectorAll) return;
-  for (const img of root.querySelectorAll('.place-art img, .hotel-art img, .cityhero img, .cover-art img, .areatile img')) guardUpscale(img);
+  for (const img of root.querySelectorAll('.place-art img, .hotel-art img, .cityhero img, .cover-art img')) guardUpscale(img);
 }
 function attachRowArrows(root) {
   /* A handle is a convenience and must never be the reason a page fails to
@@ -3766,98 +3766,6 @@ async function renderCity(slug, tab, area) {
      row scrolls edge to edge however long the area names are. */
   const list = h('div', { id: 'list', class: 'list' });
 
-  /* The neighbourhoods, as a way in rather than a label: one row that scrolls
-     sideways, ordered by how much is in each, one tap to that area's own page.
-     The count comes from the same groups the headings below are built from, so
-     the chip and the heading can never disagree: both say how many of the
-     current tab's places are in that area. */
-  const rail = h('div', { class: 'arearail cityareas' });
-  const drawRail = groups => {
-    /* With an area picked the picker already says where he is, and the tiles
-       only push the list he asked for further down the screen. */
-    if (area || state.areaPick) { rail.innerHTML = ''; rail.hidden = true; return; }
-    const items = groups.filter(g => g.name).map(g => [g.name, g.list])
-      .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
-    /* Two is the floor: a city with one neighbourhood, or none, gets no rail at
-       all. Blank is honest data in a single-town city, and a row of one reads as
-       broken. */
-    if (items.length < 2) { rail.innerHTML = ''; rail.hidden = true; return; }
-    rail.hidden = false;
-    rail.innerHTML = '';
-    for (const [name, rows] of items) {
-      const href = `#/area/${entry.slug}/${encodeURIComponent(name)}`;
-      /* An area has no photograph of its own, so the tile carries the best one
-         from inside it: the highest rated place in that area that has a
-         picture. Where the city holds no pictures at all, the drawn cover
-         stands in, the same one the home screen uses for a city without a
-         photograph. */
-      const art = h('span', { class: 'areatile-art' });
-      /* The first cards of the area sit directly under this tile - two on a
-         phone, four on a wide screen - so their photographs are the last ones
-         to use here: two copies of the same picture a few hundred pixels apart
-         reads as carelessness. Take the best picture from well past the first
-         screen of cards, then from beyond the first row, then from anywhere, so
-         a thin area still gets a picture rather than a gap.
-
-         A file we hold wins over a link to somebody else's server. This app is
-         meant to work in a lift, and a tile must not depend on Google still
-         hosting a photograph tonight; the remote link is the fallback. */
-      const localOf = r => {
-        const own = String(r.photo_file || '').trim().replace(/^\/+/, '');
-        return own ? photoURL(own) : '';
-      };
-      /* Every place a row's picture can live. This read img and photo and stopped,
-         so a row framed only by the base ingest's imgs array - 4,925 of them on
-         30 Dec - showed its photograph on its own card and left the tile above it
-         drawing an empty cover. The same class as the hotel dead click: a surface
-         that drew from two places and looked in one. */
-      const remoteOf = r => (String(r.img || '').trim() || String(r.photo || '').trim()
-        || (Array.isArray(r.imgs) ? (r.imgs.find(u => String(u || '').trim()) || '') : '')
-        || (Array.isArray(r.photos) ? (r.photos.find(u => String(u || '').trim()) || '') : ''));
-      const bestOf = (list, get) => {
-        let found = null;
-        let score = -1;
-        for (const r of list) {
-          const u = get(r);
-          if (!u) continue;
-          const sc = (Number(r.rating) || 0) * 100000 + (Number(r.review_count) || 0);
-          if (sc > score) { score = sc; found = u; }
-        }
-        return found;
-      };
-      const ladder = get => bestOf(rows.slice(12), get) || bestOf(rows.slice(4), get)
-        || bestOf(rows.slice(1), get) || bestOf(rows, get);
-      const best = ladder(localOf) || ladder(remoteOf);
-      if (best) {
-        const img = h('img', { src: best, alt: '', loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
-        /* A picture that will not load, or has not loaded in time, leaves the
-           drawn cover: a tile must look deliberate, never empty. */
-        let settled = false;
-        const draw = () => {
-          if (settled) return;
-          settled = true;
-          if (img.parentNode) img.parentNode.replaceChild(coverArt(name), img);
-        };
-        img.addEventListener('error', draw, { once: true });
-        img.addEventListener('load', () => { settled = true; }, { once: true });
-        setTimeout(() => { if (!img.complete || !img.naturalWidth) draw(); }, 2500);
-        art.append(img);
-      } else {
-        art.append(coverArt(name));
-      }
-      rail.append(h('a', {
-        class: 'areatile', href,
-        /* The hash is set here as well as by the anchor. A tap that lands on
-           this tile must move the page, whatever the browser does with the
-           link. */
-        onclick: (e) => { e.preventDefault(); setAreaPick(name); }
-      },
-        art,
-        h('span', { class: 'areatile-name' }, name),
-        h('span', { class: 'areatile-n' }, `${num(rows.length)} place${rows.length === 1 ? '' : 's'}`)));
-    }
-  };
-
   const toTop = h('button', {
     class: 'totop', type: 'button', 'aria-label': 'Back to the top',
     onclick: () => window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -4126,7 +4034,6 @@ async function renderCity(slug, tab, area) {
     list.classList.toggle('byarea', byAreaView);
     drawPicker(areaItems, shown.length);
     drawToggles(tabRows);
-    drawRail(areaItems.map(([name, list]) => ({ name, list })));
     /* The area heading sticks under the sticky bar, so it has to know how tall
        that bar is on this screen. Measured, not guessed. */
     const sb = document.querySelector('.stickybar');

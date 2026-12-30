@@ -1052,40 +1052,6 @@ body[data-screen="home"][data-searching="1"] .topbar .brand { display: inline-fl
    one from inside it, and a drawn cover stands in where the city holds none.
    The count is the same number as the section heading below, from the same
    rows. */
-.arearail.cityareas {
-  display: flex; flex-wrap: nowrap; gap: 12px;
-  padding: 2px 18px 16px; max-width: 100%;
-  overflow-x: auto; overflow-y: hidden;
-  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
-  scrollbar-width: none;
-}
-.arearail.cityareas::-webkit-scrollbar { display: none; }
-.areatile {
-  flex: 0 0 auto; width: 45vw; max-width: 210px;
-  display: block; color: var(--ink); text-decoration: none; text-align: left;
-}
-.areatile-art {
-  display: block; aspect-ratio: 4 / 3; border-radius: 13px; overflow: hidden;
-  background: var(--field); box-shadow: var(--shadow);
-}
-.areatile-art img, .areatile-art svg { width: 100%; height: 100%; object-fit: cover; display: block; }
-.areatile:active .areatile-art { transform: scale(.985); }
-.areatile-art { transition: transform 160ms var(--ease); }
-.areatile-name {
-  display: block; margin-top: 7px; font-family: var(--serif);
-  font-size: 15px; font-weight: 600; line-height: 1.2; letter-spacing: normal;
-  white-space: normal; overflow-wrap: anywhere;
-}
-.areatile-n {
-  display: block; margin-top: 2px; font-size: 11px; color: var(--ink3);
-  font-variant-numeric: tabular-nums; white-space: nowrap;
-}
-@media (min-width: 760px) { .areatile { width: 24vw; } }
-@media (min-width: 900px) {
-  .arearail.cityareas { max-width: 1280px; margin: 0 auto; padding: 2px var(--gutter) 18px; }
-}
-@media (min-width: 1280px) { .areatile { width: 210px; } }
-
 /* ---------- suggestions under the box ---------- */
 .searchwrap { position: sticky; }
 .sugpanel {
@@ -1249,7 +1215,7 @@ img, svg, video, canvas { max-width: 100%; }
 
 /* Area names read as names: sentence case, ordinary spacing, a size that sits
    between a card title and its small print. No capitals, no tracking. */
-.areaname, .areacount, .areatile-name, .areatile-n, .resultcity-name,
+.areaname, .areacount, .resultcity-name,
 .cityhero-sub, .citytype-sub, .nophoto-area, .pickergroup, .menusec,
 .flabel, .fact dt, .field > label, .hrs-k, .daily-where, .wh-k, .area-name,
 .tab, .tab-n, .pickchip, .togchip, .chipbtn, .resetbtn, .matchline,
@@ -1260,7 +1226,6 @@ img, svg, video, canvas { max-width: 100%; }
 .areaname { font-size: 15px; font-weight: 600; color: var(--ink); }
 .areacount { font-size: 13px; }
 .cityhero-sub { font-size: 13px; }
-.areatile-name { letter-spacing: normal; }
 
 /* Back to the top of a long list, for a thumb. */
 .totop {
