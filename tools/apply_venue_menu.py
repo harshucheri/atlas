@@ -71,6 +71,27 @@ if _src:
               file=sys.stderr)
         sys.exit(3)
     print('patch cut from %s; %s still has its %d rows' % (_src[:9], city, len(rows)))
+    # A count alone cannot see a reorder: sharjah lost three rows and had the rest moved, and
+    # a city that swaps two rows keeps its count and re-points every index under it. So the
+    # name at the patch's index is read from the city file at the cut sha and has to be the
+    # venue the patch names, under either meaning of the index field.
+    if 'index' in _vk:
+        _n = _vk['index']
+        _at = None
+        if 0 <= _n < len(_oldrows) and _oldrows[_n].get('name') == venue:
+            _at = 'array position'
+        else:
+            for _r in _oldrows:
+                if _r.get('i') == _n and _r.get('name') == venue:
+                    _at = 'file i field'
+                    break
+        if _at is None:
+            _was = _oldrows[_n].get('name') if 0 <= _n < len(_oldrows) else 'no row at that index'
+            print('REFUSING: at %s, index %r of %s held %r, not %r - the row has moved since the '
+                  'patch was cut. Re-cut it against current main.'
+                  % (_src[:9], _n, city, _was, venue), file=sys.stderr)
+            sys.exit(3)
+        print('at the cut sha, index %r was %r (%s)' % (_n, venue, _at))
 if 'index' in _vk:
     _by_pos = (_vk['index'] == idx)
     _by_i = (rows[idx].get('i') == _vk['index'])
