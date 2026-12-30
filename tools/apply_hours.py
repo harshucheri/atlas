@@ -317,7 +317,7 @@ for pr in d['rows']:
 # Nothing read that list until 30 Dec, so patches 13, 15 and 16 landed their weeks and left sixteen
 # rows blank with no note - the exact thing this lane is judged on. The reason goes on the row when
 # the row has none of its own.
-named_empty = 0
+named_empty = 0; cleared_holds = 0
 for line in d.get('no_table') or []:
     if ' - ' not in line:
         print('no_table line with no reason separator, skipped: %r' % line[:60])
@@ -337,12 +337,22 @@ for line in d.get('no_table') or []:
     if len(hits) != 1:
         print('no_table names %r, which matches %d rows; left alone' % (nm, len(hits)))
         continue
-    if hits[0].get('hours_note'):
+    _row = hits[0]
+    # A named-empty is the later answer to a question a hold left open: a hold says we could not
+    # find out, a named-empty says we found out there is nothing. A row carrying both contradicts
+    # itself, so the named-empty clears the hold and replaces the held note. A row that already
+    # carries a note of its own keeps it - that note is somebody's reason and not a hold.
+    if _row.get('hours_hold'):
+        _row.pop('hours_hold', None)
+        cleared_holds += 1
+    elif _row.get('hours_note'):
         continue
-    hits[0]['hours_note'] = reason.strip()
+    _row['hours_note'] = reason.strip()
+    _row['last_checked'] = TODAY
     named_empty += 1
 if named_empty:
-    print('%d named-empty reason(s) written onto rows that had none' % named_empty)
+    print('%d named-empty reason(s) written%s'
+          % (named_empty, ('; %d hold(s) cleared by them' % cleared_holds) if cleared_holds else ''))
 
 summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} "
            f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
@@ -375,7 +385,11 @@ if kept:
 if applied == 0 and kept and _mode != 'note':
     raise SystemExit('%s: every row in this patch already carries a week and the patch does not declare '
                      'overwrite - refusing the batch. A correction says overwrite: true (or mode correct).' % city)
-if touched == 0:
+# A batch of nothing but named-empties changes rows, so it must save. touched counts the rows the
+# patch's own row list wrote; a no_table line writes a row the row list never mentions, so it is
+# counted here as well rather than folded into touched, which cityfile.write checks against the
+# patch's row count.
+if touched == 0 and named_empty == 0:
     raise SystemExit('nothing changed - refusing to write, and refusing to call it a batch')
 _rc = patch_counts.reconcile(city, len(d['rows']), applied, len(kept), len(missing), applying=not DRY)
 if _rc:
