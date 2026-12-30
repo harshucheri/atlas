@@ -1453,7 +1453,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/KidZania+Mumbai/data=!4m7!3m6!1s0x3be7c7c8ac3720db:0x96250075b4db6a9a!8m2!3d19.0998014!4d72.9169863!16s%2Fg%2F11btww352r",
   "source": "google_maps",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor city where kids role-play jobs from doctor to pilot, ₹1,534.",
@@ -1500,7 +1500,9 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "hours_hold": "reverify",
+  "hours_note": "reverify: shares its link with \"KidZania Mumbai Open House\" in this city, so neither row's identity can be proven from that link"
  },
  {
   "name": "KidZania Mumbai Open House",
@@ -1566,7 +1568,8 @@
   },
   "resolved_place_id": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
   "hours_source": "google_maps",
-  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
+  "hours_note": "reverify: shares its link with \"KidZania | Mumbai\" in this city, so neither row's identity can be proven from that link",
+  "hours_hold": "reverify"
  },
  {
   "name": "Jungle Adventure Park",

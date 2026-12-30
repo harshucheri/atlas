@@ -46,3 +46,29 @@ city's count and splits its reviews, which makes a city look richer than it is.
 
 Not run. It is its own job, and it needs the same keeper rule: name both rows, keep
 the one with the better evidence, and record which was kept and why.
+
+## The duplicate census, run 31 December
+
+Three groups in the whole atlas, six rows, in three cities - and one of the three is not a
+duplicate place at all.
+
+- Mumbai: "KidZania | Mumbai" (row 22) and "KidZania Mumbai Open House" (row 23), identical
+  place link, both carrying a week. The same place under two names.
+- Hyderabad: "Qutub Shahi Tombs" (row 223) and "Qutb Shahi Tombs" (row 231), identical place
+  link, neither carrying a week. The same place under two spellings.
+- Dubai: "Al Shindagha Museum" (row 50) and "Saruq Al Hadid Archaeology Museum" (row 52), which
+  share a link to the authority's ticket-services page. Two different museums behind one source
+  URL, so this is a shared source rather than a duplicated venue.
+
+No group shares both a name and a link, so nothing here is a mechanical repeat.
+
+Nothing is merged or retired. A duplicate is a removal decision, and removals are the owner's.
+The three rows that carry a week - Mumbai 22, Mumbai 23 and Dubai 50 - are marked `reverify`,
+because a row that shares its identity with another cannot be proven from that identity. The
+Hyderabad pair carries no week, so there is nothing to doubt yet.
+
+The census is `data/notes`-adjacent, not shipped: it was run from the city files with the link
+normalised to its identity - a place id, a feature id, a search query, or a path with the query
+string dropped - so that tracking parameters do not split a group and two pages of one site do
+not join one.
+
