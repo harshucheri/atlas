@@ -151,8 +151,13 @@ def main(argv):
                 if (city, k) not in named_set:
                     failures.append('%s: %s in %s changed but the trailer does not name it'
                                     % (c, k or '(unnamed row)', city))
-            # 3. a venue the message names, present in these files, absent from the trailer
-            low = re.sub(r'\s+', ' ', msg.lower())
+            # 3. a venue the message names, present in these files, absent from the trailer.
+            # The trailer lines are removed before the scan: they contain every name the
+            # commit touches, so a name that is a substring of another name in the trailer
+            # (a row called "Amman Citadel" inside "Dar Ne'meh, Amman Citadel") would fail
+            # every commit that names the longer one.
+            body = TRAILER.sub('', msg)
+            low = re.sub(r'\s+', ' ', body.lower())
             for k in set(oi) | set(ni):
                 if not k or (city, k) in named_set:
                     continue
