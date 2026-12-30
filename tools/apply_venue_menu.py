@@ -1,3 +1,4 @@
+import collections
 import json
 import os
 import sys
@@ -248,10 +249,50 @@ if _notes:
 # gone, or whose row now has a different price so two lines could claim it, is a
 # refusal: the operator decides what happened to that judgement call, and a silent
 # drop would leave the row looking arbitrary.
+#
+# 30 Dec: a re-cut may supersede the stored notes when the patch records them itself.
+# The carry-forward exists to stop a re-cut destroying a human judgement silently; a
+# patch that states a note on every row it keeps and carries each stored note in its
+# reconciliation keeps a stronger record, because the old note survives in the patch
+# instead of being overwritten on a row.
+#
+# The reconciliation has to account for each stored note, not merely contain its
+# words. A set-membership test passes on a patch whose entries record one copy of a
+# boilerplate note that sat on three hundred rows, so the test here is a multiset of
+# (stored item, stored price, stored note) against the notes actually on the row:
+# every stored note needs an entry naming the same dish, the same price and the same
+# text. Anything less falls back to the carry-forward and its refusals.
+_sup_entries = (patch.get('stored_menu_reconciliation') or {}).get('entries') or []
+
+
+def _price_key(v):
+    try:
+        return round(float(v), 2)
+    except (TypeError, ValueError):
+        return v
+
+
+_old_note_count = collections.Counter((_d, _price_key(_p), _n) for _d, _p, _s, _n in _old_notes)
+_rec_note_count = collections.Counter(
+    (e.get('stored_item'), _price_key(e.get('stored_price')), e.get('stored_note'))
+    for e in _sup_entries if e.get('stored_note'))
+_unrecorded = list((_old_note_count - _rec_note_count).elements())
+_rows_without_note = [i.get('dish') for i in items if not (i.get('note') or '').strip()]
+_supersede = bool(_old_notes) and bool(_sup_entries) and not _rows_without_note and not _unrecorded
+if _supersede:
+    print('notes superseded: all %d stored note(s) are recorded in the patch reconciliation '
+          'by dish, price and text, and all %d rows state their own note'
+          % (len(_old_notes), len(items)))
+elif _sup_entries and _rows_without_note:
+    print('notes NOT superseded: %d row(s) state no note, first is %r'
+          % (len(_rows_without_note), _rows_without_note[0]))
+elif _sup_entries and _unrecorded:
+    print('notes NOT superseded: %d stored note(s) have no matching entry in the patch '
+          'reconciliation, first is %r' % (len(_unrecorded), _unrecorded[0][2][:60]))
 _carried = 0
 _lost = []
 _lost_notes = []
-for _d, _p, _sec, _n in _old_notes:
+for _d, _p, _sec, _n in ([] if _supersede else _old_notes):
     _cand = [it for it in items
              if it.get('dish') == _d and it.get('price') == _p and it.get('sec') == _sec]
     if len(_cand) != 1:
@@ -277,7 +318,7 @@ if _lost:
               'the read record as retired notes.', file=sys.stderr)
         sys.exit(3)
     print('notes retired with their stored rows: %d, moved to the read record' % len(_lost_notes))
-if _old_notes:
+if _old_notes and not _supersede:
     print('notes carried: %d of %d stored notes, %d replaced by the patch'
           % (_carried, len(_old_notes), len(_old_notes) - _carried))
 row['menu_marks'] = marks
