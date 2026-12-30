@@ -72,11 +72,16 @@ def main(argv):
               'failed; the file is the artefact that survives, not the message that carried it.'
               % os.path.basename(a.patch), file=sys.stderr)
         return 3
-    if checked - failed != len(patch):
-        print('REFUSING: %s says %d checked and %d failed but carries %d rows'
-              % (os.path.basename(a.patch), checked, failed, len(patch)), file=sys.stderr)
-        return 3
     blanks_in = json.load(open(a.blanks, encoding='utf-8'))
+    # The counts line covers every row the lane looked at, and a declared blank is one of them:
+    # a row whose page was opened and has no usable frame was still checked by name. So the
+    # arithmetic is checked - failed == framed rows + declared blanks.
+    n_blanks = len(blanks_in) if isinstance(blanks_in, (list, dict)) else 0
+    if checked - failed != len(patch) + n_blanks:
+        print('REFUSING: %s says %d checked and %d failed but carries %d rows and %d blanks '
+              '(expected %d)' % (os.path.basename(a.patch), checked, failed, len(patch),
+                                 n_blanks, len(patch) + n_blanks), file=sys.stderr)
+        return 3
     path = os.path.join(REPO, 'data', 'cities', a.city + '.json')
     doc, rows, dump, shape = cityfile.load(path)
     print('shape', shape, 'rows', len(rows))
