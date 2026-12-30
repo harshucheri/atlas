@@ -325,15 +325,35 @@ def main(argv):
         return 3
 
     log = []
-    filled_total = framed_total = 0
+    filled_total = framed_total = noted_total = 0
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         stem = cityfile.resolve_city(city) or city
-        filled = framed = 0
+        filled = framed = noted = 0
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             row = [r for r in rows if place_id(r.get('link')) == pid][0]
             if (row.get('photo_file') or '').strip():
-                framed += 1
+                # A note is not an image. An addendum sent after its patch carries frame_note
+                # on a row that is already framed, and this branch used to skip it whole: the
+                # note was lost while the run reported success. The Valletta I Pupi addendum
+                # died that way. So a framed row still takes the note fields, and only those.
+                note_changed = False
+                for k in ('credit', 'image_source', 'frame_note', 'image_license'):
+                    v = (want.get(k) or '').strip() if isinstance(want.get(k), str) else want.get(k)
+                    if v and row.get(k) != v:
+                        row[k] = v
+                        note_changed = True
+                if note_changed:
+                    disk0 = os.path.join(a.photos, stem, os.path.basename(row['photo_file']))
+                    w0, h0 = image_size(disk0) if os.path.exists(disk0) else (0, 0)
+                    log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
+                                'photo_file': row['photo_file'], 'source_url': '',
+                                'width': w0, 'height': h0, 'bytes': 0, 'sha256': '',
+                                'note_only': True,
+                                'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
+                    noted += 1
+                else:
+                    framed += 1
                 continue
             before = {k: v for k, v in row.items() if k not in FIELDS}
             row['photo_file'] = want['photo_file'].strip()
@@ -361,11 +381,13 @@ def main(argv):
             filled += 1
         filled_total += filled
         framed_total += framed
-        print('%-16s patch %3d  filled %3d  already framed %3d  rows %d'
-              % (city, len(items), filled, framed, len(rows)))
-        if a.apply and filled:
+        noted_total += noted
+        print('%-16s patch %3d  filled %3d  already framed %3d  note only %3d  rows %d'
+              % (city, len(items), filled, framed, noted, len(rows)))
+        if a.apply and (filled or noted):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
-    rc = patch_counts.reconcile('photo', total, filled_total, framed_total, 0, applying=a.apply)
+    rc = patch_counts.reconcile('photo', total, filled_total + noted_total, framed_total, 0,
+                                applying=a.apply)
     if a.apply and log:
         with open(LOG, 'a', encoding='utf-8') as f:
             for rec in log:
