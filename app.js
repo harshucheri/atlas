@@ -1148,7 +1148,6 @@ function allRows(entry) {
   return out;
 }
 function findEntry(slug) { return state.entries.find(e => e.slug === slug); }
-function kindTab(kind) { return kind === 'sight' ? 'sights' : kind === 'activity' ? 'activities' : 'eat'; }
 
 /* ---------- scoring ----------
    Strength of a row: its rating, nudged by how many reviews stand behind it.
@@ -1686,7 +1685,12 @@ function routeFailed(e) {
     h('a', { class: 'backbtn', href: '#/' }, icon('back'), 'Cities'),
     h('div', { class: 'empty' },
       h('h2', null, 'That screen could not be drawn'),
-      h('p', null, 'Part of the page failed to load. Everything else still works.'),
+      /* A caught error that reads like a network blip is a hazard: on 30 December a
+         ReferenceError showed this sentence for fifty minutes on every city page and
+         read like a temporary glitch. So the words say it is the app's fault, and the
+         message itself is on screen where it can be quoted back. */
+      h('p', null, 'This is a fault in the app itself, not your connection. Everything else still works.'),
+      h('p', null, 'If you report it, this is the error: ' + String((e && e.message) || e || 'unknown')),
       h('p', null, h('button', { class: 'btn btn-primary', type: 'button', onclick: () => route() }, 'Try again')))));
 }
 
