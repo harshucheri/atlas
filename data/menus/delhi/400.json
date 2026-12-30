@@ -825,12 +825,12 @@
 "price": 475,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Cantonese Dumpling Broth (Seafood)",
@@ -838,12 +838,12 @@
 "price": 495,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Laksa Soup (Veg)",
@@ -865,12 +865,12 @@
 "price": 535,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Laksa Soup (Seafood)",
@@ -878,12 +878,12 @@
 "price": 590,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Tom Yum Soup (Veg)",
@@ -905,12 +905,12 @@
 "price": 535,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Tom Yum Soup (Seafood)",
@@ -918,12 +918,12 @@
 "price": 590,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Vegetable Spicy Karikku Ramen",
@@ -931,12 +931,12 @@
 "price": 730,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Katsu Chicken Ramen",
@@ -944,12 +944,12 @@
 "price": 960,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Som Tam",
@@ -984,13 +984,13 @@
 "dish": "Avocado Carpaccio, Yuzu Soy",
 "price": 535,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 9,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d728d9cd7871198dabadd288bfbca980.jpg",
 "page_id": "ppy-p09-soups-ramen-salads",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Som Tam Seafood",
@@ -1039,26 +1039,26 @@
 "dish": "Spicy Avocado | 4 pcs",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Spicy Avocado | 8 pcs",
 "dish": "Spicy Avocado | 8 pcs",
 "price": 1060,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Vegetable California | 4 pcs",
@@ -1066,12 +1066,12 @@
 "price": 565,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Vegetable California | 8 pcs",
@@ -1079,142 +1079,142 @@
 "price": 1060,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Avocado Mango | 4 pcs",
 "dish": "Avocado Mango | 4 pcs",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Avocado Mango | 8 pcs",
 "dish": "Avocado Mango | 8 pcs",
 "price": 1060,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Rainbow Roll (Avocado, Asparagus, Cucumber, Carrot & Beetroot) | 4 pcs",
 "dish": "Rainbow Roll (Avocado, Asparagus, Cucumber, Carrot & Beetroot) | 4 pcs",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Rainbow Roll (Avocado, Asparagus, Cucumber, Carrot & Beetroot) | 8 pcs",
 "dish": "Rainbow Roll (Avocado, Asparagus, Cucumber, Carrot & Beetroot) | 8 pcs",
 "price": 1060,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Ginger Tamari Roll (Asparagus, Cream Cheese, Lettuce & Cucumber) | 4 pcs",
 "dish": "Ginger Tamari Roll (Asparagus, Cream Cheese, Lettuce & Cucumber) | 4 pcs",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Ginger Tamari Roll (Asparagus, Cream Cheese, Lettuce & Cucumber) | 8 pcs",
 "dish": "Ginger Tamari Roll (Asparagus, Cream Cheese, Lettuce & Cucumber) | 8 pcs",
 "price": 1060,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus Tempura | 4 pcs",
 "dish": "Asparagus Tempura | 4 pcs",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus Tempura | 8 pcs",
 "dish": "Asparagus Tempura | 8 pcs",
 "price": 1060,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus Cream Cheese | 4 pcs",
 "dish": "Asparagus Cream Cheese | 4 pcs",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus Cream Cheese | 8 pcs",
 "dish": "Asparagus Cream Cheese | 8 pcs",
 "price": 1060,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Sushi Platter (12 pcs) | Veg",
@@ -1222,12 +1222,12 @@
 "price": 1500,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"veg\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Sushi Platter (16 pcs) | Veg",
@@ -1235,12 +1235,12 @@
 "price": 2040,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"veg\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Sushi Boat (29 pcs) | Veg",
@@ -1248,12 +1248,12 @@
 "price": 2790,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 10,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/b5274e4319eff73ec556b5c83a92bf6a.jpg",
 "page_id": "ppy-p10-sushi-maki-roll-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"veg\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Katsu Chicken | 4 pcs",
@@ -1583,12 +1583,12 @@
 "price": 565,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 12,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/16f23f598e2a0b0d2830a15511c234f4.jpg",
 "page_id": "ppy-p12-signature-modern-sushi",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Crispy Vegetable Maki, Dehydrated Spinach | 8 pcs",
@@ -1596,64 +1596,64 @@
 "price": 1060,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 12,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/16f23f598e2a0b0d2830a15511c234f4.jpg",
 "page_id": "ppy-p12-signature-modern-sushi",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Layered Sushi Pizza, Avocado Carpaccio | 4 pcs",
 "dish": "Layered Sushi Pizza, Avocado Carpaccio | 4 pcs",
 "price": 610,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 12,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/16f23f598e2a0b0d2830a15511c234f4.jpg",
 "page_id": "ppy-p12-signature-modern-sushi",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Layered Sushi Pizza, Avocado Carpaccio | 8 pcs",
 "dish": "Layered Sushi Pizza, Avocado Carpaccio | 8 pcs",
 "price": 1120,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 12,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/16f23f598e2a0b0d2830a15511c234f4.jpg",
 "page_id": "ppy-p12-signature-modern-sushi",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Sushi Frito, Avocado Cream Cheese | 4 pcs",
 "dish": "Sushi Frito, Avocado Cream Cheese | 4 pcs",
 "price": 610,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 12,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/16f23f598e2a0b0d2830a15511c234f4.jpg",
 "page_id": "ppy-p12-signature-modern-sushi",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Sushi Frito, Avocado Cream Cheese | 8 pcs",
 "dish": "Sushi Frito, Avocado Cream Cheese | 8 pcs",
 "price": 1120,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 12,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/16f23f598e2a0b0d2830a15511c234f4.jpg",
 "page_id": "ppy-p12-signature-modern-sushi",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Layered Sushi Pizza, Salmon Carpaccio | 4 pcs",
@@ -1772,39 +1772,39 @@
 "dish": "Asupara (Asparagus)",
 "price": 590,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 13,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d42865ceec4139e6c89278a804f50ba9.jpg",
 "page_id": "ppy-p13-sashimi-nigiri",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Smoked Avocado",
 "dish": "Smoked Avocado",
 "price": 590,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 13,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d42865ceec4139e6c89278a804f50ba9.jpg",
 "page_id": "ppy-p13-sashimi-nigiri",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Kappa (Cucumber)",
 "dish": "Kappa (Cucumber)",
 "price": 590,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 13,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d42865ceec4139e6c89278a804f50ba9.jpg",
 "page_id": "ppy-p13-sashimi-nigiri",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Maguro Sashimi (Tuna) | Nigiri",
@@ -1867,78 +1867,78 @@
 "dish": "Asparagus, Corn & Burnt Spring Onion | 4 pcs",
 "price": 525,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus, Corn & Burnt Spring Onion | 8 pcs",
 "dish": "Asparagus, Corn & Burnt Spring Onion | 8 pcs",
 "price": 750,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Crystal Truffle Cream Cheese | 4 pcs",
 "dish": "Crystal Truffle Cream Cheese | 4 pcs",
 "price": 525,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Crystal Truffle Cream Cheese | 8 pcs",
 "dish": "Crystal Truffle Cream Cheese | 8 pcs",
 "price": 750,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus and Water Chestnuts Dumpling | 4 pcs",
 "dish": "Asparagus and Water Chestnuts Dumpling | 4 pcs",
 "price": 525,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Asparagus and Water Chestnuts Dumpling | 8 pcs",
 "dish": "Asparagus and Water Chestnuts Dumpling | 8 pcs",
 "price": 750,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Mixed Vegetable Gyoza | 4 pcs",
@@ -1946,12 +1946,12 @@
 "price": 525,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Mixed Vegetable Gyoza | 8 pcs",
@@ -1959,38 +1959,38 @@
 "price": 750,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Crispy Chueng Fun | 4 pcs",
 "dish": "Crispy Chueng Fun | 4 pcs",
 "price": 525,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Crispy Chueng Fun | 8 pcs",
 "dish": "Crispy Chueng Fun | 8 pcs",
 "price": 750,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 14,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/269d12bf60d132130248774387212b9a.jpg",
 "page_id": "ppy-p14-dim-sum",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Chicken Gyoza | 4 pcs",
@@ -2165,143 +2165,143 @@
 "dish": "Tempura Broccoli, Spicy Mayo",
 "price": 595,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Edamame Steamed/Chilli Garlic",
 "dish": "Edamame Steamed/Chilli Garlic",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Chilli Tofu Wrap, Beetroot Lavash",
 "dish": "Chilli Tofu Wrap, Beetroot Lavash",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Beer Battered Avocado Tacos, Corn & Scallion Kimchi",
 "dish": "Beer Battered Avocado Tacos, Corn & Scallion Kimchi",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Corn Sambal, Red Chilli, Sweet Corn Puree",
 "dish": "Corn Sambal, Red Chilli, Sweet Corn Puree",
 "price": 595,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Crispy Corn Curd",
 "dish": "Crispy Corn Curd",
 "price": 535,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Open Lotus Flour Edamame Bun",
 "dish": "Open Lotus Flour Edamame Bun",
 "price": 535,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Hikori Smoked Tofu, Phyllo Crisp",
 "dish": "Hikori Smoked Tofu, Phyllo Crisp",
 "price": 535,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Philadelphia Cheese Crispy Wontons",
 "dish": "Philadelphia Cheese Crispy Wontons",
 "price": 535,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Wok Fried Tofu & Mushrooms, Crispy Chilli",
 "dish": "Wok Fried Tofu & Mushrooms, Crispy Chilli",
 "price": 565,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Crispy Lotus Stem",
 "dish": "Crispy Lotus Stem",
 "price": 590,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Chilli Mock Duck",
@@ -2309,12 +2309,12 @@
 "price": 620,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 15,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d3e3dc4eed961b37ca0bcea5ce4172f3.jpg",
 "page_id": "ppy-p15-small-plates-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "the printed name states a vegetarian analogue (\"mock duck\"); that word is the evidence, and the page prints no diet mark for this block."
 },
 {
 "item": "Ayam Goreng, Malay Fried Chicken & Sambal Olek",
@@ -2587,13 +2587,13 @@
 "dish": "Stir Fried Asian Greens",
 "price": 595,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "derived from the printed name, which names the protein or the vegetable; the page prints no diet heading for this block."
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Mapo Tofu Soy Mince, Sichuan Pepper Oil",
@@ -2601,12 +2601,12 @@
 "price": 695,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "the printed name states a vegetarian analogue (\"soy mince\"); that word is the evidence, and the page prints no diet mark for this block."
 },
 {
 "item": "Seasonal Veg in Black Bean Coriander Sauce",
@@ -2614,12 +2614,12 @@
 "price": 695,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"veg\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Wok Tossed Seasonal Vegetables Young Spinach & Tofu Mala Sauce",
@@ -2627,25 +2627,25 @@
 "price": 695,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Tofu & Mushroom Claypot, Spicy Thai Flavour",
 "dish": "Tofu & Mushroom Claypot, Spicy Thai Flavour",
 "price": 695,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Thai Green Curry | Veg",
@@ -2653,12 +2653,12 @@
 "price": 730,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"veg\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Thai Red Curry | Veg",
@@ -2666,25 +2666,25 @@
 "price": 730,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"veg\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Exotic Mushroom, Fresh Thai Chilli & Basil",
 "dish": "Exotic Mushroom, Fresh Thai Chilli & Basil",
 "price": 735,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 17,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/d898dfab527c9c9a0b093e4c2ed26adc.jpg",
 "page_id": "ppy-p17-main-course-veg",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Chicken Chilli Oil",
@@ -2888,25 +2888,25 @@
 "price": 945,
 "currency": "INR",
 "veg": "veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 19,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/413b41596e0f830015d1ed78e4083170.jpg",
 "page_id": "ppy-p19-sizzling-stone-bowl",
-"veg_basis": "printed vegetarian word in the name"
+"veg_basis": "the printed name carries the diet word \"vegetable\", the deck's own word for a vegetarian line; the page prints no diet mark for this block, so the name is the evidence."
 },
 {
 "item": "Exotic Mushrooms",
 "dish": "Exotic Mushrooms",
 "price": 995,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 19,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/413b41596e0f830015d1ed78e4083170.jpg",
 "page_id": "ppy-p19-sizzling-stone-bowl",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Chicken",
@@ -2914,12 +2914,12 @@
 "price": 995,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 19,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/413b41596e0f830015d1ed78e4083170.jpg",
 "page_id": "ppy-p19-sizzling-stone-bowl",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Prawn",
@@ -2927,12 +2927,12 @@
 "price": 1090,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 19,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/413b41596e0f830015d1ed78e4083170.jpg",
 "page_id": "ppy-p19-sizzling-stone-bowl",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"prawn\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Stir Fried (Veg)",
@@ -2954,12 +2954,12 @@
 "price": 535,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Stir Fried (Seafood)",
@@ -2967,12 +2967,12 @@
 "price": 590,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Yaki Udon (Veg)",
@@ -2994,12 +2994,12 @@
 "price": 595,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Yaki Udon (Seafood)",
@@ -3007,12 +3007,12 @@
 "price": 645,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Cantonese Pan Fried Noodles (Veg)",
@@ -3034,12 +3034,12 @@
 "price": 595,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Cantonese Pan Fried Noodles (Seafood)",
@@ -3047,12 +3047,12 @@
 "price": 645,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Yaki Soba Noodles (Veg)",
@@ -3074,12 +3074,12 @@
 "price": 595,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Yaki Soba Noodles (Seafood)",
@@ -3087,12 +3087,12 @@
 "price": 645,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Pad Thai (Veg)",
@@ -3114,12 +3114,12 @@
 "price": 595,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Pad Thai (Seafood)",
@@ -3127,12 +3127,12 @@
 "price": 645,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Sen Yai Pad Kee Mao (Veg)",
@@ -3154,12 +3154,12 @@
 "price": 595,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Sen Yai Pad Kee Mao (Seafood)",
@@ -3167,12 +3167,12 @@
 "price": 645,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Mee Goreng Seafood",
@@ -3180,25 +3180,25 @@
 "price": 1070,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 20,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/fd6ac5fad9225c97c1dfe8fbb6e095b3.jpg",
 "page_id": "ppy-p20-noodles",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Steamed Jasmine Rice",
 "dish": "Steamed Jasmine Rice",
 "price": 425,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Corn & Spinach (Veg)",
@@ -3220,12 +3220,12 @@
 "price": 575,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Corn & Spinach (Seafood)",
@@ -3233,12 +3233,12 @@
 "price": 620,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Fragrant Crispy Chilli (Veg)",
@@ -3260,12 +3260,12 @@
 "price": 575,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Fragrant Crispy Chilli (Seafood)",
@@ -3273,12 +3273,12 @@
 "price": 620,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Khao Pad Kar Pao (Veg)",
@@ -3300,12 +3300,12 @@
 "price": 575,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Khao Pad Kar Pao (Seafood)",
@@ -3313,12 +3313,12 @@
 "price": 620,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Gra Pao Kai Dao Chicken",
@@ -3326,12 +3326,12 @@
 "price": 1050,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"chicken\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Nasi Dagang Fish",
@@ -3339,12 +3339,12 @@
 "price": 1070,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"fish\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Nasi Goreng Seafood",
@@ -3352,51 +3352,51 @@
 "price": 1070,
 "currency": "INR",
 "veg": "non-veg",
-"veg_source": "guessed",
+"veg_source": "inferred",
 "sec": "Food",
 "page": 21,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/a2464956dc7b4728b943240a5ff02880.jpg",
 "page_id": "ppy-p21-rice",
-"veg_basis": "printed meat word"
+"veg_basis": "the printed name names the protein (\"seafood\"), which is printed evidence of a non-vegetarian dish; the page prints no diet mark for this block."
 },
 {
 "item": "Caramel Ice Cream Bao",
 "dish": "Caramel Ice Cream Bao",
 "price": 395,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 22,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/c8b986dd9da37ab3c694b6246a83d498.jpg",
 "page_id": "ppy-p22-desserts",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Yuzu Cheese Cake",
 "dish": "Yuzu Cheese Cake",
 "price": 395,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 22,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/c8b986dd9da37ab3c694b6246a83d498.jpg",
 "page_id": "ppy-p22-desserts",
-"veg_basis": "printed protein in the name"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Honey Noodle With Ice Cream",
 "dish": "Honey Noodle With Ice Cream",
 "price": 425,
 "currency": "INR",
-"veg": "veg",
-"veg_source": "guessed",
+"veg": "unknown",
+"veg_source": "none",
 "sec": "Food",
 "page": 22,
 "page_url": "https://b.zmtcdn.com/data/menus/148/18429148/c8b986dd9da37ab3c694b6246a83d498.jpg",
 "page_id": "ppy-p22-desserts",
-"veg_basis": "inferred by us from the printed name; the menu prints no diet mark"
+"veg_basis": "no diet mark is printed on this page and the printed name carries no diet word - it lists ingredients, and an ingredient list does not state a diet. Left unknown rather than guessed."
 },
 {
 "item": "Chocolate Ball On Fire",
