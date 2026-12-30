@@ -2420,14 +2420,61 @@
   "hours": "Oct-Apr, morning or before sunset",
   "link": "https://www.google.com/maps/search/?api=1&query=Mushrif+National+Park&query_place_id=ChIJNTGXc_ZgXz4RNI-53wUH6kM",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Forest/ridge in FF2+GRG - Al Khawaneej St - Dubai, Ticketed (price not stated).",
   "state": "Dubai",
   "photo_file": "photos/dubai/mushrif-national-park-6ff2-grg-al-khawaneej-st-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJNTGXc_ZgXz4RNI-53wUH6kM",
+  "hours_week": {
+   "thu": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "AL KHAWANEEJ JOGGING TRACK",
@@ -2443,14 +2490,16 @@
   "hours": "After sunset",
   "link": "https://www.google.com/maps/search/?api=1&query=AL+KHAWANEEJ+JOGGING+TRACK&query_place_id=ChIJE_kcURJgXz4RPRVqZf-zJHg",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Monument in FR9+2HX - Al Khwaneej First - Al…, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/al-khawaneej-jogging-track-6fr9-2hx-al-khwaneej-first-al-khawaneej-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Dhow Wharfage",
@@ -2808,14 +2857,16 @@
   "hours": "Evening or night",
   "link": "https://www.google.com/maps/search/?api=1&query=Beach+walk+.+Mamzar&query_place_id=ChIJKWhWNdxbXz4RqbygyI18Xvo",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in W+GVJ - Al Mamzar Beach St - Al Mamzar -…, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/beach-walk-mamzar-886w-gvj-al-mamzar-beach-st-al-mamzar-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Umm Suqeim Park",
@@ -3376,14 +3427,16 @@
   "hours": "Late afternoon",
   "link": "https://www.google.com/maps/search/?api=1&query=Al+Mamzer+Beach&query_place_id=ChIJf0p9AXxbXz4RgzhbX6VLu7E",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Al Mamzer Beach - Al Mamzar - Dubai, Ticketed (price not stated).",
   "state": "Dubai",
   "photo_file": "photos/dubai/al-mamzer-beach-al-mamzer-beach-al-mamzar-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Al Mamzer Beach - Al Mamzar - Dubai"
+  "area_clean": "Al Mamzer Beach - Al Mamzar - Dubai",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Al Muteena Park",
@@ -8466,14 +8519,16 @@
   "hours": "Sunset",
   "link": "https://www.google.com/maps/search/?api=1&query=Kite+and+Surf+Beach&query_place_id=ChIJDfdhywZqXz4Rtq-HD4zbSyA",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Kite and Surf Beach - 57 - 57 Al Hadd St…, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/kite-and-surf-beach-kite-and-surf-beach-57-57-al-hadd-st-jumeira-third-jumeirah-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "La mer beach",
@@ -8489,14 +8544,16 @@
   "hours": "Winter, sunset",
   "link": "https://www.google.com/maps/search/?api=1&query=La+mer+beach&query_place_id=ChIJf8ZVAPhDXz4RXrmASakMieI",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in La mer beach - Jumeira First - Jumeirah -…, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/la-mer-beach-la-mer-beach-jumeira-first-jumeirah-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "La mer beach - Jumeira First - Jumeirah - Dubai"
+  "area_clean": "La mer beach - Jumeira First - Jumeirah - Dubai",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Mercato Beach",
@@ -8512,14 +8569,16 @@
   "hours": "Early morning or sunset",
   "link": "https://www.google.com/maps/search/?api=1&query=Mercato+Beach&query_place_id=ChIJP3syokBCXz4RQnGtNrYq2KI",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Mercato Beach - 152 4b St - Jumeira First…, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/mercato-beach-mercato-beach-152-4b-st-jumeira-first-jumeirah-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Grand Bur Dubai Masjid",
@@ -9028,14 +9087,16 @@
   "hours": "Early morning or sunset",
   "link": "https://www.google.com/maps/search/?api=1&query=Public+Beach&query_place_id=ChIJYfzDwERqXz4RPyIbM0jlWx8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Public Beach - Dubai, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/public-beach-public-beach-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Public Beach - Dubai"
+  "area_clean": "Public Beach - Dubai",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Al Safa Park",
@@ -9119,14 +9180,61 @@
   "hours": "Anytime",
   "link": "https://www.google.com/maps/search/?api=1&query=Terra+%7C+Expo+City+Dubai&query_place_id=ChIJ3fo9AfBzXz4RxPDDzYkwgE4",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Museum in Sidr Ave - Madinat Al Mataar - Expo City…, Ticketed (price not stated).",
   "state": "Dubai",
   "photo_file": "photos/dubai/terra-expo-city-dubai-sidr-ave-madinat-al-mataar-expo-city-dubai-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ3fo9AfBzXz4RxPDDzYkwgE4",
+  "hours_week": {
+   "thu": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Love Lake, Al Qudra",
@@ -9350,14 +9458,16 @@
   "hours": "Night",
   "link": "https://www.google.com/maps/search/?api=1&query=Umm+Suqeim+Night+Swimming+Beach%2C+Dubai&query_place_id=ChIJ16K-wGpqXz4RcRgLmYUUghA",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Umm Suqeim Night Swimming Beach, free.",
   "state": "Dubai",
   "photo_file": "photos/dubai/umm-suqeim-night-swimming-beach-dubai-umm-suqeim-night-swimming-beach.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Umm Suqeim Night Swimming Beach"
+  "area_clean": "Umm Suqeim Night Swimming Beach",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Miracle Garden Airplane Flowers",
@@ -9373,14 +9483,16 @@
   "hours": "Winter, at opening",
   "link": "https://www.google.com/maps/search/?api=1&query=Miracle+Garden+Airplane+Flowers&query_place_id=ChIJ63jgHq9vXz4RWF_Ex6bv8k0",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Garden in Unnamed Road - Arjan-DubailandAl - Al…, Ticketed (price not stated).",
   "state": "Dubai",
   "photo_file": "photos/dubai/miracle-garden-airplane-flowers-unnamed-road-arjan-dubailandal-al-barsha-south-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Zabeel Palace",
@@ -9396,14 +9508,16 @@
   "hours": "Morning or late afternoon",
   "link": "https://www.google.com/maps/search/?api=1&query=Zabeel+Palace&query_place_id=ChIJWQnUnqVCXz4RuFhIAP-PUGE",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Monument in Zaa'beel Palace St - Zaa'beel Second -…, Free to view.",
   "state": "Dubai",
   "photo_file": "photos/dubai/zabeel-palace-zaa-beel-palace-st-zaa-beel-second-za-abeel-dubai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Museum of Candy",

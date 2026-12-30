@@ -1729,14 +1729,16 @@
   "hours": "5-7 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Hussain+Sagar&query_place_id=ChIJa5sujFWXyzsRnU6EzGNTcCU",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Other, free.",
   "state": "Telangana",
   "category_source": "attraction-split: Wikipedia: heart-shaped lake in Hyderabad",
   "photo_file": "photos/hyderabad/hussain-sagar.webp",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured"
  },
  {
   "name": "Bhagyanagar Nandanavanam Park",
@@ -1819,14 +1821,89 @@
   "hours": "6-10 AM or 4-7 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Pala+Pitta+Cycling+Park&query_place_id=ChIJZZ-PrlSSyzsR6pQ5h7NnX-k",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park, Ticketed (price not stated).",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/pala-pitta-cycling-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJZZ-PrlSSyzsR6pQ5h7NnX-k",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "15:30",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Shri Shirdi Sai Baba Sansthan Trust",
@@ -1934,14 +2011,89 @@
   "hours": "5-9 AM or evenings",
   "link": "https://www.google.com/maps/search/?api=1&query=9th+Phase+Green+Park&query_place_id=ChIJ3060homRyzsR4FzloIro3QM",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/9th-phase-green-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ3060homRyzsR4FzloIro3QM",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "HUSSAIN SAGAR WEST PARK",
@@ -2205,14 +2357,89 @@
   "hours": "7-9 AM",
   "link": "https://www.google.com/maps/search/?api=1&query=Mahatma+Gandhi+Park+Manikonda&query_place_id=ChIJvwR7-DqUyzsR2U8vFxiCnZc",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/mahatma-gandhi-park-manikonda.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJvwR7-DqUyzsR2U8vFxiCnZc",
+  "hours_week": {
+   "thu": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Ameenpur Lake",
@@ -2654,14 +2881,89 @@
   "hours": "6-9 AM or after 5 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Shani+Temple&query_place_id=ChIJu6CVf62hyzsRwj2NccJe82s",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/shani-temple.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJu6CVf62hyzsRwj2NccJe82s",
+  "hours_week": {
+   "thu": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "19:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Karmanghat Hanuman Devastanam",
@@ -3767,14 +4069,89 @@
   "hours": "6-11:30 AM or 5-8:30 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Sree+Seetharamanjaneya+Swami+Devasthanam&query_place_id=ChIJM_qLC8-TyzsR8rY7aOL0NVg",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sree-seetharamanjaneya-swami-devasthanam.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Kondapur"
+  "area_clean": "Kondapur",
+  "resolved_place_id": "ChIJM_qLC8-TyzsR8rY7aOL0NVg",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Shri Kamakshi Ekambareshvarar Temple",
@@ -4196,14 +4573,89 @@
   "hours": "6-12 or 4-7 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Huda+Colony+Park&query_place_id=ChIJKytkS_OSyzsR8Iy8P4CtiL8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/huda-colony-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJKytkS_OSyzsR8Iy8P4CtiL8",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Kalyan Nagar Phase III Park",
@@ -4820,14 +5272,61 @@
   "hours": "After 3 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Thousand+Pillar+Temple&query_place_id=ChIJj3pXhJ1FMzoRtcoYHGxT6y8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/thousand-pillar-temple.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJj3pXhJ1FMzoRtcoYHGxT6y8",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "HMT Nagar park",
@@ -5549,14 +6048,89 @@
   "hours": "9:30-12 or 4-8 PM",
   "link": "https://www.google.com/maps/search/?api=1&query=Rajiv+Gandhi+Park&query_place_id=ChIJTT8G-ByiyzsRihyq-orjyVI",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/rajiv-gandhi-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJTT8G-ByiyzsRihyq-orjyVI",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Swami Vivekananda Park",
