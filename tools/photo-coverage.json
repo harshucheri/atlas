@@ -1,16 +1,21 @@
 {
 "generated": "computed by tools/photo_drawn.py",
 "totals": {
-"cities": 1588,
-"rows": 91623,
-"framed": 50080,
-"visible_frames": 46030,
+"cities": 1592,
+"rows": 91887,
+"framed": 50358,
+"visible_frames": 46090,
 "drawn": 82496,
-"cities_with_rows": 1574,
-"cities_drawing_a_picture": 1131,
-"cities_with_no_visible_frame": 42
+"cities_with_rows": 1578,
+"cities_drawing_a_picture": 1132,
+"cities_with_no_visible_frame": 46
 },
 "cities_with_frames_and_none_visible": [
+{
+"city": "manipal",
+"frames": 103,
+"rows": 104
+},
 {
 "city": "hubballi",
 "frames": 68,
@@ -20,6 +25,16 @@
 "city": "patiala",
 "frames": 53,
 "rows": 71
+},
+{
+"city": "kurukshetra",
+"frames": 50,
+"rows": 55
+},
+{
+"city": "phagwara",
+"frames": 44,
+"rows": 57
 },
 {
 "city": "bilaspur",
@@ -40,6 +55,11 @@
 "city": "ambala",
 "frames": 30,
 "rows": 30
+},
+{
+"city": "satara",
+"frames": 15,
+"rows": 48
 },
 {
 "city": "bahir-dar",
@@ -6050,10 +6070,10 @@
 {
 "city": "kosice",
 "rows": 68,
-"framed": 0,
-"visible_frames": 0,
+"framed": 66,
+"visible_frames": 60,
 "drawn": 61,
-"invisible_frames": 0
+"invisible_frames": 6
 },
 {
 "city": "kota-kinabalu",
@@ -6246,6 +6266,14 @@
 "visible_frames": 0,
 "drawn": 11,
 "invisible_frames": 0
+},
+{
+"city": "kurukshetra",
+"rows": 55,
+"framed": 50,
+"visible_frames": 0,
+"drawn": 0,
+"invisible_frames": 50
 },
 {
 "city": "kusadasi",
@@ -7118,6 +7146,14 @@
 "visible_frames": 2,
 "drawn": 86,
 "invisible_frames": 0
+},
+{
+"city": "manipal",
+"rows": 104,
+"framed": 103,
+"visible_frames": 0,
+"drawn": 0,
+"invisible_frames": 103
 },
 {
 "city": "mantua",
@@ -9072,6 +9108,14 @@
 "invisible_frames": 6
 },
 {
+"city": "phagwara",
+"rows": 57,
+"framed": 44,
+"visible_frames": 0,
+"drawn": 0,
+"invisible_frames": 44
+},
+{
 "city": "philadelphia",
 "rows": 99,
 "framed": 3,
@@ -10614,6 +10658,14 @@
 "visible_frames": 6,
 "drawn": 37,
 "invisible_frames": 0
+},
+{
+"city": "satara",
+"rows": 48,
+"framed": 15,
+"visible_frames": 0,
+"drawn": 0,
+"invisible_frames": 15
 },
 {
 "city": "savannah",
