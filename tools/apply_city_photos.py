@@ -23,6 +23,7 @@ Exit 2 on a bad argument or unreadable file, 3 when the patch is refused, 0 othe
 import argparse
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -32,6 +33,7 @@ import photo_band_gate
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = os.environ.get('ATLAS_PHOTOS', '/tmp/atlas-photos')
 CLASSES = ('wrong-venue', 'no-room-frame', 'no-venue-frame')
+PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 
 
 def main(argv):
@@ -119,17 +121,34 @@ def main(argv):
     for f, reason in overridden:
         print('band override: %s - %s' % (f, reason))
 
-    # 2. the rows, keyed on link
+    # 2. the rows, keyed on the place id first and the link second
+    # 31 Dec: Portland's 25 rows arrived with the query string decoded - an apostrophe as ' where
+    # the file holds %27, a pipe as | where it holds %7C - so an exact-link key matched none of
+    # them while every place id matched exactly one row. The place id is the stable identity; the
+    # link is a spelling of it, and a URL has more than one legal spelling.
     by = {}
+    by_pid = {}
     for i, r in enumerate(rows):
         by.setdefault(r.get('link'), []).append(i)
+        m = PLACE_ID.search(r.get('link') or '')
+        if m:
+            by_pid.setdefault(m.group(1), []).append(i)
+    matched_by_id = 0
     changed = 0
     already = 0
     replaced = 0
     for p in patch:
-        idxs = by.get(p['link'], [])
+        idxs = []
+        _pid = (p.get('place_id') or '').strip()
+        if _pid:
+            idxs = by_pid.get(_pid, [])
+        if not idxs:
+            idxs = by.get(p['link'], [])
+        elif by.get(p['link'], []) != idxs:
+            matched_by_id += 1
         if len(idxs) != 1:
-            print('REFUSING: link matches %d rows: %s' % (len(idxs), p['name']), file=sys.stderr)
+            print('REFUSING: %s matches %d rows in the file, by place id and by link'
+                  % (p['name'], len(idxs)), file=sys.stderr)
             return 3
         if not p['photo_file'].startswith('photos/' + a.city + '/'):
             print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
@@ -189,6 +208,9 @@ def main(argv):
         blanks.append({'idx': i, 'link': r.get('link'), 'name': r.get('name'), 'kind': r.get('kind'),
                        'blank_class': tok if tok in CLASSES else '', 'reason': reason})
 
+    if matched_by_id:
+        print('%d row(s) matched by place id where the patch link is not the file link verbatim'
+              % matched_by_id)
     if a.replace_frames:
         print('patch rows %d, replaced %d, already the same path %d, blanks %d'
               % (len(patch), replaced, already, len(blanks)))
