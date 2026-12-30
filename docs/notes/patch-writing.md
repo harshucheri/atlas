@@ -231,6 +231,12 @@ reads `reverify: <why>` rather than `held (<kind>): <why>`. Every other kind is 
 that carries a week, whether the week comes from the patch or is already on the row, because a
 week beside a hold is worse than either alone - the row looks verified and is not. `reverify` on a
 row with no week is refused too: there is nothing to doubt.
+
+A patch may not reach one row twice, and may not choose between two. Two patch rows that resolve to
+the same row are refused and both are named: the second write lands where the first did and the run
+still counts two changes, so its success number cannot be wrong. One patch row that matches more
+than one row is refused too, unless its name singles out exactly one of them - a link that names two
+rows is a question, not a key, and a name settles it only when it settles it.
 `apply_hours.py` writes `hours_hold` and a `held (<kind>): <why>` note onto the row, counts it as
 a row the run wrote, and touches the file so a batch of nothing but holds still saves.
 

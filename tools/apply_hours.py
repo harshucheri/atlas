@@ -145,6 +145,13 @@ for pr in d['rows']:
         cand = [x for x in rows if x.get('name')==pr['name']]
     if not cand:
         missing.append(pr.get('name') or pr['link']); continue
+    # When a link names more than one row, the name is the only other fact that can settle which
+    # one this is - but only when it settles it. Two rows that share a link and a name stay a
+    # refusal, because then nothing on the patch distinguishes them.
+    if len(cand) > 1 and (pr.get('name') or '').strip():
+        _byname = [x for x in cand if (x.get('name') or '').strip() == (pr.get('name') or '').strip()]
+        if len(_byname) == 1:
+            cand = _byname
     # One patch row, more than one possible target: the applier cannot know which row the week
     # belongs to, and picking one is a guess dressed as a write. Refuse and name them.
     if len(cand) > 1:
