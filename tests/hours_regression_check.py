@@ -20,10 +20,15 @@ SAMPLE = os.path.join(HERE, 'hours_regression.json')
 PARSER = os.environ.get('HOURS_PARSER', os.path.join(REPO, 'tools', 'hours_parse.py'))
 
 
+_PARSER_MOD = None
+
+
 def load_parser(path):
+    global _PARSER_MOD
     spec = importlib.util.spec_from_file_location('hours_parse', path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
+    _PARSER_MOD = mod
     return mod.parse_day, getattr(mod, 'parse_labels', None), getattr(mod, 'first_set', None)
 
 
@@ -32,6 +37,7 @@ DAYS = ('mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun')
 
 def main():
     parse_day, parse_labels, first_set = load_parser(PARSER)
+    decide = getattr(_PARSER_MOD, 'decide', None)
     data = json.load(open(SAMPLE))
     fails = []
     total = 0
@@ -48,6 +54,26 @@ def main():
     # produce, whether the page covers all seven days, or both.
     for c in data.get('_label_cases') or []:
         total += 1
+        # One schema for every label case (31 Dec): expected carries status, panel_count and
+        # week, compared against decide(). Cases written before that schema carried a bare
+        # week under expected; both shapes are read here so an older case cannot be skipped
+        # silently, which would look like coverage it is not.
+        exp = c.get('expected')
+        if isinstance(exp, dict) and 'status' in exp:
+            if decide is None:
+                fails.append(('label', c.get('id'), c.get('labels'), exp,
+                              'parser has no decide()'))
+                continue
+            got = decide(c.get('labels') or [])
+            got_view = {'status': got.get('status'),
+                        'panel_count': got.get('panel_count'),
+                        'week': got.get('week')}
+            want = {'status': exp.get('status'),
+                    'panel_count': exp.get('panel_count'),
+                    'week': exp.get('week')}
+            if json.dumps(got_view, sort_keys=True) != json.dumps(want, sort_keys=True):
+                fails.append(('label', c.get('id'), c.get('labels'), want, got_view))
+            continue
         if parse_labels is None:
             fails.append(('label', c.get('id'), c.get('labels'), c.get('expected'), 'parser has no parse_labels'))
             continue

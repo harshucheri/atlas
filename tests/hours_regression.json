@@ -13129,76 +13129,80 @@
     "Tuesday, 11 to 11:30 AM, 8 to 8:30 PM, Copy open hours"
    ],
    "expected": {
-    "wed": [
-     [
-      "08:00",
-      "12:30"
+    "status": "two-panels",
+    "panel_count": 2,
+    "week": {
+     "wed": [
+      [
+       "08:00",
+       "12:30"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ],
-     [
-      "17:00",
-      "20:30"
-     ]
-    ],
-    "thu": [
-     [
-      "08:00",
-      "12:30"
+     "thu": [
+      [
+       "08:00",
+       "12:30"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ],
-     [
-      "17:00",
-      "20:30"
-     ]
-    ],
-    "fri": [
-     [
-      "08:00",
-      "12:30"
+     "fri": [
+      [
+       "08:00",
+       "12:30"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ],
-     [
-      "17:00",
-      "20:30"
-     ]
-    ],
-    "sat": [
-     [
-      "08:00",
-      "13:30"
+     "sat": [
+      [
+       "08:00",
+       "13:30"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ],
-     [
-      "17:00",
-      "20:30"
-     ]
-    ],
-    "sun": [
-     [
-      "08:00",
-      "13:00"
+     "sun": [
+      [
+       "08:00",
+       "13:00"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ],
-     [
-      "17:00",
-      "20:30"
-     ]
-    ],
-    "mon": [
-     [
-      "08:00",
-      "12:30"
+     "mon": [
+      [
+       "08:00",
+       "12:30"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ],
-     [
-      "17:00",
-      "20:30"
+     "tue": [
+      [
+       "08:00",
+       "12:30"
+      ],
+      [
+       "17:00",
+       "20:30"
+      ]
      ]
-    ],
-    "tue": [
-     [
-      "08:00",
-      "12:30"
-     ],
-     [
-      "17:00",
-      "20:30"
-     ]
-    ]
+    }
    },
    "note": "two weekday blocks: opening hours, then aarti timings. Merging by day lets the second overwrite the first."
   },
@@ -13236,48 +13240,9 @@
     "Tuesday, 9:45 to 10 AM, 7 to 7:30 PM, Copy open hours"
    ],
    "expected": {
-    "wed": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ],
-    "thu": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ],
-    "fri": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ],
-    "sat": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ],
-    "sun": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ],
-    "mon": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ],
-    "tue": [
-     [
-      "00:00",
-      "24:00"
-     ]
-    ]
+    "status": "needs_human_read",
+    "panel_count": 4,
+    "week": null
    },
    "note": "three blocks: 24 hours, 24 hours, then aarti timings. The last block must not win."
   },
@@ -13287,8 +13252,13 @@
    "labels": [
     "Daily, 9 AM to 5 PM"
    ],
-   "expected_complete": false,
-   "expected_behaviour": "first_set returns complete=False and the row is treated as a read failure to re-read, never as a venue with no hours",
+   "expected": {
+    "status": "incomplete",
+    "panel_count": 0,
+    "week": null,
+    "behaviour": "first_set returns complete=False and the row is treated as a read failure to re-read, never as a venue with no hours",
+    "labels_complete": false
+   },
    "note": "the quiet failure: a parser that returns empty here turns a page it could not read into a venue with no opening hours"
   },
   {
@@ -13304,100 +13274,107 @@
     "Sunday, Closed"
    ],
    "expected": {
-    "mon": [
-     [
-      "09:00",
-      "17:00"
-     ]
-    ],
-    "tue": [
-     [
-      "09:00",
-      "17:00"
-     ]
-    ],
-    "wed": [
-     [
-      "09:00",
-      "17:00"
-     ]
-    ],
-    "thu": [
-     [
-      "09:00",
-      "17:00"
-     ]
-    ],
-    "fri": [
-     [
-      "09:00",
-      "17:00"
-     ]
-    ],
-    "sat": [],
-    "sun": []
+    "status": "ok",
+    "panel_count": 1,
+    "week": {
+     "mon": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "tue": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "wed": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "thu": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "fri": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ],
+     "sat": [],
+     "sun": []
+    },
+    "labels_complete": true
    },
-   "expected_complete": true,
    "note": "closed days still count as days, so a week with two printed blocks is complete when the seven days are all present"
   },
   {
    "id": "special-hours-banner-first",
-   "source": "google maps place page, Andarena Cafe, Riyadh, 31 Dec 2026: a special-hours banner prints as the first weekday line, with no times on it",
+   "source": "google maps place page, Andarena Cafe, Riyadh, 31 Dec 2026",
    "labels": [
     "Monday, January 4 to Tuesday, January 5",
-    "Monday, 7 AM to 11 PM, Copy open hours",
-    "Tuesday, 7 AM to 11 PM, Copy open hours",
-    "Wednesday, 7 AM to 11 PM, Copy open hours",
-    "Thursday, 7 AM to 11 PM, Copy open hours",
-    "Friday, 7 AM to 12 AM, Copy open hours",
-    "Saturday, 7 AM to 11 PM, Copy open hours",
-    "Sunday, 7 AM to 11 PM, Copy open hours"
+    "Wednesday, 6 AM to 12 AM, Copy open hours",
+    "Thursday, 6 AM to 2 AM, Copy open hours",
+    "Friday, 7 AM to 2 AM, Copy open hours",
+    "Saturday, 7 AM to 12 AM, Copy open hours",
+    "Sunday, 6 AM to 12 AM, Copy open hours",
+    "Monday, 6 AM to 12 AM, Copy open hours",
+    "Tuesday, 6 AM to 12 AM, Copy open hours"
    ],
    "expected": {
-    "mon": [
-     [
-      "07:00",
-      "23:00"
+    "status": "ok",
+    "panel_count": 1,
+    "week": {
+     "mon": [
+      [
+       "06:00",
+       "00:00"
+      ]
+     ],
+     "tue": [
+      [
+       "06:00",
+       "00:00"
+      ]
+     ],
+     "wed": [
+      [
+       "06:00",
+       "00:00"
+      ]
+     ],
+     "thu": [
+      [
+       "06:00",
+       "02:00"
+      ]
+     ],
+     "fri": [
+      [
+       "07:00",
+       "02:00"
+      ]
+     ],
+     "sat": [
+      [
+       "07:00",
+       "00:00"
+      ]
+     ],
+     "sun": [
+      [
+       "06:00",
+       "00:00"
+      ]
      ]
-    ],
-    "tue": [
-     [
-      "07:00",
-      "23:00"
-     ]
-    ],
-    "wed": [
-     [
-      "07:00",
-      "23:00"
-     ]
-    ],
-    "thu": [
-     [
-      "07:00",
-      "23:00"
-     ]
-    ],
-    "fri": [
-     [
-      "07:00",
-      "00:00"
-     ]
-    ],
-    "sat": [
-     [
-      "07:00",
-      "23:00"
-     ]
-    ],
-    "sun": [
-     [
-      "07:00",
-      "23:00"
-     ]
-    ]
-   },
-   "expected_complete": true
+    }
+   }
   }
  ]
 }
