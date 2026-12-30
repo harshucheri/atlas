@@ -18,6 +18,37 @@ apply = '--apply' in sys.argv
 # agree with the file in front of us: same number of rows, and the row at each patched index
 # carrying the name the patch expects. The per-row name check below would catch a moved row
 # one at a time; this catches it once, before a single write, and says which sha it compared.
+# 30 Dec: six patches from yesterday sit on disk superseded by the regenerated set. A patch cut
+# at an older sha can still pass a row-count check when its city has not changed since, so the
+# manifest is the authority: when one is supplied, this patch has to be named in it and its sha
+# has to be the manifest's. Without a manifest the patch's own sha is the only thing checked,
+# and the run says so.
+_manifest_path = None
+for _i, _a in enumerate(sys.argv):
+    if _a == '--manifest' and _i + 1 < len(sys.argv):
+        _manifest_path = sys.argv[_i + 1]
+if _manifest_path:
+    _m = json.load(open(_manifest_path, encoding='utf-8'))
+    _msha = (_m.get('sha') or '').strip()
+    import re as _re
+
+    def _stem(n):
+        return _re.sub(r'-[0-9a-f]{8}\.json$', '.json', n or '')
+
+    _names = {_stem(f.get('file')) for f in (_m.get('files') or [])}
+    _base = os.path.basename(patch_path)
+    if _stem(_base) not in _names:
+        print('REFUSING: %s is not named in the manifest %s - it is not the patch this delivery '
+              'ships' % (_base, os.path.basename(_manifest_path)), file=sys.stderr)
+        sys.exit(3)
+    if _msha and not (patch.get('sha') or '').startswith(_msha[:7]):
+        print('REFUSING: the manifest is cut at %s and this patch says %s'
+              % (_msha[:9], (patch.get('sha') or 'nothing')[:9]), file=sys.stderr)
+        sys.exit(3)
+    print('manifest %s names this patch at %s' % (os.path.basename(_manifest_path), _msha[:9]))
+else:
+    print('no manifest supplied: checking this patch against its own sha only')
+
 _sha = (patch.get('sha') or '').strip()
 if _sha:
     try:
