@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Apply a bulk photo patch: rows matched by their Google place id, given a frame.
 
+A slice is 200 to 2,000 rows and may span cities: every row carries its own city
+slug, or falls back to the slice's city when it has none. The applier groups by
+city internally and applies each city file separately.
+
 A bulk frame is a fallback, so the applier refuses more than it accepts:
 
   - a row the patch's city file does not hold exactly once for that place id;
@@ -8,22 +12,34 @@ A bulk frame is a fallback, so the applier refuses more than it accepts:
     by a bulk one, and the row is counted and left alone;
   - a patch whose name does not normalise to the row's name (a place id that
     resolves to a different venue is a wrong frame, not a rename);
-  - a photo_file whose basename is not the slug the row's own name produces;
-  - a file that is missing, is not a readable webp, is smaller than 800x500,
-    or whose real dimensions disagree with the width/height the patch claims.
+  - a photo_file whose basename is not the slug the row's own name produces, or
+    that sits outside photos/<city>/;
+  - a frame that will not download, will not decode, or comes back smaller than
+    800x500 once it is on disk.
+
+A frame that is not already in the photos repo is downloaded from the row's
+source_url and converted to webp here, so a slice travels as JSON alone. The
+dimensions the patch claims are never trusted: the file's own bytes are measured
+after the download, and that is what the gate and the log use.
 
 Only photo_file, photo_source and photo_bulk are written; every other key on
-the row must come out of the run byte-identical.
+the row must come out of the run byte-identical. Every applied row is appended to
+tools/photo-bulk-log.jsonl with its source URL, bytes on disk, real dimensions
+and a sha256, so a wrong frame can be traced and pulled.
 
 Usage:
-  tools/apply_photo_patch.py patch.json [patch.json ...] [--apply] [--photos DIR]
-Exit 2 on a bad argument, 3 when a patch is refused, 0 otherwise.
+  tools/apply_photo_patch.py patch.json [patch.json ...] [--apply] [--photos DIR] [--allow-small]
+Exit 2 on a bad argument, 3 when a slice is refused, 0 otherwise.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
 import sys
+import tempfile
+import time
+import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
@@ -32,7 +48,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = '/tmp/atlas-photos'
 PLACE_ID = re.compile(r'place_id[=:]([A-Za-z0-9_-]{10,})')
 MIN_W, MIN_H = 800, 500
+MIN_ROWS, MAX_ROWS = 200, 2000
 FIELDS = ('photo_file', 'photo_source', 'photo_bulk')
+LOG = os.path.join(REPO, 'tools', 'photo-bulk-log.jsonl')
+UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
+      '(KHTML, like Gecko) Chrome/126.0 Safari/537.36')
 
 
 def place_id(link):
@@ -49,7 +69,7 @@ def norm(name):
 
 
 def image_size(path):
-    """Return (w, h) from the webp header, or None if it is not a readable webp."""
+    """Return (w, h) from the file's own bytes, or None if it is not a readable webp."""
     try:
         from PIL import Image
     except ImportError:
@@ -63,22 +83,71 @@ def image_size(path):
         return None
 
 
+def fetch(url, dest):
+    """Download url and write it to dest as webp. Returns (ok, reason, w, h)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return False, 'Pillow is not available here, so no frame can be converted', 0, 0
+    if not url:
+        return False, 'no source_url and no file on disk', 0, 0
+    tmp = None
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': UA})
+        with urllib.request.urlopen(req, timeout=45) as r:
+            blob = r.read()
+        if len(blob) < 4096:
+            return False, 'the download is %d bytes, too small to be a frame' % len(blob), 0, 0
+        fd, tmp = tempfile.mkstemp(suffix='.img')
+        os.close(fd)
+        with open(tmp, 'wb') as f:
+            f.write(blob)
+        with Image.open(tmp) as im:
+            w, h = im.size
+            if w < MIN_W or h < MIN_H:
+                return False, 'the source is %dx%d, under %dx%d' % (w, h, MIN_W, MIN_H), w, h
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            im.convert('RGB').save(dest, 'WEBP', quality=82, method=4)
+        return True, '', w, h
+    except Exception as e:
+        return False, 'the download failed: %s' % (str(e)[:120],), 0, 0
+    finally:
+        if tmp and os.path.exists(tmp):
+            os.unlink(tmp)
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('patch', nargs='+')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--photos', default=PHOTOS)
+    ap.add_argument('--allow-small', action='store_true')
     a = ap.parse_args(argv[1:])
 
-    per_city = {}
+    per_city, total = {}, 0
     for f in a.patch:
         d = json.load(open(f, encoding='utf-8'))
-        city = (d.get('city') or '').strip()
         rows = d.get('rows') or []
-        if not city or not rows:
-            print('REFUSING: %s names no city or carries no rows' % f, file=sys.stderr)
+        default_city = (d.get('city') or '').strip()
+        if not rows:
+            print('REFUSING: %s carries no rows' % f, file=sys.stderr)
             return 3
-        per_city.setdefault(city, []).extend((r, f) for r in rows)
+        for r in rows:
+            city = (r.get('city') or default_city or '').strip()
+            if not city:
+                print('REFUSING: %s has a row with no city, and the slice names none' % f,
+                      file=sys.stderr)
+                return 3
+            per_city.setdefault(city, []).append((r, f))
+            total += 1
+    if total > MAX_ROWS:
+        print('REFUSING: %d rows is over the %d-row slice ceiling' % (total, MAX_ROWS),
+              file=sys.stderr)
+        return 3
+    if total < MIN_ROWS and not a.allow_small:
+        print('REFUSING: %d rows is under the %d-row slice floor; pass --allow-small for a test slice'
+              % (total, MIN_ROWS), file=sys.stderr)
+        return 3
 
     problems, plans = [], {}
     for city, items in sorted(per_city.items()):
@@ -115,17 +184,18 @@ def main(argv):
                 problems.append('%s: photo_file %r is outside photos/%s/' % (city, pf, city))
                 continue
             disk = os.path.join(a.photos, city, base)
+            if not os.path.exists(disk):
+                ok, why, w, h = fetch((want.get('source_url') or '').strip(), disk)
+                if not ok:
+                    problems.append('%s: %s - %s' % (city, base, why))
+                    continue
             size = image_size(disk)
             if not size:
-                problems.append('%s: %s is missing or not a readable webp' % (city, base))
+                problems.append('%s: %s is not a readable webp after download' % (city, base))
                 continue
             w, h = size
             if w < MIN_W or h < MIN_H:
                 problems.append('%s: %s is %dx%d, under %dx%d' % (city, base, w, h, MIN_W, MIN_H))
-                continue
-            if want.get('width') and want.get('height') and (want['width'], want['height']) != (w, h):
-                problems.append('%s: %s is %dx%d, the patch claims %sx%s'
-                                % (city, base, w, h, want.get('width'), want.get('height')))
                 continue
     if problems:
         for pr in problems[:25]:
@@ -133,6 +203,7 @@ def main(argv):
         print('REFUSING: %d problem(s); nothing was written' % len(problems), file=sys.stderr)
         return 3
 
+    log = []
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         filled = framed = 0
         for want, f in items:
@@ -149,11 +220,26 @@ def main(argv):
             if before != after:
                 print('REFUSING: a row outside %s changed; nothing written' % (FIELDS,), file=sys.stderr)
                 return 3
+            disk = os.path.join(a.photos, city, os.path.basename(row['photo_file']))
+            with open(disk, 'rb') as fh:
+                blob = fh.read()
+            w, h = image_size(disk)
+            log.append({'city': city, 'place_id': pid, 'name': row.get('name'),
+                        'photo_file': row['photo_file'],
+                        'source_url': (want.get('source_url') or '').strip(),
+                        'width': w, 'height': h, 'bytes': len(blob),
+                        'sha256': hashlib.sha256(blob).hexdigest()[:16],
+                        'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
             filled += 1
         print('%-16s patch %3d  filled %3d  already framed %3d  rows %d'
               % (city, len(items), filled, framed, len(rows)))
         if a.apply and filled:
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
+    if a.apply and log:
+        with open(LOG, 'a', encoding='utf-8') as f:
+            for rec in log:
+                f.write(json.dumps(rec, ensure_ascii=False) + '\n')
+        print('logged %d row(s) to %s' % (len(log), os.path.relpath(LOG, REPO)))
     print('dry run; nothing written' if not a.apply else 'written')
     return 0
 
