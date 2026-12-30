@@ -108,6 +108,12 @@ print('row %d %s: stored items %d' % (idx, row['name'], old_items))
 
 # The keys this applier consumes. A patch row carrying anything else is a
 # failure, not a skip: a field nobody reads is a field the lane thinks landed.
+# Fields where "absent from the patch row" is a meaningful state and not "leave what was
+# there". A patch says a mark is now none, a price flag no longer applies, a pour size is
+# gone. The carry in merge_item exists so a reissue does not drop provenance the lane never
+# mentioned; for these it would instead restore a value the patch deliberately removed.
+STATABLE = ('printed_mark', 'veg_basis', 'price_flag', 'price_alts', 'size',
+            'jain', 'vegan', 'gluten_free', 'egg', 'retail', 'seasonal', 'chefs_special')
 CONSUMED = {'dish', 'name', 'price', 'currency', 'veg', 'veg_source', 'veg_basis',
             'sec', 'page_index', 'page_id', 'page_url', 'printed_name', 'block',
             # Coffee Island tags retail packs and seasonal items on the row; the
@@ -223,12 +229,13 @@ for e in patch['rows']:
         items[-1]['note'] = e['note']
     if e.get('row_note'):
         items[-1]['note'] = e['row_note']
-    # A patch that states a mark states it even when the answer is 'none'. merge_item
-    # carries any key the new item does not mention, so without this the old mark came
-    # back and a correction that removed one could not land - Coast Cafe's 35 and The Big
+    # A patch that states a field states it even when the answer is empty. merge_item
+    # carries any key the new item does not mention, so without this the old value came
+    # back and a correction that removed it could not land - Coast Cafe's 35 and The Big
     # Tree's 64 both wrote nothing but a reordering until this existed.
-    if 'printed_mark' in e:
-        items[-1]['_mark_stated'] = True
+    for _f in STATABLE:
+        if _f in e:
+            items[-1]['_stated_' + _f] = True
     if e.get('printed_mark') and e['printed_mark'] != 'none':
         # 30 Dec: the lane writes 'nonveg' on some patches and 'non-veg' on others for the
         # same printed mark. The app stores one value; normalising here keeps the record
@@ -312,9 +319,18 @@ for it in (row.get('menu') or []):
         old_by_name[k] = it
 def _merge(old, new):
     out = merge_item(old, new)
-    if new.get('_mark_stated') and 'printed_mark' not in new:
-        out.pop('printed_mark', None)
-    out.pop('_mark_stated', None)
+    for _f in STATABLE:
+        if new.get('_stated_' + _f) and _f not in new:
+            out.pop(_f, None)
+    # A legacy page pointer is provenance for the read it came from. When the patch says
+    # which page this row was read from now, the old 'pg' points at a different page of a
+    # different read - Brewocrat carried 41 of them, none agreeing with the row's own page
+    # index. It is dropped rather than carried, because a pointer that contradicts the row
+    # beside it is worse than no pointer.
+    if new.get('page_url') or new.get('page_id'):
+        out.pop('pg', None)
+    for _k in [k for k in out if k.startswith('_stated_')]:
+        out.pop(_k, None)
     return out
 
 
