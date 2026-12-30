@@ -41,6 +41,10 @@ def main(argv):
     ap.add_argument('blanks')
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--allow-band', action='append', default=[])
+    # A re-pick that changes a path is a replacement, not a fill: the row already carries a
+    # frame and the patch names a different one. Off by default, because a fill must never
+    # overwrite a curated frame by accident.
+    ap.add_argument('--replace-frames', action='store_true')
     a = ap.parse_args(argv[1:])
 
     allowed = {}
@@ -120,6 +124,8 @@ def main(argv):
     for i, r in enumerate(rows):
         by.setdefault(r.get('link'), []).append(i)
     changed = 0
+    already = 0
+    replaced = 0
     for p in patch:
         idxs = by.get(p['link'], [])
         if len(idxs) != 1:
@@ -129,6 +135,22 @@ def main(argv):
             print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
             return 3
         r = rows[idxs[0]]
+        if a.replace_frames:
+            # Only rows the patch names are touched, and the old path is kept on the row so the
+            # change is legible: a frame that moves is a decision, not a silent re-point.
+            old = (r.get('photo_file') or '').strip()
+            if not old:
+                print('REFUSING: --replace-frames but %r carries no frame to replace'
+                      % r['name'], file=sys.stderr)
+                return 3
+            if old == p['photo_file']:
+                already += 1
+                continue
+            r['photo_file_was'] = old
+            r['photo_file'] = p['photo_file']
+            replaced += 1
+            changed += 1
+            continue
         if r.get('photo_file'):
             print('REFUSING: row already framed: %s' % r['name'], file=sys.stderr)
             return 3
@@ -167,8 +189,12 @@ def main(argv):
         blanks.append({'idx': i, 'link': r.get('link'), 'name': r.get('name'), 'kind': r.get('kind'),
                        'blank_class': tok if tok in CLASSES else '', 'reason': reason})
 
-    print('patch rows %d, framed %d, blanks %d, covered %d of %d'
-          % (len(patch), changed, len(blanks), changed + len(blanks), len(rows)))
+    if a.replace_frames:
+        print('patch rows %d, replaced %d, already the same path %d, blanks %d'
+              % (len(patch), replaced, already, len(blanks)))
+    else:
+        print('patch rows %d, framed %d, blanks %d, covered %d of %d'
+              % (len(patch), changed, len(blanks), changed + len(blanks), len(rows)))
     if changed == 0:
         print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
               file=sys.stderr)
