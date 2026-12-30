@@ -121,6 +121,11 @@ def main(argv):
 
     # 3. the blanks
     blanks = []
+    # The blanks arrive two ways: a dict keyed by the row's index (earlier cities) and a list of
+    # rows carrying their own idx (Lima onwards). Accepting only the first made the applier crash
+    # on the second, so it is normalised here rather than left for the next city to discover.
+    if isinstance(blanks_in, list):
+        blanks_in = {str(b['idx']): b for b in blanks_in if isinstance(b, dict) and 'idx' in b}
     patch_links = {p['link'] for p in patch}
     for k, v in sorted(blanks_in.items(), key=lambda x: int(x[0])):
         i = int(k)
