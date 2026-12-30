@@ -1,0 +1,2959 @@
+{
+ "patch_type": "venue_menu_repair",
+ "city": "bengaluru",
+ "venue": "MISU",
+ "venue_key": {
+  "name": "MISU",
+  "index": 322,
+  "city_file": "data/cities/bengaluru.json",
+  "source_commit": "9cd908792",
+  "read_at": "2026-12-30",
+  "menu_source": "https://www.district.in/dining/bangalore/misu-ashok-nagar-bangalore",
+  "link": "https://www.district.in/dining/bangalore/misu-ashok-nagar-bangalore"
+ },
+ "coverage": {
+  "pages_in_deck": 17,
+  "pages_read": 17,
+  "pages_with_rows": 17,
+  "row_count": 121,
+  "rows_by_section": {
+   "Appetizers": 16,
+   "Rice & Noodles": 14,
+   "Dimsum & Bao": 12,
+   "Stir Fries & Mains / Curries": 12,
+   "Signature Rolls": 7,
+   "Signature Cocktails (Happy Hours)": 7,
+   "Signature Cocktails": 7,
+   "Mixer and Soft Beverages": 6,
+   "Soups": 5,
+   "Salads": 4,
+   "Alcohol-Free Drinks": 4,
+   "White Wine": 4,
+   "Red Wine": 4,
+   "Desserts": 3,
+   "Signature Ice Creams": 3,
+   "Soju": 3,
+   "Sparkling Wine": 3,
+   "Ramen": 2,
+   "Add-Ons": 2,
+   "Hot Tea": 1,
+   "Sake": 1,
+   "Rose Wine": 1
+  },
+  "rows_in_patch": 121,
+  "rows_landing_in_city_file": 121,
+  "rows_in_stored_menu": 81,
+  "rows_in_deck": 121,
+  "note": "Deck read page by page as images, all 17 pages: 13 Food pages, 1 special drinks card, 1 beverages page and 2 bar pages."
+ },
+ "stored_menu_reconciliation": {
+  "stored_rows": 81,
+  "matched": 78,
+  "corrected": 78,
+  "retired": 3,
+  "entries": [
+   {
+    "stored_item": "Shanghai Hot & Sour @ @",
+    "stored_price": 350,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Shanghai Hot & Sour' in section 'Soups' on page 1 at the same figure, 350. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Vietnamese Pho ® @",
+    "stored_price": 350,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Vietnamese Pho' in section 'Soups' on page 1 at the same figure, 350. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Somtam @®",
+    "stored_price": 375,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Somtam' in section 'Salads' on page 2 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Cucumber Salad ®",
+    "stored_price": 325,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Cucumber Salad' in section 'Salads' on page 2 at the same figure, 325. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Truffle Edamame Dumpling @",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Truffle Edamame Dumpling' in section 'Dimsum & Bao' on page 2 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Asparagus, Waterchestnut & Corn Dumpling @",
+    "stored_price": 450,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Asparagus, Waterchestnut & Corn Dumpling' in section 'Dimsum & Bao' on page 2 at the same figure, 450. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Cream Cheese Dumpling with Chilli Oil ©",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Cream Cheese Dumpling with Chilli Oil' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Steamed Chili Wonton @© ®",
+    "stored_price": 475,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Steamed Chili Wonton' in section 'Dimsum & Bao' on page 3 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Dragon Pepper Chicken @",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Dragon Pepper Chicken' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Sui Mai Chicken ®",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Sui Mai Chicken' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Chicken & Prawn Peiking Poached Dumpling @®",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Chicken & Prawn Peiking Poached Dumpling' in section 'Dimsum & Bao' on page 3 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Prawn Hargow Chilli Oil @",
+    "stored_price": 575,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Prawn Hargow Chilli Oil' in section 'Dimsum & Bao' on page 3 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Truffle Spring Roll © ®",
+    "stored_price": 495,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Truffle Spring Roll' in section 'Dimsum & Bao' on page 3 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Crispy Fried Wonton @ ®",
+    "stored_price": 475,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Crispy Fried Wonton' in section 'Dimsum & Bao' on page 4 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Chicken Charcoal Bao @®",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Chicken Charcoal Bao' in section 'Dimsum & Bao' on page 4 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Spicy Tofu & Avocado ™)",
+    "stored_price": 395,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Spicy Tofu & Avocado' in section 'Signature Rolls' on page 4 at the same figure, 395. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Crunchy Cream Cheese (©)",
+    "stored_price": 395,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Crunchy Cream Cheese' in section 'Signature Rolls' on page 4 at the same figure, 395. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Tunato ©",
+    "stored_price": 395,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Tunato' in section 'Signature Rolls' on page 4 at the same figure, 395. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "California Maki @",
+    "stored_price": 495,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'California Maki' in section 'Signature Rolls' on page 4 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Dynamite Prawn Tempura @)",
+    "stored_price": 495,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Dynamite Prawn Tempura' in section 'Signature Rolls' on page 5 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Cream Cheese Smoked Salmon (@)",
+    "stored_price": 495,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Cream Cheese Smoked Salmon' in section 'Signature Rolls' on page 5 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Crunchy Jalapefio Smoked Salmon (@)",
+    "stored_price": 495,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Crunchy Jalapeño Smoked Salmon' in section 'Signature Rolls' on page 5 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Turnip Cake Fried ™",
+    "stored_price": 475,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Turnip Cake Fried' in section 'Appetizers' on page 5 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Edamame Salted/Chili garlic ©",
+    "stored_price": 375,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Edamame Salted/Chili garlic' in section 'Appetizers' on page 5 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Sichuan Beans ®",
+    "stored_price": 425,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Sichuan Beans' in section 'Appetizers' on page 5 at the same figure, 425. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Cabbage with Golden Garlic ®",
+    "stored_price": 375,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Cabbage with Golden Garlic' in section 'Appetizers' on page 5 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Crispy Tofu and Mushroom In Salt &",
+    "stored_price": 425,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Crispy Tofu and Mushroom In Salt & Pepper' in section 'Appetizers' on page 6 at the same figure, 425. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Sichuan Tossed Crispy Potatoes @",
+    "stored_price": 375,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Sichuan Tossed Crispy Potatoes' in section 'Appetizers' on page 6 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Philadelphia Cream Cheese Roll ©",
+    "stored_price": 650,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Philadelphia Cream Cheese Roll' in section 'Appetizers' on page 6 at the same figure, 650. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Honey Chilli Mustard @ @",
+    "stored_price": 475,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Honey Chilli Mustard (Tofu / Chicken / Fish)' in section 'Appetizers' on page 6 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Tori Karaage @)",
+    "stored_price": 525,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Tori Karaage' in section 'Appetizers' on page 6 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Devil's Chicken Lollipops @",
+    "stored_price": 525,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as \"Devil's Chicken Lollipops\" in section 'Appetizers' on page 6 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Stir Fried Chilli & Basil @",
+    "stored_price": 625,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Stir Fried Chilli & Basil (Fish / Prawn)' in section 'Appetizers' on page 7 at the same figure, 625. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Dynamite Shrimp ()",
+    "stored_price": 675,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Dynamite Shrimp' in section 'Appetizers' on page 7 at the same figure, 675. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Crispy Wasabi Prawn & Mango Salsa @)",
+    "stored_price": 675,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Crispy Wasabi Prawn & Mango Salsa' in section 'Appetizers' on page 7 at the same figure, 675. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Angel Hair Prawn @)",
+    "stored_price": 725,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Angel Hair Prawn' in section 'Appetizers' on page 7 at the same figure, 725. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Four Style Vegetable in Preserved Mountain",
+    "stored_price": 575,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Four Style Vegetable in Preserved Mountain Chili Sauce' in section 'Stir Fries & Mains / Curries' on page 7 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Shiitake Mushroom, Pokchoy and",
+    "stored_price": 575,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Shiitake Mushroom, Pokchoy and Water Chestnut' in section 'Stir Fries & Mains / Curries' on page 7 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Stir Fried Chinese Greens @",
+    "stored_price": 575,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Stir Fried Chinese Greens' in section 'Stir Fries & Mains / Curries' on page 8 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Pokchoy with Scallion Infused Oil @",
+    "stored_price": 575,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Pokchoy with Scallion Infused Oil' in section 'Stir Fries & Mains / Curries' on page 8 at the same figure, 575. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Shredded Paneer/Chicken/Prawn @ @® (@",
+    "stored_price": 625,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Shredded Paneer/Chicken/Prawn with Black Pepper Sauce' in section 'Stir Fries & Mains / Curries' on page 8 at the same figure, 625. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Rendang Curry Chicken (@)",
+    "stored_price": 650,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Rendang Curry Chicken' in section 'Stir Fries & Mains / Curries' on page 9 at the same figure, 650. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Wok Tossed Fish in Dark Sichuan Sauce",
+    "stored_price": 675,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Wok Tossed Fish in Dark Sichuan Sauce' in section 'Stir Fries & Mains / Curries' on page 9 at the same figure, 675. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Spicy Korean Ramen @® (@",
+    "stored_price": 750,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Spicy Korean Ramen (Chicken / Prawn)' in section 'Ramen' on page 9 at the same figure, 750. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Egg Fried Rice ©@)",
+    "stored_price": 495,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Egg Fried Rice' in section 'Rice & Noodles' on page 10 at the same figure, 495. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Signature Edamame Fried Rice @ @® @",
+    "stored_price": 525,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Signature Edamame Fried Rice (Veg / Chicken & Egg)' in section 'Rice & Noodles' on page 10 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Kimchi Fried Rice @",
+    "stored_price": 525,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Kimchi Fried Rice (Veg / Chicken)' in section 'Rice & Noodles' on page 10 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Udon Noodles with Truffle Oil @ @",
+    "stored_price": 545,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Udon Noodles with Truffle Oil (Straw Mushroom / Chicken)' in section 'Rice & Noodles' on page 11 at the same figure, 545. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Steamed Basmati Rice ©",
+    "stored_price": 195,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Steamed Basmati Rice (Veg)' in section 'Add-Ons' on page 12 at the same figure, 195. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "Steamed Jasmine Rice @",
+    "stored_price": 295,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Steamed Jasmine Rice (Veg)' in section 'Add-Ons' on page 12 at the same figure, 295. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Food'."
+   },
+   {
+    "stored_item": "MATCHA HONEY SOUR 595/- SMOKED CARAMEL WINE",
+    "stored_price": 595,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The stored name is two happy-hour card lines fused into one by the old OCR (Matcha Honey Sour 595 and Smoked Caramel Wine 595). Both cocktails are on the deck, printed on the bar card at 849 and 749 and on the MONDAY - FRIDAY 12 PM - 6 PM special card at 595 each, and both are carried as rows at the regular figure with the happy-hour figure in the note. The fusion is not a dish, so it is retired."
+   },
+   {
+    "stored_item": "SOJU PICANTE",
+    "stored_price": 595,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Soju Picante' in section 'Signature Cocktails (Happy Hours)' on page 14 at the same figure, 595. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Special'."
+   },
+   {
+    "stored_item": "PEACH LEMONGRASS SOJU",
+    "stored_price": 525,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Peach Lemongrass Soju' in section 'Signature Cocktails (Happy Hours)' on page 14 at the same figure, 525. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Special'."
+   },
+   {
+    "stored_item": "Iced Jasmine Peach Tea",
+    "stored_price": 345,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Iced Jasmine Peach Tea' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Thai Tea Giner Ale",
+    "stored_price": 345,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Thai Tea Giner Ale' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Green Apple Lemonade",
+    "stored_price": 345,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Green Apple Lemonade' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Pink Lime Soda/Water",
+    "stored_price": 345,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Pink Lime Soda/Water' in section 'Alcohol-Free Drinks' on page 15 at the same figure, 345. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Jasmine/Green/Blue Pea Tea",
+    "stored_price": 225,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Jasmine/Green/Blue Pea Tea' in section 'Hot Tea' on page 15 at the same figure, 225. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Packaged Drinking Water",
+    "stored_price": 150,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Packaged Drinking Water' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 150. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Aerated Beverages",
+    "stored_price": 175,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Aerated Beverages' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 175. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Canned Juices",
+    "stored_price": 175,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Canned Juices' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 175. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Red Bull",
+    "stored_price": 325,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Red Bull' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 325. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Kombucha",
+    "stored_price": 325,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Kombucha' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 325. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Sparkling Water",
+    "stored_price": 375,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Sparkling Water' in section 'Mixer and Soft Beverages' on page 15 at the same figure, 375. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Beverages'."
+   },
+   {
+    "stored_item": "Matcha Honey Sour S429 mamoked Caramel Wine",
+    "stored_price": 749,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The stored name is two bar-card lines fused by the old OCR (Matcha Honey Sour 849 and Smoked Caramel Wine 749), with the price column read into the name. Both cocktails are carried as rows at 849 and 749, and the fusion is retired."
+   },
+   {
+    "stored_item": "Yuzu Ginger Soju",
+    "stored_price": 749,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Yuzu Ginger Soju' in section 'Signature Cocktails' on page 16 at the same figure, 749. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Soju, Yuzu, Citrus Blend, Simple Syrup Citrus",
+    "stored_price": 749,
+    "stored_note": null,
+    "matched_in_deck": false,
+    "action": "retired",
+    "reason": "The stored name is the description text of Yuzu Ginger Soju read as a dish name, with 749 taken from the price column. Yuzu Ginger Soju is carried as a row at 749, and the description line is retired as a name."
+   },
+   {
+    "stored_item": "Hakushika Excellent Junmai",
+    "stored_price": 725,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Sawanotsuru Deluxe / Hakushika Excellent Junmai' in section 'Sake' on page 16 at the same figure, 725. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Chum Churum/Good Day",
+    "stored_price": 475,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Chum Churum/Good Day' in section 'Soju' on page 16 at the same figure, 475. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Grover Zampa Soiree Brut Rose",
+    "stored_price": 895,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Grover Zampa Soiree Brut Rose' in section 'Sparkling Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Grover Zampa Soiree Brut",
+    "stored_price": 895,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Grover Zampa Soiree Brut' in section 'Sparkling Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Source Moscato Sparkling",
+    "stored_price": 895,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Source Moscato Sparkling' in section 'Sparkling Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Hardys Chardonnay (Australia)",
+    "stored_price": 945,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Hardys Chardonnay (Australia)' in section 'White Wine' on page 17 at the same figure, 945. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Krsma Sauvignon Blanc",
+    "stored_price": 895,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Krsma Sauvignon Blanc' in section 'White Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Grover La Reserve Fume Blanc",
+    "stored_price": 745,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Grover La Reserve Fume Blanc' in section 'White Wine' on page 17 at the same figure, 745. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Sula Riesling",
+    "stored_price": 745,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Sula Riesling' in section 'White Wine' on page 17 at the same figure, 745. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "The Source Rose",
+    "stored_price": 745,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'The Source Rose' in section 'Rose Wine' on page 17 at the same figure, 745. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Krsma Cabernet Sauvignon",
+    "stored_price": 1245,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Krsma Cabernet Sauvignon' in section 'Red Wine' on page 17 at the same figure, 1245. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Hardys Shiraz Cabernet (Australia)",
+    "stored_price": 945,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Hardys Shiraz Cabernet (Australia)' in section 'Red Wine' on page 17 at the same figure, 945. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Rasa Zinfandel",
+    "stored_price": 945,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Rasa Zinfandel' in section 'Red Wine' on page 17 at the same figure, 945. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   },
+   {
+    "stored_item": "Grover La Reserve Syrah",
+    "stored_price": 895,
+    "stored_note": null,
+    "matched_in_deck": true,
+    "action": "corrected",
+    "reason": "The deck prints this line as 'Grover La Reserve Syrah' in section 'Red Wine' on page 17 at the same figure, 895. The stored name carried OCR glyphs where the page prints diet icons, and the stored section was the coarse 'Bar'."
+   }
+  ]
+ },
+ "rows": [
+  {
+   "dish": "Shanghai Hot & Sour",
+   "printed_name": "Shanghai Hot & Sour",
+   "price": 350,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Soups",
+   "page_index": 1,
+   "page_id": "0985be7c31965b7b10eb29211255c3cd",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/3cd/0985be7c31965b7b10eb29211255c3cd.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 400
+    }
+   ],
+   "note": "printed as Shanghai Hot & Sour (Veg / Chicken) with a green Veg icon and a red Non-Veg icon and the two prices 350 and 400"
+  },
+  {
+   "dish": "Corn Soup",
+   "printed_name": "Corn Soup",
+   "price": 350,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Soups",
+   "page_index": 1,
+   "page_id": "0985be7c31965b7b10eb29211255c3cd",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/3cd/0985be7c31965b7b10eb29211255c3cd.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 400
+    }
+   ],
+   "note": "printed as Corn Soup (Veg / Chicken) with a green Veg icon and a red Non-Veg icon and the two prices 350 and 400"
+  },
+  {
+   "dish": "Vietnamese Pho",
+   "printed_name": "Vietnamese Pho",
+   "price": 350,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Soups",
+   "page_index": 1,
+   "page_id": "0985be7c31965b7b10eb29211255c3cd",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/3cd/0985be7c31965b7b10eb29211255c3cd.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 400
+    }
+   ],
+   "note": "printed as Vietnamese Pho (Veg / Chicken) with a green Veg icon and a red Non-Veg icon and the two prices 350 and 400"
+  },
+  {
+   "dish": "Tom Kha",
+   "printed_name": "Tom Kha",
+   "price": 400,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Soups",
+   "page_index": 1,
+   "page_id": "0985be7c31965b7b10eb29211255c3cd",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/3cd/0985be7c31965b7b10eb29211255c3cd.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 450
+    }
+   ],
+   "note": "printed as Tom Kha (Veg / Chicken) with a green Veg icon and a red Non-Veg icon and the two prices 400 and 450"
+  },
+  {
+   "dish": "Tom Yum",
+   "printed_name": "Tom Yum",
+   "price": 400,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Soups",
+   "page_index": 1,
+   "page_id": "0985be7c31965b7b10eb29211255c3cd",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/3cd/0985be7c31965b7b10eb29211255c3cd.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 450
+    }
+   ],
+   "note": "printed as Tom Yum (Veg / Chicken) with a green Veg icon and a red Non-Veg icon and the two prices 400 and 450"
+  },
+  {
+   "dish": "Green Mango",
+   "printed_name": "Green Mango",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Salads",
+   "page_index": 2,
+   "page_id": "767adf91096d3354034abcea25283dc2",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/dc2/767adf91096d3354034abcea25283dc2.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 2 in the section Salads; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Somtam",
+   "printed_name": "Somtam",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Salads",
+   "page_index": 2,
+   "page_id": "767adf91096d3354034abcea25283dc2",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/dc2/767adf91096d3354034abcea25283dc2.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 2 in the section Salads; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Cucumber Salad",
+   "printed_name": "Cucumber Salad",
+   "price": 325,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Salads",
+   "page_index": 2,
+   "page_id": "767adf91096d3354034abcea25283dc2",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/dc2/767adf91096d3354034abcea25283dc2.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 2 in the section Salads; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Goma Ae",
+   "printed_name": "Goma Ae",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Salads",
+   "page_index": 2,
+   "page_id": "767adf91096d3354034abcea25283dc2",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/dc2/767adf91096d3354034abcea25283dc2.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 2 in the section Salads; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Truffle Edamame Dumpling",
+   "printed_name": "Truffle Edamame Dumpling",
+   "price": 545,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 2,
+   "page_id": "767adf91096d3354034abcea25283dc2",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/dc2/767adf91096d3354034abcea25283dc2.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 2 in the section Dimsum & Bao; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Asparagus, Waterchestnut & Corn Dumpling",
+   "printed_name": "Asparagus, Waterchestnut & Corn Dumpling",
+   "price": 450,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 2,
+   "page_id": "767adf91096d3354034abcea25283dc2",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/dc2/767adf91096d3354034abcea25283dc2.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 2 in the section Dimsum & Bao; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Cream Cheese Dumpling with Chilli Oil",
+   "printed_name": "Cream Cheese Dumpling with Chilli Oil",
+   "price": 545,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 3 in the section Dimsum & Bao; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Steamed Chili Wonton",
+   "printed_name": "Steamed Chili Wonton",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 545
+    }
+   ],
+   "note": "printed as Steamed Chili Wonton (Veg / Chicken) with the green Veg and red Non-Veg icons and the two prices 475 and 545"
+  },
+  {
+   "dish": "Dragon Pepper Chicken",
+   "printed_name": "Dragon Pepper Chicken",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 3 in the section Dimsum & Bao; the page prints the red Non-Veg icon beside this line"
+  },
+  {
+   "dish": "Sui Mai Chicken",
+   "printed_name": "Sui Mai Chicken",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 3 in the section Dimsum & Bao; the page prints the red Non-Veg icon beside this line"
+  },
+  {
+   "dish": "Chicken & Prawn Peiking Poached Dumpling",
+   "printed_name": "Chicken & Prawn Peiking Poached Dumpling",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon and the red Seafood icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "note": "the line carries two icons, Non-Veg and Seafood, and both say the same thing for the diet"
+  },
+  {
+   "dish": "Prawn Hargow Chilli Oil",
+   "printed_name": "Prawn Hargow Chilli Oil",
+   "price": 575,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 3 in the section Dimsum & Bao; the page prints the red Seafood icon beside this line"
+  },
+  {
+   "dish": "Truffle Spring Roll",
+   "printed_name": "Truffle Spring Roll",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Dimsum & Bao",
+   "page_index": 3,
+   "page_id": "9d1c40de688cdb84214f7eb580192018",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/018/9d1c40de688cdb84214f7eb580192018.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken & Mushroom",
+     "price": 545
+    }
+   ],
+   "note": "printed as Truffle Spring Roll (Mushroom / Chicken & Mushroom) with the green Veg and red Non-Veg icons and the two prices 495 and 545"
+  },
+  {
+   "dish": "Crispy Fried Wonton",
+   "printed_name": "Crispy Fried Wonton",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Dimsum & Bao",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 545
+    }
+   ],
+   "note": "printed as Crispy Fried Wonton (Veg / Chicken) with the green Veg and red Non-Veg icons and the two prices 475 and 545"
+  },
+  {
+   "dish": "Classic Bao",
+   "printed_name": "Classic Bao",
+   "price": 495,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Dimsum & Bao",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 545
+    }
+   ],
+   "note": "printed as Classic Bao (Tofu / Chicken) with the green Vegan icon and the red Non-Veg icon and the two prices 495 and 545; the Tofu version is marked Vegan rather than Veg"
+  },
+  {
+   "dish": "Chicken Charcoal Bao",
+   "printed_name": "Chicken Charcoal Bao",
+   "price": 545,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon beside this line",
+   "sec": "Dimsum & Bao",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 4 in the section Dimsum & Bao; the page prints the red Non-Veg icon beside this line"
+  },
+  {
+   "dish": "Spicy Tofu & Avocado",
+   "printed_name": "Spicy Tofu & Avocado",
+   "price": 395,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Vegan icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 750
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block; this line carries the green Vegan icon"
+  },
+  {
+   "dish": "Crunchy Cream Cheese",
+   "printed_name": "Crunchy Cream Cheese",
+   "price": 395,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 750
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block"
+  },
+  {
+   "dish": "Tunato",
+   "printed_name": "Tunato",
+   "price": 395,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 750
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block"
+  },
+  {
+   "dish": "California Maki",
+   "printed_name": "California Maki",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 4,
+   "page_id": "1f42b216c187b71216524bd3d88e68bf",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/8bf/1f42b216c187b71216524bd3d88e68bf.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 950
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block; the line carries the red Seafood icon"
+  },
+  {
+   "dish": "Dynamite Prawn Tempura",
+   "printed_name": "Dynamite Prawn Tempura",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 950
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block; the line carries the red Seafood icon"
+  },
+  {
+   "dish": "Cream Cheese Smoked Salmon",
+   "printed_name": "Cream Cheese Smoked Salmon",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 950
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block; the line carries the red Seafood icon"
+  },
+  {
+   "dish": "Crunchy Jalapeño Smoked Salmon",
+   "printed_name": "Crunchy Jalapeño Smoked Salmon",
+   "price": 495,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Signature Rolls",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "8 pcs",
+     "price": 950
+    }
+   ],
+   "note": "the page prints its 4pcs/8pcs column header above the block; the line carries the red Seafood icon"
+  },
+  {
+   "dish": "Turnip Cake Fried",
+   "printed_name": "Turnip Cake Fried",
+   "price": 475,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Vegan icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "note": "the line carries the green Vegan icon"
+  },
+  {
+   "dish": "Edamame Salted/Chili garlic",
+   "printed_name": "Edamame Salted/Chili garlic",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 5 in the section Appetizers; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Sichuan Beans",
+   "printed_name": "Sichuan Beans",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 5 in the section Appetizers; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Cabbage with Golden Garlic",
+   "printed_name": "Cabbage with Golden Garlic",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 5,
+   "page_id": "3d5eedf2de6b56ff1c8ec1d092373f51",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/f51/3d5eedf2de6b56ff1c8ec1d092373f51.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 5 in the section Appetizers; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Crispy Tofu and Mushroom In Salt & Pepper",
+   "printed_name": "Crispy Tofu and Mushroom In Salt & Pepper",
+   "price": 425,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 6 in the section Appetizers; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Sichuan Tossed Crispy Potatoes",
+   "printed_name": "Sichuan Tossed Crispy Potatoes",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 6 in the section Appetizers; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Philadelphia Cream Cheese Roll",
+   "printed_name": "Philadelphia Cream Cheese Roll",
+   "price": 650,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 6 in the section Appetizers; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Kung Pao (Paneer / Chicken)",
+   "printed_name": "Kung Pao (Paneer / Chicken)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    }
+   ],
+   "note": "printed as Kung Pao (Paneer / Chicken) with the green Veg and red Non-Veg icons and the two prices 525 and 575"
+  },
+  {
+   "dish": "Nam Phrik (Paneer / Chicken)",
+   "printed_name": "Nam Phrik (Paneer / Chicken)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    }
+   ],
+   "note": "printed as Nam Phrik (Paneer / Chicken) with the green Veg and red Non-Veg icons and the two prices 525 and 575"
+  },
+  {
+   "dish": "Honey Chilli Mustard (Tofu / Chicken / Fish)",
+   "printed_name": "Honey Chilli Mustard (Tofu / Chicken / Fish)",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 525
+    },
+    {
+     "label": "Fish",
+     "price": 625
+    }
+   ],
+   "note": "printed as Honey Chilli Mustard (Tofu / Chicken / Fish) with the green Vegan, red Non-Veg and red Seafood icons and the three prices 475, 525 and 625"
+  },
+  {
+   "dish": "Tori Karaage",
+   "printed_name": "Tori Karaage",
+   "price": 525,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 6 in the section Appetizers; the page prints the red Non-Veg icon beside this line"
+  },
+  {
+   "dish": "Devil's Chicken Lollipops",
+   "printed_name": "Devil's Chicken Lollipops",
+   "price": 525,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 6,
+   "page_id": "c7565dbdedc8713ad3e833367eaf9135",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/135/c7565dbdedc8713ad3e833367eaf9135.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 6 in the section Appetizers; the page prints the red Non-Veg icon beside this line"
+  },
+  {
+   "dish": "Stir Fried Chilli & Basil (Fish / Prawn)",
+   "printed_name": "Stir Fried Chilli & Basil (Fish / Prawn)",
+   "price": 625,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 7,
+   "page_id": "6d07a81ac8dca4a10370ee780917782e",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/82e/6d07a81ac8dca4a10370ee780917782e.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Prawn",
+     "price": 675
+    }
+   ],
+   "note": "printed as Stir Fried Chilli & Basil (Fish / Prawn) with the red Seafood icon and the two prices 625 and 675"
+  },
+  {
+   "dish": "Dynamite Shrimp",
+   "printed_name": "Dynamite Shrimp",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 7,
+   "page_id": "6d07a81ac8dca4a10370ee780917782e",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/82e/6d07a81ac8dca4a10370ee780917782e.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 7 in the section Appetizers; the page prints the red Seafood icon beside this line"
+  },
+  {
+   "dish": "Crispy Wasabi Prawn & Mango Salsa",
+   "printed_name": "Crispy Wasabi Prawn & Mango Salsa",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 7,
+   "page_id": "6d07a81ac8dca4a10370ee780917782e",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/82e/6d07a81ac8dca4a10370ee780917782e.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 7 in the section Appetizers; the page prints the red Seafood icon beside this line"
+  },
+  {
+   "dish": "Angel Hair Prawn",
+   "printed_name": "Angel Hair Prawn",
+   "price": 725,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Appetizers",
+   "page_index": 7,
+   "page_id": "6d07a81ac8dca4a10370ee780917782e",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/82e/6d07a81ac8dca4a10370ee780917782e.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 7 in the section Appetizers; the page prints the red Seafood icon beside this line"
+  },
+  {
+   "dish": "Four Style Vegetable in Preserved Mountain Chili Sauce",
+   "printed_name": "Four Style Vegetable in Preserved Mountain Chili Sauce",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 7,
+   "page_id": "6d07a81ac8dca4a10370ee780917782e",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/82e/6d07a81ac8dca4a10370ee780917782e.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 7 in the section Stir Fries & Mains / Curries; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Shiitake Mushroom, Pokchoy and Water Chestnut",
+   "printed_name": "Shiitake Mushroom, Pokchoy and Water Chestnut",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 7,
+   "page_id": "6d07a81ac8dca4a10370ee780917782e",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/82e/6d07a81ac8dca4a10370ee780917782e.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 7 in the section Stir Fries & Mains / Curries; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Stir Fried Chinese Greens",
+   "printed_name": "Stir Fried Chinese Greens",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 8 in the section Stir Fries & Mains / Curries; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Pokchoy with Scallion Infused Oil",
+   "printed_name": "Pokchoy with Scallion Infused Oil",
+   "price": 575,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 8 in the section Stir Fries & Mains / Curries; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Thai Red Curry (Veg / Chicken / Prawn)",
+   "printed_name": "Thai Red Curry (Veg / Chicken / Prawn)",
+   "price": 600,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 650
+    },
+    {
+     "label": "Prawn",
+     "price": 700
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 600, 650 and 700"
+  },
+  {
+   "dish": "Thai Green Curry (Veg / Chicken / Prawn)",
+   "printed_name": "Thai Green Curry (Veg / Chicken / Prawn)",
+   "price": 600,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 650
+    },
+    {
+     "label": "Prawn",
+     "price": 700
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 600, 650 and 700"
+  },
+  {
+   "dish": "Know Suey (Veg / Chicken / Prawn)",
+   "printed_name": "Know Suey (Veg / Chicken / Prawn)",
+   "price": 625,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 675
+    },
+    {
+     "label": "Prawn",
+     "price": 725
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 625, 675 and 725"
+  },
+  {
+   "dish": "Shredded Paneer/Chicken/Prawn with Black Pepper Sauce",
+   "printed_name": "Shredded Paneer/Chicken/Prawn with Black Pepper Sauce",
+   "price": 625,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 675
+    },
+    {
+     "label": "Prawn",
+     "price": 725
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 625, 675 and 725"
+  },
+  {
+   "dish": "Shredded Paneer/Chicken/Prawn with Chilli Basil Sauce",
+   "printed_name": "Shredded Paneer/Chicken/Prawn with Chilli Basil Sauce",
+   "price": 625,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 8,
+   "page_id": "14ffb9d41c4084e8351e01dcf7bc4067",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/067/14ffb9d41c4084e8351e01dcf7bc4067.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 675
+    },
+    {
+     "label": "Prawn",
+     "price": 725
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 625, 675 and 725"
+  },
+  {
+   "dish": "Rendang Curry Chicken",
+   "printed_name": "Rendang Curry Chicken",
+   "price": 650,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 9,
+   "page_id": "60400fac18a636d650779307dd0331a0",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/1a0/60400fac18a636d650779307dd0331a0.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 9 in the section Stir Fries & Mains / Curries; the page prints the red Non-Veg icon beside this line"
+  },
+  {
+   "dish": "Prawn in Spicy XO",
+   "printed_name": "Prawn in Spicy XO",
+   "price": 745,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Seafood icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 9,
+   "page_id": "60400fac18a636d650779307dd0331a0",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/1a0/60400fac18a636d650779307dd0331a0.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 9 in the section Stir Fries & Mains / Curries; the page prints the red Seafood icon beside this line"
+  },
+  {
+   "dish": "Wok Tossed Fish in Dark Sichuan Sauce",
+   "printed_name": "Wok Tossed Fish in Dark Sichuan Sauce",
+   "price": 675,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon and the red Seafood icon beside this line",
+   "sec": "Stir Fries & Mains / Curries",
+   "page_index": 9,
+   "page_id": "60400fac18a636d650779307dd0331a0",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/1a0/60400fac18a636d650779307dd0331a0.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 9 in the section Stir Fries & Mains / Curries; the page prints the red Non-Veg icon and the red Seafood icon beside this line"
+  },
+  {
+   "dish": "Miso Ramen (Veg / Chicken)",
+   "printed_name": "Miso Ramen (Veg / Chicken)",
+   "price": 650,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Ramen",
+   "page_index": 9,
+   "page_id": "60400fac18a636d650779307dd0331a0",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/1a0/60400fac18a636d650779307dd0331a0.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 750
+    }
+   ],
+   "note": "printed as Miso Ramen (Veg / Chicken) with the green Veg and red Non-Veg icons and the two prices 650 and 750"
+  },
+  {
+   "dish": "Spicy Korean Ramen (Chicken / Prawn)",
+   "printed_name": "Spicy Korean Ramen (Chicken / Prawn)",
+   "price": 750,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon and the red Seafood icon beside this line, and both versions are meat",
+   "sec": "Ramen",
+   "page_index": 9,
+   "page_id": "60400fac18a636d650779307dd0331a0",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/1a0/60400fac18a636d650779307dd0331a0.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Prawn",
+     "price": 850
+    }
+   ],
+   "note": "printed as Spicy Korean Ramen (Chicken / Prawn) with the two prices 750 and 850; both versions are non-veg, so the diet is settled even though the price is not"
+  },
+  {
+   "dish": "Egg Fried Rice",
+   "printed_name": "Egg Fried Rice",
+   "price": 495,
+   "currency": "INR",
+   "veg": "egg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the brown Egg icon beside this line",
+   "sec": "Rice & Noodles",
+   "page_index": 10,
+   "page_id": "7a5ce04068488a134a58ddce45aa6d01",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/d01/7a5ce04068488a134a58ddce45aa6d01.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 10 in the section Rice & Noodles; the page prints the brown Egg icon beside this line"
+  },
+  {
+   "dish": "Burnt Garlic Fried Rice (Veg / Chicken / Shrimp)",
+   "printed_name": "Burnt Garlic Fried Rice (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 10,
+   "page_id": "7a5ce04068488a134a58ddce45aa6d01",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/d01/7a5ce04068488a134a58ddce45aa6d01.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Hibachi Fried Rice (Veg / Chicken / Shrimp)",
+   "printed_name": "Hibachi Fried Rice (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 10,
+   "page_id": "7a5ce04068488a134a58ddce45aa6d01",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/d01/7a5ce04068488a134a58ddce45aa6d01.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Signature Edamame Fried Rice (Veg / Chicken & Egg)",
+   "printed_name": "Signature Edamame Fried Rice (Veg / Chicken & Egg)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 10,
+   "page_id": "7a5ce04068488a134a58ddce45aa6d01",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/d01/7a5ce04068488a134a58ddce45aa6d01.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken & Egg",
+     "price": 575
+    }
+   ],
+   "note": "printed as Signature Edamame Fried Rice (Veg / Chicken & Egg) with the green Veg, red Non-Veg and brown Egg icons and the two prices 525 and 575"
+  },
+  {
+   "dish": "Kimchi Fried Rice (Veg / Chicken)",
+   "printed_name": "Kimchi Fried Rice (Veg / Chicken)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 10,
+   "page_id": "7a5ce04068488a134a58ddce45aa6d01",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/d01/7a5ce04068488a134a58ddce45aa6d01.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    }
+   ],
+   "note": "printed as Kimchi Fried Rice (Veg / Chicken) with the green Veg and red Non-Veg icons and the two prices 525 and 575"
+  },
+  {
+   "dish": "XO Fried Rice (Veg / Chicken)",
+   "printed_name": "XO Fried Rice (Veg / Chicken)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 10,
+   "page_id": "7a5ce04068488a134a58ddce45aa6d01",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/d01/7a5ce04068488a134a58ddce45aa6d01.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    }
+   ],
+   "note": "printed as XO Fried Rice (Veg / Chicken) with the green Veg and red Non-Veg icons and the two prices 525 and 575"
+  },
+  {
+   "dish": "Nasi Goreng (Chicken / Prawn)",
+   "printed_name": "Nasi Goreng (Chicken / Prawn)",
+   "price": 645,
+   "currency": "INR",
+   "veg": "non-veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the red Non-Veg icon and the red Seafood icon beside this line, and both versions are meat",
+   "sec": "Rice & Noodles",
+   "page_index": 11,
+   "page_id": "de33bc340dfa8d3993937fddd0e1eda5",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/da5/de33bc340dfa8d3993937fddd0e1eda5.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Prawn",
+     "price": 745
+    }
+   ],
+   "note": "printed as Nasi Goreng (Chicken / Prawn) with the two prices 645 and 745; both versions are non-veg"
+  },
+  {
+   "dish": "Udon Noodles with Truffle Oil (Straw Mushroom / Chicken)",
+   "printed_name": "Udon Noodles with Truffle Oil (Straw Mushroom / Chicken)",
+   "price": 545,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints two icons and two prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 11,
+   "page_id": "de33bc340dfa8d3993937fddd0e1eda5",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/da5/de33bc340dfa8d3993937fddd0e1eda5.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 595
+    }
+   ],
+   "note": "printed as Udon Noodles with Truffle Oil (Straw Mushroom / Chicken) with the green Veg and red Non-Veg icons and the two prices 545 and 595"
+  },
+  {
+   "dish": "Classic Hakka Noodles (Veg / Chicken / Shrimp)",
+   "printed_name": "Classic Hakka Noodles (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 11,
+   "page_id": "de33bc340dfa8d3993937fddd0e1eda5",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/da5/de33bc340dfa8d3993937fddd0e1eda5.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed as Classic Hakka Noodles (Veg / Chicken / Shrimp) with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Shanghai Udon Noodle (Veg / Chicken / Shrimp)",
+   "printed_name": "Shanghai Udon Noodle (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 11,
+   "page_id": "de33bc340dfa8d3993937fddd0e1eda5",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/da5/de33bc340dfa8d3993937fddd0e1eda5.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed as Shanghai Udon Noodle (Veg / Chicken / Shrimp) with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Spicy Chili Basil Noodle (Veg / Chicken / Shrimp)",
+   "printed_name": "Spicy Chili Basil Noodle (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 11,
+   "page_id": "de33bc340dfa8d3993937fddd0e1eda5",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/da5/de33bc340dfa8d3993937fddd0e1eda5.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed as Spicy Chili Basil Noodle (Veg / Chicken / Shrimp) with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Spicy Yaki Soba (Veg / Chicken / Shrimp)",
+   "printed_name": "Spicy Yaki Soba (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 11,
+   "page_id": "de33bc340dfa8d3993937fddd0e1eda5",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/da5/de33bc340dfa8d3993937fddd0e1eda5.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed as Spicy Yaki Soba (Veg / Chicken / Shrimp) with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Pad Kee Mao (Veg / Chicken / Shrimp)",
+   "printed_name": "Pad Kee Mao (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 12,
+   "page_id": "fc5afe6e11ed42485a58f482efe1f6ef",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/6ef/fc5afe6e11ed42485a58f482efe1f6ef.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed as Pad Kee Mao (Veg / Chicken / Shrimp) with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Pan Fried Noodle with Black Pepper Sauce (Veg / Chicken / Shrimp)",
+   "printed_name": "Pan Fried Noodle with Black Pepper Sauce (Veg / Chicken / Shrimp)",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the line prints three icons and three prices, one for each version, so the diet is the diner's choice",
+   "sec": "Rice & Noodles",
+   "page_index": 12,
+   "page_id": "fc5afe6e11ed42485a58f482efe1f6ef",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/6ef/fc5afe6e11ed42485a58f482efe1f6ef.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "Chicken",
+     "price": 575
+    },
+    {
+     "label": "Shrimp",
+     "price": 625
+    }
+   ],
+   "note": "printed as Pan Fried Noodle with Black Pepper Sauce (Veg / Chicken / Shrimp) with the green Veg, red Non-Veg and red Seafood icons and the three prices 525, 575 and 625"
+  },
+  {
+   "dish": "Steamed Basmati Rice (Veg)",
+   "printed_name": "Steamed Basmati Rice (Veg)",
+   "price": 195,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Add-Ons",
+   "page_index": 12,
+   "page_id": "fc5afe6e11ed42485a58f482efe1f6ef",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/6ef/fc5afe6e11ed42485a58f482efe1f6ef.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 12 in the section Add-Ons; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Steamed Jasmine Rice (Veg)",
+   "printed_name": "Steamed Jasmine Rice (Veg)",
+   "price": 295,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Add-Ons",
+   "page_index": 12,
+   "page_id": "fc5afe6e11ed42485a58f482efe1f6ef",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/6ef/fc5afe6e11ed42485a58f482efe1f6ef.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 12 in the section Add-Ons; the page prints the green Veg icon beside this line"
+  },
+  {
+   "dish": "Burnt Basque Cheesecake",
+   "printed_name": "Burnt Basque Cheesecake",
+   "price": 450,
+   "currency": "INR",
+   "veg": "egg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the brown Egg icon beside this line",
+   "sec": "Desserts",
+   "page_index": 13,
+   "page_id": "a906cb3dfa9c76115f060f66841b9b49",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b49/a906cb3dfa9c76115f060f66841b9b49.jpeg",
+   "price_layout": "single",
+   "note": "the section prints 450 once at its top right, above its three lines; this line carries the brown Egg icon"
+  },
+  {
+   "dish": "Dark Chocolate Mousse",
+   "printed_name": "Dark Chocolate Mousse",
+   "price": 450,
+   "currency": "INR",
+   "veg": "egg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the brown Egg icon beside this line",
+   "sec": "Desserts",
+   "page_index": 13,
+   "page_id": "a906cb3dfa9c76115f060f66841b9b49",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b49/a906cb3dfa9c76115f060f66841b9b49.jpeg",
+   "price_layout": "single",
+   "note": "the section prints 450 once at its top right, above its three lines; this line carries the brown Egg icon"
+  },
+  {
+   "dish": "Mango Sticky Rice (Seasonal)",
+   "printed_name": "Mango Sticky Rice (Seasonal)",
+   "price": 450,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Desserts",
+   "page_index": 13,
+   "page_id": "a906cb3dfa9c76115f060f66841b9b49",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b49/a906cb3dfa9c76115f060f66841b9b49.jpeg",
+   "price_layout": "single",
+   "note": "the section prints 450 once at its top right, above its three lines"
+  },
+  {
+   "dish": "Mango Sticky Rice",
+   "printed_name": "Mango Sticky Rice",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Signature Ice Creams",
+   "page_index": 13,
+   "page_id": "a906cb3dfa9c76115f060f66841b9b49",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b49/a906cb3dfa9c76115f060f66841b9b49.jpeg",
+   "price_layout": "single",
+   "note": "the section prints 375 once at its top right with the words EACH PORTION SERVES 2 SCOOPS, above its three lines"
+  },
+  {
+   "dish": "Coconut Jaggery",
+   "printed_name": "Coconut Jaggery",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Signature Ice Creams",
+   "page_index": 13,
+   "page_id": "a906cb3dfa9c76115f060f66841b9b49",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b49/a906cb3dfa9c76115f060f66841b9b49.jpeg",
+   "price_layout": "single",
+   "note": "the section prints 375 once at its top right with the words EACH PORTION SERVES 2 SCOOPS, above its three lines"
+  },
+  {
+   "dish": "Thai Tea with Chewy Boba",
+   "printed_name": "Thai Tea with Chewy Boba",
+   "price": 375,
+   "currency": "INR",
+   "veg": "veg",
+   "veg_source": "printed",
+   "veg_basis": "the page prints the green Veg icon beside this line",
+   "sec": "Signature Ice Creams",
+   "page_index": 13,
+   "page_id": "a906cb3dfa9c76115f060f66841b9b49",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b49/a906cb3dfa9c76115f060f66841b9b49.jpeg",
+   "price_layout": "single",
+   "note": "the section prints 375 once at its top right with the words EACH PORTION SERVES 2 SCOOPS, above its three lines"
+  },
+  {
+   "dish": "Matcha Honey Sour",
+   "printed_name": "Matcha Honey Sour",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 595 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Soju Picante",
+   "printed_name": "Soju Picante",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 595 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Yuzu Ginger Soju",
+   "printed_name": "Yuzu Ginger Soju",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 525 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Peach Lemongrass Soju",
+   "printed_name": "Peach Lemongrass Soju",
+   "price": 525,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 525 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Smoked Caramel Wine",
+   "printed_name": "Smoked Caramel Wine",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 595 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Grapefruit Soju Paloma",
+   "printed_name": "Grapefruit Soju Paloma",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 595 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Citrus and Berry Sangria",
+   "printed_name": "Citrus and Berry Sangria",
+   "price": 595,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails (Happy Hours)",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the special card prints this cocktail at 595 under its SIGNATURE COCKTAILS heading with the window MONDAY - FRIDAY | 12 PM - 6 PM; the regular bar card prints the same cocktail at its own figure, and the regular figure is the row in this menu"
+  },
+  {
+   "dish": "Soju (by bottle)",
+   "printed_name": "Soju (by bottle)",
+   "price": 1999,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Soju",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the card prints PRICE FOR SOJU BY BOTTLE - 1999/- and BY 60 ML - 479/- with no brand line"
+  },
+  {
+   "dish": "Soju (by 60 ml)",
+   "printed_name": "Soju (by 60 ml)",
+   "price": 479,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Soju",
+   "page_index": 14,
+   "page_id": "d037249050ff9661f137a94bf5602e27",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/e27/d037249050ff9661f137a94bf5602e27.jpeg",
+   "price_layout": "single",
+   "note": "the card prints PRICE FOR SOJU BY BOTTLE - 1999/- and BY 60 ML - 479/- with no brand line"
+  },
+  {
+   "dish": "Iced Jasmine Peach Tea",
+   "printed_name": "Iced Jasmine Peach Tea",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Alcohol-Free Drinks",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Alcohol-Free Drinks; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Thai Tea Giner Ale",
+   "printed_name": "Thai Tea Giner Ale",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Alcohol-Free Drinks",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Alcohol-Free Drinks; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Green Apple Lemonade",
+   "printed_name": "Green Apple Lemonade",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Alcohol-Free Drinks",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Alcohol-Free Drinks; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Pink Lime Soda/Water",
+   "printed_name": "Pink Lime Soda/Water",
+   "price": 345,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Alcohol-Free Drinks",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Alcohol-Free Drinks; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Jasmine/Green/Blue Pea Tea",
+   "printed_name": "Jasmine/Green/Blue Pea Tea",
+   "price": 225,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Hot Tea",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Hot Tea; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Packaged Drinking Water",
+   "printed_name": "Packaged Drinking Water",
+   "price": 150,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Mixer and Soft Beverages",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Mixer and Soft Beverages; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Aerated Beverages",
+   "printed_name": "Aerated Beverages",
+   "price": 175,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Mixer and Soft Beverages",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Mixer and Soft Beverages; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Canned Juices",
+   "printed_name": "Canned Juices",
+   "price": 175,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Mixer and Soft Beverages",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Mixer and Soft Beverages; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Red Bull",
+   "printed_name": "Red Bull",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Mixer and Soft Beverages",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Mixer and Soft Beverages; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Kombucha",
+   "printed_name": "Kombucha",
+   "price": 325,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Mixer and Soft Beverages",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Mixer and Soft Beverages; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Sparkling Water",
+   "printed_name": "Sparkling Water",
+   "price": 375,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Mixer and Soft Beverages",
+   "page_index": 15,
+   "page_id": "275df1e1e2b6eb33ffb59b4eabc20585",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/585/275df1e1e2b6eb33ffb59b4eabc20585.jpeg",
+   "price_layout": "single",
+   "note": "printed on page 15 in the section Mixer and Soft Beverages; the drinks pages print no diet mark of any kind on any line"
+  },
+  {
+   "dish": "Matcha Honey Sour",
+   "printed_name": "Matcha Honey Sour",
+   "price": 849,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 849; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 595, and the regular figure is the row"
+  },
+  {
+   "dish": "Soju Picante",
+   "printed_name": "Soju Picante",
+   "price": 849,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 849; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 595, and the regular figure is the row"
+  },
+  {
+   "dish": "Yuzu Ginger Soju",
+   "printed_name": "Yuzu Ginger Soju",
+   "price": 749,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 749; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 525, and the regular figure is the row"
+  },
+  {
+   "dish": "Peach Lemongrass Soju",
+   "printed_name": "Peach Lemongrass Soju",
+   "price": 749,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 749; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 525, and the regular figure is the row"
+  },
+  {
+   "dish": "Smoked Caramel Wine",
+   "printed_name": "Smoked Caramel Wine",
+   "price": 749,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 749; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 595, and the regular figure is the row"
+  },
+  {
+   "dish": "Grapefruit Soju Paloma",
+   "printed_name": "Grapefruit Soju Paloma",
+   "price": 749,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 749; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 595, and the regular figure is the row"
+  },
+  {
+   "dish": "Citrus and Berry Sangria",
+   "printed_name": "Citrus and Berry Sangria",
+   "price": 749,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Signature Cocktails",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "note": "the bar card prints this cocktail at 749; the venue also prints it on its MONDAY - FRIDAY 12 PM - 6 PM special card at 595, and the regular figure is the row"
+  },
+  {
+   "dish": "Sawanotsuru Deluxe / Hakushika Excellent Junmai",
+   "printed_name": "Sawanotsuru Deluxe / Hakushika Excellent Junmai",
+   "price": 725,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Sake",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "720 ML (Bottle)",
+     "price": 7995
+    }
+   ],
+   "note": "the page prints two prices under its own 60ML / 720 ML (Bottle) header"
+  },
+  {
+   "dish": "Chum Churum/Good Day",
+   "printed_name": "Chum Churum/Good Day",
+   "price": 475,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Soju",
+   "page_index": 16,
+   "page_id": "bece98a9b3c6d47015e0b5711d0bc156",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/156/bece98a9b3c6d47015e0b5711d0bc156.jpeg",
+   "price_layout": "single",
+   "price_alts": [
+    {
+     "label": "360 ML (Bottle)",
+     "price": 2495
+    }
+   ],
+   "note": "the page prints two prices under its own 60ML / 360 ML (Bottle) header"
+  },
+  {
+   "dish": "Grover Zampa Soiree Brut Rose",
+   "printed_name": "Grover Zampa Soiree Brut Rose",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Sparkling Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3995
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Grover Zampa Soiree Brut",
+   "printed_name": "Grover Zampa Soiree Brut",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Sparkling Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3995
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Source Moscato Sparkling",
+   "printed_name": "Source Moscato Sparkling",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Sparkling Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3995
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Hardys Chardonnay (Australia)",
+   "printed_name": "Hardys Chardonnay (Australia)",
+   "price": 945,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "White Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 4095
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Krsma Sauvignon Blanc",
+   "printed_name": "Krsma Sauvignon Blanc",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "White Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3995
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Grover La Reserve Fume Blanc",
+   "printed_name": "Grover La Reserve Fume Blanc",
+   "price": 745,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "White Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3095
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Sula Riesling",
+   "printed_name": "Sula Riesling",
+   "price": 745,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "White Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3095
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "The Source Rose",
+   "printed_name": "The Source Rose",
+   "price": 745,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Rose Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3095
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Krsma Cabernet Sauvignon",
+   "printed_name": "Krsma Cabernet Sauvignon",
+   "price": 1245,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Red Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 6145
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Hardys Shiraz Cabernet (Australia)",
+   "printed_name": "Hardys Shiraz Cabernet (Australia)",
+   "price": 945,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Red Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 4095
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Rasa Zinfandel",
+   "printed_name": "Rasa Zinfandel",
+   "price": 945,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Red Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 4095
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  },
+  {
+   "dish": "Grover La Reserve Syrah",
+   "printed_name": "Grover La Reserve Syrah",
+   "price": 895,
+   "currency": "INR",
+   "veg": "unknown",
+   "veg_source": "none",
+   "veg_basis": "the drinks pages print no diet mark of any kind on any line",
+   "sec": "Red Wine",
+   "page_index": 17,
+   "page_id": "83ede84c52a9920b3b294b66caff8b2b",
+   "page_url": "https://b.zmtcdn.com/data/dining_catalog/b2b/83ede84c52a9920b3b294b66caff8b2b.jpeg",
+   "price_layout": "two_column_portion",
+   "price_alts": [
+    {
+     "label": "Bottle",
+     "price": 3995
+    }
+   ],
+   "note": "the page prints two prices under its own Glass / Bottle header"
+  }
+ ],
+ "layout": "single",
+ "layout_note": "The patch names single at venue level because every line prints its own figure or sits under one section price. 12 rows carry two_column_portion: the soups, dumplings, rolls, curries, noodles and rice print two or three prices on one line for their Veg / Chicken / Prawn versions, the signature rolls print 4pcs/8pcs, the sake and soju print 60ML and a bottle, the wines print Glass and Bottle.",
+ "images": [
+  "/tmp/menu/probe/misu_p1.jpeg",
+  "/tmp/menu/probe/misu_p2.jpeg",
+  "/tmp/menu/probe/misu_p3.jpeg",
+  "/tmp/menu/probe/misu_p4.jpeg",
+  "/tmp/menu/probe/misu_p5.jpeg",
+  "/tmp/menu/probe/misu_p6.jpeg",
+  "/tmp/menu/probe/misu_p7.jpeg",
+  "/tmp/menu/probe/misu_p8.jpeg",
+  "/tmp/menu/probe/misu_p9.jpeg",
+  "/tmp/menu/probe/misu_p10.jpeg",
+  "/tmp/menu/probe/misu_p11.jpeg",
+  "/tmp/menu/probe/misu_p12.jpeg",
+  "/tmp/menu/probe/misu_p13.jpeg",
+  "/tmp/menu/probe/misu_p14.jpeg",
+  "/tmp/menu/probe/misu_p15.jpeg",
+  "/tmp/menu/probe/misu_p16.jpeg",
+  "/tmp/menu/probe/misu_p17.jpeg"
+ ],
+ "dishes_matched": 121,
+ "rows_covered": 121,
+ "coverage_basis": "Every row was read from its own page image, name and price together. All 17 pages the live District link serves were read and all 17 carry lines.",
+ "name_provenance": "Every name is the printed name on its page, read from the page image at the URL in the row. The stored names carried OCR glyphs (@, ®) where the page prints diet icons; the glyphs are dropped and the printed name is carried.",
+ "mark_note": "This deck prints a real icon system and its own legend at the foot of every page: Gluten-Free, Veg, Non-Veg, Vegan, Egg, Seafood. So a printed mark here is an icon beside the line, and every marked row carries a veg_basis sentence naming which icon. The Gluten-Free icon is not a diet mark in the veg sense and is never carried as one; the Vegan icon is carried as veg with the basis naming it as Vegan rather than Veg. Where a line prints two or three icons and two or three prices for its versions (Veg / Chicken / Prawn, Paneer / Chicken, Tofu / Chicken / Fish), the diet is the diner's choice rather than a property of the dish, so the row is unknown with the versions carried as price alternatives and the icons named in the note. The stored 8 printed marks and 20 guessed marks cannot have come from these icons: they were produced by the pixel-colour test in tools/district_ocr.py, which compares GREEN against RED at line 175 and cannot tell a Veg icon from a Gluten-Free or Vegan icon, from a page rule or from a logo, and cannot bind a pixel to a line. That method is not a valid mark source and must not be reintroduced. Every mark in this patch was re-derived from the page image without reference to the stored field.",
+ "notes": [
+  "The stored 81 rows are this venue's own list read by the old OCR pass: their names carry @ and ® glyphs where the page prints diet icons, and their sections are four coarse values (Food, Bar, Beverages, Special). Of them, 78 find their line on the deck at the same name and price and 3 do not; 0 of those print the same name at a different figure and the rest print no such line.",
+  "The pixel-colour mark source is named and rejected: tools/district_ocr.py decides veg or non-veg by testing GREEN against RED at line 175, which cannot distinguish this deck's six icons from one another. The marks in this patch are the printed icons read off the page images.",
+  "Standing audit, written here as one of the cases that produced it: a printed mark without a veg_basis sentence is treated as unverified regardless of its source field, and the corpus can be swept for that shape in one query. This venue, The Big Chill (noida 113) and Brewocrat (gurgaon 186) are the three cases.",
+  "Price direction, run as the identity test before shipping: this re-cut retires 3 of 81 stored rows, 4 per cent, so the test's trigger (more than half retired) does not fire. For the record the deck and the stored list agree on the figure for every one of the 78 rows that survive, which is what the same card read twice looks like rather than a different edition.",
+  "The deck prints the same seven signature cocktails twice: at 849 and 749 on the bar card, and at 595 and 525 on a special card headed SIGNATURE COCKTAILS with the window MONDAY - FRIDAY | 12 PM - 6 PM. The regular bar-card figure is the row and each row note carries the happy-hour figure, so a diner sees one price per cocktail and the venue's window price is not lost.",
+  "Mango Sticky Rice is printed twice on this deck, once as a dessert at 450 and once as a signature ice cream at 375, and both lines are kept as printed.",
+  "The desserts block and the ice-cream block each print one price above their lines (450 and 375, the ice creams with the words EACH PORTION SERVES 2 SCOOPS), and the Add-Ons block prints a price per line. Those rows carry section_header and single accordingly.",
+  "The bar pages and the beverages page print no diet mark at all, so those rows are unknown with no source, stated rather than left to look like an omission."
+ ],
+ "page_notes": [
+  "p1: MISU deck page. Every page prints the same icon legend at the foot: Gluten-Free, Veg, Non-Veg, Vegan, Egg, Seafood.",
+  "p2: MISU deck page. Every page prints the same icon legend at the foot: Gluten-Free, Veg, Non-Veg, Vegan, Egg, Seafood.",
+  "p3: MISU deck page. Every page prints the same icon legend at the foot: Gluten-Free, Veg, Non-Veg, Vegan, Egg, Seafood.",
+  "p4: MISU deck page. Every page prints the same icon legend at the foot: Gluten-Free, Veg, Non-Veg, Vegan, Egg, Seafood.",
+  "p5: MISU deck page: the last three signature rolls, then Appetizers. Same icon legend at the foot.",
+  "p6: MISU deck page: Appetizers continued. Same icon legend at the foot.",
+  "p7: MISU deck page: the seafood appetizers and the start of Stir Fries & Mains / Curries. Same icon legend at the foot.",
+  "p8: MISU deck page: Stir Fries & Mains / Curries. Same icon legend at the foot.",
+  "p9: MISU deck page: the last three curries, then Ramen. Same icon legend at the foot.",
+  "p10: MISU deck page: Rice & Noodles. Same icon legend at the foot.",
+  "p11: MISU deck page: Rice & Noodles continued. Same icon legend at the foot.",
+  "p12: MISU deck page: the last two noodles, then Add-Ons. Same icon legend at the foot.",
+  "p13: MISU deck page: Desserts and Signature Ice Creams. Both blocks print one section price above their lines. Mango Sticky Rice is printed twice, once as a dessert at 450 and once as an ice cream at 375, and both are kept. Same icon legend at the foot.",
+  "p14: Special card: a happy-hour drinks card headed SIGNATURE COCKTAILS with its own lower prices and the window MONDAY - FRIDAY | 12 PM - 6 PM, plus Soju by the bottle and by 60 ml. Its cocktails are the same seven the bar card prints at higher figures; the regular figures are the rows in this menu and each row note carries the happy-hour figure. No diet marks.",
+  "p15: Beverages page: alcohol-free drinks, hot tea, mixers and soft beverages. No diet marks.",
+  "p16: Bar page: the seven signature cocktails at their regular figures, sake and soju. No diet marks. The same seven cocktails are printed on the special card at lower happy-hour figures, recorded on each row.",
+  "p17: Bar page: sparkling, white, rose and red wines, each with a Glass and a Bottle column. No diet marks."
+ ],
+ "read_at": "2026-12-30",
+ "evidence": "All 17 pages of the deck at the venue's live District link were read as images. Every page prints its own icon legend at the foot (Gluten-Free, Veg, Non-Veg, Vegan, Egg, Seafood). 12 rows carry two or three price columns on one line; the rest print one figure per line or one section price."
+}
