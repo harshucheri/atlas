@@ -54,7 +54,28 @@ def main(argv):
             return 2
         allowed[f] = reason.strip()
 
-    patch = json.load(open(a.patch, encoding='utf-8'))
+    loaded = json.load(open(a.patch, encoding='utf-8'))
+    # 30 Dec: the verification line is part of the patch or it is nowhere. A counts line that
+    # only lives in the message that carried the file does not survive the message, so this
+    # path refuses a bare list exactly as apply_photo_patch does. Los Angeles was the case that
+    # made the rule: 117 frames whose evidence was in the prose and not in the artefact.
+    counts = loaded.get('counts') if isinstance(loaded, dict) else None
+    if isinstance(loaded, dict):
+        patch = loaded.get('patch') or loaded.get('rows') or []
+    else:
+        patch = loaded
+    checked = (counts or {}).get('page_title_checked')
+    failed = (counts or {}).get('page_title_mismatch')
+    if not isinstance(checked, int) or not isinstance(failed, int):
+        print('REFUSING: %s carries no counts.page_title_checked / page_title_mismatch. A patch '
+              'states how many frames were verified by name against the page title and how many '
+              'failed; the file is the artefact that survives, not the message that carried it.'
+              % os.path.basename(a.patch), file=sys.stderr)
+        return 3
+    if checked - failed != len(patch):
+        print('REFUSING: %s says %d checked and %d failed but carries %d rows'
+              % (os.path.basename(a.patch), checked, failed, len(patch)), file=sys.stderr)
+        return 3
     blanks_in = json.load(open(a.blanks, encoding='utf-8'))
     path = os.path.join(REPO, 'data', 'cities', a.city + '.json')
     doc, rows, dump, shape = cityfile.load(path)
