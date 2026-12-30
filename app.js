@@ -46,7 +46,9 @@ function loadPhotoVersions(file) {
 function photoURL(own) {
   const p = String(own || '').trim().replace(/^\/+/, '');
   if (!p) return '';
-  const v = PHOTO_V[p];
+  /* The map is keyed by file name and fetched per city, which is the same directory
+     the path names: photos/<city>/<file>. */
+  const v = PHOTO_V[p.slice(p.lastIndexOf('/') + 1)];
   return PHOTO_BASE + p + (v ? '?v=' + v : '');
 }
 function photoLocal(own) {
