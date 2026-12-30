@@ -49,7 +49,7 @@ def main(argv):
         return 3
 
     cities = sorted({m['from_city'] for m in moves} | {d['from_city'] for d in deletes} |
-                    {m['to_city'] for m in moves})
+                    {m['to_city'] for m in moves} | {d['to_city'] for d in deletes})
     docs = {}
     for c in cities:
         doc, rows, dump, shape = cityfile.load(os.path.join(REPO, 'data', 'cities', c + '.json'))
