@@ -60,7 +60,7 @@ def main(argv):
             return 3
         per_city.setdefault(city, []).extend((r, f) for r in rows)
 
-    problems, plans, skipped = [], {}, 0
+    problems, plans, skipped, supersedes = [], {}, 0, []
     filled_total = same_total = 0
     for city, items in sorted(per_city.items()):
         stem = cityfile.resolve_city(city)
@@ -103,8 +103,16 @@ def main(argv):
                                     % (city, hits[0].get('name', '')[:40]))
                 continue
             if cur and cur != area:
-                problems.append('%s: %r already carries the area %r and the patch says %r'
-                                % (city, hits[0].get('name', '')[:40], cur, area))
+                # An area is never overwritten by a second opinion. It IS overwritten when the
+                # patch says so and says why: a row whose value came from a geocoder and whose
+                # own printed address names a different barrio is the case that needed this.
+                # The old value is kept on the row as area_was, so the change is legible later.
+                if (want.get('supersedes') or '').strip():
+                    supersedes.append((city, hits[0].get('name', '')[:40], cur, area,
+                                       want['supersedes'].strip()))
+                else:
+                    problems.append('%s: %r already carries the area %r and the patch says %r'
+                                    % (city, hits[0].get('name', '')[:40], cur, area))
     if problems:
         for pr in problems[:20]:
             print('REFUSING: %s' % pr, file=sys.stderr)
@@ -137,6 +145,9 @@ def main(argv):
                     row['area_note'] = note
                     noted += 1
                 continue
+            if (row.get('area') or '').strip() and (want.get('supersedes') or '').strip():
+                row['area_was'] = (row.get('area') or '').strip()
+                row['area_superseded'] = want['supersedes'].strip()
             row['area'] = area
             note = (want.get('note') or want.get('area_note') or '').strip()
             if note:
@@ -154,6 +165,8 @@ def main(argv):
         same_total += same + noted
         if a.apply and (filled or noted):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
+    for city, name, was, now, why in supersedes:
+        print('superseded %s %r: %r -> %r (%s)' % (city, name, was, now, why[:90]))
     rc = patch_counts.reconcile('area', sum(len(v) for v in per_city.values()),
                                 filled_total, same_total, skipped, applying=a.apply)
     if not a.apply:
