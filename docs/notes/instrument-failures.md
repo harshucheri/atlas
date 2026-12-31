@@ -48,6 +48,18 @@ The city index's `rows` counted rows that were not closed, because a packed reco
 eighth field when a row is closed. Bengaluru read 861 against 862 in the file, and the name
 said rows. `rows` now counts every row, with `open` and `closed` beside it.
 
+## An empty object that read as a week in one language and as no week in another
+A row can carry `hours_week: {}`. Python calls that falsy, so the census counted those rows as
+having no hours; JavaScript calls it truthy, so the harvest filter skipped them as already having
+some. The same committed bytes gave two different populations depending on which language read
+them, and the browser looked stale only because the two readers disagreed. 124 rows atlas-wide,
+121 of them anchored. The app has the same bug in hoursWeek(): an empty object passes its object
+test, so the row renders an empty hours block instead of "Hours not printed for this place".
+
+Pair this with the closure bug below: there an empty list was a value the builder dropped, here an
+empty object was an absence the filter invented. Empty is a value, absent is not, and no language's
+truthiness gets to decide which one it is looking at.
+
 ## A transform that filters on emptiness cannot tell a value from an absence
 The Mumbai ftid re-cut had the closures right in the parser and dropped them in the builder: the
 comprehension that assembled the week kept a day only when it had values, so a printed closure -
