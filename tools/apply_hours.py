@@ -135,6 +135,22 @@ _PID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 def _pid(s):
     m = _PID.search(s or '')
     return m.group(1) if m else None
+
+def _ident(link):
+    """The row's own place identity, whichever spelling the link uses.
+
+    _pid reads only query_place_id and !19s. A feature-id place link carries its id after !1s as
+    0x..:0x.., and a hold patch that names that id has to be able to reach the row - Goa's Colva
+    Beach is two rows with one name, so the name cannot settle it and the id must.
+    """
+    m = _pid(link)
+    if m:
+        return m
+    m = re.search(r'ChIJ[A-Za-z0-9_-]{10,}', link or '')
+    if m:
+        return m.group(0)
+    m = re.search(r'1s0x[0-9a-f]+:0x[0-9a-f]+', link or '')
+    return m.group(0) if m else ''
 # A link or a place id that names more than one row is not a key, it is a question. Both maps hold
 # every candidate so the loop can refuse rather than pick. Before this, by_pid kept the first row
 # with an id and by kept the last with a link, so the same patch could reach either end of a
@@ -143,9 +159,21 @@ by_link={}
 by_pid={}
 for r in rows:
     by_link.setdefault(r.get('link'), []).append(r)
-    _p = _pid(r.get('link'))
+    # A link can carry more than one identity - Goa's Colva Beach row carries its feature id after
+    # !1s and a ChIJ after !19s - and a patch may name either. Index the row under both, once each.
+    _ids = set()
+    _l = r.get('link') or ''
+    _p = _pid(_l)
     if _p:
-        by_pid.setdefault(_p, []).append(r)
+        _ids.add(_p)
+    for _m in re.findall(r'ChIJ[A-Za-z0-9_-]{10,}|1s0x[0-9a-f]+:0x[0-9a-f]+', _l):
+        _ids.add(_m)
+        # The link spells a feature id as !1s0x..:0x.. and a patch may name it as 0x..:0x..
+        # without the !1s prefix. Both are the same identity, so index both spellings.
+        if _m.startswith('1s0x'):
+            _ids.add(_m[2:])
+    for _i in _ids:
+        by_pid.setdefault(_i, []).append(r)
 applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]
 targets={}
 for pr in d['rows']:
@@ -159,6 +187,8 @@ for pr in d['rows']:
 
     _key = (pr.get('place_id') or '').strip() or _pid(pr.get('link')) or ''
     cand = by_pid.get(_key, []) if _key else []
+    if not cand and _key.startswith('0x'):
+        cand = by_pid.get('1s' + _key, [])
     if not cand:
         cand = by_link.get(pr.get('link'), [])
     if not cand:
@@ -338,18 +368,6 @@ for pr in d['rows']:
 # rows blank with no note - the exact thing this lane is judged on. The reason goes on the row when
 # the row has none of its own.
 named_empty = 0; cleared_holds = 0
-def _ident(link):
-    """The row's own place identity, whichever spelling the link uses."""
-    m = _pid(link)
-    if m:
-        return m
-    m = re.search(r'ChIJ[A-Za-z0-9_-]{10,}', link or '')
-    if m:
-        return m.group(0)
-    m = re.search(r'1s0x[0-9a-f]+:0x[0-9a-f]+', link or '')
-    return m.group(0) if m else ''
-
-
 for entry in d.get('no_table') or []:
     # A named-empty used to be addressable only by name, and a name is not an identity: goa holds
     # two rows called "Colva Beach", so a line naming that row addressed neither. An entry may now

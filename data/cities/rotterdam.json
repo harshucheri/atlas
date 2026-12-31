@@ -1277,7 +1277,7 @@
   "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Arboretum+trompenburg&query_place_id=ChIJdas8YyMzxEcRa65tsNNY72g",
   "source": "google_maps",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "description": "Museum.",
   "state": "South Holland",
   "photo_file": "photos/rotterdam/arboretum-trompenburg.webp",
@@ -1285,7 +1285,8 @@
   "credit": "Google Maps contributor",
   "image_license": "",
   "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJdas8YyMzxEcRa65tsNNY72g",
-  "hours_note": "every day was an empty list, which the app reads as closed every day"
+  "hours_note": "held (incomplete_label_set): the page rendered a weekday label set that does not cover all seven days, so no week was captured",
+  "hours_hold": "incomplete_label_set"
  },
  {
   "name": "The Rotterdam",
