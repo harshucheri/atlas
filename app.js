@@ -5611,7 +5611,13 @@ async function renderPlace(slug, rawIdx) {
            that failed to load. The table is kept for the case it was built for,
            where some days are known and a few are not. */
         (!closed && !week && !hours) ? h('p', { class: 'detail-hours' },
-          h('span', null, 'Hours not printed for this place')) : null,
+          /* Two states, two sentences. "Hours not printed" is for a row where the page genuinely
+             carries no week; a row carrying hours_hold is one we looked at and could not settle,
+             and telling a reader it prints no hours when it prints hours we could not read is the
+             app asserting something the data does not say. The reason (hours_note) is not rendered:
+             it describes our reading, not the place. */
+          h('span', null, (row && row.hours_hold) ? 'Hours not confirmed yet'
+                                                  : 'Hours not printed for this place')) : null,
         (!closed && week) ? h('details', { class: 'weekhours' },
           /* An all-day venue says it once: the dot carries the state and the
              line says "Open 24 hours". "Open now Open 24 hours" says open
