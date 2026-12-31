@@ -62,6 +62,12 @@ PHOTOS = '/tmp/atlas-photos'
 # permalink, where it rides in the data parameter as !19s<id>. Pisa's links are the third
 # shape and truncate on navigation, so the id is read out of the string, never by opening it.
 PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
+# The third spelling was missing until 31 Dec: the /maps/place/ permalink most rows carry puts the
+# place's own feature id in the data parameter as !1s0x...:0x..., not as a ChIJ token and not as
+# !19s. Without it, place_id() returned None for 119 rows whose links state their id plainly, and
+# every one of them was refused as "matches 0 rows" - a refusal that looks like a missing row and
+# is really a reader that could not see the id.
+FTID = re.compile(r'!1s(0x[0-9a-f]+(?::|%3A)0x[0-9a-f]+)')
 MIN_W, MIN_H = 800, 500
 MIN_ROWS, MAX_ROWS = 200, 2000
 FIELDS = ('photo_file', 'photo_source', 'photo_bulk',
@@ -72,8 +78,25 @@ UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
 
 
 def place_id(link):
-    m = PLACE_ID.search(link or '')
+    link = link or ''
+    m = FTID.search(link)
+    if m:
+        return m.group(1).replace('%3A', ':')
+    m = PLACE_ID.search(link)
     return m.group(1) if m else None
+
+
+def row_place_id(row):
+    """A row's identity: the id its link states, else the resolved_place_id it states.
+
+    A name is not an identity, but an id the row states is: rows written by the hours pass carry
+    resolved_place_id and a name-search link, and refusing those for having no id would be refusing
+    them for a field they do have."""
+    pid = place_id(row.get('link'))
+    if pid:
+        return pid
+    rp = (row.get('resolved_place_id') or '').strip().replace('%3A', ':')
+    return rp or None
 
 
 def slug(name):
@@ -167,6 +190,34 @@ def main(argv):
     # array rather than an omitted file. A patch that cannot say what it checked is
     # held and asked about, because a clean zero with nothing behind it is the fault
     # that has cost this atlas the most.
+    def identity_line(d):
+        """A patch whose every row replaces its own existing frame claims no identity.
+
+        Main, 31 Dec: these deliveries are the same picture re-cut at a higher resolution, so the
+        question the title check exists to answer - is this frame the right venue - is already
+        settled by the frame being live on the row. Such a patch states identity: inherited and
+        new_identities_claimed: 0 instead of the name-check counts, and the record says inherited
+        so the two are never confused later. The exemption is checked, not trusted: every row must
+        carry replace, and a row that matches a row with no frame is refused below.
+        """
+        if not isinstance(d, dict):
+            return None
+        ident = d.get('identity')
+        if isinstance(ident, dict):
+            # the lane's block, as delivered: {claim, new_identities_claimed, note}
+            claim = (ident.get('claim') or '').strip().lower()
+            claimed = ident.get('new_identities_claimed')
+        elif isinstance(ident, str):
+            claim = ident.strip().lower()
+            claimed = d.get('new_identities_claimed')
+        else:
+            return None
+        if claim != 'inherited':
+            return None
+        if str(claimed).strip() != '0':
+            return None
+        return 'inherited'
+
     def verification(d, f):
         counts = d.get('counts') if isinstance(d, dict) else None
         if not isinstance(counts, dict):
@@ -207,10 +258,20 @@ def main(argv):
             # than applied on trust - a clean zero with nothing behind it is the
             # fault that has cost this atlas the most.
             _v = verification(d, f)
-            if _v is None:
+            _ident = identity_line(d)
+            if _v is None and _ident is None:
                 problems.append('%s carries no verification line (counts.page_title_checked '
                                 'and counts.page_title_mismatch) - held, not applied'
                                 % os.path.basename(f))
+            if _ident:
+                # The exemption is for a patch whose every row swaps its own frame's bytes.
+                for want in (d.get('rows') if isinstance(d, dict) else d) or []:
+                    if not want.get('replace'):
+                        problems.append('%s declares identity inherited but the row %r is not a '
+                                        'replace - a new frame claims a new identity and needs '
+                                        'the name-check counts'
+                                        % (os.path.basename(f), (want.get('name') or '')[:40]))
+                        break
             rows = d.get('rows') if isinstance(d, dict) else d
             for want in rows or []:
                 pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
@@ -236,8 +297,10 @@ def main(argv):
               'tile or a shared image; nothing was written' % len(_placeholder_problems),
               file=sys.stderr)
         return 3
+    identities = {}
     for f in a.patch:
         d = json.load(open(f, encoding='utf-8'))
+        identities[f] = identity_line(d) if isinstance(d, dict) else None
         if isinstance(d, list):
             # a curated-lane patch is a bare list of rows; the bulk shape is an object
             d, rows = {}, d
@@ -313,11 +376,18 @@ def main(argv):
                 problems.append('%s: a patch row names no place_id and no photo_file or frame_note'
                                 % city)
                 continue
-            hits = [r for r in rows if place_id(r.get('link')) == pid]
+            hits = [r for r in rows if row_place_id(r) == pid]
             if len(hits) != 1:
                 problems.append('%s: place %s matches %d rows, not 1' % (city, pid[:30], len(hits)))
                 continue
             row = hits[0]
+            if identities.get(f) == 'inherited' and not (row.get('photo_file') or '').strip():
+                # The exemption covers a swap, never a first frame: a row with no frame has no
+                # identity to inherit, so this row would be claiming one and needs the counts.
+                problems.append('%s: declares identity inherited but the row %r carries no frame '
+                                '- that is a new identity and needs the name-check counts'
+                                % (city, (row.get('name') or '')[:40]))
+                continue
             if (row.get('photo_file') or '').strip():
                 if want.get('blank_photo'):
                     continue                      # nothing to place; the write removes the frame
@@ -383,7 +453,7 @@ def main(argv):
         filled = framed = noted = replaced = blanked = 0
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
-            row = [r for r in rows if place_id(r.get('link')) == pid][0]
+            row = [r for r in rows if row_place_id(r) == pid][0]
             if (row.get('photo_file') or '').strip() and want.get('blank_photo'):
                 # A frame that has to come off - wrong venue, or a subject that cannot survive
                 # the wide crop. The photo fields go together: leaving credit or image_source
@@ -399,6 +469,7 @@ def main(argv):
                 log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
                             'photo_file': '', 'source_url': '', 'width': 0, 'height': 0,
                             'bytes': 0, 'sha256': '', 'note_only': True, 'blanked_photo': True,
+                            'identity': identities.get(f) or 'verified',
                             'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
                 blanked += 1
                 continue
@@ -414,6 +485,7 @@ def main(argv):
                     log.append({'city': stem, 'place_id': pid, 'name': row.get('name'),
                                 'photo_file': '', 'source_url': '', 'width': 0, 'height': 0,
                                 'bytes': 0, 'sha256': '', 'note_only': True,
+                                'identity': identities.get(f) or 'verified',
                                 'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
                     noted += 1
                 else:
@@ -440,6 +512,7 @@ def main(argv):
                             'width': w_r, 'height': h_r, 'bytes': len(blob_r),
                             'sha256': hashlib.sha256(blob_r).hexdigest()[:16],
                             'replaced': True,
+                            'identity': identities.get(f) or 'verified',
                             'applied_at': time.strftime('%Y-%m-%dT%H:%M:%S')})
                 replaced += 1
                 continue
