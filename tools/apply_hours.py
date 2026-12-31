@@ -265,7 +265,7 @@ for r in rows:
     _rp = (r.get('resolved_place_id') or '').strip().replace('%3A', ':')
     if _rp:
         _add_id(_rp, r)
-applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
+applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; closure_claims=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -313,19 +313,32 @@ for pr in d['rows']:
     # One patch row, more than one possible target: the applier cannot know which row the week
     # belongs to, and picking one is a guess dressed as a write. Refuse and name them.
     if len(cand) > 1:
-        raise SystemExit('%s: this row matches %d rows in the file%s - refusing rather than choosing '
-                         'one. The rows are %s'
-                         % (pr.get('name') or pr['link'], len(cand),
-                            ' on the same link' if by_link.get(pr.get('link')) and len(by_link.get(pr.get('link'), []))>1 else ' on the same name',
-                            '; '.join(repr(x.get('name')) for x in cand[:4])))
+        # 31 Dec, Bengaluru: two rows in the file carry one venue's place id, so an id-keyed patch
+        # row matched both. Refusing the row and naming the rows is the same answer as before; what
+        # changed is that it no longer costs the other eighty-one rows in the batch.
+        refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                        'link': pr.get('link') or _snap.get('link') or '',
+                        'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                        'reasons': ['matches %d rows in the file (%s) - the patch cannot say which'
+                                    % (len(cand), '; '.join(str(x.get('name')) for x in cand[:4]))],
+                        'date': TODAY,
+                        'state': 'unchanged: refused because the patch row does not resolve to one row'})
+        continue
     r = cand[0]
     # Two patch rows, one target: the second write lands on a row the first already wrote, and the
     # run still counts two changes. Mumbai's KidZania pair did exactly this and reported 51 changed
     # over 50 rows. The count was structurally incapable of being wrong, so the refusal lives here.
     if id(r) in targets:
-        raise SystemExit('%s and %s both resolve to the same row (%r) - refusing: one patch row per '
-                         'row, or the second write is invisible and the first row is written twice'
-                         % (targets[id(r)], pr.get('name') or pr['link'], r.get('name')))
+        # The second patch row for one target would be an invisible write, so it is refused - but
+        # only that row, and the first one still lands.
+        refused.append({'city': city, 'name': pr.get('name') or r.get('name') or '',
+                        'link': pr.get('link') or r.get('link') or '',
+                        'place_id': pr.get('resolved_place_id') or r.get('resolved_place_id') or '',
+                        'reasons': ['this patch row and %r resolve to the same row (%r) - one patch row per '
+                                    'row, or the second write is invisible' % (targets[id(r)], r.get('name'))],
+                        'date': TODAY,
+                        'state': 'unchanged: refused because another patch row already wrote this row'})
+        continue
     targets[id(r)] = pr.get('name') or pr['link']
     # A refused row must leave the file exactly as it was: the gate runs after the week, the
     # source and the notes have already been set on this dict, so the snapshot is what
@@ -395,18 +408,23 @@ for pr in d['rows']:
     _hold = str(pr.get('hold') or pr.get('hold_kind') or '').strip()
     if _hold:
         if _hold in ('closure_permanent', 'closure_temporary'):
-            # A closure is a verdict, not a hold: the reopening watch writes the flag through
-            # tools/apply_closed_flag.py. Refused here by name so it cannot become a note that
-            # says "closed" while the app still lists the venue.
-            r.clear(); r.update(_snap)
-            refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
-                            'link': pr.get('link') or _snap.get('link') or '',
-                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
-                            'reasons': ['hold_kind=%s: a closure verdict is the reopening watch\'s, '
-                                        'written through tools/apply_closed_flag.py, not a hold this '
-                                        'applier writes' % _hold], 'date': TODAY,
-                            'state': 'unread: refused because the patch carried a closure verdict'})
-            continue
+            # 31 Dec, Bengaluru: a closure claim from a page is evidence, not a verdict. The flag is
+            # the reopening watch's, written through tools/apply_closed_flag.py on a second source -
+            # so the row is held with the page's own words rather than refused outright. Refusing
+            # would leave it unread, which is the state this lane exists to remove.
+            # A row already carrying the flag needs nothing: the watch has been here, and a page's
+            # claim cannot demote a decided closure to a hold.
+            if r.get('closed') is True:
+                already += 1
+                continue
+            _claim = 'permanently' if _hold == 'closure_permanent' else 'temporarily'
+            _why0 = str(pr.get('why') or '').strip()
+            pr = dict(pr)
+            pr['why'] = ('the page claims %s closed (%s); no closure verdict is written from a page alone - '
+                         'the reopening watch checks the venue\'s own listing before the flag is set'
+                         % (_claim, _why0))
+            closure_claims.append((pr.get('name') or pr.get('link'), _claim))
+            _hold = 'needs_human_read'
         if _hold not in HOLD_KINDS:
             raise SystemExit('%s: hold %r is not a kind this applier writes: %s'
                              % (r.get('name') or pr.get('link'), _hold, ', '.join(sorted(HOLD_KINDS))))
@@ -468,13 +486,6 @@ for pr in d['rows']:
         continue
     if _rid:
         r['resolved_place_id'] = _rid
-    # 31 Dec: a named-empty arriving through the row list, with a note and no week, is the later
-    # answer to a question a hold left open - the same rule the no_table path already applies. Left
-    # alone, the row would carry the hold and the "we found out there is nothing" note together, which
-    # is the contradiction this file keeps having to unpick.
-    if not _has_week and r.get('hours_hold') and (pr.get('hours_note') or pr.get('why')):
-        r.pop('hours_hold', None)
-        cleared_holds += 1
     _existing = bool(r.get('hours_week'))
     _overwrite = (d.get('overwrite') is True
                   or str(d.get('mode') or '').strip().lower() in ('correct', 'overwrite', 'fix'))
@@ -500,6 +511,13 @@ for pr in d['rows']:
                             'reasons': _bad, 'date': TODAY,
                             'state': 'unread: the week the patch carried was refused by the gate and nothing was written'})
             continue
+    # 31 Dec: a named-empty arriving through the row list, with a note and no week, is the later
+    # answer to a question a hold left open - the same rule the no_table path already applies. Left
+    # alone, the row would carry the hold and the "we found out there is nothing" note together, which
+    # is the contradiction this file keeps having to unpick.
+    if not _has_week and r.get('hours_hold') and (pr.get('hours_note') or pr.get('why')):
+        r.pop('hours_hold', None)
+        cleared_holds += 1
     if not _has_week:
         applied+=1
     elif _existing and not _overwrite:
@@ -698,6 +716,9 @@ if applied == 0 and kept and _mode != 'note':
 # patch's own row list wrote; a no_table line writes a row the row list never mentions, so it is
 # counted here as well rather than folded into touched, which cityfile.write checks against the
 # patch's row count.
+if closure_claims:
+    print('%s: %d closure claim(s) held rather than flagged: %s'
+          % (city, len(closure_claims), '; '.join('%s (%s)' % c for c in closure_claims)))
 if refused:
     print('%s: %d row(s) refused and left exactly as they were:' % (city, len(refused)))
     for _x in refused:

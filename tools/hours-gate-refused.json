@@ -11,7 +11,62 @@
    ],
    "date": "2026-12-31",
    "state": "unread: the week the patch carried was refused by the gate and nothing was written"
+  },
+  {
+   "city": "chennai",
+   "name": "Chennai's First Ever Bubble Night Skates | VGP Wonder Ice Rink",
+   "link": "https://www.district.in/events/vgp-wonder-ice-rink-2026-buy-tickets",
+   "place_id": "0x3a525d012ed6dcd5:0x5190bbe846df1524",
+   "reasons": [
+    "held (identity) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2026-12-31",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
+  },
+  {
+   "city": "chennai",
+   "name": "Walajah Big Mosque",
+   "link": "https://www.google.com/maps/search/?api=1&query=Walajah+Big+Mosque&query_place_id=ChIJU1ralB5mUjoRQvLNVhrvOco",
+   "place_id": "ChIJU1ralB5mUjoRQvLNVhrvOco",
+   "reasons": [
+    "held (empty_table) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2026-12-31",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
+  },
+  {
+   "city": "chennai",
+   "name": "Evening Outing @ Ideal Beach Resort",
+   "link": "https://www.district.in/events/evening-outing-ideal-beach-resort-may8-2026-buy-tickets",
+   "place_id": "0x3a52536a40f569a5:0x1be1f2ca3ab4ae69",
+   "reasons": [
+    "held (incomplete_label_set) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2026-12-31",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
+  },
+  {
+   "city": "bengaluru",
+   "name": "Rage Room, Indiranagar",
+   "link": "https://rageroom.in/product/bengaluru-rage-room/",
+   "place_id": "0x3bae1513de710801:0xeb81daa6028a12f7",
+   "reasons": [
+    "matches 2 rows in the file (Rage Room | Bengaluru; Rage Room) - the patch cannot say which"
+   ],
+   "date": "2026-12-31",
+   "state": "unchanged: refused because the patch row does not resolve to one row"
+  },
+  {
+   "city": "bengaluru",
+   "name": "Nandi Hills",
+   "link": "https://karnatakatourism.org/en/attractions/nandi-hills/",
+   "place_id": "0x3bb1e44fa5f7a773:0x1188188802b8df43",
+   "reasons": [
+    "this patch row and 'Nandi Hills Sunrise Trek by Tripbae' resolve to the same row ('Nandi Hills Sunrise Trek by Tripbae') - one patch row per row, or the second write is invisible"
+   ],
+   "date": "2026-12-31",
+   "state": "unchanged: refused because another patch row already wrote this row"
   }
  ],
- "total": 1
+ "total": 6
 }
