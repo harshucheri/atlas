@@ -30,6 +30,11 @@ records - every row this applier wrote, from either door - because it was called
 log while holding nothing but curated work, and a name that claims a population it does not
 hold is how a reader gets a wrong number off it.
 
+A re-cut writes to the path the row already carries. A replace is new bytes at an existing path;
+a different path is a re-point, and a re-point is a decision, not a re-cut. So a lane that renames its
+files when it renames a venue hands the publisher one re-point per row, and this tool refuses those by
+design - on 31 Dec sixteen gurgaon rows arrived that way and were skipped for it.
+
 The bulk door is retired. It never ran: no city file ever carried photo_bulk, and
 git log -S over data/cities finds no commit that contained the flag. The approach was
 dropped on 31 Dec because 37,165 frameless rows at the lanes' measured failure rate would
