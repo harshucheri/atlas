@@ -154,14 +154,16 @@
   "hours": "",
   "link": "https://www.district.in/play/big-dreams-indoor-nets-turf-alandur-chennai-slots-booking",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Indoor box cricket, turf football and cricket nets, slots booked by the hour on District.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/big-dreams-indoor-nets-and-turf.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Alandur"
+  "area_clean": "Alandur",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Kora Play Area Anna Nagar | Chennai",
@@ -390,13 +392,15 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Master+Your+Aim+with+Onx+Shooting+Range+Anna+Nagar+%7C+Chennai+Anna+Nagar+West+Extension+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Air-rifle and air-pistol shooting range with target practice and coaching, ₹500.",
   "state": "Tamil Nadu",
   "area_clean": "Anna Nagar West Extension",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "D-Square Sports Academy",
@@ -412,14 +416,62 @@
   "hours": "",
   "link": "https://www.district.in/play/new-dsquare-sports-academy-balaji-nagar-chennai-slots-booking",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Badminton courts, box cricket and turf football at a Balaji Nagar sports academy, slots on District.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/d-square-sports-academy.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Balaji Nagar"
+  "area_clean": "Balaji Nagar",
+  "resolved_place_id": "0x3a525d11d0d8c555:0x6ccd636295c350a2",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "J4 Shuttlers",
@@ -506,7 +558,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Racketry+Sai+Sports+-+Chromepet+Chennai+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Badminton and racket-sport courts with club coaching in Chromepet.",
@@ -514,7 +566,9 @@
   "photo_file": "photos/chennai/racketry-sai-sports-chromepet.webp",
   "photo_source": "Google Maps venue gallery",
   "area_clean": "Chromepet",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Day Outing @ Ideal Beach Resort",
@@ -742,7 +796,7 @@
   "hours": "",
   "link": "https://www.district.in/play/sportsaal-chellamal-nets-guindy-chennai-slots-booking",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "description": "Cricket nets at Chellammal Women's College, booked by the hour on District.",
   "veg_flag": "",
   "veg_level": "",
@@ -752,7 +806,9 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/play/sportsaal-chellamal-nets-guindy-chennai-slots-booking"
+  "image_source": "https://www.district.in/play/sportsaal-chellamal-nets-guindy-chennai-slots-booking",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "VGP Wonder Ice Rink",
@@ -894,7 +950,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "VGP Wonder World | Chennai",
@@ -1336,13 +1393,15 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=MS+Sports+Arena+Kodambakkam+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Padel, pickleball, badminton and turf football at the Meenakshi Sundararajan Engineering College grounds.",
   "state": "Tamil Nadu",
   "area_clean": "Kodambakkam",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Sri Krishna Swimming Pool",
@@ -1633,14 +1692,16 @@
   "hours": "",
   "link": "https://www.district.in/play/msd-nets-by-eg-sports-msd-turf-by-evergreen-sports-academy-a-multi-sports-academy-cricket-football-archery-karate-silambam-athletics-chennai-slots-booking",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Cricket nets at the MSD Turf multi-sport academy in Medavakkam, slots on District.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/msd-nets-by-eg-sports.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Medavakkam"
+  "area_clean": "Medavakkam",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "MGM Dizzee World",
@@ -1866,14 +1927,62 @@
   "hours": "",
   "link": "https://www.district.in/play/tt-sports-academy-badminton-new-tt-sports-academy-chennai-slots-booking",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Badminton courts with academy coaching in Old Pallavaram.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/tt-sports-academy-badminton.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Old Pallavaram"
+  "area_clean": "Old Pallavaram",
+  "resolved_place_id": "0x3a525f8823d450db:0x78fdea30245dc2b7",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "23:55"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "23:55"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "23:55"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Indoor Rock Climbing | Fitrock Arena Pallikaranai",
@@ -1889,14 +1998,16 @@
   "hours": "",
   "link": "https://www.district.in/events/indoor-rock-climbing-fitrock-arena-pallikaranai-2025-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Indoor climbing gym with bouldering and top-rope walls, ₹900 per person.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/indoor-rock-climbing.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Pallikaranai"
+  "area_clean": "Pallikaranai",
+  "hours_hold": "needs_human_read",
+  "hours_note": "held (needs_human_read): the week read on this page carries a holiday override on FRI; a week that carries one is not shipped"
  },
  {
   "name": "Plug N Play | Chennai",
@@ -2052,13 +2163,15 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Master+Your+Aim+with+Onx+Shooting+Range+Porur+%7C+Chennai+Porur+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Air-rifle and air-pistol shooting range in Porur, ₹500.",
   "state": "Tamil Nadu",
   "area_clean": "Porur",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "H2O Swimming Pool",
@@ -2074,7 +2187,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=H2O+Swimming+Pool+Saligramam+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Swimming pool in Saligramam with lanes for laps and swimming lessons.",
@@ -2082,7 +2195,9 @@
   "photo_file": "photos/chennai/h2o-swimming-pool.webp",
   "photo_source": "Google Maps venue gallery",
   "area_clean": "Saligramam",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Prasad’s Recreational Centre (PRC)",
@@ -2240,7 +2355,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=LSN+Badminton+Arena+Sembakkam+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Badminton courts in Sembakkam, booked by the hour.",
@@ -2248,7 +2363,9 @@
   "photo_file": "photos/chennai/lsn-badminton-arena.webp",
   "photo_source": "Google Maps venue gallery",
   "area_clean": "Sembakkam",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Tiny Town Kids Play Area | Chennai",
@@ -2681,14 +2798,57 @@
   "hours": "",
   "link": "https://www.district.in/play/sports-fitness-of-india-sports-fitness-of-india-chennai-slots-booking",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Swimming pool with coached sessions in Thoraipakkam.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/sports-fitness-of-india.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Thoraipakkam"
+  "area_clean": "Thoraipakkam",
+  "resolved_place_id": "0x3a52655db2374e13:0xfeb96e0a07a38ac7",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "19:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "19:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "19:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "19:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "19:30"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "06:00",
+     "19:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Airborne Inflatable Park KNK | Chennai",
@@ -2844,13 +3004,15 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Rule+the+Day+at+Kids+Kastle+%7C+Chennai+Urupakkam+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor play kingdom in Urupakkam with climbing frames, slides and soft play, ₹300.",
   "state": "Tamil Nadu",
   "area_clean": "Urupakkam",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Paintball Face Off @ Go Xtreme Adventures",
@@ -3079,7 +3241,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=SkyJumper+Amusement+Park+%7C+Grand+Square+Mall+-+Chennai+Velachery+Chennai",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Indoor trampoline park at Grand Square Mall with jump arenas and dodgeball, ₹500.",
@@ -3087,7 +3249,9 @@
   "photo_file": "photos/chennai/skyjumper-amusement-park.webp",
   "photo_source": "Google Maps venue gallery",
   "area_clean": "Velachery",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "Dugout Inflatable Park | Grand Square Mall - Chennai",
@@ -10193,7 +10357,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Sree Ramanatheeswarar Temple (Guru Sthalam)",
@@ -10293,7 +10458,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Secretariat Park",
@@ -10418,7 +10584,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Thiyagarajaswamy Temple - Paadal Petra Sthalam",
@@ -10512,7 +10679,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Arulmigu Sowmya Damodara Perumal Koil",
@@ -10610,7 +10778,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Gandhi Mandapam - Chennai, Tamil Nadu",
@@ -10680,7 +10849,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Sembakkam Park",
@@ -10778,7 +10948,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Siddha mooligai soup",
@@ -10843,7 +11014,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Walajah Big Mosque",
@@ -10867,8 +11039,53 @@
   "photo_file": "photos/chennai/walajah-big-mosque-svm-nagar-anna-salai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_hold": "empty_table",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='Open 24 hours' week_parsed=False"
+  "resolved_place_id": "ChIJU1ralB5mUjoRQvLNVhrvOco",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_note": "the page prints Open 24 hours as a status line with no weekday rows, so every day is 00:00-24:00; read twice on 31 Dec, the second read after the js7 anchor order",
+  "hours_basis": "status-line-24h"
  },
  {
   "name": "Dr. Natesan Park",
@@ -10966,7 +11183,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Sitharkadu Sivan Temple",
@@ -11064,7 +11282,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Arulmigu Marundeeswarar Temple",
@@ -11164,7 +11383,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Paamban Kumaragurudhaasar Temple",
@@ -11264,7 +11484,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Arupadai Veedu Murugan Temple",
@@ -11364,7 +11585,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Shri Ashtalakshmi Temple",
@@ -11464,7 +11686,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed; two weekday blocks on the page, primary block taken"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed; two weekday blocks on the page, primary block taken",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Thiruvanmiyur Beach (New Beach Road Trail)",
@@ -11535,7 +11758,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Besant Nagar Beach",
@@ -11733,7 +11957,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Kalikambal Kamadeswarar Temple",
@@ -11833,7 +12058,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Sri Mallikeshwarar Temple.",
@@ -11933,7 +12159,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Kandhakottam Muthukumarasamy Temple",
@@ -12025,7 +12252,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Arulmigu Sri Ekambareswarar Devasthanam temple",
@@ -12125,7 +12353,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Sri Chenna Kesava Perumal Temple",
@@ -12220,7 +12449,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Thousand Lights Shia Mosque",
@@ -12315,7 +12545,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "My Ladys Garden",
@@ -12388,7 +12619,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Semmozhi Poonga Botanical Park Chennai Tamilnadu",
@@ -12460,7 +12692,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Ayappakkam Park",
@@ -12558,7 +12791,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "UPTOWN",
@@ -12628,7 +12862,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Matsya Narayana Temple",
@@ -12755,7 +12990,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Juhu Beach",
@@ -12881,7 +13117,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Arulmigu Devi Karumariamman Temple, Thiruverkadu",
@@ -12951,7 +13188,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Thiruvanmiyur Beach View",
@@ -13016,7 +13254,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Vishwaroopa Sai Baba Temple",
@@ -13110,7 +13349,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Kittu Park",
@@ -13208,7 +13448,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Venkateswara Swamy Temple, Tirumala Tirupati Devasthanam",
@@ -13390,7 +13631,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Madhavaram Botanical Garden",
@@ -13459,7 +13701,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "JJ PARK",
@@ -13557,7 +13800,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Anna Tower",
@@ -13655,7 +13899,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Sri Utthara Guruvayoorappan Temple",
@@ -13752,7 +13997,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "link": "https://www.district.in/events/evening-outing-ideal-beach-resort-may8-2026-buy-tickets",
@@ -27930,7 +28176,7 @@
   "hours": "",
   "link": "https://www.district.in/events/timezone-vr-mall-chennai-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "description": "Bowling alley with VR in Anna Nagar",
   "veg_flag": "",
   "veg_level": "",
@@ -27940,7 +28186,55 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/events/timezone-vr-mall-chennai-buy-tickets"
+  "image_source": "https://www.district.in/events/timezone-vr-mall-chennai-buy-tickets",
+  "resolved_place_id": "0x3a526594e703df81:0xeee91f2ad5fc60f8",
+  "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Kids Land at Euphoria World | Chennai",
@@ -27956,7 +28250,7 @@
   "hours": "",
   "link": "https://www.district.in/events/kids-land-at-euphoria-world-2026-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "description": "Kids play zone in Annanagar East",
   "veg_flag": "",
   "veg_level": "",
@@ -27966,7 +28260,9 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/events/kids-land-at-euphoria-world-2026-buy-tickets"
+  "image_source": "https://www.district.in/events/kids-land-at-euphoria-world-2026-buy-tickets",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id, and the name search landed on a page whose h1 does not match the row name, so this venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "House Off Riddles | Chennai",
@@ -27982,14 +28278,57 @@
   "hours": "",
   "link": "https://www.district.in/events/house-off-riddles-chennai-sep-2026-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Arcade and gaming zone in Annanagar East",
   "veg_flag": "",
   "veg_level": "",
   "state": "Tamil Nadu",
   "area_clean": "Annanagar East",
   "photo_note": "Frameless on the venue test: the event page's gallery is teams posing with props and clue cards plus close-ups of people holding objects. There is no room, frontage or facility frame in it - the closest is a dim room with one posed subject. Rejected as promo photography rather than a venue frame.",
-  "place_link": "https://www.google.com/maps/place/House+Off+Riddles/data=!4m7!3m6!1s0x3a5265ad3a36e923:0x140855ef1ff220fb!8m2!3d13.0926592!4d80.2185034!16s%2Fg%2F11nqbg9f32"
+  "place_link": "https://www.google.com/maps/place/House+Off+Riddles/data=!4m7!3m6!1s0x3a5265ad3a36e923:0x140855ef1ff220fb!8m2!3d13.0926592!4d80.2185034!16s%2Fg%2F11nqbg9f32",
+  "resolved_place_id": "0x3a5265ad3a36e923:0x140855ef1ff220fb",
+  "hours_week": {
+   "thu": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "mon": [],
+   "tue": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "Chennai's First Ever Bubble Night Skates | VGP Wonder Ice Rink",
@@ -28028,7 +28367,7 @@
   "hours": "",
   "link": "https://www.district.in/events/wonderla-amusement-park-chennai-2026-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-31",
   "description": "Water park in P5RF+8G",
   "veg_flag": "",
   "veg_level": "",
@@ -28037,7 +28376,55 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/events/wonderla-amusement-park-chennai-2026-buy-tickets"
+  "image_source": "https://www.district.in/events/wonderla-amusement-park-chennai-2026-buy-tickets",
+  "resolved_place_id": "0x3a5257006ef9e2ef:0xbf1986b9d65dee8f",
+  "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "The Leela Palace Chennai",

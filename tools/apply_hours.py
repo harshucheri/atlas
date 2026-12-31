@@ -84,6 +84,10 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # to be wrong; a week that does not cannot, which is why the two harvester holes were
             # invisible for two days. They are recorded on the row, not dropped as provenance noise.
             'hours_anchor','hours_anchor_text','hours_basis','hours_opened',
+            # 31 Dec: the lane writes the kind as `hold_kind`, the applier has always read `hold`.
+            # Two spellings of one fact is the thing this pipeline keeps paying for, so both are read
+            # here and the row keeps the one field the app reads.
+            'hold_kind',
             # 31 Dec: the closure flag. The app reads row.closed === true and renders "Closed
             # permanently", so the field is a boolean and nothing else spells it. It goes one way:
             # a patch may set it, never clear it, because a reopening is the reopening watch's
@@ -101,7 +105,11 @@ HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_n
             # 31 Dec: reverify is the one kind that may sit beside a week. It says the week the
             # row ships could not be confirmed on a re-read and asserts nothing about the value.
             # Without it that state is lost: the row looks verified and is not.
-            'reverify'}
+            'reverify',
+            # 31 Dec: the row's link and its place id point at different businesses, or the page's
+            # title is not the row's name. Nothing about its hours can be trusted until a person
+            # decides which venue the row is, so it is held rather than read again.
+            'identity'}
 # The patch's own arithmetic, checked before a row is read. Over five batches the lane's summary
 # line drifted by seventeen rows - 146 filled against the 129 it reported - and nothing in the
 # pipeline could tell, because a counts block nobody reconciles is a caption rather than a check.
@@ -384,8 +392,21 @@ for pr in d['rows']:
                                     % pr.get('closed')], 'date': TODAY,
                         'state': 'unread: refused because the patch carried a closure verdict'})
         continue
-    _hold = str(pr.get('hold') or '').strip()
+    _hold = str(pr.get('hold') or pr.get('hold_kind') or '').strip()
     if _hold:
+        if _hold in ('closure_permanent', 'closure_temporary'):
+            # A closure is a verdict, not a hold: the reopening watch writes the flag through
+            # tools/apply_closed_flag.py. Refused here by name so it cannot become a note that
+            # says "closed" while the app still lists the venue.
+            r.clear(); r.update(_snap)
+            refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                            'link': pr.get('link') or _snap.get('link') or '',
+                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                            'reasons': ['hold_kind=%s: a closure verdict is the reopening watch\'s, '
+                                        'written through tools/apply_closed_flag.py, not a hold this '
+                                        'applier writes' % _hold], 'date': TODAY,
+                            'state': 'unread: refused because the patch carried a closure verdict'})
+            continue
         if _hold not in HOLD_KINDS:
             raise SystemExit('%s: hold %r is not a kind this applier writes: %s'
                              % (r.get('name') or pr.get('link'), _hold, ', '.join(sorted(HOLD_KINDS))))
@@ -403,10 +424,19 @@ for pr in d['rows']:
                 r.pop('hours_week', None)
                 cleared_weeks += 1
             else:
-                raise SystemExit('%s: the row is held (%s) and it carries a week - a held row ships no '
-                             'week, and a week beside a hold is worse than either alone. A week that '
-                             'could not be confirmed is reverify, not %s'
-                             % (r.get('name') or pr.get('link'), _hold, _hold))
+                # 31 Dec: this refuses the row, not the batch - the same rule as the gate. Chennai's
+                # identity hold named a row that already carried a week, and stopping the batch there
+                # would have cost the other twelve holds for a conflict only the lane can settle. The
+                # row goes back to exactly what it was and is named, with both claims on it.
+                r.clear(); r.update(_snap)
+                refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                                'link': pr.get('link') or _snap.get('link') or '',
+                                'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                                'reasons': ['held (%s) but the row already carries a week - a held row ships no '
+                                            'week, and removing one needs the patch to declare overwrite: true'
+                                            % _hold], 'date': TODAY,
+                                'state': 'unchanged: refused because the hold conflicts with a week on the row'})
+                continue
         if _hold == 'reverify' and not r.get('hours_week'):
             raise SystemExit('%s: reverify says a shipped week could not be confirmed, and this row '
                              'carries no week to doubt' % (r.get('name') or pr.get('link')))
