@@ -545,7 +545,11 @@ def verify_district_slugs(root):
             if slug:
                 seen[slug] += 1
                 slugged += 1
-            elif r.get('source') == 'District':
+            elif str(r.get('source') or '').strip().lower() == 'district':
+                # 1 January: this compared against 'District' with a capital D while most of the
+                # tree stores 'district', so it counted 861 of the 4,967 District rows that carry
+                # no slug and reported the rest as if they did not exist. A check that reads a
+                # value the data does not use is not a check.
                 unslugged += 1
         for slug, n in seen.items():
             if n > 1:
