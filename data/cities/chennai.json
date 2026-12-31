@@ -530,7 +530,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Ideal+Beach+Resort/data=!4m7!3m6!1s0x3a52536a40f569a5:0x1be1f2ca3ab4ae69!8m2!3d12.6492253!4d80.2057538!16s%2Fg%2F1v62g214",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Day pass to a beach resort on the ECR with a pool, beach access and games, ₹1,150.",
@@ -538,7 +538,9 @@
   "photo_file": "photos/chennai/day-outing-ideal-beach-resort.webp",
   "photo_source": "Google Maps venue gallery",
   "area_clean": "",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a52536a40f569a5:0x1be1f2ca3ab4ae69",
+  "hours_note": "the page rendered on the row's own place with a matching h1, carries no weekday labels and no status line, and Google shows no Add hours prompt; this is open access land (beach or reserve) that publishes no hours - recorded as a place that has no hours to publish"
  },
  {
   "name": "Quest World Marina Mall | Chennai",
@@ -3891,13 +3893,15 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Panaiyur+Beach+ECR&query_place_id=ChIJCzSdg2lbUjoRe3OFv27ahDw",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/panaiyur-beach-ecr-3-338-rajaji-rd.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "resolved_place_id": "ChIJCzSdg2lbUjoRe3OFv27ahDw",
+  "hours_note": "the page rendered on the row's own place with a matching h1, carries no weekday labels and no status line, and Google shows no Add hours prompt; this is open access land (beach or reserve) that publishes no hours - recorded as a place that has no hours to publish"
  },
  {
   "name": "Balamurugan Temple",
@@ -5841,7 +5845,8 @@
   "photo_file": "photos/chennai/nanmangalam-reserve-forest-medavakkam-main-rd-medavakkam.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no weekday table on the page; it publishes only a live open/closed status (Open 24 hours), which gives today and the next opening and cannot be turned into seven days"
+  "hours_note": "the page rendered on the row's own place with a matching h1, carries no weekday labels and no status line, and Google shows no Add hours prompt; this is open access land (beach or reserve) that publishes no hours - recorded as a place that has no hours to publish",
+  "resolved_place_id": "ChIJv_7NAJFeUjoRBcH-PSd8nRs"
  },
  {
   "name": "Mangal Lake Park",
@@ -7158,7 +7163,8 @@
   "photo_file": "photos/chennai/besant-nagar-beach-thiruvanmiyur.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thiruvanmiyur",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "the page rendered on the row's own place with a matching h1, carries no weekday labels and no status line, and Google shows no Add hours prompt; this is open access land (beach or reserve) that publishes no hours - recorded as a place that has no hours to publish",
+  "resolved_place_id": "ChIJGxM3PYVnUjoRLBGvN-i7SJ4"
  },
  {
   "name": "Thiruvalluvar Nagar Beach",

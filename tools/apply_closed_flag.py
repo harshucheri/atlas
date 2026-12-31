@@ -23,7 +23,10 @@ import argparse, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 
-KNOWN = {'name', 'link', 'place_id', 'closed', 'why'}
+KNOWN = {'name', 'link', 'place_id', 'closed', 'why',
+         # 31 Dec: a closure is a verdict, not a reading. The patch says which source beyond the
+         # page confirmed it, and a reversal says what contradicted the claim.
+         'confirmed_by', 'reversed_by'}
 
 
 def main(argv):
@@ -53,16 +56,39 @@ def main(argv):
             print('REFUSING: %s carries keys this applier does not consume: %s'
                   % (p.get('name'), ', '.join(sorted(unknown))), file=sys.stderr)
             return 3
-        if p.get('closed') is not True:
-            print('REFUSING: %s asks for closed=%r. The flag goes one way - false to true on evidence; '
-                  'a reopening is the reopening watch\'s decision, not a patch\'s'
-                  % (p.get('name'), p.get('closed')), file=sys.stderr)
+        # 31 Dec, after Trapeze: the flag goes both ways, but only on a verdict. Nothing from a
+        # Google page is promoted to closed on its own any more - the page produces evidence, the
+        # reopening watch produces the verdict, and the watch is the lane that looks at more than
+        # one source. So setting the flag needs a second source named in confirmed_by, and clearing
+        # it needs the source that contradicted the claim named in reversed_by.
+        _want = p.get('closed')
+        if _want not in (True, False):
+            print('REFUSING: %s asks for closed=%r - the flag is a boolean and this patch does not say '
+                  'which way' % (p.get('name'), _want), file=sys.stderr)
             return 3
         why = (p.get('why') or '').strip()
         if not why:
             print('REFUSING: %s carries no why - a closure with no evidence is a claim, not a fact'
                   % p.get('name'), file=sys.stderr)
             return 3
+        if _want is True:
+            _conf = (p.get('confirmed_by') or '').strip()
+            if not _conf:
+                print('REFUSING: %s sets closed:true with no confirmed_by. A page that says a venue has '
+                      'shut is evidence, not a verdict: the reopening watch checks the venue\'s own '
+                      'booking page, and a venue that is still bookable is not gone' % p.get('name'),
+                      file=sys.stderr)
+                return 3
+            if 'temporar' in (why + ' ' + _conf).lower() and 'permanent' not in (why + ' ' + _conf).lower():
+                print('REFUSING: %s says temporarily closed - a venue that is coming back never carries '
+                      'this flag' % p.get('name'), file=sys.stderr)
+                return 3
+        else:
+            _rev = (p.get('reversed_by') or '').strip()
+            if not _rev:
+                print('REFUSING: %s clears closed:true with no reversed_by - a flag comes off on a source '
+                      'that contradicts it, not on a doubt' % p.get('name'), file=sys.stderr)
+                return 3
         cand = []
         pid = (p.get('place_id') or '').strip()
         if pid:
@@ -77,6 +103,19 @@ def main(argv):
                   % (p.get('name'), len(cand)), file=sys.stderr)
             return 3
         r = cand[0]
+        if _want is False:
+            # Trapeze, 31 Dec: Google printed "Permanently closed" and the venue's own District page
+            # said "Temporarily closed" with photos and a live booking page. A false permanently-closed
+            # removes a good venue for good; a temporary closure already tells someone not to go
+            # tonight. Both harms are real and only one of them is undoable.
+            if r.get('closed') is not True:
+                already += 1
+                continue
+            r.pop('closed', None)
+            r['hours_note'] = why
+            changed += 1
+            print('  reopened: %s | %s' % (r['name'], why[:90]))
+            continue
         if r.get('closed') is True:
             # Already flagged. A why that differs from the row's note is still a change: Scary
             # House carried the flag and a note saying there was no closed claim, and the page

@@ -354,44 +354,21 @@ for pr in d['rows']:
     # turn the one outcome that needs no identity into the one that is silently skipped.
     # The closure flag, before anything else: a row that has shut does not need a week, and the
     # app takes it out of the list on this boolean alone.
+    # 31 Dec, after Trapeze: this applier no longer writes the closure flag at all. A page that
+    # says a venue has shut is evidence; the verdict belongs to the reopening watch, which is the
+    # lane that looks at more than one source. A patch that carries the flag is refused by name
+    # rather than silently ignored, and the closure tool is where the flag is written - it needs a
+    # second source and it will clear the flag when a live listing contradicts the claim.
     if 'closed' in pr:
-        if pr.get('closed') is not True:
-            raise SystemExit('%s: closed=%r - the flag goes one way. False to true on evidence; a '
-                             'reopening is the reopening watch\'s decision, not a patch\'s'
-                             % (r.get('name') or pr.get('link'), pr.get('closed')))
-        # touched counts rows, not fields: incrementing per field made a one-row patch report two
-        # changed and the writer refused it, which is the count check doing its job on my bug.
-        _row_changed = False
-        if not r.get('closed'):
-            r['closed'] = True
-            _row_changed = True
-        _cw = str(pr.get('why') or pr.get('hours_note') or '').strip()
-        # 31 Dec: only a permanent closure sets this flag. A venue that is temporarily shut is
-        # coming back, and the app renders "Closed permanently" from this boolean alone - so a
-        # temporarily closed row arriving with closed:true is refused rather than written.
-        _tmpphrase = ' '.join([_cw, str(r.get('hours_note') or ''), str(pr.get('closure_phrase') or '')])
-        if re.search(r'temporar(y|ily)\s*closed', _tmpphrase, re.I) and not re.search(r'permanent', _tmpphrase, re.I):
-            r.clear(); r.update(_snap)
-            refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
-                            'link': pr.get('link') or _snap.get('link') or '',
-                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
-                            'reasons': ['closed:true on evidence that says temporarily closed - only a '
-                                        'permanent closure sets this flag'], 'date': TODAY,
-                            'state': 'unread: refused by the closure rule and nothing was written'})
-            continue
-        if _cw and _cw != (r.get('hours_note') or '').strip():
-            r['hours_note'] = _cw
-            _row_changed = True
-        # 31 Dec: closed supersedes held. A hold says we could not find out; a closed row is one
-        # we did find out about - it has no hours to publish - so a row carrying both says two
-        # things about one fact. The states are exclusive and closed wins, because it is the only
-        # one of them that is a fact about the venue rather than about our reading of it.
-        if r.pop('hours_hold', None) is not None:
-            _row_changed = True
-            closed_cleared += 1
-        if _row_changed:
-            touched += 1
-        applied += 1
+        r.clear(); r.update(_snap)
+        refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                        'link': pr.get('link') or _snap.get('link') or '',
+                        'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                        'reasons': ['carries closed=%r: the closure flag is not this lane\'s to write. '
+                                    'A closure phrase holds the row with the page\'s words; the reopening '
+                                    'watch sets or clears the flag through tools/apply_closed_flag.py'
+                                    % pr.get('closed')], 'date': TODAY,
+                        'state': 'unread: refused because the patch carried a closure verdict'})
         continue
     _hold = str(pr.get('hold') or '').strip()
     if _hold:
