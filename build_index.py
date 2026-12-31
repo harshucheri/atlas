@@ -474,7 +474,14 @@ def _area_key(name):
 
 
 def area_name_dupes(root):
-    """Cities where two area values fold to the same key, as (city, key, names)."""
+    """Cities where two chip values fold to the same key, as (city, key, names).
+
+    The value folded is the one the app draws, not the one the row stores. app.js
+    areaKey reads area_clean first, then area, then area_group, so a check that folds
+    `area` alone can report a city clean while its chips still show two spellings of
+    one quarter - which is what happened on 1 January: five rows moved `area` and left
+    `area_clean` behind, and this gate went green over every one of them.
+    """
     out = []
     for path in sorted(glob.glob(os.path.join(root, 'data', 'cities', '*.json'))):
         base = os.path.basename(path)
@@ -490,10 +497,14 @@ def area_name_dupes(root):
             continue
         groups = collections.defaultdict(set)
         for r in rows:
-            if isinstance(r, dict) and isinstance(r.get('area'), str) and r['area'].strip():
-                key = _area_key(r['area'])
-                if key:
-                    groups[key].add(r['area'])
+            if not isinstance(r, dict):
+                continue
+            label = r.get('area_clean') or r.get('area') or r.get('area_group')
+            if not isinstance(label, str) or not label.strip():
+                continue
+            key = _area_key(label)
+            if key:
+                groups[key].add(label.strip())
         for key, names in groups.items():
             if len(names) > 1:
                 out.append((base[:-5], key, sorted(names)))
