@@ -1,0 +1,8 @@
+{
+  "note": "Two area values that fold to one key, fixed at the value rather than frozen in the baseline. amsterdam: Oud Zuid and Oud-Zuid are one quarter; the two hotel rows move to the hyphenated form the city already uses. rome: 'Vaticano / Prati' and 'Vaticano Prati' are one label, and the row carrying the slash spelling states 'Vaticano Prati' in its own address; the composite label stays because row 624's note records that Piazza Adriana sits on the Prati/Vaticano boundary and neither half alone is true.",
+  "rows_without_place_id": [
+    {"city": "amsterdam", "name": "Apollofirst Boutique Hotel", "from": "Oud Zuid", "to": "Oud-Zuid"},
+    {"city": "amsterdam", "name": "Olympic Hotel", "from": "Oud Zuid", "to": "Oud-Zuid"},
+    {"city": "rome", "name": "SM Vatican Relais B&B", "from": "Vaticano / Prati", "to": "Vaticano Prati"}
+  ]
+}
