@@ -60,6 +60,10 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             'place_id','prior_state','converted_from_patch',
             # 31 Dec: a named-empty arrives as a row with its class on it.
             'named_empty_class',
+            # 31 Dec, batch 28: the lane's own marker on a row it read and found no week on. It says
+            # nothing the class does not, and it is here so a patch that carries it is applied rather
+            # than refused for a word this side had not seen.
+            'named_empty',
             # 30 Dec: the conversion patches name the week they were cut against as
             # expected_hours_week. Without it in this list the whole batch is refused as
             # carrying an unknown key, which is how 142 rows would have died on arrival.
@@ -90,6 +94,21 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # Two spellings of one fact is the thing this pipeline keeps paying for, so both are read
             # here and the row keeps the one field the app reads.
             'hold_kind',
+            # 31 Dec, batch 27: a legacy hold arrives as hours_hold: true with the free-text value it is
+            # holding on legacy_hours_text. The kind is what groups it (holiday_override_window) and the
+            # why says what was seen; the free-text value is the evidence the hold exists for, and it
+            # stays on the row untouched, so the patch names it rather than carrying it away.
+            'hours_hold',
+            'legacy_hours_text',
+            # 31 Dec, batch 28: the identity evidence a fill was cut against. landed_h1 and landed_address
+            # are consumed by the gate below, which refuses a fill carrying neither and a fill whose h1
+            # does not carry the row name. landed_url, read_note and labels_complete are the lane's own
+            # record of the read; the patch file is where they are kept, not the row.
+            'landed_h1',
+            'landed_address',
+            'landed_url',
+            'read_note',
+            'labels_complete',
             # 31 Dec: the closure flag. The app reads row.closed === true and renders "Closed
             # permanently", so the field is a boolean and nothing else spells it. It goes one way:
             # a patch may set it, never clear it, because a reopening is the reopening watch's
@@ -113,6 +132,11 @@ HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_n
             # row ships could not be confirmed on a re-read and asserts nothing about the value.
             # Without it that state is lost: the row looks verified and is not.
             'reverify',
+            # 31 Dec, batch 27: a row carrying a legacy free-text hours value whose page, read today,
+            # returns holiday hours for 31 December and 1 January. It is a hold about the window, not
+            # about the venue: the week exists, it is just hidden behind an override until 2 January,
+            # and the kind has to say so or the row is re-scanned instead of re-read.
+            'holiday_override_window',
             # 31 Dec: the row's link and its place id point at different businesses, or the page's
             # title is not the row's name. Nothing about its hours can be trusted until a person
             # decides which venue the row is, so it is held rather than read again.
@@ -531,6 +555,34 @@ for pr in d['rows']:
     # Safety comes from the row being named and not written, not from the batch stopping: the
     # refused row goes back to exactly what it was, is reported, and is recorded as owed.
     if _has_week:
+        # 31 Dec: the lane's identity gate falls back to the row's own landed_h1 and landed_address when
+        # its ledger carries no h1. That chain ends at nothing - a fill carrying neither would be written
+        # on no identity evidence at all - and nothing on this side read either field. Two refusals:
+        # a fill with neither, and a fill whose h1 does not carry the row's name.
+        _h1 = (pr.get('landed_h1') or '').strip()
+        _ad = (pr.get('landed_address') or '').strip()
+        _nm = (pr.get('name') or _snap.get('name') or '')
+        def _flat(s):
+            s = (s or '').lower()
+            s = re.sub(r'[^0-9a-z\u0600-\u06ff ]+', ' ', s)
+            return re.sub(r'\s+', ' ', s).strip()
+        if not _h1 and not _ad:
+            r.clear(); r.update(_snap)
+            refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
+                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                            'reasons': ['a fill with no landed h1 and no landed address: the identity gate '
+                                        'would have nothing to check it against'],
+                            'date': TODAY,
+                            'state': 'unread: the fill carried no identity evidence and nothing was written'})
+            continue
+        if _h1 and _flat(_nm) and _flat(_nm) not in _flat(_h1):
+            r.clear(); r.update(_snap)
+            refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
+                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                            'reasons': ['the landed h1 %r does not carry the row name %r' % (_h1[:60], _nm[:60])],
+                            'date': TODAY,
+                            'state': 'unread: the landed page is not this row and nothing was written'})
+            continue
         _bad = hours_gate.check_week(new)
         if _bad:
             r.clear(); r.update(_snap)
