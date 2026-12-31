@@ -503,6 +503,11 @@ for pr in d['rows']:
 # rows blank with no note - the exact thing this lane is judged on. The reason goes on the row when
 # the row has none of its own.
 named_empty = 0; cleared_holds = 0
+# 31 Dec: the plain-string form of a no_table line cannot carry a class, and a named-empty with no
+# class is a row nobody can group. It is still accepted - refusing it would stop a lane mid-city over
+# the shape of a line rather than the truth of a row - but every batch that lands one names the rows,
+# so the class gap is a number in the run rather than an unknown nobody counted.
+classless = []
 for entry in d.get('no_table') or []:
     # A named-empty used to be addressable only by name, and a name is not an identity: goa holds
     # two rows called "Colva Beach", so a line naming that row addressed neither. An entry may now
@@ -554,6 +559,7 @@ for entry in d.get('no_table') or []:
         cand.sort(key=lambda t: -t[0])
         nm = cand[0][1].get('name').strip()
         reason = line[len(nm) + 3:]
+        classless.append(nm)
         hits = [r for r in doc if (r.get('name') or '').strip() == nm]
         if len(hits) != 1:
             print('no_table names %r, which matches %d rows; left alone' % (nm, len(hits)))
@@ -582,6 +588,9 @@ for entry in d.get('no_table') or []:
 if named_empty:
     print('%d named-empty reason(s) written%s'
           % (named_empty, ('; %d hold(s) cleared by them' % cleared_holds) if cleared_holds else ''))
+if classless:
+    print('%s: %d string-form no_table line(s) carry no class, so any row they land has none: %s'
+          % (city, len(classless), '; '.join(classless)))
 
 if closed_cleared:
     print('%d hold(s) cleared by the closure flag: closed supersedes held' % closed_cleared)
