@@ -1,0 +1,23 @@
+{
+ "applies_to": "data/cities/bhiwandi.json",
+ "route": "retire",
+ "retired_on": "2026-12-31",
+ "rows": [
+  {
+   "name": "Champions Shooting Range | Chembur West",
+   "link": "https://www.district.in/events/champions-shooting-range-chembur-west-mumbai-2025-buy-tickets",
+   "reason": "the row names a Mumbai locality, not a Bhiwandi one; its link is district.in/events/champions-shooting-range-chembur-west-mumbai and mumbai.json holds the identical row. No frame and no id. Retired 2026-12-31, kept in this plan file so it can be undone.",
+   "what_it_is": "a copy of another city's row whose own name names no city",
+   "check": "identical row in the city its address or link names",
+   "retired_on": "2026-12-31"
+  },
+  {
+   "name": "Jus Jumpin | R Mall",
+   "link": "https://www.district.in/events/jus-jumpin-r-mall-thane-feb14-2026-buy-tickets",
+   "reason": "the row is named for a mall and carries no city in its name; its link is district.in/events/jus-jumpin-r-mall-thane and thane.json holds the identical row. The place id and the landed address were moved onto the Thane row before this retirement. Retired 2026-12-31, kept in this plan file so it can be undone.",
+   "what_it_is": "a copy of another city's row whose own name names no city",
+   "check": "identical row in the city its address or link names",
+   "retired_on": "2026-12-31"
+  }
+ ]
+}

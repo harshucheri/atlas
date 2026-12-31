@@ -1,0 +1,15 @@
+{
+ "applies_to": "data/cities/chandigarh.json",
+ "route": "retire",
+ "retired_on": "2026-12-31",
+ "rows": [
+  {
+   "name": "Timezone | Pavilion Mall",
+   "link": "https://www.district.in/events/timezone-pavilion-mall-ludhiana-buy-tickets",
+   "reason": "the row is named for a mall and carries no city in its name; its address is Kailash Cinema Rd, Civil Lines, Ludhiana, and ludhiana.json holds the identical row. The frame (photos/chandigarh/timezone-pavilion-mall.webp) and the place id were moved onto the Ludhiana row before this retirement, so nothing is lost with the copy. Retired 2026-12-31, kept in this plan file so it can be undone.",
+   "what_it_is": "a copy of another city's row whose own name names no city",
+   "check": "identical row in the city its address or link names",
+   "retired_on": "2026-12-31"
+  }
+ ]
+}

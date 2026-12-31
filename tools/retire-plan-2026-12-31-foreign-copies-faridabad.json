@@ -1,0 +1,15 @@
+{
+ "applies_to": "data/cities/faridabad.json",
+ "route": "retire",
+ "retired_on": "2026-12-31",
+ "rows": [
+  {
+   "name": "Glued Supercharged",
+   "link": "https://www.district.in/events/glued-supercharged-noida-2025-buy-tickets",
+   "reason": "the row carries no city in its name; its link is district.in/events/glued-supercharged-noida and noida.json holds the identical row. No frame and no id. Retired 2026-12-31, kept in this plan file so it can be undone.",
+   "what_it_is": "a copy of another city's row whose own name names no city",
+   "check": "identical row in the city its address or link names",
+   "retired_on": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "applies_to": "data/cities/delhi.json",
+ "route": "retire",
+ "retired_on": "2026-12-31",
+ "rows": [
+  {
+   "name": "Mr Ohashi",
+   "link": "https://www.district.in/dining/ncr/mr-ohashi-sector-14-faridabad",
+   "reason": "the row carries no city in its name; its link is district.in/dining/ncr/mr-ohashi-sector-14-faridabad and faridabad.json holds the identical row with the same 7-day week. The frame (photos/delhi/mr-ohashi-sector-14.jpg) was moved onto the Faridabad row before this retirement; the week was already there and identical. Retired 2026-12-31, kept in this plan file so it can be undone.",
+   "what_it_is": "a copy of another city's row whose own name names no city",
+   "check": "identical row in the city its address or link names",
+   "retired_on": "2026-12-31"
+  }
+ ]
+}
