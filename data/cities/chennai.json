@@ -9685,8 +9685,52 @@
   "photo_file": "photos/chennai/pallavaram-mountain-pachaiyamman-nagar-pallavaram.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_hold": "empty_table",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='Open 24 hours' week_parsed=False"
+  "resolved_place_id": "ChIJh7xJAzxeUjoRlIwcHbJpfRQ",
+  "hours_week": {
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_note": "the page prints Open 24 hours with no weekday labels, so every day is 00:00-24:00; read twice on 31 Dec, the second time after the Closed,-prefix fix"
  },
  {
   "name": "Shri Aadhipureeswarar Temple",
