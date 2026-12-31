@@ -546,7 +546,10 @@ for pr in d['rows']:
     # is the contradiction this file keeps having to unpick.
     if not _has_week and r.get('hours_hold') and (pr.get('hours_note') or pr.get('why')):
         r.pop('hours_hold', None)
-        cleared_holds += 1
+        # cleared_holds is declared in the no_table section, which runs after this loop, so this
+        # line raised NameError and killed the run mid-batch on 31 Dec. The row-list counter is
+        # cleared_holds_ne, declared at the top and reported with the other row-list counts.
+        cleared_holds_ne += 1
     if not _has_week:
         applied+=1
     elif _existing and not _overwrite:
