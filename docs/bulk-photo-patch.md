@@ -1,5 +1,14 @@
 # Bulk photo patches: the contract
 
+**Retired 31 Dec 2026. This door never ran and will not run.** No city file ever carried
+`photo_bulk`, and `git log -S '"photo_bulk"' -- data/cities` finds no commit that contained
+it: the pass wrote zero rows in its life, and the 2,610 rows its log appeared to record were
+curated work, because both doors append to the same file. The approach was dropped on the
+measurement that 37,165 frameless rows at the lanes' measured failure rate would buy a worse
+atlas and an audit debt, not a better one. `tools/apply_photo_patch.py` now refuses to run
+without `--curated`. The page stays because the curated door's rules below are still the
+rules it enforces.
+
 A bulk patch gives a frameless row its first usable gallery image. The frame is a
 fallback: a curated lane overwrites it later, and the applier never overwrites a
 curated frame with a bulk one.
@@ -57,7 +66,7 @@ curated frame with a bulk one.
 `photo_file`, `photo_source` (default `google-maps-place-bulk`), `photo_bulk: true`.
 Every other key on the row must come out byte-identical, and the applier refuses the
 whole slice if one does not. Each applied row is appended to
-`tools/photo-bulk-log.jsonl` with its source URL, bytes on disk, real dimensions and a
+`tools/photo-apply-log.jsonl` with its source URL, bytes on disk, real dimensions and a
 sha256, so a wrong frame can be traced and pulled.
 
 ## The curated door

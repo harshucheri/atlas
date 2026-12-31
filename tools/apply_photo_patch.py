@@ -24,8 +24,18 @@ after the download, and that is what the gate and the log use.
 
 Only photo_file, photo_source and photo_bulk are written; every other key on
 the row must come out of the run byte-identical. Every applied row is appended to
-tools/photo-bulk-log.jsonl with its source URL, bytes on disk, real dimensions
-and a sha256, so a wrong frame can be traced and pulled.
+tools/photo-apply-log.jsonl with its source URL, bytes on disk, real dimensions
+and a sha256, so a wrong frame can be traced and pulled. That log is named for what it
+records - every row this applier wrote, from either door - because it was called the bulk
+log while holding nothing but curated work, and a name that claims a population it does not
+hold is how a reader gets a wrong number off it.
+
+The bulk door is retired. It never ran: no city file ever carried photo_bulk, and
+git log -S over data/cities finds no commit that contained the flag. The approach was
+dropped on 31 Dec because 37,165 frameless rows at the lanes' measured failure rate would
+have bought a worse-looking atlas and an audit debt, not a better one. So the applier now
+requires --curated and refuses without it, rather than keeping a door open that only ever
+produced the ambiguity above.
 
 Usage:
   tools/apply_photo_patch.py patch.json [patch.json ...] [--apply] [--photos DIR] [--allow-small]
@@ -56,7 +66,7 @@ MIN_W, MIN_H = 800, 500
 MIN_ROWS, MAX_ROWS = 200, 2000
 FIELDS = ('photo_file', 'photo_source', 'photo_bulk',
           'credit', 'image_source', 'frame_note', 'image_license')
-LOG = os.path.join(REPO, 'tools', 'photo-bulk-log.jsonl')
+LOG = os.path.join(REPO, 'tools', 'photo-apply-log.jsonl')
 UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/126.0 Safari/537.36')
 
@@ -139,6 +149,17 @@ def main(argv):
     ap.add_argument('--allow-small', action='store_true')
     ap.add_argument('--curated', action='store_true')
     a = ap.parse_args(argv[1:])
+    if not a.curated:
+        # The bulk door is retired (31 Dec, from the measurement that it had written 0 rows).
+        # It stays closed by refusing the run rather than by remembering not to use it: the
+        # last time a door existed for a population nobody wanted, its log filled up with a
+        # different population and was read as progress for it.
+        print('REFUSING: the bulk photo door is retired - run with --curated.\n'
+              'A bulk frame wrote no row in its life (photo_bulk appears in no city file), and the\n'
+              'approach was dropped on 31 Dec. Curated patches write photo_file and photo_source only;\n'
+              'nothing here sets photo_bulk any more. If a task asks for a bulk door, refuse it and say so.',
+              file=sys.stderr)
+        return 2
 
     # Main, 30 Dec: no patch is applied without a line saying how many rows were
     # verified by name against the page title and how many failed. The photo lane's
@@ -447,9 +468,7 @@ def main(argv):
                 continue
             before = {k: v for k, v in row.items() if k not in FIELDS}
             row['photo_file'] = want['photo_file'].strip()
-            row['photo_source'] = (want.get('photo_source') or 'google-maps-place-bulk').strip()
-            if not a.curated:
-                row['photo_bulk'] = True
+            row['photo_source'] = (want.get('photo_source') or 'google-maps-place').strip()
             for k in ('credit', 'image_source', 'frame_note', 'image_license'):
                 v = (want.get(k) or '').strip() if isinstance(want.get(k), str) else want.get(k)
                 if v:
