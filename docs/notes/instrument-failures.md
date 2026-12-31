@@ -79,6 +79,31 @@ counts patch rows, not distinct rows.
 A new counter was missing from the condition that saves the file, so the applier reported
 success and left the row untouched. The row is the only evidence.
 
+## A count with no rows behind it, in a file that existed to make rows findable
+
+`tools/hours-owed-jan2.json` carried 413 owed rows across 19 cities, counted from the hours lane's
+own HOURS-OWED file on 29 December. Checked on 31 December: every row note in all 19 cities,
+searched for holiday, new year, override, supplement, defer, deferral, 2027, eve, closed for and
+special hours. Zero hits in every city. Frankfurt, the largest entry at 118, has 122 rows without a
+week and not one of them carries a note at all.
+
+So the file was a list of beliefs. Nothing in the repo could check a single number in it, and nothing
+could act on it: a job that read it on 2 January would have known which cities and how many, never
+which rows to re-read. The rows existed, in the lane's own file, outside the repo - which is the same
+failure as a held count written from a run's summary rather than read out of rows, one level up. The
+instrument that was supposed to make the work findable recorded only that the work existed.
+
+Philadelphia is the same shape at 52 rows: the dated re-read is in its close-out, the row names are
+only in the lane's file. A date in a file nobody reads is the same as no date.
+
+The fix is the shape, not the number. The file now carries row-level entries - city, name, link,
+place_id, state, owed_date, reason, source patch - and keeps the per-city counts beside them so
+anything already reading it still works. Each merged entry also carries `state_in_file`, read out of
+the city file at merge time, so a row the lane calls held and the file calls named-empty says so
+instead of the merge choosing one.
+
+A count is a claim about a set, and a set you cannot enumerate is a number you cannot check.
+
 ## The rule that comes out of all of them
 Read the file after the write, not the output of the write. Print the denominator beside the
 number. When a check says everything is missing, suspect the check first: all-absent is
