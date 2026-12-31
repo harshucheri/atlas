@@ -310,12 +310,17 @@ for pr in d['rows']:
             raise SystemExit('%s: closed=%r - the flag goes one way. False to true on evidence; a '
                              'reopening is the reopening watch\'s decision, not a patch\'s'
                              % (r.get('name') or pr.get('link'), pr.get('closed')))
+        # touched counts rows, not fields: incrementing per field made a one-row patch report two
+        # changed and the writer refused it, which is the count check doing its job on my bug.
+        _row_changed = False
         if not r.get('closed'):
             r['closed'] = True
-            touched += 1
+            _row_changed = True
         _cw = str(pr.get('why') or pr.get('hours_note') or '').strip()
-        if _cw:
+        if _cw and _cw != (r.get('hours_note') or '').strip():
             r['hours_note'] = _cw
+            _row_changed = True
+        if _row_changed:
             touched += 1
         applied += 1
         continue
