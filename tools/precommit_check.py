@@ -59,6 +59,32 @@ def main():
                 missing.append(rel)
         elif not os.path.exists(map_path):
             missing.append(rel + ' (missing on disk)')
+    # An empty hours object is not a week, and it is the shape that made two languages read the same
+    # bytes as two different populations: Python calls {} falsy, JavaScript calls it truthy. The
+    # canonical spelling is the key absent. 110 keys were removed on 31 December; this keeps them
+    # out, because a rule nobody enforces is a rule that comes back.
+    empty_weeks = []
+    for c in sorted(cities):
+        path = os.path.join(ROOT, 'data', 'cities', c + '.json')
+        try:
+            doc = json.load(open(path, encoding='utf-8'))
+        except (OSError, ValueError):
+            continue
+        rows = doc.get('rows') if isinstance(doc, dict) else doc
+        if not isinstance(rows, list):
+            continue
+        for i, r in enumerate(rows):
+            if isinstance(r, dict) and r.get('hours_week') == {}:
+                empty_weeks.append('%s row %d %r' % (c, i, (r.get('name') or '?')))
+    if empty_weeks:
+        print('REFUSING the commit: hours_week is an empty object on these rows:', file=sys.stderr)
+        for e in empty_weeks[:20]:
+            print('  %s' % e, file=sys.stderr)
+        print('hours_week must be absent or a non-empty object of day keys, never {}. An empty '
+              'object is falsy in Python and truthy in JavaScript, so the same bytes are a week to '
+              'one reader and no week to the other.', file=sys.stderr)
+        return 1
+
     if missing:
         print('REFUSING the commit: these build-generated photo maps are not in it:',
               file=sys.stderr)
