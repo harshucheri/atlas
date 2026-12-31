@@ -68,6 +68,7 @@ def main(argv):
     city_dist = collections.defaultdict(collections.Counter)
     city_samearea = collections.Counter()
     close_pairs = []
+    mid_pairs = []
     city_pairs = collections.Counter()
     city_by_key = collections.defaultdict(collections.Counter)
     examples = collections.defaultdict(list)
@@ -155,6 +156,13 @@ def main(argv):
                 if d <= 150:
                     close_pairs.append({'city': city, 'a': items[i][1], 'b': items[j][1],
                                         'keys': sorted(keys), 'metres': round(d)})
+                elif d <= 500:
+                    mid_pairs.append({'city': city, 'a': items[i][1], 'b': items[j][1],
+                                      'a_kind': items[i][5].get('kind') or '',
+                                      'b_kind': items[j][5].get('kind') or '',
+                                      'a_address': items[i][5].get('address') or items[i][6] or '',
+                                      'b_address': items[j][5].get('address') or items[j][6] or '',
+                                      'keys': sorted(keys), 'metres': round(d)})
             if (items[i][6] or '') and items[i][6] == items[j][6]:
                 city_samearea[city] += 1
             if len(keys) > 1:
@@ -177,6 +185,8 @@ def main(argv):
            'pairs_with_coordinates_by_distance': {c: dict(v) for c, v in city_dist.items()},
            'pairs_within_150m': len(close_pairs),
            'close_pairs': close_pairs[:200],
+           'pairs_150_to_500m': len(mid_pairs),
+           'mid_pairs': mid_pairs[:200],
            'pairs_with_the_same_area_label': sum(city_samearea.values()),
            'cities_with_pairs': len(city_pairs),
            'top_cities': city_pairs.most_common(25),
