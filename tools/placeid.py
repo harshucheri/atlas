@@ -99,7 +99,15 @@ def ids_in(link):
         out.append(normalise(m.group(1)))
     for m in IN_LINK_TOKEN.finditer(link):
         out.append(normalise(m.group(1)))
-    return out
+    # A permalink can state both spellings for one place, and two ids that normalise to the same
+    # key are one id: an index built straight from this list would hold the same row twice and a
+    # lookup would then read as "matches 2 rows", which is a refusal for a row that is not ambiguous.
+    seen, uniq = set(), []
+    for i in out:
+        if i and i not in seen:
+            seen.add(i)
+            uniq.append(i)
+    return uniq
 
 
 def same_place(a, b):

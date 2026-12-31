@@ -155,7 +155,7 @@ def main(argv):
         # 31 Dec: a row states its id as a ChIJ token or as the !1s feature pair, and a patch usually
         # carries the other spelling. Both are one identity, so the key is normalised here rather
         # than compared as a string - the same failure that refused fifteen Bergamo rows.
-        for _id in placeid.ids_in(r.get('link')):
+        for _id in set(placeid.ids_in(r.get('link'))):
             by_pid.setdefault(_id, []).append(i)
     matched_by_id = 0
     changed = 0
