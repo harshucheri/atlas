@@ -47,6 +47,7 @@ Usage:
 Exit 2 on a bad argument, 3 when a slice is refused, 0 otherwise.
 """
 import argparse
+import base64
 import hashlib
 import json
 import os
@@ -89,6 +90,40 @@ def place_id(link):
         return m.group(1).replace('%3A', ':')
     m = PLACE_ID.search(link)
     return m.group(1) if m else None
+
+
+def token_to_ftid(tok):
+    """A ChIJ place token is the feature id in base64; return that id as 0x...:0x....
+
+    The same place is spelled two ways in this corpus: rows carrying a /maps/place/ permalink state
+    the feature id in the data parameter, while a patch usually carries the ChIJ token, which is the
+    base64 of the same two 64-bit numbers. Comparing the spellings as strings matched nothing, and
+    31 December it refused all fifteen of Bergamo's rows as "matches 0 rows" - a refusal that reads
+    like a missing row when the row is right there. Decoded, not guessed: the token is 0x0a, a length,
+    0x09, eight bytes of cell id little-endian, 0x11, eight bytes of feature id little-endian."""
+    if not tok or not tok.startswith('ChIJ'):
+        return None
+    try:
+        raw = base64.urlsafe_b64decode(tok + '=' * (-len(tok) % 4))
+    except Exception:
+        return None
+    if len(raw) < 20 or raw[0] != 0x0a:
+        return None
+    body = raw[2:2 + raw[1]]
+    if len(body) != 18 or body[0] != 0x09 or body[9] != 0x11:
+        return None
+    cell = int.from_bytes(body[1:9], 'little')
+    fp = int.from_bytes(body[10:18], 'little')
+    return '0x%x:0x%x' % (cell, fp)
+
+
+def place_key(pid):
+    """One identity, whichever way it is spelled: the feature id, or the token that encodes it."""
+    pid = (pid or '').strip()
+    if not pid:
+        return None
+    ft = token_to_ftid(pid)
+    return ft or pid.replace('%3A', ':')
 
 
 def row_place_id(row):
@@ -385,7 +420,8 @@ def main(argv):
                 problems.append('%s: a patch row names no place_id and no photo_file or frame_note'
                                 % city)
                 continue
-            hits = [r for r in rows if row_place_id(r) == pid]
+            key = place_key(pid)
+            hits = [r for r in rows if place_key(row_place_id(r)) == key]
             if len(hits) != 1:
                 problems.append('%s: place %s matches %d rows, not 1' % (city, pid[:30], len(hits)))
                 continue
@@ -462,7 +498,8 @@ def main(argv):
         filled = framed = noted = replaced = blanked = 0
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
-            row = [r for r in rows if row_place_id(r) == pid][0]
+            _k = place_key(pid)
+            row = [r for r in rows if place_key(row_place_id(r)) == _k][0]
             if (row.get('photo_file') or '').strip() and want.get('blank_photo'):
                 # A frame that has to come off - wrong venue, or a subject that cannot survive
                 # the wide crop. The photo fields go together: leaving credit or image_source
