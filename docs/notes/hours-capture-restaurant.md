@@ -54,7 +54,14 @@ Park, Chaparral Park, Arizona Falls, Medieval Times. Four are parks. Those are n
 ## Closure state, free on the same page
 
 The returned object also carries closure, because every lane reading a page is already on it and
-the atlas has no working closure flag: 91,926 rows, nobody to sweep them at 300 pages a day.
+almost nothing in the atlas says whether a venue has shut: 91,926 rows, nobody to sweep them at 300
+pages a day.
+
+Corrected 31 December, later the same night: a working closure flag does now exist. A row carries
+`closed: true`, the app drops it from the browse list and renders "Closed permanently" on its page,
+and two rows carry it - Trapeze in Kolkata and Scary House in Bengaluru, both from a page that printed
+the words. The phrase pair below is how more get found; it is not a substitute for a flag that does
+not exist.
 
     permanentlyClosed: !!pc, closurePhrase: pc ? pc[0] : '',
     temporarilyClosed: !!tc, temporaryPhrase: tc ? tc[0] : '',
@@ -62,6 +69,10 @@ the atlas has no working closure flag: 91,926 rows, nobody to sweep them at 300 
 where `pc` and `tc` are matches of /Permanently closed/i and /Temporarily closed/i on the page
 text. A boolean plus the matched phrase, so a lane cannot mistake an absence for a false: an
 empty phrase with `false` means the page was read and did not say it.
+
+Only the permanent pair sets `closed: true`. A venue that is temporarily shut is coming back, and the
+app says "Closed permanently" from that boolean alone, so a temporarily closed row arriving with the
+flag set is refused by the applier rather than written.
 
 The `body` field is gone. It was `innerText.slice(0,100)`, which is the same hundred characters on
 every row and cannot distinguish a gap from a good read - and it was read as evidence once, which

@@ -161,3 +161,20 @@ failure as a trailer written from memory: the sentence becomes the record, and a
 sentence instead of the tree. The cost is small here and larger the moment someone reconciles the two.
 Count the rows, then write the number; if the number in the sentence and the number in the table
 disagree, the sentence is what gets fixed.
+## A gate that was present, executable, configured, and never invoked
+
+The pre-push hook existed at `.git/hooks/pre-push`, was executable, and `.git/config` said
+`core.hooksPath = .git/hooks`. It had never run. The environment injects
+`GIT_CONFIG_PARAMETERS='core.hookspath'='/dev/null'` into every git command, and a command-line config
+parameter outranks the local config file, so hooks were switched off for every push from this machine
+with nothing in the repo to show it. Two commits went out unchecked, one of them with a venues trailer
+in a shape the check rejects.
+
+The check itself was fine. The finding is that "the hook is installed" and "the hook ran" are different
+facts, and only the second one is worth anything. Two things came out of it: push with
+`env -u GIT_CONFIG_PARAMETERS git push` here, and verify a gate by watching it fail on something known
+bad - the hook was run by hand against the offending commit and exited 1, which is the only evidence
+that it works that anyone has.
+
+The same shape as the rest of this file: the mechanism looked present because the thing that was
+supposed to invoke it looked configured. Ask what invokes the check, not what the check is.

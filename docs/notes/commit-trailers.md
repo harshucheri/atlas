@@ -88,3 +88,11 @@ not change:
 
 Generate the list from the diff, never from memory: every row that differs between the parent and the
 commit must be named, and the trailer is the record a later pass reads instead of re-deriving the diff.
+
+## The one commit that stays wrong
+
+565b4d655 (Poznan block 25) is pushed with seventy-five entries in the shape `venues: poznan/Name` -
+every name correct and complete, no city-and-row prefix. It fails the check and it stays that way:
+rewriting published history to fix a format is a worse trade than one commit with the right names and
+the wrong shape. It is recorded here so that a later reader running the check over a range containing
+it, and seeing a failure, knows it is this and not a new one.
