@@ -1634,7 +1634,12 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/events/random-dates-2026-buy-tickets"
+  "image_source": "https://www.district.in/events/random-dates-2026-buy-tickets",
+  "place_id_note": "row's own link is a district.in page with no place id in it; the identity evidence is the landed page, recorded above, and it is a different business from the row",
+  "id_hold": "event_at_venue",
+  "landed_h1": "Rage Room Delhi",
+  "landed_address": "2nd floor, L37, Veer Savarkar Marg, above Jawahar Restaurant, Block L, Lajpat Nagar II, Lajpat Nagar, New Delhi, Delhi 110024",
+  "landed_venue_place_id": "0x390ce3e7ef9455fd:0x1165b196f2a0bb94"
  },
  {
   "name": "Rage Room | Delhi",
@@ -2600,8 +2605,11 @@
   "area_clean": "Netaji Nagar",
   "source_detail": "Delhi: things to do",
   "photo_note": "Frameless. The harvest for this row landed on a Google results list rather than a place page, so it stays blank until it is re-harvested rather than judged on the wrong page.",
-  "place_id_note": "the row is an event at a venue; the page landed on the venue, not on the event, so its id would make this row claim to be a place it is not",
-  "id_hold": "event_at_venue"
+  "place_id_note": "row's own link is a Google Maps search page with no place id in it; the identity evidence is the landed page, recorded above, and it is a different business from the row",
+  "id_hold": "event_at_venue",
+  "landed_h1": "Dirty Good",
+  "landed_address": "Within Block 3, One Golden Mile, Musical Fountain Park, Ground Floor, Block 7A and Block 7B, Shaheed Sudhir Tyagi Marg, Netaji Nagar, New Delhi, Delhi 110066",
+  "landed_venue_place_id": "0x390ce3d2319b7d5d:0xe263e883a044b50d"
  },
  {
   "name": "PlayAll | South Ex-1",

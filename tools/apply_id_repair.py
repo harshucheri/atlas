@@ -15,7 +15,10 @@ What it writes, and only this:
 
 A hold patch writes no id at all. It records the reason on place_id_note and leaves the row
 without one, because an event at a venue is not the venue: the page landed on the place the event
-happens in, so an id there would make the row claim to be somewhere it is not.
+happens in, so an id there would make the row claim to be somewhere it is not. It also records the
+landed h1, address and venue id on the row when the patch carries them, because the note's whole
+argument is that the landed page is a different business: without them the note points at evidence
+the row does not hold.
 
 It refuses the whole run rather than skipping a row, so a city cannot come out half-repaired:
 
@@ -227,6 +230,14 @@ def main(argv):
             else:
                 row['place_id_note'] = want.get('why', '').strip()
                 row['id_hold'] = want.get('hold_kind', 'held').strip()
+                # The note argues from the page the search landed on, so the row carries it too:
+                # 31 December's -08 holds said "recorded above" while nothing was recorded.
+                if want.get('landed_h1'):
+                    row['landed_h1'] = want['landed_h1'].strip()
+                if want.get('landed_address'):
+                    row['landed_address'] = want['landed_address'].strip()
+                if want.get('landed_venue_place_id'):
+                    row['landed_venue_place_id'] = want['landed_venue_place_id'].strip()
     total_ids = sum(1 for _, _, _, _, _, _, _, _ in plans)
     print('id_repair: %d row(s) would carry a new id; %d already carried exactly that id and are left '
           'alone; holds: %d row(s) recorded without one'
