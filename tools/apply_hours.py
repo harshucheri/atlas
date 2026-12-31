@@ -634,6 +634,15 @@ for entry in d.get('no_table') or []:
         reason = (entry.get('reason') or '').strip()
         _p = (entry.get('place_id') or '').strip()
         _l = (entry.get('link') or '').strip()
+        # 31 Dec, slice 1 chunk 3: twenty-four named-empty entries arrived with place_id null and a
+        # link built from it anyway - "...?q=place_id:None". The link is not an identity when the id
+        # inside it is the string None, and preferring it matched no row and left every one of them
+        # alone, so the class never reached the file. A link that names no place is no link; the
+        # name fallback below is unique-match or nothing, so dropping it is the narrower reading.
+        if _l and ('place_id:None' in _l or _l.endswith('None')):
+            _l = ''
+        if _p == 'None':
+            _p = ''
         if not reason:
             print('no_table entry carries no reason, skipped: %r' % (nm or _p or _l)[:60])
             continue
