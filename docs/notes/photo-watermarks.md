@@ -47,3 +47,26 @@ Verdicts use `fail: mark` for these rows: the subject is right and the bottom ed
 spoiled. That is a re-crop, or another frame from the same place, never a different
 venue. It is a different job from a subject failure and its count belongs on its own
 line.
+
+## Which marks blank, and which do not
+
+A mark is a licensing problem when it is somebody else's: a recipe site's logo, a photographer's
+signature, a blog's URL burned into a photograph they took. Mumbai's sweep of 267 frames found three of
+those - row 383's recipe-site logo, row 299's photographer signature, row 401's ticklingpalates.com mark
+- and 14 that are not: device strings ("Shot on OnePlus", vivo, Galaxy models, date stamps), a resort's
+own URL on its own photo, and a venue's monogram on its own dish.
+
+Third-party marks blank the row. Device and self marks do not - they are ugly, not a rights problem, and
+blanking fourteen good frames to remove a "Shot on OnePlus" overlay would be the wrong trade. They get
+re-cropped, re-picked, or shipped flagged `weak: overlay - <what it is>`. One prefix for the whole weak
+class, because anything weak-flagged is by definition not a licensing mark: licensing marks blank, so a
+single grep finds every row that needs a better frame.
+
+Licensing exposure in Mumbai is therefore about 1.1 per cent of frames, not the 2.7 the first pass
+suggested.
+
+## The band is a net, not the check
+
+Row 401's mark sits at the top-left, so no bottom-strip sweep would ever have found it. It came out of
+the built-size read. That is the whole argument in one row: read the whole frame, and treat the strip
+sweep as a net that catches one shape of defect cheaply rather than as the pass that decides.
