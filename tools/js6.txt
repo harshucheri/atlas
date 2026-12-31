@@ -1,3 +1,6 @@
+// js6, 31 Dec: the hours row is opened before reading (restaurant template). body was dropped -
+// a 100-character slice of innerText is the same on every row and was read as evidence once.
+// Also reports closure state - the atlas has no working closure flag and every lane is already on the page.
 const t0=Date.now();
 while(Date.now()-t0<25000){
   if((location.href.includes('/maps/place')||location.href.includes('/maps/@')) && document.querySelector('h1')) break;
@@ -43,8 +46,7 @@ if(Object.keys(hrs).length<7){
 }
 const txt=document.body.innerText||'';
 const cnt=(txt.match(/([\d,]+)\s*Photos?\b/)||[])[1]||'';
-// 31 Dec: body was txt.slice(0,100), a hundred characters of innerText that are the same hundred
-// characters on every Maps page. It read as evidence - it was used to justify a "navigation chrome"
-// why on Scottsdale's gaps - while being unable to distinguish one row from another. Widened to a
-// body; a field that cannot tell two rows apart does not belong in the output.
-return {name:h1?h1.innerText.trim():'', hero, urls, photos:cnt, hrs, body:txt.slice(0,4000), href:location.href.slice(0,120)};
+const pc=txt.match(/Permanently closed/i), tc=txt.match(/Temporarily closed/i);
+return {name:h1?h1.innerText.trim():'', hero, urls, photos:cnt, hrs, hrsDays:Object.keys(hrs).length, bodyLen:txt.length,
+  permanentlyClosed:!!pc, closurePhrase:pc?pc[0]:'', temporarilyClosed:!!tc, temporaryPhrase:tc?tc[0]:'',
+  href:location.href.slice(0,120)};

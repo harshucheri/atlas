@@ -51,6 +51,23 @@ Five Scottsdale rows returned nothing even with the row opened: Arizona Boardwal
 Park, Chaparral Park, Arizona Falls, Medieval Times. Four are parks. Those are named empty as
 `no_week_published`, not held.
 
+## Closure state, free on the same page
+
+The returned object also carries closure, because every lane reading a page is already on it and
+the atlas has no working closure flag: 91,926 rows, nobody to sweep them at 300 pages a day.
+
+    permanentlyClosed: !!pc, closurePhrase: pc ? pc[0] : '',
+    temporarilyClosed: !!tc, temporaryPhrase: tc ? tc[0] : '',
+
+where `pc` and `tc` are matches of /Permanently closed/i and /Temporarily closed/i on the page
+text. A boolean plus the matched phrase, so a lane cannot mistake an absence for a false: an
+empty phrase with `false` means the page was read and did not say it.
+
+The `body` field is gone. It was `innerText.slice(0,100)`, which is the same hundred characters on
+every row and cannot distinguish a gap from a good read - and it was read as evidence once, which
+produced a wrong "navigation chrome only" why on 40 rows. `bodyLen` and `hrsDays` replace it: two
+numbers that actually separate the cases.
+
 ## The file
 
 `js6.txt` is the photo lane's harvester JS with this step in it, validated on ZuZu and then used
