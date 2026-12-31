@@ -2032,9 +2032,11 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
 
 /* A temporary closure is not a closure. The badge takes the accent rather than the grey that
    means the venue has shut for good and the green that means it is open, so the three states
-   read apart at a glance. The evidence line under the status is quiet: it is there to be
-   checked, not to be read first. */
-.place-open.is-closedtemp { color: var(--accent); }
-.place-open.is-closedtemp .open-dot { background: var(--accent); }
+   read apart at a glance. The accent here is the second one: on this theme the first accent
+   is an olive that sits too close to the green of Open now at 11px, and a badge that reads as
+   open is the fault this state exists to prevent. The evidence line under the status is quiet:
+   it is there to be checked, not to be read first. */
+.place-open.is-closedtemp { color: var(--accent-2); }
+.place-open.is-closedtemp .open-dot { background: var(--accent-2); }
 .hrs-src { color: var(--ink3); text-decoration: none; border-bottom: 1px solid var(--line); }
 a.hrs-src:hover { color: var(--accent); }
