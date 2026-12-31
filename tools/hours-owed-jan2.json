@@ -45,7 +45,42 @@
    "measured": "2026-12-30"
   }
  },
- "rows": [],
+ "rows": [
+  {
+   "city": "shillong",
+   "name": "Ward's Lake",
+   "link": "https://www.google.com/maps?ftid=0x37507e94145b7c09:0x84366096de7b510a&hl=en",
+   "place_id": "0x37507e94145b7c09:0x84366096de7b510a",
+   "state": "named_empty",
+   "owed_date": "2027-01-08",
+   "reason": "named-empty on a rendered page with no weekday labels and no status line, and no Add hours prompt either - we found nothing there, but we do not know whether Google carries hours for this place at all",
+   "source_patch": "patches/hours-shillong-legacy-14.json",
+   "state_in_file": "named_empty"
+  },
+  {
+   "city": "thanesar",
+   "name": "Brahma Sarovar",
+   "link": "https://www.google.com/maps?ftid=0x390e47561347a22f:0xa876bcd8e59eb52e&hl=en",
+   "place_id": "0x390e47561347a22f:0xa876bcd8e59eb52e",
+   "state": "named_empty",
+   "owed_date": "2027-01-08",
+   "reason": "named-empty on a rendered page with no weekday labels and no status line, and no Add hours prompt either - we found nothing there, but we do not know whether Google carries hours for this place at all",
+   "source_patch": "patches/hours-thanesar-legacy-14.json",
+   "state_in_file": "named_empty"
+  },
+  {
+   "city": "palermo",
+   "name": "SALMORIGLIO Griglia & Cucina Siciliana",
+   "link": "https://www.google.com/maps/place/SALMORIGLIO+Griglia+%26+Cucina+Siciliana/data=!4m7!3m6!1s0x1319e58b4872e069:0xde45213c7d46a6f!8m2!3d38.1164742!4d13.3631601!16s%2Fg%2F11f57v3p2z!19sChIJaeBySIvlGRMRb2rUxxNS5A0",
+   "place_id": "ChIJaeBySIvlGRMRb2rUxxNS5A0",
+   "state": "held_reverify",
+   "owed_date": "2027-01-08",
+   "reason": "held: the stored week prints 16:00-19:30 seven days a week on a grill restaurant, a shape the lane holds rather than writes; the row is owed a re-read of its own page",
+   "source_patch": "patches/hours-palermo-hold-01.json",
+   "state_in_file": "named_empty",
+   "state_note": "the artefact says held_reverify and the file holds named_empty. The palermo hold patch was refused by the applier: reverify is the one class allowed beside a week, and it is refused on a row with no week to doubt, so the hold never landed. The row still needs its re-read; what it is called on the file is named_empty."
+  }
+ ],
  "row_schema": {
   "why": "A count of 52 owed rows tells the 2 January job nothing about which rows to re-read. The row-level list is what that job reads; the per-city counts stay alongside it so anything already reading this file keeps working.",
   "fields": [
@@ -65,5 +100,6 @@
   "finding": "zero hits. Not one row in any of the 19 cities carries a note naming a holiday override, a supplement, a deferral or a date. Frankfurt, the largest entry at 118, has 122 rows without a week and not one of them carries a note at all.",
   "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
   "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
- }
+ },
+ "total_rows_owed": 3
 }
