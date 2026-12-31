@@ -79,6 +79,405 @@
    "source_patch": "patches/hours-palermo-hold-01.json",
    "state_in_file": "named_empty",
    "state_note": "the artefact says held_reverify and the file holds named_empty. The palermo hold patch was refused by the applier: reverify is the one class allowed beside a week, and it is refused on a row with no week to doubt, so the hold never landed. The row still needs its re-read; what it is called on the file is named_empty."
+  },
+  {
+   "city": "bengaluru",
+   "name": "CURIOUSCITY Science Center",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJh1Z3D8wNrjsRNdNCe4zJy8U",
+   "place_id": "ChIJh1Z3D8wNrjsRNdNCe4zJy8U",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (FRI on New Year's Day) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-bengaluru-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "berlin",
+   "name": "FunkyFisch",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJU7-KvONQqEcRCmPCCvo-Fg4",
+   "place_id": "ChIJU7-KvONQqEcRCmPCCvo-Fg4",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-berlin-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "berlin",
+   "name": "The Tree",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJFRjYpfpRqEcRzQcG_2x5Hvk",
+   "place_id": "ChIJFRjYpfpRqEcRzQcG_2x5Hvk",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-berlin-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "krakow",
+   "name": "Bread & Butter Breakfast & Brunch Kraków",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJN5eaEIlbFkcRtl7b2WYunis",
+   "place_id": "ChIJN5eaEIlbFkcRtl7b2WYunis",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-krakow-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "Bice Restaurant",
+   "link": "https://www.google.com/maps?ftid=0x4786c6b11d86e90b:0x89c425d298bf9a40&hl=en",
+   "place_id": "0x4786c6b11d86e90b:0x89c425d298bf9a40",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI, WED on Epiphany; New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "Dry",
+   "link": "https://www.google.com/maps?ftid=0x4786c1352cd7c1a1:0xff78ef9de872a1ac&hl=en",
+   "place_id": "0x4786c1352cd7c1a1:0xff78ef9de872a1ac",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "ESCAPE ROOM - Secret Rooms Milano",
+   "link": "https://www.google.com/maps?ftid=0x4786c6c171374957:0xff4cb17b70d6deaf&hl=en",
+   "place_id": "0x4786c6c171374957:0xff4cb17b70d6deaf",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "Flower Burger",
+   "link": "https://www.google.com/maps?ftid=0x4786c3f96662ad99:0xbd4cc1d93b06aa9f&hl=en",
+   "place_id": "0x4786c6c77d3ead0b:0x53a19782f346debe",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "La Vecchia Lira",
+   "link": "https://www.google.com/maps?ftid=0x4786c13591159499:0x96c1030268958129&hl=en",
+   "place_id": "0x4786c13591159499:0x96c1030268958129",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "Locanda Perbellini Bistrot Milano",
+   "link": "https://www.google.com/maps?ftid=0x4786c6b5640828ab:0xb6a5be6457f1a5a&hl=en",
+   "place_id": "0x4786c6b5640828ab:0xb6a5be6457f1a5a",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "milan",
+   "name": "Trattoria Bolognese da Mauro",
+   "link": "https://www.google.com/maps?ftid=0x4786c3efadb91ee1:0xc261f4dd5fa5aedf&hl=en",
+   "place_id": "0x4786c3efadb91ee1:0xc261f4dd5fa5aedf",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI, WED on Epiphany; New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-milan-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "montpellier",
+   "name": "Coldrip food and coffee",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJxdP9xQmvthIR1JcghyVEcU8",
+   "place_id": "ChIJxdP9xQmvthIR1JcghyVEcU8",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-montpellier-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "montreal",
+   "name": "Joe Beef",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJYQneI3oayUwR2jPdwbZE2k0",
+   "place_id": "ChIJYQneI3oayUwR2jPdwbZE2k0",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-montreal-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "montreal",
+   "name": "Pizza Bouquet",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJL0oM53EZyUwRKbsaYmgsBWU",
+   "place_id": "ChIJL0oM53EZyUwRKbsaYmgsBWU",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-montreal-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "new-york-city",
+   "name": "LOS TACOS No.1",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJsdNONuFbwokRLM-yuifjb8k",
+   "place_id": "ChIJsdNONuFbwokRLM-yuifjb8k",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU on New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-new-york-city-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "odz",
+   "name": "Restauracja Piwnica Łódzka",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJDQ1zu9Q0GkcRAuM3iDTIpDk",
+   "place_id": "ChIJDQ1zu9Q0GkcRAuM3iDTIpDk",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-odz-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "prague",
+   "name": "Eaternia Vegan",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJj7pbjIeVC0cR0d1BOa_Y954",
+   "place_id": "ChIJj7pbjIeVC0cR0d1BOa_Y954",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day/Restoration Day of the Independent Czech State; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-prague-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "prague",
+   "name": "Wood & Steak",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJQeFjn7eVC0cRtHOVa1LK6PY",
+   "place_id": "ChIJQeFjn7eVC0cRtHOVa1LK6PY",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (THU, FRI on New Year's Day/Restoration Day of the Independent Czech State; New Year's Eve) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-prague-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
+  },
+  {
+   "city": "rotterdam",
+   "name": "Restaurant Langoest",
+   "link": "https://www.google.com/maps/search/?api=1&query_place_id=ChIJeXqcGGczxEcRK4rg1rea5o4",
+   "place_id": "ChIJeXqcGGczxEcRK4rg1rea5o4",
+   "state": "held_needs_human_read",
+   "owed_date": "2027-01-02",
+   "reason": "the week shipped on this row carried a holiday override (FRI on New Year's Day) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+   "source_patch": "patches/hours-rotterdam-holiday-hold-17.json",
+   "state_in_file": "filled",
+   "override_days_in_file": [
+    "fri",
+    "mon",
+    "sat",
+    "sun",
+    "thu",
+    "tue",
+    "wed"
+   ],
+   "state_note": "the artefact says held_needs_human_read and the file holds filled: the hold patch was refused, so the week is still on the row and the re-read is owed either way"
   }
  ],
  "row_schema": {
@@ -101,5 +500,5 @@
   "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
   "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
  },
- "total_rows_owed": 3
+ "total_rows_owed": 22
 }
