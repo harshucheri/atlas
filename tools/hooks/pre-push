@@ -31,6 +31,14 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     echo "pre-push: a frame this commit references is not in the photos repo - commit the photos first"
     status=1
   fi
+  # 31 Dec: 114 WebP frames went out at .jpg paths in two batches and two deploys, and no sheet showed
+  # it because a browser renders either. The extension and the bytes have to agree, and only the bytes
+  # can say so. Checked on the frames the range introduces, not the corpus, so history predating the
+  # rule does not block every push.
+  if ! python3 tools/check_photo_formats.py --range "$range"; then
+    echo "pre-push: a frame's extension does not match its bytes - a .jpg holding WebP is a file that lies"
+    status=1
+  fi
 done
 if ! sh tools/app_lint.sh app.js; then
   echo "pre-push: app.js uses an identifier nothing declares - the city page of 30 December, caught before it shipped"
