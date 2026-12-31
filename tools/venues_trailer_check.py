@@ -91,6 +91,9 @@ def main(argv):
             _m = re.match(r'^([\w-]+)/(\S+)\s+(.+)$', _whole)
             if _m and len(_parts) > 1:
                 _c, _r, _v = _m.group(1), _m.group(2), _m.group(3).strip()
+                # The retired/kept marker sits after the name, so it is stripped before the test:
+                # "PSINESAI; retired" is the semicolon name with its marker, not a name of its own.
+                _v = re.sub(r'\s+(retired|kept)$', '', _v, flags=re.I).strip()
                 try:
                     _rows = rows_at(c, 'data/cities/%s.json' % _c) or []
                     _pro = rows_at(c + '^', 'data/cities/%s.json' % _c) or []
