@@ -17,6 +17,40 @@ import patch_counts
 # 2026-12-29, which stamped every later batch with a day that had already passed.
 from datetime import datetime, timezone, timedelta
 TODAY = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
+
+# 31 Dec, main's rule: the identity evidence a read was cut against belongs on the row, not only in
+# the patch. This applier read landed_h1 and landed_address, checked them, and then dropped them, so
+# every batch that shipped a fill without an address lost the fact the moment it landed - 38 rows of
+# chunk 6 had to be re-read and topped up in a second pass. tools/apply_id_repair.py already writes
+# both fields on the row it repairs; this is the same write, applied to whatever the patch states, so
+# a row carries the page it was read from no matter which applier read it.
+EVIDENCE_FIELDS = ('landed_h1', 'landed_address')
+evidence_rows = 0
+evidence_replaced = []
+
+def write_evidence(row, pr):
+    """Put the patch's landed h1 and address on the row, the way apply_id_repair does.
+
+    Only fields the patch actually states are written, and an empty string never overwrites a value
+    already on the row: a patch that carries no address says nothing about the address, and silence
+    is not evidence. A row that already carries a different value is overwritten - the newer read is
+    the better evidence - but it is named in the report, because a silent replace is how a field
+    stops meaning what it says.
+    """
+    global evidence_rows
+    wrote = False
+    for fld in EVIDENCE_FIELDS:
+        v = (pr.get(fld) or '').strip()
+        if not v:
+            continue
+        if row.get(fld) and row.get(fld) != v:
+            evidence_replaced.append((row.get('name') or '', fld))
+        if row.get(fld) != v:
+            row[fld] = v
+            wrote = True
+    if wrote:
+        evidence_rows += 1
+    return wrote
 def detect(raw,d):
     # returns dump(doc) -> text reproducing raw
     # 29 Dec: Riyadh is a single compact line and this function did not know that
@@ -104,6 +138,9 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # are consumed by the gate below, which refuses a fill carrying neither and a fill whose h1
             # does not carry the row name. landed_url, read_note and labels_complete are the lane's own
             # record of the read; the patch file is where they are kept, not the row.
+            # 31 Dec, main's rule: landed_h1 and landed_address are no longer consumed and dropped. The
+            # gate still checks them, and write_evidence() then puts them on the row the way
+            # apply_id_repair does, so a batch's evidence survives its own apply.
             'landed_h1',
             'landed_address',
             'landed_url',
@@ -454,6 +491,7 @@ for pr in d['rows']:
         if _ne:
             r['hours_note'] = _ne
         r['last_checked'] = TODAY
+        write_evidence(r, pr)
         named_empty_rows += 1
         applied += 1
         touched += 1
@@ -530,6 +568,7 @@ for pr in d['rows']:
         r.pop('hours_empty_class', None)
         r['hours_note'] = ('reverify: %s' % _why) if _hold == 'reverify' else ('held (%s): %s' % (_hold, _why))
         r['last_checked'] = TODAY
+        write_evidence(r, pr)
         holds.append((r.get('name') or pr.get('link'), _hold))
         applied += 1
         # touched is what decides whether the file is written at all: a hold changes the row, so
@@ -611,6 +650,7 @@ for pr in d['rows']:
         cleared_holds_ne += 1
     if not _has_week:
         applied+=1
+        write_evidence(r, pr)
     elif _existing and not _overwrite:
         kept.append(r.get('name') or pr.get('link'))
         kept_detail.append((r.get('name') or pr.get('link'), norm(r.get('hours_week')), new))
@@ -635,6 +675,7 @@ for pr in d['rows']:
             if not pr.get('hours_note') and not pr.get('why'):
                 r.pop('hours_note', None)
         applied+=1
+        write_evidence(r, pr)
     if pr.get('source'): r['hours_source']=pr['source']
     # A patch may name the source field directly. Frankfurt and Granada, 30 Dec,
     # rebuilt with a source on every row and used this key; the applier would have
@@ -771,6 +812,9 @@ for entry in d.get('no_table') or []:
     if _cls:
         _row['hours_empty_class'] = _cls
     _row['last_checked'] = TODAY
+    # The no_table entry carries the same identity evidence a fill does, so it lands on the row here
+    # too; a named-empty without its page is a claim nobody can re-check.
+    write_evidence(_row, entry if isinstance(entry, dict) else {})
     named_empty += 1
 if named_empty_rows:
     print('%d named-empty(s) written with their class%s'
@@ -781,6 +825,12 @@ if named_empty:
 if classless:
     print('%s: %d string-form no_table line(s) carry no class, so any row they land has none: %s'
           % (city, len(classless), '; '.join(classless)))
+if evidence_rows:
+    print('%d row(s) now carry the read\'s evidence (landed_h1, landed_address)' % evidence_rows)
+if evidence_replaced:
+    print('%d row(s) already carried different evidence and were updated: %s'
+          % (len(evidence_replaced),
+             '; '.join('%s %s' % (n, f) for n, f in evidence_replaced[:6])))
 
 if closed_cleared:
     print('%d hold(s) cleared by the closure flag: closed supersedes held' % closed_cleared)
