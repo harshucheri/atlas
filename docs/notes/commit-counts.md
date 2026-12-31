@@ -25,3 +25,21 @@ by class, closed and framed, which is the set every batch report quotes.
 
 The rule this replaces is a good intention - "compute, then interpolate" - and a good intention is
 what failed here. A command substitution cannot be typed wrong.
+
+## Correction beside a pushed message: 75535e4e3
+
+31 December, slice 1 chunk 2. The trailer said "hours in these seven: 189 filled, 23 held, 14 named
+empty". The held and named-empty numbers were this batch's, but 189 is the total filled across the
+seven cities, most of it already there before the pass - so the line reads as though the commit filled
+189 rows when it filled 54.
+
+Corrected record for that commit:
+
+    hours in these seven: 54 filled by this patch, 189 filled across the seven cities,
+    23 held, 14 named empty
+
+The commit was already pushed, so it stands as written and the correction sits here rather than in an
+amend. The cause is worth keeping: the accumulator behind "filled" was never incremented, so the
+number was wrong and its label was missing at the same time, and only the number got fixed before the
+push. A count and its denominator have to come out of one read - if the read does not produce the
+label, the label is being typed.
