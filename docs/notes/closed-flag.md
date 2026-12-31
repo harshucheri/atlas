@@ -38,9 +38,5 @@ One row carries the flag.
 ## How many cities there are
 
 1,579 is the live indexed figure - what `data/cities/index.json` carries and what the app builds from.
-
-`data/cities/` holds 1,598 JSON files, and counting files is not counting cities: fourteen are empty
-stubs (agadez, banfora, benguela, dolisie, francistown, ganvie, ghadames, hargeisa, juba, manzini,
-massawa, moundou, port-elizabeth, toamasina) and five are not city files at all (geo, search, suggest,
-url-only, url-only-sources). 1,579 + 14 + 5 = 1,598. So 1,593 is the count including stubs, and 1,579 is
-the number to quote.
+The counts of 1,593 and 1,599 are file counts, not city counts, and `docs/notes/city-file-count.md`
+settles the three-way disagreement; it is not repeated here.
