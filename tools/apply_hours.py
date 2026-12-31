@@ -99,19 +99,19 @@ def _check_census(d, name):
     read; the read count says how many were actually read. A patch that reports a census and reads
     none of it is a timeout wearing a result's clothes.
 
-    From 31 December every patch carries census_rows and rows_read. A patch that omits them is
-    reported rather than refused for now, because the batches already in flight were built before the
-    rule and refusing them would stop work that is otherwise sound - the moment the lane is shipping
-    them, this becomes a refusal.
+    From 31 December every patch carries census_rows and rows_read, and a patch that omits either is
+    refused: from batch 8 forward both are standard, so a patch without them is a re-send of something
+    older or a regression.
     """
     c = d.get('counts') or {}
     if not isinstance(c, dict):
         return
     census, read = c.get('census_rows'), c.get('rows_read')
     if census is None or read is None:
-        print('%s: counts carries no census_rows/rows_read - pre-rule patch, allowed but reported'
-              % name)
-        return
+        raise SystemExit('%s: counts carries no census_rows/rows_read - refusing. Every patch from '
+                         'batch 8 forward declares how many rows the census found and how many were '
+                         'read; a patch without both is a re-send of something older or a regression, '
+                         'and neither should pass with a note' % name)
     if not isinstance(census, int) or not isinstance(read, int):
         raise SystemExit('%s: census_rows/rows_read must be integers, got %r/%r' % (name, census, read))
     if census > 0 and read == 0:
