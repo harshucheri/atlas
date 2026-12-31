@@ -15,6 +15,11 @@ This is the second half of an area change, run on the rows that change touched:
   - area_clean is re-derived with tools/area_normalise.normalise, the pass's own rule,
     from area (or area_group when area is blank), so the chip is text the row already
     carries and nothing is invented;
+  - a patch row may state `to` instead, for the case where the raw area legitimately
+    carries a qualifier the chip should not: mumbai's three CBD rows all read
+    "CBD Belapur, Navi Mumbai" and two of them were already chipped CBD-Belapur by the
+    area lane, so the third is set to the same chip rather than derived back to a
+    spelling the city does not use;
   - a row that already carries that value is counted as already, never rewritten;
   - a row with no area_clean is left alone unless --add-missing is passed, because the
     app already falls back to area and writing the field changes no chip - which is why
@@ -97,7 +102,8 @@ def main(argv):
                 continue
             row = hits[0]
             raw = str(row.get('area') or row.get('area_group') or '').strip()
-            clean = area_normalise.normalise(raw, row.get('city'), row.get('state'), row.get('country')) or raw
+            stated = str(job.get('to') or '').strip()
+            clean = stated or (area_normalise.normalise(raw, row.get('city'), row.get('state'), row.get('country')) or raw)
             if not clean:
                 problems.append('%s: %s carries no area to derive a chip from' % (slug, row.get('name')))
                 skipped += 1
