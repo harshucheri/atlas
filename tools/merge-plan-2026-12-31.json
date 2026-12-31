@@ -1,24 +1,57 @@
 {
- "what": "The seven merges of the 31 Dec duplicate scan. Each entry names the row that survives and the row that is retired; the survivor keeps its name and takes the union of both rows' facts. The KidZania pair in Mumbai is deliberately absent: one venue or one venue plus an open-house product is not a call this pass makes.",
+ "what": "The seven merges of the 31 Dec duplicate scan. Each entry names the row that survives and the row that is retired; the survivor keeps its name and takes the union of both rows' facts. The KidZania pair in Mumbai is deliberately absent: one venue or one venue plus an open-house product is not a call this pass makes. Added 31 Dec: the pune Metrocity pair, found when an id repair would have put one row's id on the other.",
  "name_source": "Where the survivor's name is not the one row without a city qualifier, Google's own page for the row's place id decided it, read 31 Dec 09:43 IST in the cloud browser at the row's own link and at ?ftid=<place id>.",
  "merges": [
-  {"city": "bengaluru", "survivor": "Rage Room", "retired": "Rage Room | Bengaluru",
-   "why": "one venue, two rows; the clean name survives"},
-  {"city": "bengaluru", "survivor": "Fun World Amusement Park", "retired": "Fun World Amusement Park | Bengaluru",
+  {
+   "city": "bengaluru",
+   "survivor": "Rage Room",
+   "retired": "Rage Room | Bengaluru",
+   "why": "one venue, two rows; the clean name survives"
+  },
+  {
+   "city": "bengaluru",
+   "survivor": "Fun World Amusement Park",
+   "retired": "Fun World Amusement Park | Bengaluru",
    "week_from": "retired",
    "hours_note_override": "week read at the venue's own link on 31 Dec (10:00-19:00 daily), taken from the merged twin row; this row's earlier week (10:30-16:30) was set aside because the page it was read from was titled Funworld water park, a different venue in the same complex",
-   "why": "one venue, two rows; the clean name survives, and the week comes from the read that was made on the venue's own page rather than the water park's"},
-  {"city": "bengaluru", "survivor": "Wonderla Amusement Park, Bengaluru", "retired": "Wonderla Amusement Park | Bangalore",
+   "why": "one venue, two rows; the clean name survives, and the week comes from the read that was made on the venue's own page rather than the water park's"
+  },
+  {
+   "city": "bengaluru",
+   "survivor": "Wonderla Amusement Park, Bengaluru",
+   "retired": "Wonderla Amusement Park | Bangalore",
    "week_from": "retired",
-   "why": "both names carry a city qualifier, so Google's page for the place id decided: it prints 'Wonderla Amusement Park, Bengaluru' and resolves to this row's own id"},
-  {"city": "bengaluru", "survivor": "Jayamahal Park", "retired": "Jayamahal Park (Bengaluru)",
-   "why": "one venue, two rows; the name without the parenthesised city survives"},
-  {"city": "bengaluru", "survivor": "Tree Park", "retired": "Tree Park, HSR",
-   "why": "one venue, two rows; the unqualified name survives, and the locality stays on the row as its area"},
-  {"city": "hyderabad", "survivor": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden Temple)",
+   "why": "both names carry a city qualifier, so Google's page for the place id decided: it prints 'Wonderla Amusement Park, Bengaluru' and resolves to this row's own id"
+  },
+  {
+   "city": "bengaluru",
+   "survivor": "Jayamahal Park",
+   "retired": "Jayamahal Park (Bengaluru)",
+   "why": "one venue, two rows; the name without the parenthesised city survives"
+  },
+  {
+   "city": "bengaluru",
+   "survivor": "Tree Park",
+   "retired": "Tree Park, HSR",
+   "why": "one venue, two rows; the unqualified name survives, and the locality stays on the row as its area"
+  },
+  {
+   "city": "hyderabad",
+   "survivor": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden Temple)",
    "retired": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden",
-   "why": "one venue, two rows, and one of the names is cut off mid-parenthesis; the whole name survives and the hold on it survives with it"},
-  {"city": "hyderabad", "survivor": "Qutub Shahi Tombs", "retired": "Qutb Shahi Tombs",
-   "why": "both names are clean, so Google's page for the place id decided: it prints 'Qutub Shahi Tombs' and resolves to this row's own id"}
+   "why": "one venue, two rows, and one of the names is cut off mid-parenthesis; the whole name survives and the hold on it survives with it"
+  },
+  {
+   "city": "hyderabad",
+   "survivor": "Qutub Shahi Tombs",
+   "retired": "Qutb Shahi Tombs",
+   "why": "both names are clean, so Google's page for the place id decided: it prints 'Qutub Shahi Tombs' and resolves to this row's own id"
+  },
+  {
+   "city": "pune",
+   "survivor": "Metrocity Sports Club",
+   "retired": "Metrocity Sports and Health Club",
+   "why": "one venue, two rows: the Google link on the survivor carries the place id and the retired row is the district listing for the same club. Found by the id-repair applier on 31 Dec, which refused to write the survivor's id onto the retired row. The survivor keeps the id; nothing is renamed."
+  }
  ]
 }
