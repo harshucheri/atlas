@@ -982,6 +982,7 @@ def main():
     areas = collections.defaultdict(lambda: collections.Counter())
     cats = set()
     rows_total = 0
+    temp_closed_total = 0
     added_cities = []
     # A kind the app does not know used to fall through kindTab's default and join
     # the eat tab, which is a silent wrong tab rather than a visible failure. The
@@ -1029,11 +1030,26 @@ def main():
             # answers - flagged, so the card can say Closed instead of sending
             # them to a door that has shut. It is not counted as a place to go.
             closed = r.get('closed') is True
+            temp_closed = r.get('temp_closed') is True
+            if closed and temp_closed:
+                # 1 January: a venue cannot be shut for good and temporarily closed at once.
+                # The two are separate facts and a row carrying both is a row nobody checked,
+                # so the build stops rather than picking one for the reader.
+                print('BUILD FAILED: %s row %d carries closed and temp_closed: %s'
+                      % (base, i + 1, name[:40]), file=sys.stderr)
+                return 3
             rec = [name, area_of(r), i, kind, r.get('rating'), r.get('review_count'), cat]
             if closed:
+                # The eighth slot says why a row is not open: 1 has closed for good,
+                # 2 is temporarily closed. A boolean could carry only one of those, and
+                # telling a reader a place has shut when its page says it may reopen is
+                # the wrong side of that line.
                 rec.append(1)
+            elif temp_closed:
+                rec.append(2)
+                temp_closed_total += 1
             packed.append(rec)
-            if not closed:
+            if not closed and not temp_closed:
                 counts[kind] += 1
             # A row that carries a Latin alias is filed under that too, so a
             # foreigner typing "Canton Tower" finds 广州塔. Nothing is
@@ -1200,9 +1216,12 @@ def main():
     # packed record's length to find out - and rows minus open_rows is the closed count the
     # reopening watch otherwise derives by scanning every file.
     open_total = sum(e.get('open') or 0 for e in index['index'])
-    closed_total = rows_total - open_total
+    # A temporarily closed row is not open and not closed: it is waiting. Counting it in
+    # closed_rows would put it back in the field this state exists to keep it out of.
+    closed_total = rows_total - open_total - temp_closed_total
     manifest = {'cut': stamp + ' / %d rows live' % rows_total, 'cities': len(index['index']),
                 'rows': rows_total, 'open_rows': open_total, 'closed_rows': closed_total,
+                'temp_closed_rows': temp_closed_total,
                 'areas': area_total, 'attrs': attrs, 'cats': len(cats),
                 'inputs': _digest}
     with open(os.path.join(IDX, 'manifest.json'), 'w') as fh:
@@ -1214,6 +1233,7 @@ def main():
     index['rows'] = rows_total
     index['open_rows'] = open_total
     index['closed_rows'] = closed_total
+    index['temp_closed_rows'] = temp_closed_total
     with open(index_path, 'w') as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     slug_guard(entries)

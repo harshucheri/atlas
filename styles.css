@@ -2029,3 +2029,12 @@ body[data-screen="home"] .topbar .brand-mark { color: #fff; filter: drop-shadow(
   .place-art > .tn { padding: 9px 10px 8px; }
   .place-art > .tn .tn-name { font-size: 13.5px; -webkit-line-clamp: 2; }
 }
+
+/* A temporary closure is not a closure. The badge takes the accent rather than the grey that
+   means the venue has shut for good and the green that means it is open, so the three states
+   read apart at a glance. The evidence line under the status is quiet: it is there to be
+   checked, not to be read first. */
+.place-open.is-closedtemp { color: var(--accent); }
+.place-open.is-closedtemp .open-dot { background: var(--accent); }
+.hrs-src { color: var(--ink3); text-decoration: none; border-bottom: 1px solid var(--line); }
+a.hrs-src:hover { color: var(--accent); }

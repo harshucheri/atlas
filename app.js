@@ -1529,12 +1529,24 @@ function meetsFloor(r) {
    does not have." */
 function floorTier(r) { return meetsFloor(r) ? 0 : 1; }
 
+/* A temporary closure is its own state, not a shade of closed. closed means the venue has
+   shut for good; a page that says "temporarily closed" says the opposite of permanent, and
+   folding the two into one boolean told him a place was gone when it may reopen next week.
+   The row carries the flag and its evidence - the date it was checked and the page that said
+   so - and this reads either the full city row or the row a shard hands back. */
+function isTempClosed(row) {
+  return !!(row && (row.temp_closed === true || row.tempClosed === true));
+}
+
 function passes(r) {
   /* A place that has closed is kept in the file, keeps its page and its link,
      and leaves the list. Hiding beats greying: a list of places to go should
      not spend a reader's attention on a place that has shut. Deleting the field
      reopens the place. */
   if (r && r.closed === true) return false;
+  /* A temporary closure is not that, so the row keeps its place in the list: it may reopen,
+     and the instruction was to leave no outlet unturned. It must never read as open either -
+     the card carries its own badge and the page its own status line. */
   /* His ruling, 30 Dec: "no 700 and 1000 is strict", "if it will cross such
      reviews then only tell me", "i am fine avoiding it". So the bar is not an
      order any more, it is the list: a place that does not clear it is not drawn,
@@ -2166,6 +2178,8 @@ function placeCard(entry, row, i, opts) {
       placeFacts(row),
       row.closed === true ? h('p', { class: 'place-open is-closedperm' },
         h('span', { class: 'open-dot' }), 'Closed permanently') :
+        isTempClosed(row) ? h('p', { class: 'place-open is-closedtemp' },
+          h('span', { class: 'open-dot' }), 'Temporarily closed') :
         (open ? h('p', { class: 'place-open' + (open.open ? ' is-open' : '') },
           h('span', { class: 'open-dot' }), open.open ? 'Open now' : 'Closed') : null)));
 
@@ -2796,8 +2810,10 @@ function idxRow(r, slug, cityName) {
     name: String(r[0] || ''), area: String(r[1] || ''), slug, id: r[2],
     kind: r[3] || '', rating: r[4], reviews: r[5], cat: r[6] || '',
     cityName: cityName || '',
-    /* The eighth slot is written only for a place that has closed. */
-    closed: r[7] === 1
+    /* The eighth slot is written only for a place that is not open: 1 has closed for good,
+       2 is temporarily closed. Two facts, two codes - a single boolean could carry only one. */
+    closed: r[7] === 1,
+    tempClosed: r[7] === 2
   };
 }
 
@@ -3536,7 +3552,8 @@ function paintResults(q) {
         kind: row.kind,
         row: {
           name: row.name, area: row.area, kind: row.kind, rating: row.rating,
-          review_count: row.reviews, category: row.cat, closed: row.closed === true
+          review_count: row.reviews, category: row.cat, closed: row.closed === true,
+          temp_closed: row.temp_closed === true
         }
       }
     });
@@ -3591,7 +3608,7 @@ function paintResults(q) {
         g.seen.add(sig);
         g.items.push({
           idx: row.id, kind: row.kind,
-          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat, closed: row.closed === true }
+          row: { name: row.name, area: row.area, kind: row.kind, rating: row.rating, review_count: row.reviews, category: row.cat, closed: row.closed === true, temp_closed: row.temp_closed === true }
         });
       }
     }
@@ -5575,6 +5592,7 @@ async function renderPlace(slug, rawIdx) {
   const priceHead = splitPrice.head;
   const priceSub = splitPrice.sub;
   const closed = row.closed === true;
+  const tempClosed = isTempClosed(row);
   const hours = txt(row.hours).trim();
   const room = String(row.room || '').trim();
   const week = hoursWeek(row);
@@ -5605,6 +5623,12 @@ async function renderPlace(slug, rawIdx) {
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         room ? h('p', { class: 'roomline' }, room) : null,
         closed ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Status'), h('span', null, 'This place has closed')) :
+          tempClosed ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Status'),
+            h('span', null, 'Temporarily closed'),
+            txt(row.temp_closed_checked).trim()
+              ? h('span', { class: 'hrs-src' }, ' seen ' + txt(row.temp_closed_checked).trim()) : null,
+            txt(row.temp_closed_source).trim()
+              ? h('a', { class: 'hrs-src', href: txt(row.temp_closed_source).trim(), target: '_blank', rel: 'noopener' }, ' on the venue page') : null) :
           /* A held row must not fall through to the legacy free-text hours. That string is the
              record the week was originally read from, and where it disagrees with what the page
              now says it is a claim we are no longer making: Trattoria Trippa rendered "Mon closed"
@@ -5615,7 +5639,7 @@ async function renderPlace(slug, rawIdx) {
            seven identical words: seven rows of "Not printed" reads like a table
            that failed to load. The table is kept for the case it was built for,
            where some days are known and a few are not. */
-        (!closed && !week && (!hours || (row && row.hours_hold))) ? h('p', { class: 'detail-hours' },
+        (!closed && !tempClosed && !week && (!hours || (row && row.hours_hold))) ? h('p', { class: 'detail-hours' },
           /* Two states, two sentences. "Hours not printed" is for a row where the page genuinely
              carries no week; a row carrying hours_hold is one we looked at and could not settle,
              and telling a reader it prints no hours when it prints hours we could not read is the
@@ -5623,7 +5647,7 @@ async function renderPlace(slug, rawIdx) {
              it describes our reading, not the place. */
           h('span', null, (row && row.hours_hold) ? 'Hours not confirmed yet'
                                                   : 'Hours not printed for this place')) : null,
-        (!closed && week) ? h('details', { class: 'weekhours' },
+        (!closed && !tempClosed && week) ? h('details', { class: 'weekhours' },
           /* An all-day venue says it once: the dot carries the state and the
              line says "Open 24 hours". "Open now Open 24 hours" says open
              twice in six words, and a place open all day is never closed, so
