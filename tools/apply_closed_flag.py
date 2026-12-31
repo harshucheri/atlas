@@ -78,7 +78,15 @@ def main(argv):
             return 3
         r = cand[0]
         if r.get('closed') is True:
-            already += 1
+            # Already flagged. A why that differs from the row's note is still a change: Scary
+            # House carried the flag and a note saying there was no closed claim, and the page
+            # settled it in the flag's favour - so the note is what gets corrected.
+            if why != (r.get('hours_note') or '').strip():
+                r['hours_note'] = why
+                changed += 1
+                print('  note corrected: %s | %s' % (r['name'], why[:90]))
+            else:
+                already += 1
             continue
         r['closed'] = True
         # 31 Dec: the evidence goes in hours_note, which the app already has and does not render.
