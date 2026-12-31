@@ -11974,6 +11974,16 @@
    "city": "honolulu",
    "state_in_file": "held_needs_human_read",
    "class": "holiday"
+  },
+  {
+   "city": "hyderabad",
+   "name": "Shri Jagannath Temple",
+   "link": "https://www.google.com/maps/place/Shri+Jagannath+Temple/data=!4m7!3m6!1s0x3bcb96d70ff8b6f3:0xde370030b7d7d2fe!8m2!3d17.4151656!4d78.4260914!16s%2Fg%2F120yr7qz!19sChIJ87b4D9eWyzsR_tLXtzAAN94?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+   "place_id": "",
+   "owed_date": "2027-01-02",
+   "reason": "held (needs_human_read): labels=21 labels_complete=False panel_status=needs_human_read panel_count=3 status_line='' week_parsed=False",
+   "class": "holiday",
+   "state_in_file": "held_needs_human_read"
   }
  ],
  "row_schema": {
@@ -11996,7 +12006,7 @@
   "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
   "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
  },
- "total_rows_owed": 1064,
+ "total_rows_owed": 1065,
  "counts_by_class": {
   "named_empty_doubt": 2,
   "suspect_week": 1,
@@ -12007,7 +12017,7 @@
  },
  "counts_by_date": {
   "2027-01-08": 13,
-  "2027-01-02": 1051
+  "2027-01-02": 1052
  },
  "counts_by_state_in_file": {
   "named_empty": 2,
