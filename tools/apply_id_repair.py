@@ -24,6 +24,9 @@ It refuses the whole run rather than skipping a row, so a city cannot come out h
 
   - a patch row that does not match exactly one row in its city file, by link AND by name both;
   - a patch row whose row already carries a resolved_place_id - an overwrite is not a repair;
+    the one exception is a patch row that carries `correction` where the stored id is a strict
+    prefix of the new one, which is a truncated id and not a second place. The old value stays
+    on the row as place_id_was and the correction text as place_id_note;
   - a row named in a hold patch and in an id patch in the same run;
   - a hold row that matches no row, or more than one row, in the city its patch names.
     A hold patch carries applies_to, so a venue that sits in two overlapping city files is
@@ -167,6 +170,18 @@ def main(argv):
                         else:
                             already.append((city, row.get('name'), new_id, 'left alone'))
                         continue
+                    # A truncated id is the same id cut short, not a second place. 31 December:
+                    # two greater-noida rows shipped with 0x98d and 0x265, typed off a fixed-width
+                    # printed line, where the read record holds 0x98dfe4e96fde84cc and
+                    # 0x26581c10094d8cd9. A patch that says it is a correction may replace the
+                    # stored id only when the stored id is a strict prefix of the new one; the old
+                    # value stays on the row as place_id_was. Anything else still refuses.
+                    corr = (want.get('correction') or '').strip()
+                    if corr and have and new_id.startswith(have) and len(new_id) > len(have):
+                        print('  correct %-12s %-42s %s -> %s' % (city, (row.get('name') or '')[:42], have, new_id))
+                        want = dict(want, _corrected_from=have, _correction=corr)
+                        plans.append((city, path, doc, crow, dump, shape, idx, want))
+                        continue
                     raise SystemExit('REFUSING: %s in %s already carries resolved_place_id %r and the '
                                      'patch would put %r there - an overwrite of a durable id is not a '
                                      'repair' % (row.get('name'), city, have, new_id))
@@ -242,6 +257,9 @@ def main(argv):
                     row['landed_address'] = want['landed_address'].strip()
                 if want.get('id_note'):
                     row['place_id_note'] = want['id_note'].strip()
+                if want.get('_corrected_from'):
+                    row['place_id_was'] = want['_corrected_from']
+                    row['place_id_note'] = want['_correction']
             else:
                 row['place_id_note'] = want.get('why', '').strip()
                 row['id_hold'] = want.get('hold_kind', 'held').strip()
