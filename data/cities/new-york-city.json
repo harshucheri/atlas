@@ -3162,10 +3162,57 @@
   "hours": "Mon 11am-10pm; Tue 11am-10pm; Wed 11am-10pm; Thu 11am-10pm; Fri 11am-10pm; Sat 11am-10pm; Sun 11am-9pm",
   "link": "https://www.google.com/maps/search/?api=1&query=LOS+TACOS+No.1&query_place_id=ChIJsdNONuFbwokRLM-yuifjb8k",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Tacos restaurant.",
   "state": "New York",
-  "price": ""
+  "price": "",
+  "resolved_place_id": "ChIJsdNONuFbwokRLM-yuifjb8k",
+  "hours_week": {
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "15:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed; two weekday blocks on the page, primary block taken"
  },
  {
   "name": "Hole In The Wall",
