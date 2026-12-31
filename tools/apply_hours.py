@@ -220,7 +220,7 @@ for r in rows:
             _ids.add(_m[2:])
     for _i in _ids:
         by_pid.setdefault(_i, []).append(r)
-applied=changed_days=closures=touched=0; closed_cleared=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
+applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -269,6 +269,10 @@ for pr in d['rows']:
                          'row, or the second write is invisible and the first row is written twice'
                          % (targets[id(r)], pr.get('name') or pr['link'], r.get('name')))
     targets[id(r)] = pr.get('name') or pr['link']
+    # A refused row must leave the file exactly as it was: the gate runs after the week, the
+    # source and the notes have already been set on this dict, so the snapshot is what
+    # gets put back when the row is refused.
+    _snap = json.loads(json.dumps(r))
     # A conversion patch names the bad value it was cut against. A row whose week has
     # moved since then is refused rather than overwritten: the patch corrects one named
     # fault, it is not a general write.
@@ -317,6 +321,19 @@ for pr in d['rows']:
             r['closed'] = True
             _row_changed = True
         _cw = str(pr.get('why') or pr.get('hours_note') or '').strip()
+        # 31 Dec: only a permanent closure sets this flag. A venue that is temporarily shut is
+        # coming back, and the app renders "Closed permanently" from this boolean alone - so a
+        # temporarily closed row arriving with closed:true is refused rather than written.
+        _tmpphrase = ' '.join([_cw, str(r.get('hours_note') or ''), str(pr.get('closure_phrase') or '')])
+        if re.search(r'temporar(y|ily)\s*closed', _tmpphrase, re.I) and not re.search(r'permanent', _tmpphrase, re.I):
+            r.clear(); r.update(_snap)
+            refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                            'link': pr.get('link') or _snap.get('link') or '',
+                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                            'reasons': ['closed:true on evidence that says temporarily closed - only a '
+                                        'permanent closure sets this flag'], 'date': TODAY,
+                            'state': 'unread: refused by the closure rule and nothing was written'})
+            continue
         if _cw and _cw != (r.get('hours_note') or '').strip():
             r['hours_note'] = _cw
             _row_changed = True
@@ -390,6 +407,22 @@ for pr in d['rows']:
     # as a row this run wrote, because the file changes on account of it.
     _has_week = 'hours_week' in pr
     new=norm(pr.get('hours_week')) if _has_week else norm(r.get('hours_week'))
+    # 31 Dec: the gate refuses the ROW, not the batch, and it runs before this row is counted as
+    # applied or as already-correct - counting it first and refusing it after made a 51-row patch
+    # account for 52. One row with a window that closes when it opens used to stop fifty good rows,
+    # which meant every bad row cost a batch and the workaround was to cut the patch by hand.
+    # Safety comes from the row being named and not written, not from the batch stopping: the
+    # refused row goes back to exactly what it was, is reported, and is recorded as owed.
+    if _has_week:
+        _bad = hours_gate.check_week(new)
+        if _bad:
+            r.clear(); r.update(_snap)
+            refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                            'link': pr.get('link') or _snap.get('link') or '',
+                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                            'reasons': _bad, 'date': TODAY,
+                            'state': 'unread: the week the patch carried was refused by the gate and nothing was written'})
+            continue
     if not _has_week:
         applied+=1
     elif _existing and not _overwrite:
@@ -440,10 +473,6 @@ for pr in d['rows']:
     elif 'unknown_days' in r and r['unknown_days'] is None: r.pop('unknown_days',None)
     # The gate is a gate here, not an audit later: a week that would read as a false closure,
     # or close when it opens, never reaches the file.
-    _bad = hours_gate.check_week(new)
-    if _bad:
-        raise SystemExit('%s: the patch would write a week the gate refuses (%s) - refusing the batch'
-                         % (r.get('name') or pr.get('link'), '; '.join(_bad)))
     if any(v==[] for v in new.values()): closures+=1
     r['last_checked']=TODAY
     touched+=1
@@ -560,9 +589,27 @@ if applied == 0 and kept and _mode != 'note':
 # patch's own row list wrote; a no_table line writes a row the row list never mentions, so it is
 # counted here as well rather than folded into touched, which cityfile.write checks against the
 # patch's row count.
+if refused:
+    print('%s: %d row(s) refused and left exactly as they were:' % (city, len(refused)))
+    for _x in refused:
+        print('  REFUSED %s (%s): %s' % (_x['name'] or _x['link'], _x['place_id'] or 'no id',
+                                         '; '.join(_x['reasons'])))
+    if not DRY:
+        _rp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hours-gate-refused.json')
+        _rd = json.load(open(_rp)) if os.path.exists(_rp) else {'what': 'Rows a patch carried and the '
+                          'applier refused, kept here so they are read again rather than lost.', 'rows': []}
+        _have = {(x.get('city'), x.get('place_id') or x.get('link'), tuple(x.get('reasons') or []))
+                 for x in _rd['rows']}
+        for _x in refused:
+            _k = (_x['city'], _x['place_id'] or _x['link'], tuple(_x['reasons']))
+            if _k not in _have:
+                _have.add(_k); _rd['rows'].append(_x)
+        _rd['total'] = len(_rd['rows'])
+        json.dump(_rd, open(_rp, 'w'), ensure_ascii=False, indent=1)
 if touched == 0 and named_empty == 0:
     raise SystemExit('nothing changed - refusing to write, and refusing to call it a batch')
-_rc = patch_counts.reconcile(city, len(d['rows']), applied, len(kept), len(missing), applying=not DRY)
+_rc = patch_counts.reconcile(city, len(d['rows']), applied, len(kept), len(missing), applying=not DRY,
+                             refused=len(refused))
 if _rc:
     raise SystemExit('refusing to write: the patch and the file disagree')
 # Every row in the file, not just the patched ones: a file that leaves here with a bad table
@@ -584,4 +631,7 @@ if _advisory:
 if DRY:
     print('dry run; nothing written')
     raise SystemExit(0)
-cityfile.write(p,doc,dump,expected=len(d['rows']),changed=touched)
+# A refused row is not a row this run changed, so it comes off the expected count: the write
+# contract is "the rows this patch was going to change, and the rows it changed", and a refused
+# row is in neither. It is named in the print above and recorded in hours-gate-refused.json.
+cityfile.write(p,doc,dump,expected=len(d['rows'])-len(refused),changed=touched)
