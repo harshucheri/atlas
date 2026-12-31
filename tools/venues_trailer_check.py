@@ -81,7 +81,27 @@ def main(argv):
         named = []
         created = []
         for line in TRAILER.findall(msg):
-            for part in re.split(r';', line):
+            # 1 Jan: a row name can contain a semicolon - larnaca has 'PSINESAI;' - and the entries
+            # are semicolon-separated, so splitting there cut the name in half and the trailer could
+            # never name that row. The whole line is tried first as one entry: it is only taken when
+            # the remainder matches a row that actually changed, so an ordinary multi-entry line is
+            # still read as the entries it is.
+            _parts = re.split(r';', line)
+            _whole = line.strip()
+            _m = re.match(r'^([\w-]+)/(\S+)\s+(.+)$', _whole)
+            if _m and len(_parts) > 1:
+                _c, _r, _v = _m.group(1), _m.group(2), _m.group(3).strip()
+                try:
+                    _rows = rows_at(c, 'data/cities/%s.json' % _c) or []
+                    _pro = rows_at(c + '^', 'data/cities/%s.json' % _c) or []
+                except Exception:
+                    _rows, _pro = [], []
+                _oi = {(r.get('name') or ''): r for r in _pro}
+                _ni = {(r.get('name') or ''): r for r in _rows}
+                _changed = {k for k in set(_oi) | set(_ni) if _oi.get(k) != _ni.get(k)}
+                if _v in _changed:
+                    _parts = [_whole]
+            for part in _parts:
                 part = part.strip()
                 if not part or part.lower() in ('none', 'no venue', '-'):
                     continue
