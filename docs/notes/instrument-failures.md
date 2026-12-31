@@ -149,6 +149,28 @@ The test is cheap: count the distinct values. A field with one value across hund
 constant, and a constant cannot be evidence for a particular row. Both of these were read as though the
 value had been observed per row, and both were wrong in the same direction - they made an unknown look
 answered.
+
+## A source URL is not bound to the row's page
+
+The bulk-photo contract (`docs/bulk-photo-patch.md:9-12`) says the fetcher reads the row's own Google
+Maps place page and takes the first `googleusercontent` image in its photo strip. The applier does not
+enforce that relationship. Its `fetch()` at `tools/apply_photo_patch.py:101-125` downloads the URL it is
+given, and the call site at `tools/apply_photo_patch.py:338-341` passes the patch's `source_url`. There
+is no check that the image URL came from the row's page, or even that the two URLs use the same host.
+The patch format therefore does not enforce the source-page claim in the contract.
+
+On current main, none of the 469 eat rows whose `photo_source` names Swiggy has `photo_bulk: true`.
+Sixteen have an `image_source` page URL for Swiggy that matches the row's link; the other 453 have no
+`image_source`. The 16 are recorded separately, and their `image_source` values are page URLs, not
+direct image-file URLs. For the 453 with no per-row source record, the Swiggy label cannot be traced to
+the stored image. A row link host is not proof of the image host. Remove an unsupported company label
+rather than replacing it with a guess, and mark the source as not recorded until a re-pick records its
+own page and image URL.
+
+A successful download proves only that a URL returned an image. It does not prove that the image came
+from the row's page. Future patch checks need to bind the image URL to per-row source evidence before
+the source label is accepted.
+
 ## A count in a sentence is a claim like any other
 
 Three counts moved tonight without an explanation, and one of them was in a message rather than in a
