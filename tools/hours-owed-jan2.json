@@ -11381,6 +11381,16 @@
    "state": "held_needs_human_read",
    "class": "identity",
    "state_in_file": "held_needs_human_read"
+  },
+  {
+   "city": "hyderabad",
+   "name": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden Temple)",
+   "link": "https://www.google.com/maps/place/Swayambhu+Sri+Lakshmi+Narasimha+Swamy+Temple+%28Hare+Krishna+Golden+Temple%29/data=!4m7!3m6!1s0x3bcb972788b1623d:0x330ffd0af5c649e!8m2!3d17.4105988!4d78.4301791!16s%2Fg%2F11j4kyyvbx!19sChIJPWKxiCeXyzsRnmRcr9D_MAM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+   "place_id": "",
+   "owed_date": "2027-01-02",
+   "reason": "held (needs_human_read): the week read on this page carries a holiday override on FRI; a week that carries one is not shipped",
+   "class": "holiday",
+   "state_in_file": "held_needs_human_read"
   }
  ],
  "row_schema": {
@@ -11403,18 +11413,18 @@
   "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
   "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
  },
- "total_rows_owed": 1010,
+ "total_rows_owed": 1011,
  "counts_by_class": {
   "named_empty_doubt": 2,
   "suspect_week": 1,
-  "holiday": 994,
+  "holiday": 995,
   "resolver_blocked": 3,
   "identity": 4,
   "no_week": 6
  },
  "counts_by_date": {
   "2027-01-08": 13,
-  "2027-01-02": 997
+  "2027-01-02": 998
  },
  "counts_by_state_in_file": {
   "named_empty": 2,
