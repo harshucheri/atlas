@@ -3224,7 +3224,12 @@ function hoursWeek(row) {
      works must not start behaving differently. */
   let w = row && row.hours_week;
   if (!w || typeof w !== 'object' || Array.isArray(w)) w = row && row.hours;
-  if (!w || typeof w !== 'object' || Array.isArray(w)) return null;
+  /* An empty object is not a week. It passes the object test and it is truthy, so a row carrying
+     hours_week: {} used to return an empty week rather than null - which showed an hours section
+     with nothing in it instead of "Hours not printed for this place", and fed the same empty week
+     into openState. Empty is a value, absent is not: 124 rows carried {} and 43 of them also hold a
+     legacy hours string that was never reached. */
+  if (!w || typeof w !== 'object' || Array.isArray(w) || !Object.keys(w).length) return null;
   const out = {};
   let any = false;
   for (const k of DAY_KEYS) {
