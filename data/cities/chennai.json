@@ -10087,7 +10087,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Neelangarai+Beach/data=!4m7!3m6!1s0x3a525d26eb69e5b3:0x6e3c1b8eca74b13d!8m2!3d12.9493546!4d80.2616759!16s%2Fg%2F11byzdrr06!19sChIJs-Vp6yZdUjoRPbF0yo4bPG4?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Perungudi, free.",
@@ -10096,7 +10096,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.9493546,
   "lng": 80.2616759,
-  "area_clean": "Perungudi"
+  "area_clean": "Perungudi",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
  },
  {
   "name": "Kottivakkam Beach",
@@ -10137,14 +10139,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Victory+War+Memorial&query_place_id=ChIJoYOEr69oUjoRMko4ZzRMNTo",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Port Trust Officers Quarters, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/victory-war-memorial-port-trust-officers-quarters-sathya-nagar.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Port Trust Officers Quarters"
+  "area_clean": "Port Trust Officers Quarters",
+  "resolved_place_id": "ChIJoYOEr69oUjoRMko4ZzRMNTo",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sree Ramanatheeswarar Temple (Guru Sthalam)",
@@ -10160,7 +10209,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sree+Ramanatheeswarar+Temple+%28Guru+Sthalam%29/data=!4m7!3m6!1s0x3a5260e294c71f57:0x11cccba73797c3ef!8m2!3d13.0310021!4d80.1555245!16s%2Fg%2F1hf02m4wx",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10169,7 +10218,82 @@
   "photo_file": "photos/chennai/sree-ramanatheeswarar-temple-guru-sthalam.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Porur",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a5260e294c71f57:0x11cccba73797c3ef",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Secretariat Park",
@@ -10185,14 +10309,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Secretariat+Park&query_place_id=ChIJGawRerJoUjoRFJIJ-xlUIws",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Rajaji Salai, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/secretariat-park-rajaji-salai-fort-st-george.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
  },
  {
   "name": "Sivan Park",
@@ -10208,7 +10334,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sivan+Park/data=!4m7!3m6!1s0x3a5266dc6e42ad33:0xba351b6c7992c8ee!8m2!3d13.0413974!4d80.2047787!16s%2Fg%2F1td1hdvh",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10217,7 +10343,82 @@
   "photo_file": "photos/chennai/sivan-park-saligramam.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Saligramam",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a5266dc6e42ad33:0xba351b6c7992c8ee",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Thiyagarajaswamy Temple - Paadal Petra Sthalam",
@@ -10233,14 +10434,85 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Thiyagarajaswamy+Temple+-+Paadal+Petra+Sthalam&query_place_id=ChIJV0wRnMJvUjoRu01n6f-I_A0",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Shiva temple on Sannathi Street in Chennai.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/thiyagarajaswamy-temple-paadal-petra-sthalam-sannathi-st-gopal-nagar.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJV0wRnMJvUjoRu01n6f-I_A0",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Arulmigu Sowmya Damodara Perumal Koil",
@@ -10256,14 +10528,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Arulmigu+Sowmya+Damodara+Perumal+Koil&query_place_id=ChIJN0WQOWpkUjoRLcA1MEFFulQ",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Perumal temple on Sannathi Street, Villivakkam.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/arulmigu-sowmya-damodara-perumal-koil-sannathi-st-villivakkam.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJN0WQOWpkUjoRLcA1MEFFulQ",
+  "hours_week": {
+   "thu": [
+    [
+     "06:45",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:45",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:45",
+     "12:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:45",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:45",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:45",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:45",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Gandhi Mandapam - Chennai, Tamil Nadu",
@@ -10279,14 +10626,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Gandhi+Mandapam+-+Chennai%2C+Tamil+Nadu&query_place_id=ChIJsxZdAZxnUjoREGx26SIXJEE",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Memorial to Gandhi at Guindy, with a stone mandapam.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/gandhi-mandapam-chennai-tamil-nadu-sardar-patel-rd-guindy-national-park.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJsxZdAZxnUjoREGx26SIXJEE",
+  "hours_week": {
+   "thu": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sembakkam Park",
@@ -10302,14 +10696,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sembakkam+Park&query_place_id=ChIJ3W6xsuleUjoRzcT1T5ekCCc",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Sembakkam, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/sembakkam-park-sembakkam-tambaram.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ3W6xsuleUjoRzcT1T5ekCCc",
+  "hours_week": {
+   "thu": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "04:45",
+     "10:15"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Siddha mooligai soup",
@@ -10325,14 +10794,56 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Siddha+mooligai+soup&query_place_id=ChIJXxd5CKRmUjoReDQh1b57Sao",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Sri Sakthi Nagar, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/siddha-mooligai-soup-sri-sakthi-nagar-arumbakkam.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJXxd5CKRmUjoReDQh1b57Sao",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "sun": [],
+   "mon": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Walajah Big Mosque",
@@ -10348,14 +10859,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Walajah+Big+Mosque&query_place_id=ChIJU1ralB5mUjoRQvLNVhrvOco",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "18th-century mosque built by the Nawab of Arcot on Anna Salai.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/walajah-big-mosque-svm-nagar-anna-salai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='Open 24 hours' week_parsed=False"
  },
  {
   "name": "Dr. Natesan Park",
@@ -10371,14 +10884,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Dr.+Natesan+Park&query_place_id=ChIJ92vHRF9mUjoRTOaWGqHoN6U",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in T. Nagar, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/dr-natesan-park-t-nagar-chennai.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ92vHRF9mUjoRTOaWGqHoN6U",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "13:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sitharkadu Sivan Temple",
@@ -10394,14 +10982,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sitharkadu+Sivan+Temple&query_place_id=ChIJ3empQnaJUjoR_PTLTVwpeRQ",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Forest/ridge in Thirumanam Village, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/sitharkadu-sivan-temple-thirumanam-village-via.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ3empQnaJUjoR_PTLTVwpeRQ",
+  "hours_week": {
+   "thu": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "10:00"
+    ],
+    [
+     "17:30",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Arulmigu Marundeeswarar Temple",
@@ -10417,7 +11080,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Arulmigu+Marundeeswarar+Temple/data=!4m7!3m6!1s0x3a525d61ce09dd77:0x8e4490964f490bad!8m2!3d12.9848753!4d80.2600357!16s%2Fm%2F02w73x4",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10426,7 +11089,82 @@
   "photo_file": "photos/chennai/arulmigu-marundeeswarar-temple-thiruvanmiyur.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thiruvanmiyur",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a525d61ce09dd77:0x8e4490964f490bad",
+  "hours_week": {
+   "thu": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Paamban Kumaragurudhaasar Temple",
@@ -10442,7 +11180,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Paamban+Kumaragurudhaasar+Temple/data=!4m7!3m6!1s0x3a525d587b17e727:0x3cfbabd94c6263d0!8m2!3d12.9901742!4d80.2630119!16s%2Fg%2F1v8g9fq8!19sChIJJ-cXe1hdUjoR0GNiTNmr-zw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Hindu temple in Thiruvanmiyur.",
@@ -10451,7 +11189,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.9901742,
   "lng": 80.2630119,
-  "area_clean": "Thiruvanmiyur"
+  "area_clean": "Thiruvanmiyur",
+  "resolved_place_id": "ChIJJ-cXe1hdUjoR0GNiTNmr-zw",
+  "hours_week": {
+   "thu": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Arupadai Veedu Murugan Temple",
@@ -10467,7 +11280,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Arupadai+Veedu+Murugan+Temple/data=!4m7!3m6!1s0x3a525d564cb84465:0x91a0a2aafb6043b3!8m2!3d12.9890877!4d80.2684915!16s%2Fg%2F1jmcw6qrv",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10476,7 +11289,82 @@
   "photo_file": "photos/chennai/arupadai-veedu-murugan-temple-thiruvanmiyur.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thiruvanmiyur",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a525d564cb84465:0x91a0a2aafb6043b3",
+  "hours_week": {
+   "thu": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Shri Ashtalakshmi Temple",
@@ -10492,7 +11380,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Ashtalakshmi+Temple/data=!4m7!3m6!1s0x3a5267f8c7c73f73:0x7acee9c16c9d6b57!8m2!3d12.9925844!4d80.2704528",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10501,7 +11389,82 @@
   "photo_file": "photos/chennai/shri-ashtalakshmi-temple-thiruvanmiyur.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thiruvanmiyur",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a5267f8c7c73f73:0x7acee9c16c9d6b57",
+  "hours_week": {
+   "thu": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed; two weekday blocks on the page, primary block taken"
  },
  {
   "name": "Thiruvanmiyur Beach (New Beach Road Trail)",
@@ -10517,7 +11480,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Thiruvanmiyur+Beach+%28New+Beach+Road+Trail%29/data=!4m7!3m6!1s0x3a525d0942a41ba9:0x19ba435f7257ac1f!8m2!3d12.9758471!4d80.2671194!16s%2Fg%2F11rfq6ts50!19sChIJqRukQgldUjoRH6xXcl9Duhk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10525,7 +11488,54 @@
   "category_source": "attraction-split: name",
   "photo_file": "photos/chennai/thiruvanmiyur-beach-new-beach-road-trail-thiruvanmiyur.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Thiruvanmiyur"
+  "area_clean": "Thiruvanmiyur",
+  "resolved_place_id": "ChIJqRukQgldUjoRH6xXcl9Duhk",
+  "hours_week": {
+   "thu": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "04:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Besant Nagar Beach",
@@ -10611,7 +11621,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Thiruvalluvar+Nagar+Beach/data=!4m7!3m6!1s0x3a525d4f4d093b9b:0x8266c8dcda901d5f!8m2!3d12.9736122!4d80.2664556!16s%2Fg%2F1vxdwqcc",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10620,7 +11630,9 @@
   "photo_file": "photos/chennai/thiruvalluvar-nagar-beach-thiruvanmiyur.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thiruvanmiyur",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
  },
  {
   "name": "Chennai Eliot Beach",
@@ -10636,7 +11648,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Chennai+Eliot+Beach/data=!4m7!3m6!1s0x3a52677547b0f6ad:0x3b87246dbec5d457!8m2!3d12.9988651!4d80.2717446!16s%2Fg%2F11rph3ylhj!19sChIJrfawR3VnUjoRV9TFvm0khzs?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10646,7 +11658,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.9988651,
   "lng": 80.2717446,
-  "area_clean": "Thiruvanmiyur"
+  "area_clean": "Thiruvanmiyur",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='Closed · Opens 6\\u202fPM' week_parsed=False"
  },
  {
   "name": "Karl Schmidt Memorial",
@@ -10662,7 +11676,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Karl+Schmidt+Memorial/data=!4m7!3m6!1s0x3a5267fc63b508e1:0x746d18bc29605fb0!8m2!3d12.9994102!4d80.2721301!16s%2Fm%2F05zjndx!19sChIJ4Qi1Y_xnUjoRsF9gKbwYbXQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Memorial to a sailor who drowned rescuing others, on Elliot's beach.",
   "veg_flag": "",
   "veg_level": "",
@@ -10672,7 +11686,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.9994102,
   "lng": 80.2721301,
-  "area_clean": "Thiruvanmiyur"
+  "area_clean": "Thiruvanmiyur",
+  "resolved_place_id": "ChIJ4Qi1Y_xnUjoRsF9gKbwYbXQ",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Kalikambal Kamadeswarar Temple",
@@ -10688,7 +11749,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Kalikambal+Kamadeswarar+Temple/data=!4m7!3m6!1s0x3a526f4fcf05b387:0x4085c2f612169bf7!8m2!3d13.0945949!4d80.2891805!16s%2Fm%2F0271ds4",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10697,7 +11758,82 @@
   "photo_file": "photos/chennai/kalikambal-kamadeswarar-temple-thousand-lights.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thousand Lights",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a526f4fcf05b387:0x4085c2f612169bf7",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Mallikeshwarar Temple.",
@@ -10713,7 +11849,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Mallikeshwarar+Temple./data=!4m7!3m6!1s0x3a526f4504612b05:0xd618f90675d41d3c!8m2!3d13.0977116!4d80.2903541!16s%2Fg%2F11g6nyrkd7!19sChIJBSthBEVvUjoRPB3UdQb5GNY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "So clean and well maintained shivan temple.",
   "veg_flag": "",
   "veg_level": "",
@@ -10722,7 +11858,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 13.0977116,
   "lng": 80.2903541,
-  "area_clean": "Thousand Lights"
+  "area_clean": "Thousand Lights",
+  "resolved_place_id": "ChIJBSthBEVvUjoRPB3UdQb5GNY",
+  "hours_week": {
+   "thu": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "fri": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "sat": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "sun": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "mon": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Kandhakottam Muthukumarasamy Temple",
@@ -10738,7 +11949,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Kandhakottam+Muthukumarasamy+Temple/data=!4m7!3m6!1s0x3a526f55ae087f47:0x92eea08e9b07a5e5!8m2!3d13.0860425!4d80.2791649!16s%2Fg%2F1pxq2v47c",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10747,7 +11958,74 @@
   "photo_file": "photos/chennai/kandhakottam-muthukumarasamy-temple-thousand-lights.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thousand Lights",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a526f55ae087f47:0x92eea08e9b07a5e5",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Arulmigu Sri Ekambareswarar Devasthanam temple",
@@ -10763,7 +12041,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Arulmigu+Sri+Ekambareswarar+Devasthanam+temple/data=!4m7!3m6!1s0x3a526f5782741c8b:0x3af2c295b96a21ff!8m2!3d13.0881307!4d80.278605!16s%2Fm%2F0h69314!19sChIJixx0gldvUjoR_yFquZXC8jo?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "One of the oldest and power full temple of Chennai old city",
   "veg_flag": "",
   "veg_level": "",
@@ -10772,7 +12050,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 13.0881307,
   "lng": 80.278605,
-  "area_clean": "Thousand Lights"
+  "area_clean": "Thousand Lights",
+  "resolved_place_id": "ChIJixx0gldvUjoR_yFquZXC8jo",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Chenna Kesava Perumal Temple",
@@ -10788,7 +12141,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Chenna+Kesava+Perumal+Temple/data=!4m7!3m6!1s0x3a526f56839ebc6f:0x35bf4ae57adde450!8m2!3d13.0884991!4d80.280574!16s%2Fm%2F0h52cdr!19sChIJb7yeg1ZvUjoRUOTdeuVKvzU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Hindu temple in Thousand Lights, free.",
@@ -10797,7 +12150,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 13.0884991,
   "lng": 80.280574,
-  "area_clean": "Thousand Lights"
+  "area_clean": "Thousand Lights",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
  },
  {
   "name": "Victoria Public Hall",
@@ -10813,7 +12168,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Victoria+Public+Hall/data=!4m7!3m6!1s0x3a526607eac92715:0xb3f5c1e3cfb30e88!8m2!3d13.0819518!4d80.2726176!16s%2Fm%2F03h0sm2!19sChIJFSfJ6gdmUjoRiA6zz-PB9bM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Indo-Saracenic public hall from 1888, near Central station.",
   "veg_flag": "",
   "veg_level": "",
@@ -10823,7 +12178,49 @@
   "photo_source": "Google Maps place gallery",
   "lat": 13.0819518,
   "lng": 80.2726176,
-  "area_clean": "Thousand Lights"
+  "area_clean": "Thousand Lights",
+  "resolved_place_id": "ChIJFSfJ6gdmUjoRiA6zz-PB9bM",
+  "hours_week": {
+   "thu": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Thousand Lights Shia Mosque",
@@ -10839,7 +12236,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Thousand+Lights+Shia+Mosque/data=!4m7!3m6!1s0x3a52663f641c6e2b:0xbb6388f738a254d7!8m2!3d13.0551235!4d80.255128!16s%2Fm%2F06w4g2s!19sChIJK24cZD9mUjoR11SiOPeIY7s?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Multi-domed 19th-century mosque",
   "veg_flag": "",
   "veg_level": "",
@@ -10849,7 +12246,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 13.0551235,
   "lng": 80.255128,
-  "area_clean": "Thousand Lights"
+  "area_clean": "Thousand Lights",
+  "hours_hold": "incomplete_label_set",
+  "hours_note": "held (incomplete_label_set): labels=1 labels_complete=False panel_status=incomplete panel_count=0 status_line='Closed · Opens 11\\u202fAM' week_parsed=False"
  },
  {
   "name": "Government Museum Chennai",
@@ -10865,7 +12264,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Government+Museum+Chennai/data=!4m7!3m6!1s0x3a52660ef39b8afb:0x9507fa7b131c1c36!8m2!3d13.0697641!4d80.2570356",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10874,7 +12273,49 @@
   "photo_file": "photos/chennai/government-museum-chennai-thousand-lights.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thousand Lights",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a52660ef39b8afb:0x9507fa7b131c1c36",
+  "hours_week": {
+   "thu": [
+    [
+     "10:30",
+     "18:30"
+    ]
+   ],
+   "fri": [],
+   "sat": [
+    [
+     "10:30",
+     "18:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:30",
+     "18:30"
+    ]
+   ],
+   "mon": [
+    [
+     "10:30",
+     "18:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "18:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "18:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "My Ladys Garden",
@@ -10890,7 +12331,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/My+Ladys+Garden/data=!4m7!3m6!1s0x3a5265f94315034b:0x6e31ff8c856cd979!8m2!3d13.0882587!4d80.272204!16s%2Fg%2F1tgcwh23!19sChIJSwMVQ_llUjoRedlshYz_MW4?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10900,7 +12341,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 13.0882587,
   "lng": 80.272204,
-  "area_clean": "Thousand Lights"
+  "area_clean": "Thousand Lights",
+  "resolved_place_id": "ChIJSwMVQ_llUjoRedlshYz_MW4",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "21:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Semmozhi Poonga Botanical Park Chennai Tamilnadu",
@@ -10916,7 +12404,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Semmozhi+Poonga+Botanical+Park+Chennai+Tamilnadu/data=!4m7!3m6!1s0x3a526646fd0e5771:0x8953747b4da657db!8m2!3d13.0505371!4d80.2514128!16s%2Fm%2F0dlnnsc",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10925,7 +12413,54 @@
   "photo_file": "photos/chennai/semmozhi-poonga-botanical-park-chennai-tamilnadu-thousand-lights.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Thousand Lights",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a526646fd0e5771:0x8953747b4da657db",
+  "hours_week": {
+   "thu": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Ayappakkam Park",
@@ -10941,14 +12476,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Ayappakkam+Park&query_place_id=ChIJZ_gvC0liUjoRgybSkVm3TJ8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in TNHB Colony, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/ayappakkam-park-tnhb-colony-ambattur.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJZ_gvC0liUjoRgybSkVm3TJ8",
+  "hours_week": {
+   "thu": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "UPTOWN",
@@ -10964,14 +12574,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=UPTOWN&query_place_id=ChIJu7cVLClnUjoR4iou9rd2c9M",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Under, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/uptown-under-metro-station-guindy.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJu7cVLClnUjoR4iou9rd2c9M",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Matsya Narayana Temple",
@@ -10987,7 +12644,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Matsya+Narayana+Temple/data=!4m7!3m6!1s0x3a525b6b04c56e35:0x3ab176e45317ddc2!8m2!3d12.8786756!4d80.2511761!16s%2Fg%2F11bvtcj4pb",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -10996,7 +12653,9 @@
   "photo_file": "photos/chennai/matsya-narayana-temple-uthandi.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Uthandi",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "hours_hold": "needs_human_read",
+  "hours_note": "held (needs_human_read): labels=21 labels_complete=False panel_status=needs_human_read panel_count=3 status_line='' week_parsed=False"
  },
  {
   "name": "Jagannath Shrine",
@@ -11012,7 +12671,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Jagannath+Shrine/data=!4m7!3m6!1s0x3a525afd193b19c3:0xb9c8a6c668c98669!8m2!3d12.8503652!4d80.2453054!16s%2Fm%2F0n8zkdn",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -11021,7 +12680,82 @@
   "photo_file": "photos/chennai/jagannath-shrine-uthandi.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Uthandi",
-  "source_detail": "Chennai: things to do"
+  "source_detail": "Chennai: things to do",
+  "resolved_place_id": "0x3a525afd193b19c3:0xb9c8a6c668c98669",
+  "hours_week": {
+   "thu": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "12:30"
+    ],
+    [
+     "15:30",
+     "19:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Juhu Beach",
@@ -11037,7 +12771,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Juhu+Beach/data=!4m7!3m6!1s0x3a525b19773a2c59:0xe9ba1b2bd2a60a8a!8m2!3d12.8619211!4d80.2496673!16s%2Fg%2F11bxglhl_p!19sChIJWSw6dxlbUjoRigqm0isbuuk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Uthandi.",
@@ -11046,7 +12780,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.8619211,
   "lng": 80.2496673,
-  "area_clean": "Uthandi"
+  "area_clean": "Uthandi",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
  },
  {
   "name": "Uthandi Beach",
@@ -11062,7 +12798,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Uthandi+Beach/data=!4m7!3m6!1s0x3a525b169e537f5d:0x3d5847388fa84e84!8m2!3d12.8713261!4d80.2507762!16s%2Fg%2F1tj51042!19sChIJXX9TnhZbUjoRhE6ojzhHWD0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Uthandi.",
@@ -11071,7 +12807,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.8713261,
   "lng": 80.2507762,
-  "area_clean": "Uthandi"
+  "area_clean": "Uthandi",
+  "hours_hold": "empty_table",
+  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
  },
  {
   "name": "Copper Beach",
@@ -11087,7 +12825,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Copper+Beach/data=!4m7!3m6!1s0x3a525b58d285b8cb:0x57820c641f4548f!8m2!3d12.8908554!4d80.2536001!16s%2Fg%2F11g1lrndlt!19sChIJy7iF0lhbUjoRj1T0QcYgeAU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Public beach in Uthandi.",
@@ -11096,7 +12834,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 12.8908554,
   "lng": 80.2536001,
-  "area_clean": "Uthandi"
+  "area_clean": "Uthandi",
+  "resolved_place_id": "ChIJy7iF0lhbUjoRj1T0QcYgeAU",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Arulmigu Devi Karumariamman Temple, Thiruverkadu",
@@ -11112,14 +12897,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Arulmigu+Devi+Karumariamman+Temple%2C+Thiruverkadu&query_place_id=ChIJp-Zbl4thUjoRM9MVxp6VlLs",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Karumariamman temple at Thiruverkadu, west of Chennai.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/arulmigu-devi-karumariamman-temple-thiruverkadu-vallikollaimedu-thiruverkadu.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJp-Zbl4thUjoRM9MVxp6VlLs",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Thiruvanmiyur Beach View",
@@ -11135,14 +12967,56 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Thiruvanmiyur+Beach+View&query_place_id=ChIJZwmMQE9dUjoRHKnhfq--z8U",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Beach in Valmiki Nagar, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/thiruvanmiyur-beach-view-valmiki-nagar-thiruvalluvar-nagar.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJZwmMQE9dUjoRHKnhfq--z8U",
+  "hours_week": {
+   "thu": [
+    [
+     "04:00",
+     "23:30"
+    ]
+   ],
+   "fri": [
+    [
+     "04:00",
+     "23:30"
+    ]
+   ],
+   "sat": [
+    [
+     "04:00",
+     "23:30"
+    ]
+   ],
+   "sun": [],
+   "mon": [
+    [
+     "04:00",
+     "23:30"
+    ]
+   ],
+   "tue": [
+    [
+     "04:00",
+     "23:30"
+    ]
+   ],
+   "wed": [
+    [
+     "04:00",
+     "23:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Vishwaroopa Sai Baba Temple",
@@ -11158,14 +13032,85 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Vishwaroopa+Sai+Baba+Temple&query_place_id=ChIJP13C6yRhUjoRmRaOJDyrqOk",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Sai Baba temple in West Kamakoti Nagar.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/vishwaroopa-sai-baba-temple-velavan-st-west-kamakoti-nagar.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJP13C6yRhUjoRmRaOJDyrqOk",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "12:45"
+    ],
+    [
+     "17:00",
+     "20:15"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:45"
+    ],
+    [
+     "17:00",
+     "20:15"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:45"
+    ],
+    [
+     "17:00",
+     "20:15"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "12:45"
+    ],
+    [
+     "17:00",
+     "20:15"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "12:45"
+    ],
+    [
+     "17:00",
+     "20:15"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "12:45"
+    ],
+    [
+     "17:00",
+     "20:15"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Kittu Park",
@@ -11181,14 +13126,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Kittu+Park&query_place_id=ChIJoZ7bcQJnUjoRB2ogT-OQ-GU",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Vellai Thottam, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/kittu-park-vellai-thottam-west-mambalam.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJoZ7bcQJnUjoRB2ogT-OQ-GU",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Venkateswara Swamy Temple, Tirumala Tirupati Devasthanam",
@@ -11204,14 +13224,173 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Venkateswara+Swamy+Temple%2C+Tirumala+Tirupati+Devasthanam&query_place_id=ChIJL1XutlRmUjoRlNiQ4rX_i6U",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Venkateswara temple in T Nagar, run by the Tirupati trust.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/venkateswara-swamy-temple-tirumala-tirupati-devasthanam-venkatanarayana-rd-t-nagar.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJL1XutlRmUjoRlNiQ4rX_i6U",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "07:30"
+    ],
+    [
+     "08:30",
+     "11:00"
+    ],
+    [
+     "11:45",
+     "14:00"
+    ],
+    [
+     "16:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Madhavaram Botanical Garden",
@@ -11227,13 +13406,60 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Madhavaram+Botanical+Garden&query_place_id=ChIJM9NbBRhlUjoRn40VfztCmr4",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Botanical garden at Madhavaram, north Chennai.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/madhavaram-botanical-garden-venkateswara-colony-madhavaram-milk-colony.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "resolved_place_id": "ChIJM9NbBRhlUjoRn40VfztCmr4",
+  "hours_week": {
+   "thu": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "JJ PARK",
@@ -11249,14 +13475,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=JJ+PARK&query_place_id=ChIJY7QGTIZeUjoRupKKk7Y3EG4",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Vijayalakshmi Nagar, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/jj-park-vijayalakshmi-nagar-guduvancherry.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJY7QGTIZeUjoRupKKk7Y3EG4",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Anna Tower",
@@ -11272,14 +13573,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Anna+Tower&query_place_id=ChIJ90_E3CNkUjoRsLuFOYd72hU",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in X Block, free.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/anna-tower-x-block-tower-park.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ90_E3CNkUjoRsLuFOYd72hU",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Utthara Guruvayoorappan Temple",
@@ -11295,13 +13671,88 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sri+Utthara+Guruvayoorappan+Temple&query_place_id=ChIJ5y86TPldUjoRIIeyNIhMffk",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Guruvayoorappan temple in Chennai.",
   "state": "Tamil Nadu",
   "photo_file": "photos/chennai/sri-utthara-guruvayoorappan-temple-x5mv-fh3-2nd-main-rd.jpg",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "resolved_place_id": "ChIJ5y86TPldUjoRIIeyNIhMffk",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "link": "https://www.district.in/events/evening-outing-ideal-beach-resort-may8-2026-buy-tickets",
