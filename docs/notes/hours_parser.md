@@ -209,3 +209,18 @@ it untouched, and `build_index.py` can legitimately rewrite nothing but the stam
 
 The check that settles it is the live page, not the diff. An unchanged idx is expected for an
 hours-only change; rebuilding to "fix" it wastes an hour and risks a stamp nobody needed.
+
+## A caveat is not an override
+
+The holiday rule has one test, and it is about the value rather than the words on the page: a day is
+overridden when its value differs from the regular week. A page that prints "hours might differ" on a
+day whose times are unchanged has attached a caveat to a value it did not change, and that row ships
+its week. Honolulu's last four rows are the case that named this - Pearl Harbor, Waikiki Beach, Ala
+Moana and the Kahanamoku statue all repeat their ordinary hours on New Year's Eve and New Year's Day
+with the caveat beside them, and holding them would have been the rule applied to the word rather than
+to the thing.
+
+The parser records `holiday_days` per weekday label and `holiday_override` per row, and the builder
+refuses a week that carries an override, converting it to a hold with the days named. The override flag
+is set by the value changing, not by the annotation being present, which is what makes the distinction
+hold at Easter and Diwali as well as at New Year.
