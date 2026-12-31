@@ -2304,7 +2304,8 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "category_source": "attraction-split: name"
  },
  {
   "name": "Pitstop Go Karting",
@@ -13883,76 +13884,6 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
- },
- {
-  "name": "Jalavihar Water Park",
-  "city": "Hyderabad",
-  "country": "India",
-  "area": "Punjagutta",
-  "kind": "activity",
-  "category": "Park",
-  "rating": 4.0,
-  "review_count": 40086,
-  "veg": "",
-  "price_note": "",
-  "hours": "",
-  "link": "https://www.google.com/maps/search/?api=1&query=Jalavihar+Water+Park+Punjagutta+Hyderabad",
-  "source": "google_maps",
-  "last_checked": "2026-12-29",
-  "veg_flag": "",
-  "veg_level": "",
-  "description": "",
-  "state": "Telangana",
-  "category_source": "attraction-split: name",
-  "photo_file": "photos/hyderabad/jalavihar-water-park.webp",
-  "photo_source": "Google Maps place gallery",
-  "area_clean": "Punjagutta",
-  "source_detail": "Hyderabad: things to do",
-  "kind_source": "google_maps_place_page",
-  "hours_week": {
-   "mon": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "tue": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "thu": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "fri": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "sat": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ],
-   "sun": [
-    [
-     "11:00",
-     "19:00"
-    ]
-   ]
-  }
  },
  {
   "name": "Thousand Pillar Temple",

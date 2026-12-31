@@ -953,7 +953,8 @@
   },
   "resolved_place_id": "0x3be7b158c07de9a1:0x32baf35dc9c8af10",
   "hours_source": "google_maps",
-  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
+  "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged",
+  "category_source": "attraction-split: name and venue: water park at EsselWorld"
  },
  {
   "name": "Essel World Bird Park",
@@ -2368,30 +2369,6 @@
   "credit": "Google Maps",
   "image_license": "",
   "image_source": "https://maps.google.com/?cid=13104236083929223474"
- },
- {
-  "name": "Museum of Solutions (MuSo)",
-  "city": "Mumbai",
-  "country": "India",
-  "area": "Lower Parel",
-  "kind": "activity",
-  "category": "Museum",
-  "rating": 4.4,
-  "review_count": 1291,
-  "veg": "",
-  "price_note": "₹589",
-  "hours": "",
-  "link": "https://www.google.com/maps/search/?api=1&query=Museum+of+Solutions+%28MuSo%29+Lower+Parel+Mumbai",
-  "source": "google_maps",
-  "last_checked": "2026-12-25",
-  "veg_flag": "",
-  "veg_level": "",
-  "description": "Hands-on children's museum with interactive exhibits, ₹589.",
-  "state": "Maharashtra",
-  "photo_file": "photos/mumbai/museum-of-solutions-muso.webp",
-  "photo_source": "Google Maps or district.in venue gallery",
-  "area_clean": "Lower Parel",
-  "source_detail": "Mumbai: things to do"
  },
  {
   "name": "BOUNCE Inc | Mumbai",
@@ -5721,75 +5698,6 @@
   "resolved_place_id": "0x3be7b158222067c7:0x4ce86be376e098ba",
   "hours_source": "google_maps",
   "hours_note": "re-read at the row's own feature id (?ftid=); week unchanged"
- },
- {
-  "name": "Water Kingdom by EsselWorld",
-  "city": "Mumbai",
-  "country": "India",
-  "area": "Borivali West",
-  "kind": "sight",
-  "category": "Water park",
-  "rating": 4.3,
-  "review_count": 22543,
-  "veg": "",
-  "price_note": "",
-  "hours": "",
-  "link": "https://www.google.com/maps/search/?api=1&query=Water+Kingdom+by+EsselWorld+Borivali+West+Mumbai",
-  "source": "google_maps",
-  "last_checked": "2026-12-29",
-  "veg_flag": "",
-  "veg_level": "",
-  "description": "",
-  "state": "Maharashtra",
-  "category_source": "attraction-split: name and venue: water park at EsselWorld",
-  "photo_file": "photos/mumbai/water-kingdom-by-esselworld-borivali-west.jpg",
-  "photo_source": "Google Maps place gallery",
-  "area_clean": "Borivali West",
-  "source_detail": "Mumbai: things to do",
-  "hours_week": {
-   "mon": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "tue": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "wed": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "thu": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "fri": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "sat": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ],
-   "sun": [
-    [
-     "10:00",
-     "18:00"
-    ]
-   ]
-  }
  },
  {
   "name": "Manori Beach",
@@ -10679,7 +10587,7 @@
   "rating": 4.4,
   "review_count": 1292,
   "veg": "",
-  "price_note": "",
+  "price_note": "₹589",
   "hours": "",
   "link": "https://www.google.com/maps/place/Museum+of+Solutions+%28MuSo%29+-+A+Must-Visit+Children%E2%80%99s+Museum/data=!4m7!3m6!1s0x3be7c967e6dfe8a1:0xf7dbf723bb45656a!8m2!3d19.0059118!4d72.8273935!16s%2Fg%2F11vdl7tjl9!19sChIJoejf5mfJ5zsRamVFuyP32_c?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
@@ -10729,7 +10637,9 @@
     ]
    ],
    "mon": []
-  }
+  },
+  "resolved_place_id": "0x3be7c967e6dfe8a1:0xf7dbf723bb45656a",
+  "source_detail": "Mumbai: things to do"
  },
  {
   "name": "Nehru Science Centre",
