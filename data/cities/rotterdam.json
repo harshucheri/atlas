@@ -3819,7 +3819,7 @@
   "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Langoest&query_place_id=ChIJeXqcGGczxEcRK4rg1rea5o4",
   "source": "google_maps",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "description": "Restaurant.",
   "state": "South Holland",
   "photo_file": "photos/rotterdam/restaurant-langoest.webp",
@@ -3827,7 +3827,28 @@
   "credit": "Google Maps contributor",
   "image_license": "",
   "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJeXqcGGczxEcRK4rg1rea5o4",
-  "hours_note": "every day was an empty list, which the app reads as closed every day"
+  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed",
+  "resolved_place_id": "ChIJeXqcGGczxEcRK4rg1rea5o4",
+  "hours_week": {
+   "thu": [],
+   "fri": [],
+   "sat": [],
+   "sun": [],
+   "mon": [],
+   "tue": [
+    [
+     "17:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "17:30",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps"
  },
  {
   "name": "Zeezout",

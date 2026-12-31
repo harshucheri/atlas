@@ -87,9 +87,29 @@ HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_n
             # row ships could not be confirmed on a re-read and asserts nothing about the value.
             # Without it that state is lost: the row looks verified and is not.
             'reverify'}
+# The patch's own arithmetic, checked before a row is read. Over five batches the lane's summary
+# line drifted by seventeen rows - 146 filled against the 129 it reported - and nothing in the
+# pipeline could tell, because a counts block nobody reconciles is a caption rather than a check.
+# filled + named_empty + held must equal the rows the patch says were read.
+def _check_counts(d, name):
+    c = d.get('counts') or {}
+    if not isinstance(c, dict) or 'read' not in c:
+        return
+    parts = {k: c.get(k, 0) for k in ('filled', 'named_empty', 'held')}
+    if any(not isinstance(v, int) for v in parts.values()):
+        raise SystemExit('%s: counts carries a non-integer in filled/named_empty/held: %r'
+                         % (name, parts))
+    total = sum(parts.values())
+    if total != c['read']:
+        raise SystemExit('%s: filled %d + named_empty %d + held %d = %d, but the patch says %d rows '
+                         'were read - refusing rather than shipping a caption that does not add up'
+                         % (name, parts['filled'], parts['named_empty'], parts['held'], total, c['read']))
+
+
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
+_check_counts(d, os.path.basename(zp))
 # The batch names the city twice: applies_to is the atlas city, cities is the builder's
 # working copy, which can be called anything (lahore_mini.json for lahore). Either is
 # evidence of the city; the per-row link match below is what actually places a row.
