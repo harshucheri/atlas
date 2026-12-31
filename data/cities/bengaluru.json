@@ -10163,8 +10163,8 @@
   "lat": 12.9767034,
   "lng": 77.5939414,
   "area_clean": "Ashok Nagar",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
-  "hours_hold": "empty_table"
+  "hours_note": "the page opened on the row's own place (h1 Cubbon Bandstand, category Landmark) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "no_week_published"
  },
  {
   "name": "Venkatappa Art Gallery Bengaluru",
@@ -10264,8 +10264,8 @@
   "lat": 12.9771523,
   "lng": 77.5997292,
   "area_clean": "Ashok Nagar",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
-  "hours_hold": "empty_table"
+  "hours_note": "the page opened on the row's own place (h1 Mahatma Gandhi Park, category Park) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "open_access_land"
  },
  {
   "name": "Avalahalli BDA Park",
@@ -14246,8 +14246,8 @@
   "photo_source": "Google Maps place gallery",
   "area_clean": "Hebbal and the north",
   "source_detail": "Bengaluru: things to do",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
-  "hours_hold": "empty_table"
+  "hours_note": "the page opened on the row's own place (h1 Bagalur Bamboo Forest, category Park) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "open_access_land"
  },
  {
   "name": "HMT Heritage Centre & Museum",
@@ -17525,8 +17525,8 @@
   "photo_file": "photos/bengaluru/csi-holy-trinity-church-bengaluru-mahatma-gandhi-rd-near-vijaya-bank-head-office-mg-road-trinity-circle.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
-  "hours_hold": "empty_table"
+  "hours_note": "the page opened on the row's own place (h1 CSI Holy Trinity Church, Bengaluru, category Landmark) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "no_week_published"
  },
  {
   "name": "Shri Kadu Malleshwara Swamy Temple",
@@ -17983,8 +17983,8 @@
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
   "source_detail": "Bengaluru: things to do",
-  "hours_hold": "empty_table",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
+  "hours_note": "the page opened on the row's own place (h1 Cubbon Park, category Park) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "open_access_land"
  },
  {
   "name": "Rangoli Metro Art Center",
@@ -18458,8 +18458,8 @@
   "source_detail": "Bengaluru: things to do",
   "day_trip": true,
   "day_trip_km": 18.1,
-  "hours_hold": "empty_table",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
+  "hours_note": "the page opened on the row's own place (h1 Nandi Hills Sunrise View point, category Peak and viewpoint) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "no_week_published"
  },
  {
   "name": "Nandi Hills",
@@ -19244,8 +19244,8 @@
   "lat": 13.0072737,
   "lng": 77.5578222,
   "area_clean": "Rajajinagar",
-  "hours_hold": "empty_table",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
+  "hours_note": "the page opened on the row's own place (h1 Sangolli Rayanna Park, category Park) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "open_access_land"
  },
  {
   "name": "ISKCON Bangalore",
@@ -19557,8 +19557,8 @@
   "lat": 12.9173021,
   "lng": 77.5299081,
   "area_clean": "Rajarajeshwari Nagar",
-  "hours_hold": "empty_table",
-  "hours_note": "held (empty_table): labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False"
+  "hours_note": "the page opened on the row's own place (h1 K1BOND HILLS, category Park) and shows the Add hours prompt, which Google offers only where no hours are on file; no weekday labels and no status line appeared on this read",
+  "hours_empty_class": "no_week_published"
  },
  {
   "name": "Lakshman Rao Boulevard Rose Garden Park",
@@ -272957,12 +272957,60 @@
   "hours": "",
   "link": "https://www.district.in/events/amoeba-i-bhartiya-mall-jun-2025-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Bowling alley in Kannuru",
   "veg_flag": "",
   "veg_level": "",
   "state": "Karnataka",
-  "area_clean": "Kannuru"
+  "area_clean": "Kannuru",
+  "resolved_place_id": "0x3bae19164ba7a63b:0x285105561e707bbb",
+  "hours_week": {
+   "thu": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "22:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
+  "hours_basis": "weekday-table"
  },
  {
   "name": "VR Escape Room | The Rig VR Arcade",
@@ -272978,12 +273026,14 @@
   "hours": "",
   "link": "https://www.district.in/events/vr-escape-room-weekend-getaway-the-rig-vr-arcade-2025-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "VR and gaming with VR, escape rooms in Kothanur",
   "veg_flag": "",
   "veg_level": "",
   "state": "Karnataka",
-  "area_clean": "Kothanur"
+  "area_clean": "Kothanur",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): the row's link is another provider with no place id and the name search landed on a page whose h1 does not carry the row name, so the venue is not proven to be this row - needs a human read before any week is written"
  },
  {
   "name": "The Oberoi, Bengaluru",

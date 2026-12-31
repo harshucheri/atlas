@@ -58,6 +58,8 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # cut against, converted_from_patch is provenance. The first two are used here;
             # the third is recorded by the lane's own patch file and adds nothing to the row.
             'place_id','prior_state','converted_from_patch',
+            # 31 Dec: a named-empty arrives as a row with its class on it.
+            'named_empty_class',
             # 30 Dec: the conversion patches name the week they were cut against as
             # expected_hours_week. Without it in this list the whole batch is refused as
             # carrying an unknown key, which is how 142 rows would have died on arrival.
@@ -96,6 +98,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
 # The kinds a hold may be. A hold whose kind is not on this list is refused rather than
 # written, for the same reason an unrecognised patch key is: a hold nobody can group is a
 # silence with a label on it, and the whole point of the field is that it can be counted.
+# The classes a named-empty may carry. 31 Dec: the lane cuts a named-empty as a row with its class
+# on it, and the class is the whole point - a named-empty with no class is a row nobody can group a
+# year from now, and one with the wrong class is worse because it looks answerable. An unknown class
+# is refused and named, the same way an unknown hold kind is.
+EMPTY_CLASSES={'no_week_published','open_access_land','no_hours_published','no_venue_here'}
 HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done',
             # 31 Dec: seven complete weekday labels and a panel that came back with no week at
             # all. That is the parser failing on a page shape, not a label set that came up
@@ -265,7 +272,7 @@ for r in rows:
     _rp = (r.get('resolved_place_id') or '').strip().replace('%3A', ':')
     if _rp:
         _add_id(_rp, r)
-applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; closure_claims=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
+named_empty_rows=0; cleared_holds_ne=0; applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; closure_claims=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -404,6 +411,28 @@ for pr in d['rows']:
                                     'watch sets or clears the flag through tools/apply_closed_flag.py'
                                     % pr.get('closed')], 'date': TODAY,
                         'state': 'unread: refused because the patch carried a closure verdict'})
+        continue
+    _necls = str(pr.get('named_empty_class') or '').strip()
+    if _necls:
+        if _necls not in EMPTY_CLASSES:
+            raise SystemExit('%s: named-empty class %r is not one this applier writes: %s'
+                             % (pr.get('name') or pr.get('link'), _necls,
+                                ', '.join(sorted(EMPTY_CLASSES))))
+        if r.get('hours_week'):
+            refused.append({'row': pr.get('name'), 'why': 'named-empty onto a row that already holds '
+                            'a week - a row cannot be both'})
+            continue
+        if r.get('hours_hold'):
+            r.pop('hours_hold', None)
+            cleared_holds_ne += 1
+        r['hours_empty_class'] = _necls
+        _ne = str(pr.get('hours_note') or '').strip()
+        if _ne:
+            r['hours_note'] = _ne
+        r['last_checked'] = TODAY
+        named_empty_rows += 1
+        applied += 1
+        touched += 1
         continue
     _hold = str(pr.get('hold') or pr.get('hold_kind') or '').strip()
     if _hold:
@@ -672,6 +701,9 @@ for entry in d.get('no_table') or []:
         _row['hours_empty_class'] = _cls
     _row['last_checked'] = TODAY
     named_empty += 1
+if named_empty_rows:
+    print('%d named-empty(s) written with their class%s'
+          % (named_empty_rows, ('; %d hold(s) cleared by them' % cleared_holds_ne) if cleared_holds_ne else ''))
 if named_empty:
     print('%d named-empty reason(s) written%s'
           % (named_empty, ('; %d hold(s) cleared by them' % cleared_holds) if cleared_holds else ''))
