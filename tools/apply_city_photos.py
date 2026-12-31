@@ -6,6 +6,10 @@ label strip, the rows are written by link (never by bare index), the blanks are 
 with their reasons, and the city file is written only when the changed-row count matches
 the patch.
 
+The blanks record (tools/blanks-<city>-01.json) is merged, never replaced: a patch that declares no
+blanks leaves it alone, one that declares some merges on place id, and a run that would drop a blank
+because its row now carries a frame refuses unless --shrink-blanks is passed.
+
 The band check is blocking. A frame with a label band pasted across its top passes every
 other check the pipeline has - the file exists, the bytes are healthy, the photograph is
 the right venue - and it is the one defect that survives a contact sheet. The override
@@ -55,6 +59,10 @@ def main(argv):
     # frame and the patch names a different one. Off by default, because a fill must never
     # overwrite a curated frame by accident.
     ap.add_argument('--replace-frames', action='store_true')
+    # The blanks record only grows on its own. A row that has since been given a frame is no longer
+    # a blank, so dropping it is a real change to the record and the run has to say so out loud.
+    ap.add_argument('--shrink-blanks', action='store_true',
+                    help='allow this run to remove blanks whose rows now carry a frame')
     a = ap.parse_args(argv[1:])
 
     allowed = {}
@@ -272,13 +280,68 @@ def main(argv):
         return 3
     for b in blanks:
         print('  blank %d %s | %s | %s' % (b['idx'], b['name'], b['blank_class'], b['reason'][:70]))
+    # The blanks record belongs to the city, not to this run. 31 December: a one-row note patch for
+    # Ghent wrote an empty list over the four blanks the main patch had just recorded, and only a
+    # copy taken by hand put them back. So the record is merged on identity, never replaced, a run
+    # that declares no blanks leaves it untouched, and a run that would drop a blank has to say so.
+    out = os.path.join(REPO, 'tools', 'blanks-%s-01.json' % a.city)
+    existing = []
+    if os.path.exists(out):
+        try:
+            existing = json.load(open(out, encoding='utf-8'))
+        except Exception as exc:
+            print('REFUSING: cannot read the existing blanks record %s: %s' % (out, exc), file=sys.stderr)
+            return 3
+        if not isinstance(existing, list):
+            print('REFUSING: %s does not hold a list of blanks' % out, file=sys.stderr)
+            return 3
+
+    def _key(rec):
+        # A row's index moves when the file changes; its place id does not. The link is the
+        # fallback for the rows that carry no id, which is the same order the rows are matched in.
+        m = PLACE_ID.search(rec.get('link') or '')
+        return ('place_id', m.group(1)) if m else ('link', rec.get('link') or '')
+
+    merged, at = [], {}
+    for rec in existing:
+        at[_key(rec)] = len(merged)
+        merged.append(rec)
+    kept_from_existing = len(merged)
+    for rec in blanks:
+        k = _key(rec)
+        if k in at:
+            merged[at[k]] = rec
+        else:
+            at[k] = len(merged)
+            merged.append(rec)
+
+    # A row that now carries a frame is not a blank any more, so its record comes out - and that is
+    # a shrink, which is the one case that needs the flag.
+    framed_now = {_key(r) for r in rows if r.get('photo_file')}
+    dropped = [rec for rec in merged if _key(rec) in framed_now]
+    if dropped:
+        if not a.shrink_blanks:
+            print('REFUSING: %d blank(s) in %s now carry a frame (%s); re-run with --shrink-blanks '
+                  'to take them out of the record' %
+                  (len(dropped), os.path.basename(out), ', '.join(rec.get('name', '?') for rec in dropped[:4])),
+                  file=sys.stderr)
+            return 3
+        merged = [rec for rec in merged if _key(rec) not in framed_now]
+        print('blanks record: %d dropped, their rows now carry a frame' % len(dropped))
+
     if not a.apply:
         print('dry run')
         return 0
     cityfile.write(path, doc, dump, expected=changed, changed=changed)
-    out = os.path.join(REPO, 'tools', 'blanks-%s-01.json' % a.city)
-    open(out, 'w', encoding='utf-8').write(json.dumps(blanks, ensure_ascii=False, indent=1) + '\n')
-    print('wrote %s and %s' % (path, out))
+    if not blanks and merged == existing:
+        print('wrote %s; blanks record left alone (%d entries)' % (path, len(existing)))
+        return 0
+    if merged != existing:
+        open(out, 'w', encoding='utf-8').write(json.dumps(merged, ensure_ascii=False, indent=1) + '\n')
+        print('wrote %s and %s (%d entries, %d from before, %d from this patch)'
+              % (path, out, len(merged), kept_from_existing, len(blanks)))
+    else:
+        print('wrote %s; blanks record unchanged' % path)
     return 0
 
 
