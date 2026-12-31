@@ -35,10 +35,17 @@ built frame, every time, and the class goes away.
 
 ## When the best frame carries a neighbour's sign
 
-Crop the source file and keep the original beside it. Lviv row 61 is the case:
-the only usable frame was the venue's own green sign and door, and a neighbour
-shop's lettering sat at the left edge, so the source was cropped to
-0.28-1.0 x 0.10-0.56 and the untouched original kept as `37_1.orig.png`.
+Crop the source file, and keep the original in the lane's working copy rather
+than in the zip. Lviv row 61 is the case: the only usable frame was the
+venue's own green sign and door, and a neighbour shop's lettering sat at the
+left edge, so the source was cropped to 0.28-1.0 x 0.10-0.56.
+
+The original does not travel. A zip has to stay set-equal to the patch's
+photo_file list, and an `.orig` beside a frame breaks that equality - the
+earlier version of this note said the untouched original was kept as
+`37_1.orig.png` and no such file was in the zip, which is the note claiming a
+fact about the delivery that the delivery did not carry. Keep it where the crop
+was made and name the rectangle, which is the part a reader can act on.
 
 The crop is baked into the shipped file, so the patch carries no crop
 instruction and the applier copies the cropped pixels by basename. Name the

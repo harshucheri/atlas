@@ -14,7 +14,6 @@ status=0
 while read -r local_ref local_sha remote_ref remote_sha; do
   [ "$local_sha" = "0000000000000000000000000000000000000000" ] && continue   # deleting a branch
   if [ "$remote_sha" = "0000000000000000000000000000000000000000" ]; then
-    # new branch: check only the commits it brings, bounded to what this hook can afford
     range="$local_sha~20..$local_sha"
   else
     range="$remote_sha..$local_sha"
@@ -23,6 +22,13 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     echo "pre-push: a commit's venues trailer does not match its diff - fix the message or the claim"
     echo "pre-push: refusing the push. Rewriting history to fix a message is worse than the message being wrong,"
     echo "pre-push: so fix it before it is pushed, which is the only time the fix is free."
+    status=1
+  fi
+  # 31 Dec: a city commit that references frames the photo repo does not have yet ships a photov map
+  # built from the wrong HEAD. Lviv's did exactly that, and only a git status in the other clone
+  # caught it afterwards. Checked per range, against the photos repo at its HEAD.
+  if ! python3 tools/check_photo_head.py --range "$range"; then
+    echo "pre-push: a frame this commit references is not in the photos repo - commit the photos first"
     status=1
   fi
 done
