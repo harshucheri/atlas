@@ -2006,6 +2006,85 @@
     "area_clean": "J.C.Nagar",
     "source": "district"
    }
+  },
+  {
+   "city": "greater-noida",
+   "retired_row_index": 24,
+   "retired_place_id": null,
+   "kept_row_index": 23,
+   "kept_name": "Masti Zone - The Grand Venice Mall | Greater Noida",
+   "kept_place_id": null,
+   "why": "hours-idrepair-16: Snow Masti read three times, every read landing on the page titled Masti Zone at 4th Floor, The Grand Venice Mall, Block B, Sector Swarn Nagri, id 0x390cc030f9555555:0x253fd9cbd5e00718 - no separate page exists, so the row retires into the Grand Venice row",
+   "preserved": {
+    "hours": false,
+    "photo": false,
+    "area": false
+   },
+   "retired_row": {
+    "name": "Snow Masti | Greater Noida",
+    "city": "Greater Noida",
+    "country": "India",
+    "area": "",
+    "kind": "activity",
+    "category": "Amusement park",
+    "rating": 4.2,
+    "review_count": 51896,
+    "veg": "",
+    "price_note": "₹500 per person",
+    "link": "https://www.district.in/events/snow-masti-greater-noida-buy-tickets",
+    "source": "district",
+    "last_checked": "2026-12-26",
+    "description": "Ice and snow park in Surajpur Site 4",
+    "veg_flag": "",
+    "veg_level": "",
+    "state": "Uttar Pradesh",
+    "area_clean": "",
+    "hours_week": {
+     "mon": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "tue": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "wed": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "thu": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "fri": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "sat": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "sun": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ]
+    },
+    "note": "Hours read from the place page on 2026-12-29."
+   }
   }
  ],
  "note": "A chain with branches in several malls is where this defect clusters: sweep a city for chains by name prefix rather than by coordinates, because two branches of one chain are kilometres apart and two tenants of one mall are metres apart."
