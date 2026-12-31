@@ -36,7 +36,11 @@ CLASSES = ('wrong-venue', 'no-room-frame', 'no-venue-frame',
            # 31 Dec: Lviv's Top-Tur is a tour agency whose gallery is the tour's sights - churches,
            # streets, a round building - with no frame of the agency at all. That is not a wrong
            # venue; every picture is of the right tour and none of them is the thing being listed.
-           'wrong-subject')
+           'wrong-subject',
+           # 31 Dec: the frame is the right venue and the picture is unusable anyway - Phoenix's Elly's
+           # Brunch has one venue frame, a storefront, and it carries a third-party VICE VERSA mark.
+           # That is a licensing blank, not a wrong venue, and the two get fixed by different work.
+           'third-party-mark')
 PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 
 

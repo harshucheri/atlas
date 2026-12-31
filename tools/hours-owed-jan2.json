@@ -56,7 +56,8 @@
   "kolkata": 4,
   "hyderabad": 2,
   "honolulu": 53,
-  "poznan": 40
+  "poznan": 40,
+  "phoenix": 27
  },
  "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities. Mexico City 5 added 2026-12-29 with the 26-row patch; four are the Friday 1 January override, the fifth is the 24-hour artefact. Hanoi 1 added 2026-12-29 (The Hanoi Cafe, Friday holiday override). Frankfurt 118 added 2026-12-30 with the 99-row patch: 77 carry at least one New Year holiday override and 41 publish no hours table at all. The split is kept per city in 'split' where the lane reported it, because a January top-up needs to know which rows have a page to re-read and which do not. 2026-12-31: the counts alone cannot drive the 2 January re-read - none of them has a row behind it in this repo - so the file now carries a 'rows' list of row-level entries with their own owed_date, and Philadelphia 52 is added from its close-out. Total 465, up from 413.",
  "held_rows": {
@@ -12458,6 +12459,303 @@
    "source_patch": "patches/hours-poznan-hold-26.json",
    "state_in_file": "held_needs_human_read",
    "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Enchanted Island Amusement Park",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJvWewBE4SK4cR0bM0ap2tWPM",
+   "place_id": "ChIJvWewBE4SK4cR0bM0ap2tWPM",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Thursday - Thursday 11 AM to 5 PM (normal weekdays 11 AM to 5 PM, 5:30 to 8:30 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Heritage & Science Park",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ1Uqupx4SK4cRPAj7Q6ExuUw",
+   "place_id": "ChIJ1Uqupx4SK4cRPAj7Q6ExuUw",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 10 AM to 4 PM (normal weekdays Closed) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Japanese Friendship Garden of Phoenix",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJN5CSNjkSK4cRZV7qrtVTlvE",
+   "place_id": "ChIJN5CSNjkSK4cRZV7qrtVTlvE",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Pizza To The Rescue",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJRYGi2fcNK4cRysk0qTKhXgE",
+   "place_id": "ChIJRYGi2fcNK4cRysk0qTKhXgE",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Little Miss BBQ-University",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJa-hPu_wOK4cRSJqdX8pjDTY",
+   "place_id": "ChIJa-hPu_wOK4cRSJqdX8pjDTY",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday and Thursday - Thursday Closed, holiday hours (open the rest of the week); Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Diner 50",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJR13-GX4RK4cRxe3j1TuVZCQ",
+   "place_id": "ChIJR13-GX4RK4cRxe3j1TuVZCQ",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Pizza A Metro",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJiVFkOggTK4cRgB2yRgGvtLg",
+   "place_id": "ChIJiVFkOggTK4cRgB2yRgGvtLg",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "The Coffee Builders",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJJdWLHt4RK4cRn-0PR9IkwN8",
+   "place_id": "ChIJJdWLHt4RK4cRn-0PR9IkwN8",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Phoenix Art Museum",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJmcBGT0ASK4cR8QooSw1pSn4",
+   "place_id": "ChIJmcBGT0ASK4cR8QooSw1pSn4",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday and Thursday - Thursday 10 AM to 3 PM (normal weekdays 10 AM to 8 PM); Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Glai Baan",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJGY7QxZsNK4cRPi_cnrls0hI",
+   "place_id": "ChIJGY7QxZsNK4cRPi_cnrls0hI",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 12 to 9:30 PM (normal weekdays 12 to 9 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Churn",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJU8mrOscSK4cRYiyQ1qfa308",
+   "place_id": "ChIJU8mrOscSK4cRYiyQ1qfa308",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 12 AM (normal weekdays 11 AM to 11 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Tacos Veganos",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ67KIcEINK4cRE6myG1z5in0",
+   "place_id": "ChIJ67KIcEINK4cRE6myG1z5in0",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Fry Bread House",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ641PXOUSK4cRJmJJUOd6CvQ",
+   "place_id": "ChIJ641PXOUSK4cRJmJJUOd6CvQ",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday and Thursday - Thursday 10 AM to 6 PM (normal weekdays 10 AM to 8 PM); Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "CIBO",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJwWmiGTsSK4cREnWeKx719ho",
+   "place_id": "ChIJwWmiGTsSK4cREnWeKx719ho",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 10 PM (normal weekdays 11 AM to 9 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "True Food Kitchen",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ_T4sdGwNK4cRc4OMgPdLgEs",
+   "place_id": "ChIJ_T4sdGwNK4cRc4OMgPdLgEs",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 10 PM (normal weekdays 11 AM to 9 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Durant's",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJy5TnF10SK4cRGTyBjst96Rg",
+   "place_id": "ChIJy5TnF10SK4cRGTyBjst96Rg",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 10 PM (normal weekdays 4 to 9:15 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Cornish Pasty Co",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJJzIaNyISK4cR5Gi5dTzyFF8",
+   "place_id": "ChIJJzIaNyISK4cR5Gi5dTzyFF8",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Welcome Diner",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJU9YaOBASK4cRzB9eL0qEY-U",
+   "place_id": "ChIJU9YaOBASK4cRzB9eL0qEY-U",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 12 AM (normal weekdays 11 AM to 10 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "The Coronado PHX",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJacTZEWwSK4cRM6ae1zZQ8SY",
+   "place_id": "ChIJacTZEWwSK4cRM6ae1zZQ8SY",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday Closed, holiday hours (open the rest of the week) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Wren & Wolf",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJLd4xpt0TK4cRqoZk9Xt6KYc",
+   "place_id": "ChIJLd4xpt0TK4cRqoZk9Xt6KYc",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 7 AM to 11 PM (normal weekdays 7 AM to 9 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Palma",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJFYiJtJITK4cRiU9t0MAeNmk",
+   "place_id": "ChIJFYiJtJITK4cRiU9t0MAeNmk",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 2 AM (normal weekdays 11 AM to 12 AM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Ace of wingz",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJDeoKsiVtK4cRNbQQyhIxU6Q",
+   "place_id": "ChIJDeoKsiVtK4cRNbQQyhIxU6Q",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 10 AM to 2 AM (normal weekdays 10 AM to 12 AM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "The Arrogant Butcher",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ2UT2ryESK4cR1gSXHi3SKeg",
+   "place_id": "ChIJ2UT2ryESK4cR1gSXHi3SKeg",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Thursday - Thursday 11 AM to 11 PM (normal weekdays 11 AM to 9 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Pizzeria Bianco",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJ59-JIBwSK4cRwiT4XVtEJA8",
+   "place_id": "ChIJ59-JIBwSK4cRwiT4XVtEJA8",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Thursday - Thursday 11 AM to 8 PM (normal weekdays 11 AM to 9 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "The Vig",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJey8vKxgSK4cR8xVbn8TAc8I",
+   "place_id": "ChIJey8vKxgSK4cR8xVbn8TAc8I",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 11 PM (normal weekdays 11 AM to 10 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Firebirds Wood Fired Grill",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJq6qqqqZCK4cRR0OmxqC1s80",
+   "place_id": "ChIJq6qqqqZCK4cRR0OmxqC1s80",
+   "owed_date": "2027-01-02",
+   "reason": "the week read on 2026-12-31 carries the New Year override on Friday - Friday 11 AM to 11 PM (normal weekdays 11 AM to 10 PM) - so the regular week cannot be separated from the holiday schedule and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
+  },
+  {
+   "city": "phoenix",
+   "name": "Heard Museum",
+   "link": "https://www.google.com/maps/place/?q=place_id:ChIJq1ARW0ISK4cRItccBOgJS9w",
+   "place_id": "ChIJq1ARW0ISK4cRItccBOgJS9w",
+   "owed_date": "2027-01-02",
+   "reason": "the page keeps its week behind a summary line reading \"Closed, Opens 10 AM Thu, See more hours\", which the harvester does not open, so the first read returned no week. Opened by hand on 2026-12-31: Mon, Tue, Wed, Sat, Sun 10 AM to 4 PM; Thursday 31 Dec 10 AM to 3 PM with Holiday hours; Friday 1 Jan 10 AM to 4 PM. The Thursday value differs from the regular week, so it is a real New Year override and no week ships; re-read owed 2 Jan 2027",
+   "source_patch": "patches/phoenix-hours-batch.json",
+   "state_in_file": "held_needs_human_read",
+   "class": "holiday"
   }
  ],
  "row_schema": {
@@ -12480,22 +12778,22 @@
   "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
   "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
  },
- "total_rows_owed": 1105,
+ "total_rows_owed": 1132,
  "counts_by_class": {
   "named_empty_doubt": 2,
   "suspect_week": 1,
-  "holiday": 1089,
+  "holiday": 1116,
   "resolver_blocked": 3,
   "identity": 4,
   "no_week": 6
  },
  "counts_by_date": {
   "2027-01-08": 13,
-  "2027-01-02": 1092
+  "2027-01-02": 1119
  },
  "counts_by_state_in_file": {
   "named_empty": 2,
-  "held_needs_human_read": 119,
+  "held_needs_human_read": 146,
   "unread": 929,
   "filled": 47,
   "ambiguous: 2 rows match this name": 1,
@@ -12515,7 +12813,7 @@
   "what": "1105 owed rows is a job, not a wake. At this lane's reading rate - fifteen to twenty rows a batch, several batches a day - one run on 2 January clears a fraction and leaves the rest owed with nobody working them.",
   "start": "2027-01-02",
   "batch_size": 20,
-  "batches": 56,
+  "batches": 57,
   "how": "the 2 January job takes the first batch of 20 by owed_date, works it, writes the results back and re-arms for the next batch the same day or the next; it does not fire once and stop.",
   "order": "by owed_date, then class (holiday before resolver_blocked), then city, so a city is finished rather than spread across the queue",
   "done_when": "every row in rows[] carries a state_in_file that is no longer unread or held"
@@ -12527,8 +12825,14 @@
    "rows_added": 40,
    "source": "hours-owed-poznan-2027-01-02-cb1b85d2.csv (block 25, 25 rows) and -b-9a6e73a0.csv (block 26, 15 rows)",
    "note": "Poznan stops at 99 of 215 rows read; the 40 held rows are holiday overrides on THU/FRI and WED, owed for 2 January. The 115 deferred candidates are not on this list: they were never read, so they are owed to the 3 January queue, not to the supplement."
+  },
+  {
+   "date": "2026-12-31",
+   "city": "phoenix",
+   "rows_added": 27,
+   "source": "phoenix hours batch (31 Dec): 27 holds, every one a New Year override with the day and both values named"
   }
  ],
  "total_at_2026_12_29": 465,
- "total_rows": 1105
+ "total_rows": 1132
 }
