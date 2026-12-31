@@ -1,7 +1,7 @@
 {
  "what": "Rows whose regular week is held for the 2 January supplement, by city. A held row is written as no-table with a note naming the holiday override, not guessed and not dropped.",
  "counted_from": "the hours lane's HOURS-OWED file, as reported on 2026-12-29; the city files' notes flag only some of these rows, so this file is the count of record",
- "total": 413,
+ "total": 465,
  "cities": {
   "lecce": 19,
   "nantes": 62,
@@ -21,9 +21,10 @@
   "tainan": 2,
   "mexico-city": 5,
   "hanoi": 1,
-  "frankfurt": 118
+  "frankfurt": 118,
+  "philadelphia": 52
  },
- "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities. Mexico City 5 added 2026-12-29 with the 26-row patch; four are the Friday 1 January override, the fifth is the 24-hour artefact. Hanoi 1 added 2026-12-29 (The Hanoi Cafe, Friday holiday override). Frankfurt 118 added 2026-12-30 with the 99-row patch: 77 carry at least one New Year holiday override and 41 publish no hours table at all. The split is kept per city in 'split' where the lane reported it, because a January top-up needs to know which rows have a page to re-read and which do not.",
+ "note": "Add a city's count when a patch writes held rows; subtract them as the supplement fills them. The 29 December figure is 289 across 16 cities. Mexico City 5 added 2026-12-29 with the 26-row patch; four are the Friday 1 January override, the fifth is the 24-hour artefact. Hanoi 1 added 2026-12-29 (The Hanoi Cafe, Friday holiday override). Frankfurt 118 added 2026-12-30 with the 99-row patch: 77 carry at least one New Year holiday override and 41 publish no hours table at all. The split is kept per city in 'split' where the lane reported it, because a January top-up needs to know which rows have a page to re-read and which do not. 2026-12-31: the counts alone cannot drive the 2 January re-read - none of them has a row behind it in this repo - so the file now carries a 'rows' list of row-level entries with their own owed_date, and Philadelphia 52 is added from its close-out. Total 465, up from 413.",
  "held_rows": {
   "mexico-city": [
    "Street Food Bike Tour (food-hood-mexico-city-small-groups)",
@@ -43,5 +44,26 @@
    "written": 99,
    "measured": "2026-12-30"
   }
+ },
+ "rows": [],
+ "row_schema": {
+  "why": "A count of 52 owed rows tells the 2 January job nothing about which rows to re-read. The row-level list is what that job reads; the per-city counts stay alongside it so anything already reading this file keeps working.",
+  "fields": [
+   "city",
+   "name",
+   "link",
+   "place_id",
+   "owed_date",
+   "reason",
+   "source_ledger"
+  ],
+  "owed_date": "ISO date the re-read is due, on the row rather than on the file: different cities were closed on different days.",
+  "order": "appended by the lane, merged and committed here; the lane has no write access, so a file it keeps outside the repo is the same gap as a count with no rows."
+ },
+ "evidence": {
+  "checked": "2026-12-31: every one of the 19 cities in this file parsed and every row note searched for holiday, new year, override, supplement, defer, deferral, 2027, eve, closed for, special hours.",
+  "finding": "zero hits. Not one row in any of the 19 cities carries a note naming a holiday override, a supplement, a deferral or a date. Frankfurt, the largest entry at 118, has 122 rows without a week and not one of them carries a note at all.",
+  "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
+  "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
  }
 }
