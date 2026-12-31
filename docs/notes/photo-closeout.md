@@ -102,3 +102,11 @@ The order is therefore fixed: commit and push the photos, then build, then commi
 commit with a map of 103 entries - and the check that proves the chain is fetching one frame
 through the app's own base URL and comparing its byte size to the file on disk.
 
+
+## Wait before reading a freshly published image
+
+A first read of a newly published frame showed `naturalWidth 0` and a blank band; the file was fine -
+200, the right byte count, the right sha256 - and a second read at the same URL loaded it. The check
+failed on the wait, not on the file. Give a freshly published image about eight seconds before judging
+it, and when a frame reads 0x0, fetch the URL directly before concluding anything: a check that fails
+for a reason unrelated to what it tests is how a real failure gets dismissed the next time.

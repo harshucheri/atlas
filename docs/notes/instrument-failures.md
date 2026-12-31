@@ -104,6 +104,35 @@ instead of the merge choosing one.
 
 A count is a claim about a set, and a set you cannot enumerate is a number you cannot check.
 
+## A check keyed on something narrower than the change
+
+Three of these in one night, and they share a shape: the change was real, the mechanism that was
+supposed to record or notice it was keyed on a narrower fact, and the record therefore said nothing
+had happened.
+
+The venues trailer. `tools/venues_trailer_check.py` compares a commit's trailer to its diff, and it
+works. It reported a failure - commit cc601c4fc names 24 of the 47 rows it changed - and the push went
+out anyway, because `core.hooksPath` in that clone was `/dev/null`. The hook existed, was executable,
+and had never run once. A check that reports and does not block is a report, and a report nobody reads
+is nothing. It now lives in `tools/hooks/pre-push`, is installed by `tools/install-hooks.sh`, checks
+the range being pushed rather than the last twenty commits, and refuses the push.
+
+The commit message arithmetic. A commit said the owed list held 1,032 rows across 36 cities; the file
+held 1,011 across 54. The number was written rather than read, in a commit whose entire purpose was to
+record a count. Two hours after the rule "compute, then interpolate" was written down, which is the
+evidence that a rule is not yet a habit.
+
+The frame_note. `apply_city_photos.py --replace-frames` decides what changed by comparing the row's
+`photo_file` path to the patch's. Honolulu's rows 12 and 23 were re-cut over the same filenames - new
+bytes, new frame, a `frame_note` saying what the inherited frame was - and the applier reported
+"replaced 0, already the same path 2" and refused to write. The frame moved and the row's own record of
+what it replaced did not. It now counts a differing note as a change.
+
+The pattern is not carelessness in each case; it is that the instrument was asked a narrower question
+than the one that mattered. Path equal, not "is the frame the same". Trailer compared, not "did anyone
+see it fail". A count stated, not "is this the number in the file". The test to apply before trusting
+any of these: name the fact the mechanism is keyed on, and check it is the same fact as the change.
+
 ## The rule that comes out of all of them
 Read the file after the write, not the output of the write. Print the denominator beside the
 number. When a check says everything is missing, suspect the check first: all-absent is

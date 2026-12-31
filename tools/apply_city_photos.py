@@ -137,6 +137,11 @@ def main(argv):
     changed = 0
     already = 0
     replaced = 0
+    # 31 Dec: a re-cut over the same filename is invisible to a comparison of paths, so the frame
+    # moved and the row's record of what it replaced did not. Honolulu's rows 12 and 23 shipped new
+    # bytes over the same photo_file with a frame_note saying what the inherited frame was, and the
+    # applier counted them as "already the same path" and wrote nothing.
+    noted = 0
     for p in patch:
         idxs = []
         _pid = (p.get('place_id') or '').strip()
@@ -163,7 +168,14 @@ def main(argv):
                       % r['name'], file=sys.stderr)
                 return 3
             if old == p['photo_file']:
-                already += 1
+                # Same path, but a note that differs from the row's is still a change: it is the
+                # only part of a re-cut a reader can check after the fact.
+                if p.get('frame_note') and p['frame_note'] != (r.get('frame_note') or ''):
+                    r['frame_note'] = p['frame_note']
+                    noted += 1
+                    changed += 1
+                else:
+                    already += 1
                 continue
             r['photo_file_was'] = old
             r['photo_file'] = p['photo_file']
@@ -218,8 +230,8 @@ def main(argv):
         print('%d row(s) matched by place id where the patch link is not the file link verbatim'
               % matched_by_id)
     if a.replace_frames:
-        print('patch rows %d, replaced %d, already the same path %d, blanks %d'
-              % (len(patch), replaced, already, len(blanks)))
+        print('patch rows %d, replaced %d, noted %d, already the same path %d, blanks %d'
+              % (len(patch), replaced, noted, already, len(blanks)))
     else:
         print('patch rows %d, framed %d, blanks %d, covered %d of %d'
               % (len(patch), changed, len(blanks), changed + len(blanks), len(rows)))
