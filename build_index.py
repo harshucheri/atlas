@@ -38,6 +38,17 @@ if os.path.exists(_MOVE_GATE):
         sys.stderr.write('\nbuild stopped: the move-pass transfer check failed.\n')
         sys.exit(1)
 
+# A place id is spelled two ways - the ChIJ token and the !1s feature pair - and comparing the two
+# as strings refused fifteen real Bergamo rows and cost a lane three cities. The conversion is exact,
+# so it is proven here on every build rather than discovered again.
+_PLACEID_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'placeid_check.py')
+if os.path.exists(_PLACEID_GATE):
+    _p = subprocess.run([sys.executable, _PLACEID_GATE], capture_output=True, text=True)
+    sys.stderr.write(_p.stdout)
+    if _p.returncode != 0:
+        sys.stderr.write('\nbuild stopped: the place-id conversion check failed.\n')
+        sys.exit(1)
+
 # A menu reissue rewrites whole rows; this proves a key the patch never mentions
 # survives the rewrite, which is how the provenance notes were lost on 29 Dec.
 _KEYS_GATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'venue_menu_keys_check.py')

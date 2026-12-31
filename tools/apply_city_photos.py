@@ -33,6 +33,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 import photo_band_gate
+import placeid
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = os.environ.get('ATLAS_PHOTOS', '/tmp/atlas-photos')
@@ -151,9 +152,11 @@ def main(argv):
     by_pid = {}
     for i, r in enumerate(rows):
         by.setdefault(r.get('link'), []).append(i)
-        m = PLACE_ID.search(r.get('link') or '')
-        if m:
-            by_pid.setdefault(m.group(1), []).append(i)
+        # 31 Dec: a row states its id as a ChIJ token or as the !1s feature pair, and a patch usually
+        # carries the other spelling. Both are one identity, so the key is normalised here rather
+        # than compared as a string - the same failure that refused fifteen Bergamo rows.
+        for _id in placeid.ids_in(r.get('link')):
+            by_pid.setdefault(_id, []).append(i)
     matched_by_id = 0
     changed = 0
     already = 0
@@ -165,7 +168,7 @@ def main(argv):
     noted = 0
     for p in patch:
         idxs = []
-        _pid = (p.get('place_id') or '').strip()
+        _pid = placeid.normalise(p.get('place_id'))
         if _pid:
             idxs = by_pid.get(_pid, [])
         if not idxs:
