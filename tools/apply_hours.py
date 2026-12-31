@@ -220,7 +220,7 @@ for r in rows:
             _ids.add(_m[2:])
     for _i in _ids:
         by_pid.setdefault(_i, []).append(r)
-applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
+applied=changed_days=closures=touched=0; closed_cleared=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -320,6 +320,13 @@ for pr in d['rows']:
         if _cw and _cw != (r.get('hours_note') or '').strip():
             r['hours_note'] = _cw
             _row_changed = True
+        # 31 Dec: closed supersedes held. A hold says we could not find out; a closed row is one
+        # we did find out about - it has no hours to publish - so a row carrying both says two
+        # things about one fact. The states are exclusive and closed wins, because it is the only
+        # one of them that is a fact about the venue rather than about our reading of it.
+        if r.pop('hours_hold', None) is not None:
+            _row_changed = True
+            closed_cleared += 1
         if _row_changed:
             touched += 1
         applied += 1
@@ -516,6 +523,8 @@ if named_empty:
     print('%d named-empty reason(s) written%s'
           % (named_empty, ('; %d hold(s) cleared by them' % cleared_holds) if cleared_holds else ''))
 
+if closed_cleared:
+    print('%d hold(s) cleared by the closure flag: closed supersedes held' % closed_cleared)
 summary = (f"{city}: applied {applied}/{len(d['rows'])} changed_days {changed_days} "
            f"rows_with_closed_day {closures} missing {missing} name_fixes {renamed}")
 print(summary)
