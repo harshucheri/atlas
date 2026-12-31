@@ -1,0 +1,50 @@
+const t0=Date.now();
+while(Date.now()-t0<25000){
+  if((location.href.includes('/maps/place')||location.href.includes('/maps/@')) && document.querySelector('h1')) break;
+  await new Promise(r=>setTimeout(r,250));
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const base=u=>(u||'').replace(/=[^=]*$/,'');
+const isPlace=u=>!!u&&u.includes('googleusercontent.com/')&&!u.includes('/a/')&&!u.includes('/a-/')&&!u.includes('default-user')&&!u.includes('local-default');
+const score=u=>{ if(!isPlace(u))return -1; let s=0; if(/grass-cs|gps-cs|grass-proxy|gp-cs/.test(u))s+=100; const m=u.match(/=w(\d+)/); if(m)s+=Math.min(400,parseInt(m[1])/3); return s; };
+const h1=document.querySelector('h1');
+const gather=()=>{
+  const out=[];
+  document.querySelectorAll('img').forEach(im=>out.push(im.currentSrc||im.src||''));
+  document.querySelectorAll('*').forEach(el=>{const b=getComputedStyle(el).backgroundImage||'';if(b.includes('googleusercontent'))out.push(b.slice(5,-2));});
+  return out.map(base).filter(isPlace);
+};
+let cand=[...document.querySelectorAll('[aria-label^="Photo of"]')].filter(e=>!/reviewer|review/i.test(e.getAttribute('aria-label')||''));
+let hero='';
+for(const e of cand){const im=e.querySelector('img'); const s=im?(im.currentSrc||im.src||''):''; if(isPlace(s)){hero=base(s);break;}
+  const b=getComputedStyle(e).backgroundImage||''; const m=b.match(/url\("?([^")]+)/); if(m&&isPlace(m[1])){hero=base(m[1]);break;}}
+if(!hero){
+  const btn=[...document.querySelectorAll('button,[role="button"]')].find(e=>/^photo/i.test((e.getAttribute('aria-label')||'').trim()));
+  if(btn){ try{btn.click();}catch(e){} await sleep(1600); }
+  const g=gather().sort((a,b)=>score(b)-score(a));
+  if(g.length)hero=g[0];
+}
+const urls=[...new Set(gather().concat(hero?[hero]:[]))].sort((a,b)=>score(b)-score(a)).slice(0,12);
+
+// 31 Dec (confirmed on ZuZu): restaurant pages keep the week behind a collapsed hours row.
+// The control is the shortest element whose text says Closes/Opens, climbed to its clickable
+// ancestor, scrolled into view first - a plain click without the scroll lands on nothing.
+try{
+  const c=[...document.querySelectorAll('div,span,button,[role="button"],[tabindex]')]
+    .filter(e=>/Closes|Opens/.test(e.innerText||'') && (e.innerText||'').trim().length<70)
+    .sort((a,b)=>(a.innerText||'').length-(b.innerText||'').length)[0];
+  if(c){ const t=c.closest('button,[role="button"],[tabindex]')||c; t.scrollIntoView({block:'center'}); await sleep(800); try{t.click();}catch(e){} await sleep(2200); }
+}catch(e){}
+const hrs={};
+const wd=/^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)[,\s]+(.+)$/;
+document.querySelectorAll('[aria-label]').forEach(el=>{const a=(el.getAttribute('aria-label')||'').trim();const m=a.match(wd);if(m&&!hrs[m[1]])hrs[m[1]]=m[2].replace(/[\u2009\u202f\u200b]/g,' ').trim();});
+if(Object.keys(hrs).length<7){
+  document.querySelectorAll('table tr').forEach(tr=>{const tds=tr.querySelectorAll('td,th');if(tds.length>=2){const dd=(tds[0].innerText||'').trim();const vv=(tds[1].innerText||'').replace(/[\u2009\u202f\u200b]/g,' ').trim();if(/^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)$/.test(dd)&&vv&&!hrs[dd])hrs[dd]=vv;}});
+}
+const txt=document.body.innerText||'';
+const cnt=(txt.match(/([\d,]+)\s*Photos?\b/)||[])[1]||'';
+// 31 Dec: body was txt.slice(0,100), a hundred characters of innerText that are the same hundred
+// characters on every Maps page. It read as evidence - it was used to justify a "navigation chrome"
+// why on Scottsdale's gaps - while being unable to distinguish one row from another. Widened to a
+// body; a field that cannot tell two rows apart does not belong in the output.
+return {name:h1?h1.innerText.trim():'', hero, urls, photos:cnt, hrs, body:txt.slice(0,4000), href:location.href.slice(0,120)};
