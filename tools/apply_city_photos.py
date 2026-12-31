@@ -16,6 +16,13 @@ the right venue - and it is the one defect that survives a contact sheet. The ov
 names the exact file it excuses and needs a reason; the reason is printed so it can go
 into the commit message, because an override nobody can read is a silent flag.
 
+1 Jan: two distinct places can share one gallery, and then the page title names the other
+place while the place id confirms this one. That is a fact about the source, not a defect in
+the batch, so the arithmetic counts it: rows whose frame_note starts "identity note:" are
+added back to the confirmed side, and each one is confirmed against the id its city row's own
+link states. The count is read off the rows, never inferred from the head, and a head that
+declares counts.page_title_identity_noted must agree with them. Every other mismatch refuses.
+
 Usage:
   tools/apply_city_photos.py toledo patch.json blanks.json            # dry run
   tools/apply_city_photos.py toledo patch.json blanks.json --apply
@@ -100,10 +107,30 @@ def main(argv):
     # a row whose page was opened and has no usable frame was still checked by name. So the
     # arithmetic is checked - failed == framed rows + declared blanks.
     n_blanks = len(blanks_in) if isinstance(blanks_in, (list, dict)) else 0
-    if checked - failed != len(patch) + n_blanks:
-        print('REFUSING: %s says %d checked and %d failed but carries %d rows and %d blanks '
-              '(expected %d)' % (os.path.basename(a.patch), checked, failed, len(patch),
-                                 n_blanks, len(patch) + n_blanks), file=sys.stderr)
+    # 1 Jan: a page title can name another place when two places share a gallery, and the row is
+    # still identified - by its place id. The count is read off the rows themselves, because the
+    # rows are the durable record and a head that had to be edited to satisfy a gate would stop
+    # being one. A head that also declares the count must agree with them.
+    noted_rows = [p for p in patch
+                  if (p.get('frame_note') or '').startswith('identity note:')]
+    id_noted = len(noted_rows)
+    declared_noted = (counts or {}).get('page_title_identity_noted')
+    if declared_noted is not None and declared_noted != id_noted:
+        print('REFUSING: %s declares %r identity-noted row(s) but carries %d with an "identity '
+              'note:" frame_note (%s)'
+              % (os.path.basename(a.patch), declared_noted, id_noted,
+                 ', '.join(p.get('name', '?') for p in noted_rows[:4])), file=sys.stderr)
+        return 3
+    if id_noted > failed:
+        print('REFUSING: %s carries %d identity-noted row(s) but the head counts only %d title '
+              'mismatch(es); a row cannot be excused by more than the head counted as failing'
+              % (os.path.basename(a.patch), id_noted, failed), file=sys.stderr)
+        return 3
+    if checked - failed + id_noted != len(patch) + n_blanks:
+        print('REFUSING: %s says %d checked, %d failed and %d identity-noted but carries %d rows '
+              'and %d blanks (expected %d)'
+              % (os.path.basename(a.patch), checked, failed, id_noted, len(patch),
+                 n_blanks, len(patch) + n_blanks), file=sys.stderr)
         return 3
     path = os.path.join(REPO, 'data', 'cities', a.city + '.json')
     doc, rows, dump, shape = cityfile.load(path)
@@ -158,6 +185,18 @@ def main(argv):
         for _id in set(placeid.ids_in(r.get('link'))):
             by_pid.setdefault(_id, []).append(i)
     matched_by_id = 0
+    # 1 Jan: the second half of the identity-note exception. A declared row is confirmed only when
+    # the id it carries is the id its city row's own link states - the page title is the thing that
+    # disagrees, so it cannot be the thing that confirms.
+    for p in noted_rows:
+        _pid = placeid.normalise(p.get('place_id'))
+        hits = by_pid.get(_pid, []) if _pid else []
+        if len(hits) != 1:
+            print('REFUSING: %s is declared identity-noted but its place id matches %d rows in '
+                  'the file by the id those rows state' % (p['name'], len(hits)), file=sys.stderr)
+            return 3
+        print('identity note: %s confirmed by place id %s; its page title names another place'
+              % (p['name'], p['place_id']))
     changed = 0
     already = 0
     replaced = 0
