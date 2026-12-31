@@ -1568,80 +1568,6 @@
   "place_id_note": "id found by name+area search; the row is 'event | venue' and the pre-pipe segment matches the landed h1 (connectors ignored); address carries the row's city"
  },
  {
-  "name": "Rage Cage | Delhi",
-  "city": "Delhi",
-  "country": "India",
-  "area": "Lajpat Nagar",
-  "kind": "activity",
-  "category": "Gaming",
-  "rating": 5.0,
-  "review_count": 285,
-  "veg": "",
-  "price_note": "₹300 per person",
-  "link": "https://www.district.in/events/random-dates-2026-buy-tickets",
-  "source": "district",
-  "last_checked": "2026-12-29",
-  "description": "Rage room where you smash crockery and old electronics, ₹300 per person.",
-  "veg_flag": "",
-  "veg_level": "",
-  "state": "Delhi",
-  "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzB2XrLQUTi1tumrSbvrd-EfUetRGI-1dj6SdWYB1PYKu-l0HRUJFhGWwGWSwllwEQA-c4HTVqYzbLpLVGWjDOUGYcS1dY8X1cpNqD-rjfZoE2Xjc0-dgeXyJsLe4wPKXuQYyA_CjM3wA=w1200-h900-k-no",
-  "lat": 28.5686437,
-  "lng": 77.2451644,
-  "area_clean": "Lajpat Nagar",
-  "hours_week": {
-   "mon": [],
-   "tue": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "wed": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "thu": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "fri": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "sat": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ],
-   "sun": [
-    [
-     "11:00",
-     "21:00"
-    ]
-   ]
-  },
-  "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "district venue page, read directly",
-  "photo_file": "photos/delhi/rage-cage.webp",
-  "photo_source": "district-listing",
-  "credit": "District",
-  "image_license": "",
-  "image_source": "https://www.district.in/events/random-dates-2026-buy-tickets",
-  "place_id_note": "row's own link is a district.in page with no place id in it; the identity evidence is the landed page, recorded above, and it is a different business from the row",
-  "id_hold": "event_at_venue",
-  "landed_h1": "Rage Room Delhi",
-  "landed_address": "2nd floor, L37, Veer Savarkar Marg, above Jawahar Restaurant, Block L, Lajpat Nagar II, Lajpat Nagar, New Delhi, Delhi 110024",
-  "landed_venue_place_id": "0x390ce3e7ef9455fd:0x1165b196f2a0bb94"
- },
- {
   "name": "Rage Room | Delhi",
   "city": "Delhi",
   "country": "India",
@@ -1654,7 +1580,7 @@
   "price_note": "₹500 per person",
   "link": "https://www.district.in/events/rage-room-delhi-2025-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-29",
   "description": "Rage room session with the breakables provided, ₹500 per person.",
   "veg_flag": "",
   "veg_level": "",
@@ -1711,7 +1637,9 @@
   "resolved_place_id": "0x390ce3e7ef9455fd:0x1165b196f2a0bb94",
   "landed_h1": "Rage Room Delhi",
   "landed_address": "\n2nd floor, L37, Veer Savarkar Marg, above Jawahar Restaurant, Block L, Lajpat Nagar II, Lajpat Nagar, New Delhi, Delhi 110024",
-  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area"
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area",
+  "photo_file": "photos/delhi/rage-cage.webp",
+  "photo_source": "district-listing"
  },
  {
   "name": "The Racket Club | West Delhi",

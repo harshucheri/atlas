@@ -53,6 +53,13 @@
    "retired": "Metrocity Sports Club",
    "resolved_place_id": "0x3bc2bfbda9260cf5:0x498a8dfb78b8e8cb",
    "why": "settled on the live read, 31 Dec: the survivor is the Kothrud club at Vishwashanti Marg, Rambaug Colony, and the retired row is a Google page whose own place name is Metrocity Sports and Health Club and whose !1s segment is that same id - one place, two rows. The survivor's district.in link states no id, so the plan names the id the retired row's link carries. 'Metrocity Health Club | Mayur Colony' is a genuine separate branch with its own page, own id and 110 Mayur Colony Rd, and stays a row."
+  },
+  {
+   "city": "delhi",
+   "survivor": "Rage Room | Delhi",
+   "retired": "Rage Cage | Delhi",
+   "resolved_place_id": "0x390ce3e7ef9455fd:0x1165b196f2a0bb94",
+   "why": "live read 31 Dec: both rows resolve to that one id and one address, 2nd floor L37 Veer Savarkar Marg, Lajpat Nagar II, with coordinates about 40 m apart and the same hours. Rage Room is the well-sampled listing, 1,099 reviews against 285, and carries the id itself; 'Rage Cage' describes the same business rather than a second one. Supersedes the event_at_venue hold -08 put on Rage Cage, which said the page was a different business; the live read disproved that."
   }
  ]
 }

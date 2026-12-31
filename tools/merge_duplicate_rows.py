@@ -69,7 +69,10 @@ def merge_one(city, path, doc, dumper, m, logf, dry):
         # with no id at all, and its duplicate is the Google page carrying that id.
         stated = (m.get('resolved_place_id') or '').strip()
         want = placeid.normalise(stated) if stated else ''
-        if not want or want not in {placeid.normalise(i) for i in ids_of(r)}:
+        # The id has to be one the pair already states, on either row: the retired row's link or
+        # the survivor's own resolved_place_id. 31 Dec: Rage Cage's district.in link carries no id
+        # at all and the survivor is the row that holds it.
+        if not want or want not in {placeid.normalise(i) for i in (ids_of(r) | ids_of(s))}:
             raise SystemExit('%s: %r and %r share no place id and the plan names none the retired '
                              'row carries - refusing' % (city, m['survivor'], m['retired']))
         pid, pid_from_plan = stated, True
