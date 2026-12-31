@@ -468,6 +468,13 @@ for pr in d['rows']:
         continue
     if _rid:
         r['resolved_place_id'] = _rid
+    # 31 Dec: a named-empty arriving through the row list, with a note and no week, is the later
+    # answer to a question a hold left open - the same rule the no_table path already applies. Left
+    # alone, the row would carry the hold and the "we found out there is nothing" note together, which
+    # is the contradiction this file keeps having to unpick.
+    if not _has_week and r.get('hours_hold') and (pr.get('hours_note') or pr.get('why')):
+        r.pop('hours_hold', None)
+        cleared_holds += 1
     _existing = bool(r.get('hours_week'))
     _overwrite = (d.get('overwrite') is True
                   or str(d.get('mode') or '').strip().lower() in ('correct', 'overwrite', 'fix'))
