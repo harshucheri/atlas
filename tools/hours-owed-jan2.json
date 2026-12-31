@@ -56,7 +56,7 @@
    "reason": "named-empty on a rendered page with no weekday labels and no status line, and no Add hours prompt either - we found nothing there, but we do not know whether Google carries hours for this place at all",
    "source_patch": "patches/hours-shillong-legacy-14.json",
    "state_in_file": "named_empty",
-   "class": "holiday"
+   "class": "named_empty_doubt"
   },
   {
    "city": "thanesar",
@@ -68,7 +68,7 @@
    "reason": "named-empty on a rendered page with no weekday labels and no status line, and no Add hours prompt either - we found nothing there, but we do not know whether Google carries hours for this place at all",
    "source_patch": "patches/hours-thanesar-legacy-14.json",
    "state_in_file": "named_empty",
-   "class": "holiday"
+   "class": "named_empty_doubt"
   },
   {
    "city": "palermo",
@@ -81,7 +81,7 @@
    "source_patch": "patches/hours-palermo-hold-01.json",
    "state_in_file": "held_needs_human_read",
    "state_note": "the artefact says held_reverify and the file holds named_empty. The palermo hold patch was refused by the applier: reverify is the one class allowed beside a week, and it is refused on a row with no week to doubt, so the hold never landed. The row still needs its re-read; what it is called on the file is named_empty.",
-   "class": "holiday"
+   "class": "suspect_week"
   },
   {
    "city": "bengaluru",
@@ -11261,6 +11261,126 @@
    "source": "patch zaragoza/zaragoza-patch.json + hours build",
    "class": "holiday",
    "state_in_file": "unread"
+  },
+  {
+   "city": "agra",
+   "name": "Tease Me - Rooftop Cafe",
+   "link": "https://www.district.in/dining/agra/tease-me-rooftop-cafe-tajganj",
+   "place_id": "0x39747124819f634b:0x2763df2bb0ff02fb",
+   "owed_date": "2027-01-08",
+   "reason": "a name search for this row landed on 'Tea’se Me - Rooftop Cafe & Bar', not on the row's name, so the week read there cannot be attributed to it; the row's own link carries no place id",
+   "source_patch": "patches/hours-agra-hold-18b.json",
+   "state": "held_needs_human_read",
+   "class": "identity",
+   "state_in_file": "held_needs_human_read"
+  },
+  {
+   "city": "dubai",
+   "name": "Saruq Al Hadid Archaeology Museum",
+   "link": "https://dubaiculture.gov.ae/en/e-services/museum-services--Ticket-Services",
+   "place_id": "0x3e5f436a339a807f:0x8c783e1974049b28",
+   "owed_date": "2027-01-08",
+   "reason": "a name search for this row landed on 'Saruq Al Hadid Archeology Museum', not on the row's name, so the week read there cannot be attributed to it; the row's own link carries no place id",
+   "source_patch": "patches/hours-dubai-hold-18b.json",
+   "state": "held_needs_human_read",
+   "class": "identity",
+   "state_in_file": "held_needs_human_read"
+  },
+  {
+   "city": "goa",
+   "name": "Sinquerim Beach",
+   "link": "https://www.google.com/maps/search/?api=1&query=Sinquerim+Beach&query_place_id=ChIJn5OqQp7BvzsR7YB4KherD64",
+   "place_id": "ChIJn5OqQp7BvzsR7YB4KherD64",
+   "owed_date": "2027-01-08",
+   "reason": "labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
+   "source_patch": "patches/hours-goa-hold-18.json",
+   "state": "held_needs_human_read",
+   "class": "no_week",
+   "state_in_file": "ambiguous: 2 rows"
+  },
+  {
+   "city": "goa",
+   "name": "Vagator Beach",
+   "link": "https://www.google.com/maps/search/?api=1&query=Vagator+Beach&query_place_id=ChIJrwFB_W7pvzsRAxuEMqa-5x8",
+   "place_id": "ChIJrwFB_W7pvzsRAxuEMqa-5x8",
+   "owed_date": "2027-01-08",
+   "reason": "labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
+   "source_patch": "patches/hours-goa-hold-18.json",
+   "state": "held_needs_human_read",
+   "class": "no_week",
+   "state_in_file": "held_empty_table"
+  },
+  {
+   "city": "goa",
+   "name": "Varca Beach",
+   "link": "https://www.google.com/maps/search/?api=1&query=Varca+Beach&query_place_id=ChIJG6mIPJm0vzsRx8faCzC4VU4",
+   "place_id": "ChIJG6mIPJm0vzsRx8faCzC4VU4",
+   "owed_date": "2027-01-08",
+   "reason": "labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
+   "source_patch": "patches/hours-goa-hold-18.json",
+   "state": "held_needs_human_read",
+   "class": "no_week",
+   "state_in_file": "held_empty_table"
+  },
+  {
+   "city": "karnal",
+   "name": "Atal Park",
+   "link": "https://www.google.com/maps/place/Atal+Park/data=!4m7!3m6!1s0x390e700066c2f649:0x81e04dc8ea300db0!8m2!3d29.6987708!4d77.0087744!16s%2Fg%2F1tgyv2d_!19sChIJSfbCZgBwDjkRsA0w6shN4IE?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+   "place_id": "ChIJSfbCZgBwDjkRsA0w6shN4IE",
+   "owed_date": "2027-01-08",
+   "reason": "labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
+   "source_patch": "patches/hours-karnal-hold-18.json",
+   "state": "held_needs_human_read",
+   "class": "no_week",
+   "state_in_file": "held_empty_table"
+  },
+  {
+   "city": "kolkata",
+   "name": "The Grid",
+   "link": "https://www.district.in/dining/kolkata/the-grid-topsia",
+   "place_id": "0x3a027695e9419d71:0xa972056dc2afec61",
+   "owed_date": "2027-01-08",
+   "reason": "labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='Open 24 hours' week_parsed=False",
+   "source_patch": "patches/hours-kolkata-hold-18.json",
+   "state": "held_needs_human_read",
+   "class": "no_week",
+   "state_in_file": "held_empty_table"
+  },
+  {
+   "city": "kolkata",
+   "name": "Trapeze",
+   "link": "https://www.district.in/dining/kolkata/trapeze-1-park-street-area",
+   "place_id": "0x3a027786b4f3c07b:0x696c00624beb2981",
+   "owed_date": "2027-01-08",
+   "reason": "labels=0 labels_complete=False panel_status=incomplete panel_count=0 status_line='' week_parsed=False",
+   "source_patch": "patches/hours-kolkata-hold-18.json",
+   "state": "held_needs_human_read",
+   "class": "no_week",
+   "state_in_file": "held_empty_table"
+  },
+  {
+   "city": "kolkata",
+   "name": "Beans N Bites",
+   "link": "https://www.district.in/dining/kolkata/beans-n-bites-golpark",
+   "place_id": "0x3a0276d4b36affff:0x538601e283bbe75f",
+   "owed_date": "2027-01-08",
+   "reason": "a name search for this row landed on 'Beans & Bites', not on the row's name, so the week read there cannot be attributed to it; the row's own link carries no place id",
+   "source_patch": "patches/hours-kolkata-hold-18b.json",
+   "state": "held_needs_human_read",
+   "class": "identity",
+   "state_in_file": "held_needs_human_read"
+  },
+  {
+   "city": "kolkata",
+   "name": "Cafe I Can Flyy- Tea Kafi",
+   "link": "https://www.district.in/dining/kolkata/cafe-i-can-flyy-tea-kafi-hazra",
+   "place_id": "0x3a02772fb0d7e039:0x4f4c86b1622b8a1a",
+   "owed_date": "2027-01-08",
+   "reason": "a name search for this row landed on 'ICanFlyy Tea Kafi', not on the row's name, so the week read there cannot be attributed to it; the row's own link carries no place id",
+   "source_patch": "patches/hours-kolkata-hold-18b.json",
+   "state": "held_needs_human_read",
+   "class": "identity",
+   "state_in_file": "held_needs_human_read"
   }
  ],
  "row_schema": {
@@ -11283,13 +11403,17 @@
   "consequence": "the per-city counts are the lane's record as reported on 2026-12-29 and cannot be checked against, or driven from, the city files. A job reading only these counts knows which cities and how many, never which rows.",
   "philadelphia": "52 added 2026-12-31 from docs/notes/philadelphia-closeout.md, where the dated re-read is recorded; the row names live only in the photo lane's HOURS-OWED.md, outside the repo, which is why the count is here and the rows are not."
  },
- "total_rows_owed": 1000,
+ "total_rows_owed": 1010,
  "counts_by_class": {
-  "holiday": 997,
-  "resolver_blocked": 3
+  "named_empty_doubt": 2,
+  "suspect_week": 1,
+  "holiday": 994,
+  "resolver_blocked": 3,
+  "identity": 4,
+  "no_week": 6
  },
  "counts_by_date": {
-  "2027-01-08": 3,
+  "2027-01-08": 13,
   "2027-01-02": 997
  },
  "counts_by_state_in_file": {

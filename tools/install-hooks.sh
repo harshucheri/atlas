@@ -7,6 +7,15 @@
 # so the source of truth is tools/hooks/ and this script puts it in place.
 set -e
 cd "$(git rev-parse --show-toplevel)"
+before=$(git config --local core.hooksPath || true)
+if [ -z "$before" ]; then
+  echo "hooksPath: unset (git was using .git/hooks)"
+else
+  echo "hooksPath: was '$before' - replacing it"
+  case "$before" in
+    /dev/null) echo "hooksPath: that is /dev/null, which runs no hooks at all. Anything committed from this"                     "clone went out with every hook switched off and no trace of it." ;;
+  esac
+fi
 git config --local core.hooksPath .git/hooks
 cp tools/hooks/pre-push .git/hooks/pre-push
 chmod +x .git/hooks/pre-push
