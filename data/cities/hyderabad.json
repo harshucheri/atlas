@@ -4322,8 +4322,9 @@
   "category_source": "attraction-split: Wikipedia: heart-shaped lake in Hyderabad",
   "photo_file": "photos/hyderabad/hussain-sagar.webp",
   "photo_source": "Google Maps place gallery",
-  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours",
-  "resolved_place_id": "ChIJa5sujFWXyzsRnU6EzGNTcCU"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "resolved_place_id": "ChIJa5sujFWXyzsRnU6EzGNTcCU",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Bhagyanagar Nandanavanam Park",

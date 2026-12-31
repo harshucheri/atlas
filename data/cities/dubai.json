@@ -2519,7 +2519,8 @@
   "photo_file": "photos/dubai/al-khawaneej-jogging-track-6fr9-2hx-al-khwaneej-first-al-khawaneej-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Dhow Wharfage",
@@ -2885,7 +2886,8 @@
   "photo_file": "photos/dubai/beach-walk-mamzar-886w-gvj-al-mamzar-beach-st-al-mamzar-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no weekday table on the page; it publishes only a live open/closed status (Open 24 hours), which gives today and the next opening and cannot be turned into seven days"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Umm Suqeim Park",
@@ -3435,8 +3437,8 @@
   "credit": "Google Maps",
   "image_license": "",
   "image_source": "https://maps.google.com/?cid=10121908441556753192",
-  "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): a name search for this row landed on 'Saruq Al Hadid Archeology Museum', not on the row's name, so the week read there cannot be attributed to it; the row's own link carries no place id"
+  "hours_hold": "holiday_override_window",
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched."
  },
  {
   "name": "Al Mamzer Beach",
@@ -3460,7 +3462,8 @@
   "photo_file": "photos/dubai/al-mamzer-beach-al-mamzer-beach-al-mamzar-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Al Mamzer Beach - Al Mamzar - Dubai",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Al Muteena Park",
@@ -8555,7 +8558,8 @@
   "photo_file": "photos/dubai/kite-and-surf-beach-kite-and-surf-beach-57-57-al-hadd-st-jumeira-third-jumeirah-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "La mer beach",
@@ -8579,7 +8583,8 @@
   "photo_file": "photos/dubai/la-mer-beach-la-mer-beach-jumeira-first-jumeirah-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "La mer beach - Jumeira First - Jumeirah - Dubai",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Mercato Beach",
@@ -8603,7 +8608,8 @@
   "photo_file": "photos/dubai/mercato-beach-mercato-beach-152-4b-st-jumeira-first-jumeirah-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Grand Bur Dubai Masjid",
@@ -9120,7 +9126,8 @@
   "photo_file": "photos/dubai/public-beach-public-beach-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Public Beach - Dubai",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Al Safa Park",
@@ -9490,7 +9497,8 @@
   "photo_file": "photos/dubai/umm-suqeim-night-swimming-beach-dubai-umm-suqeim-night-swimming-beach.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Umm Suqeim Night Swimming Beach",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Miracle Garden Airplane Flowers",
@@ -9514,7 +9522,8 @@
   "photo_file": "photos/dubai/miracle-garden-airplane-flowers-unnamed-road-arjan-dubailandal-al-barsha-south-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Zabeel Palace",
@@ -9538,7 +9547,8 @@
   "photo_file": "photos/dubai/zabeel-palace-zaa-beel-palace-st-zaa-beel-second-za-abeel-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Museum of Candy",

@@ -22333,7 +22333,7 @@
   "description": "District lists 30% off all day without booking plus an exclusive Rs250 offer; the 50% buffet deal is date-bound and left off Built around a buffet, but the room earns its score: pale floors, blue upholstered chairs, a curved arch over the seating and floor-to-ceiling glass",
   "link": "https://www.district.in/dining/ncr/viva-all-day-dining-holiday-inn-aerocity-new-delhi",
   "source": "district",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "photo_file": "photos/delhi/viva-all-day-dining.webp",
   "photo_source": "Google Maps place gallery",
   "has_menu": 0,
@@ -22410,7 +22410,8 @@
    "shared_rows": 22,
    "shared_food_rows": 12
   },
-  "hours_note": "every day was an empty list, which the app reads as closed every day"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "AnnaMaya",

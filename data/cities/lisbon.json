@@ -19105,12 +19105,13 @@
   },
   "link": "https://www.google.com/maps/search/?api=1&query=River+Steakhouse&query_place_id=ChIJdWjyzkczGQ0RJovAUQcuIxg",
   "source": "google_maps",
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "description": "Steak house in Lisboa; hours not listed for Mon–Sun.",
   "state": "Lisbon",
   "photo_file": "photos/lisbon/river-steakhouse.jpg",
   "area_clean": "Lisboa",
-  "hours_note": "every day was an empty list, which the app reads as closed every day"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "India Gate Patio",

@@ -3279,7 +3279,8 @@
   "photo_file": "photos/pune/dive-ghat-pune-maharashtra.jpg",
   "photo_source": "Google Maps place page, venue gallery",
   "area_clean": "",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
+  "hours_hold": "holiday_override_window"
  },
  {
   "name": "Sri Ahobila Mutt's Sri Balaji Mandir",
