@@ -229,6 +229,18 @@ def main(argv):
         _rec_cls = v.get('blank_class') if isinstance(v, dict) else ''
         tok = reason.split(' ')[0].rstrip(':')
         cls = _rec_cls if _rec_cls in CLASSES else (tok if tok in CLASSES else '')
+        # 31 Dec: a blank with no class is a blank nobody can act on, and until now every blank
+        # applied lost its class because the class was written only into the sidecar record and
+        # never onto the row. Lviv's three came back with no frame_note at all. A blank now carries
+        # its class in the row's own frame_note, and a blank whose class cannot be established is
+        # refused rather than landed: "we removed this frame" without "because" is a hole.
+        if not cls:
+            print('REFUSING: blank %s carries no class this applier knows (%s) - a blank with no '
+                  'class is a blank nobody can act on' % (r['name'], ', '.join(sorted(CLASSES))),
+                  file=sys.stderr)
+            return 3
+        r['frame_note'] = 'blanked: %s - %s' % (cls, reason)
+        changed += 1
         blanks.append({'idx': i, 'link': r.get('link'), 'name': r.get('name'), 'kind': r.get('kind'),
                        'blank_class': cls, 'reason': reason})
 
