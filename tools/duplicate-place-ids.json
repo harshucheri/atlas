@@ -1,0 +1,141 @@
+{
+ "what": "rows sharing one place id inside one city, read off data/cities/*.json on 2026-12-31; the class is small - 3 cities, 8 groups, 16 rows",
+ "rows_total": 91926,
+ "rows_without_any_id": 11033,
+ "cities_with_duplicates": 3,
+ "duplicate_groups": 8,
+ "rows_in_duplicate_groups": 16,
+ "by_city": {
+  "bengaluru": 5,
+  "hyderabad": 2,
+  "mumbai": 1
+ },
+ "detail": {
+  "bengaluru": [
+   {
+    "place_id": "0x3bae1513de710801:0xeb81daa6028a12f7",
+    "rows": [
+     {
+      "index": 31,
+      "name": "Rage Room | Bengaluru",
+      "framed": true
+     },
+     {
+      "index": 210,
+      "name": "Rage Room",
+      "framed": true
+     }
+    ]
+   },
+   {
+    "place_id": "0x3bae17b55c78182f:0xd46d15155f682466",
+    "rows": [
+     {
+      "index": 37,
+      "name": "Fun World Amusement Park | Bengaluru",
+      "framed": false
+     },
+     {
+      "index": 217,
+      "name": "Fun World Amusement Park",
+      "framed": true
+     }
+    ]
+   },
+   {
+    "place_id": "0x3bae47c7ffab735b:0x5e52a4e8d0a84438",
+    "rows": [
+     {
+      "index": 70,
+      "name": "Wonderla Amusement Park | Bangalore",
+      "framed": true
+     },
+     {
+      "index": 256,
+      "name": "Wonderla Amusement Park, Bengaluru",
+      "framed": true
+     }
+    ]
+   },
+   {
+    "place_id": "0x3bae165aa21a41e3:0x7b59797e256f911a",
+    "rows": [
+     {
+      "index": 199,
+      "name": "Jayamahal Park",
+      "framed": true
+     },
+     {
+      "index": 222,
+      "name": "Jayamahal Park (Bengaluru)",
+      "framed": true
+     }
+    ]
+   },
+   {
+    "place_id": "0x3bae1490448f04d1:0x2327c52acbc41ae9",
+    "rows": [
+     {
+      "index": 207,
+      "name": "Tree Park",
+      "framed": true
+     },
+     {
+      "index": 208,
+      "name": "Tree Park, HSR",
+      "framed": true
+     }
+    ]
+   }
+  ],
+  "hyderabad": [
+   {
+    "place_id": "0x3bcb972788b1623d:0x330ffd0af5c649e",
+    "rows": [
+     {
+      "index": 100,
+      "name": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden",
+      "framed": true
+     },
+     {
+      "index": 101,
+      "name": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden Temple)",
+      "framed": true
+     }
+    ]
+   },
+   {
+    "place_id": "0x3bcb9697426fa711:0x804ba10ecbcdd1f5",
+    "rows": [
+     {
+      "index": 223,
+      "name": "Qutub Shahi Tombs",
+      "framed": true
+     },
+     {
+      "index": 231,
+      "name": "Qutb Shahi Tombs",
+      "framed": true
+     }
+    ]
+   }
+  ],
+  "mumbai": [
+   {
+    "place_id": "0x3be7c7c8ac3720db:0x96250075b4db6a9a",
+    "rows": [
+     {
+      "index": 22,
+      "name": "KidZania | Mumbai",
+      "framed": true
+     },
+     {
+      "index": 23,
+      "name": "KidZania Mumbai Open House",
+      "framed": true
+     }
+    ]
+   }
+  ]
+ }
+}
