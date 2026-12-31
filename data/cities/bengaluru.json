@@ -1110,7 +1110,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "VMK TENNIS ACADEMY",
+  "landed_address": "12th Cross Rd, near shirdi sai ram temple, Pragathi Layout, Doddanekundi, Doddanekkundi, Bengaluru, Karnataka 560037",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Play O'Clock - Kids & Toddler Play Area | Bengaluru",
@@ -1373,7 +1376,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "Nisha Millets Swimming Academy @Basecamp BCU",
+  "landed_address": "Swimming Pool @ Bengaluru City University, Palace Road, Ambedkar Veedhi, Blore 560001, Bengaluru, Karnataka 560009",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "ActFit Arena (Swimming)",
@@ -2438,7 +2444,11 @@
   "photo_source": "Google Maps or district.in venue gallery",
   "area_clean": "Jakkuru",
   "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): the page claims permanently closed (the place page says \"Permanently closed\" and gives no week; held for the reopening watch, which checks the venue's own booking or District page before any closure is written); no closure verdict is written from a page alone - the reopening watch checks the venue's own listing before the flag is set"
+  "hours_note": "held (needs_human_read): the page claims permanently closed (the place page says \"Permanently closed\" and gives no week; held for the reopening watch, which checks the venue's own booking or District page before any closure is written); no closure verdict is written from a page alone - the reopening watch checks the venue's own listing before the flag is set",
+  "resolved_place_id": "0x3bae17da89906c61:0xa787e9bd2eae83",
+  "landed_h1": "Tennis Infinity Bangalore",
+  "landed_address": "Jakkur Main Rd, Jakkuru, Bengaluru, Karnataka 560064",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "7Padel | Depot 18",
@@ -2699,7 +2709,11 @@
    ]
   },
   "hours_source": "district",
-  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/gameon-pro-sports-turf-kalkere-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/gameon-pro-sports-turf-kalkere-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged.",
+  "resolved_place_id": "0x3bae11464996a67b:0x906a12d38bef3d67",
+  "landed_h1": "GameOn Pro Sports Turf - Football | Box cricket | Hockey",
+  "landed_address": "Kalkere Main Rd, near veeranjaneya temple, Kalkere, Bengaluru, Karnataka 560113",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Yash Sports Arena",
@@ -2768,7 +2782,11 @@
    ]
   },
   "hours_source": "district",
-  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/yash-sports-arena-new-kalkere-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/yash-sports-arena-new-kalkere-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged.",
+  "resolved_place_id": "0x3bae11f496397e07:0xb5b51309803ceb41",
+  "landed_h1": "Yash sports arena",
+  "landed_address": "beerashwara residential apartment, 434/1, 3rd B Cross Rd, Gopalappa Layout, NRI Layout, Bengaluru, Karnataka 560016",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "The Grid | Kalyan Nagar",
@@ -3004,7 +3022,11 @@
    ]
   },
   "hours_source": "district",
-  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/dawn-of-aqua-warriors-kalyan-nagar-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/dawn-of-aqua-warriors-kalyan-nagar-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged.",
+  "resolved_place_id": "0x3bae172ffb003c77:0x1fda2563e979cad1",
+  "landed_h1": "Dawn of the Aqua Warriors",
+  "landed_address": "6th B Main Rd, Chellikere, HRBR Layout 2nd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Adventure Picnic at Rocksport Kanakpura",
@@ -5492,7 +5514,11 @@
   "photo_source": "Google Maps or district.in venue gallery",
   "area_clean": "Thanisandra",
   "hours_hold": "identity",
-  "hours_note": "held (identity): the row's link is another provider with no place id and the name search landed on a page whose h1 does not carry the row name, so the venue is not proven to be this row - needs a human read before any week is written"
+  "hours_note": "held (identity): the row's link is another provider with no place id and the name search landed on a page whose h1 does not carry the row name, so the venue is not proven to be this row - needs a human read before any week is written",
+  "resolved_place_id": "0x3bae19abb727bb07:0x74d05ffb3bb6610",
+  "landed_h1": "Hive Club",
+  "landed_address": "Shivram Karan Nagar Post, Hive Club, Thanisandra Main Rd, Thanisandra, Bengaluru, Karnataka 560077",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Play Arena | Bengaluru",
@@ -13298,7 +13324,11 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "resolved_place_id": "0x3bae6bfa534cecc9:0xfed511c5dab30ac6",
+  "landed_h1": "Titan World - Electronic City, Bengaluru",
+  "landed_address": "Bus Stop, No 2335/185, Neeladri Rd, opposite Neeladri Nagar, Neeladri Nagar, Electronic City Phase I, Electronic City, Doddathoguru, Karnataka 560100",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Shri Krishna Swamy Temple",
@@ -14803,7 +14833,11 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "resolved_place_id": "0x3bae17128c2a5bd9:0x2adad0287801971a",
+  "landed_h1": "Neon Market",
+  "landed_address": "3798, 7th Main Rd, Motappapalya, Indiranagar, Bengaluru, Karnataka 560008",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Rage Room",
@@ -22276,7 +22310,11 @@
   "source": "district",
   "hours_hold": "identity",
   "hours_note": "held (identity): the row's link is another provider with no place id and the name search landed on a page whose h1 does not carry the row name, so the venue is not proven to be this row - needs a human read before any week is written",
-  "last_checked": "2026-12-31"
+  "last_checked": "2026-12-31",
+  "resolved_place_id": "0x3bae6d01a5a22b95:0x60ce0f97b40602ef",
+  "landed_h1": "Jus Jumpin || Kids Activity, Soft Play Zone & Birthday Party Zone",
+  "landed_address": "Shop No. SF-02A, M5 Ecity Mall, Jus Jumpin, 2nd Floor, Hosur Rd, opposite to Veerasandra Industrial Area, Phase II, Electronic City, Hebbagodi, Karnataka 560100",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "file": "bengaluru.json",

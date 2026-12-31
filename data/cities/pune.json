@@ -1012,7 +1012,11 @@
   "state": "Maharashtra",
   "photo_file": "photos/pune/bluewater-sports-academy.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Pashan"
+  "area_clean": "Pashan",
+  "resolved_place_id": "0x3bc2bf82f31b8939:0x30f40c799f3d1319",
+  "landed_h1": "Bluewater Sports Academy",
+  "landed_address": "131/2, Baner - Pashan Link Rd, opposite Kubera Bahaar Bungalow Society, Pashan, Pune, Maharashtra 411021",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Kokate Sports Academy",
@@ -1039,7 +1043,11 @@
   "credit": "District",
   "image_license": "",
   "image_source": "https://www.district.in/play/kokate-sports-academy-pashan-pune-slots-booking",
-  "place_link": "https://www.google.com/maps/place/Kokate_Sports_Academy/data=!4m7!3m6!1s0x3bc2bf4d8797b6d3:0x371c01edddd91cf8!8m2!3d18.5394459!4d73.7870205!16s%2Fg%2F11r4k_v_lk"
+  "place_link": "https://www.google.com/maps/place/Kokate_Sports_Academy/data=!4m7!3m6!1s0x3bc2bf4d8797b6d3:0x371c01edddd91cf8!8m2!3d18.5394459!4d73.7870205!16s%2Fg%2F11r4k_v_lk",
+  "resolved_place_id": "0x3bc2bf4d8797b6d3:0x371c01edddd91cf8",
+  "landed_h1": "Kokate_Sports_Academy",
+  "landed_address": "Balaji Mandir Road, Pashan Sus Rd, Jai Bhavani Nagar, Pashan, Pune, Maharashtra 411021",
+  "place_id_note": "id from the page the row's name+area search landed on; the page's h1 renders the name with underscores, which the identity normalisation now treats as separators"
  },
  {
   "name": "Sunny Sports Complex",
@@ -1062,7 +1070,11 @@
   "state": "Maharashtra",
   "photo_file": "photos/pune/sunny-sports-complex.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Pashan"
+  "area_clean": "Pashan",
+  "resolved_place_id": "0x3bc2bf18e84ddb41:0x5ac5fd12a55aa1de",
+  "landed_h1": "Sunny Sports Complex",
+  "landed_address": "Ward No. 8, Someshwarwadi, Pashan, Pune, Maharashtra 411021",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "The Life Sports",
@@ -1108,7 +1120,11 @@
   "state": "Maharashtra",
   "photo_file": "photos/pune/aditya-sports-academy.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Pashan"
+  "area_clean": "Pashan",
+  "resolved_place_id": "0x3bc2bee86f5c4ee1:0x2c0363f4ab9bc75",
+  "landed_h1": "Aditya Sports Academy",
+  "landed_address": "GQRR+98P, 116/3/1, Sus - Pashan Rd, near shubh tej mangal karyalay, behind SBI bank, Jai Bhavani Nagar, Pashan, Pune, Maharashtra 411021",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Ministry of Esports",
@@ -1184,7 +1200,11 @@
   "credit": "District",
   "image_license": "",
   "image_source": "https://www.district.in/play/kridangan-turf-badminton-punawale-pimprichinchwad-slots-booking",
-  "place_link": "https://www.google.com/maps/place/Kridangan+Turf+%26+Badminton/data=!4m7!3m6!1s0x3bc2b92a9d3ce5d5:0x8a8cbd85f052c449!8m2!3d18.6022506!4d73.7815716!16s%2Fg%2F11txfm5gkm"
+  "place_link": "https://www.google.com/maps/place/Kridangan+Turf+%26+Badminton/data=!4m7!3m6!1s0x3bc2b92a9d3ce5d5:0x8a8cbd85f052c449!8m2!3d18.6022506!4d73.7815716!16s%2Fg%2F11txfm5gkm",
+  "resolved_place_id": "0x3bc2b92a9d3ce5d5:0x8a8cbd85f052c449",
+  "landed_h1": "Kridangan Turf & Badminton",
+  "landed_address": "Sr 31 Shivraj Nagar Rahatani Pimple Saudagar Near Wakad Pimpri Chinchwad Aundh Ravet Hinjewadi BRTS Road, Baner Sangavi Road, near Kalewadi Phata, Punawale, Pimpri-Chinchwad, Maharashtra 411017",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Flying Pandaa Theme Park | Katraj",
@@ -3988,7 +4008,11 @@
   "photo_file": "photos/pune/pune-equestrians.webp",
   "photo_source": "Google Maps venue gallery",
   "area_clean": "",
-  "source": "district"
+  "source": "district",
+  "resolved_place_id": "0x3bc2c40f2dca48df:0xe1d86436c75d9fcb",
+  "landed_h1": "Pune Equestrians",
+  "landed_address": "Wagholi, Gat No.1432, Wagholi, Diamond Water Park Rd, behind Akash Hotel, Pune, Maharashtra 412207",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "file": "pune.json",
@@ -4016,7 +4040,11 @@
   "source": "district",
   "photo_note": "Frameless, and not a photo gap: a district.in event page whose only image is a 144x144 placeholder graphic. No venue photograph on the page, on either CDN.",
   "last_checked": "2026-12-29",
-  "place_link": "https://www.google.com/maps/place/PUNO+Advance+Pune+-+Bowling+in+Pune+%7C+Vr+Games+%7C+Best+Gaming+Zone+%7C+Entertainment+Park+in+Pune/data=!4m7!3m6!1s0x3bc2c14695846aa5:0xbafdd2c4218d9c9c!8m2!3d18.5622813!4d73.9171275!16s%2Fg%2F11v03z9t96"
+  "place_link": "https://www.google.com/maps/place/PUNO+Advance+Pune+-+Bowling+in+Pune+%7C+Vr+Games+%7C+Best+Gaming+Zone+%7C+Entertainment+Park+in+Pune/data=!4m7!3m6!1s0x3bc2c14695846aa5:0xbafdd2c4218d9c9c!8m2!3d18.5622813!4d73.9171275!16s%2Fg%2F11v03z9t96",
+  "resolved_place_id": "0x3bc2c14695846aa5:0xbafdd2c4218d9c9c",
+  "landed_h1": "PUNO Advance Pune - Bowling in Pune | Vr Games | Best Gaming Zone | Entertainment Park in Pune",
+  "landed_address": "3rd floor, Phoenix Avenue Of Stars, Phoenix Road, Clover Park, Viman Nagar, Pune, Maharashtra 411014",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "file": "pune.json",
@@ -4054,7 +4082,11 @@
   "image_license": "",
   "image_source": "https://www.district.in/events/play-n-learn-phoenix-mall-of-the-millennium-pune-may-2025-buy-tickets",
   "last_checked": "2026-12-29",
-  "place_link": "https://www.google.com/maps/place/Play+%27N%27+Learn+Phoenix+Mall+of+Millennium/data=!4m7!3m6!1s0x3bc2bb6a97047657:0xa8c74ea05382f7f2!8m2!3d18.5997788!4d73.757163!16s%2Fg%2F11wfl6psg_"
+  "place_link": "https://www.google.com/maps/place/Play+%27N%27+Learn+Phoenix+Mall+of+Millennium/data=!4m7!3m6!1s0x3bc2bb6a97047657:0xa8c74ea05382f7f2!8m2!3d18.5997788!4d73.757163!16s%2Fg%2F11wfl6psg_",
+  "resolved_place_id": "0x3bc2bb6a97047657:0xa8c74ea05382f7f2",
+  "landed_h1": "Play 'N' Learn Phoenix Mall of Millennium",
+  "landed_address": "Mall of the Millennium, 41-42, Shankar Kalat Nagar, Wakad, Pune, Pimpri-Chinchwad, Maharashtra 411057",
+  "place_id_note": "id from the page the row's own link or its name+area search landed on; h1 and address recorded on the row"
  },
  {
   "name": "Prisha Greenfield Multi Cuisine Restaurant",
