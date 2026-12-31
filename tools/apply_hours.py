@@ -516,6 +516,15 @@ for entry in d.get('no_table') or []:
         if not reason:
             print('no_table entry carries no reason, skipped: %r' % (nm or _p or _l)[:60])
             continue
+        # 31 Dec, main's rule after Chennai: every named-empty carries a class. A named-empty with
+        # no class is a row nobody can group a year from now, and one with the wrong class is worse
+        # because it looks answerable - so the batch stops before writing rather than leaving the
+        # row unclassed. A plain string entry cannot carry one, which is why this is the dict path.
+        if not (entry.get('class') or entry.get('blank_class')):
+            raise SystemExit('%s: a named-empty with no class. Every named-empty names its class - '
+                             'no_week_published, open_access_land, or another from the list - because the '
+                             'class is what lets a later pass act on the row instead of re-reading it'
+                             % (nm or _p or _l))
         if _p:
             hits = [r for r in doc if _ident(r.get('link')) == _p
                     or (r.get('resolved_place_id') or '').strip() == _p]
