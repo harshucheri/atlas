@@ -62,7 +62,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "photo_note": "Frameless. The district.in event gallery is promo composites with text overlays (jet ski + Burj Al Arab + price strap) and open-water shots from the water; nothing on the page photographs the operator's jetty or base, so there is no frame of the venue itself."
+  "photo_note": "Frameless. The district.in event gallery is promo composites with text overlays (jet ski + Burj Al Arab + price strap) and open-water shots from the water; nothing on the page photographs the operator's jetty or base, so there is no frame of the venue itself.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Popeye Jetski'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Popeye Jetski",
+  "landed_address": "Main Entrance - Fishing Harbour 2, Umm Suqueim 1 - Jumeirah 4 - Dubai - United Arab Emirates"
  },
  {
   "name": "2-Seater Jet Ski (30 mins) + 2-Seater Jet Car (20 mins) - for 2 guests",
@@ -83,7 +87,11 @@
   "veg_flag": "",
   "veg_level": "",
   "state": "Dubai",
-  "photo_note": "Frameless. All gallery frames are the jet ski and jet car on open water with the skyline behind: the activity, not the place. No dock, base or counter appears."
+  "photo_note": "Frameless. All gallery frames are the jet ski and jet car on open water with the skyline behind: the activity, not the place. No dock, base or counter appears.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Day and Night Watersports Dubai | Jet Ski & Jet Car Experience'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Day and Night Watersports Dubai | Jet Ski & Jet Car Experience",
+  "landed_address": "Fishing Harbour - Jumeira St - Umm Suqeim 2 - Dubai - United Arab Emirates"
  },
  {
   "name": "Topgolf",
@@ -155,7 +163,11 @@
   "image_license": "",
   "image_source": "https://www.district.in/events/topgolf-dubai-super-buy-tickets",
   "place_link": "https://www.google.com/maps/place/Topgolf+Dubai/data=!4m7!3m6!1s0x3e5f6d2fcd0ae3f7:0x87b8c1e5d2e5afb4!8m2!3d25.081933!4d55.1612123!16s%2Fg%2F11h4rtkz2h",
-  "km_from_city_centre": 14.7
+  "km_from_city_centre": 14.7,
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Topgolf Dubai'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Topgolf Dubai",
+  "landed_address": "Al Thanyah Third - Emirates Hills 2 - Dubai - United Arab Emirates"
  },
  {
   "name": "Loco Bear",
@@ -226,7 +238,10 @@
    "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01MAPBJ3VK0FZ6AZ6QCNQRR1BJ.jpg"
   ],
   "place_link": "https://www.google.com/maps/place/Loco+Bear+Dubai+-+The+Ultimate+Entertainment+Hub/data=!4m7!3m6!1s0x3e5f697009457d01:0xf6aff5f10c6fd2d3!8m2!3d25.1407059!4d55.2595374!16s%2Fg%2F11vf1n28ln",
-  "km_from_city_centre": 3.4
+  "km_from_city_centre": 3.4,
+  "resolved_place_id": "0x3e5f697009457d01:0xf6aff5f10c6fd2d3",
+  "landed_h1": "Loco Bear Dubai - The Ultimate Entertainment Hub",
+  "landed_address": "Al Qouz Ind.second - Al Quoz - Dubai - United Arab Emirates"
  },
  {
   "name": "Trampo Extreme | Dubai Mall",
@@ -296,7 +311,11 @@
    "https://cdn.district.in/events/cd-media/image/upload/v1754341098/ibfmf8ioblwyhs4yopab.jpg"
   ],
   "place_link": "https://www.google.com/maps/place/Trampo+The+Dubai+Mall/data=!4m7!3m6!1s0x3e5f6993c035593d:0x23046370bb0a86a8!8m2!3d25.1968041!4d55.2811884!16s%2Fg%2F11h94m18_2",
-  "km_from_city_centre": 3.2
+  "km_from_city_centre": 3.2,
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Trampo The Dubai Mall'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Trampo The Dubai Mall",
+  "landed_address": "The Dubai Mall, Near Reel Cinema, Parking Level 10 - Dubai - United Arab Emirates"
  },
  {
   "name": "Golf, Beverages and 2-course set menu at Swingers",
@@ -323,7 +342,11 @@
   "image_license": "",
   "image_source": "https://www.district.in/events/2-course-menu-chefs-selection-with-glass-of-wine-or-mocktail-and-round-of-crazy-golf-106105-buy-tickets",
   "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): identity and hours both unresolved, and this is not a calendar hold: hours never resolved - the browser lease was blocking the resolver on 2026-12-29, and the row links to the venue's own booking page so there is no Google place id to fall back on; not a calendar hold. The row's own link is its only identifier, so there is no place id to write on it"
+  "hours_note": "held (needs_human_read): identity and hours both unresolved, and this is not a calendar hold: hours never resolved - the browser lease was blocking the resolver on 2026-12-29, and the row links to the venue's own booking page so there is no Google place id to fall back on; not a calendar hold. The row's own link is its only identifier, so there is no place id to write on it",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Swingers Crazy Golf - Dubai'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Swingers Crazy Golf - Dubai",
+  "landed_address": "Bluewaters Island - Dubai - United Arab Emirates"
  },
  {
   "name": "Kayaking Experience",
@@ -388,7 +411,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "photo_note": "Frameless. Gallery is open-water kayak shots at sunset and a promo composite; the launch point or base is not photographed."
+  "photo_note": "Frameless. Gallery is open-water kayak shots at sunset and a promo composite; the launch point or base is not photographed.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Crystal Clear Watersports'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Crystal Clear Watersports",
+  "landed_address": "665V+XQH First - 184 4C Street - Jumeirah - Dubai - United Arab Emirates"
  },
  {
   "name": "Tandem Skydive - The Palm Drop Zone",
@@ -453,7 +480,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "photo_note": "Frameless. Gallery is promo composites with text and open-sky freefall frames. The drop zone building and kit-up area, which would show the place, are not on the page."
+  "photo_note": "Frameless. Gallery is promo composites with text and open-sky freefall frames. The drop zone building and kit-up area, which would show the place, are not on the page.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Skydive Dubai'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Skydive Dubai",
+  "landed_address": "Al Seyahi St - Dubai Harbour - Dubai - United Arab Emirates"
  },
  {
   "name": "Beer Flight Tasting Experience at BrewDog",
@@ -518,7 +549,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "photo_note": "Frameless. Gallery is one promo composite with text, a close-up of tasting glasses and a table shot; no frame shows the bar room or the frontage."
+  "photo_note": "Frameless. Gallery is one promo composite with text, a close-up of tasting glasses and a table shot; no frame shows the bar room or the frontage.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'BrewDog Bluewaters'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "BrewDog Bluewaters",
+  "landed_address": "Bluewaters Island - Dubai - United Arab Emirates"
  },
  {
   "name": "Golf and Beverages at Swingers",
@@ -583,7 +618,11 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/events/round-of-crazy-golf-and-3-drinks-per-person-choice-of-wine-cocktail-or-mocktail-106112-buy-tickets"
+  "image_source": "https://www.district.in/events/round-of-crazy-golf-and-3-drinks-per-person-choice-of-wine-cocktail-or-mocktail-106112-buy-tickets",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Swingers Crazy Golf - Dubai'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Swingers Crazy Golf - Dubai",
+  "landed_address": "Bluewaters Island - Dubai - United Arab Emirates"
  },
  {
   "name": "Food, Drinks & Play at BrewDog",
@@ -653,7 +692,11 @@
   "photo_source": "district-listing",
   "credit": "District",
   "image_license": "",
-  "image_source": "https://www.district.in/events/food-drinks-play-1-beer-flight-taster-per-person-2-course-menu-and-1-game-of-bowling-or-darts-10613"
+  "image_source": "https://www.district.in/events/food-drinks-play-1-beer-flight-taster-per-person-2-course-menu-and-1-game-of-bowling-or-darts-10613",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'BrewDog Bluewaters'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "BrewDog Bluewaters",
+  "landed_address": "Bluewaters Island - Dubai - United Arab Emirates"
  },
  {
   "name": "Kidzania Dubai",
@@ -723,7 +766,10 @@
    "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPF8XoC3tUkP5N4kvWLSI-FSrQCNPbdK9WBF3lKD_ZHsMn-GVyixpDomYYLR86A4ceN8FPkag8ZZDmT0yjuihRTDB65bhLUCq3D5brSco0dQQRaKB5vmCf7zhLXvublNGFmBPSRf76uqJw=w400"
   ],
   "place_link": "https://www.google.com/maps/place/KidZania+Dubai/data=!4m7!3m6!1s0x3e5f6828570a298b:0x26836c325165dc3c!8m2!3d25.195074!4d55.2800733!16s%2Fg%2F12m91s4l0",
-  "km_from_city_centre": 3.0
+  "km_from_city_centre": 3.0,
+  "resolved_place_id": "0x3e5f6828570a298b:0x26836c325165dc3c",
+  "landed_h1": "KidZania Dubai",
+  "landed_address": "Kidzania®، The Dubai Mall - Financial Ctr St - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates"
  },
  {
   "name": "Jet Car Experience | Rayna Tours",
@@ -788,7 +834,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "photo_note": "Frameless. Gallery is jet cars on open water only; the operator's base is not shown."
+  "photo_note": "Frameless. Gallery is jet cars on open water only; the operator's base is not shown.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Jetcar dubai'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Jetcar dubai",
+  "landed_address": "Marasi Drive - Umm Suqeim First - Umm Suqeim 1 - Dubai - United Arab Emirates"
  },
  {
   "name": "Jet Ski Experiences Dubai Harbour | Rayna Tours",
@@ -853,7 +903,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "photo_note": "Frameless. Gallery is jet skis on open water with the marina skyline; the harbour base and its counter are not photographed."
+  "photo_note": "Frameless. Gallery is jet skis on open water with the marina skyline; the harbour base and its counter are not photographed.",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Popeye Jetski'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Popeye Jetski",
+  "landed_address": "Main Entrance - Fishing Harbour 2, Umm Suqueim 1 - Jumeirah 4 - Dubai - United Arab Emirates"
  },
  {
   "name": "Dubai Ice Rink",
@@ -923,7 +977,10 @@
    "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQXfgpKHmQ41qLhRt7f1qNl78lmsMu7Xy9cueawSoduOqqOzxDLEWrvWWbnyi76p5xUJno9-22EKWwrxSv7GUenXC0mQ1DPuhxcfooy_F9dbkA4KLG2EjksmF07OGK9Udu6AO64Qbwj4Y=w400",
    "https://lh3.googleusercontent.com/grass-cs/AL4_8Wga8Jf7TwqMeh8LyCbhbTgqb-dVYv5j-YRbxzl4I7h5hhK1cyHqrSFn0I01wjGX30zD7aD4TITQGyhj31NfRg_21_m4P9OK4rGStO9lqYIHyZ9UUvLRZD8CaI0uYmsNS8t_YohJtXRfFGp3=w400"
   ],
-  "place_link": "https://www.google.com/maps/place/Dubai+Ice+Rink/data=!4m7!3m6!1s0x3e5f682819fd8bd1:0x7b34af216060dfe6!8m2!3d25.196355!4d55.2798217!16s%2Fg%2F11r8xntjk"
+  "place_link": "https://www.google.com/maps/place/Dubai+Ice+Rink/data=!4m7!3m6!1s0x3e5f682819fd8bd1:0x7b34af216060dfe6!8m2!3d25.196355!4d55.2798217!16s%2Fg%2F11r8xntjk",
+  "resolved_place_id": "0x3e5f682819fd8bd1:0x7b34af216060dfe6",
+  "landed_h1": "Dubai Ice Rink",
+  "landed_address": "Dubai Mall - Unit GF - 207 - Financial Ctr St - next to Ice Rink - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates"
  },
  {
   "name": "Kids HQ",
@@ -992,7 +1049,10 @@
   "imgs": [
    "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8NWRZ78ZTV7WJ7QA0XEJS7G.png"
   ],
-  "place_link": "https://www.google.com/maps/place/Kids+HQ+-+Kids+Play+Area+%26+Birthday+Venue/data=!4m7!3m6!1s0x3e5f6bfdf26a16e3:0xd4f59cf3f365e2f!8m2!3d25.106192!4d55.2263537!16s%2Fg%2F11b6gr_d_6"
+  "place_link": "https://www.google.com/maps/place/Kids+HQ+-+Kids+Play+Area+%26+Birthday+Venue/data=!4m7!3m6!1s0x3e5f6bfdf26a16e3:0xd4f59cf3f365e2f!8m2!3d25.106192!4d55.2263537!16s%2Fg%2F11b6gr_d_6",
+  "resolved_place_id": "0x3e5f6bfdf26a16e3:0xd4f59cf3f365e2f",
+  "landed_h1": "Kids HQ - Kids Play Area & Birthday Venue",
+  "landed_address": "Umm Suqeim St - Al Barsha Second - Dubai - United Arab Emirates"
  },
  {
   "name": "Adventure Zone | Galleria Mall",
@@ -1060,7 +1120,10 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "place_link": "https://www.google.com/maps/place/Adventure+Zone/data=!4m7!3m6!1s0x3e5f6bcb28dd2a71:0x87587ab2781a2961!8m2!3d25.0989154!4d55.2009763!16s%2Fg%2F11lgt5yjtf"
+  "place_link": "https://www.google.com/maps/place/Adventure+Zone/data=!4m7!3m6!1s0x3e5f6bcb28dd2a71:0x87587ab2781a2961!8m2!3d25.0989154!4d55.2009763!16s%2Fg%2F11lgt5yjtf",
+  "resolved_place_id": "0x3e5f6bcb28dd2a71:0x87587ab2781a2961",
+  "landed_h1": "Adventure Zone",
+  "landed_address": "Ground Floor, The Galleria Mall Al Barsha, Besides Barsha Pond Park - Dubai - United Arab Emirates"
  },
  {
   "name": "Al Safa Park 2",
@@ -3191,7 +3254,11 @@
   "photo_file": "photos/dubai/al-seef-and-souk-al-seef-al-fahidi-and-bur-dubai.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Al Fahidi and Bur Dubai",
-  "source_detail": "Dubai: things to do"
+  "source_detail": "Dubai: things to do",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Souk Al Seef by Dubai Retail'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Souk Al Seef by Dubai Retail",
+  "landed_address": "7873+RP9 7873 + RP9 - Al Seef St - Umm Hurair First - Al Hamriya - Dubai - United Arab Emirates"
  },
  {
   "name": "Al Shindagha Museum",
@@ -7958,7 +8025,11 @@
   "photo_file": "photos/dubai/kite-beach-jumeirah-and-umm-suqeim.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "Jumeirah and Umm Suqeim",
-  "source_detail": "Dubai: things to do"
+  "source_detail": "Dubai: things to do",
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Umm Suqeim 1 Beach'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Umm Suqeim 1 Beach",
+  "landed_address": "Kite beach - Dubai - United Arab Emirates"
  },
  {
   "name": "Jumeirah Mosque visit",
