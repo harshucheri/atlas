@@ -460,6 +460,13 @@ for pr in d['rows']:
         continue
     _hold = str(pr.get('hold') or pr.get('hold_kind') or '').strip()
     if _hold:
+        # 31 Dec, batch 29: the lane sent two kinds under names this side had not seen, and both are
+        # kinds that already exist. 'holiday_override' is the window hold batch 27 used in full; five
+        # Manchester rows arrived as 'needs_review' with the why saying panel status incomplete and zero
+        # labels, which is incomplete_label_set. Aliased rather than added, because two names for one
+        # state is how a hold stops being groupable.
+        _hold = {'holiday_override': 'holiday_override_window',
+                 'needs_review': 'incomplete_label_set'}.get(_hold, _hold)
         if _hold in ('closure_permanent', 'closure_temporary'):
             # 31 Dec, Bengaluru: a closure claim from a page is evidence, not a verdict. The flag is
             # the reopening watch's, written through tools/apply_closed_flag.py on a second source -
