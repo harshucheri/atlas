@@ -81,7 +81,10 @@ def main(argv):
             already += 1
             continue
         r['closed'] = True
-        r['closed_note'] = why
+        # 31 Dec: the evidence goes in hours_note, which the app already has and does not render.
+        # A new field is only real if the app reads it - three lanes produced closed, closed_state
+        # and permanently_closed for one fact tonight, and none of them rendered.
+        r['hours_note'] = why
         changed += 1
         print('  closed: %s | %s' % (r['name'], why[:90]))
 

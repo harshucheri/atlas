@@ -78,7 +78,12 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # no note is ambiguous between held and never read, and those are the two states
             # that most need telling apart: one deserves a re-read first and the other does not.
             # `hold` names the kind, `why` says what was seen. The row carries both.
-            'hold'}
+            'hold',
+            # 31 Dec: the closure flag. The app reads row.closed === true and renders "Closed
+            # permanently", so the field is a boolean and nothing else spells it. It goes one way:
+            # a patch may set it, never clear it, because a reopening is the reopening watch's
+            # decision. The evidence travels in hours_note.
+            'closed'}
 # The kinds a hold may be. A hold whose kind is not on this list is refused rather than
 # written, for the same reason an unrecognised patch key is: a hold nobody can group is a
 # silence with a label on it, and the whole point of the field is that it can be counted.
@@ -298,6 +303,22 @@ for pr in d['rows']:
     # A held row ships no week and says why. It is written before the anchor test, because a
     # hold is a statement about a row rather than a fill: refusing an unanchored hold would
     # turn the one outcome that needs no identity into the one that is silently skipped.
+    # The closure flag, before anything else: a row that has shut does not need a week, and the
+    # app takes it out of the list on this boolean alone.
+    if 'closed' in pr:
+        if pr.get('closed') is not True:
+            raise SystemExit('%s: closed=%r - the flag goes one way. False to true on evidence; a '
+                             'reopening is the reopening watch\'s decision, not a patch\'s'
+                             % (r.get('name') or pr.get('link'), pr.get('closed')))
+        if not r.get('closed'):
+            r['closed'] = True
+            touched += 1
+        _cw = str(pr.get('why') or pr.get('hours_note') or '').strip()
+        if _cw:
+            r['hours_note'] = _cw
+            touched += 1
+        applied += 1
+        continue
     _hold = str(pr.get('hold') or '').strip()
     if _hold:
         if _hold not in HOLD_KINDS:
