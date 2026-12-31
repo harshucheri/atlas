@@ -204,9 +204,15 @@ def main(argv):
             print('REFUSING: blank row already framed: %s' % r['name'], file=sys.stderr)
             return 3
         reason = v if isinstance(v, str) else (v.get('reason') or '')
+        # The class is read from the record when the record names one, and from the reason's first
+        # token only as a fallback. Graz's blanks carry blank_class and a reason written as a
+        # sentence, so deriving from the reason threw the class away and recorded an empty string -
+        # a blank with no class is a blank nobody can group.
+        _rec_cls = v.get('blank_class') if isinstance(v, dict) else ''
         tok = reason.split(' ')[0].rstrip(':')
+        cls = _rec_cls if _rec_cls in CLASSES else (tok if tok in CLASSES else '')
         blanks.append({'idx': i, 'link': r.get('link'), 'name': r.get('name'), 'kind': r.get('kind'),
-                       'blank_class': tok if tok in CLASSES else '', 'reason': reason})
+                       'blank_class': cls, 'reason': reason})
 
     if matched_by_id:
         print('%d row(s) matched by place id where the patch link is not the file link verbatim'
