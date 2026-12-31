@@ -25,6 +25,9 @@ It refuses the whole run rather than skipping a row, so a city cannot come out h
   - a patch row that does not match exactly one row in its city file, by link AND by name both;
   - a patch row whose row already carries a resolved_place_id - an overwrite is not a repair;
   - a row named in a hold patch and in an id patch in the same run;
+  - a hold row that matches no row, or more than one row, in the city its patch names.
+    A hold patch carries applies_to, so a venue that sits in two overlapping city files is
+    resolved inside its own file rather than refused over a cross-file twin.
   - a patch whose own counts do not add up (see check_counts), the same standard apply_hours holds;
   - a row whose id is already on another row in the same city, which would make two rows one place.
 
@@ -182,6 +185,18 @@ def main(argv):
                 plans.append((city, path, doc, crow, dump, shape, idx, want))
             else:
                 hits = find_city_of((want.get('link') or '').strip(), cache)
+                # 31 Dec: a hold patch names its city, and a venue that sits in two or three
+                # overlapping city files matched more than one row tree-wide and was refused -
+                # three of patch 20's ten holds were held behind a cross-file twin whose own
+                # city file carries the row exactly once. When the patch names its city the row
+                # is resolved inside that file, exactly one match by link and its name the
+                # patch's name; a patch that names no city keeps the tree-wide rule.
+                if city and city != MULTI and len(hits) > 1:
+                    in_city = [h for h in hits if h[0] == city]
+                    if len(in_city) == 1 and (cache[in_city[0][1]][1][in_city[0][2]].get('name') or '').strip() == (want.get('name') or '').strip():
+                        print('  hold %-12s %-40s resolved within %s; %d row(s) tree-wide carry this link'
+                              % (in_city[0][0], (want.get('name') or '')[:40], in_city[0][0], len(hits)))
+                        hits = in_city
                 if len(hits) != 1:
                     raise SystemExit('REFUSING: hold row %r matches %d rows in the tree'
                                      % (want.get('name'), len(hits)))
