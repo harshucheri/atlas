@@ -95,6 +95,32 @@ def main(argv):
         rows = doc.get('rows') if isinstance(doc, dict) else doc
         paths = [(r.get('photo_file') or '').strip() for r in rows or [] if isinstance(r, dict)]
         paths = [p for p in paths if p]
+        # 31 Dec: a rewrite that reads its own output is not idempotent, and the retired list is the
+        # one field where that is destructive rather than cosmetic - Mumbai chunk 1's second pass
+        # recorded the NEW paths as the ones it retired, and a deletion built from it removed the
+        # frames the same zip had just written. Two assertions make a list built from the wrong side
+        # impossible to ship: the two sets cannot overlap, and the migration runs one way, .jpg out
+        # and .webp in. Revisit the extension rule when a delivery retires something else.
+        retired = []
+        if isinstance(doc, dict):
+            retired = [str(x).strip() for x in (doc.get('retired_photo_file') or []) if str(x).strip()]
+        problems = []
+        overlap = sorted(set(retired) & set(paths))
+        if overlap:
+            problems.append('retired_photo_file names %d path(s) the patch also writes: %s'
+                            % (len(overlap), ', '.join(overlap[:3])))
+        wrong_out = [r for r in retired if not r.lower().endswith(('.jpg', '.jpeg'))]
+        if wrong_out:
+            problems.append('%d retired path(s) are not .jpg/.jpeg: %s'
+                            % (len(wrong_out), ', '.join(wrong_out[:3])))
+        wrong_in = [p for p in paths if not p.lower().endswith('.webp')]
+        if wrong_in:
+            problems.append('%d written path(s) are not .webp: %s' % (len(wrong_in), ', '.join(wrong_in[:3])))
+        if problems:
+            print('photo formats: %d problem(s) in the delivery list' % len(problems))
+            for x in problems:
+                print('  ' + x)
+            return 1
     elif a.rng:
         paths = from_range(a.rng)
     else:
