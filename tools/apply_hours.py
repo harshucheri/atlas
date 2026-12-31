@@ -411,6 +411,10 @@ for pr in d['rows']:
                              'silence with a label on it'
                              % (r.get('name') or pr.get('link'), _hold))
         r['hours_hold'] = _hold
+        # 31 Dec: a hold supersedes an empty class, exactly as a week does. Panaiyur Beach carried
+        # open_access_land - "there is no venue here with hours" - and then a hold saying we could not
+        # settle it, which is the opposite claim about the same fact.
+        r.pop('hours_empty_class', None)
         r['hours_note'] = ('reverify: %s' % _why) if _hold == 'reverify' else ('held (%s): %s' % (_hold, _why))
         r['last_checked'] = TODAY
         holds.append((r.get('name') or pr.get('link'), _hold))
