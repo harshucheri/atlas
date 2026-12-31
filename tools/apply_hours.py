@@ -197,6 +197,25 @@ def _ident(link):
         return m.group(0)
     m = re.search(r'1s0x[0-9a-f]+:0x[0-9a-f]+', link or '')
     return m.group(0) if m else ''
+def _ids_of(link):
+    """Every place identity a link spells, in one normalised form.
+
+    31 Dec, Chennai: a patch named four rows by their ftid (?ftid=0x..:0x..) and carried
+    resolved_place_id for each, while the file spells the same id inside a place link as
+    !1s0x..%3A0x... The applier keyed on place_id and !19s only, so the patch could not reach
+    its own rows and refused the batch as four unmatched. The ids were the same ids; the
+    spellings were not, and only one of them was being read.
+    """
+    ids = set()
+    m = _pid(link)
+    if m:
+        ids.add(m)
+    for m in re.findall(r'ChIJ[A-Za-z0-9_-]{10,}', link or ''):
+        ids.add(m)
+    for a, b in re.findall(r'(0x[0-9a-f]+)(?::|%3A)(0x[0-9a-f]+)', link or ''):
+        ids.add(a + ':' + b)
+    return ids
+
 # A link or a place id that names more than one row is not a key, it is a question. Both maps hold
 # every candidate so the loop can refuse rather than pick. Before this, by_pid kept the first row
 # with an id and by kept the last with a link, so the same patch could reach either end of a
@@ -220,6 +239,10 @@ for r in rows:
             _ids.add(_m[2:])
     for _i in _ids:
         by_pid.setdefault(_i, []).append(r)
+    # A row that already carries the id it was read from is reachable by that id too.
+    _rp = (r.get('resolved_place_id') or '').strip().replace('%3A', ':')
+    if _rp:
+        by_pid.setdefault(_rp, []).append(r)
 applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
@@ -231,10 +254,23 @@ for pr in d['rows']:
         raise SystemExit('%s: patch carries keys this applier does not consume: %s - refusing rather than dropping them'
                          % (pr.get('name') or pr.get('link'), ', '.join(sorted(unknown))))
 
-    _key = (pr.get('place_id') or '').strip() or _pid(pr.get('link')) or ''
-    cand = by_pid.get(_key, []) if _key else []
-    if not cand and _key.startswith('0x'):
-        cand = by_pid.get('1s' + _key, [])
+    # Every identity the patch states, in the order it states it: place_id, the id the patch was
+    # read from, then whatever the link spells. A patch that names the row's id is anchored by it.
+    _keys = []
+    for _k in ((pr.get('place_id') or '').strip(),
+               (pr.get('resolved_place_id') or '').strip().replace('%3A', ':')):
+        if _k:
+            _keys.append(_k)
+    for _k in sorted(_ids_of(pr.get('link'))):
+        if _k not in _keys:
+            _keys.append(_k)
+    cand = []
+    for _key in _keys:
+        cand = by_pid.get(_key, [])
+        if not cand and _key.startswith('0x'):
+            cand = by_pid.get('1s' + _key, [])
+        if cand:
+            break
     if not cand:
         cand = by_link.get(pr.get('link'), [])
     if not cand:
@@ -292,8 +328,17 @@ for pr in d['rows']:
                          % (r.get('name') or pr.get('link')))
     # A patch that keys on the link need not repeat the name. When it does carry
     # one, the row takes it; when it does not, the row keeps the name it has.
+    # 31 Dec: a patch's name is a label for the reader, not an instruction to rename. Chennai's
+    # batch named five rows without the " | Chennai" the file carries, and the applier renamed
+    # them - truncating the one piece of the name that tells two venues apart. When the file's
+    # name carries the patch's name as its start, the extra text stays; a rename still happens
+    # when the patch states a genuinely different name.
     if pr.get('name') and r.get('name')!=pr['name']:
-        renamed.append(pr['name']); r['name']=pr['name']
+        _cur=(r.get('name') or '').strip(); _new=str(pr['name']).strip()
+        if _cur.lower().startswith(_new.lower()) and len(_cur)>len(_new):
+            mism.append((_cur, _new))
+        else:
+            renamed.append(pr['name']); r['name']=pr['name']
     # A patch overwrites an existing week only when it says overwrite on it. A fill patch that
     # lands on a row which already has hours leaves those hours alone: otherwise a backfill
     # aimed at empty rows quietly rewrites every filled row it touches, and the gate is a
