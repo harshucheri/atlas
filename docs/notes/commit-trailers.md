@@ -45,3 +45,19 @@ correct and the retirements landed; the message is wrong. It is not rewritten be
 rewriting a pushed commit to make a check green is worse than a red check with a note. The
 check was asleep for nothing - it caught the commit, the commit was pushed anyway, and this
 paragraph is the record of that.
+
+## The hook has to be installed, and it has to block
+
+On 31 December the trailer check reported a failure and the push went out anyway: this clone's
+`core.hooksPath` was `/dev/null`, so `.git/hooks/pre-push` existed and never ran. The commit that got
+through names 24 of the 47 rows it changed. A check that reports and does not block is a report, and
+a report nobody reads is nothing.
+
+Two things came out of it. The hook's source of truth is now `tools/hooks/pre-push`, installed with
+`sh tools/install-hooks.sh`, because a hook that lives only inside `.git/` is a hook one clone can
+lose silently. And the hook checks the range being pushed - `remote_sha..local_sha`, read from the
+stdin git hands it - rather than the last twenty commits, because a check that fails on history
+predating the convention blocks every future push and then gets switched off.
+
+A wrong trailer on a pushed commit cannot be amended without rewriting shared history, so the only
+free fix is the one that happens before the push.

@@ -1,0 +1,33 @@
+#!/bin/sh
+# Name the venues you touch. See docs/notes/commit-trailers.md.
+#
+# 31 December: this hook existed and never ran. core.hooksPath was set to /dev/null in this clone,
+# so every push went out with the check reporting failures nobody saw - and one did: cc601c4fc names
+# 24 of the 47 rows it changed. A check that reports and does not block is a report, and a report
+# nobody reads is nothing.
+#
+# It also could not have blocked usefully: it checked the last 20 commits, so older commits with
+# trailers that predate the convention would have failed every future push. A pre-push check belongs
+# to the range being pushed, which is what git hands this hook on stdin.
+cd "$(git rev-parse --show-toplevel)" || exit 0
+status=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "0000000000000000000000000000000000000000" ] && continue   # deleting a branch
+  if [ "$remote_sha" = "0000000000000000000000000000000000000000" ]; then
+    # new branch: check only the commits it brings, bounded to what this hook can afford
+    range="$local_sha~20..$local_sha"
+  else
+    range="$remote_sha..$local_sha"
+  fi
+  if ! python3 tools/venues_trailer_check.py --range "$range"; then
+    echo "pre-push: a commit's venues trailer does not match its diff - fix the message or the claim"
+    echo "pre-push: refusing the push. Rewriting history to fix a message is worse than the message being wrong,"
+    echo "pre-push: so fix it before it is pushed, which is the only time the fix is free."
+    status=1
+  fi
+done
+if ! sh tools/app_lint.sh app.js; then
+  echo "pre-push: app.js uses an identifier nothing declares - the city page of 30 December, caught before it shipped"
+  status=1
+fi
+exit $status
