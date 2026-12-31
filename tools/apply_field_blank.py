@@ -23,7 +23,7 @@ The reason can go stale, so a second shape rewrites one note and nothing else:
      "field": "hours_note",
      "rows": [{"name": "...", "link": "...", "hours_note": "what the row is now"}]}
 
-That branch takes a note field (hours_note, area_note, price_note_note, description_note),
+That branch takes a note field (hours_note, area_note, price_note_note, description_note, photo_note),
 places one row by place id or, when the patch carries no link, by exact name, refuses a row
 that still carries the value the note is about (a note-only correction is for a blanked row),
 and refuses text the row already has. It exists because a patch nothing knows is a refusal,
@@ -52,7 +52,11 @@ NOTE_FIELD = {'hours_week': 'hours_note', 'hours': 'hours_note', 'area': 'area_n
 # kind_of_patch "note"; before this branch no applier knew the shape, and a patch nothing
 # knows is a refusal, so the stale reason would have sat there for the next pass to read.
 NOTE_ONLY = {'hours_note': ('hours_week', 'hours'), 'area_note': ('area',),
-             'price_note_note': ('price_note',), 'description_note': ('description',)}
+             'price_note_note': ('price_note',), 'description_note': ('description',),
+             # 31 Dec: a frameless row now says why it has none. The note is the sentence the
+             # page shows; the reason it was cut is a second field (photo_note_reason), so a
+             # note-only rewrite here must not be mistaken for that one.
+             'photo_note': ('photo_file', 'imgs')}
 
 
 def apply_note(patch, a):
