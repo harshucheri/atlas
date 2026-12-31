@@ -197,7 +197,11 @@
   },
   "note": "Hours read from the place page on 2026-12-29.",
   "place_link": "https://www.google.com/maps/place/Timezone+-+The+Mall+of+Faridabad/data=!4m7!3m6!1s0x390cdd529785df6d:0xb41870dc3a3cf8f4!8m2!3d28.3860071!4d77.2990002!16s%2Fg%2F11vc2rzcfl",
-  "km_from_city_centre": 1.3
+  "km_from_city_centre": 1.3,
+  "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Timezone - The Mall of Faridabad'",
+  "id_hold": "name_mismatch",
+  "landed_h1": "Timezone - The Mall of Faridabad",
+  "landed_address": "Level 4, Pacific Mall, Bus Terminal, BK Chowk, Aravalli Golf Course, New Industrial Township, Faridabad, Haryana 121001"
  },
  {
   "name": "Blaaze | Faridabad",
@@ -618,7 +622,10 @@
   },
   "area_clean": "",
   "place_link": "https://www.google.com/maps/place/FUNKY+ISLAND-Pacific+Mall+Faridabad/data=!4m7!3m6!1s0x390cddbed68f3aed:0xb18a6575cb9f37b1!8m2!3d28.3873648!4d77.3120907!16s%2Fg%2F11xylcvtd1",
-  "km_from_city_centre": 0.2
+  "km_from_city_centre": 0.2,
+  "resolved_place_id": "0x390cddbed68f3aed:0xb18a6575cb9f37b1",
+  "landed_h1": "FUNKY ISLAND-Pacific Mall Faridabad",
+  "landed_address": "2nd floor, Pacific Mall, E-1/42, behind escort. Mujesar station, Krishna Nagar, sector 11, Faridabad, Haryana 121007"
  },
  {
   "name": "Sky Gamer | Faridabad",
@@ -6654,7 +6661,11 @@
    ]
   },
   "note": "Hours read from the place page on 2026-12-29.",
-  "source_detail": "Gurgaon: things to do"
+  "source_detail": "Gurgaon: things to do",
+  "place_id_note": "the row's area or city does not appear in the landed address: 'Besides, Huda Market Rd, Sector 15 Part 2, Sector 15, Gurugram, Haryana 122001'",
+  "id_hold": "area_mismatch",
+  "landed_h1": "Jagannath Temple",
+  "landed_address": "Besides, Huda Market Rd, Sector 15 Part 2, Sector 15, Gurugram, Haryana 122001"
  },
  {
   "name": "Aatm Chintan Dhaam",
