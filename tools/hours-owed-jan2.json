@@ -1,7 +1,6 @@
 {
  "what": "Rows whose regular week is held for the 2 January supplement, by city. A held row is written as no-table with a note naming the holiday override, not guessed and not dropped.",
  "counted_from": "the hours lane's HOURS-OWED file, as reported on 2026-12-29; the city files' notes flag only some of these rows, so this file is the count of record",
- "total": 465,
  "cities": {
   "shillong": 1,
   "thanesar": 1,
@@ -12529,5 +12528,7 @@
    "source": "hours-owed-poznan-2027-01-02-cb1b85d2.csv (block 25, 25 rows) and -b-9a6e73a0.csv (block 26, 15 rows)",
    "note": "Poznan stops at 99 of 215 rows read; the 40 held rows are holiday overrides on THU/FRI and WED, owed for 2 January. The 115 deferred candidates are not on this list: they were never read, so they are owed to the 3 January queue, not to the supplement."
   }
- ]
+ ],
+ "total_at_2026_12_29": 465,
+ "total_rows": 1105
 }
