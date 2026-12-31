@@ -17,6 +17,13 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Not city files, though they sit in the same directory: index.json carries a `rows` COUNT, so
+# the first loop below read it as a row list and died on an int. Every build stages index.json,
+# so this check crashed on every commit that included one and nobody noticed, because the
+# pre-commit hook has been off since core.hooksPath went to /dev/null.
+SKIP = ('index.json', 'search.json', 'suggest.json', 'geo.json', 'manifest.json',
+        'url-only.json', 'url-only-sources.json')
+
 
 def staged():
     out = subprocess.run(['git', 'diff', '--cached', '--name-only'],
@@ -31,7 +38,8 @@ def main():
     cities = set()
     for p in paths:
         if p.startswith('data/cities/') and p.endswith('.json') and '/idx/' not in p:
-            cities.add(os.path.basename(p)[:-5])
+            if os.path.basename(p) not in SKIP:
+                cities.add(os.path.basename(p)[:-5])
         if p.startswith('data/photos/'):
             cities.add(os.path.basename(p)[:-5])
     missing = []
