@@ -1,0 +1,83 @@
+// js7, 31 Dec: two more anchors for the collapsed hours row, and the anchor that fired is reported.
+// js6 opened rows whose text STARTS with Closes or Opens. A venue that is shut at read time prints
+// "Closed, Opens 10 AM Thu, See more hours" - starts with "Closed", so js6 never opened it (found on
+// Heard Museum, Phoenix). "See more hours" is present whether the venue is open or shut, so it is the
+// primary anchor; "Closed, ... Opens" is the case hit in the field and is matched explicitly rather
+// than by luck. Third change, from the hours lane's Chennai re-read: a venue that never closes prints
+// "Open 24 hours" as a status line with no weekday labels, so js6 read it as no hours at all. js7
+// recognises it as a complete week (00:00-24:00 on all seven days) and says the claim came from the
+// status line, not from a weekday table, so a later pass can verify it instead of inheriting it.
+const t0=Date.now();
+while(Date.now()-t0<25000){
+  if((location.href.includes('/maps/place')||location.href.includes('/maps/@')) && document.querySelector('h1')) break;
+  await new Promise(r=>setTimeout(r,250));
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const base=u=>(u||'').replace(/=[^=]*$/,'');
+const isPlace=u=>!!u&&u.includes('googleusercontent.com/')&&!u.includes('/a/')&&!u.includes('/a-/')&&!u.includes('default-user')&&!u.includes('local-default');
+const score=u=>{ if(!isPlace(u))return -1; let s=0; if(/grass-cs|gps-cs|grass-proxy|gp-cs/.test(u))s+=100; const m=u.match(/=w(\d+)/); if(m)s+=Math.min(400,parseInt(m[1])/3); return s; };
+const h1=document.querySelector('h1');
+const gather=()=>{
+  const out=[];
+  document.querySelectorAll('img').forEach(im=>out.push(im.currentSrc||im.src||''));
+  document.querySelectorAll('*').forEach(el=>{const b=getComputedStyle(el).backgroundImage||'';if(b.includes('googleusercontent'))out.push(b.slice(5,-2));});
+  return out.map(base).filter(isPlace);
+};
+let cand=[...document.querySelectorAll('[aria-label^="Photo of"]')].filter(e=>!/reviewer|review/i.test(e.getAttribute('aria-label')||''));
+let hero='';
+for(const e of cand){const im=e.querySelector('img'); const s=im?(im.currentSrc||im.src||''):''; if(isPlace(s)){hero=base(s);break;}
+  const b=getComputedStyle(e).backgroundImage||''; const m=b.match(/url\("?([^")]+)/); if(m&&isPlace(m[1])){hero=base(m[1]);break;}}
+if(!hero){
+  const btn=[...document.querySelectorAll('button,[role="button"]')].find(e=>/^photo/i.test((e.getAttribute('aria-label')||'').trim()));
+  if(btn){ try{btn.click();}catch(e){} await sleep(1600); }
+  const g=gather().sort((a,b)=>score(b)-score(a));
+  if(g.length)hero=g[0];
+}
+const urls=[...new Set(gather().concat(hero?[hero]:[]))].sort((a,b)=>score(b)-score(a)).slice(0,12);
+
+// 31 Dec: open the collapsed hours row. Anchor order: "See more hours" (present open or shut),
+// then "Closed, ... Opens" (shut venue), then "Closes|Opens" at the start (open venue, js6).
+const ANCH={
+  seeMore:/see more hours/i,
+  closedOpens:/^closed\b[^\n]{0,40}?\bopens?\b/i,
+  closesOpens:/^(closes|opens)\b/i,
+  twentyFour:/^open 24 hours\b/i
+};
+let hoursAnchor='none', hoursAnchorText='', hoursOpened=false, hoursBasis='none';
+try{
+  const cands=[...document.querySelectorAll('div,span,button,[role="button"],[tabindex]')]
+    .filter(e=>{const t=(e.innerText||'').trim(); return t && t.length<70 && (ANCH.seeMore.test(t)||ANCH.closedOpens.test(t)||ANCH.closesOpens.test(t)||ANCH.twentyFour.test(t));});
+  const pick=re=>cands.filter(e=>re.test((e.innerText||'').trim())).sort((a,b)=>(a.innerText||'').length-(b.innerText||'').length)[0];
+  let c=pick(ANCH.seeMore)||pick(ANCH.closedOpens)||pick(ANCH.closesOpens)||pick(ANCH.twentyFour);
+  if(c){
+    const tx=(c.innerText||'').trim();
+    hoursAnchor=ANCH.seeMore.test(tx)?'see-more':(ANCH.closedOpens.test(tx)?'closed-opens':(ANCH.twentyFour.test(tx)?'open-24-hours':'closes-opens'));
+    hoursAnchorText=tx.slice(0,60);
+    const t=c.closest('button,[role="button"],[tabindex]')||c;
+    t.scrollIntoView({block:'center'}); await sleep(800);
+    try{t.click(); hoursOpened=true;}catch(e){}
+    await sleep(2400);
+    if(!document.querySelector('[aria-label]')){ try{t.click();}catch(e){} await sleep(1500); }
+  }
+}catch(e){}
+const hrs={};
+const wd=/^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)[,\s]+(.+)$/;
+document.querySelectorAll('[aria-label]').forEach(el=>{const a=(el.getAttribute('aria-label')||'').trim();const m=a.match(wd);if(m&&!hrs[m[1]])hrs[m[1]]=m[2].replace(/[\u2009\u202f\u200b]/g,' ').trim();});
+if(Object.keys(hrs).length<7){
+  document.querySelectorAll('table tr').forEach(tr=>{const tds=tr.querySelectorAll('td,th');if(tds.length>=2){const dd=(tds[0].innerText||'').trim();const vv=(tds[1].innerText||'').replace(/[\u2009\u202f\u200b]/g,' ').trim();if(/^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)$/.test(dd)&&vv&&!hrs[dd])hrs[dd]=vv;}});
+}
+// 24-hour status line: no weekday labels exist, so the claim is built here and labelled as such.
+if(Object.keys(hrs).length<7){
+  const st=[...document.querySelectorAll('div,span')].map(e=>(e.innerText||'').trim()).filter(t=>t&&t.length<70&&ANCH.twentyFour.test(t)).sort((a,b)=>a.length-b.length)[0];
+  if(st){
+    ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].forEach(d=>{ if(!hrs[d]) hrs[d]='Open 24 hours'; });
+    hoursBasis='status-line-24h'; hoursAnchor='open-24-hours'; hoursAnchorText=st.slice(0,60);
+  }
+}
+if(hoursBasis==='none' && Object.keys(hrs).length>=7) hoursBasis='weekday-table';
+const txt=document.body.innerText||'';
+const cnt=(txt.match(/([\d,]+)\s*Photos?\b/)||[])[1]||'';
+const pc=txt.match(/Permanently closed/i), tc=txt.match(/Temporarily closed/i);
+return {name:h1?h1.innerText.trim():'', hero, urls, photos:cnt, hrs, hrsDays:Object.keys(hrs).length, bodyLen:txt.length, hoursAnchor, hoursAnchorText, hoursOpened, hoursBasis,
+  permanentlyClosed:!!pc, closurePhrase:pc?pc[0]:'', temporarilyClosed:!!tc, temporaryPhrase:tc?tc[0]:'',
+  href:location.href.slice(0,120)};

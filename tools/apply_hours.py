@@ -79,6 +79,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # that most need telling apart: one deserves a re-read first and the other does not.
             # `hold` names the kind, `why` says what was seen. The row carries both.
             'hold',
+            # 31 Dec: js7 reports which route produced a week - hoursAnchor, hoursAnchorText and
+            # hoursBasis. A week that knows how it was found can be re-checked when a route turns out
+            # to be wrong; a week that does not cannot, which is why the two harvester holes were
+            # invisible for two days. They are recorded on the row, not dropped as provenance noise.
+            'hours_anchor','hours_anchor_text','hours_basis','hours_opened',
             # 31 Dec: the closure flag. The app reads row.closed === true and renders "Closed
             # permanently", so the field is a boolean and nothing else spells it. It goes one way:
             # a patch may set it, never clear it, because a reopening is the reopening watch's
@@ -499,6 +504,13 @@ for pr in d['rows']:
     # notes existed in the patch and nowhere on the row. Main's rule is that a
     # note has to be in the patch to land - it also has to be read.
     if pr.get('hours_note'): r['hours_note']=pr['hours_note']
+    # The route that produced the week, when the patch names it. Written only when it is there: a
+    # patch from a harvester that does not report it leaves the field alone rather than blanking it.
+    for _k in ('hours_anchor','hours_anchor_text','hours_basis'):
+        if pr.get(_k) is not None:
+            r[_k]=pr[_k]
+    if pr.get('hours_opened') is not None:
+        r['hours_opened']=bool(pr['hours_opened'])
     # A row the parser could not decide says so on the row, and is not a row with a
     # missing week: it is a row that knows it cannot be decided. Written explicitly,
     # because a whitelisted key that nothing writes is accepted and then dropped - the

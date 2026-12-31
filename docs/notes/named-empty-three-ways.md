@@ -38,3 +38,14 @@ saying the claim came from the page's 24-hour status line rather than from a wee
 can verify it rather than inherit it as fact.
 
 This will recur in every city whose remaining rows are parks, beaches and hills, which is most of them.
+
+## The other direction: a page with nothing behind the status line
+
+Chase Field in Phoenix is the worked example of the case the rule has to keep apart. Its page does show a
+status line, the click opens it, and there is no weekly panel behind it and no see-more control anywhere on
+the page. That is a venue publishing no week, not a panel that would not open, and it is the reason the second
+read has to be a read of the page rather than a second attempt at the same click.
+
+The harvester now reports which route produced a week - the anchor it fired, the text it fired on, and whether
+the basis was a weekday table or a status line - so a week that turns out to have been read the wrong way can
+be found again. A week that does not say how it was found cannot be re-checked at all.
