@@ -215,7 +215,7 @@ for r in rows:
             _ids.add(_m[2:])
     for _i in _ids:
         by_pid.setdefault(_i, []).append(r)
-applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]
+applied=changed_days=closures=touched=0; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -306,8 +306,18 @@ for pr in d['rows']:
         # Every kind but reverify refuses to sit beside a week: a held row ships no week. reverify
         # is the exception because its whole point is a week that already shipped and could not be
         # confirmed, so it is allowed there and refused where there is no week to doubt.
+        _ow = (d.get('overwrite') is True
+               or str(d.get('mode') or '').strip().lower() in ('correct', 'overwrite', 'fix'))
         if ('hours_week' in pr or r.get('hours_week')) and _hold != 'reverify':
-            raise SystemExit('%s: the row is held (%s) and it carries a week - a held row ships no '
+            # 31 Dec: the lane's holiday correction. A week that carries a holiday override is not a
+            # regular week, so it comes off rather than sitting beside the hold that replaces it. Only
+            # a patch that says overwrite: true may remove a week - the declaration is in the
+            # artefact, and nothing here infers it from a hold's presence.
+            if _ow and r.get('hours_week'):
+                r.pop('hours_week', None)
+                cleared_weeks += 1
+            else:
+                raise SystemExit('%s: the row is held (%s) and it carries a week - a held row ships no '
                              'week, and a week beside a hold is worse than either alone. A week that '
                              'could not be confirmed is reverify, not %s'
                              % (r.get('name') or pr.get('link'), _hold, _hold))

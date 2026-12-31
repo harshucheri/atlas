@@ -14090,44 +14090,9 @@
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
   "resolved_place_id": "ChIJh1Z3D8wNrjsRNdNCe4zJy8U",
-  "hours_week": {
-   "thu": [],
-   "fri": [
-    [
-     "10:00",
-     "13:00"
-    ],
-    [
-     "14:00",
-     "17:00"
-    ]
-   ],
-   "sat": [
-    [
-     "10:00",
-     "13:00"
-    ],
-    [
-     "14:00",
-     "17:00"
-    ]
-   ],
-   "sun": [
-    [
-     "10:00",
-     "13:00"
-    ],
-    [
-     "14:00",
-     "17:00"
-    ]
-   ],
-   "mon": [],
-   "tue": [],
-   "wed": []
-  },
   "hours_source": "google_maps",
-  "hours_note": "read at the row's own place link; the legacy free-text hours value stays as written and was not parsed"
+  "hours_note": "held (needs_human_read): the week shipped on this row carried a holiday override (FRI on New Year's Day) and a week that carries one is not shipped; held for a re-read after 1 January 2027, when the page is back on the regular week",
+  "hours_hold": "needs_human_read"
  },
  {
   "name": "Bannerughatta National Park",
