@@ -91,6 +91,35 @@ HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_n
 # line drifted by seventeen rows - 146 filled against the 129 it reported - and nothing in the
 # pipeline could tell, because a counts block nobody reconciles is a caption rather than a check.
 # filled + named_empty + held must equal the rows the patch says were read.
+def _check_census(d, name):
+    """A budget that never reached the work is not a city with no work.
+
+    Nine batch-6 cities ran on a 25-second budget that expired before they reached their row and
+    produced empty ledgers that read as "nothing to do". The census says how many rows there were to
+    read; the read count says how many were actually read. A patch that reports a census and reads
+    none of it is a timeout wearing a result's clothes.
+
+    From 31 December every patch carries census_rows and rows_read. A patch that omits them is
+    reported rather than refused for now, because the batches already in flight were built before the
+    rule and refusing them would stop work that is otherwise sound - the moment the lane is shipping
+    them, this becomes a refusal.
+    """
+    c = d.get('counts') or {}
+    if not isinstance(c, dict):
+        return
+    census, read = c.get('census_rows'), c.get('rows_read')
+    if census is None or read is None:
+        print('%s: counts carries no census_rows/rows_read - pre-rule patch, allowed but reported'
+              % name)
+        return
+    if not isinstance(census, int) or not isinstance(read, int):
+        raise SystemExit('%s: census_rows/rows_read must be integers, got %r/%r' % (name, census, read))
+    if census > 0 and read == 0:
+        raise SystemExit('%s: the census says %d rows to read and the patch read none of them - '
+                         'refusing. A budget that expired before the work is not a city with no work'
+                         % (name, census))
+
+
 def _check_counts(d, name):
     c = d.get('counts') or {}
     if not isinstance(c, dict) or 'read' not in c:
@@ -109,6 +138,7 @@ def _check_counts(d, name):
 city=sys.argv[1]; zp=sys.argv[2]
 DRY = '--dry-run' in sys.argv
 d=json.loads(zipfile.ZipFile(zp).read('patch.json').decode('utf-8'))
+_check_census(d, os.path.basename(zp))
 _check_counts(d, os.path.basename(zp))
 # The batch names the city twice: applies_to is the atlas city, cities is the builder's
 # working copy, which can be called anything (lahore_mini.json for lahore). Either is
