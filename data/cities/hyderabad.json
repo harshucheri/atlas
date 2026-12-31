@@ -1204,14 +1204,56 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Dino+World+Dinosaur+Park+Hyderabad/data=!4m7!3m6!1s0x3bcb75b0a6dd1e3f:0x32a458ebe48f15df!8m2!3d17.3861622!4d78.7044328!16s%2Fg%2F11fkbxhhwl!19sChIJPx7dprB1yzsR3xWP5OtYpDI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "district",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Dinosaur park near Deshmukh village with life-size models and a play area.",
   "veg_flag": "",
   "veg_level": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/dino-world-dinosaur-park-hyderabad.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Deshmukhi Village"
+  "area_clean": "Deshmukhi Village",
+  "resolved_place_id": "ChIJPx7dprB1yzsR3xWP5OtYpDI",
+  "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "mon": [],
+   "tue": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Wonderla Amusement Park | Hyderabad",
@@ -1396,7 +1438,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Thrill+City/data=!4m7!3m6!1s0x3bcb911a5cd4f98f:0x38ee636dfb68f15d!8m2!3d17.4354103!4d78.4744097!16s%2Fg%2F11rf037hc0!19sChIJj_nUXBqRyzsRXfFo-21j7jg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Amusement park in Ranigunj with rides and arcade games.",
   "veg_flag": "",
   "veg_level": "",
@@ -1405,7 +1447,54 @@
   "lng": 78.4744097,
   "photo_file": "photos/hyderabad/thrill-city.webp",
   "photo_source": "Google Maps venue gallery",
-  "area_clean": "Ranigunj"
+  "area_clean": "Ranigunj",
+  "resolved_place_id": "ChIJj_nUXBqRyzsRXfFo-21j7jg",
+  "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "23:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Seasons Indoor Swimming Pool Erragadda",
@@ -1706,14 +1795,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Durgam+Cheruvu&query_place_id=ChIJ-VSXLFGRyzsRnvvDJp3o7xw",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Other, Ticketed (price not stated).",
   "state": "Telangana",
   "category_source": "attraction-split: Wikipedia: freshwater lake in Rangareddy",
   "photo_file": "photos/hyderabad/durgam-cheruvu.webp",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "resolved_place_id": "ChIJ-VSXLFGRyzsRnvvDJp3o7xw",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "Hussain Sagar",
@@ -1737,7 +1828,8 @@
   "category_source": "attraction-split: Wikipedia: heart-shaped lake in Hyderabad",
   "photo_file": "photos/hyderabad/hussain-sagar.webp",
   "photo_source": "Google Maps place gallery",
-  "hours_note": "no hours table on the page at all and no open/closed status; the venue publishes no hours"
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours",
+  "resolved_place_id": "ChIJa5sujFWXyzsRnU6EzGNTcCU"
  },
  {
   "name": "Bhagyanagar Nandanavanam Park",
@@ -1753,13 +1845,60 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bhagyanagar+Nandanavanam+Park&query_place_id=ChIJI_kQ3WeeyzsR9FgRwwpKjPk",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Forest/ridge, Ticketed (price not stated).",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/bhagyanagar-nandanavanam-park.webp",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "resolved_place_id": "ChIJI_kQ3WeeyzsR9FgRwwpKjPk",
+  "hours_week": {
+   "thu": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Nagar Colony Park",
@@ -1775,13 +1914,60 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sri+Nagar+Colony+Park&query_place_id=ChIJfwrK6c2QyzsRJE4FFsF63Q4",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-nagar-colony-park.webp",
-  "photo_source": "Google Maps place gallery"
+  "photo_source": "Google Maps place gallery",
+  "resolved_place_id": "ChIJfwrK6c2QyzsRJE4FFsF63Q4",
+  "hours_week": {
+   "thu": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "mon": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "21:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Gulmohar Park",
@@ -1797,14 +1983,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Gulmohar+Park&query_place_id=ChIJNxvPVOaSyzsRTo4umrfW0Ps",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/gulmohar-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJNxvPVOaSyzsRTo4umrfW0Ps",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Pala Pitta Cycling Park",
@@ -1918,14 +2179,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Shri+Shirdi+Sai+Baba+Sansthan+Trust&query_place_id=ChIJ4Yl7R_GYyzsRxuvV8V6q_-U",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Monument, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/shri-shirdi-sai-baba-sansthan-trust.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ4Yl7R_GYyzsRxuvV8V6q_-U",
+  "hours_week": {
+   "thu": [
+    [
+     "04:30",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "04:30",
+     "21:30"
+    ]
+   ],
+   "sat": [
+    [
+     "04:30",
+     "21:30"
+    ]
+   ],
+   "sun": [
+    [
+     "04:30",
+     "21:30"
+    ]
+   ],
+   "mon": [
+    [
+     "04:30",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "04:30",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "04:30",
+     "21:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Chinthapatla Venkayya Park",
@@ -1941,14 +2249,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Chinthapatla+Venkayya+Park&query_place_id=ChIJYwOfc7mRyzsR9hpmup9A5JY",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/chinthapatla-venkayya-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJYwOfc7mRyzsR9hpmup9A5JY",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "7 Tombs Park",
@@ -1964,14 +2347,56 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=7+Tombs+Park&query_place_id=ChIJgUngg-qWyzsRcpUbGRlITMU",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/7-tombs-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJgUngg-qWyzsRcpUbGRlITMU",
+  "hours_week": {
+   "thu": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "sun": [],
+   "mon": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:30",
+     "17:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Deccan Park",
@@ -1987,14 +2412,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Deccan+Park&query_place_id=ChIJlRuluJaWyzsR11za4anvoSw",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/deccan-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJlRuluJaWyzsR11za4anvoSw",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "9th Phase Green Park",
@@ -2108,14 +2580,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=HUSSAIN+SAGAR+WEST+PARK&query_place_id=ChIJz3bePlSRyzsR3EEBAlWr-I0",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/hussain-sagar-west-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJz3bePlSRyzsR3EEBAlWr-I0",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "ISKCON-Sri Sri Radha Madanmohan Mandir",
@@ -2181,7 +2655,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sitarambagh+Mandir/data=!4m7!3m6!1s0x3bcb9776870fbca1:0xae5150a7194048c9!8m2!3d17.3843203!4d78.4569375!16s%2Fm%2F0gj8rln!19sChIJobwPh3aXyzsRyUhAGadQUa4?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Decorated temple complex from the 1830s",
   "veg_flag": "",
   "veg_level": "",
@@ -2190,7 +2664,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.3843203,
   "lng": 78.4569375,
-  "area_clean": "Abids"
+  "area_clean": "Abids",
+  "resolved_place_id": "ChIJobwPh3aXyzsRyUhAGadQUa4",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Tahniyat Mahal",
@@ -2206,7 +2755,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Tahniyat+Mahal/data=!4m7!3m6!1s0x3bcb97f4cde5af6f:0x46329e6b79349841!8m2!3d17.3569455!4d78.471585!16s%2Fg%2F11c5g_fnbt!19sChIJb6_lzfSXyzsRQZg0eWueMkY?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -2216,7 +2765,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.3569455,
   "lng": 78.471585,
-  "area_clean": "Abids"
+  "area_clean": "Abids",
+  "resolved_place_id": "ChIJb6_lzfSXyzsRQZg0eWueMkY",
+  "hours_week": {
+   "thu": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:00",
+     "17:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Salar Jung Museum",
@@ -2282,7 +2878,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Barkatpura+Park/data=!4m7!3m6!1s0x3bcb99c7c4d86ed3:0xc9dec4bc1401d76a!8m2!3d17.3938235!4d78.4964672!16s%2Fg%2F11fx8hm9py!19sChIJ027YxMeZyzsRatcBFLzE3sk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Abids, free.",
@@ -2291,7 +2887,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.3938235,
   "lng": 78.4964672,
-  "area_clean": "Abids"
+  "area_clean": "Abids",
+  "resolved_place_id": "ChIJ027YxMeZyzsRatcBFLzE3sk",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Gyan Bagh Palace",
@@ -2307,7 +2978,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Gyan+Bagh+Palace/data=!4m7!3m6!1s0x3bcb97829c8dc26d:0x7df844559deffe0d!8m2!3d17.3799704!4d78.4657195!16s%2Fg%2F11f4pphzy4!19sChIJbcKNnIKXyzsRDf7vnVVE-H0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -2317,7 +2988,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.3799704,
   "lng": 78.4657195,
-  "area_clean": "Abids"
+  "area_clean": "Abids",
+  "resolved_place_id": "ChIJbcKNnIKXyzsRDf7vnVVE-H0",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "Netaji Park",
@@ -2333,14 +3006,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Netaji+Park&query_place_id=ChIJt1RTvz6UyzsRgvfxQFx04NU",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/netaji-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJt1RTvz6UyzsRgvfxQFx04NU",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Mahatma Gandhi Park Manikonda",
@@ -2454,14 +3202,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Ameenpur+Lake&query_place_id=ChIJn4uM8XmNyzsRMMPQvawFzw4",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/ameenpur-lake.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJn4uM8XmNyzsRMMPQvawFzw4",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "B Block Park",
@@ -2477,14 +3227,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=B+Block+Park&query_place_id=ChIJL1j9T1uYyzsR4rulYgRiOAI",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/b-block-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJL1j9T1uYyzsR4rulYgRiOAI",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; a status line is present (Closed · Opens 10:30\\u202fAM) but no day block; recorded as a place that publishes no hours"
  },
  {
   "name": "APHB Colony Park",
@@ -2500,14 +3252,69 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=APHB+Colony+Park&query_place_id=ChIJ8_oYU7mTyzsRnmCMKlmavE4",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/aphb-colony-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ8_oYU7mTyzsRnmCMKlmavE4",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Nehru Nagar Park",
@@ -2523,14 +3330,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Nehru+Nagar+Park&query_place_id=ChIJy061jTuayzsR7DcwEChWC00",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/nehru-nagar-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJy061jTuayzsR7DcwEChWC00",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "HUDA",
@@ -2546,14 +3428,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=HUDA&query_place_id=ChIJ_2XXOcqeyzsRyPPhJJM7y_M",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/huda.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ_2XXOcqeyzsRyPPhJJM7y_M",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Yellamma Pochamma Devasthanam",
@@ -2594,7 +3551,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/B+K+Guda+Park/data=!4m7!3m6!1s0x3bcb9157746633b3:0xb4a8b03bd7d126cb!8m2!3d17.4465947!4d78.4462371!16s%2Fg%2F11t9t7b29b!19sChIJszNmdFeRyzsRyybR1zuwqLQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Balanagar, free.",
@@ -2603,7 +3560,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4465947,
   "lng": 78.4462371,
-  "area_clean": "Balanagar"
+  "area_clean": "Balanagar",
+  "resolved_place_id": "ChIJszNmdFeRyzsRyybR1zuwqLQ",
+  "hours_week": {
+   "thu": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden",
@@ -2644,7 +3676,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Swayambhu+Sri+Lakshmi+Narasimha+Swamy+Temple+%28Hare+Krishna+Golden+Temple%29/data=!4m7!3m6!1s0x3bcb972788b1623d:0x330ffd0af5c649e!8m2!3d17.4105988!4d78.4301791!16s%2Fg%2F11j4kyyvbx!19sChIJPWKxiCeXyzsRnmRcr9D_MAM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Ornate temple with tiered towers",
   "veg_flag": "",
   "veg_level": "",
@@ -2653,7 +3685,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4105988,
   "lng": 78.4301791,
-  "area_clean": "Banjara Hills"
+  "area_clean": "Banjara Hills",
+  "hours_hold": "needs_human_read",
+  "hours_note": "held (needs_human_read): the week read on this page carries a holiday override on FRI; a week that carries one is not shipped"
  },
  {
   "name": "Sri Venkateshwara Swamy Devasthanam",
@@ -2669,7 +3703,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Venkateshwara+Swamy+Devasthanam/data=!4m7!3m6!1s0x3bcb90d38c59fccd:0xc93a1282141a3b65!8m2!3d17.4290451!4d78.4357356!16s%2Fg%2F1td3pyk6!19sChIJzfxZjNOQyzsRZTsaFIISOsk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "The premises are well-maintained, and the darshan felt very serene.",
   "veg_flag": "",
   "veg_level": "",
@@ -2678,7 +3712,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4290451,
   "lng": 78.4357356,
-  "area_clean": "Banjara Hills"
+  "area_clean": "Banjara Hills",
+  "resolved_place_id": "ChIJzfxZjNOQyzsRZTsaFIISOsk",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:30",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "S.R.Nagar Peddamma Talli Temple",
@@ -2694,7 +3803,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/S.R.Nagar+Peddamma+Talli+Temple/data=!4m7!3m6!1s0x3bcb90c5cb5e6b5d:0x5cee15e076eb5703!8m2!3d17.4401374!4d78.445687!16s%2Fg%2F1yglp_gh6!19sChIJXWtey8WQyzsRA1frduAV7lw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Very good and very power full temple with full of temple Art",
   "veg_flag": "",
   "veg_level": "",
@@ -2703,7 +3812,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4401374,
   "lng": 78.445687,
-  "area_clean": "Banjara Hills"
+  "area_clean": "Banjara Hills",
+  "resolved_place_id": "ChIJXWtey8WQyzsRA1frduAV7lw",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Shanthi Vanam Medipally Park",
@@ -2719,14 +3875,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Shanthi+Vanam+Medipally+Park&query_place_id=ChIJ50aIdIyeyzsRZBkLMyoeiRQ",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Forest/ridge in Buddha Nagar, Rs 200 per month pass.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/shanthi-vanam-medipally-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJ50aIdIyeyzsRZBkLMyoeiRQ",
+  "hours_week": {
+   "thu": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:30",
+     "09:00"
+    ],
+    [
+     "11:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Bhel Main Park",
@@ -2742,14 +3973,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bhel+Main+Park&query_place_id=ChIJL1lHEqmSyzsRweIMlfQv--Q",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/bhel-main-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJL1lHEqmSyzsRweIMlfQv--Q",
+  "hours_week": {
+   "thu": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "16:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "NTR Memorial",
@@ -2765,14 +4043,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=NTR+Memorial&query_place_id=ChIJjWnIcFmXyzsRuopPIxsEiFg",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/ntr-memorial.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJjWnIcFmXyzsRuopPIxsEiFg",
+  "hours_week": {
+   "thu": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Kamaldham Mandir / Lotus Temple",
@@ -2788,14 +4113,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Kamaldham+Mandir+%2F+Lotus+Temple/data=!4m7!3m6!1s0x3bcb954485c4dc9b:0x956a62f2e12cf186!8m2!3d17.3386519!4d78.30964!16s%2Fg%2F11ckkr2c86!19sChIJm9zEhUSVyzsRhvEs4fJiapU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Hindu temple in Chilkur.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/kamaldham-mandir-lotus-temple.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Chilkur"
+  "area_clean": "Chilkur",
+  "resolved_place_id": "ChIJm9zEhUSVyzsRhvEs4fJiapU",
+  "hours_week": {
+   "thu": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sidhartha Nagar Park",
@@ -2811,14 +4183,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sidhartha+Nagar+Park&query_place_id=ChIJAVkRX9mQyzsR6P18gvIwMZA",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sidhartha-nagar-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJAVkRX9mQyzsR6P18gvIwMZA",
+  "hours_week": {
+   "thu": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "04:00",
+     "10:00"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Deepthisree Community Park",
@@ -2834,14 +4281,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Deepthisree+Community+Park&query_place_id=ChIJvWbju2KSyzsRaBjpLFjYQhw",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/deepthisree-community-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJvWbju2KSyzsRaBjpLFjYQhw",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Khursheed Jah Devdi",
@@ -2857,14 +4351,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Khursheed+Jah+Devdi&query_place_id=ChIJq6qq2o2XyzsRyMe7TMFZ6aA",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/khursheed-jah-devdi.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJq6qq2o2XyzsRyMe7TMFZ6aA",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Shani Temple",
@@ -3003,7 +4544,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Priyadarshini+Park/data=!4m7!3m6!1s0x3bcb988ddf654a79:0x7bdec8aa71024dde!8m2!3d17.3550396!4d78.5304108!16s%2Fg%2F1vg6s5px!19sChIJeUpl342YyzsR3k0CcarI3ns?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Seaside park with sports amenities",
   "veg_flag": "",
   "veg_level": "",
@@ -3012,7 +4553,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.3550396,
   "lng": 78.5304108,
-  "area_clean": "East"
+  "area_clean": "East",
+  "resolved_place_id": "ChIJeUpl342YyzsR3k0CcarI3ns",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "F.C.I. Colony Park",
@@ -3028,14 +4644,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=F.C.I.+Colony+Park&query_place_id=ChIJWaX4bwGiyzsR278PLamzRXM",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/f-c-i-colony-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJWaX4bwGiyzsR278PLamzRXM",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "10:00"
+    ],
+    [
+     "15:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sree Dharmapuri Kshetram",
@@ -3051,7 +4742,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sree+Dharmapuri+Kshetram/data=!4m7!3m6!1s0x3bcb927e7fbffff9:0x3adc918144a8198!8m2!3d17.5072626!4d78.3409593!16s%2Fg%2F11c2jkz486!19sChIJ-f-_f36SyzsRmIFKFBjJrQM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Varied sprawl of temples amid greenery",
   "veg_flag": "",
   "veg_level": "",
@@ -3060,7 +4751,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.5072626,
   "lng": 78.3409593,
-  "area_clean": "Forest Dept Colony"
+  "area_clean": "Forest Dept Colony",
+  "resolved_place_id": "ChIJ-f-_f36SyzsRmIFKFBjJrQM",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "GHMC Dog Park, Gachibowli",
@@ -3076,7 +4842,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/GHMC+Dog+Park,+Gachibowli/data=!4m7!3m6!1s0x3bcb93ac03026ac3:0x62ba13cecb650753!8m2!3d17.4489683!4d78.3621624!16s%2Fg%2F11fr99b6r6!19sChIJw2oCA6yTyzsRUwdly84TumI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Dog park in Gachibowli, free.",
@@ -3085,7 +4851,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4489683,
   "lng": 78.3621624,
-  "area_clean": "Gachibowli"
+  "area_clean": "Gachibowli",
+  "resolved_place_id": "ChIJw2oCA6yTyzsRUwdly84TumI",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "10:30"
+    ],
+    [
+     "16:00",
+     "22:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Pranavayu Urban Forest Park (Oxygen Park)",
@@ -3101,14 +4942,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Pranavayu+Urban+Forest+Park+%28Oxygen+Park%29&query_place_id=ChIJVW-tSP6PyzsRfzyk4FImTrg",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Forest/ridge in Gajularamaram, free.",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/pranavayu-urban-forest-park-oxygen-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJVW-tSP6PyzsRfzyk4FImTrg",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Chilkur Balaji Temple",
@@ -3149,7 +5037,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Panchatantra+Park/data=!4m7!3m6!1s0x3bcb93448b66fc63:0x3fa58b14b5bca026!8m2!3d17.4325276!4d78.3187839!16s%2Fg%2F11gvzb7v5b!19sChIJY_xmi0STyzsRJqC8tRSLpT8?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Gandipet.",
@@ -3158,7 +5046,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4325276,
   "lng": 78.3187839,
-  "area_clean": "Gandipet"
+  "area_clean": "Gandipet",
+  "resolved_place_id": "ChIJY_xmi0STyzsRJqC8tRSLpT8",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:00"
+    ],
+    [
+     "16:00",
+     "18:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Telangana State Museum",
@@ -3174,14 +5137,56 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Telangana+State+Museum&query_place_id=ChIJG4Lch82ZyzsRo5ddKh662Yw",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/telangana-state-museum.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJG4Lch82ZyzsRo5ddKh662Yw",
+  "hours_week": {
+   "thu": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ],
+   "fri": [],
+   "sat": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ],
+   "mon": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "16:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "APJ Abdul Kalam Park",
@@ -3197,14 +5202,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=APJ+Abdul+Kalam+Park&query_place_id=ChIJOXMweYyRyzsRP29bvQyAX4M",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/apj-abdul-kalam-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJOXMweYyRyzsRP29bvQyAX4M",
+  "hours_week": {
+   "thu": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "04:30",
+     "10:00"
+    ],
+    [
+     "16:30",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Himayat Sagar Lake",
@@ -3220,14 +5300,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Himayat+Sagar+Lake&query_place_id=ChIJx3IZ4zy-yzsRvHgiUT4Zm8g",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/himayat-sagar-lake.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Himayat Sagar Lake"
+  "area_clean": "Himayat Sagar Lake",
+  "resolved_place_id": "ChIJx3IZ4zy-yzsRvHgiUT4Zm8g",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "Himayath Sagar View Point",
@@ -3243,14 +5325,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Himayath+Sagar+View+Point&query_place_id=ChIJScph_uK_yzsR0r4hh8Vr4I8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/himayath-sagar-view-point.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJScph_uK_yzsR0r4hh8Vr4I8",
+  "hours_week": {
+   "thu": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "17:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "TTD Sri Venkateswara Swami Temple",
@@ -3316,7 +5445,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Hanuman%2FShiva+Temple/data=!4m7!3m6!1s0x3bcb99ea16a51659:0xd9f57eabf4d53186!8m2!3d17.4062627!4d78.4932699!16s%2Fg%2F11c5hvt009!19sChIJWRalFuqZyzsRhjHV9Kt-9dk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Well maintained by Shankara trust and chanting / prayers excellent.",
   "veg_flag": "",
   "veg_level": "",
@@ -3325,7 +5454,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4062627,
   "lng": 78.4932699,
-  "area_clean": "Himayatnagar"
+  "area_clean": "Himayatnagar",
+  "resolved_place_id": "ChIJWRalFuqZyzsRhjHV9Kt-9dk",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "12:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:30"
+    ],
+    [
+     "17:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Hussain Sagar View Point",
@@ -3341,7 +5545,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Hussain+Sagar+View+Point/data=!4m7!3m6!1s0x3bcb99c5a2232ff5:0x6e88da9de4e7a377!8m2!3d17.4161054!4d78.4800555!16s%2Fg%2F11pw96dj36!19sChIJ9S8josWZyzsRd6Pn5J3aiG4?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -3351,7 +5555,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4161054,
   "lng": 78.4800555,
-  "area_clean": "Himayatnagar"
+  "area_clean": "Himayatnagar",
+  "resolved_place_id": "ChIJ9S8josWZyzsRd6Pn5J3aiG4",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Dr. G.S. Melkote Park",
@@ -3537,7 +5788,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Rotary+Park+For+Children+-+Hussain+Sagar/data=!4m7!3m6!1s0x3bcb99fa26fe7035:0x205e9071d14791e9!8m2!3d17.4168127!4d78.4808066!16s%2Fg%2F11d_9jcckn!19sChIJNXD-JvqZyzsR6ZFH0XGQXiA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Park in Himayatnagar.",
@@ -3546,7 +5797,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4168127,
   "lng": 78.4808066,
-  "area_clean": "Himayatnagar"
+  "area_clean": "Himayatnagar",
+  "resolved_place_id": "ChIJNXD-JvqZyzsR6ZFH0XGQXiA",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Hitex Charminar",
@@ -3562,14 +5860,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Hitex+Charminar&query_place_id=ChIJE6W9P8WTyzsRvINi56JYzU0",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/hitex-charminar.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJE6W9P8WTyzsRvINi56JYzU0",
+  "hours_week": {
+   "thu": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "fri": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sat": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "sun": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "mon": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "tue": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ],
+   "wed": [
+    [
+     "00:00",
+     "24:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Malkam Cheruvu Park",
@@ -3585,14 +5930,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Malkam+Cheruvu+Park&query_place_id=ChIJle8Dt3eXyzsRV9GUAk6OEZA",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/malkam-cheruvu-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJle8Dt3eXyzsRV9GUAk6OEZA",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "09:30"
+    ],
+    [
+     "16:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Tank bund - Waddepally Lake",
@@ -3631,14 +6051,16 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Jamia+Masjid+Hyderabad&query_place_id=ChIJBbEXt6GQyzsRJV6nWPojr8M",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/jamia-masjid-hyderabad.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJBbEXt6GQyzsRJV6nWPojr8M",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "Sri Ramdev Baba Mandir",
@@ -3654,14 +6076,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sri+Ramdev+Baba+Mandir&query_place_id=ChIJsVEn4Hi9yzsRSHvuPIF3RNI",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sri-ramdev-baba-mandir.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJsVEn4Hi9yzsRSHvuPIF3RNI",
+  "hours_week": {
+   "thu": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Hyderabad Kalibari",
@@ -3677,7 +6146,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Hyderabad+Kalibari/data=!4m7!3m6!1s0x3bcb9bbafd02bb71:0x50dcf0a0d5c84155!8m2!3d17.4866232!4d78.5310669!16s%2Fg%2F11n_z26kpc!19sChIJcbsC_bqbyzsRVUHI1aDw3FA?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "Very peaceful spacious hindu temple , only cleanliness is needed",
   "veg_flag": "",
   "veg_level": "",
@@ -3686,7 +6155,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4866232,
   "lng": 78.5310669,
-  "area_clean": "Jeedimetla"
+  "area_clean": "Jeedimetla",
+  "resolved_place_id": "ChIJcbsC_bqbyzsRVUHI1aDw3FA",
+  "hours_week": {
+   "thu": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "sat": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "13:00"
+    ],
+    [
+     "18:00",
+     "21:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sculpture Park",
@@ -3702,14 +6246,61 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Sculpture+Park&query_place_id=ChIJj1KOiduTyzsRjYXdFPMfr-U",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/sculpture-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJj1KOiduTyzsRjYXdFPMfr-U",
+  "hours_week": {
+   "thu": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "mon": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Peddamma Thalli Temple",
@@ -3775,14 +6366,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Kakateeya+Nagar+Park&query_place_id=ChIJJT_XBWmZyzsRlgb7PwU0k_A",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/kakateeya-nagar-park.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJJT_XBWmZyzsRlgb7PwU0k_A",
+  "hours_week": {
+   "thu": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ],
+   "mon": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "05:30",
+     "10:00"
+    ],
+    [
+     "17:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Durgam Cheruvu Lake Front Park",
@@ -3821,14 +6487,89 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Bala+Hissar+Darwaza&query_place_id=ChIJv27XO4yWyzsRl9j36JwqKw8",
   "source": "beauty_index",
-  "last_checked": "2026-12-25",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
   "state": "Telangana",
   "photo_file": "photos/hyderabad/bala-hissar-darwaza.webp",
   "photo_source": "Google Maps place gallery",
-  "area_clean": ""
+  "area_clean": "",
+  "resolved_place_id": "ChIJv27XO4yWyzsRl9j36JwqKw8",
+  "hours_week": {
+   "thu": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "17:30"
+    ],
+    [
+     "18:00",
+     "20:30"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Buddha Statue",
@@ -3894,7 +6635,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Hussain+Sagar+Lake/data=!4m7!3m6!1s0x3bcb99e12be155c7:0x2d290d04fd7d3e83!8m2!3d17.4221803!4d78.4744262!16s%2Fg%2F11s4g4y90_!19sChIJx1XhK-GZyzsRgz59_QQNKS0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -3904,7 +6645,9 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4221803,
   "lng": 78.4744262,
-  "area_clean": "Khairtabad"
+  "area_clean": "Khairtabad",
+  "resolved_place_id": "ChIJx1XhK-GZyzsRgz59_QQNKS0",
+  "hours_note": "the page rendered on the row's own place with a matching h1 and carries no weekday labels; no status line is present; recorded as a place that publishes no hours"
  },
  {
   "name": "NTR Gardens.",
@@ -3993,7 +6736,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Sri+Venugopala+Swamy+Temple/data=!4m7!3m6!1s0x3bcb91864d9635bd:0x3f9d1349573e7970!8m2!3d17.478376!4d78.3873505!16s%2Fg%2F1tfyc0h9!19sChIJvTWWTYaRyzsRcHk-V0kTnT8?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "description": "The temple is well-maintained, creating a serene environment for worship.",
   "veg_flag": "",
   "veg_level": "",
@@ -4002,7 +6745,82 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.478376,
   "lng": 78.3873505,
-  "area_clean": "Kondapur"
+  "area_clean": "Kondapur",
+  "resolved_place_id": "ChIJvTWWTYaRyzsRcHk-V0kTnT8",
+  "hours_week": {
+   "thu": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "sat": [
+    [
+     "06:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "12:30"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:00",
+     "11:00"
+    ],
+    [
+     "17:00",
+     "20:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Calvary Temple",
@@ -4018,7 +6836,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Calvary+Temple/data=!4m7!3m6!1s0x3bcb923ea3ac1fe7:0x326b41bede892118!8m2!3d17.4868284!4d78.3685787!16s%2Fg%2F11c4m0dbg6!19sChIJ5x-soz6SyzsRGCGJ3r5BazI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-31",
   "veg_flag": "",
   "veg_level": "",
   "description": "Church in Kondapur.",
@@ -4027,7 +6845,54 @@
   "photo_source": "Google Maps place gallery",
   "lat": 17.4868284,
   "lng": 78.3685787,
-  "area_clean": "Kondapur"
+  "area_clean": "Kondapur",
+  "resolved_place_id": "ChIJ5x-soz6SyzsRGCGJ3r5BazI",
+  "hours_week": {
+   "thu": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "fri": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "sat": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "sun": [
+    [
+     "06:00",
+     "21:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "19:00"
+    ]
+   ]
+  },
+  "hours_source": "google_maps",
+  "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed"
  },
  {
   "name": "Sri Kotla Vijayabhaskara Reddy Botanical Garden",
