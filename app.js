@@ -5605,12 +5605,17 @@ async function renderPlace(slug, rawIdx) {
         priceSub ? h('p', { class: 'hotel-pricenote' }, priceSub) : null,
         room ? h('p', { class: 'roomline' }, room) : null,
         closed ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Status'), h('span', null, 'This place has closed')) :
-          (hours ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null),
+          /* A held row must not fall through to the legacy free-text hours. That string is the
+             record the week was originally read from, and where it disagrees with what the page
+             now says it is a claim we are no longer making: Trattoria Trippa rendered "Mon closed"
+             seven days a week on an open restaurant that way. The string stays on the row for the
+             re-read; it is simply not rendered while the row carries a hold. */
+          (hours && !(row && row.hours_hold) ? h('p', { class: 'detail-hours' }, h('span', { class: 'hrs-k' }, 'Hours'), h('span', null, hours)) : null),
         /* A place that publishes no hours at all gets one line, not a table of
            seven identical words: seven rows of "Not printed" reads like a table
            that failed to load. The table is kept for the case it was built for,
            where some days are known and a few are not. */
-        (!closed && !week && !hours) ? h('p', { class: 'detail-hours' },
+        (!closed && !week && (!hours || (row && row.hours_hold))) ? h('p', { class: 'detail-hours' },
           /* Two states, two sentences. "Hours not printed" is for a row where the page genuinely
              carries no week; a row carrying hours_hold is one we looked at and could not settle,
              and telling a reader it prints no hours when it prints hours we could not read is the
