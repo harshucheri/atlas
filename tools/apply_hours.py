@@ -83,6 +83,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
 # written, for the same reason an unrecognised patch key is: a hold nobody can group is a
 # silence with a label on it, and the whole point of the field is that it can be counted.
 HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done',
+            # 31 Dec: seven complete weekday labels and a panel that came back with no week at
+            # all. That is the parser failing on a page shape, not a label set that came up
+            # short, and lumping the two together hides a bug behind a data note. Bremen's
+            # Wuseum and the eight Milan trattorias are one shape failing, not nine misses.
+            'labels_without_week',
             # 31 Dec: reverify is the one kind that may sit beside a week. It says the week the
             # row ships could not be confirmed on a re-read and asserts nothing about the value.
             # Without it that state is lost: the row looks verified and is not.
