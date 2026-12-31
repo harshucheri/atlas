@@ -1172,8 +1172,16 @@ def main():
     attrs = len(os.listdir(os.path.join(IDX, 'attr')))
     # The city count is the list the app draws, not the number of files on disk:
     # an empty file is not a city on the front page.
+    # 31 Dec: rows counts every row in the files, closed ones included, because the index
+    # exists to answer how big the atlas is and that does not change when a venue shuts. The
+    # open count sits beside it under a name that says what it is, so nothing has to test the
+    # packed record's length to find out - and rows minus open_rows is the closed count the
+    # reopening watch otherwise derives by scanning every file.
+    open_total = sum(e.get('open') or 0 for e in index['index'])
+    closed_total = rows_total - open_total
     manifest = {'cut': stamp + ' / %d rows live' % rows_total, 'cities': len(index['index']),
-                'rows': rows_total, 'areas': area_total, 'attrs': attrs, 'cats': len(cats),
+                'rows': rows_total, 'open_rows': open_total, 'closed_rows': closed_total,
+                'areas': area_total, 'attrs': attrs, 'cats': len(cats),
                 'inputs': _digest}
     with open(os.path.join(IDX, 'manifest.json'), 'w') as fh:
         json.dump(manifest, fh, ensure_ascii=False, separators=(',', ':'))
@@ -1182,6 +1190,8 @@ def main():
     index['generated'] = time.strftime('%Y-%m-%dT%H%M', time.gmtime())
     index['cities'] = len(index['index'])
     index['rows'] = rows_total
+    index['open_rows'] = open_total
+    index['closed_rows'] = closed_total
     with open(index_path, 'w') as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     slug_guard(entries)
