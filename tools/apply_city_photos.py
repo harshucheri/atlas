@@ -32,7 +32,11 @@ import photo_band_gate
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTOS = os.environ.get('ATLAS_PHOTOS', '/tmp/atlas-photos')
-CLASSES = ('wrong-venue', 'no-room-frame', 'no-venue-frame')
+CLASSES = ('wrong-venue', 'no-room-frame', 'no-venue-frame',
+           # 31 Dec: Lviv's Top-Tur is a tour agency whose gallery is the tour's sights - churches,
+           # streets, a round building - with no frame of the agency at all. That is not a wrong
+           # venue; every picture is of the right tour and none of them is the thing being listed.
+           'wrong-subject')
 PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 
 
@@ -96,6 +100,11 @@ def main(argv):
     bands, overridden = [], []
     for p in patch:
         f = p['photo_file']
+        # 31 Dec: a note-only row carries no frame - Lviv's class-only correction names three rows
+        # whose photo_file is empty because they were blanked, and the band gate was reading the
+        # photos directory itself. There is no frame to check, so there is nothing to refuse.
+        if not f:
+            continue
         full = os.path.join(PHOTOS, f)
         if not os.path.exists(full):
             print('REFUSING: missing file %s' % f, file=sys.stderr)
@@ -155,7 +164,7 @@ def main(argv):
             print('REFUSING: %s matches %d rows in the file, by place id and by link'
                   % (p['name'], len(idxs)), file=sys.stderr)
             return 3
-        if not p['photo_file'].startswith('photos/' + a.city + '/'):
+        if p['photo_file'] and not p['photo_file'].startswith('photos/' + a.city + '/'):
             print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
             return 3
         r = rows[idxs[0]]
