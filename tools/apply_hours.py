@@ -237,12 +237,21 @@ for r in rows:
         # without the !1s prefix. Both are the same identity, so index both spellings.
         if _m.startswith('1s0x'):
             _ids.add(_m[2:])
+    # 31 Dec: a row is indexed once per id, never twice for the same id. Chennai's correction was
+    # refused as "matches 2 rows on the same name" because a row's resolved_place_id is usually also
+    # in its own link, so the same row object was appended under that id twice and the duplicate
+    # looked like a second row. Identity, not equality: two rows with identical content are still
+    # two rows and must still be refused.
+    def _add_id(_i, _row):
+        _lst = by_pid.setdefault(_i, [])
+        if not any(_x is _row for _x in _lst):
+            _lst.append(_row)
     for _i in _ids:
-        by_pid.setdefault(_i, []).append(r)
+        _add_id(_i, r)
     # A row that already carries the id it was read from is reachable by that id too.
     _rp = (r.get('resolved_place_id') or '').strip().replace('%3A', ':')
     if _rp:
-        by_pid.setdefault(_rp, []).append(r)
+        _add_id(_rp, r)
 applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
 targets={}
 for pr in d['rows']:
@@ -462,6 +471,13 @@ for pr in d['rows']:
         if r.pop('hours_hold', None):
             _n = str(r.get('hours_note') or '')
             if _n.startswith('held (') or _n.startswith('reverify:'):
+                r.pop('hours_note', None)
+        # 31 Dec: the same rule for the empty class. A week lands, so a class saying there is no
+        # venue with hours to publish is spent - Chennai's three open-access rows came back with
+        # full weeks and would otherwise have kept open_access_land beside one.
+        if r.pop('hours_empty_class', None):
+            _n = str(r.get('hours_note') or '')
+            if not pr.get('hours_note') and not pr.get('why'):
                 r.pop('hours_note', None)
         applied+=1
     if pr.get('source'): r['hours_source']=pr['source']
