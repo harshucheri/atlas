@@ -178,7 +178,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "Bangalore Tennis Academy",
+  "landed_address": "\nNo 87/8, Kothnur Arcerre, Beside GR lavander appartment, main road, JP Nagar 7th Phase, Bengaluru, Karnataka 560076",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's city"
  },
  {
   "name": "Celebre by SkyJumper | Garuda Mall - Bengaluru",
@@ -693,7 +696,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "Sree Rama Badminton Academy",
+  "landed_address": "\nNext to SREE RAM SKATING CLUB 3rd c cross Papaiah Compound 5th main road, Kasturi Nagar Main Rd, East of NGEF Layout, Banganapalli, Bengaluru, Karnataka 560043",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area"
  },
  {
   "name": "Scary House",
@@ -789,7 +795,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "Vision cricket academy",
+  "landed_address": "\n1st cross, kaggadasapura, next to anjaneya swamy temple, C V Raman Nagar, Bengaluru, Karnataka 560093",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area"
  },
  {
   "name": "Paithalmala Trek by E2E",
@@ -1027,7 +1036,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "AQUILA SPORTS ARENA",
+  "landed_address": "\n415, Ramamurthi Nagar Main Rd, Lakshmamma Layout, Dodda Banaswadi, Bengaluru, Karnataka 560043",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area"
  },
  {
   "name": "VMK Tennis Academy",
@@ -1268,7 +1280,10 @@
   },
   "hours_source": "google_maps",
   "hours_note": "read at the row's own link; the legacy free-text hours value stays as written and was not parsed",
-  "hours_basis": "weekday-table"
+  "hours_basis": "weekday-table",
+  "landed_h1": "Noah Sports Centre",
+  "landed_address": "\nJayanti Nagar Main Rd, Jayanti Nagar, Horamavu, Bengaluru, Karnataka 560016",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's city"
  },
  {
   "name": "Nisha Millets Swimming Academy @ Basecamp BCU",
@@ -1472,7 +1487,11 @@
    ]
   },
   "hours_source": "google_maps",
-  "hours_note": "hours_source set to google_maps: this row links to https://www.google.com/maps/search/?api=1&query=%28ISOB%29+i-SPORTS+School+Of+Badminton+Bengaluru+Hennur+Gardens+Bengaluru, and that page is where its hours came from. The week is unchanged."
+  "hours_note": "hours_source set to google_maps: this row links to https://www.google.com/maps/search/?api=1&query=%28ISOB%29+i-SPORTS+School+Of+Badminton+Bengaluru+Hennur+Gardens+Bengaluru, and that page is where its hours came from. The week is unchanged.",
+  "resolved_place_id": "0x3bae174aa615c8f9:0xd62f7b8535d9b339",
+  "landed_h1": "(ISOB) i-SPORTS School Of Badminton Bengaluru",
+  "landed_address": "\n118, Horamavu Agara Main Rd, opposite Patalamma Temple, Lakeview Residency, Banjara Residency, Hennur Gardens, Bengaluru, Karnataka 560113",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area"
  },
  {
   "name": "Ocean World",
@@ -1540,7 +1559,11 @@
     ]
    ]
   },
-  "hours_source": "google_maps"
+  "hours_source": "google_maps",
+  "resolved_place_id": "0x3bae113c603a23d5:0x9f18d2ca45b42b25",
+  "landed_h1": "Ocean World Aquariums",
+  "landed_address": "\n1116, 1st Main Cross Rd, Vijinapura, Dooravani Nagar, Bengaluru, Karnataka 560016",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's city"
  },
  {
   "name": "Tiger 5 Sports - Prestige Shantiniketan",
@@ -2217,7 +2240,11 @@
    ]
   },
   "hours_source": "district",
-  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/game-theory-double-road-indiranagar-game-theory-double-road-indiranagar-badminton-court-pickleball-basketball-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged."
+  "hours_note": "hours_source corrected from google_maps to district: this row links to https://www.district.in/play/game-theory-double-road-indiranagar-game-theory-double-road-indiranagar-badminton-court-pickleball-basketball-bengaluru-slots-booking and its hours came from that page, not from Maps. The week is unchanged.",
+  "resolved_place_id": "0x3bae173bf0cf5357:0x686255a73d7b2af5",
+  "landed_h1": "Game Theory Double Road Indiranagar - Badminton Court, Pickleball, Basketball",
+  "landed_address": "\nParamahansa Yogananda Rd, above Sree Cauvery School, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+  "place_id_note": "id found by name+area search; the landed page's h1 matches the row name (connectors ignored) and its address carries the row's area"
  },
  {
   "name": "Aquarium Paradise | Bengaluru",

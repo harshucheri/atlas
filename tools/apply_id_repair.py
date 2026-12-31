@@ -150,7 +150,16 @@ def main(argv):
                     # repaired in an earlier pass, and refusing them would have held a good patch
                     # over a no-op. A different id is the case the rule is for, and that refuses.
                     if placeid.normalise(have) == placeid.normalise(new_id):
-                        already.append((city, row.get('name'), new_id))
+                        # The id is already right, but the provenance may not be: Bengaluru's five
+                        # were repaired before this tool existed and carried no h1 or address, so a
+                        # reader could not see why the id belongs there. The id is left untouched
+                        # and the provenance is filled in where it is missing.
+                        if (want.get('landed_h1') or want.get('landed_address')) and not (
+                                (row.get('landed_h1') or '').strip() and (row.get('landed_address') or '').strip()):
+                            already.append((city, row.get('name'), new_id, 'provenance filled'))
+                            plans.append((city, path, doc, crow, dump, shape, idx, dict(want, _provenance_only=True)))
+                        else:
+                            already.append((city, row.get('name'), new_id, 'left alone'))
                         continue
                     raise SystemExit('REFUSING: %s in %s already carries resolved_place_id %r and the '
                                      'patch would put %r there - an overwrite of a durable id is not a '
@@ -207,7 +216,8 @@ def main(argv):
         for idx, want, kind in items:
             row = crow[idx]
             if kind == 'id':
-                row['resolved_place_id'] = want['resolved_place_id'].strip()
+                if not want.get('_provenance_only'):
+                    row['resolved_place_id'] = want['resolved_place_id'].strip()
                 if want.get('landed_h1'):
                     row['landed_h1'] = want['landed_h1']
                 if want.get('landed_address'):
@@ -221,8 +231,8 @@ def main(argv):
     print('id_repair: %d row(s) would carry a new id; %d already carried exactly that id and are left '
           'alone; holds: %d row(s) recorded without one'
           % (total_ids, len(already), len(hold_rows)))
-    for city, name, pid in already:
-        print('  already repaired: %s in %s' % (name, city))
+    for city, name, pid, how in already:
+        print('  already repaired: %s in %s (%s)' % (name, city, how))
     if not a.apply:
         print('dry run; nothing written')
         return 0
