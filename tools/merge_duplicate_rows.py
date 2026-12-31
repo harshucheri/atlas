@@ -22,6 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import cityfile
+import placeid
 from dupe_place_id_scan import ids_of
 
 LOG = os.path.join(HERE, 'merge-log.jsonl')
@@ -57,13 +58,27 @@ def merge_one(city, path, doc, dumper, m, logf, dry):
     si, ri = by_name[m['survivor']][0], by_name[m['retired']][0]
     s, r = rows[si], rows[ri]
     shared = ids_of(s) & ids_of(r)
-    if not shared:
-        raise SystemExit('%s: %r and %r share no place id - refusing'
-                         % (city, m['survivor'], m['retired']))
-    pid = sorted(shared)[0]
+    pid_from_plan = False
+    if shared:
+        pid = sorted(shared)[0]
+    else:
+        # A pair can be one place without the survivor already saying so: the retired row's own
+        # link is the identity evidence, and the plan names the id that link carries. Taken only
+        # when the plan states an id AND the retired row's link actually carries it, so a merge
+        # still cannot invent an identity. 31 Dec: Pune's Metrocity survivor is a district.in row
+        # with no id at all, and its duplicate is the Google page carrying that id.
+        stated = (m.get('resolved_place_id') or '').strip()
+        want = placeid.normalise(stated) if stated else ''
+        if not want or want not in {placeid.normalise(i) for i in ids_of(r)}:
+            raise SystemExit('%s: %r and %r share no place id and the plan names none the retired '
+                             'row carries - refusing' % (city, m['survivor'], m['retired']))
+        pid, pid_from_plan = stated, True
 
     before = json.loads(json.dumps(s))
     moved, conflicts = {}, {}
+    if pid_from_plan and not (s.get('resolved_place_id') or '').strip():
+        s['resolved_place_id'] = pid
+        moved['resolved_place_id'] = pid
 
     # --- the week -------------------------------------------------------
     sw, rw = s.get('hours_week'), r.get('hours_week')

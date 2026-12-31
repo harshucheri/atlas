@@ -49,9 +49,10 @@
   },
   {
    "city": "pune",
-   "survivor": "Metrocity Sports Club",
-   "retired": "Metrocity Sports and Health Club",
-   "why": "one venue, two rows: the Google link on the survivor carries the place id and the retired row is the district listing for the same club. Found by the id-repair applier on 31 Dec, which refused to write the survivor's id onto the retired row. The survivor keeps the id; nothing is renamed."
+   "survivor": "Metrocity Sports and Health Club",
+   "retired": "Metrocity Sports Club",
+   "resolved_place_id": "0x3bc2bfbda9260cf5:0x498a8dfb78b8e8cb",
+   "why": "settled on the live read, 31 Dec: the survivor is the Kothrud club at Vishwashanti Marg, Rambaug Colony, and the retired row is a Google page whose own place name is Metrocity Sports and Health Club and whose !1s segment is that same id - one place, two rows. The survivor's district.in link states no id, so the plan names the id the retired row's link carries. 'Metrocity Health Club | Mayur Colony' is a genuine separate branch with its own page, own id and 110 Mayur Colony Rd, and stays a row."
   }
  ]
 }
