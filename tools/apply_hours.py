@@ -108,10 +108,16 @@ def _check_census(d, name):
         return
     census, read = c.get('census_rows'), c.get('rows_read')
     if census is None or read is None:
-        raise SystemExit('%s: counts carries no census_rows/rows_read - refusing. Every patch from '
-                         'batch 8 forward declares how many rows the census found and how many were '
-                         'read; a patch without both is a re-send of something older or a regression, '
-                         'and neither should pass with a note' % name)
+        # Batches before 8 carry the same two facts under the older names city_rows and read. They
+        # are the same information, so they are read rather than refused - but a patch carrying
+        # neither pair is refused, because then there is nothing to check.
+        census, read = c.get('city_rows'), c.get('read')
+        if census is not None and read is not None:
+            print('%s: census from the older names city_rows/read (%d / %d)' % (name, census, read))
+        else:
+            raise SystemExit('%s: counts carries no census_rows/rows_read and no city_rows/read - '
+                             'refusing. A patch that says neither how much there was to read nor how '
+                             'much it read cannot be told from a timeout' % name)
     if not isinstance(census, int) or not isinstance(read, int):
         raise SystemExit('%s: census_rows/rows_read must be integers, got %r/%r' % (name, census, read))
     if census > 0 and read == 0:
@@ -449,12 +455,20 @@ for entry in d.get('no_table') or []:
     # find out, a named-empty says we found out there is nothing. A row carrying both contradicts
     # itself, so the named-empty clears the hold and replaces the held note. A row that already
     # carries a note of its own keeps it - that note is somebody's reason and not a hold.
+    _cls = (entry.get('class') or entry.get('blank_class') or '') if isinstance(entry, dict) else ''
     if _row.get('hours_hold'):
         _row.pop('hours_hold', None)
         cleared_holds += 1
     elif _row.get('hours_note'):
+        # A row's own note is kept, but the class is still recorded: a row with a state nobody can
+        # name is worse than a row whose note was replaced. Lisbon's River Steakhouse was this case.
+        if _cls:
+            _row['hours_empty_class'] = _cls
+            named_empty += 1
         continue
     _row['hours_note'] = reason.strip()
+    if _cls:
+        _row['hours_empty_class'] = _cls
     _row['last_checked'] = TODAY
     named_empty += 1
 if named_empty:
