@@ -228,7 +228,11 @@ def main(argv):
         if not isinstance(counts, dict):
             return None
         checked = counts.get('page_title_checked', counts.get('verified'))
-        failed = counts.get('page_title_mismatch', counts.get('failed'))
+        # The lane names the same fact three ways across its slices: page_title_mismatch,
+        # failed, and page_title_failed. One fact, three spellings; all three are the count
+        # of rows whose landed page title did not match the row.
+        failed = counts.get('page_title_mismatch', counts.get('page_title_failed',
+                                                              counts.get('failed')))
         if checked is None or failed is None:
             return None
         return int(checked), int(failed)
