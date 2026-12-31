@@ -61,3 +61,30 @@ predating the convention blocks every future push and then gets switched off.
 
 A wrong trailer on a pushed commit cannot be amended without rewriting shared history, so the only
 free fix is the one that happens before the push.
+
+## The format the check actually accepts
+
+31 December, after two commits were written with a trailer the check rejects and one of them was pushed.
+
+    venues: kolkata/290 Trapeze
+    venues: scottsdale/15 Taliesin West kept
+
+The entry is `city/<row> <Name>`. The check parses `^([\w-]+)/(\S+)\s+(.+)$`, so it wants a token
+between the slash and the name - the row's number, by convention - and reads everything after the
+first space as the venue name. `venues: kolkata/Trapeze` has no space and is refused as "not
+city/row Name". `venues: hyderabad/District Gravity | The Adventure Park` parses with the venue as
+`Gravity | The Adventure Park`, which names no row, and is refused as a name that changed nothing.
+That second shape is the one this repo has been writing, because the hook had never run: the first
+check over history found it in a commit that was already pushed.
+
+Three markers, all read by the check and all needed when the message mentions a row the commit does
+not change:
+
+- `kept` - a row the commit looked at and deliberately left alone. Without it, check 3 fails any
+  message that explains why a row stays as it is. Scottsdale's two unread rows and Poznan's refused
+  row both needed this.
+- `retired` - a row that is gone from the file.
+- `city/* created` - only when the city file did not exist at the parent commit.
+
+Generate the list from the diff, never from memory: every row that differs between the parent and the
+commit must be named, and the trailer is the record a later pass reads instead of re-deriving the diff.

@@ -149,3 +149,15 @@ The test is cheap: count the distinct values. A field with one value across hund
 constant, and a constant cannot be evidence for a particular row. Both of these were read as though the
 value had been observed per row, and both were wrong in the same direction - they made an unknown look
 answered.
+## A count in a sentence is a claim like any other
+
+Three counts moved tonight without an explanation, and one of them was in a message rather than in a
+file. A delivery sentence said "six substitutions" and named six rows; the record it described had six
+rows in its table and a seventh underneath, and one of the six named in the sentence had never been a
+failure at all - it was a 360 of the bar interior, accepted at built size, with a frame note.
+
+The count was written from the shape of the pass rather than read off the rows, which is the same
+failure as a trailer written from memory: the sentence becomes the record, and a later reader checks the
+sentence instead of the tree. The cost is small here and larger the moment someone reconciles the two.
+Count the rows, then write the number; if the number in the sentence and the number in the table
+disagree, the sentence is what gets fixed.
