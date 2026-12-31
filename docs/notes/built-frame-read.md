@@ -53,3 +53,15 @@ crop row in the delivery message so the record says the frame was cut, and give
 the rectangle and what it removed.
 
 Never ship a frame carrying another operator's name in it, however small.
+
+## A chain image is not an outlet's frame
+
+The same class of error as the carousel horse, one step further from the venue. A brand's stock
+photograph standing in for a specific outlet is not a frame of that outlet: the card says "this place"
+and the picture says "this company". Images under `/data/pictures/chains/` are the usual shape, and the
+rule is that if a chain photo is the only room frame available, the row waits.
+
+It is the third version of one question, and all three are answered the same way - is the thing in the
+picture the thing on the card? A carousel horse for a zoo, a plated dish for a restaurant whose gallery
+also holds its room, a brand image for an outlet. The first two are re-picks from a gallery we already
+have; the third is a wait.

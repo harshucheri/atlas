@@ -213,6 +213,12 @@ def main(argv):
             print('REFUSING: blank row also in patch: %s' % r['name'], file=sys.stderr)
             return 3
         if r.get('photo_file'):
+            # Not a bug, and worth knowing before it is filed as one: a row already blanked has no
+            # photo_file, so a re-issued blank for it lands on the NEXT guard - "blank row already
+            # framed" is for a row that carries a frame, and a second blank for the same row is
+            # refused earlier as already blanked. Top-Tur's re-issue on 31 December had to be a
+            # class-only correction for this reason: the row was blanked and its blank_class was
+            # missing, and no blank patch can fix a class without being a second blank.
             print('REFUSING: blank row already framed: %s' % r['name'], file=sys.stderr)
             return 3
         reason = v if isinstance(v, str) else (v.get('reason') or '')

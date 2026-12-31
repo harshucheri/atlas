@@ -137,3 +137,15 @@ any of these: name the fact the mechanism is keyed on, and check it is the same 
 Read the file after the write, not the output of the write. Print the denominator beside the
 number. When a check says everything is missing, suspect the check first: all-absent is
 almost never a data fact.
+## A field that says the same thing on every row is not evidence about any row
+
+Two of these in one night. Scottsdale's forty "capture gaps" were explained by a `body` field that was
+the first hundred characters of `innerText`, so every row in the file carried the same hundred
+characters and the field could not tell a failed capture from a good read. And 453 of the 469 rows
+whose `photo_source` names Swiggy carry one identical string, which makes it a default the harvester
+stamped rather than an observation about any image.
+
+The test is cheap: count the distinct values. A field with one value across hundreds of rows is a
+constant, and a constant cannot be evidence for a particular row. Both of these were read as though the
+value had been observed per row, and both were wrong in the same direction - they made an unknown look
+answered.
