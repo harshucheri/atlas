@@ -37,6 +37,13 @@ def main(argv):
     ap.add_argument('message')
     ap.add_argument('city')
     ap.add_argument('--write', action='store_true')
+    # 1 Jan: a trailer list built from a patch's filenames misses every row whose name is not its
+    # slug - glasgow part 7 lost five that way (Level X Glasgow, Madras Cafe Glasgow, Kinara Glasgow,
+    # Bo'Vine Meats & Wines, Ka Pao Glasgow) and the pre-push hook refused the commit. The diff knows
+    # the answer without being told: every row that differs from the parent is a row the commit
+    # touched. --from-diff reads it there, so the trailer is derived rather than remembered.
+    ap.add_argument('--from-diff', action='store_true',
+                    help='append every row that differs from HEAD~1 in this city file')
     a = ap.parse_args(argv[1:])
     path = os.path.join(REPO, 'data', 'cities', a.city.lower() + '.json')
     rows = rows_of(path)
@@ -79,6 +86,27 @@ def main(argv):
                 break
         if hit:
             add.append('venues: %s/%d %s kept' % (a.city.lower(), i + 1, name))
+    if a.from_diff:
+        import subprocess
+        try:
+            old_rows = json.loads(subprocess.check_output(
+                ['git', '-C', REPO, 'show', 'HEAD~1:data/cities/%s.json' % a.city.lower()],
+                stderr=subprocess.DEVNULL).decode('utf-8'))
+        except Exception as exc:
+            print('cannot read the parent commit\'s %s: %s' % (a.city, exc), file=sys.stderr)
+            return 2
+        old_rows = old_rows.get('rows') if isinstance(old_rows, dict) else old_rows
+        if not isinstance(old_rows, list):
+            print('%s at HEAD~1 carries no rows' % a.city, file=sys.stderr)
+            return 2
+        for i, (o, n) in enumerate(zip(old_rows, rows)):
+            if not isinstance(n, dict) or o == n:
+                continue
+            name = (n.get('name') or '').strip()
+            if not name or name in named:
+                continue
+            add.append('venues: %s/%d %s' % (a.city.lower(), i + 1, name))
+            named.add(name)
     if not add:
         print('nothing to add: every row named in the prose is already in the trailer')
         return 0
