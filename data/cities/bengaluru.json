@@ -16279,7 +16279,7 @@
   "hours": "Morning",
   "link": "https://www.google.com/maps/search/?api=1&query=CURIOUSCITY+Science+Center&query_place_id=ChIJh1Z3D8wNrjsRNdNCe4zJy8U",
   "source": "beauty_index",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-02",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -16287,10 +16287,37 @@
   "photo_file": "photos/bengaluru/curiouscity-science-center-kachamaranahalli-thigala-chowdadenahalli.jpg",
   "photo_source": "Google Maps place gallery",
   "area_clean": "",
-  "resolved_place_id": "ChIJh1Z3D8wNrjsRNdNCe4zJy8U",
-  "hours_source": "google_maps",
-  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
-  "hours_hold": "holiday_override_window"
+  "resolved_place_id": "0x3bae0dcc0f775687:0xc5cbc98c7b42d335",
+  "hours_source": "google",
+  "hours_week": {
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [],
+   "sat": [
+    [
+     "10:00",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "13:00"
+    ],
+    [
+     "14:00",
+     "17:00"
+    ]
+   ]
+  },
+  "landed_h1": "CURIOUSCITY Science Center",
+  "landed_address": "Curiouscity Gully, Kachamaranahalli, Thigala Chowdadenahalli, Karnataka 562125, India"
  },
  {
   "name": "Bannerughatta National Park",
