@@ -60,7 +60,15 @@ def main(argv):
         # fragment of a longer row name that the prose happens to contain.
         others = [o.get('name') or '' for o in rows
                   if isinstance(o, dict) and (o.get('name') or '') != name and name in (o.get('name') or '')]
+        # A name can be split across a line break in the prose - "Jolie" ending one
+        # line and "Petite Patisserie" starting the next - and the trailer check
+        # reads the message with its whitespace collapsed, so this does too. Without
+        # it the filler said "nothing to add" on a message the check then refused.
         hit = False
+        flat_name = re.sub(r'\s+', ' ', name)
+        if flat_name and re.search(r'(?<![\w])' + re.escape(flat_name) + r'(?![\w])',
+                                   re.sub(r'\s+', ' ', body)):
+            hit = True
         for m in re.finditer(re.escape(name), body):
             before = body[:m.start()]
             after = body[m.end():]
