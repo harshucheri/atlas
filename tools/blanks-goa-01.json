@@ -4,8 +4,8 @@
   "link": "https://www.google.com/maps/place/CasinoInGoa/data=!4m7!3m6!1s0x3bbfc088a13ed98b:0x994993945119b411!8m2!3d15.5003815!4d73.8298809!16s%2Fg%2F11l_ghyq95!19sChIJi9k-oYjAvzsREbQZUZSTSZk?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "name": "CasinoInGoa",
   "kind": "activity",
-  "blank_class": "no-venue-frame",
-  "reason": "all six gallery frames show other operators' vessels (Casino Pride II, Big Daddy Casino, Dolphin Adventures ferry) or a guest portrait and a food close-up with a Samsung watermark; no frame of CasinoInGoa itself, so the row keeps its existing hotlink"
+  "blank_class": "wrong-venue",
+  "reason": "The page is a booking agency that sells entry tickets for other operators' casinos, so every photo in its gallery is of another operator's vessel - Casino Pride II, Big Daddy Casino, Deltin Royale - and none shows a venue of its own; its own site sells third-party tickets and has no venue photo either."
  },
  {
   "idx": 191,
@@ -13,6 +13,22 @@
   "name": "BAGA RESTRO BAR",
   "kind": "eat",
   "blank_class": "no-room-frame",
-  "reason": "of 15 gallery frames, 6 are promo graphics (combo-price cards), one is a map-pin graphic, and the rest are night party crowds or a beach-tent row shot mostly black sky with the venue a distant strip; no room or frontage frame of the venue itself, so the row keeps its existing hotlink"
+  "reason": "Every photo in the gallery is a plated dish, a promo poster, a party crowd with guests filling the frame, or a night shot in which a neighbouring MAGA RESTRO BAR sign is legible; five other sources (Zomato, Swiggy, planpakka, bestindianspots, wanderlog) carry no photo of the room either."
+ },
+ {
+  "idx": 337,
+  "link": "https://www.google.com/maps/place/Down+the+road/data=!4m7!3m6!1s0x3bbfc197026262f7:0x263826cb5254b4fc!8m2!3d15.4988878!4d73.8334683!16s%2Fg%2F11j2vzg8cm!19sChIJ92JiApfBvzsR_LRUUssmOCY",
+  "name": "Down the road",
+  "kind": "eat",
+  "blank_class": "wrong-venue",
+  "reason": "The gallery belongs to a different restaurant, Riverfront - its own name is over the facade and the page title reads 'Wood fired pizzeria and menu' - so no photo in it shows this venue."
+ },
+ {
+  "idx": 352,
+  "link": "https://www.google.com/maps/place/Classic+Punjab+family+restaurant+and+bar/data=!4m7!3m6!1s0x3bbfeb9d37bd5bb3:0xf943358b4242b635!8m2!3d15.5494722!4d73.7643564!16s%2Fg%2F11w9ygvv_1!19sChIJs1u9N53rvzsRNbZCQos1Q_k",
+  "name": "Classic Punjab family restaurant and bar",
+  "kind": "eat",
+  "blank_class": "wrong-venue",
+  "reason": "The gallery is Punjabi Grill's, not this restaurant's - its own caption reads 'Photo of Punjabi grill bar& Restaurant' and its room shots show that restaurant's illuminated entrance - so no photo in it shows Classic Punjab."
  }
 ]
