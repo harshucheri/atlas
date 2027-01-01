@@ -236,10 +236,20 @@ def main(argv):
         # google_caption_checked is the closer analogue of page_title_checked - both count rows
         # whose name was confirmed off the page itself - so it is preferred; identity_checked is the
         # fallback when a patch only says how many rows it identified.
-        for _k in ('google_caption_checked', 'identity_checked'):
-            if isinstance((counts or {}).get(_k), int):
-                checked = counts[_k]
-                break
+        #
+        # 1 Jan: a patch can say both, and the smaller one is not the number of rows it looked at.
+        # The duplicate-file unit carries 3 rows, identity_checked 3 and google_caption_checked 1,
+        # because only one of the three names came off a caption and the other two were identified
+        # with an identity note. Taking the caption count refused three rows that were all accounted
+        # for. The larger of the two is the one the arithmetic must balance against, and it is the
+        # stricter of the two as well: it can only demand more rows carried, never fewer.
+        _seen = [(counts or {}).get(_k) for _k in ('google_caption_checked', 'identity_checked')]
+        _seen = [v for v in _seen if isinstance(v, int)]
+        if _seen:
+            checked = max(_seen)
+            if len(set(_seen)) > 1:
+                print('counts: google_caption_checked %s and identity_checked %s - balancing '
+                      'against %d, the larger' % (_seen[0], _seen[-1], checked))
     if not isinstance(failed, int):
         failed = 0 if isinstance(checked, int) else None
     if not isinstance(checked, int) or not isinstance(failed, int):
