@@ -75,6 +75,50 @@ def norm_link(u):
 
 
 
+def _origin(source):
+    """Which service a frame came from, coarsely enough to survive a rename of its label."""
+    s = (source or '').strip().lower()
+    if not s:
+        return ''
+    if 'google' in s:
+        return 'google'
+    if 'wikimedia' in s or 'wikipedia' in s or 'commons' in s:
+        return 'wikimedia'
+    return s
+
+
+def _provenance(r, p):
+    """What a row should say about where its picture came from, after a re-cut.
+
+    1 Jan (diptych re-pick): two rows whose frames had come from Wikimedia Commons were replaced
+    with frames from a Google Maps gallery, and the same-path branch kept the old credit because
+    the patch sent none - so the row rendered a Google photograph under the name of the Wikimedia
+    photographer who took the picture it replaced, with the Wikimedia file URL and the old licence
+    still attached. Three false fields, all of them invisible to a count.
+
+    A re-cut replaces the picture, so anything that described the old one cannot simply survive it.
+    The row's credit, licence and source URL are kept only when the patch names the same origin;
+    when the origin changes they go, and a credit the patch does not supply becomes 'Source not
+    recorded' rather than somebody else's name. A row whose credit is blank and whose origin has
+    not changed keeps its blank - the tree's convention - rather than being given words.
+    """
+    old = _origin(r.get('photo_source'))
+    new = _origin(p.get('photo_source')) or old
+    same = bool(old) and old == new
+    out = {}
+    for field in ('credit', 'image_license', 'image_source'):
+        val = (p.get(field) or '').strip()
+        if val:
+            out[field] = p[field]
+        elif same:
+            out[field] = r.get(field) or ''
+        else:
+            out[field] = ''
+    if not (out.get('credit') or '').strip() and not same:
+        out['credit'] = 'Source not recorded'
+    return out
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('city')
@@ -305,10 +349,20 @@ def main(argv):
                 # the picture - hyderabad's four were replaced in place by larger frames from the
                 # same venue's district gallery, so the path is identical and the source is not.
                 did = False
-                for field in ('photo_source', 'credit', 'image_license', 'image_source'):
-                    if p.get(field) and p[field] != (r.get(field) or ''):
-                        r[field] = p[field]
+                # The provenance is read against the row's OLD source, before the patch's source
+                # overwrites it - reading it afterwards compares the new source with itself and
+                # keeps the credit that belonged to the picture being replaced.
+                prov = _provenance(r, p)
+                new_source = (p.get('photo_source') or '').strip()
+                if new_source and new_source != (r.get('photo_source') or ''):
+                    r['photo_source'] = p['photo_source']
+                    did = True
+                for field, val in prov.items():
+                    if val != (r.get(field) or ''):
+                        r[field] = val
                         did = True
+                if did and not (r.get('credit') or '').strip():
+                    print('no credit in patch: %s - row now reads %r' % (r['name'], r['credit']))
                 if p.get('frame_note') and p['frame_note'] != (r.get('frame_note') or ''):
                     r['frame_note'] = p['frame_note']
                     did = True
@@ -325,21 +379,20 @@ def main(argv):
             # the same ones the framing path writes, for the same reason.
             r['photo_file_was'] = old
             r['photo_file'] = p['photo_file']
-            r['photo_source'] = p.get('photo_source', '')
+            prov = _provenance(r, p)
+            if (p.get('photo_source') or '').strip():
+                r['photo_source'] = p['photo_source']
             # 1 Jan (placeholder re-pick): the lane sends photo_source and leaves credit, licence
             # and image_source empty on every row. Writing those empties verbatim would blank a
             # credit and a source URL the row already carried - bloemfontein's frame moved and lost
             # "Google Maps contributor" and its place URL with it - so an empty field in the patch
-            # means "nothing to say", and the row keeps what it had. A row that had nothing stays
-            # empty rather than being given a credit nobody can substantiate.
-            for field in ('credit', 'image_license', 'image_source'):
-                val = (p.get(field) or '').strip()
-                if val:
-                    r[field] = p[field]
-                elif not (r.get(field) or '').strip():
-                    r[field] = p.get(field, '')
-            if not (p.get('credit') or '').strip():
-                print('no credit in patch: %s - row keeps %r' % (r['name'], r.get('credit') or ''))
+            # means "nothing to say", and the row keeps what it had when the origin is unchanged.
+            # See _provenance: when the origin does change, the old credit described the old
+            # picture and cannot stay.
+            for field, val in prov.items():
+                r[field] = val
+            if not (r.get('credit') or '').strip():
+                print('no credit in patch: %s - row now reads %r' % (r['name'], r['credit']))
             if p.get('frame_note'):
                 r['frame_note'] = p['frame_note']
             replaced += 1
