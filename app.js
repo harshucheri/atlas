@@ -2133,16 +2133,15 @@ function emptyArt(row, entry) {
      under the card. */
   const kind = canonKind(row.kind);
   const cat = String(row.category || '').trim() || kindMeta(kind).label;
-  /* The venue's own name goes on the tile, not only a mark. A row can be real and
-     still have no photograph - the District builds land whole cities before the
-     photo lanes reach them - and a plain rectangle reads as a broken image rather
-     than as a place whose picture has not arrived. The name is what the reader is
-     looking at; the tile says it. */
+  /* 2 Jan: the tile carries the mark and the category word, not the venue's name.
+     The name is printed under every card the tile sits on, so on a pictureless card
+     it was printed twice - a stutter, not a help. A photographed card covers the
+     tile's name anyway, so nobody ever saw it there. What the tile has to say is
+     what kind of place this is; the name is already said below it. */
   return h('div', { class: 'tn tn-' + kind },
     h('span', { class: 'tn-top' },
       h('span', { class: 'tn-mark' }, icon(glyphFor(row))),
-      cat ? h('span', { class: 'tn-cat' }, cat) : null),
-    row.name ? h('span', { class: 'tn-name' }, String(row.name).trim()) : null);
+      cat ? h('span', { class: 'tn-cat' }, cat) : null));
 }
 
 /* The first clause of a row's recorded reason, with the tree's own marker taken
