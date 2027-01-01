@@ -121,7 +121,10 @@ def main(argv):
     checked = (counts or {}).get('page_title_checked')
     failed = (counts or {}).get('page_title_mismatch')
     if not isinstance(checked, int):
-        for _k in ('identity_checked', 'google_caption_checked'):
+        # google_caption_checked is the closer analogue of page_title_checked - both count rows
+        # whose name was confirmed off the page itself - so it is preferred; identity_checked is the
+        # fallback when a patch only says how many rows it identified.
+        for _k in ('google_caption_checked', 'identity_checked'):
             if isinstance((counts or {}).get(_k), int):
                 checked = counts[_k]
                 break
