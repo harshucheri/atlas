@@ -448,6 +448,17 @@ def main(argv):
                   'class is a blank nobody can act on' % (r['name'], ', '.join(sorted(CLASSES))),
                   file=sys.stderr)
             return 3
+        # 1 Jan, main's rule, and the reason NOOIJ collided: a blank means the picture on the row
+        # would mislead - another operator's name in frame, a gallery that belongs to a different
+        # business, an OTA room shot that may be a sister property - so it has to come off. It does
+        # not mean we failed to find a nicer picture. A row whose own cover shows the right venue is
+        # an unconverted row, not a blank: it keeps its picture and gets no record and no note.
+        # Never strip a picture to satisfy a count.
+        if cls in ('no-room-frame', 'no-venue-frame') and isinstance(r.get('imgs'), list) and any(
+                isinstance(u, str) and u.strip().lower().startswith('http') for u in r['imgs']):
+            print('unconverted, left hotlink-only: %s (%s) - the row keeps its own cover, so no '
+                  'blank is written' % (r.get('name'), cls))
+            continue
         r['frame_note'] = 'blanked: %s - %s' % (cls, reason)
         # 1 Jan: a row we have ruled is not this venue must not go on serving that venue's
         # photographs. The blank says "no frame of this venue", and a hotlink left in place would
