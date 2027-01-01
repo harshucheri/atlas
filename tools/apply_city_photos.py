@@ -309,8 +309,15 @@ def main(argv):
             hotlinks += len(r['imgs']) - len(keep)
             if len(keep) != len(r['imgs']):
                 r['imgs'] = keep
+        # 1 Jan: an unattributed frame is the same hole as a wrongly attributed one, just quieter -
+        # it prints no credit and nothing downstream notices. A patch that frames a row has to say
+        # where the picture came from; one that does not refuses and names the row.
+        if not (p.get('photo_source') or '').strip():
+            print('REFUSING: %s names a photo_file but no photo_source - a frame with no attribution '
+                  'is not written' % r.get('name'), file=sys.stderr)
+            return 3
         r['photo_file'] = p['photo_file']
-        r['photo_source'] = p.get('photo_source', '')
+        r['photo_source'] = p['photo_source'].strip()
         r['credit'] = p.get('credit', '')
         r['image_license'] = p.get('image_license', '')
         r['image_source'] = p.get('image_source', '')
