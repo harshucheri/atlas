@@ -267,6 +267,14 @@ def main(argv):
             changed += 1
             continue
         if r.get('photo_file'):
+            # 1 Jan: a row that already carries the very path this patch would set has what the
+            # patch asks for, so it is counted as already rather than refused - another lane can
+            # frame a row between the patch being cut and this run (goa 296 Elephant and Co. was
+            # framed on 30 December and arrived again in tranche 9). A different path still
+            # refuses, because that is a frame this door did not ask for.
+            if (r.get('photo_file') or '').strip() == p['photo_file']:
+                already += 1
+                continue
             print('REFUSING: row already framed: %s' % r['name'], file=sys.stderr)
             return 3
         # 1 Jan: the hotlink-replacement lane. A row whose only picture is a remote hotlinked URL
