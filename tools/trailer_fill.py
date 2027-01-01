@@ -65,16 +65,27 @@ def main(argv):
     diff_idx = []
     if a.from_diff:
         import subprocess
-        try:
-            old_rows = json.loads(subprocess.check_output(
-                ['git', '-C', REPO, 'show', 'HEAD~1:data/cities/%s.json' % a.city.lower()],
-                stderr=subprocess.DEVNULL).decode('utf-8'))
-        except Exception as exc:
-            print('cannot read the parent commit\'s %s: %s' % (a.city, exc), file=sys.stderr)
-            return 2
-        old_rows = old_rows.get('rows') if isinstance(old_rows, dict) else old_rows
-        if not isinstance(old_rows, list):
-            print('%s at HEAD~1 carries no rows' % a.city, file=sys.stderr)
+
+        def _rows_at(rev):
+            try:
+                doc = json.loads(subprocess.check_output(
+                    ['git', '-C', REPO, 'show', '%s:data/cities/%s.json' % (rev, a.city.lower())],
+                    stderr=subprocess.DEVNULL).decode('utf-8'))
+            except Exception:
+                return None
+            doc = doc.get('rows') if isinstance(doc, dict) else doc
+            return doc if isinstance(doc, list) else None
+
+        # 1 Jan (glasgow part 11): HEAD~1 is the wrong base once the last batch is already committed.
+        # Part 10's commit was HEAD, so HEAD~1 was the commit before it and the diff offered part 10's
+        # rows again - the trailer would have claimed two venues this commit does not touch. The base
+        # is HEAD, which is the commit the new one will have as its parent; HEAD~1 is the fallback for
+        # the amend case, where the change is already in HEAD and the working tree equals it.
+        old_rows, base = _rows_at('HEAD'), 'HEAD'
+        if old_rows is not None and old_rows == rows:
+            old_rows, base = _rows_at('HEAD~1'), 'HEAD~1'
+        if old_rows is None:
+            print('cannot read %s at HEAD or HEAD~1' % a.city, file=sys.stderr)
             return 2
         if len(old_rows) != len(rows):
             print('REFUSING: %s held %d rows at HEAD~1 and holds %d now, so an index does not name the '
@@ -134,6 +145,8 @@ def main(argv):
     if not add:
         print('nothing to add: every row named in the prose is already in the trailer')
         return 0
+    if a.from_diff:
+        print('diff base: %s' % base)
     for line in add:
         print(line)
     if a.write:
