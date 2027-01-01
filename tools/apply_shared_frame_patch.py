@@ -107,9 +107,20 @@ def main(argv):
         print('%s shape %s rows %d' % (path, shape, len(rows)))
         by_link = {}
         for i, r in enumerate(rows):
-            by_link.setdefault(r.get('link'), []).append(i)
+            # 1 Jan: an empty link indexed every row that carries none, so a patch row with no
+            # link could match one. Only a stated link is an identity.
+            if (r.get('link') or '').strip():
+                by_link.setdefault(r.get('link'), []).append(i)
         for o in by_file[path]:
             row = o['row']
+            if not (row.get('link') or '').strip():
+                print('REFUSING: an op names no link, so nothing identifies the row: %r'
+                      % (row.get('name') or row.get('idx')), file=sys.stderr)
+                return 3
+            if not fold(row.get('name')):
+                print('REFUSING: an op names no name to corroborate its link: %s'
+                      % row['link'][:60], file=sys.stderr)
+                return 3
             idxs = by_link.get(row['link'], [])
             if len(idxs) != 1:
                 print('REFUSING: link matches %d rows: %s' % (len(idxs), row['name']), file=sys.stderr)

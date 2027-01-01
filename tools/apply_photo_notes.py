@@ -93,6 +93,16 @@ def main(argv):
         path, doc_, crow, dump, shape = load(city)
         link = (want.get('link') or '').strip()
         name = (want.get('name') or '').strip()
+        # 1 Jan: the link is this tool's identity and the name corroborates it. An empty link
+        # matched every row that carries no link, and an empty name corroborated nothing, so a
+        # row with neither could land on a row it was never about - a check passing on an empty
+        # needle. Both are refused by name instead.
+        if not link:
+            raise SystemExit('REFUSING: %s in %s carries no link, and the link is the identity '
+                             'this tool places a row by' % (name or '(no name)', city))
+        if not name:
+            raise SystemExit('REFUSING: a row in %s carries no name to corroborate the link %s'
+                             % (city, link[:60]))
         by_link = [i for i, r in enumerate(crow) if (r.get('link') or '').strip() == link]
         if len(by_link) != 1:
             raise SystemExit('REFUSING: %s in %s matches %d rows by its own link'

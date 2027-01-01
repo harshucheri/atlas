@@ -90,7 +90,11 @@ def main(argv):
 
     by = {}
     for i, r in enumerate(rows):
-        by.setdefault(r.get('link'), []).append(i)
+        # 1 Jan: only a row that states a link is indexed by one. Indexing the rows that carry
+        # none under the same key let a patch row with an empty link match a row it was never
+        # about - a check that passes because its needle is empty.
+        if (r.get('link') or '').strip():
+            by.setdefault(r.get('link'), []).append(i)
 
     shared = tree_urls()
     in_patch = {}
@@ -100,7 +104,11 @@ def main(argv):
 
     changed = already = unmatched = 0
     for p in patch:
-        link = p.get('link')
+        link = (p.get('link') or '').strip()
+        if not link:
+            print('REFUSING: a patch row carries no link, so nothing identifies the row it means: %r'
+                  % (p.get('name') or p.get('imgs') or '?'), file=sys.stderr)
+            return 3
         imgs = [u for u in (p.get('imgs') or []) if isinstance(u, str) and u.strip()]
         if not imgs:
             print('REFUSING: row carries no image: %s' % link, file=sys.stderr)

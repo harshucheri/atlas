@@ -84,6 +84,13 @@ def apply_note(patch, a):
                     and ((r.get('link') or '') == link or (want and place_id(r.get('link')) == want))]
         else:
             name = (job.get('name') or '').strip()
+            # 1 Jan: a row with no link is placed by its name, and an empty name matched every
+            # row that carries none. A note-only correction with no link and no name names no
+            # row, so it is a problem rather than a match on an empty string.
+            if not name:
+                problems.append('%r: no link and no name to place the row by'
+                                % (job.get('name') or '?'))
+                continue
             hits = [r for r in rows if isinstance(r, dict) and (r.get('name') or '').strip() == name]
         if len(hits) != 1:
             problems.append('%r matched %d rows' % (job.get('name') or (link or '?')[:40], len(hits)))
