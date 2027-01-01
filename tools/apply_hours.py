@@ -37,6 +37,14 @@ def write_evidence(row, pr):
     the better evidence - but it is named in the report, because a silent replace is how a field
     stops meaning what it says.
     """
+    # 2 Jan, main's rule: an identity hold means the read landed on a different venue, so the heading
+    # it landed on is not this row's heading. Writing it here records a wrong fact in the field a reader
+    # trusts most - "Sri Jagannath Society of Greater Chicago" sitting on a Hyderabad temple is worse
+    # than an empty field, because an empty field says nothing and a wrong name says something false.
+    # For every other hold class the heading is the row's own and the hold is about the panels, so the
+    # evidence stays. Only identity withholds it.
+    if str(pr.get('hold') or pr.get('hold_kind') or '').strip() == 'identity':
+        return False
     global evidence_rows
     wrote = False
     for fld in EVIDENCE_FIELDS:
