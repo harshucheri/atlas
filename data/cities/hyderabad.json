@@ -6539,7 +6539,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Swayambhu+Sri+Lakshmi+Narasimha+Swamy+Temple+%28Hare+Krishna+Golden+Temple%29/data=!4m7!3m6!1s0x3bcb972788b1623d:0x330ffd0af5c649e!8m2!3d17.4105988!4d78.4301791!16s%2Fg%2F11j4kyyvbx!19sChIJPWKxiCeXyzsRnmRcr9D_MAM?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-02",
   "description": "Ornate temple with tiered towers",
   "veg_flag": "",
   "veg_level": "",
@@ -6549,10 +6549,84 @@
   "lat": 17.4105988,
   "lng": 78.4301791,
   "area_clean": "Banjara Hills",
-  "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): the week read on this page carries a holiday override on FRI; a week that carries one is not shipped",
   "source_detail": "Hyderabad: things to do",
-  "category_source": "attraction-split: name"
+  "category_source": "attraction-split: name",
+  "resolved_place_id": "0x3bcb972788b1623d:0x330ffd0af5c649e",
+  "hours_week": {
+   "mon": [
+    [
+     "07:15",
+     "12:30"
+    ],
+    [
+     "17:15",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "07:15",
+     "12:30"
+    ],
+    [
+     "17:15",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "07:15",
+     "12:30"
+    ],
+    [
+     "17:15",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "07:15",
+     "12:30"
+    ],
+    [
+     "17:15",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "07:15",
+     "12:30"
+    ],
+    [
+     "17:15",
+     "20:30"
+    ]
+   ],
+   "sat": [
+    [
+     "07:15",
+     "13:00"
+    ],
+    [
+     "17:15",
+     "21:00"
+    ]
+   ],
+   "sun": [
+    [
+     "07:15",
+     "13:00"
+    ],
+    [
+     "17:15",
+     "21:00"
+    ]
+   ]
+  },
+  "landed_h1": "Swayambhu Sri Lakshmi Narasimha Swamy Temple (Hare Krishna Golden Temple)",
+  "landed_address": "office, svr school, NBT Nagar Rd, near Anti Corruption Bureau, NBT Nagar, Banjara Hills, Hyderabad, Telangana 500034, India",
+  "hours_source": "google"
  },
  {
   "name": "Sri Venkateshwara Swamy Devasthanam",
@@ -16466,7 +16540,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/place/Shri+Jagannath+Temple/data=!4m7!3m6!1s0x3bcb96d70ff8b6f3:0xde370030b7d7d2fe!8m2!3d17.4151656!4d78.4260914!16s%2Fg%2F120yr7qz!19sChIJ87b4D9eWyzsR_tLXtzAAN94?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
   "source": "google_maps",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-02",
   "description": "Ornate Hindu site with colorful carvings",
   "veg_flag": "",
   "veg_level": "",
@@ -16476,8 +16550,9 @@
   "lat": 17.4151656,
   "lng": 78.4260914,
   "area_clean": "Banjara Hills",
-  "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): labels=21 labels_complete=False panel_status=needs_human_read panel_count=3 status_line='' week_parsed=False"
+  "hours_hold": "identity",
+  "hours_note": "held (identity): landed page heading 'Sri Jagannath Society of Greater Chicago' does not carry the row name 'Shri Jagannath Temple'",
+  "landed_h1": "Sri Jagannath Society of Greater Chicago"
  },
  {
   "link": "https://www.google.com/maps/place/Makkah+Masjid/data=!4m7!3m6!1s0x3bcb978a5f093531:0x78e0f7790007eee2!8m2!3d17.3605296!4d78.473187",
