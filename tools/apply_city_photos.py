@@ -36,6 +36,7 @@ import json
 import os
 import re
 import sys
+from urllib.parse import urlsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
@@ -54,6 +55,24 @@ CLASSES = ('wrong-venue', 'no-room-frame', 'no-venue-frame',
            # That is a licensing blank, not a wrong venue, and the two get fixed by different work.
            'third-party-mark')
 PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
+
+def norm_link(u):
+    """The page a link names, with the parts that are not identity taken off.
+
+    booking.com's hotel pages carry checkin/checkout/currency parameters, so the patch's
+    https://www.booking.com/hotel/in/shanti-morada.html and the row's same URL with a stay's
+    parameters are one page spelled two ways. Scheme and host are lowercased, the query and
+    fragment dropped, and a trailing slash removed. Two rows that differ only in those parts
+    then collide, and the applier refuses a collision rather than choosing.
+    """
+    u = (u or '').strip()
+    if not u:
+        return ''
+    p = urlsplit(u)
+    if not p.netloc:
+        return u.rstrip('/')
+    return '%s://%s%s' % (p.scheme.lower(), p.netloc.lower(), p.path.rstrip('/'))
+
 
 
 def main(argv):
@@ -184,12 +203,16 @@ def main(argv):
     # link is a spelling of it, and a URL has more than one legal spelling.
     by = {}
     by_pid = {}
+    by_norm = {}
     for i, r in enumerate(rows):
         # 1 Jan: only a row that states a link is indexed by one. An empty link indexed every row
         # that carries no link under the same key, so a patch row with an empty link could match a
         # row it was never about - the shape of a check that passes because its needle is empty.
         if (r.get('link') or '').strip():
             by.setdefault(r.get('link'), []).append(i)
+            _nl = norm_link(r.get('link'))
+            if _nl and _nl != r.get('link'):
+                by_norm.setdefault(_nl, []).append(i)
         # 31 Dec: a row states its id as a ChIJ token or as the !1s feature pair, and a patch usually
         # carries the other spelling. Both are one identity, so the key is normalised here rather
         # than compared as a string - the same failure that refused fifteen Bergamo rows.
@@ -233,6 +256,9 @@ def main(argv):
             idxs = by_pid.get(_pid, [])
         if not idxs:
             idxs = by.get(p['link'], [])
+        if not idxs:
+            # The same page, spelled with the stay's parameters or without them.
+            idxs = by_norm.get(norm_link(p.get('link')), [])
         elif by.get(p['link'], []) != idxs:
             matched_by_id += 1
         if len(idxs) != 1:
