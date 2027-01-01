@@ -62,6 +62,38 @@ def rows_at(rev, path):
     return rows if isinstance(rows, list) else None
 
 
+def _unnamed_mentions(low, names, named_set, city):
+    """Rows a message names without the trailer naming them.
+
+    A name counts only where it stands in the message on its own. 1 Jan (glasgow part 13): "Bella Vita"
+    contains "La Vita", so a message naming the first failed a commit that never touched the second -
+    the same shape trailer_fill already handles when it fills the trailer. Every occurrence of a short
+    name that sits entirely inside an occurrence of a longer row name's own name is not a mention of the
+    short one, and a message that mentions it anywhere else still fails.
+    """
+    names = [n for n in names if n]
+    spans = []
+    for other in names:
+        o = other.lower()
+        at = low.find(o)
+        while at != -1:
+            spans.append((at, at + len(o), other))
+            at = low.find(o, at + 1)
+    out = []
+    for k in names:
+        if (city, k) in named_set or len(k) < 6:
+            continue
+        kl = k.lower()
+        at = low.find(kl)
+        while at != -1:
+            end = at + len(kl)
+            if not any(s0 <= at and end <= e0 and other != k for (s0, e0, other) in spans):
+                out.append(k)
+                break
+            at = low.find(kl, at + 1)
+    return out
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('--range', default=None)
@@ -205,12 +237,9 @@ def main(argv):
             # every commit that names the longer one.
             body = TRAILER.sub('', msg)
             low = re.sub(r'\s+', ' ', body.lower())
-            for k in set(oi) | set(ni):
-                if not k or (city, k) in named_set:
-                    continue
-                if len(k) >= 6 and k.lower() in low:
-                    failures.append('%s: the message names %r in %s but the trailer does not'
-                                    % (c, k, city))
+            for k in _unnamed_mentions(low, set(oi) | set(ni), named_set, city):
+                failures.append('%s: the message names %r in %s but the trailer does not'
+                                % (c, k, city))
     if failures:
         print('venues trailer: %d problem(s) across %d commit(s) with a trailer' % (len(failures), checked))
         for f in failures[:40]:
