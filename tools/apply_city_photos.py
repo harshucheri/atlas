@@ -277,6 +277,13 @@ def main(argv):
     # a blank, so dropping it is a real change to the record and the run has to say so out loud.
     ap.add_argument('--shrink-blanks', action='store_true',
                     help='allow this run to remove blanks whose rows now carry a frame')
+    # 2 Jan: a re-cut can make a row's note false - the picture it describes is no longer on the
+    # row. Dropping a note is its own narrow instruction, anchored on a place id or link rather than
+    # on a row number, and it can never be a general field editor: it names one row, the row must
+    # carry a frame, and the note must state no size. See section 2b.
+    ap.add_argument('--clear-note', action='append', default=[], metavar='PLACE_ID_OR_LINK',
+                    help='clear the frame_note on the single row this place id or link names; '
+                         'refuses unless the row carries a frame and the note states no size')
     a = ap.parse_args(argv[1:])
 
     allowed = {}
@@ -709,6 +716,51 @@ def main(argv):
             sized += 1
         changed += 1
 
+    # 2b. clearing a note
+    # 2 Jan (ho-chi-minh-city row 51): a frame can be replaced under a note that described the old
+    # picture. The note read "weak: neighbouring THE RICE HOTEL fascia at the left edge" and the new
+    # frame is an interior with no fascia in it, so the row stated something false about the picture
+    # it sits on. A stale note is worse than no note because it carries the authority of a record.
+    # The door is deliberately narrow:
+    #   - it must name exactly one row, by place id first and by link second, never by index;
+    #   - the row must carry a frame, because on a frameless row the note is the only record that the
+    #     row was looked at, and a blank without its reason reads as an oversight;
+    #   - the row must carry a note, or there is nothing to clear;
+    #   - the note must state no size, because that statement is true of the picture still on the row.
+    # The key is removed rather than set to "", which is what most rows in these files look like when
+    # they have no note at all.
+    cleared = 0
+    for _cid in a.clear_note:
+        _pid = placeid.normalise(_cid)
+        hits = by_pid.get(_pid, []) if _pid else []
+        if not hits:
+            hits = by.get(_cid, [])
+        if len(hits) != 1:
+            _names = ', '.join('%s (row %d)' % (rows[h].get('name'), h + 1) for h in hits) or 'no row'
+            print('REFUSING: --clear-note %s matches %d rows (%s)' % (_cid, len(hits), _names),
+                  file=sys.stderr)
+            return 3
+        r = rows[hits[0]]
+        _note = (r.get('frame_note') or '').strip()
+        if not (r.get('photo_file') or '').strip():
+            print('REFUSING: --clear-note %s names %s (row %d), which carries no frame; its note is '
+                  'the only record that the row was looked at'
+                  % (_cid, r['name'], hits[0] + 1), file=sys.stderr)
+            return 3
+        if not _note:
+            print('--clear-note: %s (row %d) carries no note, nothing to clear'
+                  % (r['name'], hits[0] + 1))
+            continue
+        if SIZE_CLAUSE.search(_note):
+            print('REFUSING: --clear-note %s names %s (row %d), whose note states a size (%r); that '
+                  'statement is true of the picture still on the row'
+                  % (_cid, r['name'], hits[0] + 1, _note), file=sys.stderr)
+            return 3
+        print('note cleared: %s (row %d) - was %r' % (r['name'], hits[0] + 1, _note))
+        del r['frame_note']
+        cleared += 1
+        changed += 1
+
     # 3. the blanks
     blanks = []
     # The blanks arrive two ways: a dict keyed by the row's index (earlier cities) and a list of
@@ -831,8 +883,10 @@ def main(argv):
     else:
         print('patch rows %d, framed %d, blanks %d, identity notes %d, size notes %d, covered %d of %d, '
               'hotlinks removed %d'
-              % (len(patch), changed - identity_only - sized_only, len(blanks), identity_only, sized,
-                 changed + len(blanks), len(rows), hotlinks))
+              % (len(patch), changed - identity_only - sized_only - cleared, len(blanks), identity_only,
+                 sized, changed + len(blanks), len(rows), hotlinks))
+    if cleared:
+        print('notes cleared %d' % cleared)
     if changed == 0:
         print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
               file=sys.stderr)
