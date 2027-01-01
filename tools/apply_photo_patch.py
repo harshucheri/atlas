@@ -564,7 +564,17 @@ def main(argv):
                 continue
             before = {k: v for k, v in row.items() if k not in FIELDS}
             row['photo_file'] = want['photo_file'].strip()
-            row['photo_source'] = (want.get('photo_source') or 'google-maps-place').strip()
+            # 1 Jan: this used to default a missing photo_source to "google-maps-place", which
+            # credited Google for a picture nobody had attributed and left nothing downstream to
+            # notice. A frame has to say where it came from; a patch that does not say refuses and
+            # names the row, and the patch gets fixed rather than the rule softened.
+            _src = (want.get('photo_source') or '').strip()
+            if not _src:
+                problems.append('%s: %s names a photo_file but no photo_source - a frame with no '
+                                'attribution is not written'
+                                % (city, (want.get('name') or want.get('place_id') or want.get('link') or '?')))
+                continue
+            row['photo_source'] = _src
             for k in ('credit', 'image_source', 'frame_note', 'image_license'):
                 v = (want.get(k) or '').strip() if isinstance(want.get(k), str) else want.get(k)
                 if v:
