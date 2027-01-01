@@ -444,8 +444,12 @@ def main(argv):
         # its class in the row's own frame_note, and a blank whose class cannot be established is
         # refused rather than landed: "we removed this frame" without "because" is a hole.
         if not cls:
-            print('REFUSING: blank %s carries no class this applier knows (%s) - a blank with no '
-                  'class is a blank nobody can act on' % (r['name'], ', '.join(sorted(CLASSES))),
+            # 1 Jan: an unknown class is refused at write time, naming it, so a class invented
+            # anywhere else is caught here rather than found later by a walk over the tree.
+            _bad = (_rec_cls or '').strip() or tok
+            print('REFUSING: blank %s carries %s, which this applier does not know (%s) - a blank '
+                  'with a class nobody can act on is not written'
+                  % (r['name'], repr(_bad) if _bad else 'no class', ', '.join(sorted(CLASSES))),
                   file=sys.stderr)
             return 3
         # 1 Jan, main's rule, and the reason NOOIJ collided: a blank means the picture on the row
