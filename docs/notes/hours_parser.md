@@ -224,3 +224,31 @@ The parser records `holiday_days` per weekday label and `holiday_override` per r
 refuses a week that carries an override, converting it to a hold with the days named. The override flag
 is set by the value changing, not by the annotation being present, which is what makes the distinction
 hold at Easter and Diwali as well as at New Year.
+
+## An annotated day ships only when its value is also an unannotated day's (2 January 2027)
+
+The holiday rule as written on 30 December ("a cell marked as a holiday override is not the regular
+week") was applied on 2 January to pages that still carried the 1 January annotation on the Friday
+slot, a day after the holiday. The word on the page cannot settle it: Google was still printing
+"(New Year's Day)" beside a Friday cell on 2 January, and the 31 December record for those same rows
+says the whole week had been held for holiday-only times.
+
+The standing rule, main's ruling of 2 January 2027, is a test of the value rather than of the label:
+
+- An annotated day whose times are ALSO printed by an unannotated day of the same week ships as
+  printed. Whatever the label says, that value cannot be a holiday-only schedule, because the venue
+  prints it on an ordinary day. This is the Honolulu case made mechanical: Baraka Shawarma Atlanta's
+  Friday equals its six other days, The Big Ketch's Friday equals its Saturday, and both shipped.
+- An annotated day whose times appear nowhere else in the week is held as holiday_override_window,
+  with the day, the value and the reason in the hold note. The regular week for that day is not on the
+  page, so there is nothing to write. H&W Steakhouse (Friday 17:00-23:00 against Mon-Thu
+  11:30-14:00/17:00-22:00) and Wagyu House (Friday 17:00-01:00 against Mon-Thu 17:00-00:00) are the
+  first two.
+- An annotated day that prints closed is held the same way. An annotated closure is an unknown day,
+  not a closed one (the Palermo rule), and three Atlanta rows - Lazy Betty, The Municipal Market, The
+  Oddities Museum - were still printing the 1 January closure on 2 January.
+
+Why the value test and not the word test: a caveat printed beside an unchanged value is not an
+override (Honolulu, 30 December), and a holiday label printed beside a changed one is. Only the value
+tells the two apart, and the week itself is the only reference available when the page shows one panel.
+A held row costs one re-read tomorrow; a wrong Friday sits on a live page until a reader notices.
