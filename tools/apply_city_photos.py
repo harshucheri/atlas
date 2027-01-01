@@ -330,9 +330,37 @@ def main(argv):
     if isinstance(blanks_in, list):
         blanks_in = {str(b['idx']): b for b in blanks_in if isinstance(b, dict) and 'idx' in b}
     patch_links = {p['link'] for p in patch}
+    # 1 Jan: a blank used to be taken at its word - rows[int(idx)] - so a stale index blanked
+    # whatever venue had since moved into that slot, with no refusal and no warning. Rows already
+    # match on place id then link; a blank now has to match the same way, and a blank whose link
+    # names a different row than its index does is refused rather than retargeted: an index that
+    # no longer points at its row is a fact about the record, and guessing which of the two it
+    # meant is how a blank lands on a venue that is fine.
     for k, v in sorted(blanks_in.items(), key=lambda x: int(x[0])):
         i = int(k)
+        if i >= len(rows):
+            print('REFUSING: blank idx %d is past the end of the file (%d rows)' % (i, len(rows)),
+                  file=sys.stderr)
+            return 3
         r = rows[i]
+        if isinstance(v, dict):
+            _bl = (v.get('link') or '').strip()
+            if not _bl:
+                print('REFUSING: blank %r carries no link, so nothing ties it to row %d (%s)'
+                      % (v.get('name'), i + 1, r.get('name')), file=sys.stderr)
+                return 3
+            _pid = placeid.normalise(v.get('place_id'))
+            if not _pid:
+                _m = PLACE_ID.search(_bl)
+                _pid = placeid.normalise(_m.group(1)) if _m else ''
+            hits = by_pid.get(_pid, []) if _pid else []
+            if not hits:
+                hits = by.get(_bl, [])
+            if hits != [i]:
+                _names = ', '.join('%s (row %d)' % (rows[h].get('name'), h + 1) for h in hits) or 'no row'
+                print('REFUSING: blank %r says it is row %d (%s) but its link names %s'
+                      % (v.get('name'), i + 1, r.get('name'), _names), file=sys.stderr)
+                return 3
         if r.get('link') in patch_links:
             print('REFUSING: blank row also in patch: %s' % r['name'], file=sys.stderr)
             return 3

@@ -44,6 +44,10 @@ import cityfile
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLACE_ID = re.compile(r'(?:place_id[=:]|!19s)([A-Za-z0-9_-]{10,})')
 
+# A blanks file's stem is not always the city slug: playa-01's eight records all match rows in
+# playa-del-carmen, and without this the file looked like it had no city at all.
+ALIAS = {'playa': 'playa-del-carmen'}
+
 
 def load_records(path):
     """The blanks records come in three shapes: a list, a dict with a rows list, and a dict
@@ -80,6 +84,8 @@ def main(argv):
     # atlanta, playa-01 belongs to playa-del-carmen, and at least one file in tools/ is not a
     # blanks record at all. The city is resolved the way the applier resolves it, and a file
     # that resolves to nothing is reported rather than skipped in silence.
+    # 1 Jan: a city can have more than one blanks file (atlanta-01 and atlanta-02), and keying
+    # this by slug kept only the last one, so atlanta's framed blank never showed up in the walk.
     records, orphans, not_records = {}, [], []
     for path in sorted(glob.glob(os.path.join(REPO, 'tools', 'blanks-*.json'))):
         base = os.path.basename(path)
@@ -89,11 +95,11 @@ def main(argv):
             not_records.append(base)
             continue
         stem = re.sub(r'-\d+$', '', stem)
-        slug = cityfile.resolve_city(stem)
+        slug = ALIAS.get(stem) or cityfile.resolve_city(stem)
         if not slug:
             orphans.append((base, len(recs)))
             continue
-        records[slug] = path
+        records.setdefault(slug, []).append(path)
     if a.cities:
         want = {c.strip() for c in a.cities.split(',') if c.strip()}
         missing = want - set(records)
@@ -113,7 +119,9 @@ def main(argv):
             problems.append('%s: blanks record but no city file' % slug)
             continue
         doc, rows, dump, shape = cityfile.load(path)
-        recs = load_records(records[slug]) or []
+        recs = []
+        for _p in records[slug]:
+            recs.extend(load_records(_p) or [])
         by = {}
         for i, r in enumerate(rows):
             if not isinstance(r, dict):
