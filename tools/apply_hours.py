@@ -497,6 +497,16 @@ for pr in d['rows']:
         touched += 1
         continue
     _hold = str(pr.get('hold') or pr.get('hold_kind') or '').strip()
+    # 2 Jan: a patch row with no week and no class is not a hold, it is a row that says nothing -
+    # and it used to clear a class that was already on the row, so a malformed row could demote a
+    # classified hold to free text nobody can group. The lane's label is the authority because the
+    # lane is the party that looked at the page; the applier carries it and refuses when it is
+    # missing rather than writing a row whose state cannot be counted.
+    if not _hold and 'hours_week' not in pr and not pr.get('hours_hold') and not r.get('hours_week'):
+        raise SystemExit('%s: the patch row carries no hours_week and no hold class, so there is '
+                         'nothing to fill and no class to group a hold by. A row with neither is a '
+                         'row the applier would have to guess about, and a guessed class sends it '
+                         'into the wrong bucket on the next read' % (pr.get('name') or pr.get('link')))
     if _hold:
         # 31 Dec, batch 29: the lane sent two kinds under names this side had not seen, and both are
         # kinds that already exist. 'holiday_override' is the window hold batch 27 used in full; five
