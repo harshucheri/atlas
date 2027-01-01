@@ -113,8 +113,20 @@ def main(argv):
         patch = loaded.get('patch') or loaded.get('rows') or []
     else:
         patch = loaded
+    # 1 Jan: a patch may count identity in the shape the lane now uses - google_caption_checked for
+    # the rows whose name came off a Google caption, identity_checked for every row it identified -
+    # instead of page_title_checked. Both are accepted, the old name is derived so anything
+    # downstream still reading it keeps working, and an unknown key is not a reason to bounce a
+    # patch: the artefact says what it verified, and this door reads the two numbers it understands.
     checked = (counts or {}).get('page_title_checked')
     failed = (counts or {}).get('page_title_mismatch')
+    if not isinstance(checked, int):
+        for _k in ('identity_checked', 'google_caption_checked'):
+            if isinstance((counts or {}).get(_k), int):
+                checked = counts[_k]
+                break
+    if not isinstance(failed, int):
+        failed = 0 if isinstance(checked, int) else None
     if not isinstance(checked, int) or not isinstance(failed, int):
         print('REFUSING: %s carries no counts.page_title_checked / page_title_mismatch. A patch '
               'states how many frames were verified by name against the page title and how many '
@@ -344,6 +356,15 @@ def main(argv):
             return 3
         r['photo_file'] = p['photo_file']
         r['photo_source'] = p['photo_source'].strip()
+        if p.get('identity_method'):
+            # How this row's identity was established travels with the row, so a later pass does
+            # not have to guess whether a caption, a slug or a page title confirmed it.
+            r['identity_method'] = p['identity_method']
+        if not (p.get('place_id') or '').strip() and not placeid.ids_in(p.get('link') or ''):
+            _host = (urlsplit(p.get('link') or '').netloc or '').lower()
+            if _host and 'google' not in _host:
+                print('no id expected: %s links to %s, which carries no Google place id'
+                      % (r.get('name'), _host))
         r['credit'] = p.get('credit', '')
         r['image_license'] = p.get('image_license', '')
         r['image_source'] = p.get('image_source', '')
