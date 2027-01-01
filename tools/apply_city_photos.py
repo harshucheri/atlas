@@ -370,9 +370,21 @@ def main(argv):
         _pid = placeid.normalise(p.get('place_id'))
         hits = by_pid.get(_pid, []) if _pid else []
         if len(hits) != 1:
-            print('REFUSING: %s is declared identity-noted but its place id matches %d rows in '
-                  'the file by the id those rows state' % (p['name'], len(hits)), file=sys.stderr)
-            return 3
+            # 1 Jan (the surat pair): a row whose own link carries no place id at all cannot confirm
+            # an id, and the identity note exists for exactly that case - the id was harvested from
+            # the Google listing the district page is for. When the patch's link matches exactly one
+            # row and that row states no id of its own, the note rests on the link, and the applier
+            # says so rather than refusing a row it can identify perfectly well by its link.
+            _link_hits = by.get(p.get('link'), [])
+            _row_states_no_id = (len(_link_hits) == 1
+                                 and not placeid.ids_in(rows[_link_hits[0]].get('link') or ''))
+            if not (len(hits) == 0 and _row_states_no_id):
+                print('REFUSING: %s is declared identity-noted but its place id matches %d rows in '
+                      'the file by the id those rows state' % (p['name'], len(hits)), file=sys.stderr)
+                return 3
+            print('identity note: %s rests on its link (%s), which carries no place id of its own; '
+                  'the id in the patch is %s' % (p['name'], p.get('link'), _pid or 'absent'))
+            continue
         # The note says why the title was not usable, and the two reasons are not the same claim:
         # a shared gallery whose title names the other place, and a name that could not be compared
         # at all. The print names the identity, not a guess at the reason.
