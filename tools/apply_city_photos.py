@@ -181,6 +181,36 @@ def _provenance(r, p):
     return out
 
 
+SMALL_SIDE = 700
+
+
+def size_clause(f, sizes):
+    """The clause a row carries when its frame is soft, or '' when it is not.
+
+    "small: 588 by 783, under 700 px on its shorter side" - the numbers and the threshold, nothing
+    else. A frame that is small is not a defect to hide and not a reason to refuse: it is a fact
+    about the source, and the row states it.
+
+    1 Jan: the rule is the SHORTER side. The first row it was asked for is 588 by 783 - a portrait
+    whose long edge is 783, so a long-edge test would never have fired on the frame that prompted
+    the rule. Softness is about the smaller dimension: a 588-wide picture is soft whatever its height.
+    """
+    w, h = sizes.get(f, (None, None))
+    if not isinstance(w, int) or not isinstance(h, int):
+        return ''
+    if min(w, h) >= SMALL_SIDE:
+        return ''
+    return 'small: %d by %d, under %d px on its shorter side' % (w, h, SMALL_SIDE)
+
+
+def with_size_note(note, f, sizes):
+    clause = size_clause(f, sizes)
+    note = (note or '').strip()
+    if not clause or clause in note:
+        return note
+    return (note + ' | ' + clause) if note else clause
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('city')
@@ -308,6 +338,11 @@ def main(argv):
 
     # 1. the band gate, before anything else looks at the patch
     bands, overridden = [], []
+    # 1 Jan (size notes): the frame's own dimensions, read here because the gate already opens every
+    # file. A frame under 700 px on its long edge is a soft picture and says so on the row, so it
+    # reads as the source's own limit rather than as our mistake - the note is the record, and this
+    # door never upscales or refuses a frame for its size.
+    sizes = {}
     for p in patch:
         f = p['photo_file']
         # 31 Dec: a note-only row carries no frame - Lviv's class-only correction names three rows
@@ -324,6 +359,7 @@ def main(argv):
         except Exception as exc:
             print('REFUSING: cannot read %s: %s' % (f, exc), file=sys.stderr)
             return 2
+        sizes[f] = (r.get('w'), r.get('h'))
         if r['band']:
             if f in allowed:
                 overridden.append((f, allowed[f]))
@@ -395,6 +431,7 @@ def main(argv):
     replaced = 0
     hotlinks = 0
     identity_only = 0
+    sized = 0
     # 31 Dec: a re-cut over the same filename is invisible to a comparison of paths, so the frame
     # moved and the row's record of what it replaced did not. Honolulu's rows 12 and 23 shipped new
     # bytes over the same photo_file with a frame_note saying what the inherited frame was, and the
@@ -553,7 +590,17 @@ def main(argv):
             # framed on 30 December and arrived again in tranche 9). A different path still
             # refuses, because that is a frame this door did not ask for.
             if (r.get('photo_file') or '').strip() == p['photo_file']:
-                already += 1
+                # 1 Jan: the row already has the frame, but a frame this batch re-delivered is
+                # still the place its size note belongs - a re-run of the same patch must be able
+                # to add one without the row counting as reframed.
+                _noted = with_size_note(r.get('frame_note'), p['photo_file'], sizes)
+                if _noted != (r.get('frame_note') or ''):
+                    r['frame_note'] = _noted
+                    sized += 1
+                    noted += 1
+                    changed += 1
+                else:
+                    already += 1
                 continue
             print('REFUSING: row already framed: %s' % r['name'], file=sys.stderr)
             return 3
@@ -595,6 +642,7 @@ def main(argv):
         # travels with the artifact rather than living in a working file.
         if p.get('frame_note'):
             r['frame_note'] = p['frame_note']
+        r['frame_note'] = with_size_note(r.get('frame_note'), p['photo_file'], sizes)
         changed += 1
 
     # 3. the blanks
@@ -717,9 +765,9 @@ def main(argv):
               'hotlinks removed %d'
               % (len(patch), replaced, noted, already, len(blanks), hotlinks))
     else:
-        print('patch rows %d, framed %d, blanks %d, identity notes %d, covered %d of %d, '
+        print('patch rows %d, framed %d, blanks %d, identity notes %d, size notes %d, covered %d of %d, '
               'hotlinks removed %d'
-              % (len(patch), changed - identity_only, len(blanks), identity_only,
+              % (len(patch), changed - identity_only - sized, len(blanks), identity_only, sized,
                  changed + len(blanks), len(rows), hotlinks))
     if changed == 0:
         print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
