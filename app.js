@@ -2145,6 +2145,19 @@ function emptyArt(row, entry) {
     row.name ? h('span', { class: 'tn-name' }, String(row.name).trim()) : null);
 }
 
+/* The first clause of a row's recorded reason, with the tree's own marker taken
+   off: "identity note:" and "blanked: <class> - " are labels for the record, not
+   words for a reader. The whole note stays in the title attribute. */
+function noteClause(note) {
+  const full = String(note || '').trim();
+  const first = (full.split(';')[0] || full).trim();
+  const bare = first
+    .replace(/^identity note:\s*/i, '')
+    .replace(/^blanked:\s*[a-z-]+\s*[-\u2013]\s*/i, '')
+    .trim();
+  return bare || first;
+}
+
 function placeCard(entry, row, i, opts) {
   opts = opts || {};
   const href = i == null ? `#/city/${entry.slug}` : (opts.hotel ? `#/h/${entry.slug}/${i}` : `#/p/${entry.slug}/${i}`);
@@ -2169,11 +2182,26 @@ function placeCard(entry, row, i, opts) {
     if (img) img.dataset.local = localShot;
   }
 
+  /* A row can be identified and deliberately carry no picture - the venue's own
+     site offered no usable frame, or the only frames were of another business.
+     Until now such a row rendered as a tile and said nothing about why, which
+     reads as an oversight rather than as a decision. The reason the tree
+     recorded (frame_note) is shown as the row's first secondary line, in the
+     same muted style every other secondary line uses: no new style, no box, no
+     placeholder image. The first clause keeps the row to one line; the whole
+     note is the title, so nothing is lost and nothing is truncated without a
+     way to read it. A row with a picture gets nothing extra. */
+  const noteText = url ? '' : String(row.frame_note || '').trim();
+  const noteLine = noteText
+    ? h('p', { class: 'place-line', title: noteText }, noteClause(noteText))
+    : null;
+
   const link = h('a', { class: 'place', href },
     art,
     h('div', { class: 'place-main' },
       h('h3', { class: 'place-name' }, row.name,
         vegClass(row) === 'veg' ? h('span', { class: 'pureveg' }, 'Pure veg') : null),
+      noteLine,
       line ? h('p', { class: 'place-line' }, line) : null,
       placeFacts(row),
       row.closed === true ? h('p', { class: 'place-open is-closedperm' },
@@ -2206,6 +2234,13 @@ function hotelCard(entry, row) {
   const metaKids = [];
   bits.forEach((b, n) => { if (n) metaKids.push(h('span', { class: 'sep' }, '·')); metaKids.push(b); });
 
+  /* Same rule as a place card: a hotel with no picture says why it has none, in
+     the secondary line the card already uses. A row with a picture gets nothing. */
+  const noteText = photo ? '' : String(row.frame_note || '').trim();
+  const noteLine = noteText
+    ? h('p', { class: 'hotel-line', title: noteText }, noteClause(noteText))
+    : null;
+
   const href = `#/h/${entry.slug}/${row._i}`;
   const inner = [
     art,
@@ -2213,6 +2248,7 @@ function hotelCard(entry, row) {
       /* Two lines, with the whole name in the title attribute: a three-line name
          pushed its rating below the fold and gave the row uneven baselines. */
       h('h3', { class: 'hotel-name', title: row.name }, row.name),
+      noteLine,
       metaKids.length ? h('p', { class: 'hotel-line' }, metaKids) : null,
       meta,
       txt(row.price_note).trim() ? h('p', { class: 'hotel-price' }, priceText(row.price_note)) : null)
