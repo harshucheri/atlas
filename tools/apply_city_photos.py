@@ -395,6 +395,20 @@ def main(argv):
             idxs = by_norm.get(norm_link(p.get('link')), [])
         elif by.get(p['link'], []) != idxs:
             matched_by_id += 1
+        if len(idxs) > 1:
+            # 1 Jan (mumbai substitution): two rows can share one Google identity - KidZania carries
+            # a venue card and an Open House card on the same place id, both linking the same page.
+            # The identity cannot pick between them, but the frame the patch says it is replacing
+            # can: photo_file_was names a path, and only one of the two rows carries it. Narrowing on
+            # that is evidence, not a guess - and if it does not single out exactly one row, the
+            # refusal below still stands.
+            _was = (p.get('photo_file_was') or '').strip()
+            narrowed = [i for i in idxs
+                        if _was and (rows[i].get('photo_file') or '').strip() == _was]
+            if len(narrowed) == 1:
+                print('identity shared by %d rows: %s is row %d, by the frame it replaces (%s)'
+                      % (len(idxs), p['name'], narrowed[0] + 1, _was))
+                idxs = narrowed
         if len(idxs) != 1:
             print('REFUSING: %s matches %d rows in the file, by place id and by link'
                   % (p['name'], len(idxs)), file=sys.stderr)
@@ -567,8 +581,20 @@ def main(argv):
             # refused earlier as already blanked. Top-Tur's re-issue on 31 December had to be a
             # class-only correction for this reason: the row was blanked and its blank_class was
             # missing, and no blank patch can fix a class without being a second blank.
-            print('REFUSING: blank row already framed: %s' % r['name'], file=sys.stderr)
-            return 3
+            #
+            # 1 Jan (mumbai substitution): a blank CAN be about a row that carries a frame - the
+            # lane sends three here, each naming the frame it wants removed in photo_file_was. That
+            # record is the difference between taking a picture off a row and blanking whatever
+            # happens to sit there, so the frame comes off only when the row still carries the very
+            # file the blank names, and the refusal stands otherwise.
+            _was = (v.get('photo_file_was') or '').strip() if isinstance(v, dict) else ''
+            if _was and (r.get('photo_file') or '').strip() == _was:
+                print('blank removes the frame its record names: %s (%s)' % (r['name'], _was))
+                r.pop('photo_file', None)
+            else:
+                print('REFUSING: blank row already framed: %s (carries %r, the blank names %r)'
+                      % (r['name'], r.get('photo_file'), _was), file=sys.stderr)
+                return 3
         reason = v if isinstance(v, str) else (v.get('reason') or '')
         # The class is read from the record when the record names one, and from the reason's first
         # token only as a fallback. Graz's blanks carry blank_class and a reason written as a
