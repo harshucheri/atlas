@@ -209,10 +209,14 @@ def size_clause(f, sizes):
 # therefore recomputed from the bytes now at that path, in either vocabulary - the applier's own, and
 # the lane's "size: N px on the shorter side" phrasing, which the same rule would otherwise leave
 # standing beside a second sentence saying the same thing.
+# 2 Jan: the separator can be a semicolon. Tanishq's lane wrote "...; size: 619 px on the shorter
+# side, under the applier shorter-side rule" and the clause recognised only a pipe or the start of
+# the note, so the row shipped with that statement AND the applier's own clause beside it - the same
+# fact twice, in two vocabularies. A statement is a statement wherever it starts.
 SIZE_CLAUSE = re.compile(
-    r'(?:^|\s*\|\s*)'
+    r'(?:^|\s*[|;]\s*)'
     r'(?:small:\s*\d+\s*by\s*\d+,\s*under\s*\d+\s*px\s+on\s+its\s+shorter\s+side'
-    r'|size:\s*\d+\s*px\s+on\s+the\s+(?:long|shorter)\s+(?:edge|side)[^|]*)',
+    r'|size:\s*\d+\s*px\s+on\s+the\s+(?:long|shorter)\s+(?:edge|side)[^|;]*)',
     re.I)
 
 
@@ -244,7 +248,9 @@ def with_size_note(note, f, sizes):
         if not clause:
             return n
         return (n + ' | ' + clause) if n else clause
-    keep = n[hits[0].start():hits[0].end()].strip().strip('|').strip()
+    # 2 Jan: the match can start at the separator, so a statement that followed a semicolon would
+    # otherwise be kept with that semicolon in front of it.
+    keep = n[hits[0].start():hits[0].end()].strip().strip('|;').strip()
     rest = n
     for m in reversed(hits):
         rest = rest[:m.start()] + rest[m.end():]
