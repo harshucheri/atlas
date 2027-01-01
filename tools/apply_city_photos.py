@@ -121,16 +121,23 @@ def main(argv):
               % (os.path.basename(a.patch), declared_noted, id_noted,
                  ', '.join(p.get('name', '?') for p in noted_rows[:4])), file=sys.stderr)
         return 3
-    if id_noted > failed:
-        print('REFUSING: %s carries %d identity-noted row(s) but the head counts only %d title '
-              'mismatch(es); a row cannot be excused by more than the head counted as failing'
-              % (os.path.basename(a.patch), id_noted, failed), file=sys.stderr)
+    # 1 Jan: two different things make a row place_id-confirmed, and the head counts only one of
+    # them. When the page title disagrees (heidelberg's castle, whose gallery is shared with the
+    # garden) the row is a title mismatch and the note adds it back: checked - failed + noted.
+    # When the name has no ASCII at all the comparison never ran, so the row is not a mismatch and
+    # the head counts it as confirmed; the note then says how it was really confirmed without
+    # changing the arithmetic (hualien's four CJK names). Both are accepted; neither is inferred.
+    expected = len(patch) + n_blanks
+    base = checked - failed
+    if id_noted > expected:
+        print('REFUSING: %s carries %d identity-noted row(s) but only %d rows and blanks to note'
+              % (os.path.basename(a.patch), id_noted, expected), file=sys.stderr)
         return 3
-    if checked - failed + id_noted != len(patch) + n_blanks:
+    if base != expected and base + id_noted != expected:
         print('REFUSING: %s says %d checked, %d failed and %d identity-noted but carries %d rows '
-              'and %d blanks (expected %d)'
+              'and %d blanks (expected %d, or %d with the notes)'
               % (os.path.basename(a.patch), checked, failed, id_noted, len(patch),
-                 n_blanks, len(patch) + n_blanks), file=sys.stderr)
+                 n_blanks, expected, expected - id_noted), file=sys.stderr)
         return 3
     path = os.path.join(REPO, 'data', 'cities', a.city + '.json')
     doc, rows, dump, shape = cityfile.load(path)
