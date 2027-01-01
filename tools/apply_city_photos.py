@@ -402,7 +402,10 @@ def main(argv):
     # door never upscales or refuses a frame for its size.
     sizes = {}
     for p in patch:
-        f = p['photo_file']
+        # 2 Jan: a note-only row may omit photo_file entirely rather than carry it empty, and this
+        # line indexed it, so the applier died on a KeyError instead of reaching the door that
+        # writes the note. A malformed patch should be refused or handled, never a traceback.
+        f = p.get('photo_file')
         # 31 Dec: a note-only row carries no frame - Lviv's class-only correction names three rows
         # whose photo_file is empty because they were blanked, and the band gate was reading the
         # photos directory itself. There is no frame to check, so there is nothing to refuse.
@@ -544,7 +547,7 @@ def main(argv):
             print('REFUSING: %s matches %d rows in the file, by place id and by link'
                   % (p['name'], len(idxs)), file=sys.stderr)
             return 3
-        if p['photo_file'] and not p['photo_file'].startswith('photos/' + a.city + '/'):
+        if (p.get('photo_file') or '').strip() and not p['photo_file'].startswith('photos/' + a.city + '/'):
             print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
             return 3
         r = rows[idxs[0]]
