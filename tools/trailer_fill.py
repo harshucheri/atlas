@@ -56,9 +56,45 @@ def main(argv):
             m = re.match(r'^\s*[\w-]+/\S+\s+(.+?)(?:\s+(?:kept|retired))?\s*$', part, re.I)
             if m:
                 named.add(m.group(1).strip())
+    # 1 Jan (glasgow part 8): a row the diff touches is named by the diff pass and never as `kept`.
+    # The prose pass used to run first, so a touched row whose name stood in the prose got a `kept`
+    # line and then a plain one - the same row claimed as both touched and untouched. And because the
+    # dedupe keyed on the name rather than on the row, the two other Maki & Ramen rows this batch
+    # framed were left with only their `kept` line. The touched set is read first, and every skip
+    # below is by row index.
+    diff_idx = []
+    if a.from_diff:
+        import subprocess
+        try:
+            old_rows = json.loads(subprocess.check_output(
+                ['git', '-C', REPO, 'show', 'HEAD~1:data/cities/%s.json' % a.city.lower()],
+                stderr=subprocess.DEVNULL).decode('utf-8'))
+        except Exception as exc:
+            print('cannot read the parent commit\'s %s: %s' % (a.city, exc), file=sys.stderr)
+            return 2
+        old_rows = old_rows.get('rows') if isinstance(old_rows, dict) else old_rows
+        if not isinstance(old_rows, list):
+            print('%s at HEAD~1 carries no rows' % a.city, file=sys.stderr)
+            return 2
+        if len(old_rows) != len(rows):
+            print('REFUSING: %s held %d rows at HEAD~1 and holds %d now, so an index does not name the '
+                  'same row in both and the diff cannot be read by position'
+                  % (a.city, len(old_rows), len(rows)), file=sys.stderr)
+            return 2
+        diff_idx = [i for i, (o, n) in enumerate(zip(old_rows, rows))
+                    if isinstance(n, dict) and o != n]
+    # Indices already named in the message's own trailer, so a hand-written entry is not doubled.
+    named_idx = set()
+    for line in TRAILER.findall(text):
+        for part in line.split(';'):
+            m = re.match(r'^\s*[\w-]+/(\d+)\s', part)
+            if m:
+                named_idx.add(int(m.group(1)))
     add = []
     for i, r in enumerate(rows):
         if not isinstance(r, dict):
+            continue
+        if i in diff_idx or (i + 1) in named_idx:
             continue
         name = (r.get('name') or '').strip()
         if not name or name in named:
@@ -86,27 +122,15 @@ def main(argv):
                 break
         if hit:
             add.append('venues: %s/%d %s kept' % (a.city.lower(), i + 1, name))
-    if a.from_diff:
-        import subprocess
-        try:
-            old_rows = json.loads(subprocess.check_output(
-                ['git', '-C', REPO, 'show', 'HEAD~1:data/cities/%s.json' % a.city.lower()],
-                stderr=subprocess.DEVNULL).decode('utf-8'))
-        except Exception as exc:
-            print('cannot read the parent commit\'s %s: %s' % (a.city, exc), file=sys.stderr)
-            return 2
-        old_rows = old_rows.get('rows') if isinstance(old_rows, dict) else old_rows
-        if not isinstance(old_rows, list):
-            print('%s at HEAD~1 carries no rows' % a.city, file=sys.stderr)
-            return 2
-        for i, (o, n) in enumerate(zip(old_rows, rows)):
-            if not isinstance(n, dict) or o == n:
-                continue
-            name = (n.get('name') or '').strip()
-            if not name or name in named:
-                continue
-            add.append('venues: %s/%d %s' % (a.city.lower(), i + 1, name))
-            named.add(name)
+            named_idx.add(i + 1)
+    for i in diff_idx:
+        if (i + 1) in named_idx:
+            continue
+        name = (rows[i].get('name') or '').strip()
+        if not name:
+            continue
+        add.append('venues: %s/%d %s' % (a.city.lower(), i + 1, name))
+        named_idx.add(i + 1)
     if not add:
         print('nothing to add: every row named in the prose is already in the trailer')
         return 0
