@@ -96,3 +96,11 @@ every name correct and complete, no city-and-row prefix. It fails the check and 
 rewriting published history to fix a format is a worse trade than one commit with the right names and
 the wrong shape. It is recorded here so that a later reader running the check over a range containing
 it, and seeing a failure, knows it is this and not a new one.
+
+**5267ff484 misdescribes one frame and is left that way.** Its message says Hetjens-Museum shipped
+the display-table frame the lane had rejected, and that a re-cut was queued. The diff is right; the
+message is not. The zip carried the entrance frame with HETJENS MUSEUM over the door - I read it at
+full size after the push and the lettering is legible over the doorway, with the Willkommen banner
+beside it - and no re-cut was ever needed. The lane's own review sheet was stale and the message
+repeated it. Rewriting a pushed commit to correct its prose is worse than a wrong paragraph with a
+note beside it, which is this paragraph.
