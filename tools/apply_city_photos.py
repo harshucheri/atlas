@@ -86,6 +86,12 @@ def main(argv):
     # frame and the patch names a different one. Off by default, because a fill must never
     # overwrite a curated frame by accident.
     ap.add_argument('--replace-frames', action='store_true')
+    # 1 Jan: a delivery can check a row and deliberately write nothing for it - the harvest found no
+    # usable frame and the row's own hotlink is the right venue's cover, so it stays as it is. That
+    # row is in the lane's checked count and in neither the patch nor the blanks, so the arithmetic
+    # has to be told about it by the delivery note. It is a flag rather than an inference: a count
+    # that balances by guessing which row went missing is how a dropped frame passes for a decision.
+    ap.add_argument('--unconverted', type=int, default=0)
     # The blanks record only grows on its own. A row that has since been given a frame is no longer
     # a blank, so dropping it is a real change to the record and the run has to say so out loud.
     ap.add_argument('--shrink-blanks', action='store_true',
@@ -161,7 +167,7 @@ def main(argv):
     # When the name has no ASCII at all the comparison never ran, so the row is not a mismatch and
     # the head counts it as confirmed; the note then says how it was really confirmed without
     # changing the arithmetic (hualien's four CJK names). Both are accepted; neither is inferred.
-    expected = len(patch) + n_blanks
+    expected = len(patch) + n_blanks + a.unconverted
     base = checked - failed
     if id_noted > expected:
         print('REFUSING: %s carries %d identity-noted row(s) but only %d rows and blanks to note'
