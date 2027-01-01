@@ -106,7 +106,20 @@ def _provenance(r, p):
     new = _origin(p.get('photo_source')) or old
     same = bool(old) and old == new
     out = {}
-    for field in ('credit', 'image_license', 'image_source'):
+    # 1 Jan, main's rule: the direction is patch -> row, never row -> patch. A credit comes from the
+    # patch that produced the frame or it says so; it is never inherited from the row, because the
+    # row's credit described the picture being replaced. Same for the two other credit fields the
+    # tree carries - img_credit (the hotlink's credit) and photo_credit - which would otherwise
+    # survive a re-cut and name someone who had nothing to do with the new frame.
+    for field in ('credit', 'img_credit', 'photo_credit'):
+        val = (p.get(field) or '').strip()
+        out[field] = p[field] if val else ''
+    if not out['credit'].strip():
+        out['credit'] = 'Source not recorded'
+    # The licence and the source URL do survive a re-cut when the origin is unchanged: a place's
+    # gallery is the same origin before and after, and the licence that covers one frame covers the
+    # next. A different origin is a different licence and a different file page.
+    for field in ('image_license', 'image_source'):
         val = (p.get(field) or '').strip()
         if val:
             out[field] = p[field]
@@ -114,8 +127,6 @@ def _provenance(r, p):
             out[field] = r.get(field) or ''
         else:
             out[field] = ''
-    if not (out.get('credit') or '').strip() and not same:
-        out['credit'] = 'Source not recorded'
     return out
 
 
