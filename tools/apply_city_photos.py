@@ -254,8 +254,18 @@ def main(argv):
             if old == p['photo_file']:
                 # Same path, but a note that differs from the row's is still a change: it is the
                 # only part of a re-cut a reader can check after the fact.
+                # 1 Jan: a re-cut can keep the same path and still change what the row says about
+                # the picture - hyderabad's four were replaced in place by larger frames from the
+                # same venue's district gallery, so the path is identical and the source is not.
+                did = False
+                for field in ('photo_source', 'credit', 'image_license', 'image_source'):
+                    if p.get(field) and p[field] != (r.get(field) or ''):
+                        r[field] = p[field]
+                        did = True
                 if p.get('frame_note') and p['frame_note'] != (r.get('frame_note') or ''):
                     r['frame_note'] = p['frame_note']
+                    did = True
+                if did:
                     noted += 1
                     changed += 1
                 else:
