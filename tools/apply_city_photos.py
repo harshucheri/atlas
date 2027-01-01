@@ -87,6 +87,58 @@ def _origin(source):
     return s
 
 
+# 1 Jan: every field in the tree that can name who supplied a picture, and the shapes a new one
+# would take. The check below refuses a row carrying a field that looks like one of these and is not
+# on this list, so the next attribution field is caught by the applier rather than by somebody
+# reading the tree months later. img_credit and photo_credit were found that way, by hand.
+ATTRIBUTION_FIELDS = ('credit', 'img_credit', 'photo_credit', 'image_license', 'image_source')
+_ATTRIBUTION_HINTS = ('credit', 'licen')
+_ATTRIBUTION_EXACT = ('image_source', 'img_source', 'photo_source', 'image_url', 'photo_url')
+
+
+def _class_credit(credit, origin):
+    """True when a credit names the source itself rather than a person or a collection.
+
+    "Google Maps contributor" is true of any frame from that gallery, so it survives a re-cut
+    inside the same origin. "Matson Collection" was true of one photograph and goes with it.
+    """
+    c = (credit or '').strip().lower()
+    if not c or not origin:
+        return False
+    if origin == 'google':
+        return 'google' in c
+    if origin == 'wikimedia':
+        return 'wikimedia' in c or 'wikipedia' in c or 'commons' in c
+    return origin in c
+
+
+def _url_origin(url):
+    s = (url or '').strip().lower()
+    if not s:
+        return ''
+    if 'google.' in s:
+        return 'google'
+    if 'wikimedia.org' in s or 'wikipedia.org' in s:
+        return 'wikimedia'
+    return s.split('/')[2] if '//' in s else s
+
+
+def _unknown_attribution_fields(rows):
+    """Attribution-shaped fields on framed rows that this applier does not know about."""
+    known = set(ATTRIBUTION_FIELDS) | {'photo_source'}
+    seen = set()
+    for r in rows:
+        if not isinstance(r, dict) or not (r.get('photo_file') or '').strip():
+            continue
+        for k in r:
+            if k in known:
+                continue
+            kl = k.lower()
+            if any(h in kl for h in _ATTRIBUTION_HINTS) or kl in _ATTRIBUTION_EXACT:
+                seen.add(k)
+    return sorted(seen)
+
+
 def _provenance(r, p):
     """What a row should say about where its picture came from, after a re-cut.
 
@@ -96,37 +148,36 @@ def _provenance(r, p):
     photographer who took the picture it replaced, with the Wikimedia file URL and the old licence
     still attached. Three false fields, all of them invisible to a count.
 
-    A re-cut replaces the picture, so anything that described the old one cannot simply survive it.
-    The row's credit, licence and source URL are kept only when the patch names the same origin;
-    when the origin changes they go, and a credit the patch does not supply becomes 'Source not
-    recorded' rather than somebody else's name. A row whose credit is blank and whose origin has
-    not changed keeps its blank - the tree's convention - rather than being given words.
+    The rule, settled with main: a re-cut may keep a credit that is true of the NEW picture and must
+    drop one that was only true of the old. A person's name, a file page and a licence are
+    per-picture; a class label ("Google Maps contributor") is per-origin. So a credit survives a
+    re-cut only when it names the origin and the origin has not changed, a source URL survives only
+    when it points at that same origin, and a licence comes from the patch or it goes.
     """
     old = _origin(r.get('photo_source'))
     new = _origin(p.get('photo_source')) or old
     same = bool(old) and old == new
     out = {}
-    # 1 Jan, main's rule: the direction is patch -> row, never row -> patch. A credit comes from the
-    # patch that produced the frame or it says so; it is never inherited from the row, because the
-    # row's credit described the picture being replaced. Same for the two other credit fields the
-    # tree carries - img_credit (the hotlink's credit) and photo_credit - which would otherwise
-    # survive a re-cut and name someone who had nothing to do with the new frame.
     for field in ('credit', 'img_credit', 'photo_credit'):
-        val = (p.get(field) or '').strip()
-        out[field] = p[field] if val else ''
-    if not out['credit'].strip():
-        out['credit'] = 'Source not recorded'
-    # The licence and the source URL do survive a re-cut when the origin is unchanged: a place's
-    # gallery is the same origin before and after, and the licence that covers one frame covers the
-    # next. A different origin is a different licence and a different file page.
-    for field in ('image_license', 'image_source'):
         val = (p.get(field) or '').strip()
         if val:
             out[field] = p[field]
-        elif same:
-            out[field] = r.get(field) or ''
+        elif same and _class_credit(r.get(field), old):
+            out[field] = r.get(field)
         else:
             out[field] = ''
+    if not out['credit'].strip():
+        out['credit'] = 'Source not recorded'
+    for field in ('image_license',):
+        val = (p.get(field) or '').strip()
+        out[field] = p[field] if val else ''
+    val = (p.get('image_source') or '').strip()
+    if val:
+        out['image_source'] = p['image_source']
+    elif same and _url_origin(r.get('image_source')) in (old, ''):
+        out['image_source'] = r.get('image_source') or ''
+    else:
+        out['image_source'] = ''
     return out
 
 
@@ -237,6 +288,13 @@ def main(argv):
     path = os.path.join(REPO, 'data', 'cities', a.city + '.json')
     doc, rows, dump, shape = cityfile.load(path)
     print('shape', shape, 'rows', len(rows))
+    unknown = _unknown_attribution_fields(rows)
+    if unknown:
+        print('REFUSING: %s carries attribution-shaped field(s) this applier does not handle: %s. '
+              'Add them to ATTRIBUTION_FIELDS and to _provenance before a re-cut can leave one '
+              'describing a picture that is no longer on the row.'
+              % (os.path.basename(path), ', '.join(unknown)), file=sys.stderr)
+        return 3
 
     # 1. the band gate, before anything else looks at the patch
     bands, overridden = [], []
