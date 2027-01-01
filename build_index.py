@@ -343,10 +343,11 @@ def report_dirty_outputs():
         return
     print('BUILD OUTPUTS UNCOMMITTED: %d file(s) the build wrote - commit them with the city files, '
           'not just the manifest:' % len(rows))
-    for r in rows[:6]:
+    # 1 Jan: the cap was six and a batch with seven outputs hid the seventh - which was sw.js, the
+    # one file this report exists to stop being forgotten. A list that hides the last item is how the
+    # item gets forgotten, so it prints them all; a batch is a handful of files, not a hundred.
+    for r in rows:
         print('   ', r)
-    if len(rows) > 6:
-        print('    ... and %d more' % (len(rows) - 6))
 
 
 def _menu_style(old):
