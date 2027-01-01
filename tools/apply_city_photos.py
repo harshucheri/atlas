@@ -457,6 +457,18 @@ def main(argv):
         for _id in set(placeid.ids_in(r.get('link'))):
             by_pid.setdefault(_id, []).append(i)
     matched_by_id = 0
+    # 2 Jan: which row carries which filename, read once before anything is written. A filename
+    # belongs to one row: two rows on one path render the same picture, and the row that lost its
+    # frame keeps pointing at a path whose bytes now belong to somewhere else. The applier used to
+    # have no opinion about this at all - a patch could hand row A the filename row B already
+    # carried and it wrote it without a word. The gate that caught that class lived in the preflight
+    # script, which is a workflow step rather than a property of the door.
+    by_file = {}
+    for _i, _r in enumerate(rows):
+        if isinstance(_r, dict):
+            _pf = (_r.get('photo_file') or '').strip()
+            if _pf:
+                by_file.setdefault(_pf, []).append(_i)
     # 1 Jan: the second half of the identity-note exception. A declared row is confirmed only when
     # the id it carries is the id its city row's own link states - the page title is the thing that
     # disagrees, so it cannot be the thing that confirms.
@@ -536,6 +548,25 @@ def main(argv):
             print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
             return 3
         r = rows[idxs[0]]
+        # A filename that already belongs to a different row is refused, unless the patch says out
+        # loud that the frame is deliberately shared. This is the check the re-cut hole needed: same
+        # path, new bytes, no zip member change, and the applier writing onto whichever row the patch
+        # named - a wrong-venue frame that no other gate would have seen.
+        _pf = (p.get('photo_file') or '').strip()
+        if _pf:
+            _owners = [i for i in by_file.get(_pf, []) if i != idxs[0]]
+            if _owners:
+                _owner_desc = ', '.join('row %d (%s)' % (i + 1, rows[i].get('name')) for i in _owners)
+                if not p.get('shared_frame'):
+                    print('REFUSING: %s would put %s on row %d (%s), and %s already carries that '
+                          'filename. A filename belongs to one row: either the patch names the wrong '
+                          'row, or the two venues need two filenames. If the frame really is shared, '
+                          'the patch must say shared_frame: true.'
+                          % (p.get('name', '?'), _pf, idxs[0] + 1, r.get('name'), _owner_desc),
+                          file=sys.stderr)
+                    return 3
+                print('shared frame: %s is carried by row %d (%s) and by %s; shared_frame: true says '
+                      'that is deliberate' % (_pf, idxs[0] + 1, r.get('name'), _owner_desc))
         # 1 Jan (dusseldorf hotels): a row can be identified and deliberately carry no picture. The
         # app tells three kinds of frameless row apart - filled, named-empty and held - and a row
         # nobody looked at reads as an oversight, not as a decision. This is the named-empty one: the
