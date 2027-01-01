@@ -214,6 +214,7 @@ def main(argv):
     changed = 0
     already = 0
     replaced = 0
+    hotlinks = 0
     # 31 Dec: a re-cut over the same filename is invisible to a comparison of paths, so the frame
     # moved and the row's record of what it replaced did not. Honolulu's rows 12 and 23 shipped new
     # bytes over the same photo_file with a frame_note saying what the inherited frame was, and the
@@ -268,6 +269,17 @@ def main(argv):
         if r.get('photo_file'):
             print('REFUSING: row already framed: %s' % r['name'], file=sys.stderr)
             return 3
+        # 1 Jan: the hotlink-replacement lane. A row whose only picture is a remote hotlinked URL
+        # has no chosen frame, and setting one here retires the hotlink in the same write - a row
+        # that kept both would serve a vetted frame beside a URL that rots when Google changes it.
+        # Only http(s) entries are dropped: a local gallery path is a file this repo owns, and this
+        # door never removes one.
+        if isinstance(r.get('imgs'), list):
+            keep = [u for u in r['imgs']
+                    if not (isinstance(u, str) and u.strip().lower().startswith('http'))]
+            hotlinks += len(r['imgs']) - len(keep)
+            if len(keep) != len(r['imgs']):
+                r['imgs'] = keep
         r['photo_file'] = p['photo_file']
         r['photo_source'] = p.get('photo_source', '')
         r['credit'] = p.get('credit', '')
@@ -331,11 +343,12 @@ def main(argv):
         print('%d row(s) matched by place id where the patch link is not the file link verbatim'
               % matched_by_id)
     if a.replace_frames:
-        print('patch rows %d, replaced %d, noted %d, already the same path %d, blanks %d'
-              % (len(patch), replaced, noted, already, len(blanks)))
+        print('patch rows %d, replaced %d, noted %d, already the same path %d, blanks %d, '
+              'hotlinks removed %d'
+              % (len(patch), replaced, noted, already, len(blanks), hotlinks))
     else:
-        print('patch rows %d, framed %d, blanks %d, covered %d of %d'
-              % (len(patch), changed, len(blanks), changed + len(blanks), len(rows)))
+        print('patch rows %d, framed %d, blanks %d, covered %d of %d, hotlinks removed %d'
+              % (len(patch), changed, len(blanks), changed + len(blanks), len(rows), hotlinks))
     if changed == 0:
         print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
               file=sys.stderr)
