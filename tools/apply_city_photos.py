@@ -261,8 +261,19 @@ def main(argv):
                 else:
                     already += 1
                 continue
+            # 1 Jan: a re-cut replaces the picture AND everything that says where the picture came
+            # from. The first version of this branch wrote only the path, so mumbai 419 Jamie
+            # Oliver's came back with a new file and no credit, no source and no note - the patch
+            # carried all three and the row rendered as an uncredited frame. The fields here are
+            # the same ones the framing path writes, for the same reason.
             r['photo_file_was'] = old
             r['photo_file'] = p['photo_file']
+            r['photo_source'] = p.get('photo_source', '')
+            r['credit'] = p.get('credit', '')
+            r['image_license'] = p.get('image_license', '')
+            r['image_source'] = p.get('image_source', '')
+            if p.get('frame_note'):
+                r['frame_note'] = p['frame_note']
             replaced += 1
             changed += 1
             continue
