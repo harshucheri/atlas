@@ -39,7 +39,20 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     echo "pre-push: a frame's extension does not match its bytes - a .jpg holding WebP is a file that lies"
     status=1
   fi
+  # 1 Jan: glasgow part 8 committed the city file, the manifest, the city index and the photov map and left
+  # sw.js in the working tree, so the tree named gp-v942 while the data was 943. An installed copy would have
+  # served yesterday's shell - the app opens, the data looks unchanged, and the work reads as never landing.
+  # build_index.py --verify compares the WORKING TREE, where the build had already made page and worker agree;
+  # only the commit can be wrong. Asked of each pushed commit here, and of the tree once below.
+  if ! python3 tools/check_build_outputs.py --sha "$local_sha"; then
+    echo "pre-push: the committed worker and page disagree - an installed copy would serve the previous shell"
+    status=1
+  fi
 done
+if ! python3 tools/check_build_outputs.py --tree; then
+  echo "pre-push: the build wrote something this push leaves behind - commit it with the batch"
+  status=1
+fi
 if ! sh tools/app_lint.sh app.js; then
   echo "pre-push: app.js uses an identifier nothing declares - the city page of 30 December, caught before it shipped"
   status=1

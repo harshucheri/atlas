@@ -325,8 +325,13 @@ def report_dirty_outputs():
     been deleted. This is a report, not a refusal: the build has to run before
     anything is committed, so a dirty tree here is normal until the commit lands.
     """
+    # 1 Jan: the pathspec named data/ and index.html, so the build's own sw.js - rewritten on every version
+    # bump - never appeared in this list, and glasgow part 8 committed the build without it. The worker and
+    # the app bundles are build output too; anything the build writes is named here, and the pre-push check
+    # (tools/check_build_outputs.py) holds the commit to it.
     try:
-        out = subprocess.run(['git', 'status', '--porcelain', '--', 'data', 'index.html'],
+        out = subprocess.run(['git', 'status', '--porcelain', '--', 'data', 'index.html', 'sw.js',
+                              'app.v*.js'],
                              capture_output=True, text=True, timeout=60, cwd=os.getcwd())
     except (OSError, subprocess.SubprocessError):
         return
@@ -334,10 +339,10 @@ def report_dirty_outputs():
         return
     rows = [l[3:].strip() for l in out.stdout.splitlines() if l.strip()]
     if not rows:
-        print('build outputs: nothing uncommitted under data/ or index.html')
+        print('build outputs: nothing the build wrote is uncommitted')
         return
-    print('BUILD OUTPUTS UNCOMMITTED: %d file(s) under data/ or index.html - commit them with the '
-          'city files, not just the manifest:' % len(rows))
+    print('BUILD OUTPUTS UNCOMMITTED: %d file(s) the build wrote - commit them with the city files, '
+          'not just the manifest:' % len(rows))
     for r in rows[:6]:
         print('   ', r)
     if len(rows) > 6:
