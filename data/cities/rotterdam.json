@@ -3879,7 +3879,7 @@
   "hours": "Mon closed; Tue closed; Wed closed; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Restaurant+Langoest&query_place_id=ChIJeXqcGGczxEcRK4rg1rea5o4",
   "source": "google_maps",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-02",
   "description": "Restaurant.",
   "state": "South Holland",
   "photo_file": "photos/rotterdam/restaurant-langoest.webp",
@@ -3887,11 +3887,41 @@
   "credit": "Google Maps contributor",
   "image_license": "",
   "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJeXqcGGczxEcRK4rg1rea5o4",
-  "hours_note": "held (holiday_override_window): carries a legacy free-text hours value and no week; read today (31 Dec) the page returns holiday hours for 31 December and 1 January rather than the regular week, and a week carrying a holiday override is never shipped. Held so 2 January is a re-read of a named row rather than a re-scan. The free-text value is left untouched.",
-  "resolved_place_id": "ChIJeXqcGGczxEcRK4rg1rea5o4",
-  "hours_source": "google_maps",
-  "hours_hold": "holiday_override_window",
-  "area_clean": "Rotterdam Centrum"
+  "resolved_place_id": "0x47c43367189c7a79:0x8ee69ab7d6e08a2b",
+  "hours_source": "google",
+  "area_clean": "Rotterdam Centrum",
+  "hours_week": {
+   "mon": [],
+   "tue": [
+    [
+     "17:30",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "17:30",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "17:30",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "17:30",
+     "22:00"
+    ]
+   ],
+   "sat": [],
+   "sun": []
+  },
+  "landed_h1": "Restaurant Langoest",
+  "landed_address": "Boompjes 677, 3011 XZ Rotterdam, Netherlands",
+  "hours_anchor": "place_id"
  },
  {
   "name": "Zeezout",
