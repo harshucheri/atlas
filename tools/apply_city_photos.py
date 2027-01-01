@@ -203,12 +203,57 @@ def size_clause(f, sizes):
     return 'small: %d by %d, under %d px on its shorter side' % (w, h, SMALL_SIDE)
 
 
+# 1 Jan (glasgow part 9): a size statement describes the frame that was on the row when it was
+# written, so a re-cut makes it false. Little Italy's frame went 1000x686 to 864x900 on the same path
+# and the row would have gone on saying it was soft, in the old frame's dimensions. The clause is
+# therefore recomputed from the bytes now at that path, in either vocabulary - the applier's own, and
+# the lane's "size: N px on the shorter side" phrasing, which the same rule would otherwise leave
+# standing beside a second sentence saying the same thing.
+SIZE_CLAUSE = re.compile(
+    r'(?:^|\s*\|\s*)'
+    r'(?:small:\s*\d+\s*by\s*\d+,\s*under\s*\d+\s*px\s+on\s+its\s+shorter\s+side'
+    r'|size:\s*\d+\s*px\s+on\s+the\s+(?:long|shorter)\s+(?:edge|side)[^|]*)',
+    re.I)
+
+
+def strip_size(note):
+    """The note with any size statement taken out, so the frame's own clause can replace it."""
+    n = (note or '').strip()
+    if not n:
+        return ''
+    n = SIZE_CLAUSE.sub('', n)
+    return n.strip().strip('|').strip()
+
+
 def with_size_note(note, f, sizes):
+    """The note, with exactly one size statement, and only while it is true of this frame.
+
+    Three cases, and each one has a failure behind it. A row with no statement gets the clause. A row
+    with one keeps it, whatever vocabulary it is written in - the lane's "size: 644 px on the shorter
+    side, under the applier's shorter-side rule" says the same thing as the clause and does not need
+    a second sentence beside it saying it again. A row whose frame is no longer soft loses the
+    statement, because it now describes a picture that has been replaced.
+
+    Where a statement carries a reason after it - Old Salty's "the largest this gallery holds" - the
+    statement and its reason are kept as they stand rather than rewritten into the applier's words.
+    """
     clause = size_clause(f, sizes)
-    note = (note or '').strip()
-    if not clause or clause in note:
-        return note
-    return (note + ' | ' + clause) if note else clause
+    n = (note or '').strip()
+    hits = list(SIZE_CLAUSE.finditer(n))
+    if not hits:
+        if not clause:
+            return n
+        return (n + ' | ' + clause) if n else clause
+    keep = n[hits[0].start():hits[0].end()].strip().strip('|').strip()
+    rest = n
+    for m in reversed(hits):
+        rest = rest[:m.start()] + rest[m.end():]
+    rest = re.sub(r'(?:\s*\|\s*)+', ' | ', rest).strip().strip('|').strip()
+    if not clause:
+        return rest
+    if not keep:
+        return (rest + ' | ' + clause) if rest else clause
+    return (keep + ' | ' + rest) if rest else keep
 
 
 def main(argv):
@@ -550,8 +595,15 @@ def main(argv):
                 if did and not (r.get('credit') or '').strip():
                     print('no credit in patch: %s - row now reads %r' % (r['name'], r['credit']))
                 if p.get('frame_note') and p['frame_note'] != (r.get('frame_note') or ''):
-                    r['frame_note'] = p['frame_note']
+                    r['frame_note'] = with_size_note(p['frame_note'], p['photo_file'], sizes)
                     did = True
+                else:
+                    # No note in the patch: the row keeps what it says, minus any size statement
+                    # about the frame that has just been replaced.
+                    _new_note = with_size_note(r.get('frame_note'), p['photo_file'], sizes)
+                    if _new_note != (r.get('frame_note') or ''):
+                        r['frame_note'] = _new_note
+                        did = True
                 if did:
                     noted += 1
                     changed += 1
@@ -579,8 +631,9 @@ def main(argv):
                 r[field] = val
             if not (r.get('credit') or '').strip():
                 print('no credit in patch: %s - row now reads %r' % (r['name'], r['credit']))
-            if p.get('frame_note'):
-                r['frame_note'] = p['frame_note']
+            if p.get('frame_note') or (r.get('frame_note') or ''):
+                r['frame_note'] = with_size_note(p.get('frame_note') or r.get('frame_note'),
+                                                 p['photo_file'], sizes)
             replaced += 1
             changed += 1
             continue
@@ -597,7 +650,11 @@ def main(argv):
                 _noted = with_size_note(r.get('frame_note'), p['photo_file'], sizes)
                 if _noted != (r.get('frame_note') or ''):
                     r['frame_note'] = _noted
-                    sized += 1
+                    # 1 Jan: the note can change in either direction. A re-cut to a larger frame takes
+                    # the clause OFF the row, and counting that as a size note made the run report one
+                    # more note than the city carries. Only a row that now states a size is counted.
+                    if size_clause(p['photo_file'], sizes):
+                        sized += 1
                     sized_only += 1
                     noted += 1
                     changed += 1
