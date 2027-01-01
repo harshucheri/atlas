@@ -343,6 +343,17 @@ def main(argv):
                   file=sys.stderr)
             return 3
         r['frame_note'] = 'blanked: %s - %s' % (cls, reason)
+        # 1 Jan: a row we have ruled is not this venue must not go on serving that venue's
+        # photographs. The blank says "no frame of this venue", and a hotlink left in place would
+        # show another restaurant's room under this one's name - worse than an empty tile in every
+        # case. Only http(s) entries go: a local path is a file this repo owns, and a blanked row
+        # should not have one (tools/strip_blank_hotlinks.py reports it if one appears).
+        if isinstance(r.get('imgs'), list):
+            keep = [u for u in r['imgs']
+                    if not (isinstance(u, str) and u.strip().lower().startswith('http'))]
+            hotlinks += len(r['imgs']) - len(keep)
+            if len(keep) != len(r['imgs']):
+                r['imgs'] = keep
         changed += 1
         blanks.append({'idx': i, 'link': r.get('link'), 'name': r.get('name'), 'kind': r.get('kind'),
                        'blank_class': cls, 'reason': reason})
