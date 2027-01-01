@@ -394,6 +394,7 @@ def main(argv):
     already = 0
     replaced = 0
     hotlinks = 0
+    identity_only = 0
     # 31 Dec: a re-cut over the same filename is invisible to a comparison of paths, so the frame
     # moved and the row's record of what it replaced did not. Honolulu's rows 12 and 23 shipped new
     # bytes over the same photo_file with a frame_note saying what the inherited frame was, and the
@@ -439,6 +440,48 @@ def main(argv):
             print('REFUSING: file outside photos/%s: %s' % (a.city, p['photo_file']), file=sys.stderr)
             return 3
         r = rows[idxs[0]]
+        # 1 Jan (dusseldorf hotels): a row can be identified and deliberately carry no picture. The
+        # app tells three kinds of frameless row apart - filled, named-empty and held - and a row
+        # nobody looked at reads as an oversight, not as a decision. This is the named-empty one: the
+        # patch supplies no file and no source, and a note that says why there is no frame. It is
+        # deliberately the narrowest branch here, because every refusal below is a row this door must
+        # not be able to touch:
+        #   - a row that carries a frame, because "no picture" on a framed row is a lie;
+        #   - a row that already carries a different note, because that note is someone's record;
+        #   - a patch that names a source for a picture that is not there;
+        #   - a note too short to say why, because a marker is not a reason.
+        if not (p.get('photo_file') or '').strip():
+            note = (p.get('frame_note') or '').strip()
+            if not note:
+                print('REFUSING: %s carries no photo_file and no note, so nothing would be written'
+                      % p.get('name', '?'), file=sys.stderr)
+                return 3
+            if len(note.split()) < 4:
+                print('REFUSING: %s carries the note %r, which does not say why there is no frame'
+                      % (p.get('name', '?'), note), file=sys.stderr)
+                return 3
+            if (p.get('photo_source') or '').strip():
+                print('REFUSING: %s carries photo_source %r but no photo_file - a source for a '
+                      'picture that is not there' % (p.get('name', '?'), p.get('photo_source')),
+                      file=sys.stderr)
+                return 3
+            if (r.get('photo_file') or '').strip() or r.get('imgs'):
+                print('REFUSING: %s already carries a picture (photo_file %r), so a note saying it '
+                      'has none is a lie' % (r['name'], r.get('photo_file')), file=sys.stderr)
+                return 3
+            old_note = (r.get('frame_note') or '').strip()
+            if old_note and old_note != note:
+                print('REFUSING: %s already carries a different note (%r); this patch would '
+                      'overwrite a record someone wrote' % (r['name'], old_note), file=sys.stderr)
+                return 3
+            if old_note == note:
+                already += 1
+                continue
+            r['frame_note'] = note
+            identity_only += 1
+            changed += 1
+            print('identity note written: %s - %s' % (r['name'], note))
+            continue
         if a.replace_frames:
             # Only rows the patch names are touched, and the old path is kept on the row so the
             # change is legible: a frame that moves is a decision, not a silent re-point.
@@ -674,8 +717,10 @@ def main(argv):
               'hotlinks removed %d'
               % (len(patch), replaced, noted, already, len(blanks), hotlinks))
     else:
-        print('patch rows %d, framed %d, blanks %d, covered %d of %d, hotlinks removed %d'
-              % (len(patch), changed, len(blanks), changed + len(blanks), len(rows), hotlinks))
+        print('patch rows %d, framed %d, blanks %d, identity notes %d, covered %d of %d, '
+              'hotlinks removed %d'
+              % (len(patch), changed - identity_only, len(blanks), identity_only,
+                 changed + len(blanks), len(rows), hotlinks))
     if changed == 0:
         print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
               file=sys.stderr)
