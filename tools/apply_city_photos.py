@@ -320,9 +320,20 @@ def main(argv):
             r['photo_file_was'] = old
             r['photo_file'] = p['photo_file']
             r['photo_source'] = p.get('photo_source', '')
-            r['credit'] = p.get('credit', '')
-            r['image_license'] = p.get('image_license', '')
-            r['image_source'] = p.get('image_source', '')
+            # 1 Jan (placeholder re-pick): the lane sends photo_source and leaves credit, licence
+            # and image_source empty on every row. Writing those empties verbatim would blank a
+            # credit and a source URL the row already carried - bloemfontein's frame moved and lost
+            # "Google Maps contributor" and its place URL with it - so an empty field in the patch
+            # means "nothing to say", and the row keeps what it had. A row that had nothing stays
+            # empty rather than being given a credit nobody can substantiate.
+            for field in ('credit', 'image_license', 'image_source'):
+                val = (p.get(field) or '').strip()
+                if val:
+                    r[field] = p[field]
+                elif not (r.get(field) or '').strip():
+                    r[field] = p.get(field, '')
+            if not (p.get('credit') or '').strip():
+                print('no credit in patch: %s - row keeps %r' % (r['name'], r.get('credit') or ''))
             if p.get('frame_note'):
                 r['frame_note'] = p['frame_note']
             replaced += 1
