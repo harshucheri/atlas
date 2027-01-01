@@ -148,7 +148,11 @@ def main(argv):
             new_rows[f] = rows_at(c, f)
         # 1. each named venue must differ
         for city, _row, venue, retired, kept in named:
-            if not venue:
+            # 1 Jan: an entry whose venue name is empty - `venues: lyon/235 ` - used to be skipped
+            # here, so a trailer line that named nothing counted as naming something. A name that
+            # strips to nothing is the empty-needle shape and it fails instead of passing.
+            if not venue.strip():
+                failures.append('%s: trailer entry %r names no venue' % (c, '%s/%s' % (city, _row)))
                 continue
             path = 'data/cities/%s.json' % city
             if path not in old_rows:

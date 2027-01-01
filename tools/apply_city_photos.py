@@ -178,7 +178,11 @@ def main(argv):
     by = {}
     by_pid = {}
     for i, r in enumerate(rows):
-        by.setdefault(r.get('link'), []).append(i)
+        # 1 Jan: only a row that states a link is indexed by one. An empty link indexed every row
+        # that carries no link under the same key, so a patch row with an empty link could match a
+        # row it was never about - the shape of a check that passes because its needle is empty.
+        if (r.get('link') or '').strip():
+            by.setdefault(r.get('link'), []).append(i)
         # 31 Dec: a row states its id as a ChIJ token or as the !1s feature pair, and a patch usually
         # carries the other spelling. Both are one identity, so the key is normalised here rather
         # than compared as a string - the same failure that refused fifteen Bergamo rows.
@@ -195,7 +199,10 @@ def main(argv):
             print('REFUSING: %s is declared identity-noted but its place id matches %d rows in '
                   'the file by the id those rows state' % (p['name'], len(hits)), file=sys.stderr)
             return 3
-        print('identity note: %s confirmed by place id %s; its page title names another place'
+        # The note says why the title was not usable, and the two reasons are not the same claim:
+        # a shared gallery whose title names the other place, and a name that could not be compared
+        # at all. The print names the identity, not a guess at the reason.
+        print('identity note: %s rests on place id %s; its page title was not used as the check'
               % (p['name'], p['place_id']))
     changed = 0
     already = 0
@@ -208,6 +215,12 @@ def main(argv):
     for p in patch:
         idxs = []
         _pid = placeid.normalise(p.get('place_id'))
+        # 1 Jan: a row with no id and no link is not an identity, it is a name, and a name is not
+        # an identity in this tree. Refused loudly rather than matched on an empty string.
+        if not _pid and not (p.get('link') or '').strip():
+            print('REFUSING: %s carries no place id and no link, so nothing identifies the row it '
+                  'means' % p.get('name', '?'), file=sys.stderr)
+            return 3
         if _pid:
             idxs = by_pid.get(_pid, [])
         if not idxs:
@@ -343,6 +356,15 @@ def main(argv):
         # fallback for the rows that carry no id, which is the same order the rows are matched in.
         m = PLACE_ID.search(rec.get('link') or '')
         return ('place_id', m.group(1)) if m else ('link', rec.get('link') or '')
+
+    # 1 Jan: two blank records that both state neither an id nor a link key to the same ('link','')
+    # and one of them would be dropped by the merge, silently. A record that names no row is
+    # refused instead, whether it arrives from the existing file or from this patch.
+    for rec in list(existing) + list(blanks):
+        if isinstance(rec, dict) and not (rec.get('link') or '').strip():
+            print('REFUSING: a blank record names no row - no place id in its link and no link: %r'
+                  % (rec.get('name') or rec), file=sys.stderr)
+            return 3
 
     merged, at = [], {}
     for rec in existing:

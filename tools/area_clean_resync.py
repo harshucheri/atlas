@@ -73,7 +73,10 @@ def main(argv):
     patch = json.load(open(a.patch, encoding='utf-8'))
     by_city = collections.defaultdict(list)
     for r in patch.get('rows') or []:
-        if not r.get('city') or not (r.get('name') or r.get('link')):
+        # 1 Jan: a whitespace-only name is truthy, so it cleared this guard and then matched by a
+        # name nothing carries. The guard reads the stripped values, like every check below it.
+        if (not str(r.get('city') or '').strip()
+                or not (str(r.get('name') or '').strip() or str(r.get('link') or '').strip())):
             print('REFUSING: a patch row needs a city and a name or a link: %r' % (r,), file=sys.stderr)
             return 2
         by_city[r['city']].append(r)

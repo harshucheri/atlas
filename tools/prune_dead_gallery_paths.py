@@ -44,7 +44,9 @@ def local(u):
 
 
 def resolves(u):
-    return os.path.exists(os.path.join(PHOTOS, u))
+    # 1 Jan: an empty path resolves to the photos directory itself, so a blank entry read as a
+    # live one. A blank entry is not a picture; it is dropped and counted like a dead one.
+    return bool(u) and bool(str(u).strip()) and os.path.exists(os.path.join(PHOTOS, u))
 
 
 def main(argv):
@@ -63,12 +65,12 @@ def main(argv):
             print('REFUSING: no city file for %s' % ', '.join(sorted(missing)), file=sys.stderr)
             return 2
 
-    totals = {'entries': 0, 'removed': 0, 'rows': 0, 'reordered': 0, 'files': 0}
+    totals = {'entries': 0, 'removed': 0, 'rows': 0, 'reordered': 0, 'blank': 0, 'files': 0}
     report = []
     for p in paths:
         doc, rows, dump, shape = cityfile.load(p)
         city = os.path.basename(p)[:-5]
-        before = removed = touched = reordered = 0
+        before = removed = touched = reordered = blank = 0
         for i, r in enumerate(rows):
             if not isinstance(r, dict):
                 continue
@@ -83,6 +85,10 @@ def main(argv):
             before += len(imgs)
             keep = []
             for u in imgs:
+                if not isinstance(u, str) or not u.strip():
+                    removed += 1
+                    blank += 1
+                    continue
                 if not local(u):
                     keep.append(u)
                 elif pf and u == pf:
@@ -105,20 +111,21 @@ def main(argv):
             totals['removed'] += removed
             totals['rows'] += touched
             totals['reordered'] += reordered
+            totals['blank'] += blank
             totals['files'] += 1
-            report.append((city, before, removed, touched, reordered, shape))
+            report.append((city, before, removed, touched, reordered, blank, shape))
             if a.apply:
                 cityfile.write(p, doc, dump, expected=touched, changed=touched)
 
     if not report:
         print('nothing to prune: every local gallery path resolves and every lead frame agrees')
         return 0
-    print('%-14s %8s %8s %8s %9s' % ('city', 'entries', 'removed', 'rows', 'reordered'))
-    for city, before, removed, touched, reordered, shape in report:
-        print('%-14s %8d %8d %8d %9d' % (city, before, removed, touched, reordered))
-    print('%-14s %8d %8d %8d %9d  (%d files)'
+    print('%-14s %8s %8s %8s %9s %6s' % ('city', 'entries', 'removed', 'rows', 'reordered', 'blank'))
+    for city, before, removed, touched, reordered, blank, shape in report:
+        print('%-14s %8d %8d %8d %9d %6d' % (city, before, removed, touched, reordered, blank))
+    print('%-14s %8d %8d %8d %9d %6d  (%d files)'
           % ('total', totals['entries'], totals['removed'], totals['rows'],
-             totals['reordered'], totals['files']))
+             totals['reordered'], totals['blank'], totals['files']))
     print('dry run' if not a.apply else 'written')
     return 0
 
