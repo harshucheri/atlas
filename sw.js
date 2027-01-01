@@ -1,4 +1,4 @@
-const VERSION = 'gp-v976';
+const VERSION = 'gp-v977';
 const SHELL = [
   './',
   './index.html',
