@@ -432,6 +432,7 @@ def main(argv):
     hotlinks = 0
     identity_only = 0
     sized = 0
+    sized_only = 0
     # 31 Dec: a re-cut over the same filename is invisible to a comparison of paths, so the frame
     # moved and the row's record of what it replaced did not. Honolulu's rows 12 and 23 shipped new
     # bytes over the same photo_file with a frame_note saying what the inherited frame was, and the
@@ -597,6 +598,7 @@ def main(argv):
                 if _noted != (r.get('frame_note') or ''):
                     r['frame_note'] = _noted
                     sized += 1
+                    sized_only += 1
                     noted += 1
                     changed += 1
                 else:
@@ -642,7 +644,10 @@ def main(argv):
         # travels with the artifact rather than living in a working file.
         if p.get('frame_note'):
             r['frame_note'] = p['frame_note']
-        r['frame_note'] = with_size_note(r.get('frame_note'), p['photo_file'], sizes)
+        _before = r.get('frame_note') or ''
+        r['frame_note'] = with_size_note(_before, p['photo_file'], sizes)
+        if r['frame_note'] != _before:
+            sized += 1
         changed += 1
 
     # 3. the blanks
@@ -767,7 +772,7 @@ def main(argv):
     else:
         print('patch rows %d, framed %d, blanks %d, identity notes %d, size notes %d, covered %d of %d, '
               'hotlinks removed %d'
-              % (len(patch), changed - identity_only - sized, len(blanks), identity_only, sized,
+              % (len(patch), changed - identity_only - sized_only, len(blanks), identity_only, sized,
                  changed + len(blanks), len(rows), hotlinks))
     if changed == 0:
         print('REFUSING: nothing to change; an applier that wrote nothing must not commit',
