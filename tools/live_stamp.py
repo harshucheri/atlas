@@ -25,9 +25,10 @@ import urllib.request
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://harshucheri.github.io/atlas/data/cities/idx/build-stamp.json'
-NOTE = ('a stale attempt here is GitHub Pages still deploying (roughly 20-45 s after the push); every '
-        'attempt carries a fresh cache-buster, so it is a cache MISS to the origin, not a cache hit on '
-        'an old copy')
+NOTE = ('a stale attempt here is GitHub Pages still deploying (roughly 20-45 s after the push). The '
+        'previous copy comes back either from the edge (x-cache HIT) or from the origin before the '
+        'deploy lands (x-cache MISS), and a cache-buster on the query string does not change that - '
+        'Pages does not key its cache on it. The retry count measures the deploy, not our build')
 
 
 def page_build():
