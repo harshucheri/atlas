@@ -157,6 +157,8 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('--apply', action='store_true')
     ap.add_argument('--cities', default=None)
+    ap.add_argument('--retire', action='store_true',
+                    help='delete the stale blank records (frame newer than the ruling) and write the log')
     ap.add_argument('--flag', action='store_true',
                     help='write blank_state/blank_date/frame_date onto each stale blank record')
     a = ap.parse_args(argv[1:])
@@ -252,6 +254,56 @@ def main(argv):
                               ensure_ascii=False, indent=1)
                     flagged += touched
         print('flagged %d stale blank record(s)' % flagged)
+    if a.retire:
+        log = []
+        removed = 0
+        for slug in sorted(cities):
+            doc, rows, dump, shape = cityfile.load(os.path.join(REPO, 'data', 'cities', slug + '.json'))
+            recs_all = []
+            for base in cities[slug]:
+                recs_all.extend(load_records(os.path.join(REPO, 'tools', base)) or [])
+            keys = {key(r)[1] for r in rows if isinstance(r, dict) and (r.get('photo_file') or '').strip()}
+            if not keys:
+                continue
+            first, last, _w = record_history(slug)
+            fdate, _v = row_history(slug, keys)
+            for base in cities[slug]:
+                path = os.path.join(REPO, 'tools', base)
+                recs = load_records(path) or []
+                keep, drop = [], []
+                for rec in recs:
+                    k = key(rec)[1]
+                    bd, fd = last.get(k), fdate.get(k)
+                    if bd and fd and fd > bd:
+                        drop.append(rec)
+                    else:
+                        keep.append(rec)
+                if not drop:
+                    continue
+                json.dump(load_records_container(path, keep), open(path, 'w', encoding='utf-8'),
+                          ensure_ascii=False, indent=1)
+                for rec in drop:
+                    k = key(rec)[1]
+                    idx = next((i for i, r in enumerate(rows) if isinstance(r, dict) and key(r)[1] == k), None)
+                    log.append((slug, (idx + 1) if idx is not None else '', rec.get('name') or '',
+                                rec.get('blank_class') or '', rec.get('reason') or '',
+                                last.get(k) or '', fdate.get(k) or ''))
+                removed += len(drop)
+        logpath = os.path.join(REPO, 'docs', 'notes', 'retired-blank-records.md')
+        with open(logpath, 'w', encoding='utf-8') as f:
+            f.write('# Retired blank records\n\n')
+            f.write('One line per record retired on 1 January because a later commit framed the row it '
+                    'had ruled out: the ruling was superseded, not the photograph. Every one of these '
+                    'rows keeps its frame. The ones whose class was wrong-venue are the ones worth a '
+                    'visual pass, because a wrong-venue ruling that outlived its row can hide a frame '
+                    'of another venue.\n\n')
+            f.write('| city | row | venue | class | record written | frame landed | reason |\n')
+            f.write('| --- | --- | --- | --- | --- | --- | --- |\n')
+            for slug, idx, name, cls, reason, bd, fd in log:
+                f.write('| %s | %s | %s | %s | %s | %s | %s |\n'
+                        % (slug, idx, name.replace('|', '/'), cls, bd[:19], fd[:19],
+                           ' '.join((reason or '').split()).replace('|', '/')))
+        print('retired %d record(s); log at docs/notes/retired-blank-records.md' % removed)
     print('stale blanks: %d, blanks newer (strip): %d, unsettled: %d, undated: %d'
           % (sum(1 for o in out if o[1] == 'stale'), sum(1 for o in out if o[1] == 'strip'),
              len(unsettled), len(nodate)))
