@@ -2024,7 +2024,18 @@
    ],
    "date": "2026-12-31",
    "state": "unread: the fill carried no identity evidence and nothing was written"
+  },
+  {
+   "city": "bremen",
+   "name": "PAPAI‘S",
+   "link": "https://www.google.com/maps/search/?api=1&query=PAPAI%E2%80%98S&query_place_id=ChIJ168DbyMpsUcRHC_19dp_Mtg",
+   "place_id": "0x47b129236f03afd7:0xd8327fdaf5f52f1c",
+   "reasons": [
+    "held (holiday_override_window) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2027-01-02",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
   }
  ],
- "total": 184
+ "total": 185
 }
