@@ -109,3 +109,22 @@ has to be in the reader:
 The same trap sits in a re-read: a row that was filled from a secondary group reads back as a clean
 seven-day week and passes every shape check. `panel_count > 1` on a stored row is the only trace that
 its week came from a page with several groups, which is why the audit samples those rows first.
+
+## The two sweep shapes, and what neither of them proves
+
+The dropped-range defect has two detectable signatures, and they are not equally trustworthy.
+
+**One short range every open day, none over four hours.** This is the lunch-only shape, and it is a
+real signal: a venue that prints two services almost never prints one short window on all seven days.
+260 rows carried it tree-wide on 2 January; a third of the first twenty-four read turned out to be
+missing a service.
+
+**Some days with two ranges, some with one.** 1,399 rows carried this shape on the same day, 1,239 of
+them food. It is mostly innocent: a restaurant open for lunch and dinner six days and dinner only on
+Sunday looks exactly like it, and so does one that closes its kitchen at lunch on a quiet day. It is a
+place to look, not a backlog of errors, and nobody should later read that number as a defect count.
+The sample that decides whether the rest are worth reads has to be spread across cities, because a city
+captured by one lane in one sitting fails the same way twenty times and says nothing about the others.
+
+**Every open day already carries two ranges.** 2,573 rows. The shape cannot show the defect at all, so
+nothing offline will find one there, and a read pass over them is not worth its cost.

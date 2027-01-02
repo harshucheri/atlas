@@ -25,11 +25,55 @@ import re
 import os
 import subprocess
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# A hold is a row that leaves its city file with no destination, because the venue's own page is in
+# a city the tree has no file for. It is still a delete, so it needs a record: this is the file the
+# venue waits in until that city gets a pass of its own.
+HOME_LIST = os.path.join('docs', 'notes', 'needs-a-home.md')
+HOME_HEADER = ('# Venues with no home city file\n\n'
+               'A row whose own place page is in a city the tree has no file for leaves its city file rather\n'
+               'than sitting in the wrong one. Each entry records the venue, the address the page gave, the\n'
+               'hours that were read and why it left, so it can be filed properly when that city gets a pass.\n')
+
+
+def hold_problems(h, rows, home_text):
+    """Everything wrong with one hold, as a list of sentences. Empty means the hold may be written.
+
+    Pure so it can be tested without a repo: the caller passes the source city's rows and the
+    current text of the home list.
+    """
+    out = []
+    row = h.get('row')
+    if not isinstance(row, int) or not (0 <= row < len(rows)):
+        return ['%s row %s is out of range' % (h.get('from_city'), row)]
+    if rows[row].get('name') != h.get('name'):
+        out.append('%s row %d holds %r, not %r'
+                   % (h.get('from_city'), row, rows[row].get('name'), h.get('name')))
+    for key in ('address', 'hours', 'reason'):
+        if not (h.get(key) or '').strip():
+            out.append('hold of %r carries no %s - a row that leaves needs the record that says '
+                       'where it belongs' % (h.get('name'), key))
+    if ('## %s\n' % h.get('name')) in (home_text or ''):
+        out.append('hold of %r is already on the home list' % h.get('name'))
+    return out
+
+
+def home_entry(h, date):
+    """One venue's entry for the home list, as markdown."""
+    lines = ['## %s' % h['name'], '',
+             '- city it left: %s row %d, removed %s' % (h['from_city'], h['row'] + 1, date),
+             '- address: %s' % h['address'].strip(),
+             '- hours: %s' % h['hours'].strip(),
+             '- reason: %s' % h['reason'].strip()]
+    if (h.get('link') or '').strip():
+        lines.append('- link: %s' % h['link'].strip())
+    return '\n'.join(lines) + '\n'
 
 
 SEPARATORS = re.compile(r'[|,\-\u2013\u2014]+')
@@ -108,18 +152,20 @@ def main(argv):
     sha = shas.pop()
     moves = [m for p in patches for m in (p.get('moves') or [])]
     deletes = [d for p in patches for d in (p.get('deletes') or [])]
+    holds = [h for p in patches for h in (p.get('holds') or [])]
     # A lane may send the index as a string. Coerce it once here rather than in every
     # comparison, so an index is an index everywhere below.
-    for _m in moves + deletes:
+    for _m in moves + deletes + holds:
         for _k in ('row', 'target_row'):
             _v = _m.get(_k)
             if isinstance(_v, str) and _v.strip().isdigit():
                 _m[_k] = int(_v.strip())
-    print('%d patch file(s) at %s: %d move(s), %d delete(s)' % (len(patches), sha[:9], len(moves), len(deletes)))
+    print('%d patch file(s) at %s: %d move(s), %d delete(s), %d hold(s)'
+          % (len(patches), sha[:9], len(moves), len(deletes), len(holds)))
     # the same row twice would drop one index and shift another, and the same venue twice would
     # write it into the target city two times
     seen_rows = {}
-    for d in deletes + moves:
+    for d in deletes + moves + holds:
         k = (d['from_city'], d['row'])
         if k in seen_rows:
             print('REFUSING: %s row %d is named twice (%r and %r)' % (k[0], k[1], seen_rows[k], d['name']), file=sys.stderr)
@@ -131,6 +177,7 @@ def main(argv):
         return 3
 
     cities = sorted({m['from_city'] for m in moves} | {d['from_city'] for d in deletes} |
+                    {h['from_city'] for h in holds} |
                     {m['to_city'] for m in moves} | {d['to_city'] for d in deletes})
     chained = a.chain
     want_all = {}
@@ -212,6 +259,13 @@ def main(argv):
             else:
                 problems.append('target %s row %d holds %r, not %r - the delete would lose the venue'
                                 % (d['to_city'], d['target_row'], tname, d['name']))
+    home_path = os.path.join(REPO, HOME_LIST)
+    home_text = ''
+    if os.path.exists(home_path):
+        with open(home_path, encoding='utf-8') as _fh:
+            home_text = _fh.read()
+    for h in holds:
+        problems.extend(hold_problems(h, docs[h['from_city']][1], home_text))
     for m in moves:
         rows = docs[m['from_city']][1]
         if not (0 <= m['row'] < len(rows)):
@@ -262,6 +316,8 @@ def main(argv):
     drop_preview = {}
     for d in deletes:
         drop_preview.setdefault(d['from_city'], set()).add(d['row'])
+    for h in holds:
+        drop_preview.setdefault(h['from_city'], set()).add(h['row'])
     moved_preview = {}
     for m in moves:
         drop_preview.setdefault(m['from_city'], set()).add(m['row'])
@@ -277,6 +333,8 @@ def main(argv):
                  else (' [owner-decided near-name]' if d.get('_match') == 'owner' else '')))
     for m in moves:
         print('  move   %s %d %s -> %s' % (m['from_city'], m['row'], m['name'][:44], m['to_city']))
+    for h in holds:
+        print('  hold   %s %d %s -> %s' % (h['from_city'], h['row'], h['name'][:44], HOME_LIST))
     # the counts the caller expects, computed before anything is written. Checking after the
     # write left a mismatch with the data already on disk and a failure exit - a refusal that
     # refuses nothing, which is the fault this pass exists to avoid.
@@ -308,6 +366,8 @@ def main(argv):
     drop = {}
     for d in deletes:
         drop.setdefault(d['from_city'], set()).add(d['row'])
+    for h in holds:
+        drop.setdefault(h['from_city'], set()).add(h['row'])
     moved = {}
     for m in moves:
         drop.setdefault(m['from_city'], set()).add(m['row'])
@@ -334,6 +394,14 @@ def main(argv):
         doc, rows, dump, shape = docs[c]
         cityfile.write(os.path.join(REPO, 'data', 'cities', c + '.json'), doc, dump,
                        expected=len(rows), changed=len(rows))
+    if holds:
+        fresh = not os.path.exists(home_path)
+        with open(home_path, 'a', encoding='utf-8') as _fh:
+            if fresh:
+                _fh.write(HOME_HEADER)
+            for h in holds:
+                _fh.write('\n' + home_entry(h, time.strftime('%Y-%m-%d')))
+        print('%d venue(s) recorded on %s' % (len(holds), HOME_LIST))
     after = {c: len(docs[c][1]) for c in cities}
     print('after:', after)
 
