@@ -17,6 +17,14 @@ resolves to a merged freguesia) gets its inference onto the row after the fact.
 
 A row that already carries the same area is counted and left alone.
 
+The counts add up over ROWS, not over operations. A row can be two things at once - a row whose
+area is already right and whose note is still missing is both "already set" and "noted" - and
+counting it once per operation made a clean patch refuse itself: 45 filled + 1 already + 1 noted
+against 46 rows read as 47 accounted for, and the gate exited non-zero on work it had done
+correctly. The fix is here and only here: each row is classified once, as changed or as already in
+the state the patch wants, and the note count stays what it always was, a report of notes written.
+What the gate refuses is unchanged.
+
 Usage:
   tools/apply_area_patch.py patch.json [patch.json ...] [--apply]
 Exit 2 on a bad argument, 3 when the patch is refused, 0 otherwise.
@@ -61,7 +69,9 @@ def main(argv):
         per_city.setdefault(city, []).extend((r, f) for r in rows)
 
     problems, plans, skipped, supersedes = [], {}, 0, []
-    filled_total = same_total = 0
+    # Rows, not operations: a row is classified once, so a row that is already set AND gains a
+    # note cannot be counted twice. See the note in the docstring.
+    changed_total = already_total = 0
     for city, items in sorted(per_city.items()):
         stem = cityfile.resolve_city(city)
         p = os.path.join(REPO, 'data', 'cities', (stem or city) + '.json')
@@ -121,6 +131,7 @@ def main(argv):
 
     for city, (p, doc, rows, dump, shape, items) in sorted(plans.items()):
         filled = same = noted = 0
+        outcomes = {}
         for want, f in items:
             link = want['link'].strip()
             area = (want.get('area') or '').strip()
@@ -135,11 +146,16 @@ def main(argv):
                 if note and not (row.get('area_note') or '').strip():
                     row['area_note'] = note
                     noted += 1
+                    outcomes[id(row)] = 'changed'
+                else:
+                    outcomes[id(row)] = 'already'
                 continue
             if (row.get('area') or '').strip() == area:
                 same += 1
                 # The area is already right; the note may still be missing, which is the
-                # case when a corrected patch lands over one applied without notes.
+                # case when a corrected patch lands over one applied without notes. The row is
+                # accounted for once, as already set, whatever the note does.
+                outcomes[id(row)] = 'already'
                 note = (want.get('note') or want.get('area_note') or '').strip()
                 if note and not (row.get('area_note') or '').strip():
                     row['area_note'] = note
@@ -159,16 +175,17 @@ def main(argv):
                 elif not row.get('area_note'):
                     row['area_note'] = note
             filled += 1
+            outcomes[id(row)] = 'changed'
         print('%-14s patch %2d  filled %2d  already set %2d  noted %2d  skipped %2d  rows %d'
               % (city, len(items), filled, same, noted, skipped, len(rows)))
-        filled_total += filled
-        same_total += same + noted
+        changed_total += sum(1 for v in outcomes.values() if v == 'changed')
+        already_total += sum(1 for v in outcomes.values() if v == 'already')
         if a.apply and (filled or noted):
             cityfile.write(p, doc, dump, expected=len(rows), changed=len(rows))
     for city, name, was, now, why in supersedes:
         print('superseded %s %r: %r -> %r (%s)' % (city, name, was, now, why[:90]))
     rc = patch_counts.reconcile('area', sum(len(v) for v in per_city.values()),
-                                filled_total, same_total, skipped, applying=a.apply)
+                                changed_total, already_total, skipped, applying=a.apply)
     if not a.apply:
         print('dry run; nothing written')
     elif rc:
