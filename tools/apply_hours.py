@@ -691,6 +691,9 @@ for pr in d['rows']:
     # that is not a missing week to be filled, and it must not blank one either. It counts
     # as a row this run wrote, because the file changes on account of it.
     _has_week = 'hours_week' in pr
+    # Set when this row keeps the week it already had and the patch states a different one: the
+    # patch's note and route describe a week the row is not taking, so they are not written.
+    _kept_week_differs = False
     new=norm(pr.get('hours_week')) if _has_week else norm(r.get('hours_week'))
     # 31 Dec: the gate refuses the ROW, not the batch, and it runs before this row is counted as
     # applied or as already-correct - counting it first and refusing it after made a 51-row patch
@@ -766,8 +769,23 @@ for pr in d['rows']:
         # week is already identical changes no day, so it is not the thing the overwrite rule
         # protects against - and without this, a patch whose only new fact is the string could never
         # land it on a row that already had the week.
-        if norm(r.get('hours_week')) == new and write_hours_string(r, pr):
-            string_only += 1
+        if norm(r.get('hours_week')) == new:
+            # The week is the one the row already holds, so the patch's note still describes the
+            # week on the row and may land. The readable string lands too where the patch states one.
+            if write_hours_string(r, pr):
+                string_only += 1
+        else:
+            # 2 Jan, main's ruling: this row keeps the week it had, so it must not take the note
+            # that describes the week the patch would have written. A note that disagrees with the
+            # field beside it is worse than no note, and writing it here is how Chandigarh's Yazu
+            # row came back saying a panel it had not been read from. The week's route fields go
+            # with the note; the read's evidence (landed h1 and address, the place id, the source
+            # and last_checked) still records that the attempt happened.
+            _kept_week_differs = True
+        # The read's evidence lands either way: the row keeps the week it had, and landed_h1,
+        # landed_address, the place id and the source record what the attempt landed on without
+        # claiming the week changed. 2 Jan, main's ruling after the Chandigarh refusal.
+        write_evidence(r, pr)
         kept.append(r.get('name') or pr.get('link'))
         kept_detail.append((r.get('name') or pr.get('link'), norm(r.get('hours_week')), new))
     else:
@@ -798,21 +816,23 @@ for pr in d['rows']:
     # rebuilt with a source on every row and used this key; the applier would have
     # refused the patch outright, which is the right failure but not the right end.
     if pr.get('hours_source'): r['hours_source']=pr['hours_source']
-    if pr.get('source_url'):
+    if pr.get('source_url') and not _kept_week_differs:
         note=f"{pr['source_url']}: {pr.get('source_quote','')}".strip()
         if pr.get('why'): note+=f" ({pr['why']})"
         r['hours_note']=note
-    elif pr.get('why'): r['hours_note']=pr['why']
+    elif pr.get('why') and not _kept_week_differs: r['hours_note']=pr['why']
     # A patch may carry the note it wants on the row directly. Palermo 18, 19 and
     # 20 all did, and this applier ignored the key for three batches: the lane's
     # notes existed in the patch and nowhere on the row. Main's rule is that a
     # note has to be in the patch to land - it also has to be read.
-    if pr.get('hours_note'): r['hours_note']=pr['hours_note']
+    if pr.get('hours_note') and not _kept_week_differs: r['hours_note']=pr['hours_note']
     # The route that produced the week, when the patch names it. Written only when it is there: a
     # patch from a harvester that does not report it leaves the field alone rather than blanking it.
-    for _k in ('hours_anchor','hours_anchor_text','hours_basis'):
-        if pr.get(_k) is not None:
-            r[_k]=pr[_k]
+    # A row that kept its own week keeps its own route with it.
+    if not _kept_week_differs:
+        for _k in ('hours_anchor','hours_anchor_text','hours_basis'):
+            if pr.get(_k) is not None:
+                r[_k]=pr[_k]
     if pr.get('hours_opened') is not None:
         r['hours_opened']=bool(pr['hours_opened'])
     # A row the parser could not decide says so on the row, and is not a row with a

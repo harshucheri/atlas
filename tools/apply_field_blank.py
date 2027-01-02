@@ -98,6 +98,14 @@ def apply_note(patch, a):
         row = hits[0]
         for value_field in NOTE_ONLY[field]:
             if (row.get(value_field) or '') not in ('', [], {}, None):
+                # 2 Jan, main's ruling: a note may sit beside a value it AGREES with. The patch states
+                # the week the row already carries, this door checks that the two are the same week,
+                # and only then does the note land. So the rule is "a note may not contradict the
+                # field beside it" rather than "no note on a filled row" - the second reading refused
+                # the one patch that exists to repair a note whose week never changed.
+                if value_field in ('hours_week', 'hours') and 'hours_week' in job:
+                    if _norm_week(job.get('hours_week')) == _norm_week(row.get('hours_week')):
+                        continue
                 problems.append('%r still carries %s - a note-only correction is for a blanked row'
                                 % (row.get('name'), value_field))
                 break
@@ -123,6 +131,13 @@ def apply_note(patch, a):
     cityfile.write(path, doc, dump, expected=len(patch.get('rows') or []), changed=len(jobs))
     print('written %s' % os.path.relpath(path, REPO))
     return 0
+
+
+def _norm_week(w):
+    """One week in a shape two of them can be compared in: days sorted, windows as lists."""
+    if not isinstance(w, dict):
+        return None
+    return {k: [list(x) for x in v] if isinstance(v, (list, tuple)) else v for k, v in sorted(w.items())}
 
 
 def place_id(link):
