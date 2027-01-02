@@ -68,3 +68,11 @@ date, not a venue with hours, so no amount of re-reading gives them a week. This
 where a tab is a business list rather than a place list - Ankara's twelve tour agencies were the
 first - and the count is being kept before anything is decided about it. Two cities is not a
 pattern; five would be.
+
+**The allowlist passes on a place id, not on a sentence.** 2 Jan, after the second entry was flagged.
+The first version let an entry through on a heading match plus either the row name or the place id, with
+a reason field saying a person had judged the pair - so the gate's authority was a sentence. It now
+requires the entry to state the place id and that id to be one the row states for itself: the ids in
+its own link, or its resolved id. Both entries on file pass that check on their own evidence, and the
+reason is now a note about why the pair differs rather than the thing that decides. The rule lives in
+tools/identity_allowlist.py with tests/hours_allowlist_check.py pinning six ways it can refuse.

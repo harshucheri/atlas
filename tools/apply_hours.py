@@ -12,6 +12,8 @@ import json,os,sys,zipfile,re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 import hours_gate
+import placeid
+import identity_allowlist
 import patch_counts
 # The date a write records is the date it was made. This was hardcoded to
 # 2026-12-29, which stamped every later batch with a day that had already passed.
@@ -225,22 +227,9 @@ EMPTY_CLASSES={'no_week_published','open_access_land','no_hours_published','no_v
 # exactly as strict for everything not on it. The list is printed on every run so it cannot grow
 # quietly: an allowlist nobody can see the size of is a gate with a hole in it.
 _ALLOWLIST_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hours_identity_allowlist.json')
-try:
-    with open(_ALLOWLIST_PATH, encoding='utf-8') as _af:
-        IDENTITY_ALLOWLIST = json.load(_af)
-except FileNotFoundError:
-    IDENTITY_ALLOWLIST = []
-except Exception as _ae:
-    raise SystemExit('identity allowlist at %s is unreadable: %s' % (_ALLOWLIST_PATH, _ae))
-if not isinstance(IDENTITY_ALLOWLIST, list):
-    raise SystemExit('identity allowlist at %s must be a list of entries' % _ALLOWLIST_PATH)
-for _ai, _en in enumerate(IDENTITY_ALLOWLIST):
-    for _k in ('row', 'landed_h1', 'reason', 'added'):
-        if not str(_en.get(_k) or '').strip():
-            raise SystemExit('identity allowlist entry %d carries no %r: every entry names the row, the '
-                             'heading it lands on and why a person decided they are the same venue'
-                             % (_ai, _k))
+IDENTITY_ALLOWLIST = identity_allowlist.load(_ALLOWLIST_PATH)
 allowlisted = []
+
 
 HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done',
             # 31 Dec: seven complete weekday labels and a panel that came back with no week at
@@ -714,10 +703,6 @@ for pr in d['rows']:
         _h1 = (pr.get('landed_h1') or '').strip()
         _ad = (pr.get('landed_address') or '').strip()
         _nm = (pr.get('name') or _snap.get('name') or '')
-        def _flat(s):
-            s = (s or '').lower()
-            s = re.sub(r'[^0-9a-z\u0600-\u06ff ]+', ' ', s)
-            return re.sub(r'\s+', ' ', s).strip()
         if not _h1 and not _ad:
             r.clear(); r.update(_snap)
             refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
@@ -731,19 +716,13 @@ for pr in d['rows']:
         # row and the heading both have to match the entry, so an entry cannot be reused as a pass
         # for a neighbouring row or for a page that has since been renamed.
         if _h1 and _flat(_nm) and _flat(_nm) not in _flat(_h1):
-            _al = None
-            for _e in IDENTITY_ALLOWLIST:
-                if _flat(_e.get('landed_h1')) != _flat(_h1):
-                    continue
-                if _flat(_e.get('row')) == _flat(_nm):
-                    _al = _e
-                    break
-                if _e.get('place_id') and _e['place_id'] in (pr.get('resolved_place_id') or '',
-                                                             _snap.get('resolved_place_id') or ''):
-                    _al = _e
-                    break
+            # 2 Jan, main's ruling after the allowlist was flagged: the entry's place id has to be
+            # one the row states for itself, so the pass rests on the row's own identity rather than
+            # on a sentence in a file.
+            _al, _al_pid = identity_allowlist.allowlist_hit(
+                IDENTITY_ALLOWLIST, _h1, identity_allowlist.row_place_ids(_snap))
             if _al is not None:
-                allowlisted.append((_nm, _h1, _al.get('reason')))
+                allowlisted.append((_nm, _h1, _al.get('reason'), _al_pid))
             else:
                 r.clear(); r.update(_snap)
                 refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
@@ -1052,9 +1031,10 @@ if _advisory:
 if allowlisted:
     print('%d fill(s) passed the identity gate through the allowlist (%s): %s'
           % (len(allowlisted), os.path.basename(_ALLOWLIST_PATH),
-             '; '.join('%s -> %s' % (a, b) for a, b, _c in allowlisted)))
-    for _a, _b, _c in allowlisted:
-        print('  ALLOWLISTED %s\n    page heading: %s\n    reason on file: %s' % (_a, _b, _c))
+             '; '.join('%s -> %s' % (a, b) for a, b, _c, _d in allowlisted)))
+    for _a, _b, _c, _d in allowlisted:
+        print('  ALLOWLISTED %s\n    page heading: %s\n    place id on the row: %s\n    reason on file: %s'
+              % (_a, _b, _d, _c))
 if DRY:
     print('dry run; nothing written')
     raise SystemExit(0)
