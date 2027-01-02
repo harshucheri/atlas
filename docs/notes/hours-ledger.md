@@ -47,3 +47,24 @@ the applier, assume the applier" - is the same lesson from the other side.
 the patch rewrote them with fresh evidence, so the applier counted 24 changed while only one row
 actually moved state. Closing numbers come from the file read after the patch, never from
 before + changed: 193 with a week + 10 named-empty + 14 held = 217, and the file agrees.
+
+**No mechanical prefix rule for identity. Decided 2 Jan, Bengaluru's 29 identity rows.**
+The temptation was to accept a heading that is a prefix of the row name (or the reverse) as the same
+venue, which is true often enough to look like a rule. Checked against the twenty rows that have a
+full week and a differently-named heading, it fails twice in a way that matters: "Timezone | Nexus
+Mall - Bengaluru" and "Timezone | Orion Mall - Bengaluru" both land on a page headed just
+"Timezone", the brand page, so a prefix rule fills each mall branch with whichever branch's hours
+the brand page happens to show. Uttari Betta is the same fault from the other side: the heading is
+the hill, the row is a paid trek product by a named operator. A rule that can put another venue's
+hours on a row is worse than any number of holds. So identity stays a per-pair human decision, and
+a pair that a person has judged goes on tools/hours_identity_allowlist.json with its reason - never
+on a pattern.
+
+**Bengaluru's activity tab holds ticketing products, not places. Content observation, 2 Jan.**
+Twenty of the twenty-nine identity rows are district.in (and one museumsofindia) listings: a game
+theatre's slot-booking page, a parasailing session at Jakkur aerodrome, a Kodaikanal weekend trip
+sold from Bengaluru, three separate Uttari Betta treks. Their pages are products with a price and a
+date, not a venue with hours, so no amount of re-reading gives them a week. This is the second city
+where a tab is a business list rather than a place list - Ankara's twelve tour agencies were the
+first - and the count is being kept before anything is decided about it. Two cities is not a
+pattern; five would be.
