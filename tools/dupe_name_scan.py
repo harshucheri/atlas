@@ -8,8 +8,17 @@ row:
 
   link      the two rows carry the identical link string
   name      the names are equal once folded and a leading article is dropped
-  contains  one name's words appear as a whole-word run inside the other's
   near      edit-distance ratio above 0.9 on the folded names (blocked on the first word)
+  sector    a District row with no coordinates, whose link's locality token (sector-26) is the one
+            the other row carries in its frame filename, address or area, and a name the two share
+
+2 January: `contains` is no longer a duplicate signal. A name whose words sit inside a longer name is
+usually a branch of a chain - "Johnston Canyon" and "Johnston Canyon, Lower Falls" are two places, not
+one - so those pairs are counted separately as branches and are not in the pair total. The class that
+replaced it is `sector`: a District row carries no lat/lng, so the distance that settles most pairs
+cannot run on it, while its own link ends in the locality slug and the Google row for the same venue
+carries the same locality in its frame's filename. Agreement there plus a shared name word is a
+duplicate candidate a person confirms; it is neither a branch signal nor a merge.
 
 The classes overlap heavily and a chain of branches looks like a chain of duplicates, which is why
 this reports counts and names offenders rather than proposing merges. 'near' is blocked on the first
@@ -41,6 +50,9 @@ def words(name):
     while w and w[0] in ARTICLES:
         w = w[1:]
     return w
+
+
+SECTOR = re.compile(r'sector[-_ ]?(\d+[a-z]?)', re.I)
 
 
 def metres(a, b):
@@ -75,6 +87,9 @@ def main(argv):
     shared_id = 0
     multi = 0
     pairs_total = 0
+    branch_total = 0
+    branch_only = 0
+    city_branch = collections.Counter()
     rows_total = 0
     for path in sorted(glob.glob(os.path.join(REPO, 'data', 'cities', '*.json'))):
         base = os.path.basename(path)
@@ -96,6 +111,7 @@ def main(argv):
             items.append((i, r.get('name') or '', words(r.get('name')), r.get('link') or '',
                           ids_of(r), r, r.get('area_clean') or r.get('area') or ''))
         pairs = {}
+        branch = set()
 
         def add(i, j, key):
             if i == j:
@@ -121,7 +137,9 @@ def main(argv):
             for x in range(len(idxs)):
                 for y in range(x + 1, len(idxs)):
                     add(idxs[x], idxs[y], 'name')
-        # contains: a shorter name's words appear as a run inside a longer one
+        # contains: a shorter name's words appear as a run inside a longer one. That is a branch
+        # signal, not a duplicate one - the two rows are usually a chain and one of its branches - so
+        # these pairs are kept out of `pairs` and counted on their own below.
         index = {(' '.join(w)): i for i, name, w, link, ids, row, area in items if len(w) >= 2}
         for i, name, w, link, ids, row, area in items:
             if len(w) < 3:
@@ -130,7 +148,7 @@ def main(argv):
                 for end in range(start + 2, len(w) + 1):
                     other = index.get(' '.join(w[start:end]))
                     if other is not None and other != i:
-                        add(i, other, 'contains')
+                        branch.add((min(i, other), max(i, other)))
         # near: edit distance ratio, blocked on the first word
         block = collections.defaultdict(list)
         for i, name, w, link, ids, row, area in items:
@@ -147,6 +165,44 @@ def main(argv):
                         continue
                     if SequenceMatcher(None, s1, s2).ratio() > 0.9:
                         add(i, j, 'near')
+        # sector: the locality token a District row's link ends in, against the same token in another
+        # row's frame filename, address or area. Only for a District row with no coordinates, because
+        # where it has them the distance already answers this better.
+        def sector_tokens(row):
+            out = set()
+            for v in (row.get('link'), row.get('photo_file'), row.get('photo_file_was'),
+                      row.get('address'), row.get('landed_address'), row.get('area'),
+                      row.get('area_clean'), row.get('description'), row.get('image_source')):
+                for m in SECTOR.finditer(v or ''):
+                    out.add(m.group(1).lower())
+            return out
+        district = [(i, row) for i, name, w, link, ids, row, area in items
+                    if 'district.in' in (link or '') or (row.get('source') or '') == 'district']
+        if district:
+            district_ids = {i for i, _ in district}
+            rest = [(j, row, w) for j, name, w, link, ids, row, area in items if j not in district_ids]
+            for i, drow in district:
+                if drow.get('lat') is not None or drow.get('lng') is not None:
+                    continue
+                dt = sector_tokens(drow)
+                if not dt:
+                    continue
+                dw = set(words(drow.get('name')))
+                dna = ' '.join(words(drow.get('name')))
+                for j, orow, ow in rest:
+                    if not (dt & sector_tokens(orow)):
+                        continue
+                    # The name test is the strict half: a shared generic word (cafe, bar, kitchen) is
+                    # not a shared name, so the names must be equal, one wholly inside the other, or
+                    # close enough over three words or more.
+                    ona = ' '.join(ow)
+                    if not dna or not ona:
+                        continue
+                    same_name = (dna == ona or dna in ona or ona in dna)
+                    close = (len(dna.split()) >= 3 and len(ona.split()) >= 3
+                             and SequenceMatcher(None, dna, ona).ratio() >= 0.8)
+                    if same_name or close:
+                        add(i, j, 'sector')
         for (i, j), keys in pairs.items():
             pairs_total += 1
             d = metres(items[i][5], items[j][5])
@@ -176,11 +232,18 @@ def main(argv):
             if len(examples[city]) < a.examples:
                 examples[city].append({'a': items[i][1], 'b': items[j][1], 'keys': sorted(keys),
                                        'same_place_id': bool(items[i][4] & items[j][4])})
+        branch_total += len(branch)
+        only = {p for p in branch if p not in pairs}
+        branch_only += len(only)
+        city_branch[city] += len(only)
     out = {'what': 'pairs of rows inside one city that may be one venue, by three keys, read off '
                    'data/cities/*.json; nothing merged',
            'rows': rows_total, 'pairs': pairs_total,
            'pairs_firing_more_than_one_key': multi,
            'pairs_that_already_share_a_place_id': shared_id,
+           'branch_pairs': branch_total,
+           'branch_pairs_firing_no_duplicate_key': branch_only,
+           'branch_pairs_by_city': dict(city_branch),
            'by_key': dict(by_key),
            'pairs_with_coordinates_by_distance': {c: dict(v) for c, v in city_dist.items()},
            'pairs_within_150m': len(close_pairs),
@@ -196,6 +259,8 @@ def main(argv):
         json.dump(out, open(a.json, 'w'), ensure_ascii=False, indent=1)
     print('rows %d | pairs %d | cities with a pair %d | firing more than one key %d | already sharing a place id %d'
           % (rows_total, pairs_total, len(city_pairs), multi, shared_id))
+    print('branches: %d pair(s) where one name contains the other, %d of them firing no duplicate key'
+          % (branch_total, branch_only))
     print('by key:', dict(by_key))
     within150 = sum(v.get('<=150m', 0) for v in city_dist.values())
     within500 = sum(v.get('<=500m', 0) for v in city_dist.values())
