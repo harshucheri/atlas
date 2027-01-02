@@ -9212,13 +9212,15 @@
   "hours": "Mon 6pm-10pm; Tue 6pm-10pm; Wed 6pm-10pm; Thu closed; Fri closed; Sat closed; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=Sacr%C3%A9e+Fleur+Montmartre&query_place_id=ChIJf-oe7Wdu5kcRRto099RQ9Fc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Restaurant.",
   "state": "Île-de-France",
   "menu_checked": "2026-12-29",
   "menu_source": "https://www.sacreefleur.fr/menu-sacree-fleur-restaurant-francais-paris-montmartre",
   "menu_currency": "EUR",
   "hours_week": {
+   "sat": [],
+   "sun": [],
    "mon": [
     [
      "18:00",
@@ -9237,10 +9239,18 @@
      "22:00"
     ]
    ],
-   "thu": [],
-   "fri": [],
-   "sat": [],
-   "sun": []
+   "thu": [
+    [
+     "18:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "18:00",
+     "22:00"
+    ]
+   ]
   },
   "hours_source": "google_maps",
   "serves": "",
@@ -9340,7 +9350,10 @@
   },
   "menu_identity": "page-title-unconfirmable",
   "menu_basis": "tested against the listing page title, which is only the platform name - the page cannot confirm the venue",
-  "area_clean": "18th arrondissement"
+  "area_clean": "18th arrondissement",
+  "landed_h1": "Sacrée Fleur Montmartre",
+  "landed_address": "50 Rue de Clignancourt, 75018 Paris, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 1 hour groups; the first is the week."
  },
  {
   "name": "L'Antica Pizzeria Da Michele",

@@ -4014,25 +4014,45 @@
   "price_note": "",
   "hours": "Mon 19:00-23:00; Tue closed; Wed closed; Thu closed; Fri closed; Sat 19:00-23:00; Sun 19:00-23:00",
   "hours_week": {
-   "mon": [
-    [
-     "19:00",
-     "23:00"
-    ]
-   ],
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [
     [
-     "19:00",
+     "06:30",
      "23:00"
     ]
    ],
    "sun": [
     [
-     "19:00",
+     "06:30",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "06:30",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "06:30",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "06:30",
      "23:00"
     ]
    ]
@@ -4044,11 +4064,14 @@
   "amb": null,
   "link": "https://www.google.com/maps/place/L-14+-+All+Day+Dining+and+Takeaway/data=!4m7!3m6!1s0x399bfd3bab0d5ec5:0xf7fd1a055330e01a!8m2!3d26.852595!4d80.97302!16s%2Fg%2F11cmv0_60z!19sChIJxV4Nqzv9mzkRGuAwUwUa_fc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "",
   "photo_file": "photos/lucknow/l-14-all-day-dining-and-takeaway-gomti-nagar.jpg",
   "photo_source": "Google Maps place page, venue gallery",
-  "area_clean": "Gomti Nagar"
+  "area_clean": "Gomti Nagar",
+  "landed_h1": "L-14 - All Day Dining and Takeaway",
+  "landed_address": "14th Floor, Renaissance Lucknow Hotel, Vipin Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010, India",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 5 hour groups; the first is the week."
  },
  {
   "name": "Chuck Bungalow",

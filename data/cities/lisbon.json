@@ -16707,11 +16707,18 @@
   "hours": "Mon closed; Tue 6:30pm-10:30pm; Wed 6:30pm-10:30pm; Thu closed; Fri closed; Sat 6:30pm-10:30pm; Sun closed",
   "link": "https://www.google.com/maps/search/?api=1&query=The+Food+Temple&query_place_id=ChIJR59FeIgzGQ0RInBviPE90tg",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Vegan restaurant in Lisboa; open Tue/Wed, Sat 18:30–22:30; closed Mon, Sun; holiday hours listed Thu/Fri.",
   "state": "Lisbon",
   "photo_file": "photos/lisbon/the-food-temple.jpg",
   "hours_week": {
+   "sat": [
+    [
+     "18:30",
+     "22:30"
+    ]
+   ],
+   "sun": [],
    "mon": [],
    "tue": [
     [
@@ -16725,17 +16732,23 @@
      "22:30"
     ]
    ],
-   "thu": [],
-   "fri": [],
-   "sat": [
+   "thu": [
     [
      "18:30",
      "22:30"
     ]
    ],
-   "sun": []
+   "fri": [
+    [
+     "18:30",
+     "22:30"
+    ]
+   ]
   },
-  "area_clean": "Lisboa"
+  "area_clean": "Lisboa",
+  "landed_h1": "The Food Temple",
+  "landed_address": "Beco do Jasmim 18, 1100-289 Lisboa, Portugal",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Manjerica",
