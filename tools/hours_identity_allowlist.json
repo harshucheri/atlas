@@ -245,5 +245,16 @@
   "address": "SCO- 5 & 6, Third Floor, Phase 5, Sector 59, Sahibzada Ajit Singh Nagar, Punjab 160059, India",
   "lat": 30.7164101,
   "lng": 76.7160697
+ },
+ {
+  "row": "Corby's - Hyatt Centric",
+  "place_id": "0x390fedae376e0735:0x73e59fd0090bc23e",
+  "landed_h1": "Corby's Restaurant - Hyatt Centric Chandigarh",
+  "reason": "Chandigarh, 2 Jan 2027. Google's heading for this row is 'Corby's Restaurant - Hyatt Centric Chandigarh', which does not carry the row name 'Corby's - Hyatt Centric' as a substring, so the name gate refuses it. The venue's own site corroborates the name: hyattrestaurants.com's Chandigarh restaurant page is headed CORBY'S RESTAURANT and prints the address 'Corby's - Ground Floor, Hyatt Centric, Block No.10, Sector 17A, 17A, Sector 17, Chandigarh, 160017, India', which is the page address the fill was read from. Read in the browser 2 Jan, not from a search snippet. Note the site publishes 06:00-23:30 daily where Google prints 07:00-23:00 with Tuesday 23:30; the row carries the Google week and the difference is recorded in its note. Re-check if either page changes. The place id is the one the page itself states (read 2 Jan from its canonical URL); the row carries no id of its own because its link is a district.in page, so this entry passes on the numbers path.",
+  "added": "2027-01-02",
+  "by": "publish lane",
+  "address": "Corby's - Ground Floor, Hyatt Centric, Sector 17, Chandigarh, 160017, India",
+  "lat": 30.7447027,
+  "lng": 76.7835174
  }
 ]

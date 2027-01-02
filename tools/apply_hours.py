@@ -226,7 +226,14 @@ if _unclassified:
 # on it, and the class is the whole point - a named-empty with no class is a row nobody can group a
 # year from now, and one with the wrong class is worse because it looks answerable. An unknown class
 # is refused and named, the same way an unknown hold kind is.
-EMPTY_CLASSES={'no_week_published','open_access_land','no_hours_published','no_venue_here'}
+EMPTY_CLASSES={'no_week_published','open_access_land','no_hours_published','no_venue_here',
+               # 2 Jan, main's ruling: the data must not pretend two different amounts of proof are
+               # the same. no_week_published says the venue publishes no week and a second source was
+               # read - its own site or its own Facebook page. no_week_single_source says the Google
+               # page shows a status line and no table (or offers "Add hours") and the venue has no
+               # site of its own to read at all, so there is no second source to be had. The app may
+               # draw both the same way; the row keeps which one it is, with the basis in its note.
+               'no_week_single_source'}
 # 2 Jan: an explicit allowlist for the one shape the name gate cannot pass honestly. Google's
 # heading for a venue is sometimes thinner than the row's own name - Poznan's "Forni Rossi 543
 # Pizza Napoletana & Detroit Style Pizza" lands on a page headed "Forni Rossi Pizza Napoletana &
