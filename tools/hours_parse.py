@@ -5,7 +5,7 @@ The harvester (tools/hours_pull.py) imports this module, and tests/hours_regress
 runs it against the fixed sample set. See docs/notes/hours_parser.md for the rules and why
 each one exists.
 """
-import re
+import re, json
 
 FULL={'monday':'mon','tuesday':'tue','wednesday':'wed','thursday':'thu','friday':'fri','saturday':'sat','sunday':'sun'}
 
@@ -158,8 +158,24 @@ def decide(labels):
         panels.append((w,t))
     if not sets:
         return {'status':'incomplete','week':None,'panels':[],'panel_count':0}
-    if len(sets)==1:
-        return {'status':'ok','week':panels[0][0],'panels':panels,'panel_count':1}
+    # 2 January 2027: identical panels are one panel. A page can repeat the same seven cells
+    # (a duplicate section, or one node read more than once by a selector); counting them as
+    # several panels turned a settled week into a needs_human_read hold. Panels are compared on
+    # their parsed seven-day values, so two panels that differ in any cell stay distinct and the
+    # three-or-more rule still refuses a page that prints genuinely different weeks.
+    uniq=[]
+    seen=set()
+    for w,t in panels:
+        key=json.dumps({d:w.get(d) for d in ('mon','tue','wed','thu','fri','sat','sun')},sort_keys=True)
+        if key in seen: continue
+        seen.add(key); uniq.append((w,t))
+    # Only a page whose every panel is identical is settled by dedupe. If two or more DIFFERENT
+    # weeks are printed, the original count rule stands and nothing is chosen: the three-block-24h
+    # case is exactly that - three identical "Open 24 hours" panels and one panel of real service
+    # times - and collapsing the duplicates to two would accept "open 24 hours" for a place that
+    # opens for half an hour twice a day.
+    if len(uniq)==1:
+        return {'status':'ok','week':uniq[0][0],'panels':panels,'panel_count':len(sets)}
     if len(sets)==2:
         return {'status':'two-panels','week':panels[0][0],'panels':panels,'panel_count':2}
     return {'status':'needs_human_read','week':None,'panels':panels,'panel_count':len(sets)}

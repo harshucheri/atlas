@@ -252,3 +252,24 @@ Why the value test and not the word test: a caveat printed beside an unchanged v
 override (Honolulu, 30 December), and a holiday label printed beside a changed one is. Only the value
 tells the two apart, and the week itself is the only reference available when the page shows one panel.
 A held row costs one re-read tomorrow; a wrong Friday sits on a live page until a reader notices.
+
+## Identical panels are one panel (2 January 2027)
+
+A page can print the same seven cells more than once - a duplicated section, or one node read by a
+selector that matched twice. Counting those as separate panels turned a settled week into a
+needs_human_read hold: Frankfurt's Gruneberg park printed its week four times and NORDSEE five, and
+both were held on a rule meant for pages that print two different weeks.
+
+`decide()` now compares the panels' parsed seven-day values and collapses exact duplicates. But it
+collapses ONLY when every panel on the page is identical, because that is the only case where the
+answer is the same whichever panel is chosen. If two or more DIFFERENT weeks are printed the count
+rule stands untouched - the three-block-24h regression case is exactly that page: three identical
+"Open 24 hours" panels beside one panel of real service times (9:45-10 AM, 7-7:30 PM twice a day).
+Collapsing those to two would accept "open 24 hours" for a place that opens for half an hour twice a
+day, which is the defect the three-panel rule exists to prevent.
+
+Measured on Frankfurt's twelve multi-panel holds: three resolve (Gruneberg park 4 panels to 1 unique,
+NORDSEE 5 to 1, Heroes Premium Burgers 3 to 1) and nine stay held, because their panels print
+genuinely different weeks - Tandoori Mahal 4 unique, Mera Masala 4, LEUCHTENDROTER 3, eatDOORI 3,
+VAIVAI 3, Kiwis 5, Wirtshaus am Huhnermarkt 5, Zu den 12 Aposteln 3, Le Petit Cafe 5. So the dedupe is
+worth having and is not the general fix: a page printing several real weeks still needs a person.
