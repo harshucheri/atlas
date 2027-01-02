@@ -104,3 +104,13 @@ full size after the push and the lettering is legible over the doorway, with the
 beside it - and no re-cut was ever needed. The lane's own review sheet was stale and the message
 repeated it. Rewriting a pushed commit to correct its prose is worse than a wrong paragraph with a
 note beside it, which is this paragraph.
+
+## The trailer comes off the diff, never off the applier's count
+
+2 January 2027, the Chandigarh dining pass. apply_hours reported "applied 28" and the diff held 18 changed
+rows, because ten of the twenty-eight were already carrying those weeks from earlier commits in the same
+run. A trailer built from the applied count names rows the commit does not touch, which fails check 1; a
+trailer built from memory misses renames, which is how a row renamed by the applier's name fix slipped
+past. Build the list by diffing the city file against the parent commit, keyed on name AND link, and read
+the result for names that appear in one version and not the other - a name-keyed diff alone cannot see a
+row that changed its name.

@@ -69,8 +69,14 @@ def _names_agree(row_name, heading):
         return True
     for x in a:
         for y in b:
-            if len(x) >= 5 and len(y) >= 5 and (x.startswith(y) or y.startswith(x)):
-                return True
+            if len(x) >= 5 and len(y) >= 5:
+                short, longer = (x, y) if len(x) <= len(y) else (y, x)
+                # Bounded: at most two characters of tail difference. A rule that accepts more will
+                # eventually merge two different venues with similar names, and the numbers that
+                # corroborate this pair would not stop it - they are checked before this runs, but a
+                # chain of two nearby branches shares an address block.
+                if longer.startswith(short) and len(longer) - len(short) <= 2:
+                    return True
     if _flat(row_name).replace(' ', '') == _flat(heading).replace(' ', ''):
         return True
     return False

@@ -62,6 +62,10 @@ def main():
                                 ia.placeid.normalise('ChIJBYykGYFbBEcRIOGpfHSzCrM') and {ia.placeid.normalise('ChIJBYykGYFbBEcRIOGpfHSzCrM')},
                                 row_name='Forni Rossi 543 Pizza Napoletana & Detroit Style Pizza')
     check(e is IDENT and basis == 'place id', 'the place-id path still passes', str(basis))
+    # The tail folding is bounded: one or two extra letters pass, more do not.
+    check(ia._names_agree('Medusa Cafe & Bar', 'La Medusaa Bar and Lounge'), 'a one-letter tail passes')
+    check(ia._names_agree('OvenFresh', 'Oven Fresh'), 'the same name spaced differently passes')
+    check(not ia._names_agree('Medusa Cafe', 'Medusavilla Lounge'), 'a long tail difference does not pass')
     e, _ = ia.allowlist_hit([ENTRY], 'Tao', set(), row_name='TAO Cafe Kitchen Bar',
                             landed_address='Sco 43, Sector 26, Chandigarh', landed_coords=(30.7299586, 76.8101038))
     check(e is ENTRY, 'the numbers pass without any place id on the row')
