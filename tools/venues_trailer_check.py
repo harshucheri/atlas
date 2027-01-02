@@ -53,6 +53,33 @@ def sh(*args):
                                     stderr=subprocess.DEVNULL).decode('utf-8', 'replace')
 
 
+def _at(rows, num):
+    """The row a trailer entry's number points at, 1-based, or None when it points at nothing."""
+    if num is None or not str(num).strip().isdigit():
+        return None
+    i = int(str(num).strip()) - 1
+    rows = rows or []
+    if 0 <= i < len(rows) and isinstance(rows[i], dict):
+        return rows[i]
+    return None
+
+
+def _key(row):
+    """A row's stable identity: its place id where it states one, else its name.
+
+    A rename keeps the place id and changes the name, which is the only way a rename can be seen at
+    all: matched by name, the row before and the row after are two different rows that each look
+    untouched.
+    """
+    if not isinstance(row, dict):
+        return None
+    pid = (row.get('resolved_place_id') or '').strip()
+    if not pid:
+        m = re.search(r'place_id[=:]([A-Za-z0-9_-]{10,})', row.get('link') or '')
+        pid = m.group(1) if m else ''
+    return pid or ('name:' + (row.get('name') or ''))
+
+
 def rows_at(rev, path):
     try:
         doc = json.loads(sh('show', '%s:%s' % (rev, path)))
@@ -193,6 +220,16 @@ def main(argv):
                 continue
             o = [r for r in (old_rows[path] or []) if isinstance(r, dict) and (r.get('name') or '') == venue]
             n = [r for r in (new_rows[path] or []) if isinstance(r, dict) and (r.get('name') or '') == venue]
+            # 2 Jan: a trailer entry can name nothing. "venues: chandigarh/134 The Coffee Bean & Tea Leaf
+            # area corrected" was read with the whole tail as the venue, matched no row on either side,
+            # and was reported as "its row is unchanged" - a true statement about a row that does not
+            # exist, which sent the reader looking for a diff bug that was not there. An entry that
+            # matches no row by name and no row by number is its own failure, and it is reported as one.
+            if not o and not n and _at(old_rows.get(path), _row) is None \
+                    and _at(new_rows.get(path), _row) is None:
+                failures.append('%s: trailer names %s/%s but no row by that name in %s'
+                                % (c, city, venue, city))
+                continue
             if kept:
                 continue
             if retired:
@@ -201,6 +238,14 @@ def main(argv):
                                     % (c, venue, city))
                 continue
             if len(o) == len(n) and all(x == y for x, y in zip(o, n)):
+                # The name-keyed comparison above cannot see a rename: the old name is a row that
+                # vanished and the new name is a row that appeared, and both read as unchanged
+                # against their own names. The entry's row number can, so where it points at a row
+                # on both sides that row decides, and a rename passes here only because it differs.
+                onum = _at(old_rows.get(path), _row)
+                nnum = _at(new_rows.get(path), _row)
+                if onum is not None and nnum is not None and onum != nnum:
+                    continue
                 failures.append('%s: trailer names %s in %s but its row is unchanged'
                                 % (c, venue, city))
         for city in created:
@@ -226,8 +271,36 @@ def main(argv):
             for k in set(oi) | set(ni):
                 if oi.get(k) != ni.get(k):
                     changed.add(k)
+            # 2 Jan: a rename is the shape that put a week on the wrong row today. Every name-keyed
+            # comparison below calls it two untouched rows - the old name is gone and the new name
+            # arrived, and each is only ever compared with itself - so the diff shows nothing at all.
+            # A row keeps its place id when its name changes, so matching on that sees the rename.
+            # Position is NOT the key: a merge that drops a row shifts every later row, and a
+            # position-by-position read calls the whole file renamed. This runs before the name-keyed
+            # loop so that the old side of a named rename is not then reported as an unnamed change.
+            old_by_key, new_by_key = {}, {}
+            for r in on:
+                old_by_key.setdefault(_key(r), r)
+            for r in nn:
+                new_by_key.setdefault(_key(r), r)
+            named_keys = set()
+            for _c, _num, _v, _x, _y in named:
+                hit = _at(n, _num)
+                if hit is not None:
+                    named_keys.add(_key(hit))
+            renamed_old_named = set()
+            for k in set(old_by_key) & set(new_by_key):
+                a, b = old_by_key[k], new_by_key[k]
+                an, bn = (a.get('name') or ''), (b.get('name') or '')
+                if an == bn:
+                    continue
+                if (city, an) in named_set or (city, bn) in named_set or k in named_keys:
+                    renamed_old_named.add(an)
+                    continue
+                failures.append('%s: a row in %s was renamed (%s -> %s) but the trailer does not name it'
+                                % (c, city, an or '(unnamed row)', bn or '(unnamed row)'))
             for k in changed:
-                if (city, k) not in named_set:
+                if (city, k) not in named_set and k not in renamed_old_named:
                     failures.append('%s: %s in %s changed but the trailer does not name it'
                                     % (c, k or '(unnamed row)', city))
             # 3. a venue the message names, present in these files, absent from the trailer.
