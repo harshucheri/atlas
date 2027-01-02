@@ -6494,28 +6494,60 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Adega+Bebe+Se+Mal&query_place_id=ChIJ1YT5GB5lJA0RGPHs0jcA2yc",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Seafood in Porto.",
   "state": "Porto",
   "photo_file": "photos/porto/adega-bebe-se-mal.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
-   "sat": [],
+   "sat": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
    "sun": [
     [
      "12:00",
      "15:30"
+    ],
+    [
+     "19:00",
+     "23:00"
     ]
    ],
-   "mon": []
+   "mon": [],
+   "tue": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ],
+   "fri": [
+    [
+     "19:00",
+     "23:00"
+    ]
+   ]
   },
   "hours_source": "Google Maps place page",
   "area_note": "prefix 4050 resolved through OpenStreetMap Nominatim to the merged freguesia Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória; chip shortened to Centro Histórico because the merged name is not a browsable label",
-  "area_clean": "Centro Histórico"
+  "area_clean": "Centro Histórico",
+  "landed_h1": "Adega Bebe Se Mal",
+  "landed_address": "R. de Belomonte 96, 4050-096 Porto, Portugal",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Osteria di Porto",

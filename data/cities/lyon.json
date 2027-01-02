@@ -8319,7 +8319,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=L%27atelier+de+Marion+-+Hamburger+Lyon%2C+croustibun&query_place_id=ChIJaWJ1RUXq9EcROkCt8obS0gw",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Burgers restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/l-atelier-de-marion-hamburger-lyon-croustibun.webp",
@@ -8328,24 +8328,62 @@
    "photos/lyon/l-atelier-de-marion-hamburger-lyon-croustibun.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [
-    [
-     "19:00",
-     "22:00"
-    ]
-   ],
    "sat": [
     [
+     "12:00",
+     "15:00"
+    ],
+    [
      "19:00",
-     "22:00"
+     "22:30"
     ]
    ],
    "sun": [],
-   "mon": []
-  }
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ]
+  },
+  "landed_h1": "L'atelier de Marion - Hamburger Lyon, croustibun",
+  "landed_address": "3 Rue de Bonald Angle rue Bonald, Rue Cavenne, 69007 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Hokkaido",
@@ -8567,7 +8605,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Ombellule&query_place_id=ChIJDxPX_EXr9EcRB0E5hiLKKtk",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/ombellule.webp",
@@ -8576,34 +8614,58 @@
    "photos/lyon/ombellule.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [
-    [
-     "12:00",
-     "13:00"
-    ]
-   ],
-   "thu": [
-    [
-     "12:00",
-     "13:00"
-    ]
-   ],
-   "fri": [
-    [
-     "12:00",
-     "13:00"
-    ]
-   ],
    "sat": [],
    "sun": [],
    "mon": [
     [
      "12:00",
      "13:00"
+    ],
+    [
+     "19:30",
+     "20:30"
+    ]
+   ],
+   "tue": [
+    [
+     "19:30",
+     "20:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "13:00"
+    ],
+    [
+     "19:30",
+     "20:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "13:00"
+    ],
+    [
+     "19:30",
+     "20:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "13:00"
+    ],
+    [
+     "19:30",
+     "20:30"
     ]
    ]
-  }
+  },
+  "landed_h1": "Ombellule",
+  "landed_address": "36 Cr Franklin Roosevelt, 69006 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 3 hour groups; the first is the week."
  },
  {
   "name": "Chop Chop",
@@ -12389,7 +12451,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=ANTIPASTO&query_place_id=ChIJh2OIsazr9EcRlNL58h73pWY",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Italian restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/antipasto.webp",
@@ -12398,19 +12460,52 @@
    "photos/lyon/antipasto.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
-   "sat": [],
+   "sat": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
    "sun": [
     [
      "11:30",
-     "15:00"
+     "22:30"
     ]
    ],
-   "mon": []
-  }
+   "mon": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "22:30"
+    ]
+   ]
+  },
+  "landed_h1": "ANTIPASTO",
+  "landed_address": "22 Quai Charles de Gaulle, 69006 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 3 hour groups; the first is the week."
  },
  {
   "name": "Milk & pug",
@@ -12899,7 +12994,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=LES+3+DOMES&query_place_id=ChIJ1dbOH07q9EcRRtOoS2TUnmU",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Fine dining (Michelin) restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/les-3-domes.webp",
@@ -12908,19 +13003,76 @@
    "photos/lyon/les-3-domes.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
-   "sat": [],
-   "sun": [
+   "sat": [
     [
-     "12:30",
-     "15:30"
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
     ]
    ],
-   "mon": []
-  }
+   "sun": [
+    [
+     "12:00",
+     "15:00"
+    ]
+   ],
+   "mon": [
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "tue": [
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "wed": [
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "thu": [
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "21:30"
+    ]
+   ]
+  },
+  "landed_h1": "LES 3 DOMES",
+  "landed_address": "20 Quai du Dr Gailleton, 69002 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Terra d'Italia",
