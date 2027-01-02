@@ -1,0 +1,55 @@
+{
+ "what": "Faridabad: six activity rows added twice, one per venue, retired onto the row that carries the place id",
+ "why": "A District events batch added twenty rows to Faridabad, and six of them are venues the Google ingest already had. Both rows of each pair carry the same rating and a review count within five, and the same week: one listing read twice.",
+ "method": "The Google row survives in each pair. Nothing moves: the survivor already carries the week, the rating with its review count, the place id and the description, and its area label is the city's majority form - 21 rows say NIT where 5 say New Industrial Township. The District rows carry only the spelled-out area and a shorter description, so the merge is a plain retirement. No row in any pair carries a frame, so there is nothing to compare. The survivor gains the place id its own link already spells, which is the key the merge is stated on.",
+ "merges": [
+  {
+   "city": "faridabad",
+   "survivor": "Timezone - The Mall of Faridabad",
+   "retired": "Timezone | NIT Mall - Faridabad",
+   "why": "the same arcade at NIT Mall under two names, added by the District events batch and the Google ingest: identical rating and review count to the unit, and both rows already carry the same week",
+   "only": [],
+   "resolved_place_id": "ChIJbd-Fl1LdDDkR9Pg8OtxwGLQ"
+  },
+  {
+   "city": "faridabad",
+   "survivor": "BLAAZE - The Mall Of Faridabad",
+   "retired": "Blaaze | Faridabad",
+   "why": "the same bowling and arcade venue at The Mall of Faridabad, identical rating and review count, same week on both rows",
+   "only": [],
+   "resolved_place_id": "ChIJP8vPPQDdDDkRATnzgrGRFm8"
+  },
+  {
+   "city": "faridabad",
+   "survivor": "Jump N Joy - Kids Play & Party Area",
+   "retired": "Jump N Joy | Kids Play Area | NIT Faridabad",
+   "why": "the same kids play area at NIT, identical rating and review count, same week on both rows",
+   "only": [],
+   "resolved_place_id": "ChIJYQP6OgDdDDkR9I8l69hD6cc"
+  },
+  {
+   "city": "faridabad",
+   "survivor": "SKY GAMER - PEBBLE DOWNTOWN MALL",
+   "retired": "Sky Gamer | Faridabad",
+   "why": "the same gaming zone at Pebble Downtown Mall, identical rating and review count, same week on both rows",
+   "only": [],
+   "resolved_place_id": "ChIJaRlCfQDdDDkRHCgIta6y5zk"
+  },
+  {
+   "city": "faridabad",
+   "survivor": "Wobble World",
+   "retired": "Wobble World | Indoor Play Arena | Faridabad",
+   "why": "the same indoor play arena in Sector 16, identical rating and review count, same week on both rows",
+   "only": [],
+   "resolved_place_id": "ChIJl5re3-_dDDkRbPGGPbXqmUE"
+  },
+  {
+   "city": "faridabad",
+   "survivor": "SkyJumper Trampoline and Amusement Park",
+   "retired": "SkyJumper Amusement Park | Auric Universal Square - Faridabad",
+   "why": "the same park at Auric Universal Square, Sector 79: the District row is its ticket page, 4.8 with 5,624 ratings against 4.8 with 5,653 on the Google row, and the chain site names Faridabad as its 15th park at that address. Two place ids, one venue, chain site confirms Sector 79 - the District row carries an id picked up from the ticket page, and the survivor keeps its own, so nothing rides on it. Read on 2 January before merging.",
+   "only": [],
+   "resolved_place_id": "ChIJZZcEFAXdDDkRqE6JBb_BOxw"
+  }
+ ]
+}
