@@ -42,7 +42,10 @@ def check(ok, what):
 
 hit, pid = A.allowlist_hit([entry()], 'Eat Meat', IDS)
 check(hit is not None, 'an exact heading plus a place id the row states should pass')
-check(pid == PAIR, 'the pass should name the place id it rested on: got %r' % (pid,))
+# The second value is the basis the pass rested on, not the id: the numbers path returns 'numbers'
+# and this path returns 'place id'. This assertion asked for the id itself and had been failing since
+# the numbers path landed, which is why the suite reported "7 checks FAILED" with no detail.
+check(pid == 'place id', 'the pass should say it rested on the place id: got %r' % (pid,))
 
 hit, _ = A.allowlist_hit([entry(place_id='0x1111111111111111:0x2222222222222222')], 'Eat Meat', IDS)
 check(hit is None, 'a place id the row does not state must refuse')
