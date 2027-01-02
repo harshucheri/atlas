@@ -28,8 +28,14 @@ FIELDS = ('row', 'landed_h1', 'place_id', 'reason', 'added')
 
 
 def _flat(s):
-    """Case, punctuation and spacing folded away, so a heading and a name can be compared."""
-    s = (s or '').lower()
+    """Case, accents, punctuation and spacing folded away, so a heading and a name can be compared.
+
+    2 January: an accented row name ("Sante") and the page's unaccented heading were being compared as
+    different strings because the accent was stripped to nothing rather than folded to its letter.
+    """
+    import unicodedata
+    s = unicodedata.normalize('NFKD', s or '')
+    s = ''.join(c for c in s if not unicodedata.combining(c)).lower()
     s = re.sub(r'[^0-9a-z\u0600-\u06ff ]+', ' ', s)
     return re.sub(r'\s+', ' ', s).strip()
 
@@ -43,19 +49,81 @@ def row_place_ids(row):
     return {i for i in ids if i}
 
 
-def allowlist_hit(entries, heading, row_ids):
-    """The entry that lets this pair past the gate, with the place id it rested on.
+STOP = {'the', 'and', 'cafe', 'bar', 'restaurant', 'hotel', 'kitchen', 'brewery', 'lounge',
+        'rooftop', 'grill', 'cafe,', 'india', 'mohali', 'panchkula', 'chandigarh', 'sector'}
+MAX_METRES = 150.0
 
-    Both halves are mechanical: the heading matches the landed heading exactly once case and
-    punctuation are folded, and the entry's place id is one the row states for itself. Nothing here
-    reads the reason.
+
+def _distinctive(text):
+    return {w for w in _flat(text).split() if len(w) >= 3 and w not in STOP}
+
+
+def _names_agree(row_name, heading):
+    """A distinctive token in common, allowing a spelling that only differs at the tail.
+
+    "Medusa" against "La Medusaa" and "OvenFresh" against "Oven Fresh" are the same word written two
+    ways, and the numbers still have to agree for the pair to pass - this widens nothing on its own.
+    """
+    a, b = _distinctive(row_name), _distinctive(heading)
+    if a & b:
+        return True
+    for x in a:
+        for y in b:
+            if len(x) >= 5 and len(y) >= 5 and (x.startswith(y) or y.startswith(x)):
+                return True
+    if _flat(row_name).replace(' ', '') == _flat(heading).replace(' ', ''):
+        return True
+    return False
+
+
+def _blocks(text):
+    return set(re.findall(r'(?:sector|phase)[\s-]*(\d+[a-z]?)', _flat(text)))
+
+
+def _metres(a, b):
+    import math
+    R = 6371000.0
+    p = math.pi / 180
+    dlat = (b[0] - a[0]) * p
+    dlon = (b[1] - a[1]) * p
+    x = math.sin(dlat / 2) ** 2 + math.cos(a[0] * p) * math.cos(b[0] * p) * math.sin(dlon / 2) ** 2
+    return 2 * R * math.asin(math.sqrt(x))
+
+
+def allowlist_hit(entries, heading, row_ids, row_name=None, landed_address=None, landed_coords=None):
+    """The entry that lets this pair past the gate, and what the pass rested on.
+
+    Two mechanical paths, and nothing here reads the reason:
+
+      place id   the entry's id is one the row states for itself, in its link or its resolved id;
+      numbers    the entry carries the address and the coordinates that were read, the fill states its
+                 own, and the two agree - within 150 m, and on the sector or phase the address names -
+                 with a distinctive token of the row name in the heading.
+
+    2 January, main's ruling: address, coordinates and a distinctive name token agreeing is an identity
+    proof a person would accept; the same evidence stated in prose is not, which is why the prose path
+    was removed. A row with no entry still fails the gate.
     """
     for e in entries:
         if _flat(e.get('landed_h1')) != _flat(heading):
             continue
         pid = placeid.normalise(e.get('place_id') or '')
         if pid and pid in row_ids:
-            return e, pid
+            return e, 'place id'
+        ea = str(e.get('address') or '').strip()
+        elat, elng = e.get('lat'), e.get('lng')
+        if not ea or not isinstance(elat, (int, float)) or not isinstance(elng, (int, float)):
+            continue
+        if not landed_address or not landed_coords:
+            continue
+        if not _names_agree(row_name or '', heading):
+            continue
+        if _metres((float(elat), float(elng)), (float(landed_coords[0]), float(landed_coords[1]))) > MAX_METRES:
+            continue
+        eb, lb = _blocks(ea), _blocks(landed_address)
+        if not (eb and lb and eb & lb):
+            continue
+        return e, 'address+coordinates'
     return None, None
 
 

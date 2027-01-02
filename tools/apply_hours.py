@@ -733,10 +733,12 @@ for pr in d['rows']:
             # 2 Jan, main's ruling after the allowlist was flagged: the entry's place id has to be
             # one the row states for itself, so the pass rests on the row's own identity rather than
             # on a sentence in a file.
-            _al, _al_pid = identity_allowlist.allowlist_hit(
-                IDENTITY_ALLOWLIST, _h1, identity_allowlist.row_place_ids(_snap))
+            _al, _al_basis = identity_allowlist.allowlist_hit(
+                IDENTITY_ALLOWLIST, _h1, identity_allowlist.row_place_ids(_snap),
+                row_name=_nm, landed_address=_ad,
+                landed_coords=(pr.get('landed_lat'), pr.get('landed_lng')))
             if _al is not None:
-                allowlisted.append((_nm, _h1, _al.get('reason'), _al_pid))
+                allowlisted.append((_nm, _h1, _al.get('reason'), _al_basis))
             else:
                 r.clear(); r.update(_snap)
                 refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
