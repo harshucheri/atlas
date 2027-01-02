@@ -69,10 +69,17 @@ where a tab is a business list rather than a place list - Ankara's twelve tour a
 first - and the count is being kept before anything is decided about it. Two cities is not a
 pattern; five would be.
 
-**The allowlist passes on a place id, not on a sentence.** 2 Jan, after the second entry was flagged.
-The first version let an entry through on a heading match plus either the row name or the place id, with
-a reason field saying a person had judged the pair - so the gate's authority was a sentence. It now
-requires the entry to state the place id and that id to be one the row states for itself: the ids in
-its own link, or its resolved id. Both entries on file pass that check on their own evidence, and the
-reason is now a note about why the pair differs rather than the thing that decides. The rule lives in
-tools/identity_allowlist.py with tests/hours_allowlist_check.py pinning six ways it can refuse.
+**What an identity-allowlist entry must carry, and what opens the gate. 2 Jan, after the publisher's flag.**
+The first two entries leaned on a sentence ("judged by a person") that nothing on the applier's side
+could check. The bar now is: `row` (the row's name), `place_id` (the id the ROW'S OWN LINK spells -
+not the page's id, not an id copied from a read), `landed_h1` (the exact heading, character for
+character), `reason` (the judgement, which is a note and no longer the thing that opens the gate),
+and `added`. The applier refuses to load an entry missing any of them, and at fill time it passes a
+row only when the entry's `landed_h1` matches the page's heading exactly AND the entry's `place_id`
+is one the row's own link spells. Fail closed: a row whose link carries no place id cannot be
+allowlisted at all.
+Check of the two entries at the bar: Forni Rossi 543 passed on its own (its link spells
+ChIJBYykGYFbBEcRIOGpfHSzCrM). Eat Meat did NOT - it carried the landed page's ftid spelling
+0x487bb38cb48b58cf:0x755decd684777068 while the row's link spells ChIJz1iLtIyze0gRaHB3hNbsXXU - so
+the entry was corrected to the link's spelling rather than removed: same place, and now the id in the
+file is the id that is checked. Two spellings of one id is the fault this pipeline keeps paying for.
