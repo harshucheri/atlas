@@ -2,9 +2,9 @@
  "what": "Every row that has left one city file for another, or been retired from the atlas because the venue is already filed where it belongs. One entry per row.",
  "canonical": "This file is the durable record. The per-batch files under tools/ (cleanup-retired-*, geo-held-*) are the working records a patch arrives with; they are not kept in step with each other and this log is the one to read.",
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "entries_before_today": 161,
- "entries_today": 341,
+ "entries_today": 342,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5958,6 +5958,18 @@
    "source": "satara-dhaba-removal1-7815365f.json",
    "sha": "HEAD",
    "date": "2026-12-30",
+   "lost": []
+  },
+  {
+   "row": "Scary House",
+   "from": "bengaluru.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "permanently closed: the Maps place page for this venue is gone, the row already carries closed: true, and the reopening watch has found nothing contradicting it. A closed venue does not belong in a places atlas; if it reopens it comes back from a fresh read.",
+   "source": "bengaluru-drop-scary-house.json",
+   "sha": "HEAD",
+   "date": "2027-01-02",
    "lost": []
   }
  ]
