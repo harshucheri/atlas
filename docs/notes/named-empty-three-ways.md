@@ -49,3 +49,29 @@ read has to be a read of the page rather than a second attempt at the same click
 The harvester now reports which route produced a week - the anchor it fired, the text it fired on, and whether
 the basis was a weekday table or a status line - so a week that turns out to have been read the wrong way can
 be found again. A week that does not say how it was found cannot be re-checked at all.
+
+## The settle rule: never read the hours block before the table has drawn
+
+2 January 2027, Taipei. Thirty-eight rows whose first read found no weekday table were read again with a
+longer wait, and fifteen of them had a full seven-day week:
+
+    45, 65, 72, 85, 91, 98, 102, 108, 117, 133, 135, 146, 153, 156, 160
+
+Nothing about those venues had changed. The first pass read each page about two seconds after navigation,
+before Google had drawn the weekday block, and wrote the absence down as a fact about the venue. A
+two-second read cannot tell "this venue publishes no hours" from "the table has not drawn yet", and the
+difference is the whole of the named-empty class.
+
+So the lane rule is:
+
+- a read waits for the weekday block itself, not for a fixed sleep alone: poll for a weekday-labelled
+  element and for the status line, and treat the page as settled when one of them is there;
+- the floor is five to six seconds even when the poll says settled early - at four seconds, five of eight
+  Taipei rows came back with no coordinates and no table;
+- a page that shows neither a weekday block nor a status line after that wait is a read that did not
+  happen, and it is held as `reached_no_panel`, never written as named-empty;
+- named-empty needs a second source read directly - the venue's own site or its own Facebook page. A
+  second look at the same Google page proves nothing new. A venue with neither is held as one-source.
+
+Every named-empty row written before this rule is a candidate for the same error. Chandigarh's 10 are
+being re-checked first, then the other 44 cities that carry one (205 rows in total on 2 January).
