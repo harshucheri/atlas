@@ -148,6 +148,31 @@ def image_size(path):
         return None
 
 
+def resolve_row(rows, want):
+    """The one row a patch row names: by place id where it states one, else by its exact link.
+
+    2 Jan, Jalandhar: a city whose rows carry district.in links states no place id anywhere, and its
+    photo patches say so - place_id empty, identity by address. Main's rule for that shape is to match
+    on the link and refuse a row whose link does not match the live file rather than guess. Both loops
+    below resolve a row through this function, so the row the gates checked is the row that is written.
+    Returns (row, id_for_the_log, problem).
+    """
+    pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
+    if pid:
+        key = place_key(pid)
+        hits = [r for r in rows if place_key(row_place_id(r)) == key]
+        if len(hits) == 1:
+            return hits[0], pid, None
+        return None, pid, 'place %s matches %d rows, not 1' % (pid[:30], len(hits))
+    link = (want.get('link') or '').strip()
+    if not link:
+        return None, '', 'no place_id and no link'
+    hits = [r for r in rows if (r.get('link') or '').strip() == link]
+    if len(hits) == 1:
+        return hits[0], row_place_id(hits[0]) or link, None
+    return None, link, 'the patch link matches %d rows in the file, not 1 (%s)' % (len(hits), link[-48:])
+
+
 def fetch(url, dest):
     """Download url and write it to dest as webp. Returns (ok, reason, w, h)."""
     try:
@@ -393,16 +418,35 @@ def main(argv):
                 problems.append('%s: a bulk row (%s) in a --curated slice; bulk and curated do not mix'
                                 % (city, want.get('name', '')[:40]))
                 continue
-            if not pid or not (pf or (want.get('frame_note') or '').strip()):
-                problems.append('%s: a patch row names no place_id and no photo_file or frame_note'
-                                % city)
-                continue
-            key = place_key(pid)
-            hits = [r for r in rows if place_key(row_place_id(r)) == key]
-            if len(hits) != 1:
-                problems.append('%s: place %s matches %d rows, not 1' % (city, pid[:30], len(hits)))
-                continue
-            row = hits[0]
+            if not pid:
+                # 2 Jan, Jalandhar: a city whose rows carry district.in links states no place id
+                # anywhere - not on the row, not in its link - and its photo patches say so: place_id
+                # empty, identity by address. Main's rule for that shape is to match on the link and
+                # refuse a row whose link does not match the live file, rather than guess. The link
+                # has to match exactly one row; nothing else about the gates below changes.
+                _l = (want.get('link') or '').strip()
+                if not _l or not (pf or (want.get('frame_note') or '').strip()):
+                    problems.append('%s: a patch row names no place_id, no link and no photo_file or '
+                                    'frame_note' % city)
+                    continue
+                hits = [r for r in rows if (r.get('link') or '').strip() == _l]
+                if len(hits) != 1:
+                    problems.append('%s: the patch link matches %d rows in the file, not 1 (%s)'
+                                    % (city, len(hits), _l[-48:]))
+                    continue
+                row = hits[0]
+                pid = row_place_id(row) or _l
+            else:
+                if not (pf or (want.get('frame_note') or '').strip()):
+                    problems.append('%s: a patch row names no place_id and no photo_file or frame_note'
+                                    % city)
+                    continue
+                key = place_key(pid)
+                hits = [r for r in rows if place_key(row_place_id(r)) == key]
+                if len(hits) != 1:
+                    problems.append('%s: place %s matches %d rows, not 1' % (city, pid[:30], len(hits)))
+                    continue
+                row = hits[0]
             if identities.get(f) == 'inherited' and not (row.get('photo_file') or '').strip():
                 # The exemption covers a swap, never a first frame: a row with no frame has no
                 # identity to inherit, so this row would be claiming one and needs the counts.
@@ -476,7 +520,10 @@ def main(argv):
         for want, f in items:
             pid = (want.get('place_id') or '').strip() or (place_id(want.get('link')) or '')
             _k = place_key(pid)
-            row = [r for r in rows if place_key(row_place_id(r)) == _k][0]
+            row, _pid, _prob = resolve_row(rows, want)
+            if _prob:
+                raise SystemExit('apply_photo_patch: %s: %s - the plans phase passed and this row '
+                                 'no longer resolves, so nothing is written' % (city, _prob))
             if (row.get('photo_file') or '').strip() and want.get('blank_photo'):
                 # A frame that has to come off - wrong venue, or a subject that cannot survive
                 # the wide crop. The photo fields go together: leaving credit or image_source
