@@ -14086,36 +14086,42 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Uno+Mas&query_place_id=ChIJt7Ybm8kPZ0gRqLuNdVJ4uUI",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Restaurant in WN47.",
   "state": "Leinster",
   "photo_file": "photos/dublin/uno-mas-wn47.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
+   "sat": [],
+   "sun": [],
+   "mon": [],
    "tue": [],
    "wed": [],
    "thu": [
     [
-     "15:00",
-     "18:45"
+     "12:00",
+     "14:45"
+    ],
+    [
+     "17:30",
+     "21:30"
     ]
    ],
    "fri": [
     [
-     "15:00",
-     "18:45"
-    ]
-   ],
-   "sat": [
+     "12:00",
+     "14:45"
+    ],
     [
-     "15:00",
-     "18:45"
+     "17:30",
+     "21:30"
     ]
-   ],
-   "sun": [],
-   "mon": []
+   ]
   },
-  "hours_source": "Google Maps place page"
+  "hours_source": "Google Maps place page",
+  "landed_h1": "Uno Mas",
+  "landed_address": "6 Aungier St, Dublin, D02 WN47, Ireland",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Urbanity",

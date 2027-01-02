@@ -13353,7 +13353,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Chez+Song&query_place_id=ChIJzRLy6Yvq9EcR7Z7qSHjPu8U",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Chinese restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/chez-song.webp",
@@ -13362,34 +13362,71 @@
    "photos/lyon/chez-song.webp"
   ],
   "hours_week": {
+   "sat": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "11:30",
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:00"
+    ]
+   ],
+   "mon": [],
    "tue": [
     [
      "11:30",
-     "14:00"
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:00"
     ]
    ],
    "wed": [
     [
      "11:30",
-     "14:00"
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:00"
     ]
    ],
    "thu": [
     [
      "11:30",
-     "14:00"
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:00"
     ]
    ],
    "fri": [
     [
      "11:30",
-     "14:00"
+     "14:30"
+    ],
+    [
+     "18:30",
+     "22:00"
     ]
-   ],
-   "sat": [],
-   "sun": [],
-   "mon": []
-  }
+   ]
+  },
+  "landed_h1": "Chez Song",
+  "landed_address": "71 Rue Ney, 69006 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "MARIA.",
