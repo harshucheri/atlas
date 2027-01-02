@@ -10231,7 +10231,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Arsenic&query_place_id=ChIJV5UFUlnq9EcRnzOEAx-qLKw",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Fine dining restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/arsenic.webp",
@@ -10240,7 +10240,23 @@
    "photos/lyon/arsenic.webp"
   ],
   "hours_week": {
+   "sat": [],
+   "sun": [],
+   "mon": [
+    [
+     "12:00",
+     "13:00"
+    ],
+    [
+     "19:30",
+     "21:00"
+    ]
+   ],
    "tue": [
+    [
+     "12:00",
+     "13:00"
+    ],
     [
      "19:30",
      "21:00"
@@ -10248,11 +10264,19 @@
    ],
    "wed": [
     [
+     "12:00",
+     "13:00"
+    ],
+    [
      "19:30",
      "21:00"
     ]
    ],
    "thu": [
+    [
+     "12:00",
+     "13:00"
+    ],
     [
      "19:30",
      "21:00"
@@ -10260,19 +10284,18 @@
    ],
    "fri": [
     [
-     "19:30",
-     "21:00"
-    ]
-   ],
-   "sat": [],
-   "sun": [],
-   "mon": [
+     "12:00",
+     "13:00"
+    ],
     [
      "19:30",
      "21:00"
     ]
    ]
-  }
+  },
+  "landed_h1": "Arsenic",
+  "landed_address": "132 Rue Pierre Corneille, 69003 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 3 hour groups; the first is the week."
  },
  {
   "name": "KUMA - cantine japonaise",
@@ -10987,7 +11010,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=Mill+factory+caf%C3%A9+-+P%C3%A2tisseries+-+Torr%C3%A9facteur+-+Brunch&query_place_id=ChIJYchLDWbr9EcRUxuQbL11lZA",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Cafe.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/mill-factory-cafe-patisseries-torrefacteur-brunch.webp",
@@ -10996,34 +11019,52 @@
    "photos/lyon/mill-factory-cafe-patisseries-torrefacteur-brunch.webp"
   ],
   "hours_week": {
-   "tue": [
+   "sat": [
     [
      "09:00",
-     "11:30"
+     "18:30"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:30",
+     "17:30"
+    ]
+   ],
+   "tue": [
+    [
+     "08:30",
+     "18:00"
     ]
    ],
    "wed": [
     [
-     "09:00",
-     "11:30"
+     "08:30",
+     "18:00"
     ]
    ],
    "thu": [
     [
-     "09:00",
-     "11:30"
+     "08:30",
+     "18:00"
     ]
    ],
    "fri": [
     [
-     "09:00",
-     "11:30"
+     "08:30",
+     "18:00"
     ]
-   ],
-   "sat": [],
-   "sun": [],
-   "mon": []
-  }
+   ]
+  },
+  "landed_h1": "Mill factory café - Pâtisseries - Torréfacteur - Brunch",
+  "landed_address": "6 Rue Octavio Mey, 69005 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 4 hour groups; the first is the week."
  },
  {
   "name": "Petit Osaka Lyon 1er Opéra - Restaurant Japonais, Sushis, Poké Bowls à Hôtel de Ville",
@@ -12949,7 +12990,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=The+Hill+Club&query_place_id=ChIJjVREKP3r9EcRWl8Hw4FcVzM",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Brunch restaurant.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/the-hill-club.webp",
@@ -12958,24 +12999,92 @@
    "photos/lyon/the-hill-club.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
-   "thu": [],
-   "fri": [],
    "sat": [
+    [
+     "07:00",
+     "10:00"
+    ],
     [
      "12:00",
      "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
     ]
    ],
    "sun": [
     [
+     "07:00",
+     "10:00"
+    ],
+    [
      "12:00",
      "15:00"
+    ],
+    [
+     "19:00",
+     "22:30"
     ]
    ],
-   "mon": []
-  }
+   "mon": [
+    [
+     "06:30",
+     "10:00"
+    ]
+   ],
+   "tue": [
+    [
+     "06:30",
+     "10:00"
+    ]
+   ],
+   "wed": [
+    [
+     "06:30",
+     "10:00"
+    ],
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "thu": [
+    [
+     "06:30",
+     "10:00"
+    ],
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ],
+   "fri": [
+    [
+     "06:30",
+     "10:00"
+    ],
+    [
+     "12:00",
+     "14:00"
+    ],
+    [
+     "19:00",
+     "22:30"
+    ]
+   ]
+  },
+  "landed_h1": "The Hill Club",
+  "landed_address": "12 Rue Marc-Antoine Petit, 69002 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 3 hour groups; the first is the week."
  },
  {
   "name": "LES 3 DOMES",
@@ -14697,7 +14806,7 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=MOMENTO&query_place_id=ChIJM-UmAh7r9EcREfB_d0ewvaE",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Cafe.",
   "state": "Auvergne-Rhône-Alpes",
   "photo_file": "photos/lyon/momento.webp",
@@ -14706,29 +14815,52 @@
    "photos/lyon/momento.webp"
   ],
   "hours_week": {
-   "tue": [],
-   "wed": [],
+   "sat": [
+    [
+     "08:00",
+     "20:00"
+    ]
+   ],
+   "sun": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "mon": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "tue": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
+   "wed": [
+    [
+     "08:00",
+     "18:00"
+    ]
+   ],
    "thu": [
     [
-     "17:00",
-     "20:00"
+     "08:00",
+     "18:00"
     ]
    ],
    "fri": [
     [
-     "17:00",
+     "08:00",
      "20:00"
     ]
-   ],
-   "sat": [
-    [
-     "17:00",
-     "20:00"
-    ]
-   ],
-   "sun": [],
-   "mon": []
-  }
+   ]
+  },
+  "landed_h1": "MOMENTO",
+  "landed_address": "49 Gd Rue de la Croix-Rousse, 69004 Lyon, France",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Les Fines Gueules Bouchon Lyonnais",

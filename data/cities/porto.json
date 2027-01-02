@@ -14705,38 +14705,63 @@
   "hours": "",
   "link": "https://www.google.com/maps/search/?api=1&query=DAMA+p%C3%A9+de+cabra&query_place_id=ChIJj2WnPu9kJA0RtToi37tMeqs",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Portuguese in Porto restaurant.",
   "state": "Porto",
   "photo_file": "photos/porto/dama-p-de-cabra.jpg",
   "photo_source": "Google Maps place gallery",
   "hours_week": {
-   "tue": [
-    [
-     "12:00",
-     "15:00"
-    ]
-   ],
-   "wed": [],
-   "thu": [],
-   "fri": [
-    [
-     "12:00",
-     "15:00"
-    ]
-   ],
    "sat": [
     [
      "12:00",
      "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
     ]
    ],
    "sun": [],
-   "mon": []
+   "mon": [],
+   "tue": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "wed": [
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "thu": [
+    [
+     "19:00",
+     "22:00"
+    ]
+   ],
+   "fri": [
+    [
+     "12:00",
+     "15:00"
+    ],
+    [
+     "19:00",
+     "22:00"
+    ]
+   ]
   },
   "hours_source": "Google Maps place page",
   "area_note": "prefix 4000 resolved through OpenStreetMap Nominatim to the merged freguesia Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória; chip shortened to Centro Histórico because the merged name is not a browsable label",
-  "area_clean": "Centro Histórico"
+  "area_clean": "Centro Histórico",
+  "landed_h1": "Dama Pé de Cabra",
+  "landed_address": "Passeio de São Lázaro 5, 4000-507 Porto, Portugal",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 3 hour groups; the first is the week."
  },
  {
   "name": "Shahi Dawat Indian Restaurant & Bar",
