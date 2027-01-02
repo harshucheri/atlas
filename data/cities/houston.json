@@ -1308,9 +1308,53 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJhYM-2MK_QIYRCzfmMyVQBts",
-  "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): 3 complete weekday panels on the page; the first is not reliably the venue's own hours",
-  "landed_h1": "Mony's Pizzeria"
+  "landed_h1": "Mony's Pizzeria",
+  "hours_week": {
+   "sat": [
+    [
+     "10:00",
+     "23:30"
+    ]
+   ],
+   "sun": [
+    [
+     "10:00",
+     "23:00"
+    ]
+   ],
+   "mon": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "tue": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "wed": [
+    [
+     "09:00",
+     "23:00"
+    ]
+   ],
+   "thu": [
+    [
+     "10:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "23:30"
+    ]
+   ]
+  },
+  "landed_address": "2808 Milam St Ste G, Houston, TX 77006",
+  "hours_note": "read 2 Jan 2027: the page carries 3 weekday groups. The first is the venue's own week - its heading is the venue name, and the groups after it are service panels, which are not the venue's hours. The first group is written and the count is recorded so the choice is visible."
  },
  {
   "name": "Atlantic Ocean",
@@ -3254,9 +3298,48 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps contributor",
   "image_source": "https://www.google.com/maps/place/?q=place_id:ChIJ9wKaJF-_QIYRUUnsxwaiefk",
-  "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): 3 complete weekday panels on the page; the first is not reliably the venue's own hours",
-  "landed_h1": "Pizaro's Pizza Napoletana"
+  "landed_h1": "Pizaro's Pizza Napoletana",
+  "hours_week": {
+   "sat": [
+    [
+     "12:00",
+     "22:00"
+    ]
+   ],
+   "sun": [
+    [
+     "12:00",
+     "21:00"
+    ]
+   ],
+   "mon": [],
+   "tue": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "wed": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "thu": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "fri": [
+    [
+     "11:00",
+     "22:00"
+    ]
+   ]
+  },
+  "landed_address": "1000 W Gray St Ste 400, Houston, TX 77019",
+  "hours_note": "read 2 Jan 2027: the page carries 3 weekday groups. The first is the venue's own week - its heading is the venue name, and the groups after it are service panels, which are not the venue's hours. The first group is written and the count is recorded so the choice is visible."
  },
  {
   "name": "Good Times",
