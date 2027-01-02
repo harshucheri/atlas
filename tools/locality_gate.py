@@ -64,6 +64,19 @@ def km(a, b):
     return 2 * R * math.asin(math.sqrt(x))
 
 
+def city_name_words(city_name):
+    """The city's own name, word by word, however short the words are.
+
+    2 January, Bath: `_tokens` drops words under five letters, so a city called Bath contributed no token
+    at all and the address check could never pass - "Marlborough Ln, Bath BA1 2NQ" was refused as not
+    naming Bath, and every Bath fill would have been refused whatever its evidence. A check that can only
+    fail is not a check. The city's own name is the one thing that must always count, and it is matched as
+    a whole word so "Bath" cannot be vouched for by "Bathurst" or "bathroom".
+    """
+    return {w for w in re.findall(r"[a-z0-9']+", (city_name or '').lower())
+            if len(w) >= 2 and w not in STOP}
+
+
 def city_tokens(city_name, rows):
     """The city's name and the words its own area labels use, roads excluded."""
     out = _tokens(city_name or '')
@@ -97,6 +110,8 @@ def check(row, pr, city_name, rows, centre_pt=None):
         low = addr.lower()
         if any(t in low for t in city_tokens(city_name, rows)):
             return why
+        if any(re.search(r'\b%s\b' % re.escape(w), low) for w in city_name_words(city_name)):
+            return why          # the city's own name counts however short it is, as a whole word
         if _tokens(row.get('name') or '') & _tokens(addr):
             return why          # the row itself names the place the page is in
         if _blocks(row.get('area') or '') & _blocks(addr):
