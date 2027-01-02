@@ -1464,10 +1464,28 @@ const BAND_LABEL = {
 };
 const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed', 'none'];
 
-/* His bars, from 28 Dec. Sights and dining are both sliding lines; an activity
-   needs more than 4.2 with 150. Hotels and anything else carry no floor. The
-   rows stay in the data; this decides only what is drawn, and no filter
-   setting can drop below it.
+/* His bars, each one traced to what he actually said. The rows stay in the data;
+   this decides only what is drawn, and no filter setting can drop below it.
+
+   Dining - 28 Dec 10:16:35, "it was 4.2 and 1000+ reviews else 700+ ratings
+   tleast but 4.7+ rating for that", restated 11:34:55 as "a range 4.2 min rating
+   when 1000+ reviews otherwise if less than 1000 reviews atleast 4.7 rating but
+   7000+ reveiws" (700 for 7000). A sliding line: 4.7 at 700 reviews falling to
+   4.2 at 1,000, then 4.2. He approved the line shape in the same exchange.
+
+   Sights - 28 Dec 10:18:50, "no atleast 500 visits to that site", and 10:19:04,
+   "and 4.1+ rating". Five hundred reviews and a 4.1 rating, with no sliding.
+
+   Activities - 28 Dec 10:19:23, "activities also atleast 150 people have reviewed
+   it and above 4.2". One hundred and fifty reviews and a rating strictly above 4.2.
+
+   Hotels - 26 Dec, "hotels at 8.3 or above on the 10-point Booking scale, at least
+   500 reviews, and they have to look good."
+
+   The sight line was a sliding 4.4-to-4.1 from 150 reviews between 29 Dec and
+   2 Jan. It was added in commit 7ed006145, a day after he gave the numbers above,
+   and the comment here claimed it as his; it was not, and it has been replaced
+   with the two figures he did give. Nothing about it was ever his design choice.
 
    Dining is a sliding line, in his words a "number line range": below 700
    ratings nothing gets in; at 700 it needs 4.7; the requirement falls in a
@@ -1476,7 +1494,7 @@ const BAND_ORDER = ['free', 'inr1', 'inr2', 'inr3', 'inr4', 'stated', 'ticketed'
    nothing rounds it. */
 const KIND_FLOOR = {
   eat: { sliding: true, reviewsMin: 700, ratingHigh: 4.7, ratingLow: 4.2, reviewsHigh: 1000 },
-  sight: { sliding: true, reviewsMin: 150, ratingHigh: 4.4, ratingLow: 4.1, reviewsHigh: 500 },
+  sight: { rating: 4.1, reviews: 500 },
   activity: { rating: 4.2, reviews: 150, strictRating: true },
   /* His words, 26 Dec: "hotels at 8.3 or above on the 10-point Booking scale,
      at least 500 reviews, and they have to look good." The scale is stated on
@@ -1486,16 +1504,13 @@ const KIND_FLOOR = {
   hotel: { rating: 8.3, reviews: 500, scale: 10 }
 };
 
-/* The sliding lines, exactly as he stated them.
-   Dining:
+/* The one sliding line, his, for dining:
      reviews < 700                  -> no entry
      700 <= reviews <= 1000         -> 4.7 - (reviews - 700) / 300 * 0.5
      reviews > 1000                 -> 4.2
-   Sights (28 Dec, the same shape):
-     reviews < 150                  -> no entry
-     150 <= reviews <= 500          -> 4.4 - (reviews - 150) / 350 * 0.3
-     reviews > 500                  -> 4.1
-   A rating exactly on the line clears it. */
+   A rating exactly on the line clears it. Sights used to run the same shape from
+   150 reviews; that was never his and it is gone, so eating is the only kind that
+   interpolates. */
 function eatFloorRating(reviews, f) {
   f = f || KIND_FLOOR.eat;
   if (!(reviews >= f.reviewsMin)) return Infinity;
