@@ -300,3 +300,14 @@ So: read the key the writer writes - open the applier and copy the string - and 
 with the applier's own line, assume the applier first and go looking for what the check got wrong. A
 check that cannot see the field reports zero with the same confidence as a real zero, and a wrong zero
 in a summary is worse than no number at all.
+
+## Merging two rows for one venue: drop the duplicate before moving its link
+
+A merge moves the loser's own-site link onto the survivor. Do it before the drop and the drop applier
+refuses, correctly: two rows now carry that link and it will not guess which one to remove. The order
+is drop first, then move the link, and the same holds for any applier that addresses a row by its link
+or place id - the identifier has to be unique at the moment the applier looks, not after.
+
+The survivor's shape, once merged: `link` is the venue's own page and `place_link` is the Maps place,
+which is what the page already does everywhere else - the Maps button reads the place link and the site
+button reads the link, so both stay one click away and neither URL is lost.

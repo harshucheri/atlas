@@ -1,0 +1,16 @@
+{
+ "what": "Rows whose frame ships today but should be replaced by a later photo pass. Not blanks: each row has a picture of the right place, and the picture is the weak one.",
+ "why": "A frame can be under the size floor and still be the best available - the alternative was a collage, or nothing. Keeping it is right; keeping it silently is not, because a reader sees a soft image on a card that otherwise looks finished.",
+ "method": "A row goes on this list when a person has looked at the frame and judged it weak: under 700 on the shorter side with no better source in the venue's own gallery, a picture of the place at an unhelpful angle, or a frame that only partly shows the venue. A row comes off when a replacement frame is applied, and the commit that applies it removes the entry. This is not the size report (tools/refetch-small-frames.json, which measures long edges across a harvest) and it is not a blank record: a blank is for a picture that misleads.",
+ "rows": [
+  {
+   "city": "bengaluru",
+   "name": "Rage Room",
+   "photo_file": "photos/bengaluru/rage-room.webp",
+   "size": "640x1138",
+   "reason": "shorter side 640, under the 700 floor. Kept because the only alternative in hand was a 600x400 three-panel collage of people and a handwritten note rather than a photograph of the room. A taller frame of the room from the venue's own gallery would replace it.",
+   "added": "2027-01-02",
+   "by": "publisher"
+  }
+ ]
+}
