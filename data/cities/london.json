@@ -10952,31 +10952,11 @@
   "hours": "Mon closed; Tue 6pm-9:30pm; Wed 6pm-9:30pm; Thu 6pm-9:30pm; Fri closed; Sat 6pm-9:30pm; Sun 12:30pm-2:30pm",
   "link": "https://www.google.com/maps/search/?api=1&query=Ekstedt+at+The+Yard&query_place_id=ChIJL-HmB88EdkgRfH-wI_8ELLQ",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "Restaurant in London SW1A 2HN.",
   "state": "England",
   "price": "",
   "hours_week": {
-   "mon": [],
-   "tue": [
-    [
-     "18:00",
-     "21:30"
-    ]
-   ],
-   "wed": [
-    [
-     "18:00",
-     "21:30"
-    ]
-   ],
-   "thu": [
-    [
-     "18:00",
-     "21:30"
-    ]
-   ],
-   "fri": [],
    "sat": [
     [
      "18:00",
@@ -10988,12 +10968,25 @@
      "12:30",
      "14:30"
     ]
+   ],
+   "mon": [],
+   "tue": [],
+   "wed": [],
+   "thu": [],
+   "fri": [
+    [
+     "18:00",
+     "21:30"
+    ]
    ]
   },
   "hours_source": "google_maps",
   "photo_file": "photos/london/ekstedt-at-the-yard-london-sw1a-2hn.jpg",
   "photo_source": "Google Maps place gallery",
-  "area_clean": "Whitehall"
+  "area_clean": "Whitehall",
+  "landed_h1": "Ekstedt at The Yard",
+  "landed_address": "3-5 Great Scotland Yard, London SW1A 2HN, United Kingdom",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Holbunz",
