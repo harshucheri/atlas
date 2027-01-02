@@ -83,3 +83,27 @@ ChIJBYykGYFbBEcRIOGpfHSzCrM). Eat Meat did NOT - it carried the landed page's ft
 0x487bb38cb48b58cf:0x755decd684777068 while the row's link spells ChIJz1iLtIyze0gRaHB3hNbsXXU - so
 the entry was corrected to the link's spelling rather than removed: same place, and now the id in the
 file is the id that is checked. Two spellings of one id is the fault this pipeline keeps paying for.
+
+**Which applier is authoritative, and the difference that matters.** 2 Jan. Two copies of
+tools/apply_hours.py were in circulation: the one in this repo, and one from the hours lane. They differ
+in one place that decides whether the gate means anything.
+
+This repo's copy passes an allowlisted row only when the entry's landed heading matches the page's
+heading exactly **and** the entry's place id, normalised, is one the row's own link states. There is no
+name branch: a matching row name on its own opens nothing.
+
+The lane's copy checked the heading, then passed on `entry.row == row_name` before it looked at any id,
+and carried the id check only in the fallback branch. A matching name is a string, not evidence, so that
+copy re-opens the hole the allowlist was tightened to close. It was read, compared and not taken; the
+lane has been asked to pull this one and delete its name branch.
+
+The rule for a future reader: this repo's copy is authoritative. If a copy from a lane differs anywhere
+in the gate, the difference is the thing to look at before the file is, and a newer timestamp is not a
+reason to prefer it.
+
+**An allowlist entry spells the id the way the row's link spells it.** 2 Jan. The same place has two
+spellings - the `ChIJ…` token and the `0x…:0x…` pair - and the applier normalises both to one id, so an
+entry written in either form passes today. It is still written in the form the row's own link uses, so
+the gate does not depend on the normaliser being right. Both entries on file pass either way; that is
+exactly the kind of thing that is true until it is not, and the cost of writing the link's own spelling
+is nothing.

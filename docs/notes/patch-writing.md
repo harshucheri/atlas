@@ -311,3 +311,10 @@ or place id - the identifier has to be unique at the moment the applier looks, n
 The survivor's shape, once merged: `link` is the venue's own page and `place_link` is the Maps place,
 which is what the page already does everywhere else - the Maps button reads the place link and the site
 button reads the link, so both stay one click away and neither URL is lost.
+
+## An allowlist entry spells the id the row's link spells
+
+The same place has two spellings, a `ChIJ…` token and an `0x…:0x…` pair, and the id check normalises
+both, so an entry in either form passes. Write the one the row's own link carries anyway: it costs
+nothing, and it means the gate rests on the row rather than on the normaliser being right.
+docs/notes/hours-ledger.md has the longer entry, including which copy of the applier is authoritative.
