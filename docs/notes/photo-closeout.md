@@ -110,3 +110,22 @@ A first read of a newly published frame showed `naturalWidth 0` and a blank band
 failed on the wait, not on the file. Give a freshly published image about eight seconds before judging
 it, and when a frame reads 0x0, fetch the URL directly before concluding anything: a check that fails
 for a reason unrelated to what it tests is how a real failure gets dismissed the next time.
+
+## An h1 match is not the identity check on its own
+
+2 Jan, from the Ankara part-2 patch, where two rows (42 and 47) shipped a frame read off a page whose
+h1 was not a clean venue name: one carried an exterior suffix, the other a photo caption, because the
+harvest click landed inside a photo overlay and the overlay's own heading became the page heading.
+
+Both were settled on the page body, and both rows are right. The lesson is about what the check
+proves. A photo patch's identity evidence is a page title matched against the row name, and that is a
+good check for the ordinary case: it catches a link that resolves to a different business. It does not
+prove the frame came from that business's gallery when the click landed somewhere other than the
+listing's own panel, because the heading it matched can be the overlay's caption rather than the
+venue's name.
+
+So an h1 match alone is not the identity check. What it has to be paired with is the place id: the
+patch names the id its row's link spells, the reader confirms the panel it read belongs to that id,
+and the title match is the second opinion rather than the first. A patch that carries a title match
+with no id, or an id the row's own link does not spell, is a patch whose identity is unproven however
+clean the heading looks.
