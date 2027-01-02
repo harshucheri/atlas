@@ -2035,7 +2035,40 @@
    ],
    "date": "2027-01-02",
    "state": "unchanged: refused because the hold conflicts with a week on the row"
+  },
+  {
+   "city": "osaka",
+   "name": "Maishima Seaside Athletic",
+   "link": "https://www.google.com/maps/search/?api=1&query=Maishima+Seaside+Athletic&query_place_id=ChIJNatSTELpAGARC3LE5kvPHhg",
+   "place_id": "ChIJNatSTELpAGARC3LE5kvPHhg",
+   "reasons": [
+    "held (labels_without_week) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2027-01-02",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
+  },
+  {
+   "city": "osaka",
+   "name": "Kuromon Sanpei",
+   "link": "https://www.google.com/maps/search/?api=1&query=Kuromon+Sanpei&query_place_id=ChIJ98BE6kHnAGARJzhRkBaSEtw",
+   "place_id": "ChIJ98BE6kHnAGARJzhRkBaSEtw",
+   "reasons": [
+    "held (labels_without_week) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2027-01-02",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
+  },
+  {
+   "city": "osaka",
+   "name": "Kuma Kafe",
+   "link": "https://www.google.com/maps/search/?api=1&query=Kuma+Kafe&query_place_id=ChIJBSdwSIvoAGARuto2u_M-wR8",
+   "place_id": "ChIJBSdwSIvoAGARuto2u_M-wR8",
+   "reasons": [
+    "held (labels_without_week) but the row already carries a week - a held row ships no week, and removing one needs the patch to declare overwrite: true"
+   ],
+   "date": "2027-01-02",
+   "state": "unchanged: refused because the hold conflicts with a week on the row"
   }
  ],
- "total": 185
+ "total": 188
 }
