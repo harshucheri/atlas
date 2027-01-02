@@ -128,3 +128,21 @@ captured by one lane in one sitting fails the same way twenty times and says not
 
 **Every open day already carries two ranges.** 2,573 rows. The shape cannot show the defect at all, so
 nothing offline will find one there, and a read pass over them is not worth its cost.
+
+### What the mixed sample actually returned
+
+Two of twenty, read on 2 January across twenty cities, one row each, food only, oldest capture first:
+
+* 8 matched the stored week exactly,
+* 10 carried holiday text and could not be compared at all,
+* 2 differed - berlin/213 House of Small Wonder on 5 days, lyon/74 Nishiki Ramen on all 7.
+
+So the hit rate on the ten rows the day could judge was two in ten, against roughly five in ten on the
+lunch-only shape. **The mixed shape does not earn a read pass over its remaining ~1,200 rows while the
+lunch-only shape is unfinished.** That is the decision, and the two-in-ten with its 10 unjudgeable rows is the
+evidence for it.
+
+The caveat travels with the number: half the sample was unreadable because of the Epiphany week, so the true rate
+may be higher once European pages clear. The mixed pass is worth reconsidering after 7 January, with European rows
+in the sample, and only if the lunch-only shape is done everywhere by then. Berlin 213 and Lyon 74 are the first
+rows of that pass when it runs.
