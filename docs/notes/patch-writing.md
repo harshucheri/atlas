@@ -273,3 +273,18 @@ matched how many rows and leaves them alone when it cannot.
 The count to report is therefore three numbers, not a rate: filled, named-empty (read, page has
 no hours table) and held (read, deliberately not shipped). A row with neither a week nor a note
 is unambiguously never read.
+
+## Checking a write: grep for the writer's variable, not the loop's
+
+A check for whether a key is written must name the variable the writer assigns, which is usually not
+the variable the loop iterates. The applier walks the patch as `r` and hands each row to a helper
+that calls it `row`, so a search for `r['hours']` over the whole file returns nothing while the write
+sits four lines into `write_hours_string` as `row['hours']`. That search was read as "nothing writes
+this field" on 2 January, and the field did have a writer; the real defect was somewhere else - a
+patch shape that reached a branch with no call at all.
+
+Two habits follow. Grep for the bare key, `'hours'`, then read the lines it finds rather than
+trusting a count. And when a run reports success, do not ask the applier or the patch how many rows
+it wrote: read the file before and after and compare leaves. On 2 January a dry run reported 99 of
+99 applied while the file gained no key, and only the before-and-after comparison showed zero
+changed leaves.

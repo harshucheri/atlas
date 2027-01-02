@@ -36,6 +36,11 @@ def write_hours_string(row, pr):
     about. It is not a legacy field: 10,851 rows in the tree carry one, and the app renders it for a
     row with no week, so a patch that states it gets it written. An empty string is silence, not a
     value, and never overwrites what the row holds.
+
+    The assignment is `row['hours']`, and the applier's loop variable is `r`. A search for
+    `r['hours']` therefore finds nothing in this file: check for a key by the bare key, then read the
+    lines, never by a variable name guessed from the caller. docs/notes/patch-writing.md has the
+    longer version.
     """
     v = pr.get('hours')
     if isinstance(v, str) and v.strip():
