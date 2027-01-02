@@ -216,6 +216,32 @@ if _unclassified:
 # year from now, and one with the wrong class is worse because it looks answerable. An unknown class
 # is refused and named, the same way an unknown hold kind is.
 EMPTY_CLASSES={'no_week_published','open_access_land','no_hours_published','no_venue_here'}
+# 2 Jan: an explicit allowlist for the one shape the name gate cannot pass honestly. Google's
+# heading for a venue is sometimes thinner than the row's own name - Poznan's "Forni Rossi 543
+# Pizza Napoletana & Detroit Style Pizza" lands on a page headed "Forni Rossi Pizza Napoletana &
+# Detroit Slice Pizza". The gate below is right to refuse that: a fill needs its identity checked,
+# and a similarity score in front of every fill is a guess wearing a number. So a pair that a
+# person has looked at and decided goes on a short keyed list with its reason, and the gate stays
+# exactly as strict for everything not on it. The list is printed on every run so it cannot grow
+# quietly: an allowlist nobody can see the size of is a gate with a hole in it.
+_ALLOWLIST_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hours_identity_allowlist.json')
+try:
+    with open(_ALLOWLIST_PATH, encoding='utf-8') as _af:
+        IDENTITY_ALLOWLIST = json.load(_af)
+except FileNotFoundError:
+    IDENTITY_ALLOWLIST = []
+except Exception as _ae:
+    raise SystemExit('identity allowlist at %s is unreadable: %s' % (_ALLOWLIST_PATH, _ae))
+if not isinstance(IDENTITY_ALLOWLIST, list):
+    raise SystemExit('identity allowlist at %s must be a list of entries' % _ALLOWLIST_PATH)
+for _ai, _en in enumerate(IDENTITY_ALLOWLIST):
+    for _k in ('row', 'landed_h1', 'reason', 'added'):
+        if not str(_en.get(_k) or '').strip():
+            raise SystemExit('identity allowlist entry %d carries no %r: every entry names the row, the '
+                             'heading it lands on and why a person decided they are the same venue'
+                             % (_ai, _k))
+allowlisted = []
+
 HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_name','already_done',
             # 31 Dec: seven complete weekday labels and a panel that came back with no week at
             # all. That is the parser failing on a page shape, not a label set that came up
@@ -234,7 +260,19 @@ HOLD_KINDS={'needs_human_read','incomplete_label_set','empty_table','duplicate_n
             # 31 Dec: the row's link and its place id point at different businesses, or the page's
             # title is not the row's name. Nothing about its hours can be trusted until a person
             # decides which venue the row is, so it is held rather than read again.
-            'identity'}
+            'identity',
+            # 2 Jan 2027, main's ruling - two classes that were being carried as
+            # incomplete_label_set and hid two different faults behind one name.
+            # hotel_booking_panel: the page renders a booking panel with a date range and no
+            # weekday hours panel, so no re-read through the place page can fill it; the route
+            # is the venue's own site.
+            # multi_week_page: the page prints several genuinely different weeks and nothing on
+            # it says which is the venue's. Read and refused, not never reached.
+            'hotel_booking_panel','multi_week_page',
+            # 2 Jan 2027: reached_no_panel is a failure of the READ, not a fact about the place -
+            # the search landed on a list and no place panel was ever seen. It is kept out of
+            # no_week_published, which is a claim that the page publishes no table.
+            'reached_no_panel'}
 # The patch's own arithmetic, checked before a row is read. Over five batches the lane's summary
 # line drifted by seventeen rows - 146 filled against the 129 it reported - and nothing in the
 # pipeline could tell, because a counts block nobody reconciles is a caption rather than a check.
@@ -311,6 +349,7 @@ if _raw_to != city:
 p=f'data/cities/{city}.json'
 doc,rows,dump,shape=cityfile.load(p)
 print('layout:',shape)
+print('identity allowlist: %d entr%s' % (len(IDENTITY_ALLOWLIST), 'y' if len(IDENTITY_ALLOWLIST) == 1 else 'ies'))
 # A row is placed by place id first and by link second. Both lanes ship a bare
 # place_id now, and a link can be written three ways (/maps/search/?...query_place_id=,
 # /maps/place/?q=place_id:, and the permalink's !19s form) - keying on the string is how
@@ -688,14 +727,31 @@ for pr in d['rows']:
                             'date': TODAY,
                             'state': 'unread: the fill carried no identity evidence and nothing was written'})
             continue
+        # 2 Jan: a pair on the identity allowlist passes the gate, and only that exact pair - the
+        # row and the heading both have to match the entry, so an entry cannot be reused as a pass
+        # for a neighbouring row or for a page that has since been renamed.
         if _h1 and _flat(_nm) and _flat(_nm) not in _flat(_h1):
-            r.clear(); r.update(_snap)
-            refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
-                            'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
-                            'reasons': ['the landed h1 %r does not carry the row name %r' % (_h1[:60], _nm[:60])],
-                            'date': TODAY,
-                            'state': 'unread: the landed page is not this row and nothing was written'})
-            continue
+            _al = None
+            for _e in IDENTITY_ALLOWLIST:
+                if _flat(_e.get('landed_h1')) != _flat(_h1):
+                    continue
+                if _flat(_e.get('row')) == _flat(_nm):
+                    _al = _e
+                    break
+                if _e.get('place_id') and _e['place_id'] in (pr.get('resolved_place_id') or '',
+                                                             _snap.get('resolved_place_id') or ''):
+                    _al = _e
+                    break
+            if _al is not None:
+                allowlisted.append((_nm, _h1, _al.get('reason')))
+            else:
+                r.clear(); r.update(_snap)
+                refused.append({'city': city, 'name': _nm, 'link': pr.get('link') or _snap.get('link') or '',
+                                'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                                'reasons': ['the landed h1 %r does not carry the row name %r' % (_h1[:60], _nm[:60])],
+                                'date': TODAY,
+                                'state': 'unread: the landed page is not this row and nothing was written'})
+                continue
         _bad = hours_gate.check_week(new)
         if _bad:
             r.clear(); r.update(_snap)
@@ -993,6 +1049,12 @@ if _fail:
 _advisory = sum(1 for _r in doc if isinstance(_r, dict) and hours_gate.advisories(_r.get('hours_week')))
 if _advisory:
     print('%s: %d row(s) carry a long-day advisory (reported, not refused)' % (city, _advisory))
+if allowlisted:
+    print('%d fill(s) passed the identity gate through the allowlist (%s): %s'
+          % (len(allowlisted), os.path.basename(_ALLOWLIST_PATH),
+             '; '.join('%s -> %s' % (a, b) for a, b, _c in allowlisted)))
+    for _a, _b, _c in allowlisted:
+        print('  ALLOWLISTED %s\n    page heading: %s\n    reason on file: %s' % (_a, _b, _c))
 if DRY:
     print('dry run; nothing written')
     raise SystemExit(0)
