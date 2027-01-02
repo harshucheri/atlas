@@ -14,6 +14,9 @@ import cityfile
 import hours_gate
 import placeid
 import identity_allowlist
+# The gate folds a heading and a name with the same helper the allowlist uses, so the two sides
+# cannot drift: this alias is the binding, and without it every fill row raised NameError here.
+_flat = identity_allowlist._flat
 import patch_counts
 # The date a write records is the date it was made. This was hardcoded to
 # 2026-12-29, which stamped every later batch with a day that had already passed.

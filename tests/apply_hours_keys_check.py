@@ -93,9 +93,25 @@ check('write_hours_string(r, pr)' in note_block,
       'the strings-only path (no hours_week on the row) does not call the writer, so a mode note '
       'patch carrying only the readable week would land nothing')
 
+# 2 Jan: a helper that moved into identity_allowlist.py stayed called from this file, and every fill
+# row raised NameError at the identity gate. Nothing caught it because the run that followed had no
+# fills and the key checks look at names, not at bindings. So: any helper the applier calls bare has
+# to be bound in the applier - imported, aliased or defined - and the binding is checked here.
+import re as _re
+for _helper in ('_flat', 'row_place_ids', 'allowlist_hit'):
+    # a qualified call - identity_allowlist._flat(...) - is bound by definition; only a bare one
+    # needs a binding in this file
+    if _re.search(r'(?<![\.\w])' + _re.escape(_helper) + r'\(', source):
+        _bound = (('def %s(' % _helper) in source
+                  or ('%s = ' % _helper) in source
+                  or ('%s,' % _helper) in source)
+        check(_bound, 'apply_hours.py calls %s() but never binds it: it moved to identity_allowlist.py, '
+                      'and every fill row would raise NameError at the identity gate'
+                      % _helper)
+
 if failures:
     for f in failures:
         print('FAIL: %s' % f)
     print('%d failure(s)' % len(failures))
     sys.exit(1)
-print('hours applier keys: %d checks pass' % 14)
+print('hours applier keys: %d checks pass' % 17)
