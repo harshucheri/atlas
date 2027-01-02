@@ -330,7 +330,7 @@
   "price_note": "₹129 per person",
   "link": "https://www.district.in/events/2-course-menu-chefs-selection-with-glass-of-wine-or-mocktail-and-round-of-crazy-golf-106105-buy-tickets",
   "source": "district",
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-02",
   "description": "Arcade and gaming zone",
   "veg_flag": "",
   "veg_level": "",
@@ -341,12 +341,12 @@
   "credit": "District",
   "image_license": "",
   "image_source": "https://www.district.in/events/2-course-menu-chefs-selection-with-glass-of-wine-or-mocktail-and-round-of-crazy-golf-106105-buy-tickets",
-  "hours_hold": "needs_human_read",
-  "hours_note": "held (needs_human_read): identity and hours both unresolved, and this is not a calendar hold: hours never resolved - the browser lease was blocking the resolver on 2026-12-29, and the row links to the venue's own booking page so there is no Google place id to fall back on; not a calendar hold. The row's own link is its only identifier, so there is no place id to write on it",
+  "hours_note": "no weekday table on the page; the page prints a status line only (Open now)",
   "place_id_note": "the landed page's h1 does not match the row name under the current identity rule: 'Swingers Crazy Golf - Dubai'",
   "id_hold": "name_mismatch",
-  "landed_h1": "Swingers Crazy Golf - Dubai",
-  "landed_address": "Bluewaters Island - Dubai - United Arab Emirates"
+  "landed_h1": "Golf, Beverages and 2-course set menu at Swingers",
+  "landed_address": "Bluewaters Island - Dubai - United Arab Emirates",
+  "hours_empty_class": "no_week_published"
  },
  {
   "name": "Kayaking Experience",
@@ -6210,7 +6210,7 @@
   "hours": "",
   "link": "https://www.dubaiopera.com/en/visit/tours",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2027-01-02",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -6222,7 +6222,9 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps",
   "image_license": "",
-  "image_source": "https://maps.google.com/?cid=14435725308668346211"
+  "image_source": "https://maps.google.com/?cid=14435725308668346211",
+  "hours_hold": "identity",
+  "hours_note": "held (identity): landed page heading 'Dubai Opera' does not carry the row name 'Dubai Opera Grand Tour'"
  },
  {
   "name": "Sky Views Observatory",
@@ -8218,7 +8220,7 @@
   "hours": "",
   "link": "https://www.insideburjalarab.com/en",
   "source": "google_maps",
-  "last_checked": "2026-12-25",
+  "last_checked": "2027-01-02",
   "veg_flag": "",
   "veg_level": "",
   "description": "",
@@ -8230,7 +8232,11 @@
   "photo_source": "google-maps-place",
   "credit": "Google Maps",
   "image_license": "",
-  "image_source": "https://maps.google.com/?cid=17207927947978911072"
+  "image_source": "https://maps.google.com/?cid=17207927947978911072",
+  "hours_empty_class": "no_week_published",
+  "hours_note": "no weekday table on the page; the page prints a status line only (no status line)",
+  "landed_h1": "Inside Burj Al Arab",
+  "landed_address": "inside Burj Al Arab, Ticket Lounge - Jumeira St - Umm Suqeim Third - Umm Suqeim 3 - Dubai - United Arab Emirates"
  },
  {
   "name": "Souk Madinat Jumeirah",
