@@ -172,6 +172,39 @@ def main():
         check('still carries hours_week' in (out + err),
               'and the refusal names the field', (out + err).strip()[-300:])
 
+        # Clearing. 2 January, main's ruling on Olive: a note a later read disproved comes off
+        # through this door, under the same guard as a note going on - the patch states the row's
+        # current week, so the note it removes described that week.
+        note_patch['rows'][0]['hours_week'] = WEEK_OLD
+        note_patch['rows'][0]['hours_note'] = ''
+        note_patch['rows'][0]['clear'] = True
+        json.dump(note_patch, open(np, 'w', encoding='utf-8'), ensure_ascii=False)
+        rc, out, err = run(blanker, 'notetest', np, '--apply', cwd=tmp)
+        check(rc == 0, 'a clear stating the row\u2019s own week lands', (err or out).strip()[-300:])
+        row = json.load(open(cityfile_path, encoding='utf-8'))[0]
+        check(not row.get('hours_note'), 'and the note is gone', repr(row.get('hours_note')))
+        check(row.get('hours_week') == WEEK_OLD, 'with the week untouched',
+              json.dumps(row.get('hours_week'))[:120])
+
+        # A clear that states a week the row does not hold is refused, like any other note patch,
+        # and the note it would have removed stays where it was.
+        doc = json.load(open(cityfile_path, encoding='utf-8'))
+        doc[0]['hours_note'] = OLD_NOTE
+        json.dump(doc, open(cityfile_path, 'w', encoding='utf-8'), ensure_ascii=False,
+                  separators=(',', ':'))
+        note_patch['rows'][0]['hours_week'] = WEEK_NEW
+        json.dump(note_patch, open(np, 'w', encoding='utf-8'), ensure_ascii=False)
+        rc, out, err = run(blanker, 'notetest', np, '--apply', cwd=tmp)
+        check(rc == 3, 'a clear stating a different week is refused', 'rc=%d' % rc)
+        check(json.load(open(cityfile_path, encoding='utf-8'))[0].get('hours_note') == OLD_NOTE,
+              'and the note stays on the row', '')
+
+        # A clear with no week stated at all is refused: the guard is the week, not the intent.
+        note_patch['rows'][0].pop('hours_week')
+        json.dump(note_patch, open(np, 'w', encoding='utf-8'), ensure_ascii=False)
+        rc, out, err = run(blanker, 'notetest', np, '--apply', cwd=tmp)
+        check(rc == 3, 'a clear with no week stated is refused', 'rc=%d' % rc)
+
     if failures:
         print('\n%d check(s) failed' % len(failures))
         for f in failures:

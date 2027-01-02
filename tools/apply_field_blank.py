@@ -74,7 +74,13 @@ def apply_note(patch, a):
     problems, jobs = [], []
     for job in patch.get('rows') or []:
         new = (job.get(field) or job.get('note') or '').strip()
-        if not new:
+        # 2 Jan, main's ruling on Olive: a note a later read disproved comes off through this door
+        # rather than by hand, and it comes off under the same guard as a note going on. The patch
+        # names the row, states the week the row holds, and says clear - so the note being removed
+        # is one that described that week. A clear with no week stated, or with a week the row does
+        # not hold, is refused below by the same check that refuses a contradicting note.
+        clearing = bool(job.get('clear')) and not new
+        if not new and not clearing:
             problems.append('%r: no new text' % (job.get('name') or '?'))
             continue
         link = (job.get('link') or '').strip()
@@ -106,10 +112,21 @@ def apply_note(patch, a):
                 if value_field in ('hours_week', 'hours') and 'hours_week' in job:
                     if _norm_week(job.get('hours_week')) == _norm_week(row.get('hours_week')):
                         continue
+                elif clearing:
+                    problems.append('%r: a clear states the row\u2019s own week so the note it '
+                                    'removes is one that described that week' % row.get('name'))
+                    break
                 problems.append('%r still carries %s - a note-only correction is for a blanked row'
                                 % (row.get('name'), value_field))
                 break
         else:
+            if clearing:
+                if not (row.get(field) or '').strip():
+                    problems.append('%r carries no %s to clear - the patch is stale'
+                                    % (row.get('name'), field))
+                    continue
+                jobs.append((row, None))
+                continue
             if (row.get(field) or '').strip() == new:
                 problems.append('%r already carries that text - the patch is stale' % row.get('name'))
                 continue
@@ -122,7 +139,10 @@ def apply_note(patch, a):
         return 3
 
     for row, new in jobs:
-        row[field] = new
+        if new is None:
+            row.pop(field, None)
+        else:
+            row[field] = new
     print('%-14s %d note(s) rewritten on %s' % (stem, len(jobs), field))
     patch_counts.reconcile('note:%s' % stem, len(patch.get('rows') or []), len(jobs), 0, 0, applying=a.apply)
     if not a.apply:
