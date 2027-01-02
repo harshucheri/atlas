@@ -83,3 +83,29 @@ numbers that actually separate the cases.
 
 `js6.txt` is the photo lane's harvester JS with this step in it, validated on ZuZu and then used
 for the 40-row re-read.
+
+## Several hour groups on one page: the first is the week, the rest are never written
+
+A Google place page for a restaurant often carries more than one hours group. The venue's own week
+comes first; after it come groups with their own headings - Happy hours, Kitchen, Brunch, Bar, and
+sometimes a second copy of the main block. They are all rendered as the same `[aria-label]` shape:
+
+    Monday, 11 AM to 2 PM, 5 to 9 PM, Copy open hours
+
+So a reader that keeps the last label it sees for a day keeps whatever group came last. On 2 January
+a Scottsdale pass read Maple & Ash as "4 to 6 PM" every day: that is its happy hour. The venue's own
+week, sitting in the first group on the same page, was 11 AM to 3 PM and 4 to 10 PM on the days it
+serves lunch. Nothing in the applier can tell those apart - both are well-formed weeks - so the rule
+has to be in the reader:
+
+* The first group per day is the venue's week. Take the first occurrence of each weekday name and
+  never overwrite it with a later one.
+* Every other group is recorded as evidence and never written: `panel_count` says how many groups
+  the page carried, and the row's `hours_note` says so too, so a later pass can see that a choice
+  was made rather than a group missed.
+* A page whose first group is incomplete (fewer than seven days) is not a week. Hold it; do not
+  patch the gap from a later group, which is a different set of hours wearing the same day names.
+
+The same trap sits in a re-read: a row that was filled from a secondary group reads back as a clean
+seven-day week and passes every shape check. `panel_count > 1` on a stored row is the only trace that
+its week came from a page with several groups, which is why the audit samples those rows first.
