@@ -153,6 +153,11 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             'landed_address',
             'landed_url',
             'read_note',
+            # 2 Jan: the same kind of record for a read whose page carried no address block - the lane
+            # writes what the page did and did not show, and what the week was read from. It is evidence
+            # about the read, not a fact about the venue, so it stays in the patch file beside read_note
+            # rather than landing on the seven rows that carry it when the other forty-six carry nothing.
+            'address_note',
             'labels_complete',
             # 31 Dec: the closure flag. The app reads row.closed === true and renders "Closed
             # permanently", so the field is a boolean and nothing else spells it. It goes one way:
