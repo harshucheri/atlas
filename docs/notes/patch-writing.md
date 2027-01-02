@@ -288,3 +288,15 @@ trusting a count. And when a run reports success, do not ask the applier or the 
 it wrote: read the file before and after and compare leaves. On 2 January a dry run reported 99 of
 99 applied while the file gained no key, and only the before-and-after comparison showed zero
 changed leaves.
+
+## A count that disagrees with the applier: assume the applier
+
+Twice on 2 January a check reported a verdict from a key the code was not writing. `r['hours']` found
+nothing where the writer assigned `row['hours']`, and a count of `named_empty_class` found zero
+named-empty rows where the applier had just written fourteen under `hours_empty_class`. In both cases
+the applier was right and the check was reading its own guess at the field name.
+
+So: read the key the writer writes - open the applier and copy the string - and when a count disagrees
+with the applier's own line, assume the applier first and go looking for what the check got wrong. A
+check that cannot see the field reports zero with the same confidence as a real zero, and a wrong zero
+in a summary is worse than no number at all.
