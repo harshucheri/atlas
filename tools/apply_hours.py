@@ -12,6 +12,7 @@ import json,os,sys,zipfile,re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityfile
 import hours_gate
+import locality_gate
 import placeid
 import identity_allowlist
 # The gate folds a heading and a name with the same helper the allowlist uses, so the two sides
@@ -189,7 +190,9 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # permanently", so the field is a boolean and nothing else spells it. It goes one way:
             # a patch may set it, never clear it, because a reopening is the reopening watch's
             # decision. The evidence travels in hours_note.
-            'closed'}
+            'closed',
+    'landed_lat',
+    'landed_lng'}
 # Every key the applier accepts is classified here as either landing on the row or being consumed
 # without landing, and the check below refuses to load if any key is in neither list. That is what
 # stops the next `hours`: a key added to KNOWN_KEYS without a writer used to be accepted and dropped
@@ -206,6 +209,9 @@ CHECKED_KEYS = {
     'prior_state', 'expected_hours_week', 'replaces', 'converted_from_patch',
     'named_empty', 'why', 'source', 'source_url', 'source_quote', 'unknown_days',
     'hold_kind', 'landed_url', 'read_note', 'address_note', 'labels_complete',
+    # 2 Jan: the coordinates of the page a fill was read from. Consumed by the locality gate as a
+    # precondition rather than written onto the row - the row keeps its own coordinates.
+    'landed_lat', 'landed_lng',
 }
 _unclassified = KNOWN_KEYS - WRITTEN_KEYS - CHECKED_KEYS
 if _unclassified:
@@ -423,6 +429,8 @@ for r in rows:
         _add_id(_rp, r)
 named_empty_rows=0; cleared_holds_ne=0; applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; closure_claims=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0; string_only=0
 targets={}
+_city_name = (rows[0].get('city') if rows and isinstance(rows[0], dict) else '') or city
+_centre = locality_gate.centre(rows)
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
     # key it does not recognise is a failure rather than a skip. hours_note was
@@ -736,6 +744,24 @@ for pr in d['rows']:
                                 'reasons': ['the landed h1 %r does not carry the row name %r' % (_h1[:60], _nm[:60])],
                                 'date': TODAY,
                                 'state': 'unread: the landed page is not this row and nothing was written'})
+                continue
+        # 2 January, main's ruling: a fill says where its page was, and the gate looks. Six rows in
+        # Chandigarh shipped a week read in London, Milwaukee, Florida, New York, Noida and
+        # Bhubaneswar because the name search resolved from a map view in Chicago and the heading
+        # matched. The heading matching is not evidence about the place; the address is.
+        # The gate is for a fill - a patch writing a week it says it read. A note-only patch carries
+        # hours_week as a guard rather than as a read, and is not asked where its page was.
+        if _has_week and not pr.get('hold') and \
+                str(d.get('mode') or '').strip().lower() not in ('note',):
+            _bad_loc = locality_gate.check(r, pr, _city_name, rows, _centre)
+            if _bad_loc:
+                r.clear(); r.update(_snap)
+                refused.append({'city': city, 'name': pr.get('name') or _snap.get('name') or '',
+                                'link': pr.get('link') or _snap.get('link') or '',
+                                'place_id': pr.get('resolved_place_id') or _snap.get('resolved_place_id') or '',
+                                'reasons': _bad_loc, 'date': TODAY,
+                                'state': 'unread: the page it was read from is not in this city and '
+                                         'nothing was written'})
                 continue
         _bad = hours_gate.check_week(new)
         if _bad:

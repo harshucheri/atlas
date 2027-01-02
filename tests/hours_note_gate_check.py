@@ -54,10 +54,10 @@ OLD_NOTE = 'the overnight close was written from the printed 24:15'
 
 def rows():
     return [
-        {'name': 'Kept Row', 'link': 'https://www.google.com/maps/place/?q=place_id:' + PID_A,
+        {'name': 'Kept Row', 'city': 'Chandigarh', 'link': 'https://www.google.com/maps/place/?q=place_id:' + PID_A,
          'hours_week': WEEK_OLD, 'hours': 'Mon 11:45-23:00; Fri 11:45-24:15',
          'hours_note': OLD_NOTE, 'hours_source': 'google_maps', 'last_checked': '2026-12-30'},
-        {'name': 'Fresh Row', 'link': 'https://www.google.com/maps/place/?q=place_id:' + PID_B,
+        {'name': 'Fresh Row', 'city': 'Chandigarh', 'link': 'https://www.google.com/maps/place/?q=place_id:' + PID_B,
          'hours': ''},
     ]
 
@@ -106,10 +106,12 @@ def main():
                  'hours_week': WEEK_NEW, 'hours': 'Mon 11:30-23:30; Fri 11:30-25:00',
                  'hours_note': 'page carries a second weekday panel; the first is the venue\u2019s',
                  'hours_anchor': 'name_search', 'source': 'google',
-                 'landed_h1': 'Kept Row', 'landed_address': '1 Test Street'},
+                 'landed_h1': 'Kept Row', 'landed_address': '1 Test Street, Chandigarh',
+                 'landed_lat': 30.7333, 'landed_lng': 76.7794},
                 {'name': 'Fresh Row', 'link': link_b, 'resolved_place_id': PID_B,
                  'hours_week': WEEK_NEW, 'hours': 'Mon 11:30-23:30',
-                 'landed_h1': 'Fresh Row', 'landed_address': '2 Test Street'},
+                 'landed_h1': 'Fresh Row', 'landed_address': '2 Test Street, Chandigarh',
+                 'landed_lat': 30.7333, 'landed_lng': 76.7794},
             ],
         }
         zp = zip_patch(tmp, 'fill', patch)
@@ -125,7 +127,7 @@ def main():
         check(not row.get('hours_anchor'),
               'the kept row did not take the route that produced the refused week',
               repr(row.get('hours_anchor')))
-        check(row.get('landed_h1') == 'Kept Row' and row.get('landed_address') == '1 Test Street',
+        check(row.get('landed_h1') == 'Kept Row' and row.get('landed_address') == '1 Test Street, Chandigarh',
               'the read evidence still records that the attempt happened',
               repr((row.get('landed_h1'), row.get('landed_address'))))
         check(row.get('resolved_place_id') == PID_A, 'and the place id it was read against',
@@ -139,7 +141,8 @@ def main():
         patch2['mode'] = 'note'
         patch2['rows'] = [{'name': 'Kept Row', 'link': link_a, 'resolved_place_id': PID_A,
                            'hours_week': WEEK_OLD, 'hours_note': 'the same week, said better',
-                           'landed_h1': 'Kept Row', 'landed_address': '1 Test Street'}]
+                           'landed_h1': 'Kept Row', 'landed_address': '1 Test Street, Chandigarh',
+                 'landed_lat': 30.7333, 'landed_lng': 76.7794}]
         patch2['counts'] = {'census_rows': 1, 'rows_read': 1, 'read': 1, 'filled': 1,
                             'named_empty': 0, 'held': 0}
         zp2 = zip_patch(tmp, 'same', patch2)
