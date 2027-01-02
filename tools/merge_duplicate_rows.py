@@ -83,6 +83,35 @@ def merge_one(city, path, doc, dumper, m, logf, dry):
         s['resolved_place_id'] = pid
         moved['resolved_place_id'] = pid
 
+    # --- the frame --------------------------------------------------------
+    # The rule unions the two rows, and the frame is one of the things it unions. Where both carry
+    # one the survivor keeps its own unless the plan says the retired row's is the better picture:
+    # "frame_from": "retired" with a "frame_why" that says what was compared. That is a judgement,
+    # so it has to be stated in the plan rather than inferred here - and the frame it displaces is
+    # recorded as unreferenced, because a path no row points at is a file to retire deliberately.
+    frame_orphan = None
+    if (m.get('frame_from') or '').strip() == 'retired':
+        if empty(before.get('photo_file')):
+            raise SystemExit('%s: the plan says the retired row\u2019s frame wins but %r carries none'
+                             % (city, m['survivor']))
+        if empty(r.get('photo_file')):
+            raise SystemExit('%s: the plan says the retired row\u2019s frame wins but %r carries none'
+                             % (city, m['retired']))
+        if not (m.get('frame_why') or '').strip():
+            raise SystemExit('%s: the plan swaps the frame and does not say why - refusing'
+                             % city)
+        frame_orphan = before['photo_file']
+        for f in ('photo_file', 'photo_source', 'credit', 'image_license', 'image_source',
+                  'photo_file_was'):
+            if f in r:
+                s[f] = json.loads(json.dumps(r[f]))
+                moved[f] = r[f]
+        moved['frame_from'] = 'retired: ' + m['frame_why'].strip()
+        if (s.get('frame_note') or '').strip():
+            # A note about the frame that has just left the row is a note about a picture nobody sees.
+            s.pop('frame_note', None)
+            moved['frame_note'] = None
+
     # --- the week -------------------------------------------------------
     sw, rw = s.get('hours_week'), r.get('hours_week')
     take_week = False
@@ -104,7 +133,18 @@ def merge_one(city, path, doc, dumper, m, logf, dry):
         moved['week_from'] = m.get('week_from') or 'the only row with a week'
 
     # --- everything else that unions ------------------------------------
-    for f in FILL_IF_EMPTY:
+    # A plan may name the fields it wants moved. 2 January, for the Chandigarh pairs: the two rows are
+    # one venue but the instruction was to take the district row's area and nothing else, because its
+    # description, its rating and its price came from a source with no review count and no week. A
+    # union of everything empty would have carried those across as well.
+    only = m.get('only')
+
+    def may(f):
+        return only is None or f in only
+
+    for f in FILL_IF_EMPTY + ['area', 'area_clean']:
+        if only is not None and f not in only:
+            continue
         if f in s and f in r and f in WEEK_BLOCK:
             continue
         if f == 'hours_empty_class' and not empty(sw):
@@ -114,20 +154,28 @@ def merge_one(city, path, doc, dumper, m, logf, dry):
             moved[f] = r[f]
 
     # --- the hold, as a union -------------------------------------------
+    # only governs the whole move, not just the union below: a survivor that keeps its own week
+    # must not also acquire the retired row's hold, which would say of the same row that its hours
+    # are known and that they could not be read. 2 January, Chandigarh: five of the eight retired
+    # District rows carried holds from the lane's 2 January reads, and every survivor already had
+    # a week from the 26 December ingest, so the union was a contradiction waiting to happen.
     sh, rh = s.get('hours_hold'), r.get('hours_hold')
-    if rh and empty(sh):
-        s['hours_hold'] = rh
-        moved['hours_hold'] = rh
-    elif rh and sh and rh != sh:
-        raise SystemExit('%s: %r carries hold %r and %r carries %r - a union of two holds is '
-                         'not a hold, refusing' % (city, m['survivor'], sh, m['retired'], rh))
+    if may('hours_hold'):
+        if rh and empty(sh):
+            s['hours_hold'] = rh
+            moved['hours_hold'] = rh
+        elif rh and sh and rh != sh:
+            raise SystemExit('%s: %r carries hold %r and %r carries %r - a union of two holds is '
+                             'not a hold, refusing' % (city, m['survivor'], sh, m['retired'], rh))
 
     # --- notes: every one survives --------------------------------------
     notes = []
     for v in (before.get('hours_note'), r.get('hours_note')):
         if v and v not in notes:
             notes.append(v)
-    if m.get('hours_note_override'):
+    if not may('hours_note'):
+        pass
+    elif m.get('hours_note_override'):
         s['hours_note'] = m['hours_note_override']
         moved['hours_note'] = m['hours_note_override']
     elif notes:
@@ -138,13 +186,13 @@ def merge_one(city, path, doc, dumper, m, logf, dry):
 
     # --- the later read wins the stamp ----------------------------------
     lc = [v for v in (before.get('last_checked'), r.get('last_checked')) if v]
-    if lc and max(lc) != before.get('last_checked'):
+    if may('last_checked') and lc and max(lc) != before.get('last_checked'):
         s['last_checked'] = max(lc)
         moved['last_checked'] = max(lc)
 
     # --- what the survivor keeps, and therefore what does not move ------
-    orphan = None
-    if before.get('photo_file') and r.get('photo_file') and r['photo_file'] != before['photo_file']:
+    orphan = frame_orphan
+    if orphan is None and before.get('photo_file') and r.get('photo_file') and r['photo_file'] != before['photo_file']:
         orphan = r['photo_file']
     for f in sorted(set(before) | set(r)):
         if f in moved or f in ('name', 'week_from'):

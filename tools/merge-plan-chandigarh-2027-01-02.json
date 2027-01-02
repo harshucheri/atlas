@@ -1,0 +1,112 @@
+{
+ "what": "Chandigarh: eight rows added twice, one per venue, merged onto the row that carries the week",
+ "why": "A 29 December District batch added 76 eat rows to a city that already had a Google ingest from 26 December, and eight of them were venues the city already had. Both rows name the same sector in every pair: the District link ends in it and the Google frame filename carries it.",
+ "method": "The survivor is the Google row in every pair, because it carries the week, the coordinates and the place id, and the frame the app was already showing. only: area and area_clean move across, because nothing else on the District row is a fact the Google row lacks - its rating has no review count behind it, its description is the source listing in one line, and the hours holds on five of the eight describe reads of the District page, which the survivor does not need beside a week it already has. Where the District frame is the better picture the plan says so and the frame moves before the row retires; the displaced path is recorded as unreferenced.",
+ "merges": [
+  {
+   "city": "chandigarh",
+   "survivor": "Yazu Pan Asian Experience, Chandigarh",
+   "retired": "Yazu Pan Asian Experience",
+   "why": "two rows for one restaurant from two sources: the Google row carries the week, the review count, the coordinates and the place id, the District row carries only the area",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fedc07b77060d:0x40112ac0257e6772",
+   "frame_from": "retired",
+   "frame_why": "the District frame is the lit dining room, the patterned ceiling and the chandelier in one wide shot with the tables laid; the Google frame is a dark corner of the same room with a candle and a bag on a chair filling the foreground"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "Seville - Bar & Lounge by Badshah",
+   "retired": "Seville Bar And Lounge by Badshah",
+   "why": "the same venue under two spellings, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fedae32db862b:0x7d5f96dd0146880f",
+   "frame_from": "retired",
+   "frame_why": "the District frame is the wide room with the chandelier, the banquettes and the venue name on the wall; the Google frame is a dim angled shot down over a table"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "Tiger Five Chandigarh",
+   "retired": "Tiger Five",
+   "why": "the same venue, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fedb1832dc1bf:0x562b0e63450d4f49",
+   "frame_from": "retired",
+   "frame_why": "the District frame is the covered terrace in daylight, awnings, planters and the seating in view; the Google frame is the interior in near-darkness against palm wallpaper"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "Casa Bella Vista",
+   "retired": "Casa Bella Vista Pizzeria",
+   "why": "the same venue, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fed575427f205:0xff43400af15428dc",
+   "frame_note": "the survivor keeps its frame: a bright daylight counter with the pastry case and staff behind it, where the District frame is a dim seating corner"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "NIK BAKER'S",
+   "retired": "Nik Baker's",
+   "why": "the same venue, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fed9d155f7e05:0xc3d2a0519893f6b6",
+   "frame_from": "retired",
+   "frame_why": "the District frame is the seating nook, two armchairs and a laid table against the brick wall; the Google frame is the counter with a customer's back filling the middle of it"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "Refections Cafe, Chandigarh",
+   "retired": "Refections Cafe",
+   "why": "the same venue, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fed07ad9e72eb:0x2c9d461799361f2f",
+   "frame_from": "retired",
+   "frame_why": "the District frame is the dining room wide and in daylight, wicker chairs, marble tables and the skylight; the Google frame is a close-up of one plate of fried food"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "The G.T. Road Chandigarh",
+   "retired": "The G.T. Road",
+   "why": "the same venue, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean"
+   ],
+   "resolved_place_id": "0x390fed2cefa358f3:0x971323815b27ddbe",
+   "frame_from": "retired",
+   "frame_why": "the District frame is the dining room with its banquettes, framed pictures and pendant lights; the Google frame is the sweets counter with its trays"
+  },
+  {
+   "city": "chandigarh",
+   "survivor": "Olive Café & Bar",
+   "retired": "Olive Cafe & Bar",
+   "why": "the same venue, the Google row original with the week and the reviews",
+   "only": [
+    "area",
+    "area_clean",
+    "hours_note"
+   ],
+   "resolved_place_id": "0x390fed11b79ee0c9:0x950575f59da827a4",
+   "frame_note": "the survivor keeps its frame: the terrace in daylight, white chairs and umbrellas, where the District frame is the same terrace at dusk with a dark object in the foreground",
+   "hours_note_override": "a source reports this venue temporarily closed, and nobody has confirmed it: the District listing (https://www.district.in/dining/chandigarh/olive-cafe-bar-sector-26, read 2027-01-02) says temporarily closed, where the week on this row is the Google read of 2026-12-26 and the row is drawn as open",
+   "note_why": "main, 2 January: the closed claim is not a failed read and must not go with the rest. No applier writes temp_closed, and setting it would put a closure badge on a venue nobody has confirmed shut, so the claim goes in the note as a report and the reopening watch verifies it."
+  }
+ ]
+}
