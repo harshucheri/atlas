@@ -320,6 +320,23 @@ def _check_counts(d, name):
                          % (name, parts))
     total = sum(parts.values())
     if total != c['read']:
+        # 2 Jan: a refused row is not counted in this sum, so a batch whose rows were all refused stopped
+        # here without ever saying why. Taipei's 89 were refused row by row and the run printed only the
+        # caption mismatch - the reasons existed in the refusals list and were never shown. Print them
+        # before the caption is judged: a refusal the applier cannot explain is one the reader guesses at.
+        _ref = globals().get('refused') or []
+        _miss = globals().get('missing') or []
+        if _miss:
+            print('%s: %d patch row(s) matched no row in the file:' % (name, len(_miss)))
+            for _m in _miss[:20]:
+                print('  %s' % (_m,))
+        if _ref:
+            print('%s: %d row(s) were refused before this caption check:' % (name, len(_ref)))
+            for _r in _ref[:40]:
+                print('  %s: %s' % (_r.get('name') or _r.get('link') or '(unnamed)',
+                                    '; '.join(_r.get('reasons') or [])))
+            if len(_ref) > 40:
+                print('  (%d more refused rows not shown)' % (len(_ref) - 40))
         raise SystemExit('%s: filled %d + named_empty %d + held %d = %d, but the patch says %d rows '
                          'were read - refusing rather than shipping a caption that does not add up'
                          % (name, parts['filled'], parts['named_empty'], parts['held'], total, c['read']))
@@ -408,6 +425,18 @@ for r in rows:
         _ids.add(_p)
     for _m in re.findall(r'ChIJ[A-Za-z0-9_-]{10,}|1s0x[0-9a-f]+:0x[0-9a-f]+', _l):
         _ids.add(_m)
+        # 2 Jan: Taipei's rows carry their id as a ChIJ token in the link's query_place_id, while a
+        # browser read states the same place as an FTID (0x..:0x..). placeid.ftid_from_token decodes
+        # one to the other - all 89 Taipei reads decoded to the row's own token, character for
+        # character - so a row is indexed under both spellings. Without this a patch naming the read's
+        # FTID matched no row at all, and every row was skipped as "missing" instead of refused.
+        if _m.startswith('ChIJ'):
+            try:
+                _f = placeid.ftid_from_token(_m)
+            except Exception:
+                _f = None
+            if _f:
+                _ids.add(_f)
         # The link spells a feature id as !1s0x..:0x.. and a patch may name it as 0x..:0x..
         # without the !1s prefix. Both are the same identity, so index both spellings.
         if _m.startswith('1s0x'):
@@ -489,6 +518,26 @@ for pr in d['rows']:
                         'state': 'unchanged: refused because the patch row does not resolve to one row'})
         continue
     r = cand[0]
+    # 2 Jan, main's guard: the row is reachable by the read's FTID only because the FTID decodes from
+    # the row's own ChIJ token. That decode is asserted, not assumed - a row whose token decodes to a
+    # different place than the read named is refused here, rather than passing on a match it earned
+    # through the fallback to its link or its name.
+    if (pr.get('place_id') or '').strip():
+        _toks = re.findall(r'ChIJ[A-Za-z0-9_-]{10,}', r.get('link') or '')
+        if _toks:
+            try:
+                _dec = placeid.ftid_from_token(_toks[0])
+            except Exception:
+                _dec = None
+            if _dec and _dec != pr['place_id'].strip():
+                refused.append({'city': city, 'name': pr.get('name') or r.get('name') or '',
+                                'link': pr.get('link') or r.get('link') or '',
+                                'place_id': pr.get('place_id') or '',
+                                'reasons': ['the read place id %s is not the id the row carries (%s)'
+                                            % (pr['place_id'].strip(), _dec)],
+                                'date': TODAY,
+                                'state': 'unchanged: the read place id is not the row\'s own'})
+                continue
     # Two patch rows, one target: the second write lands on a row the first already wrote, and the
     # run still counts two changes. Mumbai's KidZania pair did exactly this and reported 51 changed
     # over 50 rows. The count was structurally incapable of being wrong, so the refusal lives here.
