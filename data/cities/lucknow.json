@@ -1832,38 +1832,48 @@
   "price_note": "",
   "hours": "Mon 13:00-17:00; Tue 13:00-17:00; Wed 13:00-17:00; Thu 13:00-17:00; Fri 13:00-17:00; Sat closed; Sun closed",
   "hours_week": {
+   "sat": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
+   "sun": [
+    [
+     "09:00",
+     "00:00"
+    ]
+   ],
    "mon": [
     [
-     "13:00",
-     "17:00"
+     "09:00",
+     "00:00"
     ]
    ],
    "tue": [
     [
-     "13:00",
-     "17:00"
+     "09:00",
+     "00:00"
     ]
    ],
    "wed": [
     [
-     "13:00",
-     "17:00"
+     "09:00",
+     "00:00"
     ]
    ],
    "thu": [
     [
-     "13:00",
-     "17:00"
+     "09:00",
+     "00:00"
     ]
    ],
    "fri": [
     [
-     "13:00",
-     "17:00"
+     "09:00",
+     "00:00"
     ]
-   ],
-   "sat": [],
-   "sun": []
+   ]
   },
   "hours_source": "google_maps",
   "hours_checked": "2026-12-26",
@@ -1872,11 +1882,14 @@
   "amb": null,
   "link": "https://www.google.com/maps/place/The+Blend+Haus+Coffee+Bar+%26+Dine+-+Gomti+Nagar/data=!4m7!3m6!1s0x399be36482da5c65:0x66ef0c2eef249f72!8m2!3d26.8604066!4d81.0093022!16s%2Fg%2F11tsjwd0hn!19sChIJZVzagmTjmzkRcp8k7y4M72Y",
   "source": "google_maps",
-  "last_checked": "2026-12-26",
+  "last_checked": "2027-01-02",
   "description": "",
   "photo_file": "photos/lucknow/the-blend-haus-coffee-bar-dine-gomti-nagar.jpg",
   "photo_source": "Google Maps place page, venue gallery",
-  "area_clean": "Gomti Nagar"
+  "area_clean": "Gomti Nagar",
+  "landed_h1": "The Blend Haus Coffee Bar & Dine - Gomti Nagar",
+  "landed_address": "B-2,B3, Kissan Bazar, opposite Hotel Dayal Gateway, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010, India",
+  "hours_note": "re-read 2 Jan 2027: the stored week kept one range a day where the page prints two, so a second service was missing. Both ranges written. Page carried 2 hour groups; the first is the week."
  },
  {
   "name": "Kalika Kothi",
