@@ -81,9 +81,21 @@ if 'write_hours_string' in funcs:
     check(write(row, {'hours': None}) is False, 'a null string is reported as written')
     check('hours' not in row, 'a null string wrote a value')
 
+# The writer has to be reached from every path a patch can take, and a strings-only patch
+# (mode note, no hours_week anywhere) reaches exactly one branch. 2 Jan: the writer existed and was
+# called from the fill paths, and the Frankfurt strings patch still landed nothing because that
+# branch had no call - so the call sites are checked here, not just the function.
+calls = source.count('write_hours_string(r, pr)')
+check(calls >= 3, 'the writer is called from %d place(s); the fill, the identical-week and the '
+                  'strings-only paths each need one' % calls)
+note_block = source.split("if not _has_week:")[-1][:400]
+check('write_hours_string(r, pr)' in note_block,
+      'the strings-only path (no hours_week on the row) does not call the writer, so a mode note '
+      'patch carrying only the readable week would land nothing')
+
 if failures:
     for f in failures:
         print('FAIL: %s' % f)
     print('%d failure(s)' % len(failures))
     sys.exit(1)
-print('hours applier keys: %d checks pass' % 12)
+print('hours applier keys: %d checks pass' % 14)

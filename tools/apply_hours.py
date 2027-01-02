@@ -711,6 +711,10 @@ for pr in d['rows']:
         # cleared_holds_ne, declared at the top and reported with the other row-list counts.
         cleared_holds_ne += 1
     if not _has_week:
+        # 2 Jan: a strings-only patch - mode note, no hours_week on any row - reaches this branch and
+        # nowhere else. Without this call the string it exists to carry was written by no path at all,
+        # which is the same accept-and-drop the KNOWN_KEYS check was added for, one layer up.
+        write_hours_string(r, pr)
         applied+=1
         write_evidence(r, pr)
     elif _existing and not _overwrite:
