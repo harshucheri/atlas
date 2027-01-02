@@ -40,3 +40,14 @@ One row carries the flag.
 1,579 is the live indexed figure - what `data/cities/index.json` carries and what the app builds from.
 The counts of 1,593 and 1,599 are file counts, not city counts, and `docs/notes/city-file-count.md`
 settles the three-way disagreement; it is not repeated here.
+
+## Rows a read routed to the watch, with no claim on the page
+
+Not every closure read prints the words. A page whose weekday table is Closed on every day is neither a
+week to publish nor a named-empty: a tower or a church shut for the season looks exactly like this, and so
+does a venue that has gone. The row keeps the week it has - removing it would be a verdict, and the verdict
+is the watch's - and the read is recorded here so the watch picks it up on its own cadence.
+
+| city | row | name | what the page showed | seen |
+| --- | --- | --- | --- | --- |
+| palermo | 107 | Torre di San Nicolò | Closed on all seven days, no hours printed at all | 2027-01-02 |
