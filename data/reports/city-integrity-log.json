@@ -4,7 +4,7 @@
  "shape": "row, from, to, retired, kept_at (the row that keeps the venue), why, source (the patch or record it came from), sha, date. km_from_old and km_to_new are set on the moves recorded before 30 Dec and null on the 30 Dec moves, which were cut from page addresses rather than coordinates.",
  "updated": "2027-01-02",
  "entries_before_today": 161,
- "entries_today": 342,
+ "entries_today": 343,
  "entries": [
   {
    "row": "Shri Aadi Badrinath Dham, Deeg",
@@ -5971,6 +5971,20 @@
    "sha": "HEAD",
    "date": "2027-01-02",
    "lost": []
+  },
+  {
+   "row": "Rage Room, Indiranagar",
+   "from": "bengaluru.json",
+   "to": null,
+   "retired": true,
+   "kept_at": null,
+   "why": "duplicate of the same venue held under its own-site link: merged into the Maps row, which carries the week, the reviews and the photo. The own-site link moved onto that row, so nothing here is lost.",
+   "source": "bengaluru-drop-rage-dupe.json",
+   "sha": "HEAD",
+   "date": "2027-01-02",
+   "lost": [
+    "photo_file"
+   ]
   }
  ]
 }
