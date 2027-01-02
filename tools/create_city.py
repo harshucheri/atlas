@@ -61,6 +61,19 @@ def tree_index():
     return links, named
 
 
+def place_key(row):
+    """The identity a batch row is deduplicated on: its folded name and its folded area.
+
+    2 January: this compared the folded name alone while the refusal it raised said "under the
+    same area". Moradabad's batch held two rows named KFC - two outlets on two different
+    streets, confirmed on their own pages - and the name-only test called them one duplicate.
+    The tree already carries 119 files with a repeated name, so the rule is name and area
+    together; the test beside this applier pins the pair that found it.
+    """
+    return (cityfile.fold_name((row.get('name') or '').strip()),
+            cityfile.fold_name(row.get('area')))
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('slug')
@@ -101,8 +114,8 @@ def main(argv):
         if link in seen_links:
             problems.append('%r appears twice in the batches' % name[:40])
             continue
-        key = (cityfile.fold_name(name), cityfile.fold_name(r.get('area')))
-        if key[0] in seen_names:
+        key = place_key(r)
+        if key in seen_names:
             problems.append('%r appears twice in the batches under the same area' % name[:40])
             continue
         # A same-name row in another city file is a duplicate only when that file is this
@@ -112,7 +125,7 @@ def main(argv):
                 problems.append('%r already sits in %s.json' % (name[:40], slug))
                 break
         seen_links.add(link)
-        seen_names[key[0]] = name
+        seen_names[key] = name
         cities.add((r.get('city') or '').strip())
         states.add((r.get('state') or '').strip())
 
