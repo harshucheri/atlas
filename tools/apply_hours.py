@@ -28,6 +28,22 @@ EVIDENCE_FIELDS = ('landed_h1', 'landed_address')
 evidence_rows = 0
 evidence_replaced = []
 
+def write_hours_string(row, pr):
+    """Put the patch's human-readable week on the row when it states one.
+
+    2 January: `hours` sat in KNOWN_KEYS and nothing ever wrote it, so every patch that carried the
+    string had it accepted and silently dropped - the exact failure the comment on KNOWN_KEYS warns
+    about. It is not a legacy field: 10,851 rows in the tree carry one, and the app renders it for a
+    row with no week, so a patch that states it gets it written. An empty string is silence, not a
+    value, and never overwrites what the row holds.
+    """
+    v = pr.get('hours')
+    if isinstance(v, str) and v.strip():
+        row['hours'] = v.strip()
+        return True
+    return False
+
+
 def write_evidence(row, pr):
     """Put the patch's landed h1 and address on the row, the way apply_id_repair does.
 
@@ -164,6 +180,29 @@ KNOWN_KEYS={'link','name','city','city_file','hours_week','hours','hours_note','
             # a patch may set it, never clear it, because a reopening is the reopening watch's
             # decision. The evidence travels in hours_note.
             'closed'}
+# Every key the applier accepts is classified here as either landing on the row or being consumed
+# without landing, and the check below refuses to load if any key is in neither list. That is what
+# stops the next `hours`: a key added to KNOWN_KEYS without a writer used to be accepted and dropped
+# in silence, which is how a patch could report success with its string nowhere on the row.
+WRITTEN_KEYS = {
+    'hours_week', 'hours', 'hours_note', 'hours_source', 'hours_anchor', 'hours_anchor_text',
+    'hours_basis', 'hours_opened', 'closed', 'named_empty_class', 'needs_human_read',
+    'panel_count', 'panel_status', 'hold', 'hours_hold', 'legacy_hours_text',
+    'landed_h1', 'landed_address',
+}
+CHECKED_KEYS = {
+    # consumed as a precondition, an identity, or a lane record the patch file keeps
+    'link', 'name', 'city', 'city_file', 'kind', 'place_id', 'resolved_place_id',
+    'prior_state', 'expected_hours_week', 'replaces', 'converted_from_patch',
+    'named_empty', 'why', 'source', 'source_url', 'source_quote', 'unknown_days',
+    'hold_kind', 'landed_url', 'read_note', 'address_note', 'labels_complete',
+}
+_unclassified = KNOWN_KEYS - WRITTEN_KEYS - CHECKED_KEYS
+if _unclassified:
+    raise SystemExit('apply_hours: these keys are accepted but classified neither as written nor as '
+                     'checked, so a patch could carry them and have them silently dropped: %s'
+                     % ', '.join(sorted(_unclassified)))
+
 # The kinds a hold may be. A hold whose kind is not on this list is refused rather than
 # written, for the same reason an unrecognised patch key is: a hold nobody can group is a
 # silence with a label on it, and the whole point of the field is that it can be counted.
@@ -346,7 +385,7 @@ for r in rows:
     _rp = (r.get('resolved_place_id') or '').strip().replace('%3A', ':')
     if _rp:
         _add_id(_rp, r)
-named_empty_rows=0; cleared_holds_ne=0; applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; closure_claims=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0
+named_empty_rows=0; cleared_holds_ne=0; applied=changed_days=closures=touched=0; closed_cleared=0; refused=[]; closure_claims=[]; missing=[]; renamed=[]; mism=[]; idx_notes=[]; kept=[]; kept_detail=[]; unanchored=[]; holds=[]; cleared_weeks=0; string_only=0
 targets={}
 for pr in d['rows']:
     # Main, 29 Dec: an applier must be able to say which keys it consumed, and a
@@ -675,6 +714,13 @@ for pr in d['rows']:
         applied+=1
         write_evidence(r, pr)
     elif _existing and not _overwrite:
+        # 2 Jan: a row whose week already matches the patch's week is not an overwrite waiting to
+        # happen, and the readable string on it is a different field. Writing that string where the
+        # week is already identical changes no day, so it is not the thing the overwrite rule
+        # protects against - and without this, a patch whose only new fact is the string could never
+        # land it on a row that already had the week.
+        if norm(r.get('hours_week')) == new and write_hours_string(r, pr):
+            string_only += 1
         kept.append(r.get('name') or pr.get('link'))
         kept_detail.append((r.get('name') or pr.get('link'), norm(r.get('hours_week')), new))
     else:
@@ -683,6 +729,7 @@ for pr in d['rows']:
         if r.get('hours_source') and r.get('hours_week') and not r.get('google_hours_week') and pr.get('source')=='official':
             r['google_hours_week']=old
         r['hours_week']=new
+        write_hours_string(r, pr)
         # A week lands, so a hold on this row is spent. Leaving hours_hold behind would mark a
         # filled row as held, and leaving a "held (...)" note behind would contradict the week
         # the row now carries. The patch's own note still wins where it states one.
@@ -874,6 +921,9 @@ if unanchored:
           % (city, len(unanchored)))
     for _n, _ln in unanchored[:10]:
         print('  REFUSED (unanchored fill): %s  link %s' % (_n, _ln))
+if string_only:
+    print('%s: %d row(s) already carried the same week and had the patch\'s readable week written onto them'
+          % (city, string_only))
 if kept:
     print('%s: %d row(s) already carried a week and this patch does not declare overwrite - week left alone: %s'
           % (city, len(kept), ', '.join(str(x)[:40] for x in kept[:4])))
@@ -885,7 +935,7 @@ if kept:
         for _k in kept_detail:
             print('  REFUSED (fill onto a filled row): %s\n    row holds:   %s\n    patch would: %s'
                   % (_k[0], json.dumps(_k[1], sort_keys=True), json.dumps(_k[2], sort_keys=True)))
-if applied == 0 and kept and _mode != 'note':
+if applied == 0 and string_only == 0 and kept and _mode != 'note':
     raise SystemExit('%s: every row in this patch already carries a week and the patch does not declare '
                      'overwrite - refusing the batch. A correction says overwrite: true (or mode correct).' % city)
 # A batch of nothing but named-empties changes rows, so it must save. touched counts the rows the
